@@ -1,5 +1,6 @@
 #include "transfer_menu.h"
 #include "transfer_save.h"
+#include "transfer_wireless.h"
 
 static TransferSave save;
 static int ready;
@@ -56,9 +57,14 @@ static int Main(void *manager, int *state)
     if (*state == 5) {
         if (!ready) {
             DrawApplication(data);
+            TransferWireless_Init();
             ready = 1;
         }
         if ((*(volatile u16 *)0x04000130 & 2) == 0) {
+            TransferWireless_Stop();
+        }
+        TransferWireless_Update();
+        if (TransferWireless_GetState() == TRANSFER_WIRELESS_STOPPED) {
             NativeMenu_StartFade(0, 7, state, 8);
         }
         return 0;
