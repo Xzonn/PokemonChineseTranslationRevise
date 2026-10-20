@@ -14,7 +14,7 @@ AR := $(PREFIX)ar
 LD := $(PREFIX)ld
 OBJCOPY := $(PREFIX)objcopy
 BUILD_DIR := build/$(GAME)
-OBJECTS := $(BUILD_DIR)/transfer_save.o $(BUILD_DIR)/transfer_wireless.o
+OBJECTS := $(BUILD_DIR)/transfer_save.o $(BUILD_DIR)/transfer_wireless.o $(BUILD_DIR)/transfer_protocol.o
 CFLAGS := -g -Wall -Wextra -Werror -Os -std=gnu99 -ffreestanding -mabi=aapcs -march=armv5te -mtune=arm946e-s -mthumb -mthumb-interwork -mlong-calls -DARM9 -D__NDS__ -Iinclude -I$(DEVKITARM)/../libnds/include -I$(DEVKITARM)/../calico/include
 CFLAGS += -DGAME_$(GAME) -DAPP_OVERLAY_ID=$(APP_OVERLAY_ID)
 

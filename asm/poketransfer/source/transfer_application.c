@@ -4,6 +4,31 @@
 
 static TransferSave save;
 static int ready;
+static TransferWirelessState displayedState;
+
+static void DrawStatus(TransferMenuData *data, TransferWirelessState state)
+{
+    static const u16 searching[] = {0x06CF, 0x0A32, 0x021E, 0x075B};
+    static const u16 connecting[] = {0x0C7A, 0x06BB, 0x021E, 0x075B};
+    static const u16 connected[] = {0x0C7A, 0x06BB, 0x0508, 0x0644};
+    static const u16 failed[] = {0x0C7A, 0x06BB, 0x04B8, 0x0C07};
+    static const u16 returning[] = {0x07DF, 0x046A, 0x0C74, 0x045B};
+    const u16 *text = searching;
+    if (state >= TRANSFER_WIRELESS_SCAN_ENDING && state <= TRANSFER_WIRELESS_CONNECTED) {
+        text = connecting;
+    }
+    if (state == TRANSFER_WIRELESS_APPLICATION_READY) {
+        text = connected;
+    }
+    if (state == TRANSFER_WIRELESS_FAILED) {
+        text = failed;
+    }
+    if (state == TRANSFER_WIRELESS_CANCELLING || state == TRANSFER_WIRELESS_DISCONNECTED || state == TRANSFER_WIRELESS_RESETTING || state == TRANSFER_WIRELESS_ENDING || state == TRANSFER_WIRELESS_DRIVER_ENDING) {
+        text = returning;
+    }
+    TransferMenu_Print(&data->windows[0], text, 4, 48);
+    displayedState = state;
+}
 
 static void DrawApplication(TransferMenuData *data)
 {
@@ -46,6 +71,7 @@ static int Init(void *manager, int *state)
 {
     NativeOverlay_Load(MENU_OVERLAY_ID, 0);
     ready = 0;
+    displayedState = TRANSFER_WIRELESS_STOPPED;
     TransferSave_Init(&save, NativeApplication_GetArgs(manager));
     return NativeMenu_Init(manager, state);
 }
@@ -64,6 +90,10 @@ static int Main(void *manager, int *state)
             TransferWireless_Stop();
         }
         TransferWireless_Update();
+        TransferWirelessState wireless = TransferWireless_GetState();
+        if (wireless != TRANSFER_WIRELESS_STOPPED && wireless != displayedState) {
+            DrawStatus(data, wireless);
+        }
         if (TransferWireless_GetState() == TRANSFER_WIRELESS_STOPPED) {
             NativeMenu_StartFade(0, 7, state, 8);
         }
