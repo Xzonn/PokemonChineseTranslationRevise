@@ -8,6 +8,7 @@ typedef struct TransferApplicationArgs {
 extern void *NativeSave_GetPCBoxes(void *saveData);
 extern void *NativePCBoxes_GetBoxMon(void *pcBoxes, u32 box, u32 slot);
 extern u32 NativeBoxMon_GetValue(void *boxMon, int field, void *output);
+extern void NativePCBoxes_BufferBoxName(void *pcBoxes, u32 box, void *string);
 
 void TransferSave_Init(TransferSave *context, const void *applicationArgs)
 {
@@ -37,4 +38,16 @@ u32 TransferSave_CountBoxMons(const TransferSave *context, u32 box)
         }
     }
     return count;
+}
+
+void TransferSave_GetBoxName(const TransferSave *context, u32 box, u16 *output)
+{
+    struct {
+        u16 capacity;
+        u16 length;
+        u32 magic;
+        u16 characters[20];
+    } string = {20, 0, 0xB6F8D2EC, {0}};
+    NativePCBoxes_BufferBoxName(context->pcBoxes, box, &string);
+    for (unsigned index = 0; index < 20; index++) output[index] = string.characters[index];
 }

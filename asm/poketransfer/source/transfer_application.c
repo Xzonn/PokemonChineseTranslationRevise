@@ -1,9 +1,13 @@
 #include "transfer_menu.h"
 #include "transfer_save.h"
+#include "transfer_protocol.h"
 #include "transfer_wireless.h"
+#include "transfer_client.h"
 
 static TransferSave save;
 static int ready;
+static int clientActive;
+static int menuClosing;
 static TransferWirelessState displayedState;
 
 static void DrawStatus(TransferMenuData *data, TransferWirelessState state)
@@ -71,6 +75,8 @@ static int Init(void *manager, int *state)
 {
     NativeOverlay_Load(MENU_OVERLAY_ID, 0);
     ready = 0;
+    clientActive = 0;
+    menuClosing = 0;
     displayedState = TRANSFER_WIRELESS_STOPPED;
     TransferSave_Init(&save, NativeApplication_GetArgs(manager));
     return NativeMenu_Init(manager, state);
@@ -78,11 +84,29 @@ static int Init(void *manager, int *state)
 
 static int Main(void *manager, int *state)
 {
+    if (clientActive) {
+        TransferWireless_Update();
+        return TransferClient_Update() && TransferWireless_GetState() == TRANSFER_WIRELESS_STOPPED;
+    }
+    if (menuClosing) {
+        TransferWireless_Update();
+        if (NativeMenu_Main(manager, state)) {
+            NativeApplication_FreeData(manager);
+            NativeHeap_Destroy(MENU_HEAP_ID);
+            NativeMenu_ToggleGBA(0);
+            NativeOverlay_Unload(MENU_OVERLAY_ID);
+            NativeOverlay_Load(APP_OVERLAY_ID + 1, 0);
+            TransferClient_Start(&save);
+            clientActive = 1;
+        }
+        return 0;
+    }
     TransferMenuData *data = NativeApplication_GetData(manager);
     *(int *)((u8 *)data + MENU_SCROLL_OFFSET + 8) = 12;
     if (*state == 5) {
         if (!ready) {
             DrawApplication(data);
+            TransferProtocol_Open();
             TransferWireless_Init();
             ready = 1;
         }
@@ -90,6 +114,11 @@ static int Main(void *manager, int *state)
             TransferWireless_Stop();
         }
         TransferWireless_Update();
+        if (TransferWireless_GetState() == TRANSFER_WIRELESS_APPLICATION_READY) {
+            NativeMenu_StartFade(0, 7, state, 8);
+            menuClosing = 1;
+            return 0;
+        }
         TransferWirelessState wireless = TransferWireless_GetState();
         if (wireless != TRANSFER_WIRELESS_STOPPED && wireless != displayedState) {
             DrawStatus(data, wireless);
@@ -107,11 +136,17 @@ static int Main(void *manager, int *state)
 static int Exit(void *manager, int *state)
 {
     (void)state;
-    NativeApplication_FreeData(manager);
-    NativeHeap_Destroy(MENU_HEAP_ID);
-    NativeMenu_ToggleGBA(0);
+    TransferProtocol_Close();
+    if (clientActive) {
+        TransferClient_Stop();
+        NativeOverlay_Unload(APP_OVERLAY_ID + 1);
+    } else {
+        NativeApplication_FreeData(manager);
+        NativeHeap_Destroy(MENU_HEAP_ID);
+        NativeMenu_ToggleGBA(0);
+        NativeOverlay_Unload(MENU_OVERLAY_ID);
+    }
     NativeApplication_Enqueue(MENU_OVERLAY_ID, &NativeMenu_Template);
-    NativeOverlay_Unload(MENU_OVERLAY_ID);
     return 1;
 }
 

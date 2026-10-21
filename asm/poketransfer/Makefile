@@ -13,8 +13,9 @@ CC := $(PREFIX)gcc
 AR := $(PREFIX)ar
 LD := $(PREFIX)ld
 OBJCOPY := $(PREFIX)objcopy
+PYTHON ?= python
 BUILD_DIR := build/$(GAME)
-OBJECTS := $(BUILD_DIR)/transfer_save.o $(BUILD_DIR)/transfer_wireless.o $(BUILD_DIR)/transfer_protocol.o
+OBJECTS := $(BUILD_DIR)/transfer_save.o $(BUILD_DIR)/transfer_wireless.o $(BUILD_DIR)/transfer_protocol.o $(BUILD_DIR)/transfer_client.o $(BUILD_DIR)/transfer_client_entry.o $(BUILD_DIR)/transfer_client_application.o $(BUILD_DIR)/transfer_characters.o
 CFLAGS := -g -Wall -Wextra -Werror -Os -std=gnu99 -ffreestanding -mabi=aapcs -march=armv5te -mtune=arm946e-s -mthumb -mthumb-interwork -mlong-calls -DARM9 -D__NDS__ -Iinclude -I$(DEVKITARM)/../libnds/include -I$(DEVKITARM)/../calico/include
 CFLAGS += -DGAME_$(GAME) -DAPP_OVERLAY_ID=$(APP_OVERLAY_ID)
 
@@ -61,11 +62,20 @@ $(BUILD_DIR)/%.o: source/%.c include/transfer_menu.h | $(BUILD_DIR)
 $(BUILD_DIR)/menu_icon.o: source/menu_icon.s | $(BUILD_DIR)
 	$(CC) -c -mthumb $< -o $@
 
+$(BUILD_DIR)/transfer_client_entry.o: source/transfer_client_entry.s | $(BUILD_DIR)
+	$(CC) -c -march=armv5te $< -o $@
+
+build/characters.bin: ../../scripts/create_transfer_characters.py ../../files/CharTable.txt | $(BUILD_DIR)
+	$(PYTHON) ../../scripts/create_transfer_characters.py ../../files/CharTable.txt $@
+
+$(BUILD_DIR)/transfer_characters.o: source/transfer_characters.s build/characters.bin | $(BUILD_DIR)
+	$(CC) -c -march=armv5te $< -o $@
+
 $(BUILD_DIR)/menu.elf: $(BUILD_DIR)/transfer_menu.o $(BUILD_DIR)/menu_icon.o menu.ld $(MENU_SYMBOLS)
 	$(LD) -T menu.ld -T $(firstword $(MENU_SYMBOLS)) --defsym MENU_EXTENSION_BASE=$(MENU_EXTENSION_BASE) --defsym TransferOverlay_Entry=0x02250000 -Map $(BUILD_DIR)/menu.map -o $@ $(BUILD_DIR)/transfer_menu.o $(BUILD_DIR)/menu_icon.o
 
-$(BUILD_DIR)/application.elf: $(BUILD_DIR)/transfer_application.o $(OBJECTS) $(BUILD_DIR)/menu.elf application.ld $(MENU_SYMBOLS) $(WIRELESS_SYMBOLS) symbols_$(GAME).ld
-	$(CC) -nostdlib -mthumb -Wl,-T,application.ld,-T,$(firstword $(MENU_SYMBOLS)),-T,symbols_$(GAME).ld,-T,$(WIRELESS_SYMBOLS),--just-symbols=$(BUILD_DIR)/menu.elf,--defsym,NativeMenu_Template=$(MENU_TEMPLATE),-Map,$(BUILD_DIR)/application.map -o $@ $(BUILD_DIR)/transfer_application.o $(OBJECTS) -lc -lgcc
+$(BUILD_DIR)/application.elf: $(BUILD_DIR)/transfer_application.o $(OBJECTS) $(BUILD_DIR)/menu.elf application.ld client_symbols.ld $(MENU_SYMBOLS) $(WIRELESS_SYMBOLS) symbols_$(GAME).ld
+	$(CC) -nostdlib -mthumb -Wl,-T,application.ld,-T,client_symbols.ld,-T,$(firstword $(MENU_SYMBOLS)),-T,symbols_$(GAME).ld,-T,$(WIRELESS_SYMBOLS),--just-symbols=$(BUILD_DIR)/menu.elf,--defsym,NativeMenu_Template=$(MENU_TEMPLATE),-Map,$(BUILD_DIR)/application.map -o $@ $(BUILD_DIR)/transfer_application.o $(OBJECTS) -lc -lgcc
 
 $(BUILD_DIR)/%.bin: $(BUILD_DIR)/%.elf
 	$(OBJCOPY) -O binary $< $@
