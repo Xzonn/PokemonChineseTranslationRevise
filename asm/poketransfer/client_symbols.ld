@@ -1,4 +1,5 @@
 OfficialCommon_Continue = OfficialClientBase + 0xDC4;
+OfficialSource_Offset = OfficialClientBase + 0x1B328;
 OfficialCommon_Update = OfficialClientBase + 0xF30;
 OfficialCommon_Draw = OfficialClientBase + 0xD88;
 OfficialCommon_VBlank = OfficialClientBase + 0xFC8;

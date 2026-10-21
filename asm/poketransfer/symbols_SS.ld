@@ -1,4 +1,11 @@
 NativeSave_GetPCBoxes = 0x02026C5C|1;
+NativeSave_StateInit = 0x020270D4|1;
+NativeSave_StateMain = 0x020270E8|1;
+NativeSave_StateCancel = 0x02027128|1;
+NativeSave_HasBackup = 0x02027054|1;
+NativeSave_Read = 0x02028300|1;
+NativePCBoxes_DeleteBoxMon = 0x020737A8|1;
+NativeBag_AddItem = 0x02077E28|1;
 OfficialClientBase = 0x021E5000;
 NativePCBoxes_GetBoxMon = 0x02073AF0|1;
 NativePCBoxes_BufferBoxName = 0x02073998|1;

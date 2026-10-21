@@ -11,6 +11,12 @@ typedef struct TransferClientSource {
     int ready;
     int result;
     u16 boxName[20];
+    u16 checksums[4];
+    u16 currentChecksums[4];
+    int saving;
+    int saveResult;
+    int firstConfirmed;
+    int secondConfirmed;
 } TransferClientSource;
 
 typedef struct TransferClientMessage {
@@ -57,6 +63,14 @@ extern void OfficialNetwork_Configure(int display, unsigned heap);
 extern void *NativeSave_GetPCBoxes(void *saveData);
 extern void *NativeSave_GetBag(void *saveData);
 extern unsigned NativeBag_GetItemQuantity(void *bag, unsigned item, unsigned heap);
+extern int NativeBag_AddItem(void *bag, unsigned item, unsigned count, unsigned heap);
+extern void NativePCBoxes_DeleteBoxMon(void *pcBoxes, unsigned box, unsigned slot);
+extern void NativeSave_StateInit(void *saveData, unsigned block);
+extern int NativeSave_StateMain(void *saveData);
+extern void NativeSave_StateCancel(void *saveData);
+extern int NativeSave_HasBackup(void *saveData);
+extern int NativeSave_Read(unsigned address, void *data, unsigned size);
+extern unsigned OfficialSource_Offset(unsigned index, unsigned type);
 extern void NativeSetVBlankCallback(void (*callback)(void *), void *argument);
 extern void NativeOS_Terminate(void) __attribute__((noreturn));
 
@@ -237,10 +251,26 @@ void TransferClient_ShowNetwork(int display, unsigned heap)
     OfficialNetwork_Show(240, 0, 1, 1);
 }
 
+unsigned TransferClient_SourceType(const TransferClientSource *source);
+
+static void ReadSourceChecksums(const TransferClientSource *source, u16 *checksums)
+{
+    unsigned type = TransferClient_SourceType(source);
+    for (unsigned index = 0; index < 4; index++) {
+        unsigned footer = type == 2 ? (index % 2 ? 44 : 41) : (index % 2 ? 39 : 37);
+        unsigned size = type == 2 ? 16 : 20;
+        unsigned address = OfficialSource_Offset(footer, type) + (index / 2) * 0x40000 + size - 2;
+        if (!NativeSave_Read(address, &checksums[index], sizeof(checksums[index]))) {
+            NativeOS_Terminate();
+        }
+    }
+}
+
 void *TransferClient_NewSource(unsigned heap)
 {
     TransferClientSource *source = TransferClient_Alloc(heap, sizeof(*source), 1, NULL, 0);
     source->save = sourceSave;
+    ReadSourceChecksums(source, source->checksums);
     return source;
 }
 
@@ -249,11 +279,79 @@ void TransferClient_ReadSource(TransferClientSource *source)
     source->save.pcBoxes = NativeSave_GetPCBoxes(source->save.saveData);
     source->result = source->save.pcBoxes == NULL;
     source->ready = 1;
+    source->saving = 0;
+    source->saveResult = 0;
+    source->firstConfirmed = 0;
+    source->secondConfirmed = 0;
 }
 
 void TransferClient_StopSource(TransferClientSource *source)
 {
+    if (source->saving && source->saveResult < 2) {
+        NativeSave_StateCancel(source->save.saveData);
+    }
     source->ready = 0;
+}
+
+int TransferClient_CheckSource(TransferClientSource *source)
+{
+    return NativeSave_HasBackup(source->save.saveData);
+}
+
+int TransferClient_ReadSourceChecksums(TransferClientSource *source)
+{
+    ReadSourceChecksums(source, source->currentChecksums);
+    return 1;
+}
+
+int TransferClient_CheckSourceChecksums(const TransferClientSource *source)
+{
+    for (unsigned index = 0; index < 4; index++) {
+        if (source->checksums[index] != source->currentChecksums[index]) return 0;
+    }
+    return 1;
+}
+
+void TransferClient_SaveSource(TransferClientSource *source)
+{
+    if (!source->saving) {
+        NativeSave_StateInit(source->save.saveData, 2);
+        source->saving = 1;
+    }
+    if (source->saveResult >= 2 || (source->saveResult == 1 && !source->firstConfirmed)) return;
+    source->saveResult = NativeSave_StateMain(source->save.saveData);
+    if (source->saveResult == 3) NativeOS_Terminate();
+    if (source->saveResult == 2) ReadSourceChecksums(source, source->checksums);
+}
+
+int TransferClient_SourcePrepared(const TransferClientSource *source)
+{
+    return source->saveResult >= 1;
+}
+
+int TransferClient_SourceSaved(const TransferClientSource *source)
+{
+    return source->saveResult == 2;
+}
+
+void TransferClient_ConfirmSource(TransferClientSource *source)
+{
+    source->firstConfirmed = 1;
+}
+
+void TransferClient_ConfirmSourceSaved(TransferClientSource *source)
+{
+    source->secondConfirmed = 1;
+}
+
+void TransferClient_RemoveSourceMon(TransferClientSource *source, unsigned box, unsigned slot)
+{
+    NativePCBoxes_DeleteBoxMon(source->save.pcBoxes, box, slot);
+}
+
+void TransferClient_ReturnSourceItem(TransferClientSource *source, unsigned item)
+{
+    NativeBag_AddItem(NativeSave_GetBag(source->save.saveData), item, 1, 91);
 }
 
 int TransferClient_SourceReady(const TransferClientSource *source)
