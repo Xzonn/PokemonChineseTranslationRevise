@@ -1,5 +1,6 @@
 import argparse
 import os
+import struct
 import subprocess
 import zipfile
 
@@ -36,7 +37,63 @@ disassembler = Cs(CS_ARCH_ARM, CS_MODE_THUMB)
 current = next(disassembler.disasm(overlay.data[offset:offset + 4], download_call))
 assert current.mnemonic == "bl" and current.op_str == f"#0x{download_function:x}"
 assembler = Ks(KS_ARCH_ARM, KS_MODE_THUMB)
-overlay.data[offset:offset + 4] = bytes(assembler.asm(f"b #{cleanup}; mov r8, r8", download_call)[0])
+overlay.data.extend(bytes(overlay.bssSize))
+overlay.bssSize = 0
+overlay.data.extend(bytes((-len(overlay.data)) % 4))
+beacon_address = overlay.ramAddress + len(overlay.data)
+overlay.data.extend(bytes(92))
+adapter_address = overlay.ramAddress + len(overlay.data)
+adapter = f"""
+push {{r4, lr}}
+ldr r0, [r0, #80]
+ldr r1, ={beacon_address + 4}
+movs r3, #16
+copy_title:
+ldmia r0!, {{r4}}
+stmia r1!, {{r4}}
+subs r3, #1
+bne copy_title
+ldr r0, =0x02FFFC82
+ldrb r3, [r0]
+movs r4, #15
+ands r3, r4
+strb r3, [r1]
+ldr r0, =0x02FFFC9A
+ldrb r3, [r0]
+strb r3, [r1, #1]
+adds r1, #2
+ldr r0, =0x02FFFC86
+movs r3, #10
+copy_name:
+ldrh r4, [r0]
+strh r4, [r1]
+adds r0, #2
+adds r1, #2
+subs r3, #1
+bne copy_name
+movs r3, #{1 if bytes(rom.idCode) in (b'IRAJ', b'IRDJ') else 0}
+strb r3, [r1]
+pop {{r4, pc}}
+"""
+overlay.data.extend(bytes(assembler.asm(adapter, adapter_address)[0]))
+overlay.data[offset:offset + 4] = bytes(assembler.asm(f"bl #{adapter_address}", download_call)[0])
+overlay.data[offset + 4:offset + 6] = bytes(assembler.asm(f"b #{cleanup}", download_call + 4)[0])
+beacon_registry = []
+for position in range(0, len(overlay.data) - 112, 4):
+    if struct.unpack_from("<I", overlay.data, position + 80)[0] == 0x1380 and struct.unpack_from("<I", overlay.data, position + 4)[0] == 4:
+        getter, size_getter = struct.unpack_from("<II", overlay.data, position + 24)
+        getter_offset = (getter & ~1) - overlay.ramAddress
+        size_offset = (size_getter & ~1) - overlay.ramAddress
+        if overlay.data[getter_offset:getter_offset + 4] == bytes.fromhex("00487047") and overlay.data[size_offset:size_offset + 4] == bytes.fromhex("02207047"):
+            beacon_registry.append((getter_offset, size_offset))
+assert len(beacon_registry) == 1, beacon_registry
+getter_offset, size_offset = beacon_registry[0]
+original_beacon = struct.unpack_from("<I", overlay.data, getter_offset + 4)[0]
+overlay.data.extend(bytes((-len(overlay.data)) % 4))
+getter_address = overlay.ramAddress + len(overlay.data)
+overlay.data.extend(bytes(assembler.asm(f"ldr r1, ={original_beacon}; ldrh r2, [r1]; ldr r0, ={beacon_address}; strh r2, [r0]; bx lr", getter_address)[0]))
+overlay.data[getter_offset:getter_offset + 8] = bytes(assembler.asm(f"ldr r3, [pc, #0]; bx r3; .word {getter_address | 1}", overlay.ramAddress + getter_offset)[0])
+overlay.data[size_offset:size_offset + 2] = bytes(assembler.asm("movs r0, #92")[0])
 offset = success_branch - overlay.ramAddress
 current = next(disassembler.disasm(overlay.data[offset:offset + 2], success_branch))
 assert current.mnemonic == "bne"

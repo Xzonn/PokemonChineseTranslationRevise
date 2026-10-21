@@ -24,5 +24,9 @@ void TransferWireless_Init(void);
 void TransferWireless_Update(void);
 void TransferWireless_Stop(void);
 TransferWirelessState TransferWireless_GetState(void);
+unsigned TransferWireless_GetParentCount(void);
+const void *TransferWireless_GetParent(unsigned index);
+unsigned TransferWireless_GetParentLinkLevel(unsigned index);
+void TransferWireless_SelectParent(unsigned index);
 
 #endif

@@ -22,6 +22,9 @@ parser.add_argument("output")
 parser.add_argument("--toolchain", required=True)
 parser.add_argument("--nitro-patcher", required=True)
 parser.add_argument("--white2", required=True)
+parser.add_argument("--firmware", required=True)
+parser.add_argument("--bios7", required=True)
+parser.add_argument("--fwrun", required=True)
 args = parser.parse_args()
 rom = ndspy.rom.NintendoDSRom.fromFile(args.rom)
 game, profile = PROFILES[(bytes(rom.idCode), rom.version)]
@@ -117,12 +120,8 @@ if game == "Pt":
         assemble(address, "mov r8, r8", 2)
     assemble(0x0222AE34, f"bl #{symbols['TransferMenu_GetIcon'] & ~1}", 4)
 if game in ("HG", "SS"):
-    assemble(0x02227136, f"bl #{symbols['TransferMenu_InitBackground'] & ~1}", 4)
-    for address in (0x022279A4, 0x022279EA, 0x02227A2A):
-        assemble(address, "ldrb r1, [r4, #4]", 2)
-    assemble(0x02227A3C, f"bl #{symbols['TransferMenu_Commit'] & ~1}", 4)
-    for address in (0x02227C96, 0x02227FD2, 0x02228010):
-        assemble(address, f"bl #{symbols['TransferMenu_Render'] & ~1}", 4)
+    assemble(0x02227816, f"bl #{symbols['TransferMenu_SetDimensions'] & ~1}", 4)
+    assemble(0x022278BA, f"mov r0, r7; add r1, sp, #0x1c; bl #{symbols['TransferMenu_AdvanceTiles'] & ~1}; mov r8, r8; mov r8, r8; mov r8, r8; mov r8, r8", 16)
 
 menu.data.extend(bytes(extension_base - base - len(menu.data)))
 menu.data.extend(extension)
@@ -147,6 +146,14 @@ if args.white2:
     overlays[client_id] = ndspy.code.Overlay(bytearray(client), client_address,
                                            len(client), client_metadata["bss_size"],
                                            0, 0, len(rom.files) + 1, len(client), 0)
+    subprocess.run([os.sys.executable, "scripts/build_transfer_receiver.py", args.firmware, f"{build}/receiver.bin",
+                    "--interfaces", f"{build}/application.elf", "--bios7", args.bios7,
+                    "--fwrun", args.fwrun, "--toolchain", args.toolchain, "--white2", args.white2], check=True)
+    with open(f"{build}/receiver.bin", "rb") as reader:
+        receiver = reader.read()
+    overlays[application_id + 2] = ndspy.code.Overlay(bytearray(receiver), client_address,
+                                                    len(receiver), 0, 0, 0,
+                                                    len(rom.files) + 2, len(receiver), 0)
 patch_path = f"{output_directory}/{game}.xzp"
 with zipfile.ZipFile(patch_path, "w", compression=zipfile.ZIP_DEFLATED) as archive:
     with open(f"{translation_directory}/metadata.json", "r", -1, "utf8") as reader:
@@ -165,6 +172,7 @@ with zipfile.ZipFile(patch_path, "w", compression=zipfile.ZIP_DEFLATED) as archi
     if args.white2:
         archive.writestr("arm7.bin", relocate_wireless(rom, game))
         archive.writestr(f"overlay/overlay_{client_id:04d}.bin", client)
+        archive.writestr(f"overlay/overlay_{application_id + 2:04d}.bin", receiver)
         for index in range(15):
             archive.write(f"{build}/client/resources/{index:02d}.narc", f"data/poketransfer/client/{index:02d}.narc")
     archive.writestr("overarm9.bin", ndspy.code.saveOverlayTable(overlays))

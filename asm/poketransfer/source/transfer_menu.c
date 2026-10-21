@@ -14,24 +14,19 @@ extern int NativeRender_WiiMessages(TransferMenuData *, int, TransferMenuWindow 
 #if defined(GAME_HG) || defined(GAME_SS)
 extern int NativeRender_Pokewalker(TransferMenuData *, int, TransferMenuWindow *, int);
 
-void TransferMenu_InitBackground(void *bgConfig, int layer, int size, int screenBase, int charBase)
+void TransferMenu_SetDimensions(TransferMenuWindow *window, int width, int height, int baseTile)
 {
-    NativeMenu_InitBackground(bgConfig, layer, size, screenBase, 0x10000);
-    NativeWindow_LoadFrame(bgConfig, layer, 0x3F7, 2, 0, MENU_HEAP_ID);
-    NativeWindow_LoadFrame(bgConfig, layer, 0x3EE, 3, 1, MENU_HEAP_ID);
-    (void)charBase;
+    NativeMenu_SetDimensions(window, width, height, baseTile);
+    if (window->window->bgConfig) {
+        window->window->baseTile = baseTile;
+    }
 }
 
-void TransferMenu_Commit(void *bgConfig, int layer)
+void TransferMenu_AdvanceTiles(TransferMenuData *data, const TransferMenuWindow *window)
 {
-    NativeBg_Commit(bgConfig, layer);
-    NativeBg_Commit(bgConfig, 2);
-}
-
-int TransferMenu_Render(TransferMenuData *data)
-{
-    NativeBg_Clear(data->bgConfig, 2);
-    return NativeMenu_Render(data);
+    if (window->window->bgConfig) {
+        *(unsigned *)((u8 *)data + 0x20) += window->width * window->height;
+    }
 }
 #endif
 
@@ -59,10 +54,6 @@ static int RenderTransfer(TransferMenuData *data, int option, TransferMenuWindow
     if (*(int *)((u8 *)data + MENU_IS_NEW_OFFSET)) {
         return 0;
     }
-#if defined(GAME_HG) || defined(GAME_SS)
-    window->bgLayer = 2;
-    window->baseTile = 1;
-#endif
     NativeMenu_ShowWindow(data->bgConfig, window, 3, y, -1);
     NativeWindow_Fill(window->window, 15);
     TransferMenu_Print(window->window, title, sizeof(title) / sizeof(title[0]), 0);
@@ -123,7 +114,7 @@ const TransferMenuOption TransferMenu_Options[MENU_OPTION_COUNT] = {
     {8, 2, 20, RenderWiiMessages},
 #endif
 #endif
-    {MENU_NEXT_APP, 2, -1, RenderTransfer},
+    {MENU_NEXT_APP, MENU_OPTION_HEIGHT, -1, RenderTransfer},
 };
 
 void TransferMenu_Queue(TransferMenuData *data)

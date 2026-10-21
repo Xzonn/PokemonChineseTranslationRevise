@@ -1,4 +1,5 @@
 #include <nds/ndstypes.h>
+#include <string.h>
 
 #include "transfer_wireless.h"
 #include "transfer_protocol.h"
@@ -28,7 +29,8 @@ extern void NativeWirelessDriver_Shutdown(void);
 static u8 wirelessWork[3840] __attribute__((aligned(32)));
 static volatile TransferWirelessState wirelessState;
 static int stopRequested;
-static u16 parentDescriptor[96] __attribute__((aligned(32)));
+static u16 parentDescriptor[16][96] __attribute__((aligned(32)));
+static u16 scanDescriptor[96] __attribute__((aligned(32)));
 static u8 receiveBuffer[1152] __attribute__((aligned(32)));
 static u8 sendBuffer[1024] __attribute__((aligned(32)));
 static struct {
@@ -39,7 +41,9 @@ static struct {
     u16 reserved[9];
 } scanParameter __attribute__((aligned(32)));
 static unsigned allowedChannels;
-static int parentFound;
+static volatile unsigned parentCount;
+static u16 parentLinkLevel[16];
+static volatile int selectedParent;
 static u8 transmitFrame[48] __attribute__((aligned(32)));
 static unsigned localAid;
 static volatile int transmitPending;
@@ -110,9 +114,9 @@ static void ScanEnded(const TransferWirelessCallback *callback)
 {
     CheckCallback(callback);
     wirelessState = TRANSFER_WIRELESS_READY;
-    if (!stopRequested && parentFound) {
+    if (!stopRequested && selectedParent >= 0) {
         wirelessState = TRANSFER_WIRELESS_CONNECTING;
-        if (NativeWM_StartConnectEx(Connected, parentDescriptor, 0, 1, 0) != 2) {
+        if (NativeWM_StartConnectEx(Connected, parentDescriptor[selectedParent], 0, 1, 0) != 2) {
             NativeOS_Terminate();
         }
     }
@@ -126,11 +130,17 @@ static void Scanned(const TransferWirelessCallback *callback)
     if (state == 3) {
         return;
     }
-    if (state == 5 && *(const u16 *)(data + 0x36) >= 21 && *(const u32 *)(data + 0x3C) == 0x1380 && (data[0x43] & 3) == 1 && data[0x42] >= 5 && data[0x4C] == 4) {
-        NativeDC_InvalidateRange(parentDescriptor, sizeof(parentDescriptor));
-        parentFound = 1;
+    if (state == 5 && *(const u16 *)(data + 0x36) >= 116 && *(const u32 *)(data + 0x3C) == 0x1380 && (data[0x43] & 3) == 1 && data[0x42] >= 100 && data[0x4C] == 4 && data[0xAA] <= 1) {
+        NativeDC_InvalidateRange(scanDescriptor, sizeof(scanDescriptor));
+        unsigned index = 0;
+        while (index < parentCount && memcmp(parentDescriptor[index] + 2, scanDescriptor + 2, 6)) index++;
+        if (index < 16) {
+            memcpy(parentDescriptor[index], scanDescriptor, sizeof(scanDescriptor));
+            parentLinkLevel[index] = *(const u16 *)(data + 18);
+            if (index == parentCount) parentCount++;
+        }
     }
-    if (parentFound || stopRequested) {
+    if (selectedParent >= 0 || stopRequested) {
         wirelessState = TRANSFER_WIRELESS_SCAN_ENDING;
         if (NativeWM_EndScan(ScanEnded) != 2) {
             NativeOS_Terminate();
@@ -192,10 +202,11 @@ static void InitializeWM(void)
 void TransferWireless_Init(void)
 {
     stopRequested = 0;
-    parentFound = 0;
+    parentCount = 0;
+    selectedParent = -1;
     transmitPending = 0;
     transmitComplete = 0;
-    scanParameter.descriptor = parentDescriptor;
+    scanParameter.descriptor = scanDescriptor;
     scanParameter.channel = 0;
     scanParameter.duration = 20;
     for (unsigned index = 0; index < sizeof(scanParameter.bssid); index++) {
@@ -258,4 +269,24 @@ void TransferWireless_Stop(void)
 TransferWirelessState TransferWireless_GetState(void)
 {
     return wirelessState;
+}
+
+unsigned TransferWireless_GetParentCount(void)
+{
+    return parentCount;
+}
+
+const void *TransferWireless_GetParent(unsigned index)
+{
+    return parentDescriptor[index];
+}
+
+unsigned TransferWireless_GetParentLinkLevel(unsigned index)
+{
+    return parentLinkLevel[index];
+}
+
+void TransferWireless_SelectParent(unsigned index)
+{
+    selectedParent = index;
 }

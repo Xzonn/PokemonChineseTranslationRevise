@@ -15,7 +15,7 @@ LD := $(PREFIX)ld
 OBJCOPY := $(PREFIX)objcopy
 PYTHON ?= python
 BUILD_DIR := build/$(GAME)
-OBJECTS := $(BUILD_DIR)/transfer_save.o $(BUILD_DIR)/transfer_wireless.o $(BUILD_DIR)/transfer_protocol.o $(BUILD_DIR)/transfer_client.o $(BUILD_DIR)/transfer_client_entry.o $(BUILD_DIR)/transfer_client_application.o $(BUILD_DIR)/transfer_characters.o
+OBJECTS := $(BUILD_DIR)/transfer_save.o $(BUILD_DIR)/transfer_wireless.o $(BUILD_DIR)/transfer_protocol.o $(BUILD_DIR)/transfer_client.o $(BUILD_DIR)/transfer_client_entry.o $(BUILD_DIR)/transfer_client_application.o $(BUILD_DIR)/transfer_characters.o $(BUILD_DIR)/transfer_receiver.o
 CFLAGS := -g -Wall -Wextra -Werror -Os -std=gnu99 -ffreestanding -mabi=aapcs -march=armv5te -mtune=arm946e-s -mthumb -mthumb-interwork -mlong-calls -DARM9 -D__NDS__ -Iinclude -I$(DEVKITARM)/../libnds/include -I$(DEVKITARM)/../calico/include
 CFLAGS += -DGAME_$(GAME) -DAPP_OVERLAY_ID=$(APP_OVERLAY_ID)
 
