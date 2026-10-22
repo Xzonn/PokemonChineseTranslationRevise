@@ -1,0 +1,74 @@
+[
+  {
+    "key": "BW_messages_common_0048_0000",
+    "original": "チェックをする　あいてと\nせきがいせんつうしんを　してください",
+    "translation": "请和检测对象\n进行红外线连接。",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0048_0001",
+    "original": "せきがいせんつうしんに　しっぱい\nメニューに　もどります",
+    "translation": "红外线连接失败，\n返回菜单。",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0048_0002",
+    "original": "せきがいせんつうしんが　\nつながりました！",
+    "translation": "红外线连接已经成功！",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0048_0003",
+    "original": "チェックをする　あいてと\nせきがいせんつうしんを　してください",
+    "translation": "请和检测对象\n进行红外线连接。",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0048_0004",
+    "original": "チェックちゅう　です\nつうしんを　つづけてください",
+    "translation": "正在检查中，\n请保持红外线连接。",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0048_0005",
+    "original": "したがめんの　メニューを\nタッチで　スタート！",
+    "translation": "点击下面的菜单，\n开始！",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0048_0006",
+    "original": "チェックスタート",
+    "translation": "开始检测",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0048_0007",
+    "original": "ランキング",
+    "translation": "排行榜",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0048_0008",
+    "original": "もどる",
+    "translation": "返回",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0048_0009",
+    "original": "やめる",
+    "translation": "取消",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0048_0010",
+    "original": "フィーリングチェック",
+    "translation": "默契测试",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0048_0011",
+    "original": "シーンが　ずれました\nさきへ　すすみます",
+    "translation": "场景错开了，\n进行下一场。",
+    "index": 11
+  }
+]

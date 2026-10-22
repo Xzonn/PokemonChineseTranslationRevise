@@ -1,0 +1,182 @@
+[
+  {
+    "key": "B2W2_messages_common_0091_0000",
+    "original": "ロードしています\nしばらく　おまちください",
+    "translation": "正在读取记录，\n请稍等。",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0091_0001",
+    "original": "ただしい　ソフトが　ささっていません\nでんげんをきり　ただしい　ソフトを\nさしてから　ポケシフターを\nきどうしなおして　ください\\f\n",
+    "translation": "插入的软件不正确，\n请关闭电源，\n放入正确软件重新启动\n宝可梦传送装置。\\f\n",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0091_0002",
+    "original": "ポケシフター　きどうちゅう……\nまもなく　はじまります",
+    "translation": "宝可梦传送装置启动中……\n即将开始。",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0091_0003",
+    "original": "レポートに　かきこんでいます\nでんげんを　きらないでください",
+    "translation": "正在保存记录\n请勿关闭电源。",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0091_0004",
+    "original": "レポートに　かきこみました[BE02,003C]",
+    "translation": "已成功保存记录。[BE02,003C]",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0091_0005",
+    "original": "もういちど　ポケシフターで\nあそびますか？",
+    "translation": "要继续用宝可梦传送装置\n进行游戏吗？",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0091_0006",
+    "original": "ポケシフターを　しゅうりょうします\nでんげんを　きって\nしゅうりょうしてください",
+    "translation": "宝可梦传送装置结束，\n请关闭电源。",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0091_0007",
+    "original": "もう１つの　ＤＳに\nボックスの　あきが　たりません\\f\n",
+    "translation": "另一台ＤＳ的\n盒子中没有空位。\\f\n",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0091_0008",
+    "original": "ポケシフターで　つかまえられる\nポケモンが\nボックスに　６ひき　いません\\f\n",
+    "translation": "在盒子中没有６只\n用宝可梦传送装置\n能够捕捉到的宝可梦。\\f\n",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0091_0009",
+    "original": "データの　よみこみに\nしっぱい　しました\\f\n",
+    "translation": "读取数据失败。\\f\n",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0091_0010",
+    "original": "もう１つの　ＤＳの\nせつぞくに　しっぱい　しました\\f\n",
+    "translation": "连接另一台ＤＳ\n失败了。\\f\n",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0091_0011",
+    "original": "データの　かきこみに\nしっぱい　しました\\f\n",
+    "translation": "保存记录失败。\\f\n",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0091_0012",
+    "original": "つれてきた　ポケモンは\nもう　もとの　ばしょには\\f\n\nもどれませんが\nほんとうに　よろしいですか？",
+    "translation": "带来的宝可梦\n将无法回到原来的场所，\\r\n\n真的要这样做吗？",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0091_0013",
+    "original": "ポケモンを　もとのちほうに\nかえしました\\f\n",
+    "translation": "把宝可梦放回\n原来的场所了。\\f\n",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0091_0014",
+    "original": "レポートを　よみこむことが\nできませんでした\nレポートが　かかれていないか\nこわれている　かのうせいがあります\\f\n",
+    "translation": "无法读取记录。\n没有保存记录\n或者数据可能\n已经损坏。\\f\n",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0091_0015",
+    "original": "ただしい　ソフトが　ささっていません\nでんげんをきり　ただしい　ソフトを\nさしてから　ポケシフターを\nきどうしなおして　ください\\f\n",
+    "translation": "插入的软件不正确。\n请关闭电源\n放入正确软件后，\n重新启动宝可梦传送装置。\\f\n",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0091_0016",
+    "original": "はい",
+    "translation": "是",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0091_0017",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0091_0018",
+    "original": "Ｌｖ．[0202,0000]",
+    "translation": "Ｌｖ．[0202,0000]",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0091_0019",
+    "original": "タマゴは　ポケシフターで\nつかまえることが　できません",
+    "translation": "蛋无法使用\n宝可梦传送装置进行收服。",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0091_0020",
+    "original": "ひでんわざを　おぼえている　ポケモンは\nポケシフターで　つかまえられません",
+    "translation": "掌握秘传技的宝可梦\n无法被宝可梦传送装置收服。",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0091_0021",
+    "original": "このポケモンは　ポケシフターで\nつかまえられません",
+    "translation": "这只宝可梦无法被\n宝可梦传送装置收服。",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0091_0022",
+    "original": "この６ひきで　よろしいですか？",
+    "translation": "是否确定选择这６只？",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0091_0023",
+    "original": "オウ！\\f\n\nこの　ギザみみピチューは\nもとの　ばしょに\\r\n\nステイさせたほうが　よさそうだ！\\f\n\nこのピチューは　ときわたりで\nやってきた　ポケモンらしいね\\f\n\nみたところ　この　ピチューは\nセレビィと　いっしょに　ながい　じかん\\r\n\nわたってきた　えいきょうが　からだに\\r\n\nのこってる　みたいだ\\f\n\nつれてくるのは　デンジャラス！\nベリー　デンジャラスッ！\\f\n\nもとの　ばしょに　いるほうが\nピチューに　とっても　ベストだろう！",
+    "translation": "哦！\\f\n\n让这只刺刺耳皮丘留在\n原来的地方比较好！\\f\n\n这只皮丘是穿越时空\n才来到这里的宝可梦。\\f\n\n这只皮丘和雪拉比\n跳跃过悠久的时空，\\r\n\n对身体的影响\\r\n\n比较大，\\f\n\n带过来会很危险！\n非常危险！\\f\n\n在原来的地方对\n皮丘来说是最好的！",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0091_0024",
+    "original": "もっている　どうぐは　バッグに\nもどりますが　よろしいですか？",
+    "translation": "是否将道具\n放回包包？",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0091_0025",
+    "original": "バッグに　いっぱいの　どうぐは\nきえてしまいますが　よろしいですか？",
+    "translation": "在包包中数量超过上限的\n道具将会消失，可以吗？",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0091_0026",
+    "original": "ポケシフターを　しゅうりょうしますか？",
+    "translation": "是否结束宝可梦传送装置？",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0091_0027",
+    "original": "ポケモンを　６ひき　えらんで\nタッチペンをつかって　みぎのわくに\nスライドさせて　ください",
+    "translation": "请选择６只宝可梦，\n用触摸笔将它们\n移动到右面的框中。",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0091_0028",
+    "original": "じかんないに　ポケモンを\nぜんぶ　つかまえろ！",
+    "translation": "在规定时间内\n将所有宝可梦收服！",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0091_0029",
+    "original": "デバッグROM\nDP　Y\nPT　X\nGS　A",
+    "translation": "调试ROM\nDP　Y\nPT　X\nGS　A",
+    "index": 29
+  }
+]

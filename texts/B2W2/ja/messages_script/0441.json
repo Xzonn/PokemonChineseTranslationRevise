@@ -1,0 +1,368 @@
+[
+  {
+    "key": "B2W2_messages_script_0441_0000",
+    "original": "ついに　[0100,0000]さんも\nここまで　きたのですね……\\f\n\n……それでは　さいこう　きゅうきょくの\nめいよを　たたえるべく\\f\n\nウルトラゴージャスな　イベントを\nメダルラリーじむきょくで　します！\\f\n\nよっ！　あんたが　たいしょう！",
+    "translation": "ついに　[0100,0000]さんも\nここまで　きたのですね……\\f\n\n……それでは　さいこう　きゅうきょくの\nめいよを　たたえるべく\\f\n\nウルトラゴージャスな　イベントを\nメダルラリーじむきょくで　します！\\f\n\nよっ！　あんたが　たいしょう！",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_script_0441_0001",
+    "original": "それでは　メダルかくとく　[0202,0000]まい\nめざして　ファイトッ！",
+    "translation": "それでは　メダルかくとく　[0202,0000]まい\nめざして　ファイトッ！",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_script_0441_0002",
+    "original": "それでは　あたらしい　メダルを\nてにいれるため　がんばってください！",
+    "translation": "それでは　あたらしい　メダルを\nてにいれるため　がんばってください！",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_script_0441_0003",
+    "original": "[0105,0000]に　ある\nメダルラリーじむきょくで\\f\n\nひょうしょうしきを　おこないますので\nぜひとも　おこしください！",
+    "translation": "[0105,0000]に　ある\nメダルラリーじむきょくで\\f\n\nひょうしょうしきを　おこないますので\nぜひとも　おこしください！",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_script_0441_0004",
+    "original": "ハッ！　[0100,0000]さん！\nすばらしい！　すばらしいですよ！\\f\n\nなんと　あなたは　ただいまをもって\nメダルラリーじむきょくが　せっていした\\f\n\nチェックポイントを　ぶじクリアし\nみごと　ゴールイン！　なさいました！\\f\n\nつきましては　[0105,0001]にある\nメダルラリーじむきょくで\\f\n\nひょうしょうしきを　おこないますので\nぜひとも　おこしください！",
+    "translation": "ハッ！　[0100,0000]さん！\nすばらしい！　すばらしいですよ！\\f\n\nなんと　あなたは　ただいまをもって\nメダルラリーじむきょくが　せっていした\\f\n\nチェックポイントを　ぶじクリアし\nみごと　ゴールイン！　なさいました！\\f\n\nつきましては　[0105,0001]にある\nメダルラリーじむきょくで\\f\n\nひょうしょうしきを　おこないますので\nぜひとも　おこしください！",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_script_0441_0005",
+    "original": "ふむう……　[0100,0000]さん！\\f\n\nさらに　メダルを　あつめてもらうため\nヒントメダルを　さしあげましょう！\\f\n",
+    "translation": "ふむう……　[0100,0000]さん！\\f\n\nさらに　メダルを　あつめてもらうため\nヒントメダルを　さしあげましょう！\\f\n",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_script_0441_0006",
+    "original": "えーと……　わたしから　おわたしする\nヒントメダルは　もう　ありませんね\\f\n",
+    "translation": "えーと……　わたしから　おわたしする\nヒントメダルは　もう　ありませんね\\f\n",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_script_0441_0007",
+    "original": "えーと……　わたしから　おわたしする\nヒントメダルは　もう　ありませんね\\f\n\nそれでは　メダルかくとく　[0202,0000]まい\nめざして　ファイトッ！",
+    "translation": "えーと……　わたしから　おわたしする\nヒントメダルは　もう　ありませんね\\f\n\nそれでは　メダルかくとく　[0202,0000]まい\nめざして　ファイトッ！",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_script_0441_0008",
+    "original": "えーと……　わたしから　おわたしする\nヒントメダルは　もう　ありませんね\\f\n\nそれでは　あたらしい　メダルを\nてにいれるため　がんばってください！",
+    "translation": "えーと……　わたしから　おわたしする\nヒントメダルは　もう　ありませんね\\f\n\nそれでは　あたらしい　メダルを\nてにいれるため　がんばってください！",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_script_0441_0009",
+    "original": "[0100,0000]は\n[FF00,0002]ヒントメダル[FF00,0000]を　[0202,0001]コ　もらった！\\f\n",
+    "translation": "[0100,0000]は\n[FF00,0002]ヒントメダル[FF00,0000]を　[0202,0001]コ　もらった！\\f\n",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_script_0441_0010",
+    "original": "とつぜん　ですが　はじめまして！\\f\n\nさあさ　なにもいわず\nこれを　うけとってください！\\f\n",
+    "translation": "とつぜん　ですが　はじめまして！\\f\n\nさあさ　なにもいわず\nこれを　うけとってください！\\f\n",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_script_0441_0011",
+    "original": "それは　メダルボックス！\\f\n\nそして　わたしは　ひとよんで\nメダルおやじ！\\f\n\n……ところで　ごぞんじ　ですか\nメダルラリーという　きょうぎかいを？",
+    "translation": "それは　メダルボックス！\\f\n\nそして　わたしは　ひとよんで\nメダルおやじ！\\f\n\n……ところで　ごぞんじ　ですか\nメダルラリーという　きょうぎかいを？",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_script_0441_0012",
+    "original": "しっていようが　いよまいが\nせつめい　させていただきますよ！\\f\n\nメダルラリーとは　トレーナーの\nさまざまな　こうどうを\\r\n\nひょうかする　おせっかいな　イベント\\f\n\n……というわけで　さんかを　きねんし\nこの　メダルを　どうぞ！\\f\n",
+    "translation": "しっていようが　いよまいが\nせつめい　させていただきますよ！\\f\n\nメダルラリーとは　トレーナーの\nさまざまな　こうどうを\\r\n\nひょうかする　おせっかいな　イベント\\f\n\n……というわけで　さんかを　きねんし\nこの　メダルを　どうぞ！\\f\n",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_script_0441_0013",
+    "original": "さらに　メダルラリーの　おとも！\nヒントメダルも　さしあげます！\\f\n",
+    "translation": "さらに　メダルラリーの　おとも！\nヒントメダルも　さしあげます！\\f\n",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_script_0441_0014",
+    "original": "ちなみに！\\f\n\nメダルは　じょうけんを　みたしてから\nポケモンセンターに　いけば\\r\n\nわたしから　ばんばん　もらえます！\\f\n\nとりあえずは　メダルボックスを　つかい\nなかを　たしかめてください！　では！\\f\n",
+    "translation": "ちなみに！\\f\n\nメダルは　じょうけんを　みたしてから\nポケモンセンターに　いけば\\r\n\nわたしから　ばんばん　もらえます！\\f\n\nとりあえずは　メダルボックスを　つかい\nなかを　たしかめてください！　では！\\f\n",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_script_0441_0015",
+    "original": "わお！　たくさん\nメダルを　あつめましたね！\\f\n\nそんな　[0100,0000]さんの\nメダルボックスを　リニューアルです！\\f\n\nえい！　やあ！\\f\n",
+    "translation": "わお！　たくさん\nメダルを　あつめましたね！\\f\n\nそんな　[0100,0000]さんの\nメダルボックスを　リニューアルです！\\f\n\nえい！　やあ！\\f\n",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_script_0441_0016",
+    "original": "リニューアルの　きねんに\nメダルも　あげちゃいます！\\f\n",
+    "translation": "リニューアルの　きねんに\nメダルも　あげちゃいます！\\f\n",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_script_0441_0017",
+    "original": "さらに　リニューアル！\nやー！　とー！\\f\n",
+    "translation": "さらに　リニューアル！\nやー！　とー！\\f\n",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_script_0441_0018",
+    "original": "[0100,0000]の　メダルボックスが\n[FF00,0002][0136,0001][FF00,0000]ランクに\\r\n\nリニューアル　された！",
+    "translation": "[0100,0000]の　メダルボックスが\n[FF00,0002][0136,0001][FF00,0000]ランクに\\r\n\nリニューアル　された！",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_script_0441_0019",
+    "original": "[0100,0000]さん　まってましたよ！\nぜっこうちょう　ですね！\\r\n\nでは　あたらしい　メダルを　どうぞ！\\f\n",
+    "translation": "[0100,0000]さん　まってましたよ！\nぜっこうちょう　ですね！\\r\n\nでは　あたらしい　メダルを　どうぞ！\\f\n",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_script_0441_0020",
+    "original": "さらにっ！　おわたししたい\nメダルが　あります！　どうぞどうぞ！\\f\n",
+    "translation": "さらにっ！　おわたししたい\nメダルが　あります！　どうぞどうぞ！\\f\n",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_script_0441_0021",
+    "original": "[0100,0000]は\nメダル　[FF00,0002]「[0135,0001]」[FF00,0000]を\\r\n\nてにいれた！\\f\n",
+    "translation": "[0100,0000]は\nメダル　[FF00,0002]「[0135,0001]」[FF00,0000]を\\r\n\nてにいれた！\\f\n",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_script_0441_0022",
+    "original": "no data",
+    "translation": "no data",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_script_0441_0023",
+    "original": "no data",
+    "translation": "no data",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_script_0441_0024",
+    "original": "no data",
+    "translation": "no data",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_script_0441_0025",
+    "original": "no data",
+    "translation": "no data",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_script_0441_0026",
+    "original": "no data",
+    "translation": "no data",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_script_0441_0027",
+    "original": "no data",
+    "translation": "no data",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_script_0441_0028",
+    "original": "no data",
+    "translation": "no data",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_script_0441_0029",
+    "original": "no data",
+    "translation": "no data",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_script_0441_0030",
+    "original": "no data",
+    "translation": "no data",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_script_0441_0031",
+    "original": "no data",
+    "translation": "no data",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_script_0441_0032",
+    "original": "no data",
+    "translation": "no data",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_script_0441_0033",
+    "original": "no data",
+    "translation": "no data",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_script_0441_0034",
+    "original": "no data",
+    "translation": "no data",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_script_0441_0035",
+    "original": "no data",
+    "translation": "no data",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_script_0441_0036",
+    "original": "no data",
+    "translation": "no data",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_script_0441_0037",
+    "original": "no data",
+    "translation": "no data",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_script_0441_0038",
+    "original": "no data",
+    "translation": "no data",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_script_0441_0039",
+    "original": "no data",
+    "translation": "no data",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_script_0441_0040",
+    "original": "no data",
+    "translation": "no data",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_script_0441_0041",
+    "original": "no data",
+    "translation": "no data",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_script_0441_0042",
+    "original": "no data",
+    "translation": "no data",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_script_0441_0043",
+    "original": "no data",
+    "translation": "no data",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_script_0441_0044",
+    "original": "no data",
+    "translation": "no data",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_script_0441_0045",
+    "original": "no data",
+    "translation": "no data",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_script_0441_0046",
+    "original": "no data",
+    "translation": "no data",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_script_0441_0047",
+    "original": "no data",
+    "translation": "no data",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_script_0441_0048",
+    "original": "no data",
+    "translation": "no data",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_script_0441_0049",
+    "original": "no data",
+    "translation": "no data",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_script_0441_0050",
+    "original": "no data",
+    "translation": "no data",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_script_0441_0051",
+    "original": "no data",
+    "translation": "no data",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_script_0441_0052",
+    "original": "no data",
+    "translation": "no data",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_script_0441_0053",
+    "original": "no data",
+    "translation": "no data",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_script_0441_0054",
+    "original": "no data",
+    "translation": "no data",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_script_0441_0055",
+    "original": "no data",
+    "translation": "no data",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_script_0441_0056",
+    "original": "no data",
+    "translation": "no data",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_script_0441_0057",
+    "original": "no data",
+    "translation": "no data",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_script_0441_0058",
+    "original": "no data",
+    "translation": "no data",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_script_0441_0059",
+    "original": "no data",
+    "translation": "no data",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_script_0441_0060",
+    "original": "アデク『[0100,0000]！\\f\n\nヒオウギに　できた\nあたらしい　ポケモンジム　だがな\\f\n\nジムリーダーが　とうちゃくしたと\nれんらくが　あったぞ！\\f\n\nおまえが　どれほど　つよくなったか\nためしてくると　いいだろう！\\f\n",
+    "translation": "アデク『[0100,0000]！\\f\n\nヒオウギに　できた\nあたらしい　ポケモンジム　だがな\\f\n\nジムリーダーが　とうちゃくしたと\nれんらくが　あったぞ！\\f\n\nおまえが　どれほど　つよくなったか\nためしてくると　いいだろう！\\f\n",
+    "index": 60
+  }
+]

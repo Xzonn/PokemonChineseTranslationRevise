@@ -1,0 +1,2234 @@
+[
+  {
+    "key": "B2W2_messages_common_0008_0000",
+    "original": "バトルビデオ",
+    "translation": "对战录像",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0008_0001",
+    "original": "バトルサブウェイ",
+    "translation": "对战地下铁",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0008_0002",
+    "original": "ランダムマッチ",
+    "translation": "随机匹配",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0008_0003",
+    "original": "やめる",
+    "translation": "放弃",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0008_0004",
+    "original": "もどる",
+    "translation": "返回",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0008_0005",
+    "original": "じぶんのきろく",
+    "translation": "自己的记录",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0008_0006",
+    "original": "だれかのきろく",
+    "translation": "他人的记录",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0008_0007",
+    "original": "きろくをけす",
+    "translation": "删除记录",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0008_0008",
+    "original": "[BD02][0100,0000]　のきろく",
+    "translation": "[BD02][0100,0000]　的记录",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0008_0009",
+    "original": "あき",
+    "translation": "空",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0008_0010",
+    "original": "[0203,0000]",
+    "translation": "[0203,0000]",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0008_0011",
+    "original": "せんめ",
+    "translation": "战",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0008_0012",
+    "original": "[BD02]ビデオナンバー：[0201,0000]－[0204,0001]－[0204,0002]",
+    "translation": "[BD02]录像编号：[0201,0000]－[0204,0001]－[0204,0002]",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0008_0013",
+    "original": "[BD02]ビデオナンバー：[0201,0000]－[0204,0001]－[0204,0002]★",
+    "translation": "[BD02]录像编号：[0201,0000]－[0204,0001]－[0204,0002]★",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0008_0014",
+    "original": "[BD02][0100,0000]　の　プロフィール",
+    "translation": "[BD02][0100,0000]　的简介",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0008_0015",
+    "original": "ねんれい",
+    "translation": "年龄",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0008_0016",
+    "original": "[BD02][0201,0000]がつうまれ",
+    "translation": "[BD02][0201,0000]月生",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0008_0017",
+    "original": "[BD02]すんでいるばしょ",
+    "translation": "[BD02]居住地",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0008_0018",
+    "original": "[BD02]じこしょうかい",
+    "translation": "[BD02]自我介绍",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0008_0019",
+    "original": "データ",
+    "translation": "数据",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0008_0020",
+    "original": "プロフィール",
+    "translation": "简介",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0008_0021",
+    "original": "",
+    "translation": "",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0008_0022",
+    "original": "みとうろく",
+    "translation": "未登录",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0008_0023",
+    "original": "[0124,0000]",
+    "translation": "[0124,0000]",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0008_0024",
+    "original": "[0125,0000]",
+    "translation": "[0125,0000]",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0008_0025",
+    "original": "[011C,0000]　[011C,0001]",
+    "translation": "[011C,0000]　[011C,0001]",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0008_0026",
+    "original": "[0100,0000]　のきろく",
+    "translation": "[0100,0000]　的记录",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0008_0027",
+    "original": "じぶんのきろくをけす",
+    "translation": "删除自己的记录",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0008_0028",
+    "original": "だれかのきろくをけす",
+    "translation": "删除他人的记录",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0008_0029",
+    "original": "あき",
+    "translation": "空",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0008_0030",
+    "original": "[0100,0000]　のきろくをけす",
+    "translation": "删除[0100,0000]的记录",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0008_0031",
+    "original": "ランキングでさがす",
+    "translation": "通过排行榜搜索",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0008_0032",
+    "original": "データをおくる",
+    "translation": "发送数据",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0008_0033",
+    "original": "さいしん３０けん",
+    "translation": "最新３０个",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0008_0034",
+    "original": "くわしくさがす",
+    "translation": "详细搜索",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0008_0035",
+    "original": "ナンバーでさがす",
+    "translation": "按编号搜索",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0008_0036",
+    "original": "しせつでさがす",
+    "translation": "按设施搜索",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0008_0037",
+    "original": "ポケモンでさがす",
+    "translation": "按宝可梦搜索",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0008_0038",
+    "original": "おなじちいきでさがす",
+    "translation": "按同地区搜索",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0008_0039",
+    "original": "つうしんたいせん",
+    "translation": "通信对战",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0008_0040",
+    "original": "バトルサブウェイ",
+    "translation": "对战地下铁",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0008_0041",
+    "original": "しゃしんをおくる",
+    "translation": "发送照片",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0008_0042",
+    "original": "しゃしんをみる",
+    "translation": "查看照片",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0008_0043",
+    "original": "おくる",
+    "translation": "发送",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0008_0044",
+    "original": "みたいポケモンを　えらんでください",
+    "translation": "请选择要查看的宝可梦",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0008_0045",
+    "original": "[0100,0000]　の　しゃしん\n[011C,0001]",
+    "translation": "[0100,0000]　的照片\n[011C,0001]",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0008_0046",
+    "original": "[0100,0000]\n[011C,0001]",
+    "translation": "[0100,0000]\n[011C,0001]",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0008_0047",
+    "original": "しゃしん",
+    "translation": "照片",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0008_0048",
+    "original": "ボックスをおくる",
+    "translation": "发送盒子",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0008_0049",
+    "original": "ボックスをみる",
+    "translation": "查看盒子",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0008_0050",
+    "original": "だいすき",
+    "translation": "最喜欢",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0008_0051",
+    "original": "かっこいい",
+    "translation": "帅气",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_common_0008_0052",
+    "original": "かわいい",
+    "translation": "可爱",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_common_0008_0053",
+    "original": "おすすめ",
+    "translation": "推荐",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_common_0008_0054",
+    "original": "おもしろい",
+    "translation": "有趣",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_common_0008_0055",
+    "original": "こだわり",
+    "translation": "拘束",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_common_0008_0056",
+    "original": "ボックス",
+    "translation": "盒子",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_common_0008_0057",
+    "original": "くわしくみる",
+    "translation": "详细查看",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_common_0008_0058",
+    "original": "ア",
+    "translation": "Ａ",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_common_0008_0059",
+    "original": "カ",
+    "translation": "Ｄ",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_common_0008_0060",
+    "original": "サ",
+    "translation": "Ｇ",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_common_0008_0061",
+    "original": "タ",
+    "translation": "Ｊ",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_common_0008_0062",
+    "original": "ナ",
+    "translation": "Ｍ",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_common_0008_0063",
+    "original": "ハ",
+    "translation": "Ｐ",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_common_0008_0064",
+    "original": "マ",
+    "translation": "Ｓ",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_common_0008_0065",
+    "original": "ヤ",
+    "translation": "Ｖ",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_common_0008_0066",
+    "original": "ラ",
+    "translation": "Ｙ",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_common_0008_0067",
+    "original": "ワ",
+    "translation": "３",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_common_0008_0068",
+    "original": "こんしゅうのランキング",
+    "translation": "本周排行榜",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_common_0008_0069",
+    "original": "せんしゅうのランキング",
+    "translation": "上周排行榜",
+    "index": 69
+  },
+  {
+    "key": "B2W2_messages_common_0008_0070",
+    "original": "ランキングきりかえ",
+    "translation": "切换排行榜",
+    "index": 70
+  },
+  {
+    "key": "B2W2_messages_common_0008_0071",
+    "original": "チームきりかえ",
+    "translation": "更换队伍",
+    "index": 71
+  },
+  {
+    "key": "B2W2_messages_common_0008_0072",
+    "original": "チーム：トレーナータイプ",
+    "translation": "队伍：训练家类型",
+    "index": 72
+  },
+  {
+    "key": "B2W2_messages_common_0008_0073",
+    "original": "チーム：うまれたつき",
+    "translation": "队伍：出身月份",
+    "index": 73
+  },
+  {
+    "key": "B2W2_messages_common_0008_0074",
+    "original": "チーム：すきなポケモン",
+    "translation": "队伍：喜欢的宝可梦",
+    "index": 74
+  },
+  {
+    "key": "B2W2_messages_common_0008_0075",
+    "original": "[0100,0001]：[010E,0000]",
+    "translation": "[0100,0001]：[010E,0000]",
+    "index": 75
+  },
+  {
+    "key": "B2W2_messages_common_0008_0076",
+    "original": "[0100,0001]：[0201,0000]がつうまれ",
+    "translation": "[0100,0001]：[0201,0000]月生",
+    "index": 76
+  },
+  {
+    "key": "B2W2_messages_common_0008_0077",
+    "original": "[0100,0001]：[0101,0000]",
+    "translation": "[0100,0001]：[0101,0000]",
+    "index": 77
+  },
+  {
+    "key": "B2W2_messages_common_0008_0078",
+    "original": "[0201,0000] [010E,0001]",
+    "translation": "[0201,0000] [010E,0001]",
+    "index": 78
+  },
+  {
+    "key": "B2W2_messages_common_0008_0079",
+    "original": "[0201,0000]：[0201,0001]がつ",
+    "translation": "[0201,0000]：[0201,0001]月",
+    "index": 79
+  },
+  {
+    "key": "B2W2_messages_common_0008_0080",
+    "original": "[0201,0000]：[0101,0001]",
+    "translation": "[0201,0000]：[0101,0001]",
+    "index": 80
+  },
+  {
+    "key": "B2W2_messages_common_0008_0081",
+    "original": "せんしゅうの　けっか！",
+    "translation": "上周结果！",
+    "index": 81
+  },
+  {
+    "key": "B2W2_messages_common_0008_0082",
+    "original": "コロシアム",
+    "translation": "竞技场",
+    "index": 82
+  },
+  {
+    "key": "B2W2_messages_common_0008_0083",
+    "original": "バトルフロンティア",
+    "translation": "对战开拓区",
+    "index": 83
+  },
+  {
+    "key": "B2W2_messages_common_0008_0084",
+    "original": "ほぞん",
+    "translation": "保存",
+    "index": 84
+  },
+  {
+    "key": "B2W2_messages_common_0008_0085",
+    "original": "バトルビデオを\nみる",
+    "translation": "查看\n对战录像",
+    "index": 85
+  },
+  {
+    "key": "B2W2_messages_common_0008_0086",
+    "original": "バトルビデオ",
+    "translation": "对战录像",
+    "index": 86
+  },
+  {
+    "key": "B2W2_messages_common_0008_0087",
+    "original": "バトルビデオ\nさいしん３０けん",
+    "translation": "对战录像\n最新３０个",
+    "index": 87
+  },
+  {
+    "key": "B2W2_messages_common_0008_0088",
+    "original": "バトルビデオ　にんきランキング\nつうしんたいせん",
+    "translation": "对战录像　人气排行榜\n通信对战",
+    "index": 88
+  },
+  {
+    "key": "B2W2_messages_common_0008_0089",
+    "original": "バトルビデオ　にんきランキング\nバトルサブウェイ",
+    "translation": "对战录像　人气排行榜\n对战地下铁",
+    "index": 89
+  },
+  {
+    "key": "B2W2_messages_common_0008_0090",
+    "original": "けんさくした　バトルビデオ\nいちらん",
+    "translation": "对战录像搜索结果",
+    "index": 90
+  },
+  {
+    "key": "B2W2_messages_common_0008_0091",
+    "original": "",
+    "translation": "",
+    "index": 91
+  },
+  {
+    "key": "B2W2_messages_common_0008_0092",
+    "original": "[0100,0000]の きろくを\nどこに　ほぞんしますか？",
+    "translation": "[0100,0000]的记录，\n保存在哪里？",
+    "index": 92
+  },
+  {
+    "key": "B2W2_messages_common_0008_0093",
+    "original": "うわがきほぞん",
+    "translation": "覆盖并保存",
+    "index": 93
+  },
+  {
+    "key": "B2W2_messages_common_0008_0094",
+    "original": "[0100,0000]の　バトルビデオを\nけしても　よろしいですか？",
+    "translation": "删除[0100,0000]的对战录像，\n可以吗？",
+    "index": 94
+  },
+  {
+    "key": "B2W2_messages_common_0008_0095",
+    "original": "バトルビデオをみる",
+    "translation": "查看对战录像",
+    "index": 95
+  },
+  {
+    "key": "B2W2_messages_common_0008_0096",
+    "original": "バトルビデオをおくる",
+    "translation": "发送对战录像",
+    "index": 96
+  },
+  {
+    "key": "B2W2_messages_common_0008_0097",
+    "original": "さいしん３０けん",
+    "translation": "最新３０个",
+    "index": 97
+  },
+  {
+    "key": "B2W2_messages_common_0008_0098",
+    "original": "くわしくさがす",
+    "translation": "详细搜索",
+    "index": 98
+  },
+  {
+    "key": "B2W2_messages_common_0008_0099",
+    "original": "ビデオナンバーでさがす",
+    "translation": "按录像编号搜索",
+    "index": 99
+  },
+  {
+    "key": "B2W2_messages_common_0008_0100",
+    "original": "しせつでさがす",
+    "translation": "按设施搜索",
+    "index": 100
+  },
+  {
+    "key": "B2W2_messages_common_0008_0101",
+    "original": "ポケモンでさがす",
+    "translation": "按宝可梦搜索",
+    "index": 101
+  },
+  {
+    "key": "B2W2_messages_common_0008_0102",
+    "original": "おなじちいきでさがす",
+    "translation": "按同地区搜索",
+    "index": 102
+  },
+  {
+    "key": "B2W2_messages_common_0008_0103",
+    "original": "ＯＫ！",
+    "translation": "ＯＫ！",
+    "index": 103
+  },
+  {
+    "key": "B2W2_messages_common_0008_0104",
+    "original": "ビデオナンバーを　にゅうりょくしてください",
+    "translation": "请输入录像编号",
+    "index": 104
+  },
+  {
+    "key": "B2W2_messages_common_0008_0105",
+    "original": "しせつを　きめてください",
+    "translation": "请选择设施",
+    "index": 105
+  },
+  {
+    "key": "B2W2_messages_common_0008_0106",
+    "original": "ポケモンを　きめてください",
+    "translation": "请选择宝可梦",
+    "index": 106
+  },
+  {
+    "key": "B2W2_messages_common_0008_0107",
+    "original": "じょうけんを　いれてください",
+    "translation": "请输入搜索条件",
+    "index": 107
+  },
+  {
+    "key": "B2W2_messages_common_0008_0108",
+    "original": "じょうけんが　はいっていません！",
+    "translation": "搜索条件未输入！",
+    "index": 108
+  },
+  {
+    "key": "B2W2_messages_common_0008_0109",
+    "original": "バトルビデオを　さがしています……",
+    "translation": "正在搜索对战录像……",
+    "index": 109
+  },
+  {
+    "key": "B2W2_messages_common_0008_0110",
+    "original": "あてはまる　バトルビデオが　ありません……",
+    "translation": "没有搜索到符合的对战录像……",
+    "index": 110
+  },
+  {
+    "key": "B2W2_messages_common_0008_0111",
+    "original": "バトルビデオを　おくっています……",
+    "translation": "正在发送对战录像……",
+    "index": 111
+  },
+  {
+    "key": "B2W2_messages_common_0008_0112",
+    "original": "バトルビデオを　おくりました！",
+    "translation": "对战录像已发送！",
+    "index": 112
+  },
+  {
+    "key": "B2W2_messages_common_0008_0113",
+    "original": "[BD02]プロフィールをみる",
+    "translation": "[BD02]查看简介",
+    "index": 113
+  },
+  {
+    "key": "B2W2_messages_common_0008_0114",
+    "original": "[BD02]プロフィールをしまう",
+    "translation": "[BD02]关闭简介",
+    "index": 114
+  },
+  {
+    "key": "B2W2_messages_common_0008_0115",
+    "original": "バトルビデオ　さいしん３０けん",
+    "translation": "对战录像　最新３０个",
+    "index": 115
+  },
+  {
+    "key": "B2W2_messages_common_0008_0116",
+    "original": "じょうけんを　いれてください",
+    "translation": "请输入搜索条件",
+    "index": 116
+  },
+  {
+    "key": "B2W2_messages_common_0008_0117",
+    "original": "なし",
+    "translation": "无",
+    "index": 117
+  },
+  {
+    "key": "B2W2_messages_common_0008_0118",
+    "original": "けんさくした　バトルビデオ\nいちらん",
+    "translation": "对战录像搜索结果",
+    "index": 118
+  },
+  {
+    "key": "B2W2_messages_common_0008_0119",
+    "original": "おなじ　バトルビデオは\n２かい　おくれません",
+    "translation": "无法重复发送\n相同的对战录像",
+    "index": 119
+  },
+  {
+    "key": "B2W2_messages_common_0008_0120",
+    "original": "ちいきを　とうろくしていません",
+    "translation": "未登陆地区",
+    "index": 120
+  },
+  {
+    "key": "B2W2_messages_common_0008_0121",
+    "original": "おくる　バトルビデオが　ありません",
+    "translation": "没有可发送的对战录像",
+    "index": 121
+  },
+  {
+    "key": "B2W2_messages_common_0008_0122",
+    "original": "[0201,0000]",
+    "translation": "[0201,0000]",
+    "index": 122
+  },
+  {
+    "key": "B2W2_messages_common_0008_0123",
+    "original": "つうしんたいせん",
+    "translation": "通信对战",
+    "index": 123
+  },
+  {
+    "key": "B2W2_messages_common_0008_0124",
+    "original": "バトルサブウェイ",
+    "translation": "对战地下铁",
+    "index": 124
+  },
+  {
+    "key": "B2W2_messages_common_0008_0125",
+    "original": "すんでいるばしょ\n[0124,0000]",
+    "translation": "居住地\n[0124,0000]",
+    "index": 125
+  },
+  {
+    "key": "B2W2_messages_common_0008_0126",
+    "original": "[BD02]シングルトレイン",
+    "translation": "[BD02]单打列车",
+    "index": 126
+  },
+  {
+    "key": "B2W2_messages_common_0008_0127",
+    "original": "[BD02]ダブルトレイン",
+    "translation": "[BD02]双打列车",
+    "index": 127
+  },
+  {
+    "key": "B2W2_messages_common_0008_0128",
+    "original": "[BD02]マルチトレイン",
+    "translation": "[BD02]多人列车",
+    "index": 128
+  },
+  {
+    "key": "B2W2_messages_common_0008_0129",
+    "original": "[BD02]Ｗｉ－Ｆｉトレイン",
+    "translation": "[BD02]Ｗｉ－Ｆｉ列车",
+    "index": 129
+  },
+  {
+    "key": "B2W2_messages_common_0008_0130",
+    "original": "[BD02]バトルサブウェイ",
+    "translation": "[BD02]对战地下铁",
+    "index": 130
+  },
+  {
+    "key": "B2W2_messages_common_0008_0131",
+    "original": "[BD02]スーパーシングルトレイン",
+    "translation": "[BD02]超级单打列车",
+    "index": 131
+  },
+  {
+    "key": "B2W2_messages_common_0008_0132",
+    "original": "[BD02]スーパーダブルトレイン",
+    "translation": "[BD02]超级双打列车",
+    "index": 132
+  },
+  {
+    "key": "B2W2_messages_common_0008_0133",
+    "original": "[BD02]スーパーマルチトレイン",
+    "translation": "[BD02]超级多人列车",
+    "index": 133
+  },
+  {
+    "key": "B2W2_messages_common_0008_0134",
+    "original": "みたい　せいせきを　えらんでください",
+    "translation": "请选择要查看的成绩",
+    "index": 134
+  },
+  {
+    "key": "B2W2_messages_common_0008_0135",
+    "original": "ぜんかい：",
+    "translation": "上次：",
+    "index": 135
+  },
+  {
+    "key": "B2W2_messages_common_0008_0136",
+    "original": "さいこう：",
+    "translation": "最高：",
+    "index": 136
+  },
+  {
+    "key": "B2W2_messages_common_0008_0137",
+    "original": "[BD03,0000][0203,0000]",
+    "translation": "[BD03,0000][0203,0000]",
+    "index": 137
+  },
+  {
+    "key": "B2W2_messages_common_0008_0138",
+    "original": "[BD03,0000][0203,0000]",
+    "translation": "[BD03,0000][0203,0000]",
+    "index": 138
+  },
+  {
+    "key": "B2W2_messages_common_0008_0139",
+    "original": "れんしょう",
+    "translation": "连胜",
+    "index": 139
+  },
+  {
+    "key": "B2W2_messages_common_0008_0140",
+    "original": "トレーナーとマルチ",
+    "translation": "与训练家多人对战",
+    "index": 140
+  },
+  {
+    "key": "B2W2_messages_common_0008_0141",
+    "original": "ともだちとマルチ",
+    "translation": "与朋友多人对战",
+    "index": 141
+  },
+  {
+    "key": "B2W2_messages_common_0008_0142",
+    "original": "ランク",
+    "translation": "等级",
+    "index": 142
+  },
+  {
+    "key": "B2W2_messages_common_0008_0143",
+    "original": "げんざいの　きろく",
+    "translation": "现在的记录",
+    "index": 143
+  },
+  {
+    "key": "B2W2_messages_common_0008_0144",
+    "original": "[BD02]Ｗｉ－Ｆｉトレイン　せいせき",
+    "translation": "[BD02]Ｗｉ－Ｆｉ列车　成绩",
+    "index": 144
+  },
+  {
+    "key": "B2W2_messages_common_0008_0145",
+    "original": "げんざい：",
+    "translation": "现在：",
+    "index": 145
+  },
+  {
+    "key": "B2W2_messages_common_0008_0146",
+    "original": "[BD02][0100,0000]　の　レーティング",
+    "translation": "[BD02][0100,0000]　的排名",
+    "index": 146
+  },
+  {
+    "key": "B2W2_messages_common_0008_0147",
+    "original": "[BD02]レーティングモード　せいせき",
+    "translation": "[BD02]排名模式　成绩",
+    "index": 147
+  },
+  {
+    "key": "B2W2_messages_common_0008_0148",
+    "original": "[BD02]フリーモード　せいせき",
+    "translation": "[BD02]自由模式　成绩",
+    "index": 148
+  },
+  {
+    "key": "B2W2_messages_common_0008_0149",
+    "original": "[BD03,0000]Win",
+    "translation": "[BD03,0000]Win",
+    "index": 149
+  },
+  {
+    "key": "B2W2_messages_common_0008_0150",
+    "original": "[BD03,0000]Lose",
+    "translation": "[BD03,0000]Lose",
+    "index": 150
+  },
+  {
+    "key": "B2W2_messages_common_0008_0151",
+    "original": "[BD03,0000]シングル：",
+    "translation": "[BD03,0000]单打：",
+    "index": 151
+  },
+  {
+    "key": "B2W2_messages_common_0008_0152",
+    "original": "[BD03,0000]ダブル：",
+    "translation": "[BD03,0000]双打：",
+    "index": 152
+  },
+  {
+    "key": "B2W2_messages_common_0008_0153",
+    "original": "[BD03,0000]トリプル：",
+    "translation": "[BD03,0000]三打：",
+    "index": 153
+  },
+  {
+    "key": "B2W2_messages_common_0008_0154",
+    "original": "[BD03,0000]ローテーション：",
+    "translation": "[BD03,0000]轮盘：",
+    "index": 154
+  },
+  {
+    "key": "B2W2_messages_common_0008_0155",
+    "original": "[BD03,0000]シューター：",
+    "translation": "[BD03,0000]发射器：",
+    "index": 155
+  },
+  {
+    "key": "B2W2_messages_common_0008_0156",
+    "original": "[BD03,0000][0203,0000]",
+    "translation": "[BD03,0000][0203,0000]",
+    "index": 156
+  },
+  {
+    "key": "B2W2_messages_common_0008_0157",
+    "original": "[BD03,0000][0204,0000]",
+    "translation": "[BD03,0000][0204,0000]",
+    "index": 157
+  },
+  {
+    "key": "B2W2_messages_common_0008_0158",
+    "original": "[BD03,0000]Rating",
+    "translation": "[BD03,0000]Rating",
+    "index": 158
+  },
+  {
+    "key": "B2W2_messages_common_0008_0159",
+    "original": "[BD02]はい",
+    "translation": "[BD02]是",
+    "index": 159
+  },
+  {
+    "key": "B2W2_messages_common_0008_0160",
+    "original": "[BD02]いいえ",
+    "translation": "[BD02]否",
+    "index": 160
+  },
+  {
+    "key": "B2W2_messages_common_0008_0161",
+    "original": "はい",
+    "translation": "是",
+    "index": 161
+  },
+  {
+    "key": "B2W2_messages_common_0008_0162",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 162
+  },
+  {
+    "key": "B2W2_messages_common_0008_0163",
+    "original": "Ｗｉ－Ｆｉコネクションから\nせつだん　しても　よろしいですか？",
+    "translation": "是否结束Ｗｉ－Ｆｉ连接？",
+    "index": 163
+  },
+  {
+    "key": "B2W2_messages_common_0008_0164",
+    "original": "コロシアム　シングル\nせいげんなし",
+    "translation": "竞技场　单打\n无限制",
+    "index": 164
+  },
+  {
+    "key": "B2W2_messages_common_0008_0165",
+    "original": "コロシアム　シングル\nフラット",
+    "translation": "竞技场　单打\n平等",
+    "index": 165
+  },
+  {
+    "key": "B2W2_messages_common_0008_0166",
+    "original": "コロシアム　シングル\nせいげんなし　シューターあり",
+    "translation": "竞技场　单打\n无限制　有发射器",
+    "index": 166
+  },
+  {
+    "key": "B2W2_messages_common_0008_0167",
+    "original": "コロシアム　シングル\nフラット　シューターあり",
+    "translation": "竞技场　单打\n平等　有发射器",
+    "index": 167
+  },
+  {
+    "key": "B2W2_messages_common_0008_0168",
+    "original": "コロシアム　ダブル\nせいげんなし",
+    "translation": "竞技场　双打\n无限制",
+    "index": 168
+  },
+  {
+    "key": "B2W2_messages_common_0008_0169",
+    "original": "コロシアム　ダブル\nフラット",
+    "translation": "竞技场　双打\n平等",
+    "index": 169
+  },
+  {
+    "key": "B2W2_messages_common_0008_0170",
+    "original": "コロシアム　ダブル\nせいげんなし　シューターあり",
+    "translation": "竞技场　双打\n无限制　有发射器",
+    "index": 170
+  },
+  {
+    "key": "B2W2_messages_common_0008_0171",
+    "original": "コロシアム　ダブル\nフラット　シューターあり",
+    "translation": "竞技场　双打\n平等　有发射器",
+    "index": 171
+  },
+  {
+    "key": "B2W2_messages_common_0008_0172",
+    "original": "コロシアム　トリプル\nせいげんなし",
+    "translation": "竞技场　三打\n无限制",
+    "index": 172
+  },
+  {
+    "key": "B2W2_messages_common_0008_0173",
+    "original": "コロシアム　トリプル\nフラット",
+    "translation": "竞技场　三打\n平等",
+    "index": 173
+  },
+  {
+    "key": "B2W2_messages_common_0008_0174",
+    "original": "コロシアム　トリプル\nせいげんなし　シューターあり",
+    "translation": "竞技场　三打\n无限制　有发射器",
+    "index": 174
+  },
+  {
+    "key": "B2W2_messages_common_0008_0175",
+    "original": "コロシアム　トリプル\nフラット　シューターあり",
+    "translation": "竞技场　三打\n平等　有发射器",
+    "index": 175
+  },
+  {
+    "key": "B2W2_messages_common_0008_0176",
+    "original": "コロシアム　ローテーション\nせいげんなし",
+    "translation": "竞技场　转盘\n无限制",
+    "index": 176
+  },
+  {
+    "key": "B2W2_messages_common_0008_0177",
+    "original": "コロシアム　ローテーション\nフラット",
+    "translation": "竞技场　转盘\n平等",
+    "index": 177
+  },
+  {
+    "key": "B2W2_messages_common_0008_0178",
+    "original": "コロシアム　ローテーション\nせいげんなし　シューターあり",
+    "translation": "竞技场　转盘\n无限制　有发射器",
+    "index": 178
+  },
+  {
+    "key": "B2W2_messages_common_0008_0179",
+    "original": "コロシアム　ローテーション\nフラット　シューターあり",
+    "translation": "竞技场　转盘\n平等　有发射器",
+    "index": 179
+  },
+  {
+    "key": "B2W2_messages_common_0008_0180",
+    "original": "コロシアム　マルチ\nせいげんなし",
+    "translation": "竞技场　多人\n无限制",
+    "index": 180
+  },
+  {
+    "key": "B2W2_messages_common_0008_0181",
+    "original": "コロシアム　マルチ\nフラット",
+    "translation": "竞技场　多人\n平等",
+    "index": 181
+  },
+  {
+    "key": "B2W2_messages_common_0008_0182",
+    "original": "コロシアム　マルチ\nせいげんなし　シューターあり",
+    "translation": "竞技场　多人\n无限制　有发射器",
+    "index": 182
+  },
+  {
+    "key": "B2W2_messages_common_0008_0183",
+    "original": "コロシアム　マルチ\nフラット　シューターあり",
+    "translation": "竞技场　多人\n平等　有发射器",
+    "index": 183
+  },
+  {
+    "key": "B2W2_messages_common_0008_0184",
+    "original": "バトルサブウェイ\nシングル",
+    "translation": "对战地下铁\n单打",
+    "index": 184
+  },
+  {
+    "key": "B2W2_messages_common_0008_0185",
+    "original": "バトルサブウェイ\nダブル",
+    "translation": "对战地下铁\n双打",
+    "index": 185
+  },
+  {
+    "key": "B2W2_messages_common_0008_0186",
+    "original": "バトルサブウェイ\nマルチ",
+    "translation": "对战地下铁\n多人",
+    "index": 186
+  },
+  {
+    "key": "B2W2_messages_common_0008_0187",
+    "original": "ランダムマッチ　フリー\nシングル",
+    "translation": "随机匹配　自由模式\n单打",
+    "index": 187
+  },
+  {
+    "key": "B2W2_messages_common_0008_0188",
+    "original": "ランダムマッチ　フリー\nダブル",
+    "translation": "随机匹配　自由模式\n双打",
+    "index": 188
+  },
+  {
+    "key": "B2W2_messages_common_0008_0189",
+    "original": "ランダムマッチ　フリー\nトリプル",
+    "translation": "随机匹配　自由模式\n三打",
+    "index": 189
+  },
+  {
+    "key": "B2W2_messages_common_0008_0190",
+    "original": "ランダムマッチ　フリー\nローテーション",
+    "translation": "随机匹配　自由模式\n转盘",
+    "index": 190
+  },
+  {
+    "key": "B2W2_messages_common_0008_0191",
+    "original": "ランダムマッチ　フリー\nシューターバトル",
+    "translation": "随机匹配　自由模式\n发射器对战",
+    "index": 191
+  },
+  {
+    "key": "B2W2_messages_common_0008_0192",
+    "original": "ランダムマッチ　レーティング\nシングル",
+    "translation": "随机匹配　排名模式\n单打",
+    "index": 192
+  },
+  {
+    "key": "B2W2_messages_common_0008_0193",
+    "original": "ランダムマッチ　レーティング\nダブル",
+    "translation": "随机匹配　排名模式\n双打",
+    "index": 193
+  },
+  {
+    "key": "B2W2_messages_common_0008_0194",
+    "original": "ランダムマッチ　レーティング\nトリプル",
+    "translation": "随机匹配　排名模式\n三打",
+    "index": 194
+  },
+  {
+    "key": "B2W2_messages_common_0008_0195",
+    "original": "ランダムマッチ　レーティング\nローテーション",
+    "translation": "随机匹配　排名模式\n转盘",
+    "index": 195
+  },
+  {
+    "key": "B2W2_messages_common_0008_0196",
+    "original": "ランダムマッチ　レーティング\nシューターバトル",
+    "translation": "随机匹配　排名模式\n发射器对战",
+    "index": 196
+  },
+  {
+    "key": "B2W2_messages_common_0008_0197",
+    "original": "たいかい　シングル\nシューターなし",
+    "translation": "大会　单打\n无发射器",
+    "index": 197
+  },
+  {
+    "key": "B2W2_messages_common_0008_0198",
+    "original": "たいかい　シングル\nシューターあり",
+    "translation": "大会　单打\n有发射器",
+    "index": 198
+  },
+  {
+    "key": "B2W2_messages_common_0008_0199",
+    "original": "たいかい　ダブル\nシューターなし",
+    "translation": "大会　双打\n无发射器",
+    "index": 199
+  },
+  {
+    "key": "B2W2_messages_common_0008_0200",
+    "original": "たいかい　ダブル\nシューターあり",
+    "translation": "大会　双打\n有发射器",
+    "index": 200
+  },
+  {
+    "key": "B2W2_messages_common_0008_0201",
+    "original": "たいかい　トリプル\nシューターなし",
+    "translation": "大会　三打\n无发射器",
+    "index": 201
+  },
+  {
+    "key": "B2W2_messages_common_0008_0202",
+    "original": "たいかい　トリプル\nシューターあり",
+    "translation": "大会　三打\n有发射器",
+    "index": 202
+  },
+  {
+    "key": "B2W2_messages_common_0008_0203",
+    "original": "たいかい　ローテーション\nシューターなし",
+    "translation": "大会　转盘\n无发射器",
+    "index": 203
+  },
+  {
+    "key": "B2W2_messages_common_0008_0204",
+    "original": "たいかい　ローテーション\nシューターあり",
+    "translation": "大会　转盘\n有发射器",
+    "index": 204
+  },
+  {
+    "key": "B2W2_messages_common_0008_0205",
+    "original": "０１：コロシアム　シングル\n　　　シューターなし",
+    "translation": "０１：竞技场　单打\n　　　无发射器",
+    "index": 205
+  },
+  {
+    "key": "B2W2_messages_common_0008_0206",
+    "original": "０２：コロシアム　シングル\n　　　シューターあり",
+    "translation": "０２：竞技场　单打\n　　　有发射器",
+    "index": 206
+  },
+  {
+    "key": "B2W2_messages_common_0008_0207",
+    "original": "０３：コロシアム　ダブル\n　　　シューターなし ",
+    "translation": "０３：竞技场　双打\n　　　无发射器 ",
+    "index": 207
+  },
+  {
+    "key": "B2W2_messages_common_0008_0208",
+    "original": "０４：コロシアム　ダブル\n　　　シューターあり",
+    "translation": "０４：竞技场　双打\n　　　有发射器",
+    "index": 208
+  },
+  {
+    "key": "B2W2_messages_common_0008_0209",
+    "original": "０５：コロシアム　トリプル\n　　　シューターなし",
+    "translation": "０５：竞技场　三打\n　　　无发射器",
+    "index": 209
+  },
+  {
+    "key": "B2W2_messages_common_0008_0210",
+    "original": "０６：コロシアム　トリプル\n　　　シューターあり",
+    "translation": "０６：竞技场　三打\n　　　有发射器",
+    "index": 210
+  },
+  {
+    "key": "B2W2_messages_common_0008_0211",
+    "original": "０７：コロシアム　ローテーション\n　　　シューターなし",
+    "translation": "０７：竞技场　转盘\n　　　无发射器",
+    "index": 211
+  },
+  {
+    "key": "B2W2_messages_common_0008_0212",
+    "original": "０８：コロシアム　ローテーション\n　　　シューターあり",
+    "translation": "０８：竞技场　转盘\n　　　有发射器",
+    "index": 212
+  },
+  {
+    "key": "B2W2_messages_common_0008_0213",
+    "original": "０９：コロシアム　マルチ\n　　　シューターなし",
+    "translation": "０９：竞技场　多人\n　　　无发射器",
+    "index": 213
+  },
+  {
+    "key": "B2W2_messages_common_0008_0214",
+    "original": "１０：コロシアム　マルチ\n　　　シューターあり",
+    "translation": "１０：竞技场　多人\n　　　有发射器",
+    "index": 214
+  },
+  {
+    "key": "B2W2_messages_common_0008_0215",
+    "original": "１１：バトルサブウェイ\n　　　シングル",
+    "translation": "１１：对战地下铁\n　　　单打",
+    "index": 215
+  },
+  {
+    "key": "B2W2_messages_common_0008_0216",
+    "original": "１２：バトルサブウェイ\n　　　ダブル",
+    "translation": "１２：对战地下铁\n　　　双打",
+    "index": 216
+  },
+  {
+    "key": "B2W2_messages_common_0008_0217",
+    "original": "１３：バトルサブウェイ\n　　　マルチ",
+    "translation": "１３：对战地下铁\n　　　多人",
+    "index": 217
+  },
+  {
+    "key": "B2W2_messages_common_0008_0218",
+    "original": "１４：ランダムマッチ\n　　　シングル",
+    "translation": "１４：随即匹配\n　　　单打",
+    "index": 218
+  },
+  {
+    "key": "B2W2_messages_common_0008_0219",
+    "original": "１５：ランダムマッチ\n　　　ダブル",
+    "translation": "１５：随即匹配\n　　　双打",
+    "index": 219
+  },
+  {
+    "key": "B2W2_messages_common_0008_0220",
+    "original": "１６：ランダムマッチ\n　　　トリプル",
+    "translation": "１６：随即匹配\n　　　三打",
+    "index": 220
+  },
+  {
+    "key": "B2W2_messages_common_0008_0221",
+    "original": "１７：ランダムマッチ\n　　　ローテーション",
+    "translation": "１７：随即匹配\n　　　转盘",
+    "index": 221
+  },
+  {
+    "key": "B2W2_messages_common_0008_0222",
+    "original": "１８：ランダムマッチ\n　　　シューターバトル",
+    "translation": "１８：随即匹配\n　　　发射器对战",
+    "index": 222
+  },
+  {
+    "key": "B2W2_messages_common_0008_0223",
+    "original": "１９：バトルたいかい\n",
+    "translation": "１９：对战大会\n",
+    "index": 223
+  },
+  {
+    "key": "B2W2_messages_common_0008_0224",
+    "original": "２０：バトルキャッスル\n　　　マルチ",
+    "translation": "２０：对战城堡\n　　　多人",
+    "index": 224
+  },
+  {
+    "key": "B2W2_messages_common_0008_0225",
+    "original": "２１：バトルルーレット\n　　　シングル",
+    "translation": "２１：对战轮盘\n　　　单打",
+    "index": 225
+  },
+  {
+    "key": "B2W2_messages_common_0008_0226",
+    "original": "２２：バトルルーレット\n　　　ダブル",
+    "translation": "２２：对战轮盘\n　　　双打",
+    "index": 226
+  },
+  {
+    "key": "B2W2_messages_common_0008_0227",
+    "original": "２３：バトルルーレット\n　　　マルチ",
+    "translation": "２３：对战轮盘\n　　　多人",
+    "index": 227
+  },
+  {
+    "key": "B2W2_messages_common_0008_0228",
+    "original": "[BD02]TOUCH HERE!",
+    "translation": "[BD02]TOUCH HERE!",
+    "index": 228
+  },
+  {
+    "key": "B2W2_messages_common_0008_0229",
+    "original": "Ｗｉ－Ｆｉコネクション　から\nせつだんしても　よろしいですか？",
+    "translation": "是否结束Ｗｉ－Ｆｉ连接？",
+    "index": 229
+  },
+  {
+    "key": "B2W2_messages_common_0008_0230",
+    "original": "　",
+    "translation": "　",
+    "index": 230
+  },
+  {
+    "key": "B2W2_messages_common_0008_0231",
+    "original": "にんしょうエラーで\nせつぞく　できませんでした",
+    "translation": "由于认证错误，\n无法连接。",
+    "index": 231
+  },
+  {
+    "key": "B2W2_messages_common_0008_0232",
+    "original": "すでに　とうろくされています",
+    "translation": "您已登陆",
+    "index": 232
+  },
+  {
+    "key": "B2W2_messages_common_0008_0233",
+    "original": "ミュージカルショットの　ないように\nもんだいが　あるようです",
+    "translation": "音乐剧照片内容\n好像有问题",
+    "index": 233
+  },
+  {
+    "key": "B2W2_messages_common_0008_0234",
+    "original": "ミュージカルショットの　ポケモンに\nもんだいが　あるようです",
+    "translation": "音乐剧照片里的\n宝可梦好像有问题",
+    "index": 234
+  },
+  {
+    "key": "B2W2_messages_common_0008_0235",
+    "original": "プロフィールの　ないように\nもんだいが　あるようです",
+    "translation": "简介的内容\n好像有问题",
+    "index": 235
+  },
+  {
+    "key": "B2W2_messages_common_0008_0236",
+    "original": "エラーが　はっせいしました",
+    "translation": "发生错误",
+    "index": 236
+  },
+  {
+    "key": "B2W2_messages_common_0008_0237",
+    "original": "　",
+    "translation": "　",
+    "index": 237
+  },
+  {
+    "key": "B2W2_messages_common_0008_0238",
+    "original": "にんしょうエラーで\nせつぞく　できませんでした",
+    "translation": "由于认证错误，\n无法连接",
+    "index": 238
+  },
+  {
+    "key": "B2W2_messages_common_0008_0239",
+    "original": "えらんだ　ポケモンに\nもんだいが　あるようです",
+    "translation": "选择的宝可梦\n好像有问题",
+    "index": 239
+  },
+  {
+    "key": "B2W2_messages_common_0008_0240",
+    "original": "エラーが　はっせいしました",
+    "translation": "发生错误",
+    "index": 240
+  },
+  {
+    "key": "B2W2_messages_common_0008_0241",
+    "original": "　",
+    "translation": "　",
+    "index": 241
+  },
+  {
+    "key": "B2W2_messages_common_0008_0242",
+    "original": "ユーザーにんしょうエラーです\nすこし　まってから　せつぞくしてください",
+    "translation": "用户认证错误，\n请稍后再连接。",
+    "index": 242
+  },
+  {
+    "key": "B2W2_messages_common_0008_0243",
+    "original": "すでに　とうろくされています",
+    "translation": "您已登录。",
+    "index": 243
+  },
+  {
+    "key": "B2W2_messages_common_0008_0244",
+    "original": "ミュージカルショットの　ないように\nもんだいが　あるようです",
+    "translation": "音乐剧照片内容\n好像有问题。",
+    "index": 244
+  },
+  {
+    "key": "B2W2_messages_common_0008_0245",
+    "original": "プロフィールの　ないように\nもんだいが　あるようです",
+    "translation": "简介的内容\n好像有问题。",
+    "index": 245
+  },
+  {
+    "key": "B2W2_messages_common_0008_0246",
+    "original": "あなたの　チームに\nもんだいが　あるようです",
+    "translation": "您的队伍\n好像有问题。",
+    "index": 246
+  },
+  {
+    "key": "B2W2_messages_common_0008_0247",
+    "original": "エラーが　はっせいしました",
+    "translation": "发生错误",
+    "index": 247
+  },
+  {
+    "key": "B2W2_messages_common_0008_0248",
+    "original": "　",
+    "translation": "　",
+    "index": 248
+  },
+  {
+    "key": "B2W2_messages_common_0008_0249",
+    "original": "ユーザーにんしょうエラーです\nすこし　まってから　せつぞくしてください",
+    "translation": "用户认证错误，\n请稍后再连接。",
+    "index": 249
+  },
+  {
+    "key": "B2W2_messages_common_0008_0250",
+    "original": "あなたの　チームに\nもんだいが　あるようです",
+    "translation": "您的队伍\n好像有问题。",
+    "index": 250
+  },
+  {
+    "key": "B2W2_messages_common_0008_0251",
+    "original": "エラーが　はっせいしました",
+    "translation": "发生错误",
+    "index": 251
+  },
+  {
+    "key": "B2W2_messages_common_0008_0252",
+    "original": "　",
+    "translation": "　",
+    "index": 252
+  },
+  {
+    "key": "B2W2_messages_common_0008_0253",
+    "original": "ユーザーにんしょうエラーです\nすこし　まってから　せつぞくしてください",
+    "translation": "用户认证错误，\n请稍后再连接。",
+    "index": 253
+  },
+  {
+    "key": "B2W2_messages_common_0008_0254",
+    "original": "エラーが　はっせいしました",
+    "translation": "发生错误",
+    "index": 254
+  },
+  {
+    "key": "B2W2_messages_common_0008_0255",
+    "original": "　",
+    "translation": "　",
+    "index": 255
+  },
+  {
+    "key": "B2W2_messages_common_0008_0256",
+    "original": "ユーザーにんしょうエラーが　はっせいしました\nさいどじかんを　おいて　せつぞくしてください",
+    "translation": "发生用户认证错误，\n请稍后再连接。",
+    "index": 256
+  },
+  {
+    "key": "B2W2_messages_common_0008_0257",
+    "original": "ランキングの　うけとりに\nしっぱいしました",
+    "translation": "排行榜数据\n接收失败",
+    "index": 257
+  },
+  {
+    "key": "B2W2_messages_common_0008_0258",
+    "original": "あなたの　ランキングの　せいせきに\nもんだいが　あるようです",
+    "translation": "您的排行榜成绩\n好像有问题",
+    "index": 258
+  },
+  {
+    "key": "B2W2_messages_common_0008_0259",
+    "original": "プロフィールに\nもんだいが　あるようです",
+    "translation": "个人资料\n好像有问题",
+    "index": 259
+  },
+  {
+    "key": "B2W2_messages_common_0008_0260",
+    "original": "エラーが　はっせいしました",
+    "translation": "发生错误",
+    "index": 260
+  },
+  {
+    "key": "B2W2_messages_common_0008_0261",
+    "original": "　",
+    "translation": "　",
+    "index": 261
+  },
+  {
+    "key": "B2W2_messages_common_0008_0262",
+    "original": "にんしょうエラーで\nせつぞく　できませんでした",
+    "translation": "由于认证错误，\n无法连接。",
+    "index": 262
+  },
+  {
+    "key": "B2W2_messages_common_0008_0263",
+    "original": "すでに　とうろくされています",
+    "translation": "您已登录",
+    "index": 263
+  },
+  {
+    "key": "B2W2_messages_common_0008_0264",
+    "original": "バトルビデオの　ないように\nもんだいが　あるようです",
+    "translation": "对战录像的内容\n好像有问题",
+    "index": 264
+  },
+  {
+    "key": "B2W2_messages_common_0008_0265",
+    "original": "バトルビデオの　ないように\nもんだいが　あるようです",
+    "translation": "对战录像的内容\n好像有问题",
+    "index": 265
+  },
+  {
+    "key": "B2W2_messages_common_0008_0266",
+    "original": "プロフィールに\nもんだいが　あるようです",
+    "translation": "个人资料\n好像有问题",
+    "index": 266
+  },
+  {
+    "key": "B2W2_messages_common_0008_0267",
+    "original": "バトルビデオの　ポケモンに\nもんだいが　あるようです",
+    "translation": "对战录像的宝可梦\n好像有问题",
+    "index": 267
+  },
+  {
+    "key": "B2W2_messages_common_0008_0268",
+    "original": "エラーがはっせいしました",
+    "translation": "发生错误",
+    "index": 268
+  },
+  {
+    "key": "B2W2_messages_common_0008_0269",
+    "original": "　",
+    "translation": "　",
+    "index": 269
+  },
+  {
+    "key": "B2W2_messages_common_0008_0270",
+    "original": "にんしょうエラーで\nせつぞく　できませんでした",
+    "translation": "由于认证错误，\n无法连接。",
+    "index": 270
+  },
+  {
+    "key": "B2W2_messages_common_0008_0271",
+    "original": "けんさく　ないように\nもんだいが　あるようです",
+    "translation": "搜索内容\n好像有问题",
+    "index": 271
+  },
+  {
+    "key": "B2W2_messages_common_0008_0272",
+    "original": "けんさく　ないように\nもんだいが　あるようです",
+    "translation": "搜索内容\n好像有问题",
+    "index": 272
+  },
+  {
+    "key": "B2W2_messages_common_0008_0273",
+    "original": "けんさく　できませんでした",
+    "translation": "无法搜索",
+    "index": 273
+  },
+  {
+    "key": "B2W2_messages_common_0008_0274",
+    "original": "　",
+    "translation": "　",
+    "index": 274
+  },
+  {
+    "key": "B2W2_messages_common_0008_0275",
+    "original": "にんしょうエラーで\nせつぞく　できませんでした",
+    "translation": "由于认证错误，\n无法连接。",
+    "index": 275
+  },
+  {
+    "key": "B2W2_messages_common_0008_0276",
+    "original": "あてはまる　バトルビデオが　ありません……",
+    "translation": "没有搜索到符合的对战录像……",
+    "index": 276
+  },
+  {
+    "key": "B2W2_messages_common_0008_0277",
+    "original": "この　バトルビデオは\nみることが　できません",
+    "translation": "无法查看\n这个对战录像",
+    "index": 277
+  },
+  {
+    "key": "B2W2_messages_common_0008_0278",
+    "original": "バトルビデオの　うけとりに\nしっぱい　しました",
+    "translation": "对战录像\n接收失败",
+    "index": 278
+  },
+  {
+    "key": "B2W2_messages_common_0008_0279",
+    "original": "　",
+    "translation": "　",
+    "index": 279
+  },
+  {
+    "key": "B2W2_messages_common_0008_0280",
+    "original": "　",
+    "translation": "　",
+    "index": 280
+  },
+  {
+    "key": "B2W2_messages_common_0008_0281",
+    "original": "　",
+    "translation": "　",
+    "index": 281
+  },
+  {
+    "key": "B2W2_messages_common_0008_0282",
+    "original": "　",
+    "translation": "　",
+    "index": 282
+  },
+  {
+    "key": "B2W2_messages_common_0008_0283",
+    "original": "　",
+    "translation": "　",
+    "index": 283
+  },
+  {
+    "key": "B2W2_messages_common_0008_0284",
+    "original": "エラーが　はっせいしました\nエラー１０６０１",
+    "translation": "发生错误\n错误１０６０１",
+    "index": 284
+  },
+  {
+    "key": "B2W2_messages_common_0008_0285",
+    "original": "エラーが　はっせいしました\nエラー１０６０２",
+    "translation": "发生错误\n错误１０６０２",
+    "index": 285
+  },
+  {
+    "key": "B2W2_messages_common_0008_0286",
+    "original": "エラーが　はっせいしました\nエラー１０６０３",
+    "translation": "发生错误\n错误１０６０３",
+    "index": 286
+  },
+  {
+    "key": "B2W2_messages_common_0008_0287",
+    "original": "エラーが　はっせいしました\nエラー１０６０４",
+    "translation": "发生错误\n错误１０６０４",
+    "index": 287
+  },
+  {
+    "key": "B2W2_messages_common_0008_0288",
+    "original": "せつぞくに　しっぱいしました\nエラー１０６０５",
+    "translation": "连接失败\n错误１０６０５",
+    "index": 288
+  },
+  {
+    "key": "B2W2_messages_common_0008_0289",
+    "original": "エラーが　はっせいしました\nエラー１０６０６",
+    "translation": "发生错误\n错误１０６０６",
+    "index": 289
+  },
+  {
+    "key": "B2W2_messages_common_0008_0290",
+    "original": "せつぞくに　しっぱいしました\nエラー１０６０７",
+    "translation": "连接失败\n错误１０６０７",
+    "index": 290
+  },
+  {
+    "key": "B2W2_messages_common_0008_0291",
+    "original": "エラーが　はっせいしました\nエラー１０６０８",
+    "translation": "发生错误\n错误１０６０８",
+    "index": 291
+  },
+  {
+    "key": "B2W2_messages_common_0008_0292",
+    "original": "エラーが　はっせいしました\nエラー１０６０９",
+    "translation": "发生错误\n错误１０６０９",
+    "index": 292
+  },
+  {
+    "key": "B2W2_messages_common_0008_0293",
+    "original": "おうとうが　ありません\nエラー１０６１０",
+    "translation": "没有响应\n错误１０６１０",
+    "index": 293
+  },
+  {
+    "key": "B2W2_messages_common_0008_0294",
+    "original": "おうとうが　ありません\nエラー１０６１１",
+    "translation": "没有响应\n错误１０６１１",
+    "index": 294
+  },
+  {
+    "key": "B2W2_messages_common_0008_0295",
+    "original": "おうとうが　ありません\nエラー１０６１２",
+    "translation": "没有响应\n错误１０６１２",
+    "index": 295
+  },
+  {
+    "key": "B2W2_messages_common_0008_0296",
+    "original": "つうしんが　ちゅうだんされました\nエラー１０６１３",
+    "translation": "通信中断\n错误１０６１３",
+    "index": 296
+  },
+  {
+    "key": "B2W2_messages_common_0008_0297",
+    "original": "せつぞくに　しっぱいしました\nエラー１０６１４",
+    "translation": "连接失败\n错误１０６１４",
+    "index": 297
+  },
+  {
+    "key": "B2W2_messages_common_0008_0298",
+    "original": "　",
+    "translation": "　",
+    "index": 298
+  },
+  {
+    "key": "B2W2_messages_common_0008_0299",
+    "original": "　",
+    "translation": "　",
+    "index": 299
+  },
+  {
+    "key": "B2W2_messages_common_0008_0300",
+    "original": "　",
+    "translation": "　",
+    "index": 300
+  },
+  {
+    "key": "B2W2_messages_common_0008_0301",
+    "original": "　",
+    "translation": "　",
+    "index": 301
+  },
+  {
+    "key": "B2W2_messages_common_0008_0302",
+    "original": "　",
+    "translation": "　",
+    "index": 302
+  },
+  {
+    "key": "B2W2_messages_common_0008_0303",
+    "original": "　",
+    "translation": "　",
+    "index": 303
+  },
+  {
+    "key": "B2W2_messages_common_0008_0304",
+    "original": "　",
+    "translation": "　",
+    "index": 304
+  },
+  {
+    "key": "B2W2_messages_common_0008_0305",
+    "original": "サーバーとの　せつぞくが　ちゅうだん　しました",
+    "translation": "与服务器连接中断",
+    "index": 305
+  },
+  {
+    "key": "B2W2_messages_common_0008_0306",
+    "original": "　",
+    "translation": "　",
+    "index": 306
+  },
+  {
+    "key": "B2W2_messages_common_0008_0307",
+    "original": "　",
+    "translation": "　",
+    "index": 307
+  },
+  {
+    "key": "B2W2_messages_common_0008_0308",
+    "original": "きろくが　ありません",
+    "translation": "没有记录",
+    "index": 308
+  },
+  {
+    "key": "B2W2_messages_common_0008_0309",
+    "original": "ボックスを　えらんでください",
+    "translation": "请选择盒子",
+    "index": 309
+  },
+  {
+    "key": "B2W2_messages_common_0008_0310",
+    "original": "からの　ボックスは　おくれません！",
+    "translation": "无法发送空的盒子！",
+    "index": 310
+  },
+  {
+    "key": "B2W2_messages_common_0008_0311",
+    "original": "どの　コーナーに　おくりますか？",
+    "translation": "发送至哪个板块？",
+    "index": 311
+  },
+  {
+    "key": "B2W2_messages_common_0008_0312",
+    "original": "ボックスは　いちどに\nひとつ　しか　おくれません",
+    "translation": "盒子每次仅限\n发送一个",
+    "index": 312
+  },
+  {
+    "key": "B2W2_messages_common_0008_0313",
+    "original": "おなじ　ボックスは　おくれません",
+    "translation": "无法发送相同的盒子",
+    "index": 313
+  },
+  {
+    "key": "B2W2_messages_common_0008_0314",
+    "original": "どの　コーナーを　みますか？",
+    "translation": "要查看哪个板块？",
+    "index": 314
+  },
+  {
+    "key": "B2W2_messages_common_0008_0315",
+    "original": "きろくを　けせませんでした……",
+    "translation": "记录未删除……",
+    "index": 315
+  },
+  {
+    "key": "B2W2_messages_common_0008_0316",
+    "original": "おなじバトルビデオは　ほぞんできません",
+    "translation": "无法保存相同的对战录像",
+    "index": 316
+  },
+  {
+    "key": "B2W2_messages_common_0008_0317",
+    "original": "ほぞんしています……",
+    "translation": "正在保存……",
+    "index": 317
+  },
+  {
+    "key": "B2W2_messages_common_0008_0318",
+    "original": "ランキングを　うけとっています……",
+    "translation": "正在接收排行榜数据……",
+    "index": 318
+  },
+  {
+    "key": "B2W2_messages_common_0008_0319",
+    "original": "ほぞんじょうほうを　おくっています……",
+    "translation": "正在发送保存信息……",
+    "index": 319
+  },
+  {
+    "key": "B2W2_messages_common_0008_0320",
+    "original": "ほぞんが　おわりました！",
+    "translation": "保存完毕！",
+    "index": 320
+  },
+  {
+    "key": "B2W2_messages_common_0008_0321",
+    "original": "[0100,0000]の　バトルビデオを\nけしても　よろしいですか？",
+    "translation": "是否删除[0100,0000]的对战录像？",
+    "index": 321
+  },
+  {
+    "key": "B2W2_messages_common_0008_0322",
+    "original": "ほんとうに　けしても　いいですか？",
+    "translation": "是否确定要删除？",
+    "index": 322
+  },
+  {
+    "key": "B2W2_messages_common_0008_0323",
+    "original": "きろくを　けしています……\nでんげんを　きらないでください",
+    "translation": "正在删除记录……\n请不要切断电源",
+    "index": 323
+  },
+  {
+    "key": "B2W2_messages_common_0008_0324",
+    "original": "きろくを　けしました！",
+    "translation": "记录已删除！",
+    "index": 324
+  },
+  {
+    "key": "B2W2_messages_common_0008_0325",
+    "original": "ミュージカルショットを　おくっています……",
+    "translation": "正在发送音乐剧照片……",
+    "index": 325
+  },
+  {
+    "key": "B2W2_messages_common_0008_0326",
+    "original": "ミュージカルショットを　うけとっています……",
+    "translation": "正在接收音乐剧照片……",
+    "index": 326
+  },
+  {
+    "key": "B2W2_messages_common_0008_0327",
+    "original": "ボックスショットを　おくっています……",
+    "translation": "正在发送盒子快照……",
+    "index": 327
+  },
+  {
+    "key": "B2W2_messages_common_0008_0328",
+    "original": "ボックスショットを　うけとっています……",
+    "translation": "正在接收盒子快照……",
+    "index": 328
+  },
+  {
+    "key": "B2W2_messages_common_0008_0329",
+    "original": "おくる　しゃしんが　ありません\nポケモンミュージカルに　さんかしよう！",
+    "translation": "没有可发送的照片\n请参加宝可梦音乐剧！",
+    "index": 329
+  },
+  {
+    "key": "B2W2_messages_common_0008_0330",
+    "original": "おなじ　しゃしんは\n２かい　おくれません",
+    "translation": "无法重复发送\n同样的照片",
+    "index": 330
+  },
+  {
+    "key": "B2W2_messages_common_0008_0331",
+    "original": "バトルビデオを　うけとっています……",
+    "translation": "正在接收对战录像……",
+    "index": 331
+  },
+  {
+    "key": "B2W2_messages_common_0008_0332",
+    "original": "あてはまる　しゃしんが　ありません……",
+    "translation": "没有搜索到符合的照片……",
+    "index": 332
+  },
+  {
+    "key": "B2W2_messages_common_0008_0333",
+    "original": "あてはまる　ミュージカルショットが\nありません……",
+    "translation": "没有搜索到符合的音乐剧照片……",
+    "index": 333
+  },
+  {
+    "key": "B2W2_messages_common_0008_0334",
+    "original": "バトルビデオを　おくりました\nビデオナンバー：[0201,0000]－[0204,0001]－[0204,0002]\n",
+    "translation": "对战录像发送完毕\n录像编码：[0201,0000]－[0204,0001]－[0204,0002]\n",
+    "index": 334
+  },
+  {
+    "key": "B2W2_messages_common_0008_0335",
+    "original": "バトルビデオを　みる　まえに\nレポートを　かきます",
+    "translation": "在查看对战录像前\n请先保存记录",
+    "index": 335
+  },
+  {
+    "key": "B2W2_messages_common_0008_0336",
+    "original": "きろくを　けしています……\nレポートを　たくさん　かいています……",
+    "translation": "正在删除记录……\n正在保存大量记录……",
+    "index": 336
+  },
+  {
+    "key": "B2W2_messages_common_0008_0337",
+    "original": "レポートを　たくさん　かいています……",
+    "translation": "正在保存大量记录……",
+    "index": 337
+  },
+  {
+    "key": "B2W2_messages_common_0008_0338",
+    "original": "レポートを　かいています……\nでんげんを　きらないでください",
+    "translation": "正在保存记录……\n请不要切断电源",
+    "index": 338
+  },
+  {
+    "key": "B2W2_messages_common_0008_0339",
+    "original": "ランキングが　ありません……",
+    "translation": "没有排行榜……",
+    "index": 339
+  },
+  {
+    "key": "B2W2_messages_common_0008_0340",
+    "original": "バトルビデオを　おくりますか？",
+    "translation": "是否发送对战录像？",
+    "index": 340
+  },
+  {
+    "key": "B2W2_messages_common_0008_0341",
+    "original": "",
+    "translation": "",
+    "index": 341
+  },
+  {
+    "key": "B2W2_messages_common_0008_0342",
+    "original": "　",
+    "translation": "　",
+    "index": 342
+  },
+  {
+    "key": "B2W2_messages_common_0008_0343",
+    "original": "　",
+    "translation": "　",
+    "index": 343
+  },
+  {
+    "key": "B2W2_messages_common_0008_0344",
+    "original": "　",
+    "translation": "　",
+    "index": 344
+  },
+  {
+    "key": "B2W2_messages_common_0008_0345",
+    "original": "",
+    "translation": "",
+    "index": 345
+  },
+  {
+    "key": "B2W2_messages_common_0008_0346",
+    "original": "　",
+    "translation": "　",
+    "index": 346
+  },
+  {
+    "key": "B2W2_messages_common_0008_0347",
+    "original": "　",
+    "translation": "　",
+    "index": 347
+  },
+  {
+    "key": "B2W2_messages_common_0008_0348",
+    "original": "　",
+    "translation": "　",
+    "index": 348
+  },
+  {
+    "key": "B2W2_messages_common_0008_0349",
+    "original": "だいすきボックス　さいしん２０けん",
+    "translation": "最喜欢的盒子　最新的２０个",
+    "index": 349
+  },
+  {
+    "key": "B2W2_messages_common_0008_0350",
+    "original": "かっこいいボックス　さいしん２０けん",
+    "translation": "帅气的盒子　最新的２０个",
+    "index": 350
+  },
+  {
+    "key": "B2W2_messages_common_0008_0351",
+    "original": "かわいいボックス　さいしん２０けん",
+    "translation": "可爱的盒子　最新２０的个",
+    "index": 351
+  },
+  {
+    "key": "B2W2_messages_common_0008_0352",
+    "original": "おすすめボックス　さいしん２０けん",
+    "translation": "推荐的盒子　最新的２０个",
+    "index": 352
+  },
+  {
+    "key": "B2W2_messages_common_0008_0353",
+    "original": "おもしろいボックス　さいしん２０けん",
+    "translation": "有趣的盒子　最新的２０个",
+    "index": 353
+  },
+  {
+    "key": "B2W2_messages_common_0008_0354",
+    "original": "こだわりボックス　さいしん２０けん",
+    "translation": "拘束的盒子　最新的２０个",
+    "index": 354
+  },
+  {
+    "key": "B2W2_messages_common_0008_0355",
+    "original": "じゅくがえり　おとこ",
+    "translation": "小学生",
+    "index": 355
+  },
+  {
+    "key": "B2W2_messages_common_0008_0356",
+    "original": "むしとりしょうねん",
+    "translation": "捕虫少年",
+    "index": 356
+  },
+  {
+    "key": "B2W2_messages_common_0008_0357",
+    "original": "エリートトレーナー　おとこ",
+    "translation": "精英训练家",
+    "index": 357
+  },
+  {
+    "key": "B2W2_messages_common_0008_0358",
+    "original": "スキンヘッズ",
+    "translation": "光头男",
+    "index": 358
+  },
+  {
+    "key": "B2W2_messages_common_0008_0359",
+    "original": "いせきマニア",
+    "translation": "遗迹迷",
+    "index": 359
+  },
+  {
+    "key": "B2W2_messages_common_0008_0360",
+    "original": "カラテおう",
+    "translation": "空手道王",
+    "index": 360
+  },
+  {
+    "key": "B2W2_messages_common_0008_0361",
+    "original": "おぼっちゃま",
+    "translation": "富家少爷",
+    "index": 361
+  },
+  {
+    "key": "B2W2_messages_common_0008_0362",
+    "original": "サイキッカー　おとこ",
+    "translation": "男超能力者",
+    "index": 362
+  },
+  {
+    "key": "B2W2_messages_common_0008_0363",
+    "original": "ミニスカート",
+    "translation": "迷你裙",
+    "index": 363
+  },
+  {
+    "key": "B2W2_messages_common_0008_0364",
+    "original": "バトルガール",
+    "translation": "对战女孩",
+    "index": 364
+  },
+  {
+    "key": "B2W2_messages_common_0008_0365",
+    "original": "おとなのおねえさん",
+    "translation": "大姐姐",
+    "index": 365
+  },
+  {
+    "key": "B2W2_messages_common_0008_0366",
+    "original": "エリートトレーナー　おんな",
+    "translation": "精英训练家",
+    "index": 366
+  },
+  {
+    "key": "B2W2_messages_common_0008_0367",
+    "original": "アイドル",
+    "translation": "偶像",
+    "index": 367
+  },
+  {
+    "key": "B2W2_messages_common_0008_0368",
+    "original": "マダム",
+    "translation": "女士",
+    "index": 368
+  },
+  {
+    "key": "B2W2_messages_common_0008_0369",
+    "original": "カウガール",
+    "translation": "牛仔少女",
+    "index": 369
+  },
+  {
+    "key": "B2W2_messages_common_0008_0370",
+    "original": "おじょうさま",
+    "translation": "千金小姐",
+    "index": 370
+  },
+  {
+    "key": "B2W2_messages_common_0008_0371",
+    "original": "ブラック．",
+    "translation": "布莱克．",
+    "index": 371
+  }
+]

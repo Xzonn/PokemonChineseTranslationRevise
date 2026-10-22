@@ -1,0 +1,404 @@
+[
+  {
+    "key": "B2W2_messages_script_0353_0000",
+    "original": "[0100,0001]『この　ふね……\\f\n\nなんで　つめたいんだよ？\\f\n",
+    "translation": "[0100,0001]：这船……\\f\n\n为什么这么冷呢？\\f\n",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_script_0353_0001",
+    "original": "チェレン『それに……\\f\n",
+    "translation": "黑连：而且……\\f\n",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_script_0353_0002",
+    "original": "ふるい　ふねに　みせかけているけれど\nそんなわけ　ないよね……\\f\n",
+    "translation": "还伪装成了古旧帆船，\n不会吧……\\f\n",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_script_0353_0003",
+    "original": "プラズマだん『どうでも　いいだろ\nコテンパンに　される　おまえらには！\\f\n",
+    "translation": "等离子队：这和你们这些\n马上要挂的人没关系！\\f\n",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_script_0353_0004",
+    "original": "[0100,0001]『……オマエら\nプラズマだんの　アジトかよ\\f\n",
+    "translation": "[0100,0001]：……这是你们\n等离子队的基地吗？\\f\n",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_script_0353_0005",
+    "original": "プラズマだん『せいかーい！\\f\n\nだから　このとおり！\\f\n",
+    "translation": "等离子队：没错！\\f\n\n你猜对了！\\f\n",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_script_0353_0006",
+    "original": "こんなに　いるんだぜ！\\f\n",
+    "translation": "我们还有这么多人！\\f\n",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_script_0353_0007",
+    "original": "[0100,0001]『……これで　ぜんいんか？\nもっと　でてきても　いいんだぜ\\f\n",
+    "translation": "[0100,0001]：……就这些人吗？\n再来一点也没关系啊。\\f\n",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_script_0353_0008",
+    "original": "プラズマだん『ははは！　つよがるな！\\f\n\nよーし！\nこいつらを　ボコボコに　するぞ！\\r\n\nプラーズマー！\\f\n",
+    "translation": "等离子队：哈哈哈！别逞强了！\\f\n\n好！\n把这些家伙解决了吧！\\r\n\n等离子！\\f\n",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_script_0353_0009",
+    "original": "[0100,0001]『……いっておく\\f\n\nオレは　いまから　いかるぜッ！！\\f\n",
+    "translation": "[0100,0001]：……我先说好。\\f\n\n我马上就要怒了！！\\f\n",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_script_0353_0010",
+    "original": "プラズマだん『まずは　おまえだ！\\f\n",
+    "translation": "等离子队：首先是你！\\f\n",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_script_0353_0011",
+    "original": "プラズマだん『つぎだ　つぎ！\nもう　どんどん　いっちゃって！！\\f\n",
+    "translation": "等离子队：继续继续！\n继续上啊！！\\f\n",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_script_0353_0012",
+    "original": "プラズマだん『いけ　いけ！\\f\n\nだれか　おれの　かわりに\nこいつらを　やっつけてくれよ！",
+    "translation": "等离子队：上啊上啊！\\f\n\n有人代替我\n解决他们吗！",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_script_0353_0013",
+    "original": "プラズマだん『おれの　でばんだー！\nちがう！　ヤブクロンの　でばんだー！\\f\n",
+    "translation": "等离子队：到我出场了！\n不对！到破破袋出场了！\\f\n",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_script_0353_0014",
+    "original": "プラズマだん『なに　こいつ……！\\f\n\n２ねんまえ　おれたちの　ジャマをした\nあの　トレーナー　みたいだ……\\f\n",
+    "translation": "等离子队：什么，这家伙……\\f\n\n就像是两年前妨碍我们的\n那个训练家一样……\\f\n",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_script_0353_0015",
+    "original": "プラズマだん『なに　こいつ……！\\f\n\n２ねんまえ　おれたちの　ジャマをした\nあの　トレーナー　みたいだ……",
+    "translation": "等离子队：什么，这家伙……\\f\n\n就像是两年前妨碍我们的\n那个训练家一样……",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_script_0353_0016",
+    "original": "プラズマだん『ちっ！\n２ｖｓ１で　やっちまうぞ！\\f\n",
+    "translation": "等离子队：哼！\n２ｖｓ１干掉这家伙！\\f\n",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_script_0353_0017",
+    "original": "チェレン『[0100,0000]！\\f\n\nぼくらの　コンビネーションを\nみせたいから　てつだってくれるかな\\f\n",
+    "translation": "黑连：[0100,0000]！\\f\n\n他们想见识一下我们的配合，\n能帮帮忙吗？\\f\n",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_script_0353_0018",
+    "original": "チェレン『ありがとう！\nほんとうに　つよくなったね！\\f\n\nつぎは　[0100,0001]に\nちからを　かして　あげて！\\f\n",
+    "translation": "黑连：谢谢！\n你真的变强了啊！\\f\n\n接下来去帮\n[0100,0001]吧！\\f\n",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_script_0353_0019",
+    "original": "チェレン『かずだけ　おおくて\nほんとうに　メンドー　なんだから！",
+    "translation": "黑连：就是数量多，\n还真是挺麻烦的！",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_script_0353_0020",
+    "original": "プラズマだん『おまえ　おぼえてるぞ！\nタチワキでの　うらみを　はらす！\\f\n\nほら！　ジムリーダーと　まとめて\nたおしてやるから　かんねん　しな！",
+    "translation": "等离子队：我记得你！\n立涌市的帐我还没找你算呢！\\f\n\n我要把你和道馆馆主都干掉，\n受死吧！",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_script_0353_0021",
+    "original": "プラズマだん『ジムリーダーも\nムカツクが……　おまえも\\r\n\nしんそこ　にくったらしい　ガキだな！",
+    "translation": "等离子队：道馆馆主也够\n烦人的……但是你也是个\\r\n\n让人恨到牙痒痒的小鬼！",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_script_0353_0022",
+    "original": "プラズマだん『コイツ……\nつよいというか　こわい！\\r\n\nほんきで　おこってる！",
+    "translation": "等离子队：这家伙……\n不光强，而且可怕！\\r\n\n真的在发怒啊！",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_script_0353_0023",
+    "original": "プラズマだん『ほら　ほらー！\\f\n\nオイラたち　こんなに　いるんだから\nさっさと　こうさん　しちゃいな！！",
+    "translation": "等离子队：喂喂喂！\\f\n\n你看我们有那么多人，\n还是赶紧投降吧！！",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_script_0353_0024",
+    "original": "プラズマだん『……ぐぬぬ\nガキの　くせに　つよいのな！",
+    "translation": "等离子队：……唔唔，\n小毛孩也这么强啊！",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_script_0353_0025",
+    "original": "プラズマだん『あの　ヤロウ\nひっし　すぎるだろ……！\\f\n\nハリーセンみたいな　\nトゲトゲあたま　してるくせに！",
+    "translation": "等离子队：那家伙也太\n拼命了吧……\\f\n\n发型还搞得像\n千针鱼一样！",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_script_0353_0026",
+    "original": "プラズマだん『おまえら\nひっし　すぎるだろ……！",
+    "translation": "等离子队：你们也\n太拼命了吧……",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_script_0353_0027",
+    "original": "プラズマだん『おれは　まけてない！\\f\n\nというか　ポケモン　もらっていない！",
+    "translation": "等离子队：我是不会输的！\\f\n\n话说我没带宝可梦！",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_script_0353_0028",
+    "original": "プラズマだん『なんだと？\\f\n\nまた　ジムリーダーに\nじゃま　されちゃうのか？",
+    "translation": "等离子队：什么？\\f\n\n道馆馆主又来\n碍事了？",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_script_0353_0029",
+    "original": "プラズマだん『あっさり　まけた……\\f\n\n２ねんも　ポケモンを　いじめ……\nいや　きたえたと　いうのに！",
+    "translation": "等离子队：完败……\\f\n\n我这两年都在欺凌……\n啊不，锻炼宝可梦啊！",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_script_0353_0030",
+    "original": "プラズマだん『……グスン！\nまた　さくせんしっぱい　するかも",
+    "translation": "等离子队：……可恶！\n好像又要失败了。",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_script_0353_0031",
+    "original": "[0100,0001]『よゆうだな\nじゃ　チェレンさんを　サポートしなッ",
+    "translation": "[0100,0001]：轻松啊，\n好了，快去帮黑连先生吧。",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_script_0353_0032",
+    "original": "[0100,0001]『さっさと　おわらせるから\nオマエも　ちからを　かせよ！\\f\n\n……５ねんまえ\\f\n\nヒオウギで　チョロネコを\nうばったのは　オマエか？\\f\n",
+    "translation": "[0100,0001]：你也来帮忙吧，\n尽快搞定他们！\\f\n\n……五年前\\f\n\n在桧扇市抢走扒手猫的\n就是你吗？\\f\n",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_script_0353_0033",
+    "original": "[0100,0001]『……ぜんいん　たおしたぜ\\f\n\n……さあ　チョロネコについて\nいろいろ　きかせてもらおうか\\f\n",
+    "translation": "[0100,0001]：……所有人都打倒了。\\f\n\n……好了\n去问问扒手猫的事吧。\\f\n",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_script_0353_0034",
+    "original": "チェレン『そうだね……\nほかにも　しらべたいことが　あるし\\f\n",
+    "translation": "黑连：是啊……\n其他也有事情要调查一下。\\f\n",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_script_0353_0035",
+    "original": "？？？『なにごと　である？\\f\n",
+    "translation": "？？？：什么事？\\f\n",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_script_0353_0036",
+    "original": "チェレン『やれやれ……\\f\n\nあなたは　れいとうコンテナで\nふるえていた　ひと　ですよね\\f\n\nたしか　なまえは　ヴィオ！\\f\n\nこの　ふねで　なにを　するつもりなのか\nおしえて　もらいますよ\\f\n",
+    "translation": "黑连：啊……\\f\n\n你是在冷冻仓库里面\n发抖的人吧。\\f\n\n名字好像是叫维奥！\\f\n\n能告诉我你们想用这艘船\n做什么吗？\\f\n",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_script_0353_0037",
+    "original": "ヴィオ『……おのれ！\\f\n\nわれわれは　いまいちど\nでんせつの　ドラゴンポケモンを\\r\n\nしたがえ　イッシュを　しはいする！\\f\n\nものずきな　トレーナーどもよ！\nすきかってに　させるものか！\\f\n",
+    "translation": "维奥：……混蛋！\\f\n\n我们要\n支配传说中的龙宝可梦，\\r\n\n统治合众地区！\\f\n\n爱管闲事的训练家们！\n你们休想再碍事了！\\f\n",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_script_0353_0038",
+    "original": "ダークトリニティ！\nこいつらを　つれてゆくのだ！\\f\n",
+    "translation": "黑暗铁三角！\n把这些家伙带走！\\f\n",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_script_0353_0039",
+    "original": "ダークトリニティ『いっておくが\nわたしたちは　おまえの……\\f\n",
+    "translation": "黑暗铁三角：先说好，\n我们可不是你的……\\f\n",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_script_0353_0040",
+    "original": "ヴィオ『わかっておる！\nとにかく　はやく　つまみだすのだ！\\f\n",
+    "translation": "维奥：我知道！\n总之快把他们轰出去！\\f\n",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_script_0353_0041",
+    "original": "ダークトリニティ『ということだ\\f\n",
+    "translation": "黑暗铁三角：就是这样了。\\f\n",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_script_0353_0042",
+    "original": "ハッチは　かたく　とじている",
+    "translation": "盖子盖得严严实实的。",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_script_0353_0043",
+    "original": "[0100,0001]『そっちは　まかせた！\nオマエなら　よゆう　だろ\\f\n",
+    "translation": "[0100,0001]：那边交给你了！\n你应该没问题的吧。\\f\n",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_script_0353_0044",
+    "original": "[0100,0001]『……オレは　だいじょうぶ\nなかへの　いりぐちを　さがそう",
+    "translation": "[0100,0001]：我没事，\n快找去船内的入口吧。",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_script_0353_0045",
+    "original": "[0100,0001]『よし！\nこんどこそ　このふねを　しらべるッ！\\f\n\nこないだ　ホドモエで\nヴィオの　やつが　やってきたのは……\\f\n\nあっちから　だったなッ！！\\f\n",
+    "translation": "[0100,0001]：好！\n趁现在调查这艘船吧！\\f\n\n之前在帆巴市，\n维奥那家伙……\\f\n\n好像是从那边来的！！\\f\n",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_script_0353_0046",
+    "original": "……ここだな\\f\n\nよし　いくぞ！\\f\n",
+    "translation": "……是这里吧。\\f\n\n好，上吧！\\f\n",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_script_0353_0047",
+    "original": "[0100,0001]『おい！\nちょっと　きてくれッ！！\\f\n",
+    "translation": "[0100,0001]：喂！\n过来一下！！\\f\n",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_script_0353_0048",
+    "original": "プラズマだん『おまえら！\\f\n\nタラップを　おろしやがった\nごようきみずぎの　なかま　だな！！\\f\n\nくそー！　あしどめようの\nイワパレスまで　どかしやがって！\\f\n\nいくぞ！\nプラーズマー！！\\f\n",
+    "translation": "等离子队：你们！\\f\n\n是那个从扶梯下来的\n泳装训练家的同伴吧！！\\f\n\n可恶！挡路用的岩殿居蟹\n也被移开了！\\f\n\n上吧！\n等离子！！\\f\n",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_script_0353_0049",
+    "original": "プラズマだん『しまった！\nハッチが　しまっていない！\\f\n",
+    "translation": "等离子队：糟糕！\n打不过啊！\\f\n",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_script_0353_0050",
+    "original": "プラズマだん『しらないよ！\nオマエの　チョロネコなんか！！",
+    "translation": "等离子队：我不知道\n你的扒手猫啊！！",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_script_0353_0051",
+    "original": "ぐう……\nぐぐう……\\f\n\nどうやら　ねているようだ",
+    "translation": "咕……\n咕咕……\\f\n\n好像是睡着了。",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_script_0353_0052",
+    "original": "プラズマだん『そらは　ひろいね",
+    "translation": "等离子队：天空好广阔啊。",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_script_0353_0053",
+    "original": "プラズマだん『しってたよ……\\f\n\nゲーチスさまに　つかわれていた\nそんなこと　しってたよ……\\f\n\nだけど　ここには\nなかまが　いたんだもん……",
+    "translation": "等离子队：我知道……\\f\n\n我知道我们只是被\n魁奇思大人利用了……\\f\n\n但是这里有\n我的同伴……",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_script_0353_0054",
+    "original": "しんにゅうしゃ　なんだよ！",
+    "translation": "入侵者！",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_script_0353_0055",
+    "original": "とにかく　とおせよー！",
+    "translation": "总之快让开！",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_script_0353_0056",
+    "original": "みはりを　サボろうと\nいいかげんなこと　いうなよ！",
+    "translation": "巡逻偷懒，\n就别找借口了！",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_script_0353_0057",
+    "original": "で　で　で　タラップを　おろした\nみずぎヤロウは　みつかったのか？",
+    "translation": "从、从从从扶梯下来的\n泳衣男找到了吗？",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_script_0353_0058",
+    "original": "おなじ　ポケモンでも\nともにいる　トレーナーに　よって\\r\n\nだせる　つよさは　ことなる……\\f\n\nおもしろい！\nひじょうに　おもしろい！\\f\n\nさあ　あなた！\nしばし　つきあうのですっ！",
+    "translation": "同样的宝可梦，\n不一样的训练家所发挥的\\r\n\n力量也会不一样……\\f\n\n有意思！\n真是太有意思了！\\f\n\n好了！\n你能陪我一会儿吗？",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_script_0353_0059",
+    "original": "あなたと　ポケモンとの　あいだに\nそんざいする　みえない　ちから……\\r\n\nこんどこそ　みきわめます！\\f\n",
+    "translation": "你和你的宝可梦之间\n存在一种看不见的力量……\\r\n\n这次我要认真看一下！\\f\n",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_script_0353_0060",
+    "original": "わざわざ　ここまで\nあしを　はこんだというのに……\\r\n\nつれない　ひと　ですね",
+    "translation": "我特意跑到\n这里来……\\r\n\n真是个冷漠的人啊。",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_script_0353_0061",
+    "original": "さあ　あなた！\nしばし　つきあうのですっ！",
+    "translation": "好了！\n你就陪我一下吧！",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_script_0353_0062",
+    "original": "あなたと　ポケモンが\nみてきたもの　かんじたもの……\\r\n\nそれは　あなたたち「だけ」の　ものか\\f\n\nよければ　また\nポケモンしょうぶを　してください\\f\n\nあなたと　むきあえば　これから\nなにを　すべきか　みえそうです！",
+    "translation": "你和你的宝可梦看到的东西，\n感受到的东西……\\r\n\n这是只属于你们的东西。\\f\n\n可以的话，\n再来和我的宝可梦对战吧。\\f\n\n和你交手，我仿佛能看到\n今后我将何去何从！",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_script_0353_0063",
+    "original": "おいおい",
+    "translation": "喂喂。",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_script_0353_0064",
+    "original": "ウソだろ？",
+    "translation": "假的吧。",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_script_0353_0065",
+    "original": "……やばい",
+    "translation": "……危险。",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_script_0353_0066",
+    "original": "どうする？",
+    "translation": "怎么办？",
+    "index": 66
+  }
+]

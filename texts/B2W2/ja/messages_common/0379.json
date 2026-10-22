@@ -1,0 +1,680 @@
+[
+  {
+    "key": "B2W2_messages_common_0379_0000",
+    "original": "なまえ",
+    "translation": "なまえ",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0379_0001",
+    "original": "　",
+    "translation": "　",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0379_0002",
+    "original": "せいかく",
+    "translation": "せいかく",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0379_0003",
+    "original": "ずかん",
+    "translation": "ずかん",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0379_0004",
+    "original": "おこづかい",
+    "translation": "おこづかい",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0379_0005",
+    "original": "ＩＤＮｏ．",
+    "translation": "ＩＤＮｏ．",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0379_0006",
+    "original": "プレイじかん",
+    "translation": "プレイじかん",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0379_0007",
+    "original": "ぼうけんを　はじめたとき",
+    "translation": "ぼうけんを　はじめたとき",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0379_0008",
+    "original": "はじめての　でんどういり",
+    "translation": "はじめての　でんどういり",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0379_0009",
+    "original": "つうしん　かいすう",
+    "translation": "つうしん　かいすう",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0379_0010",
+    "original": "つうしん　たいせん",
+    "translation": "つうしん　たいせん",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0379_0011",
+    "original": "つうしん　たいせん　かち",
+    "translation": "つうしん　たいせん　かち",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0379_0012",
+    "original": "つうしん　たいせん　まけ",
+    "translation": "つうしん　たいせん　まけ",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0379_0013",
+    "original": "つうしん　こうかん",
+    "translation": "つうしん　こうかん",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0379_0014",
+    "original": "とびだしてきた　ポケモンの　かず",
+    "translation": "とびだしてきた　ポケモンの　かず",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0379_0015",
+    "original": "トレーナーと　めが　あった　かいすう",
+    "translation": "トレーナーと　めが　あった　かいすう",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0379_0016",
+    "original": "すれちがった　にんずう",
+    "translation": "すれちがった　にんずう",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0379_0017",
+    "original": "フィーリングチェック",
+    "translation": "フィーリングチェック",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0379_0018",
+    "original": "つかえる　デルパワー",
+    "translation": "つかえる　デルパワー",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0379_0019",
+    "original": "ミュージカル　さんか　かいすう",
+    "translation": "ミュージカル　さんか　かいすう",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0379_0020",
+    "original": "ポケシフター　ハイスコア",
+    "translation": "ポケシフター　ハイスコア",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0379_0021",
+    "original": "バトルけんてい　ハイスコア",
+    "translation": "バトルけんてい　ハイスコア",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0379_0022",
+    "original": "フェスミッション　クリアすう",
+    "translation": "フェスミッション　クリアすう",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0379_0023",
+    "original": "ポケウッド　さつえい　かいすう",
+    "translation": "ポケウッド　さつえい　かいすう",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0379_0024",
+    "original": "ＰＷＴ　ゆうしょう　かいすう",
+    "translation": "ＰＷＴ　ゆうしょう　かいすう",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0379_0025",
+    "original": "[0139,0007]に",
+    "translation": "[0139,0007]に",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0379_0026",
+    "original": "あんないした　ひとの　かず",
+    "translation": "あんないした　ひとの　かず",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0379_0027",
+    "original": "：",
+    "translation": "：",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0379_0028",
+    "original": "－－－－年 －－月 －－日 －－時 －－分",
+    "translation": "－－－－年 －－月 －－日 －－時 －－分",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0379_0029",
+    "original": "ーー：ーー",
+    "translation": "ーー：ーー",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0379_0030",
+    "original": "もどる",
+    "translation": "もどる",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0379_0031",
+    "original": "タッチで　めくる",
+    "translation": "タッチで　めくる",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0379_0032",
+    "original": "サインを　かく",
+    "translation": "サインを　かく",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0379_0033",
+    "original": "トレーナーカードに\nサインを　かきますか？",
+    "translation": "トレーナーカードに\nサインを　かきますか？",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0379_0034",
+    "original": "いま　かかれている　サインは\nきえますが　よろしいですか？",
+    "translation": "いま　かかれている　サインは\nきえますが　よろしいですか？",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0379_0035",
+    "original": "がんばりや",
+    "translation": "がんばりや",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0379_0036",
+    "original": "さみしがり",
+    "translation": "さみしがり",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0379_0037",
+    "original": "ゆうかん",
+    "translation": "ゆうかん",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0379_0038",
+    "original": "いじっぱり",
+    "translation": "いじっぱり",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0379_0039",
+    "original": "やんちゃ",
+    "translation": "やんちゃ",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0379_0040",
+    "original": "ずぶとい",
+    "translation": "ずぶとい",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0379_0041",
+    "original": "すなお",
+    "translation": "すなお",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0379_0042",
+    "original": "のんき",
+    "translation": "のんき",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0379_0043",
+    "original": "わんぱく",
+    "translation": "わんぱく",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0379_0044",
+    "original": "のうてんき",
+    "translation": "のうてんき",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0379_0045",
+    "original": "おくびょう",
+    "translation": "おくびょう",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0379_0046",
+    "original": "せっかち",
+    "translation": "せっかち",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0379_0047",
+    "original": "まじめ",
+    "translation": "まじめ",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0379_0048",
+    "original": "ようき",
+    "translation": "ようき",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0379_0049",
+    "original": "むじゃき",
+    "translation": "むじゃき",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0379_0050",
+    "original": "ひかえめ",
+    "translation": "ひかえめ",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0379_0051",
+    "original": "おっとり",
+    "translation": "おっとり",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_common_0379_0052",
+    "original": "れいせい",
+    "translation": "れいせい",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_common_0379_0053",
+    "original": "てれや",
+    "translation": "てれや",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_common_0379_0054",
+    "original": "うっかりや",
+    "translation": "うっかりや",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_common_0379_0055",
+    "original": "おだやか",
+    "translation": "おだやか",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_common_0379_0056",
+    "original": "おとなしい",
+    "translation": "おとなしい",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_common_0379_0057",
+    "original": "なまいき",
+    "translation": "なまいき",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_common_0379_0058",
+    "original": "しんちょう",
+    "translation": "しんちょう",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_common_0379_0059",
+    "original": "きまぐれ",
+    "translation": "きまぐれ",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_common_0379_0060",
+    "original": "[0204,0000]",
+    "translation": "[0204,0000]",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_common_0379_0061",
+    "original": "[0206,0000]円",
+    "translation": "[0206,0000]円",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_common_0379_0062",
+    "original": "[0203,0000]年 [0201,0001]月 [0201,0002]日",
+    "translation": "[0203,0000]年 [0201,0001]月 [0201,0002]日",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_common_0379_0063",
+    "original": "[0203,0000]年 [0201,0001]月 [0201,0002]日 [0201,0003]時 [0201,0004]分",
+    "translation": "[0203,0000]年 [0201,0001]月 [0201,0002]日 [0201,0003]時 [0201,0004]分",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_common_0379_0064",
+    "original": "[0202,0000]ひき",
+    "translation": "[0202,0000]ひき",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_common_0379_0065",
+    "original": "ヒオウギシティ　ジムリーダー\nチェレン",
+    "translation": "ヒオウギシティ　ジムリーダー\nチェレン",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_common_0379_0066",
+    "original": "しんりを　もとめる　もの",
+    "translation": "しんりを　もとめる　もの",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_common_0379_0067",
+    "original": "みんなの　ゆめは　それぞれ　ちがう\nきみは　きみが　したいことを　さがせ",
+    "translation": "みんなの　ゆめは　それぞれ　ちがう\nきみは　きみが　したいことを　さがせ",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_common_0379_0068",
+    "original": "タチワキシティ　ジムリーダー\nホミカ",
+    "translation": "タチワキシティ　ジムリーダー\nホミカ",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_common_0379_0069",
+    "original": "ポイズンライフ　ポイズンライブ！",
+    "translation": "ポイズンライフ　ポイズンライブ！",
+    "index": 69
+  },
+  {
+    "key": "B2W2_messages_common_0379_0070",
+    "original": "ともだちのため　ポケモンのため\nノー！　というのも　やさしさでしょ！",
+    "translation": "ともだちのため　ポケモンのため\nノー！　というのも　やさしさでしょ！",
+    "index": 70
+  },
+  {
+    "key": "B2W2_messages_common_0379_0071",
+    "original": "ヒウンシティ　ジムリーダー\nアーティ",
+    "translation": "ヒウンシティ　ジムリーダー\nアーティ",
+    "index": 71
+  },
+  {
+    "key": "B2W2_messages_common_0379_0072",
+    "original": "モスト　インセクト　アーティスト",
+    "translation": "モスト　インセクト　アーティスト",
+    "index": 72
+  },
+  {
+    "key": "B2W2_messages_common_0379_0073",
+    "original": "あー　そーだねー　キミ\nむしポケモン　つかいなよ",
+    "translation": "あー　そーだねー　キミ\nむしポケモン　つかいなよ",
+    "index": 73
+  },
+  {
+    "key": "B2W2_messages_common_0379_0074",
+    "original": "ライモンシティ　ジムリーダー\nカミツレ",
+    "translation": "ライモンシティ　ジムリーダー\nカミツレ",
+    "index": 74
+  },
+  {
+    "key": "B2W2_messages_common_0379_0075",
+    "original": "シャイニング　ビューティ",
+    "translation": "シャイニング　ビューティ",
+    "index": 75
+  },
+  {
+    "key": "B2W2_messages_common_0379_0076",
+    "original": "あなたじしんが　まぶしければ\nしぜんと　まわりも　かがやくわ！",
+    "translation": "あなたじしんが　まぶしければ\nしぜんと　まわりも　かがやくわ！",
+    "index": 76
+  },
+  {
+    "key": "B2W2_messages_common_0379_0077",
+    "original": "ホドモエシティ　ジムリーダー\nヤーコン",
+    "translation": "ホドモエシティ　ジムリーダー\nヤーコン",
+    "index": 77
+  },
+  {
+    "key": "B2W2_messages_common_0379_0078",
+    "original": "アンダーグラウンド　ボス",
+    "translation": "アンダーグラウンド　ボス",
+    "index": 78
+  },
+  {
+    "key": "B2W2_messages_common_0379_0079",
+    "original": "じぶんを　だますなよ！\nしょうじきに　いきるのが　いちばんだ",
+    "translation": "じぶんを　だますなよ！\nしょうじきに　いきるのが　いちばんだ",
+    "index": 79
+  },
+  {
+    "key": "B2W2_messages_common_0379_0080",
+    "original": "フキヨセシティ　ジムリーダー\nフウロ",
+    "translation": "フキヨセシティ　ジムリーダー\nフウロ",
+    "index": 80
+  },
+  {
+    "key": "B2W2_messages_common_0379_0081",
+    "original": "おおぞらの　ぶっとびガール",
+    "translation": "おおぞらの　ぶっとびガール",
+    "index": 81
+  },
+  {
+    "key": "B2W2_messages_common_0379_0082",
+    "original": "そらを　みあげるのは　あこがれ！\nとぶには　プラス　こうどう　だよ！",
+    "translation": "そらを　みあげるのは　あこがれ！\nとぶには　プラス　こうどう　だよ！",
+    "index": 82
+  },
+  {
+    "key": "B2W2_messages_common_0379_0083",
+    "original": "ソウリュウシティ　ジムリーダー\nシャガ",
+    "translation": "ソウリュウシティ　ジムリーダー\nシャガ",
+    "index": 83
+  },
+  {
+    "key": "B2W2_messages_common_0379_0084",
+    "original": "スパルタン　メイヤー",
+    "translation": "スパルタン　メイヤー",
+    "index": 84
+  },
+  {
+    "key": "B2W2_messages_common_0379_0085",
+    "original": "まっすぐな　こころの　トレーナーよ\nしなやかで　あれ！　しなやかで！",
+    "translation": "まっすぐな　こころの　トレーナーよ\nしなやかで　あれ！　しなやかで！",
+    "index": 85
+  },
+  {
+    "key": "B2W2_messages_common_0379_0086",
+    "original": "セイガイハシティ　ジムリーダー\nシズイ",
+    "translation": "セイガイハシティ　ジムリーダー\nシズイ",
+    "index": 86
+  },
+  {
+    "key": "B2W2_messages_common_0379_0087",
+    "original": "うみよりも　うみな　おとこ！",
+    "translation": "うみよりも　うみな　おとこ！",
+    "index": 87
+  },
+  {
+    "key": "B2W2_messages_common_0379_0088",
+    "original": "じんせいを　あらなみに　たとえるのも\nちんぷだが　おはん　ながされるなよ！",
+    "translation": "じんせいを　あらなみに　たとえるのも\nちんぷだが　おはん　ながされるなよ！",
+    "index": 88
+  },
+  {
+    "key": "B2W2_messages_common_0379_0089",
+    "original": "ベーシックバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　かくとく",
+    "translation": "ベーシックバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　かくとく",
+    "index": 89
+  },
+  {
+    "key": "B2W2_messages_common_0379_0090",
+    "original": "ひとからもらった　レベル２０までの\nポケモンが　いうことをきいてくれる",
+    "translation": "ひとからもらった　レベル２０までの\nポケモンが　いうことをきいてくれる",
+    "index": 90
+  },
+  {
+    "key": "B2W2_messages_common_0379_0091",
+    "original": "",
+    "translation": "",
+    "index": 91
+  },
+  {
+    "key": "B2W2_messages_common_0379_0092",
+    "original": "トキシックバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　かくとく",
+    "translation": "トキシックバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　かくとく",
+    "index": 92
+  },
+  {
+    "key": "B2W2_messages_common_0379_0093",
+    "original": "ひとからもらった　レベル３０までの\nポケモンが　いうことをきいてくれる",
+    "translation": "ひとからもらった　レベル３０までの\nポケモンが　いうことをきいてくれる",
+    "index": 93
+  },
+  {
+    "key": "B2W2_messages_common_0379_0094",
+    "original": "",
+    "translation": "",
+    "index": 94
+  },
+  {
+    "key": "B2W2_messages_common_0379_0095",
+    "original": "ビートルバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　かくとく",
+    "translation": "ビートルバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　かくとく",
+    "index": 95
+  },
+  {
+    "key": "B2W2_messages_common_0379_0096",
+    "original": "ひとからもらった　レベル４０までの\nポケモンが　いうことをきいてくれる",
+    "translation": "ひとからもらった　レベル４０までの\nポケモンが　いうことをきいてくれる",
+    "index": 96
+  },
+  {
+    "key": "B2W2_messages_common_0379_0097",
+    "original": "",
+    "translation": "",
+    "index": 97
+  },
+  {
+    "key": "B2W2_messages_common_0379_0098",
+    "original": "ボルトバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　かくとく",
+    "translation": "ボルトバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　かくとく",
+    "index": 98
+  },
+  {
+    "key": "B2W2_messages_common_0379_0099",
+    "original": "ひとからもらった　レベル５０までの\nポケモンが　いうことをきいてくれる",
+    "translation": "ひとからもらった　レベル５０までの\nポケモンが　いうことをきいてくれる",
+    "index": 99
+  },
+  {
+    "key": "B2W2_messages_common_0379_0100",
+    "original": "",
+    "translation": "",
+    "index": 100
+  },
+  {
+    "key": "B2W2_messages_common_0379_0101",
+    "original": "クエイクバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　かくとく",
+    "translation": "クエイクバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　かくとく",
+    "index": 101
+  },
+  {
+    "key": "B2W2_messages_common_0379_0102",
+    "original": "ひとからもらった　レベル６０までの\nポケモンが　いうことをきいてくれる",
+    "translation": "ひとからもらった　レベル６０までの\nポケモンが　いうことをきいてくれる",
+    "index": 102
+  },
+  {
+    "key": "B2W2_messages_common_0379_0103",
+    "original": "",
+    "translation": "",
+    "index": 103
+  },
+  {
+    "key": "B2W2_messages_common_0379_0104",
+    "original": "ジェットバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　かくとく",
+    "translation": "ジェットバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　かくとく",
+    "index": 104
+  },
+  {
+    "key": "B2W2_messages_common_0379_0105",
+    "original": "ひとからもらった　レベル７０までの\nポケモンが　いうことをきいてくれる",
+    "translation": "ひとからもらった　レベル７０までの\nポケモンが　いうことをきいてくれる",
+    "index": 105
+  },
+  {
+    "key": "B2W2_messages_common_0379_0106",
+    "original": "",
+    "translation": "",
+    "index": 106
+  },
+  {
+    "key": "B2W2_messages_common_0379_0107",
+    "original": "レジェンドバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　かくとく",
+    "translation": "レジェンドバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　かくとく",
+    "index": 107
+  },
+  {
+    "key": "B2W2_messages_common_0379_0108",
+    "original": "ひとからもらった　レベル８０までの\nポケモンが　いうことをきいてくれる",
+    "translation": "ひとからもらった　レベル８０までの\nポケモンが　いうことをきいてくれる",
+    "index": 108
+  },
+  {
+    "key": "B2W2_messages_common_0379_0109",
+    "original": "",
+    "translation": "",
+    "index": 109
+  },
+  {
+    "key": "B2W2_messages_common_0379_0110",
+    "original": "ウェーブバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　かくとく",
+    "translation": "ウェーブバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　かくとく",
+    "index": 110
+  },
+  {
+    "key": "B2W2_messages_common_0379_0111",
+    "original": "ひとからもらった　すべての\nポケモンが　いうことをきいてくれる",
+    "translation": "ひとからもらった　すべての\nポケモンが　いうことをきいてくれる",
+    "index": 111
+  },
+  {
+    "key": "B2W2_messages_common_0379_0112",
+    "original": "",
+    "translation": "",
+    "index": 112
+  }
+]

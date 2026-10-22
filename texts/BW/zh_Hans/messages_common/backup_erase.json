@@ -1,0 +1,20 @@
+[
+  {
+    "key": "BW_messages_common_0004_0000",
+    "original": "すべての　セーブデータエリアを\nしょうきょ　しますか？",
+    "translation": "要删除所有的记录内容吗？",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0004_0001",
+    "original": "しょうきょした　データは\nもとに　もどせません\\f\nそれでも　セーブデータエリアを\nしょうきょ　しますか？",
+    "translation": "删除的记录\n无法复原。\\f\n即使这样也\n确定要删除记录内容吗？",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0004_0002",
+    "original": "しょうきょ　しています\nしばらく　おまちください",
+    "translation": "删除中，\n请稍等。",
+    "index": 2
+  }
+]

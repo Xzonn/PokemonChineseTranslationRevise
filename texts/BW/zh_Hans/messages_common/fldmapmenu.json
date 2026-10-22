@@ -1,0 +1,116 @@
+[
+  {
+    "key": "BW_messages_common_0035_0000",
+    "original": "▲",
+    "translation": "▲",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0035_0001",
+    "original": "ずかん",
+    "translation": "图鉴",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0035_0002",
+    "original": "ポケモン",
+    "translation": "宝可梦",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0035_0003",
+    "original": "バッグ",
+    "translation": "包包",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0035_0004",
+    "original": "じぶん",
+    "translation": "自己",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0035_0005",
+    "original": "レポート",
+    "translation": "记录",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0035_0006",
+    "original": "せってい",
+    "translation": "设置",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0035_0007",
+    "original": "　",
+    "translation": "　",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0035_0008",
+    "original": "チャット",
+    "translation": "闲谈",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0035_0009",
+    "original": "　",
+    "translation": "　",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0035_0010",
+    "original": "ずかんを　せんたくしました",
+    "translation": "选择了图鉴。",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0035_0011",
+    "original": "ポケモンステータスを　せんたくしました",
+    "translation": "选择了宝可梦的状态。",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0035_0012",
+    "original": "バッグを　せんたくしました",
+    "translation": "选择了包包。",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0035_0013",
+    "original": "トレーナーカードを　せんたくしました",
+    "translation": "选择了训练家卡片。",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0035_0014",
+    "original": "レポートを　せんたくしました",
+    "translation": "选择了记录。",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0035_0015",
+    "original": "せっていを　せんたくしました",
+    "translation": "选择了设置。",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0035_0016",
+    "original": "ポケモンレポートに　かきこんでいます",
+    "translation": "正在写入记录。",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0035_0017",
+    "original": "ポケモンレポートに\nしっかり　かきのこした！",
+    "translation": "完好地写下了记录！",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0035_0018",
+    "original": "つうしんちゅうは　レポートを　かけません",
+    "translation": "连接中，无法写入记录。",
+    "index": 18
+  }
+]

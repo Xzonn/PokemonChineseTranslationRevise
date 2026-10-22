@@ -1,0 +1,44 @@
+[
+  {
+    "key": "B2W2_messages_common_0035_0000",
+    "original": "[0102,0000]を　グッズで\nドレスアップ　しましょう！",
+    "translation": "用饰品为[0102,0000]\n打扮吧！",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0035_0001",
+    "original": "ドレスアップは\nこれで　よろしいですか？",
+    "translation": "打扮好了吗？",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0035_0002",
+    "original": "ほかの　さんかしゃの\nドレスアップを　まっています",
+    "translation": "等待其他参加者的\n打扮……",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0035_0003",
+    "original": "[010A,0000]\n[0131,0001]に　にあう　グッズです",
+    "translation": "[010A,0000]\n适合[0131,0001]的饰品。",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0035_0004",
+    "original": "[0131,0000]に　にあう　グッズを\nせんとうに　ならびかえました",
+    "translation": "按适合[0131,0000]的程度，\n将装饰重新排序。",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0035_0005",
+    "original": "グッズの　ならびの　じゅんばんを\nもとに　もどしました",
+    "translation": "将饰品的排序\n恢复到最初状态。",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0035_0006",
+    "original": "リストから　グッズを　ひきだして\nポケモンに　つけることが　できます",
+    "translation": "可从列表中选择饰品\n让宝可梦穿戴。",
+    "index": 6
+  }
+]

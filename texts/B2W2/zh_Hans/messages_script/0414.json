@@ -1,0 +1,152 @@
+[
+  {
+    "key": "B2W2_messages_script_0414_0000",
+    "original": "[0100,0000]は　デルパワー\n「[011C,0002]」をつかった！\\f\n",
+    "translation": "[0100,0000]使用了传递之力\n“[011C,0002]”！\\f\n",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_script_0414_0001",
+    "original": "「[011C,0002]」の\nこうかが　きれた",
+    "translation": "“[011C,0002]”的\n效果消失了。",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_script_0414_0002",
+    "original": "「[011C,0002]」の\nこうかが　きれた\\f\n",
+    "translation": "“[011C,0002]”的\n效果消失了。\\f\n",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_script_0414_0003",
+    "original": "デルパワーの　じょうたいを\nかくにん　します\\f\n",
+    "translation": "确认传递之力的状态。\\f\n",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_script_0414_0004",
+    "original": "[FF00,0002]せっていしているデルパワー[FF00,0000]",
+    "translation": "[FF00,0002]设定的传递之力[FF00,0000]",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_script_0414_0005",
+    "original": "[FF00,0002][BD02]はつどうちゅうのデルパワー[FF00,0000]",
+    "translation": "[FF00,0002][BD02]发动中的传递之力[FF00,0000]",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_script_0414_0006",
+    "original": "[011C,0000]",
+    "translation": "[011C,0000]",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_script_0414_0007",
+    "original": "[011C,0000][BD03,0008][0201,0001]：[0201,0002]",
+    "translation": "[011C,0000][BD03,0008][0201,0001]：[0201,0002]",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_script_0414_0008",
+    "original": "[0100,0000]は　ポケモンに\nそうぐうしやすくなった！",
+    "translation": "[0100,0000]的遇敌率\n变高了！",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_script_0414_0009",
+    "original": "[0100,0000]は　ポケモンに\nそうぐうしづらくなった！",
+    "translation": "[0100,0000]的遇敌率\n变低了！",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_script_0414_0010",
+    "original": "ポケモンが　タマゴから\nかえりやすくなった！",
+    "translation": "宝可梦的孵化率\n变高了！",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_script_0414_0011",
+    "original": "[0100,0000]の　ポケモンは\nなつきやすくなった！",
+    "translation": "[0100,0000]的宝可梦\n亲密度更容易提升了！",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_script_0414_0012",
+    "original": "フレンドリィショップで\nやすうりが　はじまった！",
+    "translation": "友好商店开始\n大特卖了！",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_script_0414_0013",
+    "original": "[0100,0000]の　[0102,0001]は\nたいりょくが　かいふくした！",
+    "translation": "[0100,0000]的[0102,0001]\n回复了体力！",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_script_0414_0014",
+    "original": "[0100,0000]の　[0102,0001]は\nＰＰが　かいふくした！",
+    "translation": "[0100,0000]的[0102,0001]\n回复了ＰＰ！",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_script_0414_0015",
+    "original": "[0100,0000]の　ポケモンは\nけいけんちを　もらいやすくなった！",
+    "translation": "[0100,0000]的宝可梦\n经验值能获取更多了！",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_script_0414_0016",
+    "original": "[0100,0000]の　ポケモンは\nけいけんちを　もらいづらくなった！",
+    "translation": "[0100,0000]的宝可梦\n经验值获取变少了！",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_script_0414_0017",
+    "original": "[0100,0000]は　おこづかいを\nもらいやすくなった！",
+    "translation": "[0100,0000]的零用钱\n能得到更多了！",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_script_0414_0018",
+    "original": "[0100,0000]は　ポケモンを\nつかまえやすくなった！",
+    "translation": "[0100,0000]的宝可梦收服率\n提升了！",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_script_0414_0019",
+    "original": "---",
+    "translation": "---",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_script_0414_0020",
+    "original": "---",
+    "translation": "---",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_script_0414_0021",
+    "original": "[0100,0000]は　ゆれる　くさむらや\nつちけむりを　みつけやすく　なった！",
+    "translation": "[0100,0000]发现摇动的草和\n飞尘的概率更高了！",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_script_0414_0022",
+    "original": "[0100,0000]は　かくしあなで\nポケモンと　であいやすく　なった！",
+    "translation": "[0100,0000]在隐藏洞穴中\n遇见宝可梦的概率更高了！",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_script_0414_0023",
+    "original": "[0100,0000]は　めずらしい\nポケモンと　であいやすく　なった！",
+    "translation": "[0100,0000]遇见稀有\n宝可梦的概率提升了！",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_script_0414_0024",
+    "original": "[0100,0000]の　ポケモンは\nみんな　げんきに　なった！",
+    "translation": "[0100,0000]的宝可梦\n都恢复了活力！",
+    "index": 24
+  }
+]

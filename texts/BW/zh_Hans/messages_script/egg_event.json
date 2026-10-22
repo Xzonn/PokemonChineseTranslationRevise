@@ -1,0 +1,20 @@
+[
+  {
+    "key": "BW_messages_script_0260_0000",
+    "original": "おや……？\\f\n",
+    "translation": "哦……？\\f\n",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_script_0260_0001",
+    "original": "タマゴが　かえって\n[0101,0000]が　うまれた！",
+    "translation": "蛋孵化成[0101,0000]了！",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_script_0260_0002",
+    "original": "うまれた　[0101,0000]に\nニックネームを　つけますか？",
+    "translation": "要给孵出来的[0101,0000]\n起昵称吗？",
+    "index": 2
+  }
+]

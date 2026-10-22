@@ -1,0 +1,584 @@
+[
+  {
+    "key": "BW_messages_script_0471_0000",
+    "original": "グローバルターミナルへ\nようこそ！\\f\n",
+    "translation": "欢迎来到\n全球终端！\\f\n",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_script_0471_0001",
+    "original": "Ｗｉ－Ｆｉコネクションを\nごりよう　ですか？",
+    "translation": "是否使用\nＷｉ－Ｆｉ连接？",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_script_0471_0002",
+    "original": "それでは　また　おこしください",
+    "translation": "那么，请下次再来。",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_script_0471_0003",
+    "original": "Ｗｉ－Ｆｉ　せつぞくを\nかいし　しますか？",
+    "translation": "是否开始\nＷｉ－Ｆｉ连接？",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_script_0471_0004",
+    "original": "それでは　こちらへ　どうぞ！\\f\n",
+    "translation": "那么，请到这边来！\\f\n",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_script_0471_0005",
+    "original": "グローバルターミナルでは\nＷｉ－Ｆｉコネクションに　せつぞくして\\f\n\nとおくにいる　みしらぬひとと\nつうしんを　つかって\\r\n\nたいせんや　こうかん　などができます\\f\n\nくわしくは　それぞれの　しせつの\nせつめいを　おききください\\f\n",
+    "translation": "您可以在全球终端\n连接上Ｗｉ－Ｆｉ。\\f\n\n与远方的陌生人连接，\n进行对战、交换等互动。\\f\n\n详细内容请听取\n各设施的说明。\\f\n",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_script_0471_0006",
+    "original": "ただいま　じゅんびちゅう　です！\nまた　あとで　おこしください",
+    "translation": "现在正在准备，\n请稍后再来。",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_script_0471_0007",
+    "original": "てもちに　つれていけない\nポケモンが　います",
+    "translation": "您身边携带有\n禁止入内的宝可梦。",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_script_0471_0008",
+    "original": "つうしんエラーが　はっせいしました",
+    "translation": "发生了连接错误。",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_script_0471_0009",
+    "original": "ランダムマッチ",
+    "translation": "随机配对",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_script_0471_0010",
+    "original": "ＧＴＳ",
+    "translation": "ＧＴＳ",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_script_0471_0011",
+    "original": "ミュージカルショット",
+    "translation": "音乐剧照片",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_script_0471_0012",
+    "original": "バトルビデオ",
+    "translation": "对战视频",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_script_0471_0013",
+    "original": "せつめいを　きく",
+    "translation": "听取说明",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_script_0471_0014",
+    "original": "やめる",
+    "translation": "取消",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_script_0471_0015",
+    "original": "ＧＴＳで　ポケモン　こうかんを\nおこないますか？",
+    "translation": "是否要在ＧＴＳ进行\n宝可梦交换？",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_script_0471_0016",
+    "original": "ＧＴＳでは\nとおくにいる　みしらぬひとと\\r\n\nポケモンこうかんが　できます\\f\n\nＧＴＳの　こうかんには\nＧＴＳと　ＧＴＳネゴシエーションの\\r\n\n２しゅるい　あります\\f\n\nそれぞれ　こうかんの　ほうほうが\nかわりますので　ごちゅういください\\f\n",
+    "translation": "您可以在ＧＴＳ\n与远方的陌生人\\r\n\n交换宝可梦。\\f\n\nＧＴＳ的交换方式分为\nＧＴＳ和ＧＴＳ协商两种。\\f\n\n两者的交换方式各不相同，\n请您务必注意。\\f\n",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_script_0471_0017",
+    "original": "ＧＴＳ",
+    "translation": "ＧＴＳ",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_script_0471_0018",
+    "original": "ＧＴＳネゴシエーション",
+    "translation": "ＧＴＳ协商",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_script_0471_0019",
+    "original": "せつめいを　きく",
+    "translation": "听取说明",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_script_0471_0020",
+    "original": "もどる",
+    "translation": "返回",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_script_0471_0021",
+    "original": "ポケモン　グローバル　こうかんを\nしますか？",
+    "translation": "是否要进行\n宝可梦全球交换？",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_script_0471_0022",
+    "original": "こうかん　する",
+    "translation": "交换",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_script_0471_0023",
+    "original": "せつめいを　きく",
+    "translation": "听取说明",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_script_0471_0024",
+    "original": "もどる",
+    "translation": "返回",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_script_0471_0025",
+    "original": "ＧＴＳでは　ポケモンを　あずけること\nポケモンを　さがすことの\\f\n\n２つの　ほうほうで\nポケモンこうかんを　おこないます\\f\n",
+    "translation": "您可以在ＧＴＳ通过\n寄放宝可梦和搜索宝可梦\\r\n这两种方式进行宝可梦的交换。\\f\n",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_script_0471_0026",
+    "original": "くわしい　せつめいを\nごきぼうですか？",
+    "translation": "是否要听取\n详细说明？",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_script_0471_0027",
+    "original": "おきゃくさまが　こうかんに　だしたい\nポケモンを　あずけて　いただきます\\f\n\nそのときに　おきゃくさまが\nほしいポケモンを　おたずねします\\f\n\nおあずかりしている　あいだに\nじょうけんにあう　かたが\\r\n\nみつかったら　こうかんせいりつです\\f\n",
+    "translation": "您可以在这里寄放\n想要交换的宝可梦。\\f\n\n之后，您可以去搜索\n自己想要的宝可梦。\\f\n\n如果在寄放期间\n找到了符合条件的宝可梦，\\r\n\n就能成功进行交换。\\f\n",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_script_0471_0028",
+    "original": "わたしどもが　おあずかりしている\nたくさんのポケモンの　なかから\\f\n\nほしいポケモンを\nさがすことも　できます\\f\n\nそのポケモンと　こうかんするときに\nあずけていたかたの　ほしいポケモンを\\r\n\nかわりに　おあずかりします\\f\n",
+    "translation": "您也可以从\n寄放在我们这里的众多宝可梦中\\r\n搜索自己想要的那一只。\\f\n\n与该宝可梦交换时，\n您需要寄放对方\\r\n\n想要的宝可梦。\\f\n",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_script_0471_0029",
+    "original": "ポケモンを　あずけるって？",
+    "translation": "什么是寄放宝可梦？",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_script_0471_0030",
+    "original": "ポケモンを　さがすって？",
+    "translation": "什么是搜索宝可梦？",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_script_0471_0031",
+    "original": "わかった",
+    "translation": "我知道了",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_script_0471_0032",
+    "original": "ポケモン　グローバル　こうかん\nこうしょうを　かいし　しますか？",
+    "translation": "是否开始\n宝可梦全球交换？",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_script_0471_0033",
+    "original": "こうしょうを　かいし　する",
+    "translation": "开始交换",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_script_0471_0034",
+    "original": "せつめいを　きく",
+    "translation": "听取说明",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_script_0471_0035",
+    "original": "もどる",
+    "translation": "返回",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_script_0471_0036",
+    "original": "ＧＴＳネゴシエーション　では\nどんな　ポケモンを　こうかんしたいか\\r\n\nこうかんじょうけんを　きめて\\f\n\nおなじ　じょうけんの　かたが\nみつかったら\\f\n\nそのかたと　ネゴシエーション\nこうかんを　おこなうことが　できます\\f\n\nこうかんを　おこなうためには\nてもちに　ポケモンが　２ひきいじょう\\r\n\nひつように　なります\\f\n",
+    "translation": "您可以在ＧＴＳ协商中\n决定与哪个宝可梦交换，\\r\n\n以及交换条件。\\f\n\n当找到满足条件的\n宝可梦时，\\r\n您可以与对方进行协商交换。\\f\n\n交换时，\n您身上必须携带有\\r\n\n两只以上的宝可梦。\\f\n",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_script_0471_0037",
+    "original": "くわしい　せつめいを\nごきぼうですか？",
+    "translation": "是否要听取\n详细说明？",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_script_0471_0038",
+    "original": "ネゴシエーションこうかん　とは\nあいてに　さしだしたい\\r\n\nポケモンを　３ひき　えらび\\f\n\nそのあと　あいてが　さしだした\n３ひきの　ポケモンのなかから\\r\n\nほしいポケモンを　１ひき　えらびあう\\r\n\nこうかんの　ことです\\f\n",
+    "translation": "所谓协商交换，\n也就是选择３只\\r\n\n要交换的宝可梦，\\r\n之后从对方提供的３只宝可梦中\\r\n\n互相选择１只自己需要的\\r\n\n并进行交换。\\f\n",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_script_0471_0039",
+    "original": "こうかんじょうけん　には\nこうかんしたい　レベル\\r\n\nほしいポケモン　あげるポケモン　の\\r\n\n３つの　じょうけんが　あります\\f\n\nそれぞれの　こうかんじょうけんが\nいっちしたかたと\\r\n\nこうかんを　することが　できます\\f\n\nまた　いちど　こうかんした　かたと\nまちあわせる　ことができる\\r\n\nまちあわせこうかんも　あります\\f\n",
+    "translation": "交换条件包含\n要交换的等级、\\r\n\n需要的宝可梦、交出的宝可梦等\\r\n\n３个条件。\\f\n\n您可以和互相满足条件的对象\n进行交换。\\f\n\n另外，您还可以与\n曾交换过的对象进行\\r\n\n等候交换。\\f\n",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_script_0471_0040",
+    "original": "ネゴシエーションこうかん　って？",
+    "translation": "协商交换是什么？",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_script_0471_0041",
+    "original": "こうかんじょうけんって？",
+    "translation": "交换条件是什么？",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_script_0471_0042",
+    "original": "わかった",
+    "translation": "我知道了",
+    "index": 42
+  },
+  {
+    "key": "BW_messages_script_0471_0043",
+    "original": "バトルビデオを　みますか？",
+    "translation": "是否要观看对战视频？",
+    "index": 43
+  },
+  {
+    "key": "BW_messages_script_0471_0044",
+    "original": "バトルビデオでは　おてもちの\nバトルレコーダーを　つかって\\f\n\nじぶんで　とった　バトルビデオを\nはっぴょうしたり\\f\n\nほかの　トレーナーの　バトルビデオを\nみる　ことが　できます\\f\n\nみたい　バトルビデオは\nポケモンや　しせつや\\r\n\nにんきランキング　などから\\r\n\nけんさく　することが　できます\\f\n\nまた　おくった　バトルビデオには\n１２ケタの　ナンバーが　つきます\\f\n\nこの　ナンバーを　ともだちに\nおしえる　ことで\\f\n\nじぶんの　バトルビデオを\nともだちに　みせることも　できます\\f\n",
+    "translation": "在对战视频中，您可以使用\n自己的对战记录器\\r\n\n发布自己录制的对战视频。\\f\n\n或者观看其他训练家的对战视频。\\f\n\n您可以从宝可梦、设施、\n人气排行榜中搜索\\r\n\n想要观看的对战视频。\\f\n\n另外，您上传的对战视频\n会得到一个１２位的编号。\\f\n\n您可以将这个编号\n告诉给自己的朋友，\\r\n\n方便他们来看自己的对战视频。\\f\n",
+    "index": 44
+  },
+  {
+    "key": "BW_messages_script_0471_0045",
+    "original": "みる",
+    "translation": "观看",
+    "index": 45
+  },
+  {
+    "key": "BW_messages_script_0471_0046",
+    "original": "せつめいを　きく",
+    "translation": "听取说明",
+    "index": 46
+  },
+  {
+    "key": "BW_messages_script_0471_0047",
+    "original": "もどる",
+    "translation": "返回",
+    "index": 47
+  },
+  {
+    "key": "BW_messages_script_0471_0048",
+    "original": "ミュージカルショットを　みますか？",
+    "translation": "是否要观看音乐剧照片？",
+    "index": 48
+  },
+  {
+    "key": "BW_messages_script_0471_0049",
+    "original": "ミュージカルショットでは　おてもちの\nバトルレコーダーを　つかって\\f\n\nライモンシティの\nポケモンミュージカルで　とった\\r\n\nしゃしんを　はっぴょう　できます\\f\n\nみんなが　とった　しゃしんも\nすきな　ポケモンごとに\\r\n\nみることが　できます\\f\n",
+    "translation": "在音乐剧照片中，您可以\n通过自己的对战记录器\\r\n\n将自己在雷文市的\\r\n\n宝可梦音乐剧上拍摄的照片\\r\n\n进行上传。\\f\n\n同时您也可以观看到\n其他训练家和他们心爱的宝可梦\\r\n\n所拍摄的照片。\\f\n",
+    "index": 49
+  },
+  {
+    "key": "BW_messages_script_0471_0050",
+    "original": "みる",
+    "translation": "观看",
+    "index": 50
+  },
+  {
+    "key": "BW_messages_script_0471_0051",
+    "original": "せつめいを　きく",
+    "translation": "听取说明",
+    "index": 51
+  },
+  {
+    "key": "BW_messages_script_0471_0052",
+    "original": "もどる",
+    "translation": "返回",
+    "index": 52
+  },
+  {
+    "key": "BW_messages_script_0471_0053",
+    "original": "ランダムマッチに\nちょうせん　しますか？",
+    "translation": "是否要挑战\n随机对战？",
+    "index": 53
+  },
+  {
+    "key": "BW_messages_script_0471_0054",
+    "original": "ちょうせんする",
+    "translation": "挑战",
+    "index": 54
+  },
+  {
+    "key": "BW_messages_script_0471_0055",
+    "original": "せつめいを　きく",
+    "translation": "听取说明",
+    "index": 55
+  },
+  {
+    "key": "BW_messages_script_0471_0056",
+    "original": "やめる",
+    "translation": "取消",
+    "index": 56
+  },
+  {
+    "key": "BW_messages_script_0471_0057",
+    "original": "ランダムマッチでは\nとおくにいる　みしらぬひとと\\r\n\nつうしんたいせんが　できます\\f\n\nランダムマッチには\nシングル　ダブル　トリプル\\r\n\nローテーション　シューターの\\r\n\n５つの　たいせんルールと\\f\n\nフリーと　レーティングの\n２つの　モードが　あります\\f\n\nフリーモードは　だれでも\nじゆうに　さんか　できます\\f\n\nレーティングモードは\nゲームシンクせっていを　おこない\\f\n\nおてもとの　パソコンで\nポケモングローバルリンクの\\r\n\nホームページに　アクセスして\\f\n\nゲームシンクＩＤコードを\nとうろくすることで　さんか　できます\\f\n\nhttp://www.pokemon-gl.com/\n（ポケモングローバルリンク）\\f\n",
+    "translation": "在随机对战中，\n您可以与远方的陌生人\\r\n\n进行连接对战。\\f\n\n随机对战包含\n单打、双打、三打、轮盘、发射器\\r\n\n这五种对战规则，\\r\n\n另外还有自由、排位这两种模式。\\f\n\n在自由模式下，\n任何训练家都能参加。\\f\n\n在排位模式下，\n您可以进行梦境同步器设置，\\r\n\n利用身边的电脑\\r\n\n访问宝可梦全球排行榜的主页，\\r\n\n并输入梦境同步器ＩＤ登录。\\f\n\nhttp：//www.pokemon-gl.com/\n（宝可梦全球排行榜）\\f\n",
+    "index": 57
+  },
+  {
+    "key": "BW_messages_script_0471_0058",
+    "original": "くわしい　せつめいを　ききますか？",
+    "translation": "是否听取详细说明？",
+    "index": 58
+  },
+  {
+    "key": "BW_messages_script_0471_0059",
+    "original": "フリーモード　について",
+    "translation": "关于自由模式",
+    "index": 59
+  },
+  {
+    "key": "BW_messages_script_0471_0060",
+    "original": "レーティングモード　について",
+    "translation": "关于排位模式",
+    "index": 60
+  },
+  {
+    "key": "BW_messages_script_0471_0061",
+    "original": "とくべつな　ルール　について",
+    "translation": "关于特殊规则",
+    "index": 61
+  },
+  {
+    "key": "BW_messages_script_0471_0062",
+    "original": "わかった",
+    "translation": "我知道了",
+    "index": 62
+  },
+  {
+    "key": "BW_messages_script_0471_0063",
+    "original": "フリーモードは\nとおくにいる　みしらぬひとと\\r\n\nてがるに　たいせんする　モードです\\f\n\nポケモンを　そだてたら\nきがるに　ちょうせん　してください\\f\n",
+    "translation": "自由模式是一种\n能让您与远方的陌生人\\r\n\n进行轻松对战的模式。\\f\n\n您可以培养自己的宝可梦，\n并送来进行挑战。\\f\n",
+    "index": 63
+  },
+  {
+    "key": "BW_messages_script_0471_0064",
+    "original": "レーティングモードは\nたいせんを　きわめたい　ひとに\\r\n\nおすすめの　モードです\\f\n\nつうしんを　つなげたとき\nレーティングの　ちかい　ひとと\\r\n\nたいせん　しやすく　なります\\f\n\nレーティングは\n１５００から　スタートして\\r\n\nかつと　あがり　まけると　さがります\\f\n\nレーティングが　たかいほど\nつよい　トレーナーと　なるので\\f\n\nぜひ　ちょうせんして\nいまの　レベルを　たしかめてください\\f\n\nさいごに　さんかちゅうの\nちゅういが　ひとつ　あります\\f\n\nレーティングモードの　せいせきは\nＤＳほんたいを　かえて\\f\n\nＷｉ－Ｆｉコネクションに\nせつぞく　すると\\f\n\nそれまでの　せいせきが\nすべて　きえてしまいます\\f\n\nさんかちゅう　ＤＳほんたいを\nかえるときは　ごちゅうい　ください\\f\n",
+    "translation": "排位模式是一种\n面向对战高手的模式。\\f\n\n连接完毕后，\n您会与排位相近的\\r\n\n训练家展开对战。\\f\n\n起始排位为１５００，\n获胜后排位会上升，失败后则下降。\\f\n\n排位越高，越能证明\n您是一名出色的训练家，\\r\n\n所以请务必前去挑战，\\r\n\n了解自己的真正实力。\\f\n\n在参加过程中，有一点\n请务必要注意。\\f\n\n一旦更换ＤＳ主机并\n连接Ｗｉ－Ｆｉ，\\r\n\n那么之前获得的排位模式成绩\\r\n\n将一并清空。\\f\n\n所以请尽量避免\n更换ＤＳ主机的情况。\\f\n",
+    "index": 64
+  },
+  {
+    "key": "BW_messages_script_0471_0065",
+    "original": "ランダムマッチでは　いくつかの\nとくべつな　ルールが　あります\\f\n\nポケモンの　レベルが　５１いじょうの\nばあいは　すべて　５０に　なります\\f\n\nポケモンの　なまえは\nニックネームで　よびません\\f\n\nまた　たいせんに　さんかさせる\nポケモンを　えらぶとき\\f\n\nたいせんちゅう　ポケモンに\nめいれいを　するとき\\f\n\nそれぞれに\nせいげん　じかんが　あります\\f\n\nせいげん　じかんを　こえると\nポケモンの　わざは\\r\n\nじどうで　えらばれることに　なるので\\r\n\nごちゅうい　ください\\f\n\nなお　たいせんにも\nせいげん　じかんが　あります\\f\n\nせいげん　じかんを　こえても\nしょうぶが　つかない　ときは\\f\n\nはんていにより　かちまけを\nけってい　します\\f\n",
+    "translation": "随机对战中包含\n数个特殊规则。\\f\n\n如果宝可梦的等级为５１或更高，\n则将变为统一的等级５０。\\f\n\n宝可梦在对战时无法\n使用自己取的昵称。\\f\n\n另外在选择上场的宝可梦时、\n对对战中的宝可梦下达命令时，\\r\n\n都会有时间限制。\\f\n\n超过时间限制后，\n系统将自动为宝可梦\\r\n\n选择招式，\\r\n\n所以请一定要注意。\\f\n\n此外，对战同样有\n限制时间。\\f\n\n如果对战没能在\n限制时间内结束，\\r\n\n则将由系统判定胜负。\\f\n",
+    "index": 65
+  },
+  {
+    "key": "BW_messages_script_0471_0066",
+    "original": "どの　たいせんを　しますか？",
+    "translation": "要参加哪种对战？",
+    "index": 66
+  },
+  {
+    "key": "BW_messages_script_0471_0067",
+    "original": "シングルバトル",
+    "translation": "单打对战",
+    "index": 67
+  },
+  {
+    "key": "BW_messages_script_0471_0068",
+    "original": "ダブルバトル",
+    "translation": "双打对战",
+    "index": 68
+  },
+  {
+    "key": "BW_messages_script_0471_0069",
+    "original": "トリプルバトル",
+    "translation": "三打对战",
+    "index": 69
+  },
+  {
+    "key": "BW_messages_script_0471_0070",
+    "original": "ローテーションバトル",
+    "translation": "轮盘对战",
+    "index": 70
+  },
+  {
+    "key": "BW_messages_script_0471_0071",
+    "original": "シューターバトル",
+    "translation": "发射器对战",
+    "index": 71
+  },
+  {
+    "key": "BW_messages_script_0471_0072",
+    "original": "もどる",
+    "translation": "返回",
+    "index": 72
+  },
+  {
+    "key": "BW_messages_script_0471_0073",
+    "original": "シングルバトルに\nちょうせん　しますか？",
+    "translation": "是否要挑战\n单打对战？",
+    "index": 73
+  },
+  {
+    "key": "BW_messages_script_0471_0074",
+    "original": "ダブルバトルに\nちょうせん　しますか？",
+    "translation": "是否要挑战\n双打对战？",
+    "index": 74
+  },
+  {
+    "key": "BW_messages_script_0471_0075",
+    "original": "トリプルバトルに\nちょうせん　しますか？",
+    "translation": "是否要挑战\n三打对战？",
+    "index": 75
+  },
+  {
+    "key": "BW_messages_script_0471_0076",
+    "original": "ローテーションバトルに\nちょうせん　しますか？",
+    "translation": "是否要挑战\n轮盘对战？",
+    "index": 76
+  },
+  {
+    "key": "BW_messages_script_0471_0077",
+    "original": "シューターバトルに\nちょうせん　しますか？",
+    "translation": "是否挑战\n发射器对战？",
+    "index": 77
+  },
+  {
+    "key": "BW_messages_script_0471_0078",
+    "original": "けってい",
+    "translation": "确定",
+    "index": 78
+  },
+  {
+    "key": "BW_messages_script_0471_0079",
+    "original": "ルールを　きく",
+    "translation": "听取规则",
+    "index": 79
+  },
+  {
+    "key": "BW_messages_script_0471_0080",
+    "original": "やめる",
+    "translation": "取消",
+    "index": 80
+  },
+  {
+    "key": "BW_messages_script_0471_0081",
+    "original": "シングルバトルは　ポケモンが\n３～６ひき　ひつようです\\f\n\nたたかうまえに　あいてと\nポケモンの　みせあいを　おこない\\r\n\n３ひき　えらんで　たいせんします\\f\n\nつれていく　ポケモンは　すべて　ちがう\nポケモンで　なくては　ならず\\f\n\nもたせる　どうぐも　すべて　ちがう\nどうぐで　なくては　なりません\\f\n\nまた　とくべつな　ポケモンや　タマゴは\nつれていくことは　できません\\f\n",
+    "translation": "单打对战需要\n３～６只宝可梦。\\f\n\n对战开始之前，双方先要\n互相查看对方的宝可梦，\\r\n\n之后选择３只进行对战。\\f\n\n携带的宝可梦必须为\n不同的宝可梦，\\r\n\n宝可梦身上携带的道具\\r\n\n也不得相同。\\f\n\n另外无法携带\n特殊宝可梦以及蛋。\\f\n",
+    "index": 81
+  },
+  {
+    "key": "BW_messages_script_0471_0082",
+    "original": "ダブルバトルは　ポケモンが\n４～６ひき　ひつようです\\f\n\nたたかうまえに　あいてと\nポケモンの　みせあいを　おこない\\r\n\n４ひき　えらんで　たいせんします\\f\n\nつれていく　ポケモンは　すべて　ちがう\nポケモンで　なくては　ならず\\f\n\nもたせる　どうぐも　すべて　ちがう\nどうぐで　なくては　なりません\\f\n\nまた　とくべつな　ポケモンや　タマゴは\nつれていくことは　できません\\f\n",
+    "translation": "双打对战需要\n４～６只宝可梦。\\f\n\n对战开始之前，双方先要\n互相查看对方的宝可梦，\\r\n\n之后选择４只进行对战。\\f\n\n携带的宝可梦必须为\n不同的宝可梦，\\r\n\n宝可梦身上携带的道具\\r\n\n也不得相同。\\f\n\n另外无法携带\n特殊宝可梦以及蛋。\\f\n",
+    "index": 82
+  },
+  {
+    "key": "BW_messages_script_0471_0083",
+    "original": "トリプルバトルは　ポケモンが\n６ひき　ひつようです\\f\n\nたたかうまえに　あいてと\nポケモンの　みせあいを　おこない\\r\n\n６ひき　えらんで　たいせんします\\f\n\nつれていく　ポケモンは　すべて　ちがう\nポケモンで　なくては　ならず\\f\n\nもたせる　どうぐも　すべて　ちがう\nどうぐで　なくては　なりません\\f\n\nまた　とくべつな　ポケモンや　タマゴは\nつれていくことは　できません\\f\n",
+    "translation": "三打对战需要\n６只宝可梦。\\f\n\n对战开始之前，双方先要\n互相查看对方的宝可梦，\\r\n\n之后选择６只进行对战。\\f\n\n携带的宝可梦必须为\n不同的宝可梦，\\r\n\n宝可梦身上携带的道具\\r\n\n也不得相同。\\f\n\n另外无法携带\n特殊宝可梦以及蛋。\\f\n",
+    "index": 83
+  },
+  {
+    "key": "BW_messages_script_0471_0084",
+    "original": "ローテーションバトルは　ポケモンが\n４～６ひき　ひつようです\\f\n\nたたかうまえに　あいてと\nポケモンの　みせあいを　おこない\\r\n\n４ひき　えらんで　たいせんします\\f\n\nつれていく　ポケモンは　すべて　ちがう\nポケモンで　なくては　ならず\\f\n\nもたせる　どうぐも　すべて　ちがう\nどうぐで　なくては　なりません\\f\n\nまた　とくべつな　ポケモンや　タマゴは\nつれていくことは　できません\\f\n",
+    "translation": "轮盘对战需要\n４～６只宝可梦。\\f\n\n对战开始之前，双方先要\n互相查看对方的宝可梦，\\r\n\n之后选择４只进行对战。\\f\n\n携带的宝可梦必须为\n不同的宝可梦，\\r\n\n宝可梦身上携带的道具\\r\n\n也不得相同。\\f\n\n另外无法携带\n特殊宝可梦以及蛋。\\f\n",
+    "index": 84
+  },
+  {
+    "key": "BW_messages_script_0471_0085",
+    "original": "シューターバトルは\nミラクルシューターありの\\r\n\nトリプルバトルを　おこないます\\r\n\nポケモンが　６ひき　ひつようです\\f\n\nたたかうまえに　あいてと\nポケモンの　みせあいを　おこない\\r\n\n６ひき　えらんで　たいせんします\\f\n\nつれていく　ポケモンは　すべて　ちがう\nポケモンで　なくては　ならず\\f\n\nもたせる　どうぐも　すべて　ちがう\nどうぐで　なくては　なりません\\f\n\nまた　とくべつな　ポケモンや　タマゴは\nつれていくことは　できません\\f\n",
+    "translation": "发射器对战为\n开启奇迹发射器后的\\r\n\n三打对战，\\r\n\n需要携带６只宝可梦。\\f\n\n对战开始之前，双方先要\n互相查看对方的宝可梦，\\r\n\n之后选择６只进行对战。\\f\n\n携带的宝可梦必须为\n不同的宝可梦，\\r\n\n宝可梦身上携带的道具\\r\n\n也不得相同。\\f\n\n另外无法携带\n特殊宝可梦以及蛋。\\f\n",
+    "index": 85
+  },
+  {
+    "key": "BW_messages_script_0471_0086",
+    "original": "てもちか　バトルボックスの\nどちらを　つかうか　えらんでください",
+    "translation": "请选择使用同行的\n还是对战盒子中的宝可梦。",
+    "index": 86
+  },
+  {
+    "key": "BW_messages_script_0471_0087",
+    "original": "てもち",
+    "translation": "同行",
+    "index": 87
+  },
+  {
+    "key": "BW_messages_script_0471_0088",
+    "original": "バトルボックス",
+    "translation": "对战盒子",
+    "index": 88
+  },
+  {
+    "key": "BW_messages_script_0471_0089",
+    "original": "やめる",
+    "translation": "取消",
+    "index": 89
+  },
+  {
+    "key": "BW_messages_script_0471_0090",
+    "original": "てもちか　バトルボックスの\nどちらを　つかうか　えらんでください",
+    "translation": "请选择使用同行的\n还是对战盒子中的宝可梦。",
+    "index": 90
+  },
+  {
+    "key": "BW_messages_script_0471_0091",
+    "original": "けってい",
+    "translation": "确定",
+    "index": 91
+  },
+  {
+    "key": "BW_messages_script_0471_0092",
+    "original": "バトルボックス",
+    "translation": "对战盒子",
+    "index": 92
+  },
+  {
+    "key": "BW_messages_script_0471_0093",
+    "original": "やめる",
+    "translation": "取消",
+    "index": 93
+  },
+  {
+    "key": "BW_messages_script_0471_0094",
+    "original": "……あら？\\f\n\nおきゃくさま　てもちも　ボックスも\nポケモンで　いっぱい　ですよ\\f\n\nＧＴＳを　ごりように　なるには\nてもち　か　ボックス　に\\r\n\nあきを　つくって　ください\\f\n",
+    "translation": "哎呀！\\f\n\n您身边以及盒子内的\n宝可梦已经满了。\\f\n\n如果要使用ＧＴＳ，\n请在队伍或者盒子内\\r\n\n留出空位。\\f\n",
+    "index": 94
+  },
+  {
+    "key": "BW_messages_script_0471_0095",
+    "original": "……あら？\nおきゃくさま！\\f\n\nポケモンを　てもちに　２ひきいじょう\nおもちで　ないと\\r\n\nＧＴＳを　ごりよう　いただけません\\f\n",
+    "translation": "哎呀！\\f\n\n您必须随身携带\n２只以上的宝可梦\\r\n\n才能使用ＧＴＳ。\\f\n",
+    "index": 95
+  },
+  {
+    "key": "BW_messages_script_0471_0096",
+    "original": "……あら？\nおきゃくさま！\\f\n\nポケモンを　てもちに　２ひきいじょう\nおもちで　ないと\\r\n\nＧＴＳネゴシエーションを\\r\n\nごりよう　いただけません\\f\n",
+    "translation": "哎呀！\\f\n\n您必须随身携带\n２只以上的宝可梦\\r\n\n才能使用ＧＴＳ协商。\\f\n",
+    "index": 96
+  }
+]

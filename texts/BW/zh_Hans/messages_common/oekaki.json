@@ -1,0 +1,98 @@
+[
+  {
+    "key": "BW_messages_common_0083_0000",
+    "original": "[0100,0000]さんが　はいってきました",
+    "translation": "[0100,0000]进入了队伍。",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0083_0001",
+    "original": "おえかきを　やめますか？",
+    "translation": "要放弃画画吗？",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0083_0002",
+    "original": "[0100,0000]さんが　かえりました",
+    "translation": "[0100,0000]返回了。",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0083_0003",
+    "original": "リーダーの　[0100,0000]さんが\nぬけたので　かいさん　します[BE02,003C]",
+    "translation": "由于队长[0100,0000]退出，\n队伍已解散。[BE02,003C]",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0083_0004",
+    "original": "リーダーが　やめると　かいさんに\nなりますが　よろしいですか？",
+    "translation": "放弃担任队长的话，队伍将会解散。\n确定吗？",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0083_0005",
+    "original": "メンバーが　いなくなったので\nかいさん　します[BE02,003C]",
+    "translation": "由于没有队员，\n队伍已解散。[BE02,003C]",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0083_0006",
+    "original": "おえかきを　やめました",
+    "translation": "你退出了画画。",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0083_0007",
+    "original": "やめる",
+    "translation": "取消",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0083_0008",
+    "original": "[0100,0000]",
+    "translation": "[0100,0000]",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0083_0009",
+    "original": "トレーナーサインを　かこう！",
+    "translation": "来练习训练家签名吧！",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0083_0010",
+    "original": "これで　よろしい　ですか？",
+    "translation": "这样可以吗？",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0083_0011",
+    "original": "あたらしく　サインを\nかきなおしますか？",
+    "translation": "要写新的签名吗？",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0083_0012",
+    "original": "おわる",
+    "translation": "结束",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0083_0013",
+    "original": "おえかきに　さんかしました！",
+    "translation": "参加画画！",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0083_0014",
+    "original": "はい",
+    "translation": "是",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0083_0015",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 15
+  }
+]

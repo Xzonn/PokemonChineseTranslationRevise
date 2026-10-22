@@ -1,0 +1,98 @@
+[
+  {
+    "key": "B2W2_messages_script_0065_0000",
+    "original": "フィーリングチェックで　もらえる\nハートスイーツ……　いいですよね！",
+    "translation": "感情测试中拿到的\n心形点心……很不错啊！",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_script_0065_0001",
+    "original": "わたしは　フィーリングうらないし\\f\n\nよのなか　Ｃギアを　つかって\nフィーリングチェックを　している\\r\n\nひとが　おおいんですってね",
+    "translation": "我是情感占卜师。\\f\n\n全世界有很多人\n通过Ｃ－ＧＥＡＲ进行\\r\n\n感情测试。",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_script_0065_0002",
+    "original": "わたしは　フィーリングうらないし\\f\n\nフィーリングチェックの　せいせきから\nあなたの　きょうの　ラッキーマンを\\r\n\nずばっと　あてちゃうわ！\\r\n\nどう　あなた　うらなってみる？",
+    "translation": "我是情感占卜师。\\f\n\n我会根据你感情测试的\n成绩来告诉你\\r\n\n你今天的幸运人是谁！\\r\n\n怎么样，要占卜吗？",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_script_0065_0003",
+    "original": "きょうの　あなたが　とんでもなく\nハッピーに　すごせる　ひとは……\\f\n\nずばり　[0100,0000]　ね！",
+    "translation": "今天会让你\n非常开心的人……\\f\n\n就是[0100,0000]！",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_script_0065_0004",
+    "original": "あら　えんりょ　しなくていいのよ\nタダで　うらなってあげるのに",
+    "translation": "不用客气啊，\n占卜是免费的。",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_script_0065_0005",
+    "original": "きょうの　あなたが　とんでもなく\nハッピーに　すごせる　ひとは……\\f\n\nあら　[0100,0000]さん　としか\nフィーリングチェックを　していないのね\\f\n\nいろんな　ひとと\nフィーリングチェックを　すると　いいわ！",
+    "translation": "今天会让你\n非常开心的人……\\f\n\n啊，只有[0100,0000]\n做过感情测试啊。\\f\n\n最好多和\n别人做做感情测试啊！",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_script_0065_0006",
+    "original": "こんにちは！\\f\n\nよろしければ　あなたの　ポケモンに\nマッサージ　しましょうか？",
+    "translation": "你好！\\f\n\n可以的话给你的宝可梦\n做一个按摩吧？",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_script_0065_0007",
+    "original": "きがむいたら\nまた　きてくださいね",
+    "translation": "等你有兴趣了\n再来吧。",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_script_0065_0008",
+    "original": "はーい！\nそれでは　はじめますね\\f\n",
+    "translation": "好！\n那么开始吧。\\f\n",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_script_0065_0009",
+    "original": "タマゴに　マッサージね……\nまだ　ちょっと　はやいかも",
+    "translation": "给蛋按摩啊……\n这个有点太早了。",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_script_0065_0010",
+    "original": "はい　おつかれさま！！\\f\n\nいまの　マッサージで\nあなたに　とても　なついたみたい！",
+    "translation": "辛苦啦！！\\f\n\n因为刚才的按摩，\n你的宝可梦和你非常亲近了！",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_script_0065_0011",
+    "original": "はい　おつかれさまでした！\\f\n\nいまの　マッサージで\nあなたに　なついたみたいね！",
+    "translation": "辛苦了！\\f\n\n因为刚才的按摩，\n你的宝可梦和你亲近了！",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_script_0065_0012",
+    "original": "はい　おつかれさまでした\\f\n\nいまの　マッサージで\nあなたに　すこし　なついたみたいね！",
+    "translation": "辛苦了。\\f\n\n因为刚才的按摩，\n你的宝可梦稍微和你亲近了！",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_script_0065_0013",
+    "original": "ごめんなさい！　さっきの\nマッサージで　あたし　クタクタ……\\r\n\nまた　あした　きてみてね！",
+    "translation": "抱歉！刚才的按摩\n我失误了……\\r\n\n还请明天再来吧！",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_script_0065_0014",
+    "original": "ひとから　もらった\nポケモンの　なまえは　かえられない\\f\n\nなんたって　なまえを　つけた　ひとの\nおもいが　こめられているからな！",
+    "translation": "从别人那边\n拿来的宝可梦名字是不能变的。\\f\n\n因为这里面饱含着\n起名字人对它的思念！",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_script_0065_0015",
+    "original": "みきり『ふふん！！",
+    "translation": "先决：哼哼！！",
+    "index": 15
+  }
+]

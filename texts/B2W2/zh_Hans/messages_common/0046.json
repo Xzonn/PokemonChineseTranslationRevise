@@ -1,0 +1,80 @@
+[
+  {
+    "key": "B2W2_messages_common_0046_0000",
+    "original": "そのまま　おまちください",
+    "translation": "请稍等片刻。",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0046_0001",
+    "original": "[0102,0000]",
+    "translation": "[0102,0000]",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0046_0002",
+    "original": "[0102,0001]は\n[0102,0002]の　タマゴを　もらった！",
+    "translation": "[0102,0001]得到了\n[0102,0002]的蛋！",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0046_0003",
+    "original": "おまけエリアに　とまったので\n[0109,0000]を　もらった！",
+    "translation": "在附加区域驻留得到了\n[0109,0000]！",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0046_0004",
+    "original": "ざんねん！　バッグが　いっぱいだ……\nきのみを　もらうのを　あきらめた",
+    "translation": "很遗憾，包包已经满了……\n扔掉了到手的树果。",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0046_0005",
+    "original": "つうしん　たいきちゅう　です\nしばらく　おまちください",
+    "translation": "通信待机中，\n请稍等。",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0046_0006",
+    "original": "つごうのつかない　メンバーがいたので\nぐるぐるこうかんを　ちゅうし　します",
+    "translation": "有无法到来的成员，\n团团转交换中止了。",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0046_0007",
+    "original": "リーダーの　つごうが　つかないので\nぐるぐるこうかんを　ちゅうし　します",
+    "translation": "队长有急事，\n团团转交换中止了。",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0046_0008",
+    "original": "つうしんエラーが　はっせい　しました\nぐるぐるこうかんを　ちゅうし　します",
+    "translation": "发生了通信故障，\n团团转交换中止了。",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0046_0009",
+    "original": "じかんぎれのため　しめきられました\nぐるぐるこうかんを　ちゅうし　します",
+    "translation": "时间超时，\n团团转交换中止了。",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0046_0010",
+    "original": "つうしん　たいきちゅう　です\nしばらく　おまちください",
+    "translation": "通信待机中，\n请稍等。",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0046_0011",
+    "original": "ポケモンレポートに　かきこんでいます\nでんげんを　きらないでください",
+    "translation": "正在写入到宝可梦记录，\n请不要切断电源。",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0046_0012",
+    "original": "こうかんできない　タマゴが　あるので\nぐるぐるこうかんを　ちゅうし　します",
+    "translation": "有无法交换的蛋，\n团团转交换中止了。",
+    "index": 12
+  }
+]

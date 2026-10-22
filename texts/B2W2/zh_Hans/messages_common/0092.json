@@ -1,0 +1,272 @@
+[
+  {
+    "key": "B2W2_messages_common_0092_0000",
+    "original": "もう１つのＤＳに　ポケットモンスターの\nダイヤモンド・パール・プラチナ・\nハートゴールド・ソウルシルバー\nいずれかの　ソフトを　セットして\nでんげんを　いれた　あとに\nうえがめんを　さんこうに　して\n『ＤＳダウンロードプレイ』から\n『ポケシフター　ＩＤ：[0204,0000]』を\nえらんでください",
+    "translation": "在另一台ＤＳ中插入精灵宝可梦的\n钻石・珍珠・白金・心金・魂银\n其中某个软件，\n打开电源之后\n参考上面的画面，\n从“ＤＳ下载游戏”\n中选择\n“宝可梦传送装置ＩＤ：[0204,0000]”。",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0092_0001",
+    "original": "もう１つの　ＤＳに\nデータを　おくっています",
+    "translation": "正在向另一台ＤＳ\n传送数据。",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0092_0002",
+    "original": "もう１つの　ＤＳで\nポケモンを　えらんでください",
+    "translation": "请用另一台ＤＳ\n选择宝可梦。",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0092_0003",
+    "original": "ポケシフター　きどうちゅう",
+    "translation": "宝可梦传送装置正在启动。",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0092_0004",
+    "original": "ポケシフター　じっけんちゅう……",
+    "translation": "宝可梦传送装置实验中……",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0092_0005",
+    "original": "じっけんデータを\nじゅしん　しています",
+    "translation": "正在接受\n实验数据。",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0092_0006",
+    "original": "レポートに　かきこんでいます\nでんげんを　きらないでください",
+    "translation": "正在保存记录，\n请勿关闭电源。",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0092_0007",
+    "original": "レポートに　かきこみました[BE02,003C]",
+    "translation": "记录保存完毕。[BE02,003C]",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0092_0008",
+    "original": "ポケシフターを\nしゅうりょうしています[BE02,003C]",
+    "translation": "宝可梦传送装置\n结束。[BE02,003C]",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0092_0009",
+    "original": "ポケシフターを　ちゅうししますか？",
+    "translation": "是否中止宝可梦传送装置？",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0092_0010",
+    "original": "もう１つの　ＤＳの\nせつぞくに　しっぱい　しました\\f\n",
+    "translation": "另一台ＤＳ的\n连接失败了。\\f\n",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0092_0011",
+    "original": "もう１つの　ＤＳの\nけっていを　まっています",
+    "translation": "正在等待另一台ＤＳ的\n决定。",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0092_0012",
+    "original": "ポケシフター　ＩＤ：[0204,0000]",
+    "translation": "宝可梦传送装置ＩＤ：[0204,0000]",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0092_0013",
+    "original": "ポケットモンスターブラック２\nポケシフター　プログラム",
+    "translation": "精灵宝可梦黑２\n宝可梦传送装置程序。",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0092_0014",
+    "original": "ポケットモンスターホワイト２\nポケシフター　プログラム",
+    "translation": "精灵宝可梦白２\n宝可梦传送装置程序。",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0092_0015",
+    "original": "てんそうマシン　ＩＤ:[0204,0000]",
+    "translation": "传送装置ＩＤ：[0204,0000]",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0092_0016",
+    "original": "ポケットモンスターブラック２\nてんそうマシン　プログラム",
+    "translation": "精灵宝可梦黑２\n传送装置程序。",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0092_0017",
+    "original": "ポケットモンスターホワイト２\nてんそうマシン　プログラム",
+    "translation": "精灵宝可梦白２\n传送装置程序。",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0092_0018",
+    "original": "はい",
+    "translation": "是",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0092_0019",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0092_0020",
+    "original": "もう１つのＤＳに　ポケットモンスターの\nダイヤモンド・パール・プラチナ・\nハートゴールド・ソウルシルバー\nいずれかの　ソフトを　セットして\nでんげんを　いれた　あとに\nしたがめんを　さんこうに　して\n『ＤＳダウンロードプレイ』から\n『てんそうマシン　ＩＤ：[0204,0000]』を\nえらんでください\nＢボタン：キャンセル",
+    "translation": "在另一台ＤＳ中插入精灵宝可梦的\n钻石・珍珠・白金・心金・魂银\n其中某个软件，\n打开电源之后\n参考上面的画面，\n从“ＤＳ下载游戏”\n中选择\n“宝可梦传送装置ＩＤ：[0204,0000]”。\nＢ键：取消",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0092_0021",
+    "original": "てんそうマシン　きどうちゅう！\nしばらく　おまちください",
+    "translation": "传送装置正在启动！\n请稍等。",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0092_0022",
+    "original": "えいがのポケモンが　[0202,0000]ひき　います\n[0202,0000]ひき　すべてを\\f\n\nポケットモンスターブラックに\nつれてきますが　よろしいですか？",
+    "translation": "有[0202,0000]只电影中\n的宝可梦。\\f\n\n是否将[0202,0000]只全部带回\n精灵宝可梦黑？",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0092_0023",
+    "original": "えいがのポケモンが　[0202,0000]ひき　います\n[0202,0000]ひき　すべてを\\f\n\nポケットモンスターホワイトに\nつれてきますが　よろしいですか？",
+    "translation": "有[0202,0000]只电影中\n的宝可梦。\\f\n\n是否将[0202,0000]只全部带回\n精灵宝可梦白？",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0092_0024",
+    "original": "ボックスに　あきが　ありません！\nボックスを　せいりしてください！\\f\n",
+    "translation": "盒子里没有空位！\n请整理盒子！\\f\n",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0092_0025",
+    "original": "てんそうマシンで\nポケモンを　てんそうちゅうです！\nしばらく　おまちください",
+    "translation": "正在用传送装置\n传送宝可梦！\n请稍等片刻。",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0092_0026",
+    "original": "もっている　どうぐは　バッグに\nもどりますが　よろしいですか？",
+    "translation": "是否将道具\n放回背包？",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0092_0027",
+    "original": "バッグに　いっぱいの　どうぐは\nきえてしまいますが　よろしいですか？",
+    "translation": "在背包中数量超过上限的\n道具将会消失，可以吗？",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0092_0028",
+    "original": "てんそうマシンで　ポケモンを\nつれてくるのを　ちゅうし　しますか？",
+    "translation": "是否中止利用传送装置\n传送宝可梦？",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0092_0029",
+    "original": "ポケモンの　てんそうを\nちゅうし　します！\\f\n",
+    "translation": "中止宝可梦的\n传送！\\f\n",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0092_0030",
+    "original": "えいがの　ポケモンを　[0202,0000]ひき\nぶじに　てんそうできました！\\f\n\nてんそうした　ポケモンは\nボックスに　はいりました！\\f\n",
+    "translation": "电影中的宝可梦已有[0202,0000]只\n传送成功！\\f\n\n被传送的宝可梦已放入\n盒子！\\f\n",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0092_0031",
+    "original": "ロックカプセルが　みつかりました。\nロックカプセルを　ひきとりますか？",
+    "translation": "找到了密封胶囊。\n要取得密封胶囊吗？",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0092_0032",
+    "original": "てんそうマシンで\nロックカプセルを　てんそうちゅうです！\nしばらく　おまちください",
+    "translation": "正在用传送装置传送\n密封胶囊！\n请稍等。",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0092_0033",
+    "original": "ロックカプセルを\nぶじに　てんそうできました！\\f\n\nてんそうした　ロックカプセルは\nバッグの　たいせつなものポケットに\nはいりました！\\f\n",
+    "translation": "密封胶囊已成功\n传送！\\f\n\n已传送的密封胶囊被\n放入背包的贵重品\n中了！\\f\n",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0092_0034",
+    "original": "レポートに　かきこんでいます\nでんげんを　きらないでください",
+    "translation": "正在保存记录，\n请勿关闭电源。",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0092_0035",
+    "original": "てんそうマシンの\nさぎょうが　おわりました\nもう１つの　ＤＳの\nでんげんを　きってください\\f\n",
+    "translation": "传送装置\n工作完成，\n请关闭另一台ＤＳ的\n电源。\\f\n",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0092_0036",
+    "original": "ひでんわざを　おぼえている\nポケモンを　てんそうマシンで\nつれてくる　ことが　できません！\\f\n\nおぼえていない　ポケモンを\n[0202,0000]ひき　つれてきます！\\f\n",
+    "translation": "掌握秘传技的\n宝可梦无法用\n传送装置传送！\\f\n\n请准备[0202,0000]只\n没有秘传技的宝可梦！\\f\n",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0092_0037",
+    "original": "ロックカプセルは　すでに\nうけとっています\\f\n",
+    "translation": "密封胶囊已经\n领取完毕。\\f\n",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0092_0038",
+    "original": "セーブに　しっぱいしました\nてんそうマシンを　しゅうりょうします\\f\n",
+    "translation": "保存记录失败，\n传送将要结束。\\f\n",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0092_0039",
+    "original": "レポートに　かきこみました\\f\n",
+    "translation": "记录保存完毕。\\f\n",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0092_0040",
+    "original": "てんそうできる　ものが　\nありませんでした\\f\n",
+    "translation": "没有可传送的\n物品。\\f\n",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0092_0041",
+    "original": "ただしい　ソフトが　ささっていません\nでんげんをきり　ただしい　ソフトを\nさしてから　てんそうマシンを\nきどうしなおして　ください\\f\n\nてんそうマシンを　しゅうりょうします\\f\n",
+    "translation": "卡带插得不对，\n请关闭电源再用\n正确方法插一次然后\n开启传送装置。\\f\n\n传送装置现在要关闭了。\\f\n",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0092_0042",
+    "original": "てんそうマシンを　ちゅうししますか？",
+    "translation": "是否中止传送装置？",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0092_0043",
+    "original": "ＤＳワイヤレスつうしんを\nかいし　します",
+    "translation": "开始ＤＳ无线通信。",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0092_0044",
+    "original": "レポートを　よみこむことが\nできませんでした\nレポートが　かかれていないか\nこわれている　かのうせいがあります\\f\n\nてんそうマシンを　しゅうりょうします\\f\n",
+    "translation": "无法读取记录。\n没有保存记录\n或者数据可能\n已经被损坏。\\f\n\n传送将要结束。\\f\n",
+    "index": 44
+  }
+]

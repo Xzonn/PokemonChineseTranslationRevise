@@ -1,0 +1,2888 @@
+[
+  {
+    "key": "BW_messages_script_0322_0000",
+    "original": "no data",
+    "translation": "no data",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_script_0322_0001",
+    "original": "シュウサク『あっ　ぼくさ\nブラックシティに　ひっこすんだ！\\r\nとかいの　しげきが　まってる！",
+    "translation": "シュウサク『あっ　ぼくさ\nブラックシティに　ひっこすんだ！\\r\nとかいの　しげきが　まってる！",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_script_0322_0002",
+    "original": "シュウサク『ホワイトフォレストにも\nいいところは　あるけれど\\r\nこの　しげきの　なさは　たいくつ！",
+    "translation": "シュウサク『ホワイトフォレストにも\nいいところは　あるけれど\\r\nこの　しげきの　なさは　たいくつ！",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_script_0322_0003",
+    "original": "シュウサク『ホワイトフォレストにも\nいいところは　あるけれど\\f\nだいとかいの　しげきを　バリバリに\nうけたいな　ぼくは！",
+    "translation": "シュウサク『ホワイトフォレストにも\nいいところは　あるけれど\\f\nだいとかいの　しげきを　バリバリに\nうけたいな　ぼくは！",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_script_0322_0004",
+    "original": "シュウサク『しげきに　うえた　ぼくが\nいきたいのは　ブラックシティ！\\r\nよかったら　つれていって　くれない？",
+    "translation": "シュウサク『しげきに　うえた　ぼくが\nいきたいのは　ブラックシティ！\\r\nよかったら　つれていって　くれない？",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_script_0322_0005",
+    "original": "えっ！　ダメかー……\nきが　かわったら　よろしくね",
+    "translation": "えっ！　ダメかー……\nきが　かわったら　よろしくね",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_script_0322_0006",
+    "original": "あっ　ごめん！\nべつの　ところから　さそわれてたよ",
+    "translation": "あっ　ごめん！\nべつの　ところから　さそわれてたよ",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_script_0322_0007",
+    "original": "no data",
+    "translation": "no data",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_script_0322_0008",
+    "original": "わっ　ほんとうに？\\f\nうれしいな！　あたらしい　しげきが\nぼくを　まっている！\\r\nブラックシティで　まってるね！",
+    "translation": "わっ　ほんとうに？\\f\nうれしいな！　あたらしい　しげきが\nぼくを　まっている！\\r\nブラックシティで　まってるね！",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_script_0322_0009",
+    "original": "ヒロコ『なれた　この\nせいかつを　かえるため\\r\nブラックシティに　ひっこすの！\\f\nとかいの　くうきが　たのしみなの！",
+    "translation": "ヒロコ『なれた　この\nせいかつを　かえるため\\r\nブラックシティに　ひっこすの！\\f\nとかいの　くうきが　たのしみなの！",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_script_0322_0010",
+    "original": "ヒロコ『すみなれた　ばしょを　はなれ\nみしらぬ　ばしょで　しんせいかつ！\\r\nおんなのこ　なら　あこがれるよね",
+    "translation": "ヒロコ『すみなれた　ばしょを　はなれ\nみしらぬ　ばしょで　しんせいかつ！\\r\nおんなのこ　なら　あこがれるよね",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_script_0322_0011",
+    "original": "ヒロコ『おんなのこなら　だれでも\nだいとかいに　こい　こがれちゃうわ！",
+    "translation": "ヒロコ『おんなのこなら　だれでも\nだいとかいに　こい　こがれちゃうわ！",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_script_0322_0012",
+    "original": "ヒロコ『すみなれた　ばしょを　はなれ\nみしらぬ　ばしょで　しんせいかつ！\\f\nわたしの　メガネに　うつった　あなた\nブラックシティに　つれていって！",
+    "translation": "ヒロコ『すみなれた　ばしょを　はなれ\nみしらぬ　ばしょで　しんせいかつ！\\f\nわたしの　メガネに　うつった　あなた\nブラックシティに　つれていって！",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_script_0322_0013",
+    "original": "わたしじゃ　ダメかな？\nつれていって　ほしいなー……",
+    "translation": "わたしじゃ　ダメかな？\nつれていって　ほしいなー……",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_script_0322_0014",
+    "original": "ごめんなさい！\\f\nべつの　ひとの　おメガネに\nかなっちゃった　みたい",
+    "translation": "ごめんなさい！\\f\nべつの　ひとの　おメガネに\nかなっちゃった　みたい",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_script_0322_0015",
+    "original": "no data",
+    "translation": "no data",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_script_0322_0016",
+    "original": "わたしの　メガネに\nうつっただけは　あるわね！\\r\nブラックシティで　まってるね！",
+    "translation": "わたしの　メガネに\nうつっただけは　あるわね！\\r\nブラックシティで　まってるね！",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_script_0322_0017",
+    "original": "タクロウ『お　わりーな\nオレ　ブラックシティに　ひっこすわ\\f\nひとそれぞれ　むいてる\nばしょって　あるだろ？",
+    "translation": "タクロウ『お　わりーな\nオレ　ブラックシティに　ひっこすわ\\f\nひとそれぞれ　むいてる\nばしょって　あるだろ？",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_script_0322_0018",
+    "original": "タクロウ『ツッパる　あいてが　いねー\nブラックシティに　いきたいぜ……",
+    "translation": "タクロウ『ツッパる　あいてが　いねー\nブラックシティに　いきたいぜ……",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_script_0322_0019",
+    "original": "タクロウ『そっちの　ブラックシティ\nすげー　かがやいてるな\\r\nオレも　そっちに　いきたいぜ",
+    "translation": "タクロウ『そっちの　ブラックシティ\nすげー　かがやいてるな\\r\nオレも　そっちに　いきたいぜ",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_script_0322_0020",
+    "original": "タクロウ『ツッパる　あいてが　いねー\\f\nなあ　オレを　ブラックシティに\nつれていって　くれねーか？",
+    "translation": "タクロウ『ツッパる　あいてが　いねー\\f\nなあ　オレを　ブラックシティに\nつれていって　くれねーか？",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_script_0322_0021",
+    "original": "そうかよ……\\f\nおまえが　つれていきたくなる　ぐらい\nオトコ　みがくからよ　みといてくれ",
+    "translation": "そうかよ……\\f\nおまえが　つれていきたくなる　ぐらい\nオトコ　みがくからよ　みといてくれ",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_script_0322_0022",
+    "original": "すまねえ……\nほかのひとに　さそわれてたぜ\\r\nまた　さそってくれよ",
+    "translation": "すまねえ……\nほかのひとに　さそわれてたぜ\\r\nまた　さそってくれよ",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_script_0322_0023",
+    "original": "no data",
+    "translation": "no data",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_script_0322_0024",
+    "original": "かんしゃ　するぜ\nさて　ブラックシティで\\r\nヘッドに　なっか！",
+    "translation": "かんしゃ　するぜ\nさて　ブラックシティで\\r\nヘッドに　なっか！",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_script_0322_0025",
+    "original": "サトコ『わたし　マチに\nいくことに　したんぞいね！\\f\nやわやわぁっと　した　せいかつも\nこれで　おわりやげん！",
+    "translation": "サトコ『わたし　マチに\nいくことに　したんぞいね！\\f\nやわやわぁっと　した　せいかつも\nこれで　おわりやげん！",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_script_0322_0026",
+    "original": "サトコ『いんぎらぁっと　してるとこ\nちゃわちゃわ　してるとこ\\r\nどっちも　わたしは　すき　ぞいね！",
+    "translation": "サトコ『いんぎらぁっと　してるとこ\nちゃわちゃわ　してるとこ\\r\nどっちも　わたしは　すき　ぞいね！",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_script_0322_0027",
+    "original": "サトコ『ブラックシティ……\nあこがれの　マチ　ぞいね！",
+    "translation": "サトコ『ブラックシティ……\nあこがれの　マチ　ぞいね！",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_script_0322_0028",
+    "original": "サトコ『だれか　ブラックシティに\nつれていって　くれんけー\\f\nほんなら！　あなたが\nわたしを　つれてきまっし！",
+    "translation": "サトコ『だれか　ブラックシティに\nつれていって　くれんけー\\f\nほんなら！　あなたが\nわたしを　つれてきまっし！",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_script_0322_0029",
+    "original": "なんで　だめなんー？\nじゃー　こんど　つれてってやー！",
+    "translation": "なんで　だめなんー？\nじゃー　こんど　つれてってやー！",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_script_0322_0030",
+    "original": "わぁ　ごめんなー\nほかのひとに　さそわれとれんてー！",
+    "translation": "わぁ　ごめんなー\nほかのひとに　さそわれとれんてー！",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_script_0322_0031",
+    "original": "no data",
+    "translation": "no data",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_script_0322_0032",
+    "original": "あんやとー！\nさきに　マチ　いっとるねー！",
+    "translation": "あんやとー！\nさきに　マチ　いっとるねー！",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_script_0322_0033",
+    "original": "マサオ『あのさ　あのさ！\nブラックシティに　ひっこすんだ！\\f\nやっぱり　でっかーーい\nビルが　ないと　おちつかないよなー！",
+    "translation": "マサオ『あのさ　あのさ！\nブラックシティに　ひっこすんだ！\\f\nやっぱり　でっかーーい\nビルが　ないと　おちつかないよなー！",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_script_0322_0034",
+    "original": "マサオ『あー！　ヒマ！　ヒマだなー\nブラックシティに　いきたいなー！",
+    "translation": "マサオ『あー！　ヒマ！　ヒマだなー\nブラックシティに　いきたいなー！",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_script_0322_0035",
+    "original": "マサオ『あー！　そっちの！\nブラックシティ　おもしろそう\\r\nいいな！　いいなー！！",
+    "translation": "マサオ『あー！　そっちの！\nブラックシティ　おもしろそう\\r\nいいな！　いいなー！！",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_script_0322_0036",
+    "original": "マサオ『あー！　ヒマ！　ヒマだなー\nブラックシティに　いきたいなー！\\f\nそうだ！　きみさ\nぼくを　つれてって　くれよ！",
+    "translation": "マサオ『あー！　ヒマ！　ヒマだなー\nブラックシティに　いきたいなー！\\f\nそうだ！　きみさ\nぼくを　つれてって　くれよ！",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_script_0322_0037",
+    "original": "えー　だめなの？\nきが　かわったら　たのむよー！",
+    "translation": "えー　だめなの？\nきが　かわったら　たのむよー！",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_script_0322_0038",
+    "original": "あー！　ごめん！！\nべつのひとの　ところに　いくんだった！",
+    "translation": "あー！　ごめん！！\nべつのひとの　ところに　いくんだった！",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_script_0322_0039",
+    "original": "no data",
+    "translation": "no data",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_script_0322_0040",
+    "original": "ありがとう！\\f\nさきに　ブラックシティに\nいってるよ　またね！",
+    "translation": "ありがとう！\\f\nさきに　ブラックシティに\nいってるよ　またね！",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_script_0322_0041",
+    "original": "ミキ『アタシ　ブラックシティに\nいくことに　したのー\\f\nちょっと　おそい　アタシが\nなじめるか　ふあん　だけどねー",
+    "translation": "ミキ『アタシ　ブラックシティに\nいくことに　したのー\\f\nちょっと　おそい　アタシが\nなじめるか　ふあん　だけどねー",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_script_0322_0042",
+    "original": "ミキ『ここは　いごこち　いいけどー\nちょっと　しげきが　たりないのよね",
+    "translation": "ミキ『ここは　いごこち　いいけどー\nちょっと　しげきが　たりないのよね",
+    "index": 42
+  },
+  {
+    "key": "BW_messages_script_0322_0043",
+    "original": "ミキ『ブラックシティ……\\f\nたのしそうねー　アタシでも\nいけるなら　いってみたいなぁー",
+    "translation": "ミキ『ブラックシティ……\\f\nたのしそうねー　アタシでも\nいけるなら　いってみたいなぁー",
+    "index": 43
+  },
+  {
+    "key": "BW_messages_script_0322_0044",
+    "original": "ミキ『ブラックシティ……\\f\nたのしそうねー　アタシでも\nいけるなら　いってみたいなぁー\\f\nねぇ　アタシを\nつれていって　くれませんかぁー？",
+    "translation": "ミキ『ブラックシティ……\\f\nたのしそうねー　アタシでも\nいけるなら　いってみたいなぁー\\f\nねぇ　アタシを\nつれていって　くれませんかぁー？",
+    "index": 44
+  },
+  {
+    "key": "BW_messages_script_0322_0045",
+    "original": "グスン……\nアタシじゃ　ダメかなぁー？",
+    "translation": "グスン……\nアタシじゃ　ダメかなぁー？",
+    "index": 45
+  },
+  {
+    "key": "BW_messages_script_0322_0046",
+    "original": "わ！　ほかのひとに　さそわれてたの\nごめんなさい",
+    "translation": "わ！　ほかのひとに　さそわれてたの\nごめんなさい",
+    "index": 46
+  },
+  {
+    "key": "BW_messages_script_0322_0047",
+    "original": "no data",
+    "translation": "no data",
+    "index": 47
+  },
+  {
+    "key": "BW_messages_script_0322_0048",
+    "original": "ありがとうー！\\f\nアタシ　ブラックシティで\nがんばって　みるねー",
+    "translation": "ありがとうー！\\f\nアタシ　ブラックシティで\nがんばって　みるねー",
+    "index": 48
+  },
+  {
+    "key": "BW_messages_script_0322_0049",
+    "original": "タクマ『やあ！　おれさ\nブラックシティに　ひっこすんだ\\f\nおれより　つよい　トレーナーが\nあつまるところで　つよく　なるんだ！",
+    "translation": "タクマ『やあ！　おれさ\nブラックシティに　ひっこすんだ\\f\nおれより　つよい　トレーナーが\nあつまるところで　つよく　なるんだ！",
+    "index": 49
+  },
+  {
+    "key": "BW_messages_script_0322_0050",
+    "original": "タクマ『セイ！　セイ　セイ……\nどうも　きあいが　はいらないなー\\f\nしぜんに　かこまれてると\nおちついちゃうんだよなー……",
+    "translation": "タクマ『セイ！　セイ　セイ……\nどうも　きあいが　はいらないなー\\f\nしぜんに　かこまれてると\nおちついちゃうんだよなー……",
+    "index": 50
+  },
+  {
+    "key": "BW_messages_script_0322_0051",
+    "original": "タクマ『セイヤー！　セイ！\\f\nしゅぎょうも　バッチリだし\nそろそろ　うでを　ためしたいな！",
+    "translation": "タクマ『セイヤー！　セイ！\\f\nしゅぎょうも　バッチリだし\nそろそろ　うでを　ためしたいな！",
+    "index": 51
+  },
+  {
+    "key": "BW_messages_script_0322_0052",
+    "original": "タクマ『しゅぎょうも　バッチリだし\nそろそろ　うでを　ためしたいな\\f\nよかったら　ブラックシティに\nおれを　つれていって　くれないか？",
+    "translation": "タクマ『しゅぎょうも　バッチリだし\nそろそろ　うでを　ためしたいな\\f\nよかったら　ブラックシティに\nおれを　つれていって　くれないか？",
+    "index": 52
+  },
+  {
+    "key": "BW_messages_script_0322_0053",
+    "original": "そうか……　ざんねんだ\nまた　こえを　かけてくれ",
+    "translation": "そうか……　ざんねんだ\nまた　こえを　かけてくれ",
+    "index": 53
+  },
+  {
+    "key": "BW_messages_script_0322_0054",
+    "original": "う……　すまん\nべつのひとに　さそわれていた",
+    "translation": "う……　すまん\nべつのひとに　さそわれていた",
+    "index": 54
+  },
+  {
+    "key": "BW_messages_script_0322_0055",
+    "original": "no data",
+    "translation": "no data",
+    "index": 55
+  },
+  {
+    "key": "BW_messages_script_0322_0056",
+    "original": "ありがとう！\nばしょは……　わかった！\\f\nさきに　ブラックシティに\nいっておくよ！",
+    "translation": "ありがとう！\nばしょは……　わかった！\\f\nさきに　ブラックシティに\nいっておくよ！",
+    "index": 56
+  },
+  {
+    "key": "BW_messages_script_0322_0057",
+    "original": "カレン『うーん……　ファイトー！！\nわたし　ブラックシティに\\f\nいくことに　したの！\nポケモンしょうぶで　もえるわよー！",
+    "translation": "カレン『うーん……　ファイトー！！\nわたし　ブラックシティに\\f\nいくことに　したの！\nポケモンしょうぶで　もえるわよー！",
+    "index": 57
+  },
+  {
+    "key": "BW_messages_script_0322_0058",
+    "original": "カレン『しゅぎょう　しゅぎょうで\nわたしも　わたしの　ポケモンも\\r\nつかれちゃった　かも……",
+    "translation": "カレン『しゅぎょう　しゅぎょうで\nわたしも　わたしの　ポケモンも\\r\nつかれちゃった　かも……",
+    "index": 58
+  },
+  {
+    "key": "BW_messages_script_0322_0059",
+    "original": "カレン『しゅぎょうの　せいかを\nブラックシティで　ためしたいなー",
+    "translation": "カレン『しゅぎょうの　せいかを\nブラックシティで　ためしたいなー",
+    "index": 59
+  },
+  {
+    "key": "BW_messages_script_0322_0060",
+    "original": "カレン『しゅぎょうの　せいかを\nブラックシティで　ためしたいわ！\\f\nねぇ！　よかったら　なんだけど\nわたしを　ブラックシティに\\r\nつれていって　くれませんか！",
+    "translation": "カレン『しゅぎょうの　せいかを\nブラックシティで　ためしたいわ！\\f\nねぇ！　よかったら　なんだけど\nわたしを　ブラックシティに\\r\nつれていって　くれませんか！",
+    "index": 60
+  },
+  {
+    "key": "BW_messages_script_0322_0061",
+    "original": "そんなー……\nつぎは　おねがいしますね！",
+    "translation": "そんなー……\nつぎは　おねがいしますね！",
+    "index": 61
+  },
+  {
+    "key": "BW_messages_script_0322_0062",
+    "original": "うっ！　ごめんなさい！！\nべつのかたの　ところに　いきます",
+    "translation": "うっ！　ごめんなさい！！\nべつのかたの　ところに　いきます",
+    "index": 62
+  },
+  {
+    "key": "BW_messages_script_0322_0063",
+    "original": "no data",
+    "translation": "no data",
+    "index": 63
+  },
+  {
+    "key": "BW_messages_script_0322_0064",
+    "original": "これで　もっと　つよくなれます！\nありがとうございます！\\f\nそれでは　ひとあし　おさきに\nブラックシティで　まってますね！",
+    "translation": "これで　もっと　つよくなれます！\nありがとうございます！\\f\nそれでは　ひとあし　おさきに\nブラックシティで　まってますね！",
+    "index": 64
+  },
+  {
+    "key": "BW_messages_script_0322_0065",
+    "original": "トモタカ『どうも　どうも！\\f\nこのたび　わたくしは　ですね\nブラックシティに　おひっこし　します",
+    "translation": "トモタカ『どうも　どうも！\\f\nこのたび　わたくしは　ですね\nブラックシティに　おひっこし　します",
+    "index": 65
+  },
+  {
+    "key": "BW_messages_script_0322_0066",
+    "original": "トモタカ『どうも　おせわに　なります\\f\nじゅうぶん　リフレッシュ　できたので\nそろそろ　ブラックシティ　ですかね！",
+    "translation": "トモタカ『どうも　おせわに　なります\\f\nじゅうぶん　リフレッシュ　できたので\nそろそろ　ブラックシティ　ですかね！",
+    "index": 66
+  },
+  {
+    "key": "BW_messages_script_0322_0067",
+    "original": "トモタカ『どうも　こんにちは\\f\nさいきん　しごとが\nはかどらなくて　こまりものです\\f\nブラックシティなら　バリバリ\nしごとが　できそう　なんですけど……",
+    "translation": "トモタカ『どうも　こんにちは\\f\nさいきん　しごとが\nはかどらなくて　こまりものです\\f\nブラックシティなら　バリバリ\nしごとが　できそう　なんですけど……",
+    "index": 67
+  },
+  {
+    "key": "BW_messages_script_0322_0068",
+    "original": "トモタカ『どうも　こんにちは\\f\nさいきん　しごとが\nはかどらなくて　こまりものです\\f\nもし　よかったら　ブラックシティに\nつれていって　くれませんか？",
+    "translation": "トモタカ『どうも　こんにちは\\f\nさいきん　しごとが\nはかどらなくて　こまりものです\\f\nもし　よかったら　ブラックシティに\nつれていって　くれませんか？",
+    "index": 68
+  },
+  {
+    "key": "BW_messages_script_0322_0069",
+    "original": "うーん　そうですか……\nひが　わるかったって　ことで！",
+    "translation": "うーん　そうですか……\nひが　わるかったって　ことで！",
+    "index": 69
+  },
+  {
+    "key": "BW_messages_script_0322_0070",
+    "original": "わたくしと　したことが！\nもうしわけない！\\r\nべつのかたの　ところに　いくのでした",
+    "translation": "わたくしと　したことが！\nもうしわけない！\\r\nべつのかたの　ところに　いくのでした",
+    "index": 70
+  },
+  {
+    "key": "BW_messages_script_0322_0071",
+    "original": "no data",
+    "translation": "no data",
+    "index": 71
+  },
+  {
+    "key": "BW_messages_script_0322_0072",
+    "original": "どうも　ありがとうございます！\\f\nそれでは　わたくしは\nひとあし　おさきに　むかいます！",
+    "translation": "どうも　ありがとうございます！\\f\nそれでは　わたくしは\nひとあし　おさきに　むかいます！",
+    "index": 72
+  },
+  {
+    "key": "BW_messages_script_0322_0073",
+    "original": "ジュンイチ『やあ　きみか！　ぼくはね\nブラックシティで　かがやくよ\\r\nうつくしいビルが　ぼくを　まってる！",
+    "translation": "ジュンイチ『やあ　きみか！　ぼくはね\nブラックシティで　かがやくよ\\r\nうつくしいビルが　ぼくを　まってる！",
+    "index": 73
+  },
+  {
+    "key": "BW_messages_script_0322_0074",
+    "original": "ジュンイチ『ここでの　せいかつ\nこの　ぼくには　すこし　たいくつかな",
+    "translation": "ジュンイチ『ここでの　せいかつ\nこの　ぼくには　すこし　たいくつかな",
+    "index": 74
+  },
+  {
+    "key": "BW_messages_script_0322_0075",
+    "original": "ジュンイチ『そちらの　ブラックシティ\nこの　ぼくが　おにあい　じゃないかな",
+    "translation": "ジュンイチ『そちらの　ブラックシティ\nこの　ぼくが　おにあい　じゃないかな",
+    "index": 75
+  },
+  {
+    "key": "BW_messages_script_0322_0076",
+    "original": "ジュンイチ『そちらの　ブラックシティ\\f\nこの　ぼくが　いってあげようかなって\nおもってるのだけど　どうだい？",
+    "translation": "ジュンイチ『そちらの　ブラックシティ\\f\nこの　ぼくが　いってあげようかなって\nおもってるのだけど　どうだい？",
+    "index": 76
+  },
+  {
+    "key": "BW_messages_script_0322_0077",
+    "original": "うん　うまく　きこえなかった\nあとで　もういちど　きこうかな",
+    "translation": "うん　うまく　きこえなかった\nあとで　もういちど　きこうかな",
+    "index": 77
+  },
+  {
+    "key": "BW_messages_script_0322_0078",
+    "original": "あぁ　すまない！\nこの　ぼくは　にんきものでね\\r\nもう　よやくずみ　だよ",
+    "translation": "あぁ　すまない！\nこの　ぼくは　にんきものでね\\r\nもう　よやくずみ　だよ",
+    "index": 78
+  },
+  {
+    "key": "BW_messages_script_0322_0079",
+    "original": "no data",
+    "translation": "no data",
+    "index": 79
+  },
+  {
+    "key": "BW_messages_script_0322_0080",
+    "original": "そこまで　きみが　たのむのなら\nしょうがない　この　ぼくが！\\f\nブラックシティへ\nいってあげよう　じゃないか！",
+    "translation": "そこまで　きみが　たのむのなら\nしょうがない　この　ぼくが！\\f\nブラックシティへ\nいってあげよう　じゃないか！",
+    "index": 80
+  },
+  {
+    "key": "BW_messages_script_0322_0081",
+    "original": "カズホ『もう　さんそは　じゅうぶん！\nブラックシティに　いくわね",
+    "translation": "カズホ『もう　さんそは　じゅうぶん！\nブラックシティに　いくわね",
+    "index": 81
+  },
+  {
+    "key": "BW_messages_script_0322_0082",
+    "original": "カズホ『だいぶ　リフレッシュ　したし\nブラックシティに　もどりたいわ",
+    "translation": "カズホ『だいぶ　リフレッシュ　したし\nブラックシティに　もどりたいわ",
+    "index": 82
+  },
+  {
+    "key": "BW_messages_script_0322_0083",
+    "original": "カズホ『ブラックシティ！\nいいわねー　わたしも　いきたいわ",
+    "translation": "カズホ『ブラックシティ！\nいいわねー　わたしも　いきたいわ",
+    "index": 83
+  },
+  {
+    "key": "BW_messages_script_0322_0084",
+    "original": "カズホ『ブラックシティ！\nいいわねー　わたしも　いきたいわ\\f\nそうだ！　あなた　わたしを\nつれていって　くれないかしら",
+    "translation": "カズホ『ブラックシティ！\nいいわねー　わたしも　いきたいわ\\f\nそうだ！　あなた　わたしを\nつれていって　くれないかしら",
+    "index": 84
+  },
+  {
+    "key": "BW_messages_script_0322_0085",
+    "original": "あら\nきげん　わるいの？",
+    "translation": "あら\nきげん　わるいの？",
+    "index": 85
+  },
+  {
+    "key": "BW_messages_script_0322_0086",
+    "original": "あらあら　ごめんなさい\nほかのひとに　さそわれちゃってるの",
+    "translation": "あらあら　ごめんなさい\nほかのひとに　さそわれちゃってるの",
+    "index": 86
+  },
+  {
+    "key": "BW_messages_script_0322_0087",
+    "original": "no data",
+    "translation": "no data",
+    "index": 87
+  },
+  {
+    "key": "BW_messages_script_0322_0088",
+    "original": "ありがと　ありがと！\nそれじゃ　おさきに　むかってるわ",
+    "translation": "ありがと　ありがと！\nそれじゃ　おさきに　むかってるわ",
+    "index": 88
+  },
+  {
+    "key": "BW_messages_script_0322_0089",
+    "original": "レナ『ブラックシティ……\nわたし　そこに　いくことに　したの",
+    "translation": "レナ『ブラックシティ……\nわたし　そこに　いくことに　したの",
+    "index": 89
+  },
+  {
+    "key": "BW_messages_script_0322_0090",
+    "original": "レナ『もりは　なにも　こばまない\nそれを　こわく　おもうことも　あるの",
+    "translation": "レナ『もりは　なにも　こばまない\nそれを　こわく　おもうことも　あるの",
+    "index": 90
+  },
+  {
+    "key": "BW_messages_script_0322_0091",
+    "original": "レナ『……うん\nここちいいけど　なにか　たりないわ",
+    "translation": "レナ『……うん\nここちいいけど　なにか　たりないわ",
+    "index": 91
+  },
+  {
+    "key": "BW_messages_script_0322_0092",
+    "original": "レナ『……そっちの\nブラックシティにも　いきたいな……\\r\nいっても　いい？",
+    "translation": "レナ『……そっちの\nブラックシティにも　いきたいな……\\r\nいっても　いい？",
+    "index": 92
+  },
+  {
+    "key": "BW_messages_script_0322_0093",
+    "original": "……そう\nざんねん",
+    "translation": "……そう\nざんねん",
+    "index": 93
+  },
+  {
+    "key": "BW_messages_script_0322_0094",
+    "original": "ごめん\nほかのひとに　さそわれたの……",
+    "translation": "ごめん\nほかのひとに　さそわれたの……",
+    "index": 94
+  },
+  {
+    "key": "BW_messages_script_0322_0095",
+    "original": "no data",
+    "translation": "no data",
+    "index": 95
+  },
+  {
+    "key": "BW_messages_script_0322_0096",
+    "original": "ありがとう\nブラックシティで　まってる……",
+    "translation": "ありがとう\nブラックシティで　まってる……",
+    "index": 96
+  },
+  {
+    "key": "BW_messages_script_0322_0097",
+    "original": "カルロス『おー！　ブラックシティへ\nいってみることに　したよ\\f\nブラブラ　きままな　たびってね！",
+    "translation": "カルロス『おー！　ブラックシティへ\nいってみることに　したよ\\f\nブラブラ　きままな　たびってね！",
+    "index": 97
+  },
+  {
+    "key": "BW_messages_script_0322_0098",
+    "original": "カルロス『だいしぜんも　みてると\nおもしろいけど　やっぱり\\r\nおおきな　へんかが　ほしいよね",
+    "translation": "カルロス『だいしぜんも　みてると\nおもしろいけど　やっぱり\\r\nおおきな　へんかが　ほしいよね",
+    "index": 98
+  },
+  {
+    "key": "BW_messages_script_0322_0099",
+    "original": "カルロス『バックパッカー　としては\nへんかの　ない　ばしょに　いても\\r\nしょうがないって　わけさ！",
+    "translation": "カルロス『バックパッカー　としては\nへんかの　ない　ばしょに　いても\\r\nしょうがないって　わけさ！",
+    "index": 99
+  },
+  {
+    "key": "BW_messages_script_0322_0100",
+    "original": "カルロス『そろそろ　ここも\nみるものが　なくなっちゃったなー！\\f\nそうだ　きみさ　ブラックシティに\nぼくを　つれていって　くれないかな？",
+    "translation": "カルロス『そろそろ　ここも\nみるものが　なくなっちゃったなー！\\f\nそうだ　きみさ　ブラックシティに\nぼくを　つれていって　くれないかな？",
+    "index": 100
+  },
+  {
+    "key": "BW_messages_script_0322_0101",
+    "original": "うーん……　どうしても　ダメかい？\nつれてって　ほしいなー……",
+    "translation": "うーん……　どうしても　ダメかい？\nつれてって　ほしいなー……",
+    "index": 101
+  },
+  {
+    "key": "BW_messages_script_0322_0102",
+    "original": "お？　ごめんよ　やっぱり　ぼくは\nべつのひとの　ところへ　いくよ",
+    "translation": "お？　ごめんよ　やっぱり　ぼくは\nべつのひとの　ところへ　いくよ",
+    "index": 102
+  },
+  {
+    "key": "BW_messages_script_0322_0103",
+    "original": "no data",
+    "translation": "no data",
+    "index": 103
+  },
+  {
+    "key": "BW_messages_script_0322_0104",
+    "original": "おー！　サンキューだ！\nじゃー　ブラックシティへ　おさき！\\r\nまた　あとでねー！",
+    "translation": "おー！　サンキューだ！\nじゃー　ブラックシティへ　おさき！\\r\nまた　あとでねー！",
+    "index": 104
+  },
+  {
+    "key": "BW_messages_script_0322_0105",
+    "original": "ヒロミ『ブラックシティに　いくの！\\f\nいっかしょに　とどまるより\nいろんな　ところ　みたいしね！",
+    "translation": "ヒロミ『ブラックシティに　いくの！\\f\nいっかしょに　とどまるより\nいろんな　ところ　みたいしね！",
+    "index": 105
+  },
+  {
+    "key": "BW_messages_script_0322_0106",
+    "original": "ヒロミ『そろそろ　べつのところに\nいくことを　かんがえてるの\\r\nいろんな　ところ　みたいしね！",
+    "translation": "ヒロミ『そろそろ　べつのところに\nいくことを　かんがえてるの\\r\nいろんな　ところ　みたいしね！",
+    "index": 106
+  },
+  {
+    "key": "BW_messages_script_0322_0107",
+    "original": "ヒロミ『わたし　そろそろ　\nべつのところへ　いきたいなぁ\\r\nどこか　いいところ　しらない？",
+    "translation": "ヒロミ『わたし　そろそろ　\nべつのところへ　いきたいなぁ\\r\nどこか　いいところ　しらない？",
+    "index": 107
+  },
+  {
+    "key": "BW_messages_script_0322_0108",
+    "original": "ヒロミ『よし　きめた！\nわたし　ここを　でるわ！\\r\nそこで　きみに　おねがいなんだけど\\f\nわたしを　ブラックシティに\nつれていって　くれないかなぁ？",
+    "translation": "ヒロミ『よし　きめた！\nわたし　ここを　でるわ！\\r\nそこで　きみに　おねがいなんだけど\\f\nわたしを　ブラックシティに\nつれていって　くれないかなぁ？",
+    "index": 108
+  },
+  {
+    "key": "BW_messages_script_0322_0109",
+    "original": "むー　おねがいしたのにー！\nしょんぼり……",
+    "translation": "むー　おねがいしたのにー！\nしょんぼり……",
+    "index": 109
+  },
+  {
+    "key": "BW_messages_script_0322_0110",
+    "original": "べつのひとに　さそわれちゃってた……\nごめん　そっちに　いくね",
+    "translation": "べつのひとに　さそわれちゃってた……\nごめん　そっちに　いくね",
+    "index": 110
+  },
+  {
+    "key": "BW_messages_script_0322_0111",
+    "original": "no data",
+    "translation": "no data",
+    "index": 111
+  },
+  {
+    "key": "BW_messages_script_0322_0112",
+    "original": "ありがとー！\nすぐに　むかうね\\f\nまた　ブラックシティで\nよろしくねー！",
+    "translation": "ありがとー！\nすぐに　むかうね\\f\nまた　ブラックシティで\nよろしくねー！",
+    "index": 112
+  },
+  {
+    "key": "BW_messages_script_0322_0113",
+    "original": "ツネカズ『すまないな\\f\nわたしは　ブラックシティに　いく\nじゅんびを　しているのだ\\r\nようじなら　ブラックシティで　きくぞ",
+    "translation": "ツネカズ『すまないな\\f\nわたしは　ブラックシティに　いく\nじゅんびを　しているのだ\\r\nようじなら　ブラックシティで　きくぞ",
+    "index": 113
+  },
+  {
+    "key": "BW_messages_script_0322_0114",
+    "original": "ツネカズ『ぶんめいの　しんか！\nそれを　まぢかで　かんじられる……\\r\nブラックシティが　わたしは　すきだ！",
+    "translation": "ツネカズ『ぶんめいの　しんか！\nそれを　まぢかで　かんじられる……\\r\nブラックシティが　わたしは　すきだ！",
+    "index": 114
+  },
+  {
+    "key": "BW_messages_script_0322_0115",
+    "original": "ツネカズ『たいくつで　かなわんな\nブラックシティに　いきたいのだが……",
+    "translation": "ツネカズ『たいくつで　かなわんな\nブラックシティに　いきたいのだが……",
+    "index": 115
+  },
+  {
+    "key": "BW_messages_script_0322_0116",
+    "original": "ツネカズ『たいくつで　かなわんな\nブラックシティに　いきたいのだが……\\f\nん？　きみ！\nたのみが　あるんだ\\f\nわたしを　ブラックシティに\nつれていって　くれないだろうか？",
+    "translation": "ツネカズ『たいくつで　かなわんな\nブラックシティに　いきたいのだが……\\f\nん？　きみ！\nたのみが　あるんだ\\f\nわたしを　ブラックシティに\nつれていって　くれないだろうか？",
+    "index": 116
+  },
+  {
+    "key": "BW_messages_script_0322_0117",
+    "original": "なんと！　じんせいの\nせんぱいからの　たのみだぞ！？\\r\nきがむいたら　たのんだぞ　わかもの",
+    "translation": "なんと！　じんせいの\nせんぱいからの　たのみだぞ！？\\r\nきがむいたら　たのんだぞ　わかもの",
+    "index": 117
+  },
+  {
+    "key": "BW_messages_script_0322_0118",
+    "original": "すまん！\\f\nすっかり　わすれておったが\nせんやくが　あったの　だった",
+    "translation": "すまん！\\f\nすっかり　わすれておったが\nせんやくが　あったの　だった",
+    "index": 118
+  },
+  {
+    "key": "BW_messages_script_0322_0119",
+    "original": "no data",
+    "translation": "no data",
+    "index": 119
+  },
+  {
+    "key": "BW_messages_script_0322_0120",
+    "original": "よくいった　おんに　きるぞ！\\f\nそれでは　ブラックシティに\nさきに　いって　まってるぞ！",
+    "translation": "よくいった　おんに　きるぞ！\\f\nそれでは　ブラックシティに\nさきに　いって　まってるぞ！",
+    "index": 120
+  },
+  {
+    "key": "BW_messages_script_0322_0121",
+    "original": "シオリ『わたくし\nブラックシティに　むかうの\\f\nせっかく　はなしかけて\nくださったのに　ごめんあそばせ！",
+    "translation": "シオリ『わたくし\nブラックシティに　むかうの\\f\nせっかく　はなしかけて\nくださったのに　ごめんあそばせ！",
+    "index": 121
+  },
+  {
+    "key": "BW_messages_script_0322_0122",
+    "original": "シオリ『このまちは　つよいヒトが\nいないから　なんだか　タイクツね",
+    "translation": "シオリ『このまちは　つよいヒトが\nいないから　なんだか　タイクツね",
+    "index": 122
+  },
+  {
+    "key": "BW_messages_script_0322_0123",
+    "original": "シオリ『あなたの\nブラックシティ……\\f\nきっと　つよいヒトが　たくさんいて\nたいくつ　しないんでしょうね",
+    "translation": "シオリ『あなたの\nブラックシティ……\\f\nきっと　つよいヒトが　たくさんいて\nたいくつ　しないんでしょうね",
+    "index": 123
+  },
+  {
+    "key": "BW_messages_script_0322_0124",
+    "original": "シオリ『わたくし\nもう　しぜんに　いやされるのに\\r\nあきて　きちゃったの\\f\nあなた　よろしかったら\nわたくしを　ブラックシティに\\r\nつれていって　くださらない？",
+    "translation": "シオリ『わたくし\nもう　しぜんに　いやされるのに\\r\nあきて　きちゃったの\\f\nあなた　よろしかったら\nわたくしを　ブラックシティに\\r\nつれていって　くださらない？",
+    "index": 124
+  },
+  {
+    "key": "BW_messages_script_0322_0125",
+    "original": "あら！　わたくしの　たのみを\nことわるなんて　しつれいしちゃう",
+    "translation": "あら！　わたくしの　たのみを\nことわるなんて　しつれいしちゃう",
+    "index": 125
+  },
+  {
+    "key": "BW_messages_script_0322_0126",
+    "original": "わたくし　きがかわったわ\\f\nあなたのほかに　ステキなヒトを\nみつけてしまったの……\\r\nごめんあそばせ",
+    "translation": "わたくし　きがかわったわ\\f\nあなたのほかに　ステキなヒトを\nみつけてしまったの……\\r\nごめんあそばせ",
+    "index": 126
+  },
+  {
+    "key": "BW_messages_script_0322_0127",
+    "original": "no data",
+    "translation": "no data",
+    "index": 127
+  },
+  {
+    "key": "BW_messages_script_0322_0128",
+    "original": "れいを　いうわ\nあたらしい　であいが　たのしみね！",
+    "translation": "れいを　いうわ\nあたらしい　であいが　たのしみね！",
+    "index": 128
+  },
+  {
+    "key": "BW_messages_script_0322_0129",
+    "original": "ヒトシ『ぼかぁ　これから\nブラックシティに　いくんだ\\r\nしげきてきな　せいかつ　たのしみだよ",
+    "translation": "ヒトシ『ぼかぁ　これから\nブラックシティに　いくんだ\\r\nしげきてきな　せいかつ　たのしみだよ",
+    "index": 129
+  },
+  {
+    "key": "BW_messages_script_0322_0130",
+    "original": "ヒトシ『ゆったりした　せいかつも\nちょっと　だるくなって　きちゃったな\\f\nこうりつのいい　くらしがしたいや",
+    "translation": "ヒトシ『ゆったりした　せいかつも\nちょっと　だるくなって　きちゃったな\\f\nこうりつのいい　くらしがしたいや",
+    "index": 130
+  },
+  {
+    "key": "BW_messages_script_0322_0131",
+    "original": "ヒトシ『うーん\nきみの　ブラックシティは\\f\nしげきてきな　くらしができそうで\nうらやましいなぁ",
+    "translation": "ヒトシ『うーん\nきみの　ブラックシティは\\f\nしげきてきな　くらしができそうで\nうらやましいなぁ",
+    "index": 131
+  },
+  {
+    "key": "BW_messages_script_0322_0132",
+    "original": "ヒトシ『もう　ゆったりとした\nせいかつに　あきちゃったんだよね\\f\nきみの　ブラックシティに\nつれていってくれない？",
+    "translation": "ヒトシ『もう　ゆったりとした\nせいかつに　あきちゃったんだよね\\f\nきみの　ブラックシティに\nつれていってくれない？",
+    "index": 132
+  },
+  {
+    "key": "BW_messages_script_0322_0133",
+    "original": "ざんねん……\\f\nグッバイ\nあこがれの　アーバン　ライフ！",
+    "translation": "ざんねん……\\f\nグッバイ\nあこがれの　アーバン　ライフ！",
+    "index": 133
+  },
+  {
+    "key": "BW_messages_script_0322_0134",
+    "original": "あ！　ゴメン！\\f\nやっぱり　ちがうブラックシティに\nいくことにしたよ　ソーリー",
+    "translation": "あ！　ゴメン！\\f\nやっぱり　ちがうブラックシティに\nいくことにしたよ　ソーリー",
+    "index": 134
+  },
+  {
+    "key": "BW_messages_script_0322_0135",
+    "original": "no data",
+    "translation": "no data",
+    "index": 135
+  },
+  {
+    "key": "BW_messages_script_0322_0136",
+    "original": "やったぁ！\\f\nあこがれの　アーバン　ライフだ\nたのしみだよ　ありがとう！",
+    "translation": "やったぁ！\\f\nあこがれの　アーバン　ライフだ\nたのしみだよ　ありがとう！",
+    "index": 136
+  },
+  {
+    "key": "BW_messages_script_0322_0137",
+    "original": "ガクト『わしは　これから\nブラックシティに　ひっこすんだよ\\r\nちょっくら　ちからだめしに　いってくる",
+    "translation": "ガクト『わしは　これから\nブラックシティに　ひっこすんだよ\\r\nちょっくら　ちからだめしに　いってくる",
+    "index": 137
+  },
+  {
+    "key": "BW_messages_script_0322_0138",
+    "original": "ガクト『うーん\\f\nじぶんの　トレーナーとしての\nりきりょうを　ためせるような\\r\nかんきょうに　いってみたい",
+    "translation": "ガクト『うーん\\f\nじぶんの　トレーナーとしての\nりきりょうを　ためせるような\\r\nかんきょうに　いってみたい",
+    "index": 138
+  },
+  {
+    "key": "BW_messages_script_0322_0139",
+    "original": "ガクト『きみの　ブラックシティは\nなんだか　たのしそうだな\\r\nわしも　いってみたいよ",
+    "translation": "ガクト『きみの　ブラックシティは\nなんだか　たのしそうだな\\r\nわしも　いってみたいよ",
+    "index": 139
+  },
+  {
+    "key": "BW_messages_script_0322_0140",
+    "original": "ガクト『ポケモンだいすきの　わし\\f\nだけど　ほかくしたポケモンで\nじぶんの　トレーナーとしての\\r\nちからを　ためしてみたくなってきた！\\f\nきみ　わしを　ブラックシティに\nつれていって　くれんかね？",
+    "translation": "ガクト『ポケモンだいすきの　わし\\f\nだけど　ほかくしたポケモンで\nじぶんの　トレーナーとしての\\r\nちからを　ためしてみたくなってきた！\\f\nきみ　わしを　ブラックシティに\nつれていって　くれんかね？",
+    "index": 140
+  },
+  {
+    "key": "BW_messages_script_0322_0141",
+    "original": "えー！　がっくり……\nまた　つぎのきかいを　まつ！",
+    "translation": "えー！　がっくり……\nまた　つぎのきかいを　まつ！",
+    "index": 141
+  },
+  {
+    "key": "BW_messages_script_0322_0142",
+    "original": "ム！\nやっぱり　きが　かわった\\f\nほかの　ブラックシティに\nいくことに　したよ",
+    "translation": "ム！\nやっぱり　きが　かわった\\f\nほかの　ブラックシティに\nいくことに　したよ",
+    "index": 142
+  },
+  {
+    "key": "BW_messages_script_0322_0143",
+    "original": "no data",
+    "translation": "no data",
+    "index": 143
+  },
+  {
+    "key": "BW_messages_script_0322_0144",
+    "original": "ウホホ！\\f\nあたらしい　かんきょうでの\nちからだめしが　たのしみだ！",
+    "translation": "ウホホ！\\f\nあたらしい　かんきょうでの\nちからだめしが　たのしみだ！",
+    "index": 144
+  },
+  {
+    "key": "BW_messages_script_0322_0145",
+    "original": "ユミコ『これから　ブラックシティに\nひっこすのよ！\\f\nあたらしいせいかつが　たのしみ！",
+    "translation": "ユミコ『これから　ブラックシティに\nひっこすのよ！\\f\nあたらしいせいかつが　たのしみ！",
+    "index": 145
+  },
+  {
+    "key": "BW_messages_script_0322_0146",
+    "original": "ユミコ『なんだか　のんびりすごすのも\nちょっと　あきてきちゃった……\\f\nブラックシティに　いきたいわ",
+    "translation": "ユミコ『なんだか　のんびりすごすのも\nちょっと　あきてきちゃった……\\f\nブラックシティに　いきたいわ",
+    "index": 146
+  },
+  {
+    "key": "BW_messages_script_0322_0147",
+    "original": "ユミコ『そちらの　ブラックシティ\nせんれんされていて　くらしやすそうね\\f\nうらやましいわ……",
+    "translation": "ユミコ『そちらの　ブラックシティ\nせんれんされていて　くらしやすそうね\\f\nうらやましいわ……",
+    "index": 147
+  },
+  {
+    "key": "BW_messages_script_0322_0148",
+    "original": "ユミコ『わたし　\nもっとバリバリ　いきていきたいの！\\f\nそのために　ブラックシティに\nつれていって　くれないかしら？",
+    "translation": "ユミコ『わたし　\nもっとバリバリ　いきていきたいの！\\f\nそのために　ブラックシティに\nつれていって　くれないかしら？",
+    "index": 148
+  },
+  {
+    "key": "BW_messages_script_0322_0149",
+    "original": "……あら\nざんねん　だわ",
+    "translation": "……あら\nざんねん　だわ",
+    "index": 149
+  },
+  {
+    "key": "BW_messages_script_0322_0150",
+    "original": "ごめんなさい……\nきもちが　かわって\\f\nべつの　ブラックシティに\nいくことに　しちゃった",
+    "translation": "ごめんなさい……\nきもちが　かわって\\f\nべつの　ブラックシティに\nいくことに　しちゃった",
+    "index": 150
+  },
+  {
+    "key": "BW_messages_script_0322_0151",
+    "original": "no data",
+    "translation": "no data",
+    "index": 151
+  },
+  {
+    "key": "BW_messages_script_0322_0152",
+    "original": "ありがとう！\\f\nわたしの　じつりょくを\nブラックシティで　いかしてみせる！",
+    "translation": "ありがとう！\\f\nわたしの　じつりょくを\nブラックシティで　いかしてみせる！",
+    "index": 152
+  },
+  {
+    "key": "BW_messages_script_0322_0153",
+    "original": "ミホ『ワタシ　これから\nブラックシティに　ひっこすの\\f\nたくさん　かいものしよっと！",
+    "translation": "ミホ『ワタシ　これから\nブラックシティに　ひっこすの\\f\nたくさん　かいものしよっと！",
+    "index": 153
+  },
+  {
+    "key": "BW_messages_script_0322_0154",
+    "original": "ミホ『さいきん　ものたりないの\nもっと　おかいものとか　したい！\\f\nブラックシティに　いきたいわ",
+    "translation": "ミホ『さいきん　ものたりないの\nもっと　おかいものとか　したい！\\f\nブラックシティに　いきたいわ",
+    "index": 154
+  },
+  {
+    "key": "BW_messages_script_0322_0155",
+    "original": "ミホ『そっちの　ブラックシティ\nきらびやかそうで　うらやましいわ",
+    "translation": "ミホ『そっちの　ブラックシティ\nきらびやかそうで　うらやましいわ",
+    "index": 155
+  },
+  {
+    "key": "BW_messages_script_0322_0156",
+    "original": "ミホ『あなたの　ブラックシティ\nとても　きらびやかで　ステキ！\\f\nワタシも　ブラックシティで\nくらしたいわ　つれていってくれない？",
+    "translation": "ミホ『あなたの　ブラックシティ\nとても　きらびやかで　ステキ！\\f\nワタシも　ブラックシティで\nくらしたいわ　つれていってくれない？",
+    "index": 156
+  },
+  {
+    "key": "BW_messages_script_0322_0157",
+    "original": "えー　ケチ！",
+    "translation": "えー　ケチ！",
+    "index": 157
+  },
+  {
+    "key": "BW_messages_script_0322_0158",
+    "original": "うわきしょうな　ワタシ……\nじつは　ほかのひとの\\f\nブラックシティに　いくことにしたの\nごめんなさい",
+    "translation": "うわきしょうな　ワタシ……\nじつは　ほかのひとの\\f\nブラックシティに　いくことにしたの\nごめんなさい",
+    "index": 158
+  },
+  {
+    "key": "BW_messages_script_0322_0159",
+    "original": "no data",
+    "translation": "no data",
+    "index": 159
+  },
+  {
+    "key": "BW_messages_script_0322_0160",
+    "original": "ありがとう！\\f\nブラックシティで　ワタシ　もっと\nかわいく　なっちゃうんだから",
+    "translation": "ありがとう！\\f\nブラックシティで　ワタシ　もっと\nかわいく　なっちゃうんだから",
+    "index": 160
+  },
+  {
+    "key": "BW_messages_script_0322_0161",
+    "original": "トシノブ『これから\nブラックシティに　ひっこすんだ\\f\nじぶんが　どこまで　つうようするか\nドキドキする！　ドキドキ！",
+    "translation": "トシノブ『これから\nブラックシティに　ひっこすんだ\\f\nじぶんが　どこまで　つうようするか\nドキドキする！　ドキドキ！",
+    "index": 161
+  },
+  {
+    "key": "BW_messages_script_0322_0162",
+    "original": "トシノブ『ブラックシティで\nじぶんが　どうみられるのか\\r\nかくにんしてみたいな",
+    "translation": "トシノブ『ブラックシティで\nじぶんが　どうみられるのか\\r\nかくにんしてみたいな",
+    "index": 162
+  },
+  {
+    "key": "BW_messages_script_0322_0163",
+    "original": "トシノブ『キミの　ところの\nブラックシティが　うらやましいよ\\r\nオレも　いってみたい",
+    "translation": "トシノブ『キミの　ところの\nブラックシティが　うらやましいよ\\r\nオレも　いってみたい",
+    "index": 163
+  },
+  {
+    "key": "BW_messages_script_0322_0164",
+    "original": "トシノブ『ブラックシティで\nじぶんが　どうみられるのか\\r\nかくにんして　みたいんだ\\f\nなあ！　ブラックシティに\nつれていって　くれないか？",
+    "translation": "トシノブ『ブラックシティで\nじぶんが　どうみられるのか\\r\nかくにんして　みたいんだ\\f\nなあ！　ブラックシティに\nつれていって　くれないか？",
+    "index": 164
+  },
+  {
+    "key": "BW_messages_script_0322_0165",
+    "original": "キミの　まちに　いって\nみたかったから　ざんねんだよ",
+    "translation": "キミの　まちに　いって\nみたかったから　ざんねんだよ",
+    "index": 165
+  },
+  {
+    "key": "BW_messages_script_0322_0166",
+    "original": "ごめん！　やっぱり　ほかのひとに\nついていくことにしたよ！　わるいね",
+    "translation": "ごめん！　やっぱり　ほかのひとに\nついていくことにしたよ！　わるいね",
+    "index": 166
+  },
+  {
+    "key": "BW_messages_script_0322_0167",
+    "original": "no data",
+    "translation": "no data",
+    "index": 167
+  },
+  {
+    "key": "BW_messages_script_0322_0168",
+    "original": "サンキュー！\\f\nブラックシティで\nじぶんを　ためしてみるよ！",
+    "translation": "サンキュー！\\f\nブラックシティで\nじぶんを　ためしてみるよ！",
+    "index": 168
+  },
+  {
+    "key": "BW_messages_script_0322_0169",
+    "original": "ソウスケ『ヒャッホウ！\\f\nこれから　ブラックシティに\nいくんだ！　やってやるぜー！",
+    "translation": "ソウスケ『ヒャッホウ！\\f\nこれから　ブラックシティに\nいくんだ！　やってやるぜー！",
+    "index": 169
+  },
+  {
+    "key": "BW_messages_script_0322_0170",
+    "original": "ソウスケ『あーあ……\nもっと　オレのきもちを\\r\nちょっきゅうで　ぶつけたい……\\f\nブラックシティに　いきたいな",
+    "translation": "ソウスケ『あーあ……\nもっと　オレのきもちを\\r\nちょっきゅうで　ぶつけたい……\\f\nブラックシティに　いきたいな",
+    "index": 170
+  },
+  {
+    "key": "BW_messages_script_0322_0171",
+    "original": "ソウスケ『キミの　ブラックシティ\\f\nみんな　じぶんの　きもちを\nぶつけあってて　たのしそうだな……",
+    "translation": "ソウスケ『キミの　ブラックシティ\\f\nみんな　じぶんの　きもちを\nぶつけあってて　たのしそうだな……",
+    "index": 171
+  },
+  {
+    "key": "BW_messages_script_0322_0172",
+    "original": "ソウスケ『さいきん\nもっと　じぶんの　きもちを\\f\nひとに　ちょっきゅうで\nぶつけたいと　おもっててさ\\f\nオレを　ブラックシティに\nつれていって　くれないかい？",
+    "translation": "ソウスケ『さいきん\nもっと　じぶんの　きもちを\\f\nひとに　ちょっきゅうで\nぶつけたいと　おもっててさ\\f\nオレを　ブラックシティに\nつれていって　くれないかい？",
+    "index": 172
+  },
+  {
+    "key": "BW_messages_script_0322_0173",
+    "original": "ええっ……　オレのきもちが\nわかってもらえない　なんて……",
+    "translation": "ええっ……　オレのきもちが\nわかってもらえない　なんて……",
+    "index": 173
+  },
+  {
+    "key": "BW_messages_script_0322_0174",
+    "original": "おっと！\\f\nちょっくら　べつの　ようじで\nいきたいまちが　できちまった\\r\nごめんよ！",
+    "translation": "おっと！\\f\nちょっくら　べつの　ようじで\nいきたいまちが　できちまった\\r\nごめんよ！",
+    "index": 174
+  },
+  {
+    "key": "BW_messages_script_0322_0175",
+    "original": "no data",
+    "translation": "no data",
+    "index": 175
+  },
+  {
+    "key": "BW_messages_script_0322_0176",
+    "original": "ヒャッホウ！\\f\nオレの　ほとばしる　きもち\nブラックシティで　ぶつけてみせる！",
+    "translation": "ヒャッホウ！\\f\nオレの　ほとばしる　きもち\nブラックシティで　ぶつけてみせる！",
+    "index": 176
+  },
+  {
+    "key": "BW_messages_script_0322_0177",
+    "original": "エリザ『これから\nブラックシティに　いくんだ\\f\nいろんなものが　かいたいな！",
+    "translation": "エリザ『これから\nブラックシティに　いくんだ\\f\nいろんなものが　かいたいな！",
+    "index": 177
+  },
+  {
+    "key": "BW_messages_script_0322_0178",
+    "original": "エリザ『ホワイトフォレストは\nしぜんは　ゆたかだけど\\r\nなんだか　ものたりないよね",
+    "translation": "エリザ『ホワイトフォレストは\nしぜんは　ゆたかだけど\\r\nなんだか　ものたりないよね",
+    "index": 178
+  },
+  {
+    "key": "BW_messages_script_0322_0179",
+    "original": "エリザ『ブラックシティ……\nいろんなものが　かえそうで\\r\nうらやましいな……",
+    "translation": "エリザ『ブラックシティ……\nいろんなものが　かえそうで\\r\nうらやましいな……",
+    "index": 179
+  },
+  {
+    "key": "BW_messages_script_0322_0180",
+    "original": "エリザ『ホワイトフォレストは\nしぜんは　ゆたか　だけど\\r\nなんだか　ものたりないよね\\f\nそうだ！　ブラックシティに\nつれていって　くれない？",
+    "translation": "エリザ『ホワイトフォレストは\nしぜんは　ゆたか　だけど\\r\nなんだか　ものたりないよね\\f\nそうだ！　ブラックシティに\nつれていって　くれない？",
+    "index": 180
+  },
+  {
+    "key": "BW_messages_script_0322_0181",
+    "original": "あらら……\nざんねん",
+    "translation": "あらら……\nざんねん",
+    "index": 181
+  },
+  {
+    "key": "BW_messages_script_0322_0182",
+    "original": "やっぱり　きが　かわっちゃった\nほかの　ブラックシティに　いくね",
+    "translation": "やっぱり　きが　かわっちゃった\nほかの　ブラックシティに　いくね",
+    "index": 182
+  },
+  {
+    "key": "BW_messages_script_0322_0183",
+    "original": "no data",
+    "translation": "no data",
+    "index": 183
+  },
+  {
+    "key": "BW_messages_script_0322_0184",
+    "original": "うれしいな！\\f\nブラックシティでの　くらし\nたのしみだよ",
+    "translation": "うれしいな！\\f\nブラックシティでの　くらし\nたのしみだよ",
+    "index": 184
+  },
+  {
+    "key": "BW_messages_script_0322_0185",
+    "original": "ヒロノリ『チャーンっス！　チャンス！\nブラックシティで　ビジネスチャンス！\\r\nバッチリ　かせいじゃうっスよー！",
+    "translation": "ヒロノリ『チャーンっス！　チャンス！\nブラックシティで　ビジネスチャンス！\\r\nバッチリ　かせいじゃうっスよー！",
+    "index": 185
+  },
+  {
+    "key": "BW_messages_script_0322_0186",
+    "original": "ヒロノリ『だれも　やっていないことを\nビジネスにしようと　さがしているけど\\f\nだれも　やってないから\nみつからねーっス！",
+    "translation": "ヒロノリ『だれも　やっていないことを\nビジネスにしようと　さがしているけど\\f\nだれも　やってないから\nみつからねーっス！",
+    "index": 186
+  },
+  {
+    "key": "BW_messages_script_0322_0187",
+    "original": "ヒロノリ『いなかまち　ならではの\nビジネスチャンスを　さがしたっスが\\f\nそんなに　うまい　はなし\nころがってなんか　ないっスねぇ……",
+    "translation": "ヒロノリ『いなかまち　ならではの\nビジネスチャンスを　さがしたっスが\\f\nそんなに　うまい　はなし\nころがってなんか　ないっスねぇ……",
+    "index": 187
+  },
+  {
+    "key": "BW_messages_script_0322_0188",
+    "original": "ヒロノリ『チャーンスなんて\nここには　なかったっスよー！\\f\nビッグチャンス　ねらうほうが\nオレの　しょうに　あうっスよ！\\f\nわるいっスけど　ブラックシティに\nつれていって　くれないっスか？",
+    "translation": "ヒロノリ『チャーンスなんて\nここには　なかったっスよー！\\f\nビッグチャンス　ねらうほうが\nオレの　しょうに　あうっスよ！\\f\nわるいっスけど　ブラックシティに\nつれていって　くれないっスか？",
+    "index": 188
+  },
+  {
+    "key": "BW_messages_script_0322_0189",
+    "original": "ビジネスマンは　にんたいっスから\nつれていってくれるまで　まつっスよ！",
+    "translation": "ビジネスマンは　にんたいっスから\nつれていってくれるまで　まつっスよ！",
+    "index": 189
+  },
+  {
+    "key": "BW_messages_script_0322_0190",
+    "original": "あっ！　なんか　ほかの\nビジネス　おもいついちゃったっス！\\r\nごめんっスけど　いくの　やめるっス！",
+    "translation": "あっ！　なんか　ほかの\nビジネス　おもいついちゃったっス！\\r\nごめんっスけど　いくの　やめるっス！",
+    "index": 190
+  },
+  {
+    "key": "BW_messages_script_0322_0191",
+    "original": "no data",
+    "translation": "no data",
+    "index": 191
+  },
+  {
+    "key": "BW_messages_script_0322_0192",
+    "original": "やーりぃーっスよ！\\f\nブラックシティで　ビッグチャンスを\nものに　しちゃうっス！",
+    "translation": "やーりぃーっスよ！\\f\nブラックシティで　ビッグチャンスを\nものに　しちゃうっス！",
+    "index": 192
+  },
+  {
+    "key": "BW_messages_script_0322_0193",
+    "original": "ケン『これから\nブラックシティに　いく！\\f\nあたらしい　まちで\nポケモンしょうぶ　きわめてみせる！",
+    "translation": "ケン『これから\nブラックシティに　いく！\\f\nあたらしい　まちで\nポケモンしょうぶ　きわめてみせる！",
+    "index": 193
+  },
+  {
+    "key": "BW_messages_script_0322_0194",
+    "original": "ケン『ホワイトフォレストでは\nポケモンしょうぶを\\r\nきわめることは　できない……",
+    "translation": "ケン『ホワイトフォレストでは\nポケモンしょうぶを\\r\nきわめることは　できない……",
+    "index": 194
+  },
+  {
+    "key": "BW_messages_script_0322_0195",
+    "original": "ケン『あんたの　ブラックシティ\nポケモンしょうぶが　さかんそうだな\\r\nうらやましいぜ",
+    "translation": "ケン『あんたの　ブラックシティ\nポケモンしょうぶが　さかんそうだな\\r\nうらやましいぜ",
+    "index": 195
+  },
+  {
+    "key": "BW_messages_script_0322_0196",
+    "original": "ケン『トレーナーとして\nポケモンしょうぶを\\r\nきわめる　せいかつが　したいんだ\\f\nあんたの　まちに\nつれていって　くれないか？",
+    "translation": "ケン『トレーナーとして\nポケモンしょうぶを\\r\nきわめる　せいかつが　したいんだ\\f\nあんたの　まちに\nつれていって　くれないか？",
+    "index": 196
+  },
+  {
+    "key": "BW_messages_script_0322_0197",
+    "original": "そうか\nほかを　あたるよ",
+    "translation": "そうか\nほかを　あたるよ",
+    "index": 197
+  },
+  {
+    "key": "BW_messages_script_0322_0198",
+    "original": "やはり　きがかわった\\f\nべつの　ブラックシティに\nいくことにしたぜ",
+    "translation": "やはり　きがかわった\\f\nべつの　ブラックシティに\nいくことにしたぜ",
+    "index": 198
+  },
+  {
+    "key": "BW_messages_script_0322_0199",
+    "original": "no data",
+    "translation": "no data",
+    "index": 199
+  },
+  {
+    "key": "BW_messages_script_0322_0200",
+    "original": "ブラックシティで　トレーナーとしての\nうでまえを　きわめてみせる！",
+    "translation": "ブラックシティで　トレーナーとしての\nうでまえを　きわめてみせる！",
+    "index": 200
+  },
+  {
+    "key": "BW_messages_script_0322_0201",
+    "original": "サトル『ぼくは　これから\nめいかくな　こたえをもとめて\\r\nブラックシティにいく！",
+    "translation": "サトル『ぼくは　これから\nめいかくな　こたえをもとめて\\r\nブラックシティにいく！",
+    "index": 201
+  },
+  {
+    "key": "BW_messages_script_0322_0202",
+    "original": "サトル『フゥ……\\f\nたったひとつの　めいかくな\nこたえが　でる\\r\nそんな　けんきゅうが　したいよ",
+    "translation": "サトル『フゥ……\\f\nたったひとつの　めいかくな\nこたえが　でる\\r\nそんな　けんきゅうが　したいよ",
+    "index": 202
+  },
+  {
+    "key": "BW_messages_script_0322_0203",
+    "original": "サトル『きみの　ブラックシティ\\f\nじつに　エクセレントな　こたえが\nみつけられそうで　うらやましいよ",
+    "translation": "サトル『きみの　ブラックシティ\\f\nじつに　エクセレントな　こたえが\nみつけられそうで　うらやましいよ",
+    "index": 203
+  },
+  {
+    "key": "BW_messages_script_0322_0204",
+    "original": "サトル『きみの　ブラックシティ\\f\nじつに　エクセレントで\nハッキリとした　こたえのでる\\r\nけんきゅうが　できそうだ\\f\nきみの　まちに\nつれていって　くれないか？",
+    "translation": "サトル『きみの　ブラックシティ\\f\nじつに　エクセレントで\nハッキリとした　こたえのでる\\r\nけんきゅうが　できそうだ\\f\nきみの　まちに\nつれていって　くれないか？",
+    "index": 204
+  },
+  {
+    "key": "BW_messages_script_0322_0205",
+    "original": "きみの　めいかくな　こたえには\nがっかり　させられたよ",
+    "translation": "きみの　めいかくな　こたえには\nがっかり　させられたよ",
+    "index": 205
+  },
+  {
+    "key": "BW_messages_script_0322_0206",
+    "original": "ああ　やっぱり\nべつの　ブラックシティに\\r\nいくことにしたよ\\f\nそこに　ぼくのもとめる\nこたえが　ある！",
+    "translation": "ああ　やっぱり\nべつの　ブラックシティに\\r\nいくことにしたよ\\f\nそこに　ぼくのもとめる\nこたえが　ある！",
+    "index": 206
+  },
+  {
+    "key": "BW_messages_script_0322_0207",
+    "original": "no data",
+    "translation": "no data",
+    "index": 207
+  },
+  {
+    "key": "BW_messages_script_0322_0208",
+    "original": "おお！\nれいを　いうよ",
+    "translation": "おお！\nれいを　いうよ",
+    "index": 208
+  },
+  {
+    "key": "BW_messages_script_0322_0209",
+    "original": "ローザ『これから　あたし\nブラックシティに　いくの\\r\nたいくつしなそうで　たのしみ！",
+    "translation": "ローザ『これから　あたし\nブラックシティに　いくの\\r\nたいくつしなそうで　たのしみ！",
+    "index": 209
+  },
+  {
+    "key": "BW_messages_script_0322_0210",
+    "original": "ローザ『ただ　まいにちを　いきる……\nそんな　せいかつに　あきてきましたわ\\f\nもっと　たいくつしない\nところに　いきたいですわ！",
+    "translation": "ローザ『ただ　まいにちを　いきる……\nそんな　せいかつに　あきてきましたわ\\f\nもっと　たいくつしない\nところに　いきたいですわ！",
+    "index": 210
+  },
+  {
+    "key": "BW_messages_script_0322_0211",
+    "original": "ローザ『あなたの　ブラックシティ\nたいくつしなさそう　うらやましいわ",
+    "translation": "ローザ『あなたの　ブラックシティ\nたいくつしなさそう　うらやましいわ",
+    "index": 211
+  },
+  {
+    "key": "BW_messages_script_0322_0212",
+    "original": "ローザ『わたし　もっと\nまいにち　たのしく　いきたいの\\f\nあなたの　ブラックシティに\nつれていって　くれない？",
+    "translation": "ローザ『わたし　もっと\nまいにち　たのしく　いきたいの\\f\nあなたの　ブラックシティに\nつれていって　くれない？",
+    "index": 212
+  },
+  {
+    "key": "BW_messages_script_0322_0213",
+    "original": "あら！\nけちんぼ　ねー",
+    "translation": "あら！\nけちんぼ　ねー",
+    "index": 213
+  },
+  {
+    "key": "BW_messages_script_0322_0214",
+    "original": "きが　かわっちゃった\nやっぱり　べつの　まちにいくわ",
+    "translation": "きが　かわっちゃった\nやっぱり　べつの　まちにいくわ",
+    "index": 214
+  },
+  {
+    "key": "BW_messages_script_0322_0215",
+    "original": "no data",
+    "translation": "no data",
+    "index": 215
+  },
+  {
+    "key": "BW_messages_script_0322_0216",
+    "original": "いやーん！\\f\nたいくつしない　せいかつ！\nたのしみだわ！",
+    "translation": "いやーん！\\f\nたいくつしない　せいかつ！\nたのしみだわ！",
+    "index": 216
+  },
+  {
+    "key": "BW_messages_script_0322_0217",
+    "original": "ヒロアキ『つぎは\nブラックシティに　いくんだ\\r\nうらやましいだろ！",
+    "translation": "ヒロアキ『つぎは\nブラックシティに　いくんだ\\r\nうらやましいだろ！",
+    "index": 217
+  },
+  {
+    "key": "BW_messages_script_0322_0218",
+    "original": "ヒロアキ『あーあ\nブラックシティに　いきたいよ\\f\nひとつの　ところに　いるのは\nしょうに　あわないね！",
+    "translation": "ヒロアキ『あーあ\nブラックシティに　いきたいよ\\f\nひとつの　ところに　いるのは\nしょうに　あわないね！",
+    "index": 218
+  },
+  {
+    "key": "BW_messages_script_0322_0219",
+    "original": "ヒロアキ『ブラックシティ\nおもしろそうな　まちだな\\r\nいってみたいよー",
+    "translation": "ヒロアキ『ブラックシティ\nおもしろそうな　まちだな\\r\nいってみたいよー",
+    "index": 219
+  },
+  {
+    "key": "BW_messages_script_0322_0220",
+    "original": "ヒロアキ『ここの　くらしに\nあきて　きちゃったんだよね\\f\nブラックシティに\nつれていって　くんない？",
+    "translation": "ヒロアキ『ここの　くらしに\nあきて　きちゃったんだよね\\f\nブラックシティに\nつれていって　くんない？",
+    "index": 220
+  },
+  {
+    "key": "BW_messages_script_0322_0221",
+    "original": "そっかー\nまぁいいよ",
+    "translation": "そっかー\nまぁいいよ",
+    "index": 221
+  },
+  {
+    "key": "BW_messages_script_0322_0222",
+    "original": "きが　かわった！\nちがうまちに　たびだつことにした！",
+    "translation": "きが　かわった！\nちがうまちに　たびだつことにした！",
+    "index": 222
+  },
+  {
+    "key": "BW_messages_script_0322_0223",
+    "original": "no data",
+    "translation": "no data",
+    "index": 223
+  },
+  {
+    "key": "BW_messages_script_0322_0224",
+    "original": "よっしゃあ！　ありがとう！\nつぎの　たびが　たのしみだ！",
+    "translation": "よっしゃあ！　ありがとう！\nつぎの　たびが　たのしみだ！",
+    "index": 224
+  },
+  {
+    "key": "BW_messages_script_0322_0225",
+    "original": "エミ『つぎの　まちに　たびだつの！\nブラックシティよ　たのしそうでしょ",
+    "translation": "エミ『つぎの　まちに　たびだつの！\nブラックシティよ　たのしそうでしょ",
+    "index": 225
+  },
+  {
+    "key": "BW_messages_script_0322_0226",
+    "original": "エミ『あーあ！　そろそろ\nつぎの　まちに　たびだちたいな",
+    "translation": "エミ『あーあ！　そろそろ\nつぎの　まちに　たびだちたいな",
+    "index": 226
+  },
+  {
+    "key": "BW_messages_script_0322_0227",
+    "original": "エミ『ブラックシティって　いいな！\nいってみたいな",
+    "translation": "エミ『ブラックシティって　いいな！\nいってみたいな",
+    "index": 227
+  },
+  {
+    "key": "BW_messages_script_0322_0228",
+    "original": "エミ『つぎの　たびでは\nポケモンしょうぶ　を\\r\nもくてきに　したいの\\f\nねぇ　ブラックシティに\nつれていって　くれない？",
+    "translation": "エミ『つぎの　たびでは\nポケモンしょうぶ　を\\r\nもくてきに　したいの\\f\nねぇ　ブラックシティに\nつれていって　くれない？",
+    "index": 228
+  },
+  {
+    "key": "BW_messages_script_0322_0229",
+    "original": "えー！\nざんねん……",
+    "translation": "えー！\nざんねん……",
+    "index": 229
+  },
+  {
+    "key": "BW_messages_script_0322_0230",
+    "original": "うーん　やっぱりやめた！\\f\nべつの　ブラックシティに\nいくことに　しちゃった！",
+    "translation": "うーん　やっぱりやめた！\\f\nべつの　ブラックシティに\nいくことに　しちゃった！",
+    "index": 230
+  },
+  {
+    "key": "BW_messages_script_0322_0231",
+    "original": "no data",
+    "translation": "no data",
+    "index": 231
+  },
+  {
+    "key": "BW_messages_script_0322_0232",
+    "original": "ありがとう！\\f\nつぎの　たびは\nたのしくなりそう！",
+    "translation": "ありがとう！\\f\nつぎの　たびは\nたのしくなりそう！",
+    "index": 232
+  },
+  {
+    "key": "BW_messages_script_0322_0233",
+    "original": "グレース『あらたな\nげいじゅつを　もとめて\\r\nつぎは　ブラックシティに　いくわ",
+    "translation": "グレース『あらたな\nげいじゅつを　もとめて\\r\nつぎは　ブラックシティに　いくわ",
+    "index": 233
+  },
+  {
+    "key": "BW_messages_script_0322_0234",
+    "original": "グレース『しぜんに　つくられた\nうつくしさ　だけでは\\r\nものたりないと　おもうこと……\\r\nあなたには　ない？",
+    "translation": "グレース『しぜんに　つくられた\nうつくしさ　だけでは\\r\nものたりないと　おもうこと……\\r\nあなたには　ない？",
+    "index": 234
+  },
+  {
+    "key": "BW_messages_script_0322_0235",
+    "original": "グレース『ブラックシティ……\nまさに　ひとが　うみだす　げいじゅつ\\r\nこの　めで　みたいものだわ",
+    "translation": "グレース『ブラックシティ……\nまさに　ひとが　うみだす　げいじゅつ\\r\nこの　めで　みたいものだわ",
+    "index": 235
+  },
+  {
+    "key": "BW_messages_script_0322_0236",
+    "original": "グレース『ブラックシティ……\nまさに　ひとのつくる　げいじゅつ\\r\nこのめで　みてみたいの\\f\nあなた……\nわたしを　つれていって　くれない？",
+    "translation": "グレース『ブラックシティ……\nまさに　ひとのつくる　げいじゅつ\\r\nこのめで　みてみたいの\\f\nあなた……\nわたしを　つれていって　くれない？",
+    "index": 236
+  },
+  {
+    "key": "BW_messages_script_0322_0237",
+    "original": "はっきりとした　そのこたえ\nそれも　うつくしいわ",
+    "translation": "はっきりとした　そのこたえ\nそれも　うつくしいわ",
+    "index": 237
+  },
+  {
+    "key": "BW_messages_script_0322_0238",
+    "original": "あら　なんでしたっけ？\\f\nそうそう　わたくし\nべつの　ブラックシティに　いくの\\r\nはなしのとちゅうで　ごめんなさいね",
+    "translation": "あら　なんでしたっけ？\\f\nそうそう　わたくし\nべつの　ブラックシティに　いくの\\r\nはなしのとちゅうで　ごめんなさいね",
+    "index": 238
+  },
+  {
+    "key": "BW_messages_script_0322_0239",
+    "original": "no data",
+    "translation": "no data",
+    "index": 239
+  },
+  {
+    "key": "BW_messages_script_0322_0240",
+    "original": "ありがとう\\f\nブラックシティの　うつくしさ\nたのしみだわ",
+    "translation": "ありがとう\\f\nブラックシティの　うつくしさ\nたのしみだわ",
+    "index": 240
+  },
+  {
+    "key": "BW_messages_script_0322_0241",
+    "original": "シュウサク『あっ　ぼくさ\nホワイトフォレストに　ひっこすんだ\\r\nちょっと　おちつきたいと　おもって",
+    "translation": "シュウサク『あっ　ぼくさ\nホワイトフォレストに　ひっこすんだ\\r\nちょっと　おちつきたいと　おもって",
+    "index": 241
+  },
+  {
+    "key": "BW_messages_script_0322_0242",
+    "original": "シュウサク『ブラックシティにも\nいいところは　あるけれど\\r\nしげきが　ありすぎて　むいてないかも",
+    "translation": "シュウサク『ブラックシティにも\nいいところは　あるけれど\\r\nしげきが　ありすぎて　むいてないかも",
+    "index": 242
+  },
+  {
+    "key": "BW_messages_script_0322_0243",
+    "original": "シュウサク『ホワイトフォレスト……\nぼく　すごく　きになるな",
+    "translation": "シュウサク『ホワイトフォレスト……\nぼく　すごく　きになるな",
+    "index": 243
+  },
+  {
+    "key": "BW_messages_script_0322_0244",
+    "original": "シュウサク『いやしに　うえた　ぼくが\nいきたいのは　ホワイトフォレスト！\\r\nよかったら　つれていって　くれない？",
+    "translation": "シュウサク『いやしに　うえた　ぼくが\nいきたいのは　ホワイトフォレスト！\\r\nよかったら　つれていって　くれない？",
+    "index": 244
+  },
+  {
+    "key": "BW_messages_script_0322_0245",
+    "original": "えっ！　ダメか……\nきが　かわったら　よろしくね",
+    "translation": "えっ！　ダメか……\nきが　かわったら　よろしくね",
+    "index": 245
+  },
+  {
+    "key": "BW_messages_script_0322_0246",
+    "original": "あっ　ごめん！\nべつの　ところから　さそわれてたよ",
+    "translation": "あっ　ごめん！\nべつの　ところから　さそわれてたよ",
+    "index": 246
+  },
+  {
+    "key": "BW_messages_script_0322_0247",
+    "original": "no data",
+    "translation": "no data",
+    "index": 247
+  },
+  {
+    "key": "BW_messages_script_0322_0248",
+    "original": "わっ　ほんとうに？\\f\nうれしいな！　もりの　めぐみが\nぼくを　まっている！\\r\nホワイトフォレストで　まってるね！",
+    "translation": "わっ　ほんとうに？\\f\nうれしいな！　もりの　めぐみが\nぼくを　まっている！\\r\nホワイトフォレストで　まってるね！",
+    "index": 248
+  },
+  {
+    "key": "BW_messages_script_0322_0249",
+    "original": "ヒロコ『なれた　この\nせいかつを　かえるため\\r\nホワイトフォレストに　ひっこすの！\\f\nきれいな　くうきが　たのしみね",
+    "translation": "ヒロコ『なれた　この\nせいかつを　かえるため\\r\nホワイトフォレストに　ひっこすの！\\f\nきれいな　くうきが　たのしみね",
+    "index": 249
+  },
+  {
+    "key": "BW_messages_script_0322_0250",
+    "original": "ヒロコ『すみなれた　ばしょを　はなれ\nみしらぬ　ばしょで　しんせいかつ！\\r\nおんなのこ　なら　あこがれるよね",
+    "translation": "ヒロコ『すみなれた　ばしょを　はなれ\nみしらぬ　ばしょで　しんせいかつ！\\r\nおんなのこ　なら　あこがれるよね",
+    "index": 250
+  },
+  {
+    "key": "BW_messages_script_0322_0251",
+    "original": "ヒロコ『おんなのこなら　だれでも\nだいしぜんに　こい　こがれちゃうわ！",
+    "translation": "ヒロコ『おんなのこなら　だれでも\nだいしぜんに　こい　こがれちゃうわ！",
+    "index": 251
+  },
+  {
+    "key": "BW_messages_script_0322_0252",
+    "original": "ヒロコ『すみなれた　ばしょを　はなれ\nみしらぬ　ばしょで　しんせいかつ！\\f\nわたしの　メガネに　うつった　あなた\nホワイトフォレストに　つれていって！",
+    "translation": "ヒロコ『すみなれた　ばしょを　はなれ\nみしらぬ　ばしょで　しんせいかつ！\\f\nわたしの　メガネに　うつった　あなた\nホワイトフォレストに　つれていって！",
+    "index": 252
+  },
+  {
+    "key": "BW_messages_script_0322_0253",
+    "original": "わたしじゃ　ダメかな？\nつれていって　ほしいなー……",
+    "translation": "わたしじゃ　ダメかな？\nつれていって　ほしいなー……",
+    "index": 253
+  },
+  {
+    "key": "BW_messages_script_0322_0254",
+    "original": "ごめんなさい！\\f\nべつのひとの　おメガネに\nかなっちゃった　みたい",
+    "translation": "ごめんなさい！\\f\nべつのひとの　おメガネに\nかなっちゃった　みたい",
+    "index": 254
+  },
+  {
+    "key": "BW_messages_script_0322_0255",
+    "original": "no data",
+    "translation": "no data",
+    "index": 255
+  },
+  {
+    "key": "BW_messages_script_0322_0256",
+    "original": "わたしの　メガネに\nうつっただけは　あるわね！\\r\nホワイトフォレストで　まってるわ！",
+    "translation": "わたしの　メガネに\nうつっただけは　あるわね！\\r\nホワイトフォレストで　まってるわ！",
+    "index": 256
+  },
+  {
+    "key": "BW_messages_script_0322_0257",
+    "original": "タクロウ『お　わりーな　オレはさ\nホワイトフォレストに　ひっこすわ\\f\nツッパリでも　ツッパリすぎると\nつかれるんだな　はっけんだぜ",
+    "translation": "タクロウ『お　わりーな　オレはさ\nホワイトフォレストに　ひっこすわ\\f\nツッパリでも　ツッパリすぎると\nつかれるんだな　はっけんだぜ",
+    "index": 257
+  },
+  {
+    "key": "BW_messages_script_0322_0258",
+    "original": "タクロウ『ウッス　ブラックシティで\nいちばんの　ツッパリに　なれたぜ\\f\nまた　ほかのばしょで\nテッペン　めざすか",
+    "translation": "タクロウ『ウッス　ブラックシティで\nいちばんの　ツッパリに　なれたぜ\\f\nまた　ほかのばしょで\nテッペン　めざすか",
+    "index": 258
+  },
+  {
+    "key": "BW_messages_script_0322_0259",
+    "original": "タクロウ『そっちの　ホワイトフォレスト\nすげー　かがやいてるな\\r\nそっちも　みりょくてき　だぜ",
+    "translation": "タクロウ『そっちの　ホワイトフォレスト\nすげー　かがやいてるな\\r\nそっちも　みりょくてき　だぜ",
+    "index": 259
+  },
+  {
+    "key": "BW_messages_script_0322_0260",
+    "original": "タクロウ『オレは　このブラックシティで\nツッパッて　ツッパッて　ツッパッた\\r\nここで　おさまる　オトコ　じゃねぇ\\f\nなあ　オレを　ホワイトフォレストに\nつれていって　くれねーか？",
+    "translation": "タクロウ『オレは　このブラックシティで\nツッパッて　ツッパッて　ツッパッた\\r\nここで　おさまる　オトコ　じゃねぇ\\f\nなあ　オレを　ホワイトフォレストに\nつれていって　くれねーか？",
+    "index": 260
+  },
+  {
+    "key": "BW_messages_script_0322_0261",
+    "original": "そうかよ……\\f\nおまえが　つれていきたくなる　ぐらい\nオトコ　みがくからよ　みといてくれ",
+    "translation": "そうかよ……\\f\nおまえが　つれていきたくなる　ぐらい\nオトコ　みがくからよ　みといてくれ",
+    "index": 261
+  },
+  {
+    "key": "BW_messages_script_0322_0262",
+    "original": "すまねえ　ほかのひとに\nさそわれてたぜ　また　さそってくれよ",
+    "translation": "すまねえ　ほかのひとに\nさそわれてたぜ　また　さそってくれよ",
+    "index": 262
+  },
+  {
+    "key": "BW_messages_script_0322_0263",
+    "original": "no data",
+    "translation": "no data",
+    "index": 263
+  },
+  {
+    "key": "BW_messages_script_0322_0264",
+    "original": "かんしゃ　するぜ\nさて　ホワイトフォレストで\\r\nヘッドに　なっか！",
+    "translation": "かんしゃ　するぜ\nさて　ホワイトフォレストで\\r\nヘッドに　なっか！",
+    "index": 264
+  },
+  {
+    "key": "BW_messages_script_0322_0265",
+    "original": "サトコ『わたし　ホワイトフォレストに\nいくことに　してん！\\f\nだいしぜんが　わたしを　まっとるげん！",
+    "translation": "サトコ『わたし　ホワイトフォレストに\nいくことに　してん！\\f\nだいしぜんが　わたしを　まっとるげん！",
+    "index": 265
+  },
+  {
+    "key": "BW_messages_script_0322_0266",
+    "original": "サトコ『ちゃわちゃわ　してるとこ\nいんぎらぁっと　してるとこ！\\r\nどっちも　わたしは　すきぞいね！",
+    "translation": "サトコ『ちゃわちゃわ　してるとこ\nいんぎらぁっと　してるとこ！\\r\nどっちも　わたしは　すきぞいね！",
+    "index": 266
+  },
+  {
+    "key": "BW_messages_script_0322_0267",
+    "original": "サトコ『ホワイトフォレスト……\nあこがれの　マチ　ぞいね！",
+    "translation": "サトコ『ホワイトフォレスト……\nあこがれの　マチ　ぞいね！",
+    "index": 267
+  },
+  {
+    "key": "BW_messages_script_0322_0268",
+    "original": "サトコ『だれか　ホワイトフォレストに\nつれていって　くれんけー\\f\nほんなら！　あなたが\nわたしを　つれてきまっし！",
+    "translation": "サトコ『だれか　ホワイトフォレストに\nつれていって　くれんけー\\f\nほんなら！　あなたが\nわたしを　つれてきまっし！",
+    "index": 268
+  },
+  {
+    "key": "BW_messages_script_0322_0269",
+    "original": "なんで　だめなんー？\nじゃー　こんど　つれてきまっし！",
+    "translation": "なんで　だめなんー？\nじゃー　こんど　つれてきまっし！",
+    "index": 269
+  },
+  {
+    "key": "BW_messages_script_0322_0270",
+    "original": "わぁ　ごめんなー\nほかのひとに　さそわれとれんてー！",
+    "translation": "わぁ　ごめんなー\nほかのひとに　さそわれとれんてー！",
+    "index": 270
+  },
+  {
+    "key": "BW_messages_script_0322_0271",
+    "original": "no data",
+    "translation": "no data",
+    "index": 271
+  },
+  {
+    "key": "BW_messages_script_0322_0272",
+    "original": "あんやとー！\nさきに　マチ　いっとるねー！",
+    "translation": "あんやとー！\nさきに　マチ　いっとるねー！",
+    "index": 272
+  },
+  {
+    "key": "BW_messages_script_0322_0273",
+    "original": "マサオ『あのさ　あのさ！\nホワイトフォレストに　ひっこすんだ！\\f\nやっぱり　だいしぜんが　ないと\nなんだか　おちつかないよなー！",
+    "translation": "マサオ『あのさ　あのさ！\nホワイトフォレストに　ひっこすんだ！\\f\nやっぱり　だいしぜんが　ないと\nなんだか　おちつかないよなー！",
+    "index": 273
+  },
+  {
+    "key": "BW_messages_script_0322_0274",
+    "original": "マサオ『ブラックシティも\nわるくないけど　たまには\\f\nホワイトフォレストでも　いいって\nいまは　おもってるなー",
+    "translation": "マサオ『ブラックシティも\nわるくないけど　たまには\\f\nホワイトフォレストでも　いいって\nいまは　おもってるなー",
+    "index": 274
+  },
+  {
+    "key": "BW_messages_script_0322_0275",
+    "original": "マサオ『あー！　そっちの！\nホワイトフォレスト　おもしろそう\\r\nいいなー！　いいなー！！",
+    "translation": "マサオ『あー！　そっちの！\nホワイトフォレスト　おもしろそう\\r\nいいなー！　いいなー！！",
+    "index": 275
+  },
+  {
+    "key": "BW_messages_script_0322_0276",
+    "original": "マサオ『あー！　そっちの！\nホワイトフォレスト　おもしろそう\\f\nそうだ！　きみさ\nぼくを　つれてって　くれよ！",
+    "translation": "マサオ『あー！　そっちの！\nホワイトフォレスト　おもしろそう\\f\nそうだ！　きみさ\nぼくを　つれてって　くれよ！",
+    "index": 276
+  },
+  {
+    "key": "BW_messages_script_0322_0277",
+    "original": "えー　だめなの？\nきが　かわったら　たのむよー！",
+    "translation": "えー　だめなの？\nきが　かわったら　たのむよー！",
+    "index": 277
+  },
+  {
+    "key": "BW_messages_script_0322_0278",
+    "original": "あー！　ごめん！！\nべつのひとの　ところに　いくんだった！",
+    "translation": "あー！　ごめん！！\nべつのひとの　ところに　いくんだった！",
+    "index": 278
+  },
+  {
+    "key": "BW_messages_script_0322_0279",
+    "original": "no data",
+    "translation": "no data",
+    "index": 279
+  },
+  {
+    "key": "BW_messages_script_0322_0280",
+    "original": "ありがとう！\\f\nさきに　ホワイトフォレストに\nいってるよ　またね！",
+    "translation": "ありがとう！\\f\nさきに　ホワイトフォレストに\nいってるよ　またね！",
+    "index": 280
+  },
+  {
+    "key": "BW_messages_script_0322_0281",
+    "original": "ミキ『アタシ　ホワイトフォレストに\nいくことに　したのー\\f\nちょっと　おっとりの　アタシが\nなじめるか　ふあん　だけどねー",
+    "translation": "ミキ『アタシ　ホワイトフォレストに\nいくことに　したのー\\f\nちょっと　おっとりの　アタシが\nなじめるか　ふあん　だけどねー",
+    "index": 281
+  },
+  {
+    "key": "BW_messages_script_0322_0282",
+    "original": "ミキ『ここは　いごこち　いいけどー\nちょっと　しげきが　つよすぎるのよね",
+    "translation": "ミキ『ここは　いごこち　いいけどー\nちょっと　しげきが　つよすぎるのよね",
+    "index": 282
+  },
+  {
+    "key": "BW_messages_script_0322_0283",
+    "original": "ミキ『ホワイトフォレスト……\\f\nたのしそうねー　アタシでも\nいけるなら　いってみたいなぁー",
+    "translation": "ミキ『ホワイトフォレスト……\\f\nたのしそうねー　アタシでも\nいけるなら　いってみたいなぁー",
+    "index": 283
+  },
+  {
+    "key": "BW_messages_script_0322_0284",
+    "original": "ミキ『ホワイトフォレスト……\\f\nたのしそうねー　アタシでも\nいけるなら　いってみたいなぁー\\f\nねぇ　アタシを\nつれていって　くれませんかぁー？",
+    "translation": "ミキ『ホワイトフォレスト……\\f\nたのしそうねー　アタシでも\nいけるなら　いってみたいなぁー\\f\nねぇ　アタシを\nつれていって　くれませんかぁー？",
+    "index": 284
+  },
+  {
+    "key": "BW_messages_script_0322_0285",
+    "original": "グスン……\nアタシじゃ　ダメかなぁー？",
+    "translation": "グスン……\nアタシじゃ　ダメかなぁー？",
+    "index": 285
+  },
+  {
+    "key": "BW_messages_script_0322_0286",
+    "original": "わ！　ほかのひとに　さそわれてたの\nごめんなさい",
+    "translation": "わ！　ほかのひとに　さそわれてたの\nごめんなさい",
+    "index": 286
+  },
+  {
+    "key": "BW_messages_script_0322_0287",
+    "original": "no data",
+    "translation": "no data",
+    "index": 287
+  },
+  {
+    "key": "BW_messages_script_0322_0288",
+    "original": "ありがとうー！\\f\nアタシ　ホワイトフォレストで\nがんばって　みるねー",
+    "translation": "ありがとうー！\\f\nアタシ　ホワイトフォレストで\nがんばって　みるねー",
+    "index": 288
+  },
+  {
+    "key": "BW_messages_script_0322_0289",
+    "original": "タクマ『やあ！　おれさ\nホワイトフォレストに　ひっこすんだ\\f\nだいしぜんの　なかで　しゅぎょうも\nなかなかな　ものだろ？",
+    "translation": "タクマ『やあ！　おれさ\nホワイトフォレストに　ひっこすんだ\\f\nだいしぜんの　なかで　しゅぎょうも\nなかなかな　ものだろ？",
+    "index": 289
+  },
+  {
+    "key": "BW_messages_script_0322_0290",
+    "original": "タクマ『セイ！　セイ　セイ……\nどうも　きあいが　はいらないなー\\f\nしゅぎょう　つづきで\nからだが　つかれてるのかな？",
+    "translation": "タクマ『セイ！　セイ　セイ……\nどうも　きあいが　はいらないなー\\f\nしゅぎょう　つづきで\nからだが　つかれてるのかな？",
+    "index": 290
+  },
+  {
+    "key": "BW_messages_script_0322_0291",
+    "original": "タクマ『うでだめしも　じゅうぶん\nそろそろ　しゅぎょうが　したいな……",
+    "translation": "タクマ『うでだめしも　じゅうぶん\nそろそろ　しゅぎょうが　したいな……",
+    "index": 291
+  },
+  {
+    "key": "BW_messages_script_0322_0292",
+    "original": "タクマ『うでだめしも　じゅうぶんだ\nそろそろ　しゅぎょうが　したいな！\\f\nよかったら　ホワイトフォレストに\nおれを　つれていって　くれないか？",
+    "translation": "タクマ『うでだめしも　じゅうぶんだ\nそろそろ　しゅぎょうが　したいな！\\f\nよかったら　ホワイトフォレストに\nおれを　つれていって　くれないか？",
+    "index": 292
+  },
+  {
+    "key": "BW_messages_script_0322_0293",
+    "original": "そうか……　ざんねんだ\nまた　こえを　かけてくれ",
+    "translation": "そうか……　ざんねんだ\nまた　こえを　かけてくれ",
+    "index": 293
+  },
+  {
+    "key": "BW_messages_script_0322_0294",
+    "original": "う……　ごめん\nべつのひとに　さそわれていた",
+    "translation": "う……　ごめん\nべつのひとに　さそわれていた",
+    "index": 294
+  },
+  {
+    "key": "BW_messages_script_0322_0295",
+    "original": "no data",
+    "translation": "no data",
+    "index": 295
+  },
+  {
+    "key": "BW_messages_script_0322_0296",
+    "original": "ありがとう！\nばしょは……　わかった！\\f\nさきに　ホワイトフォレストに\nいっておくよ！",
+    "translation": "ありがとう！\nばしょは……　わかった！\\f\nさきに　ホワイトフォレストに\nいっておくよ！",
+    "index": 296
+  },
+  {
+    "key": "BW_messages_script_0322_0297",
+    "original": "カレン『うーん……　ファイヤー！！\\f\nわたし　ホワイトフォレストに\nいくことに　したの！\\f\nしゅぎょうで　もえるわよー！",
+    "translation": "カレン『うーん……　ファイヤー！！\\f\nわたし　ホワイトフォレストに\nいくことに　したの！\\f\nしゅぎょうで　もえるわよー！",
+    "index": 297
+  },
+  {
+    "key": "BW_messages_script_0322_0298",
+    "original": "カレン『しょうぶ　しょうぶで\nわたしも　わたしの　ポケモンも\\r\nつかれちゃった　かも……",
+    "translation": "カレン『しょうぶ　しょうぶで\nわたしも　わたしの　ポケモンも\\r\nつかれちゃった　かも……",
+    "index": 298
+  },
+  {
+    "key": "BW_messages_script_0322_0299",
+    "original": "カレン『しょうぶの　せいかを\nものに　するには……　しゅぎょうね！",
+    "translation": "カレン『しょうぶの　せいかを\nものに　するには……　しゅぎょうね！",
+    "index": 299
+  },
+  {
+    "key": "BW_messages_script_0322_0300",
+    "original": "カレン『しょうぶの　せいかを\nしゅぎょうで　ものに　したいわ！\\f\nねぇ！　よかったら　なんだけど\nわたしを　ホワイトフォレストに\\r\nつれていって　くれませんか！",
+    "translation": "カレン『しょうぶの　せいかを\nしゅぎょうで　ものに　したいわ！\\f\nねぇ！　よかったら　なんだけど\nわたしを　ホワイトフォレストに\\r\nつれていって　くれませんか！",
+    "index": 300
+  },
+  {
+    "key": "BW_messages_script_0322_0301",
+    "original": "そんなー……\nつぎは　おねがいしますね！",
+    "translation": "そんなー……\nつぎは　おねがいしますね！",
+    "index": 301
+  },
+  {
+    "key": "BW_messages_script_0322_0302",
+    "original": "うっ！　ごめんなさい！！\nべつのかたの　ところに　いきます",
+    "translation": "うっ！　ごめんなさい！！\nべつのかたの　ところに　いきます",
+    "index": 302
+  },
+  {
+    "key": "BW_messages_script_0322_0303",
+    "original": "no data",
+    "translation": "no data",
+    "index": 303
+  },
+  {
+    "key": "BW_messages_script_0322_0304",
+    "original": "これで　もっと　つよくなれます！\nありがとうございます！\\f\nそれでは　ひとあし　おさきに\nホワイトフォレストで　まってますね！",
+    "translation": "これで　もっと　つよくなれます！\nありがとうございます！\\f\nそれでは　ひとあし　おさきに\nホワイトフォレストで　まってますね！",
+    "index": 304
+  },
+  {
+    "key": "BW_messages_script_0322_0305",
+    "original": "トモタカ『どうも　どうも！\nこのたび　わたくしは　ですね\\f\nホワイトフォレストに\nおひっこし　します",
+    "translation": "トモタカ『どうも　どうも！\nこのたび　わたくしは　ですね\\f\nホワイトフォレストに\nおひっこし　します",
+    "index": 305
+  },
+  {
+    "key": "BW_messages_script_0322_0306",
+    "original": "トモタカ『いやー　こんにちは！\\f\nここは　エキサイティングですが\nつかれが　たまりますね！",
+    "translation": "トモタカ『いやー　こんにちは！\\f\nここは　エキサイティングですが\nつかれが　たまりますね！",
+    "index": 306
+  },
+  {
+    "key": "BW_messages_script_0322_0307",
+    "original": "トモタカ『どうも　こんにちは\\f\nさいきん　しごとが\nはかどらなくて　こまりものです\\f\nホワイトフォレストなら\nこの　つかれを　とってくれそうです",
+    "translation": "トモタカ『どうも　こんにちは\\f\nさいきん　しごとが\nはかどらなくて　こまりものです\\f\nホワイトフォレストなら\nこの　つかれを　とってくれそうです",
+    "index": 307
+  },
+  {
+    "key": "BW_messages_script_0322_0308",
+    "original": "トモタカ『どうも　こんにちは\\f\nさいきん　しごとが　つかれで\nはかどらなくて　こまりものです\\f\nもし　よかったら　わたくしを\nホワイトフォレストに\\r\nつれていって　くれませんか？",
+    "translation": "トモタカ『どうも　こんにちは\\f\nさいきん　しごとが　つかれで\nはかどらなくて　こまりものです\\f\nもし　よかったら　わたくしを\nホワイトフォレストに\\r\nつれていって　くれませんか？",
+    "index": 308
+  },
+  {
+    "key": "BW_messages_script_0322_0309",
+    "original": "うーん　そうですか……\nひが　わるかったって　ことで！",
+    "translation": "うーん　そうですか……\nひが　わるかったって　ことで！",
+    "index": 309
+  },
+  {
+    "key": "BW_messages_script_0322_0310",
+    "original": "わたくしと　したことが！\nもうしわけない！\\r\nべつのかたの　ところに　いくのでした",
+    "translation": "わたくしと　したことが！\nもうしわけない！\\r\nべつのかたの　ところに　いくのでした",
+    "index": 310
+  },
+  {
+    "key": "BW_messages_script_0322_0311",
+    "original": "no data",
+    "translation": "no data",
+    "index": 311
+  },
+  {
+    "key": "BW_messages_script_0322_0312",
+    "original": "どうも　ありがとうございます！\nそれでは　わたくしは\\r\nひとあし　おさきに　むかいます！",
+    "translation": "どうも　ありがとうございます！\nそれでは　わたくしは\\r\nひとあし　おさきに　むかいます！",
+    "index": 312
+  },
+  {
+    "key": "BW_messages_script_0322_0313",
+    "original": "ジュンイチ『やあ　きみか　ぼくはね\nホワイトフォレストで　かがやくよ\\r\nうつくしいもりが　ぼくを　まってる！",
+    "translation": "ジュンイチ『やあ　きみか　ぼくはね\nホワイトフォレストで　かがやくよ\\r\nうつくしいもりが　ぼくを　まってる！",
+    "index": 313
+  },
+  {
+    "key": "BW_messages_script_0322_0314",
+    "original": "ジュンイチ『ここでの　せいかつ\nこの　ぼくには　すこし　たいくつかな",
+    "translation": "ジュンイチ『ここでの　せいかつ\nこの　ぼくには　すこし　たいくつかな",
+    "index": 314
+  },
+  {
+    "key": "BW_messages_script_0322_0315",
+    "original": "ジュンイチ『ぼくが　おにあいなのは\nそちらの　ホワイトフォレスト\\r\nじゃないのかな？",
+    "translation": "ジュンイチ『ぼくが　おにあいなのは\nそちらの　ホワイトフォレスト\\r\nじゃないのかな？",
+    "index": 315
+  },
+  {
+    "key": "BW_messages_script_0322_0316",
+    "original": "ジュンイチ『ぼくが　おにあいな\nそちらの　ホワイトフォレストに\\f\nこの　ぼくが　いってあげようかなって\nおもってるのだけど　どうだい？",
+    "translation": "ジュンイチ『ぼくが　おにあいな\nそちらの　ホワイトフォレストに\\f\nこの　ぼくが　いってあげようかなって\nおもってるのだけど　どうだい？",
+    "index": 316
+  },
+  {
+    "key": "BW_messages_script_0322_0317",
+    "original": "うん　うまく　きこえなかった\nあとで　もういちど　きこうかな",
+    "translation": "うん　うまく　きこえなかった\nあとで　もういちど　きこうかな",
+    "index": 317
+  },
+  {
+    "key": "BW_messages_script_0322_0318",
+    "original": "あぁ　すまない！\nこの　ぼくは　にんきものでね\\r\nもう　よやくずみ　だよ",
+    "translation": "あぁ　すまない！\nこの　ぼくは　にんきものでね\\r\nもう　よやくずみ　だよ",
+    "index": 318
+  },
+  {
+    "key": "BW_messages_script_0322_0319",
+    "original": "no data",
+    "translation": "no data",
+    "index": 319
+  },
+  {
+    "key": "BW_messages_script_0322_0320",
+    "original": "そこまで　きみが　たのむのなら\nしょうがない　この　ぼくが！\\f\nホワイトフォレストへ\nいってあげよう　じゃないか！",
+    "translation": "そこまで　きみが　たのむのなら\nしょうがない　この　ぼくが！\\f\nホワイトフォレストへ\nいってあげよう　じゃないか！",
+    "index": 320
+  },
+  {
+    "key": "BW_messages_script_0322_0321",
+    "original": "カズホ『もう　きあいは　じゅうぶん\nホワイトフォレストに　いくわね",
+    "translation": "カズホ『もう　きあいは　じゅうぶん\nホワイトフォレストに　いくわね",
+    "index": 321
+  },
+  {
+    "key": "BW_messages_script_0322_0322",
+    "original": "カズホ『だいぶ　くたびれたし\nホワイトフォレストに　もどりたいわ",
+    "translation": "カズホ『だいぶ　くたびれたし\nホワイトフォレストに　もどりたいわ",
+    "index": 322
+  },
+  {
+    "key": "BW_messages_script_0322_0323",
+    "original": "カズホ『ホワイトフォレストの\nだいしぜんで　あしを　のばしたいわ",
+    "translation": "カズホ『ホワイトフォレストの\nだいしぜんで　あしを　のばしたいわ",
+    "index": 323
+  },
+  {
+    "key": "BW_messages_script_0322_0324",
+    "original": "カズホ『ホワイトフォレスト！\nいいわねー　わたしも　いきたいわ\\f\nそうだ！　あなた　わたしを\nつれていって　くれないかしら",
+    "translation": "カズホ『ホワイトフォレスト！\nいいわねー　わたしも　いきたいわ\\f\nそうだ！　あなた　わたしを\nつれていって　くれないかしら",
+    "index": 324
+  },
+  {
+    "key": "BW_messages_script_0322_0325",
+    "original": "あら　あなた\nごきげん　ななめ？",
+    "translation": "あら　あなた\nごきげん　ななめ？",
+    "index": 325
+  },
+  {
+    "key": "BW_messages_script_0322_0326",
+    "original": "あらあら　ごめんなさい\nほかのひとに　さそわれちゃってるの",
+    "translation": "あらあら　ごめんなさい\nほかのひとに　さそわれちゃってるの",
+    "index": 326
+  },
+  {
+    "key": "BW_messages_script_0322_0327",
+    "original": "no data",
+    "translation": "no data",
+    "index": 327
+  },
+  {
+    "key": "BW_messages_script_0322_0328",
+    "original": "ありがと！\nそれじゃ　おさきに　むかってるわ",
+    "translation": "ありがと！\nそれじゃ　おさきに　むかってるわ",
+    "index": 328
+  },
+  {
+    "key": "BW_messages_script_0322_0329",
+    "original": "レナ『ホワイトフォレスト……\nわたし　そこに　いくことに　したの",
+    "translation": "レナ『ホワイトフォレスト……\nわたし　そこに　いくことに　したの",
+    "index": 329
+  },
+  {
+    "key": "BW_messages_script_0322_0330",
+    "original": "レナ『まちは　しぜんを　こばむ\nそれが　ほんとうに　ただしいの？\\r\nだから　もりに　きいてみたいの",
+    "translation": "レナ『まちは　しぜんを　こばむ\nそれが　ほんとうに　ただしいの？\\r\nだから　もりに　きいてみたいの",
+    "index": 330
+  },
+  {
+    "key": "BW_messages_script_0322_0331",
+    "original": "レナ『……うん\\f\nここは　さわがしくて\nこころが　やすまらないわ……",
+    "translation": "レナ『……うん\\f\nここは　さわがしくて\nこころが　やすまらないわ……",
+    "index": 331
+  },
+  {
+    "key": "BW_messages_script_0322_0332",
+    "original": "レナ『……そっちの\nホワイトフォレストにも　いきたいな\\r\nいっても　いい？",
+    "translation": "レナ『……そっちの\nホワイトフォレストにも　いきたいな\\r\nいっても　いい？",
+    "index": 332
+  },
+  {
+    "key": "BW_messages_script_0322_0333",
+    "original": "……そう\nざんねん",
+    "translation": "……そう\nざんねん",
+    "index": 333
+  },
+  {
+    "key": "BW_messages_script_0322_0334",
+    "original": "ごめん\nほかのひとに　さそわれたの……",
+    "translation": "ごめん\nほかのひとに　さそわれたの……",
+    "index": 334
+  },
+  {
+    "key": "BW_messages_script_0322_0335",
+    "original": "no data",
+    "translation": "no data",
+    "index": 335
+  },
+  {
+    "key": "BW_messages_script_0322_0336",
+    "original": "ありがとう\nホワイトフォレストで　まってる……",
+    "translation": "ありがとう\nホワイトフォレストで　まってる……",
+    "index": 336
+  },
+  {
+    "key": "BW_messages_script_0322_0337",
+    "original": "カルロス『おー！　ホワイトフォレストへ\nいってみることに　したよ\\r\nブラブラ　きままな　たびってね！",
+    "translation": "カルロス『おー！　ホワイトフォレストへ\nいってみることに　したよ\\r\nブラブラ　きままな　たびってね！",
+    "index": 337
+  },
+  {
+    "key": "BW_messages_script_0322_0338",
+    "original": "カルロス『だいとかいを\nみてると　おもしろいけど\\r\nやっぱり　しぜんが　こいしくなるよね",
+    "translation": "カルロス『だいとかいを\nみてると　おもしろいけど\\r\nやっぱり　しぜんが　こいしくなるよね",
+    "index": 338
+  },
+  {
+    "key": "BW_messages_script_0322_0339",
+    "original": "カルロス『バックパッカー　としては\nきれいな　ふうけいが　ある\\r\nばしょに　いきたい　わけさ！",
+    "translation": "カルロス『バックパッカー　としては\nきれいな　ふうけいが　ある\\r\nばしょに　いきたい　わけさ！",
+    "index": 339
+  },
+  {
+    "key": "BW_messages_script_0322_0340",
+    "original": "カルロス『じゅうぶん　だいとかいを\nあじわったし　もう　いいかなー！\\f\nきみさ　ホワイトフォレストに\nぼくを　つれていって　くれないかな？",
+    "translation": "カルロス『じゅうぶん　だいとかいを\nあじわったし　もう　いいかなー！\\f\nきみさ　ホワイトフォレストに\nぼくを　つれていって　くれないかな？",
+    "index": 340
+  },
+  {
+    "key": "BW_messages_script_0322_0341",
+    "original": "うーん……　どうしても　ダメかい？\nつれてって　ほしいなー……",
+    "translation": "うーん……　どうしても　ダメかい？\nつれてって　ほしいなー……",
+    "index": 341
+  },
+  {
+    "key": "BW_messages_script_0322_0342",
+    "original": "お？　ごめんよ　やっぱり　ぼくは\nべつのひとの　ところへ　いくよ",
+    "translation": "お？　ごめんよ　やっぱり　ぼくは\nべつのひとの　ところへ　いくよ",
+    "index": 342
+  },
+  {
+    "key": "BW_messages_script_0322_0343",
+    "original": "no data",
+    "translation": "no data",
+    "index": 343
+  },
+  {
+    "key": "BW_messages_script_0322_0344",
+    "original": "おー！　サンキューだよ！\nじゃー　ホワイトフォレストへ　おさき！\\r\nまた　あとでねー！",
+    "translation": "おー！　サンキューだよ！\nじゃー　ホワイトフォレストへ　おさき！\\r\nまた　あとでねー！",
+    "index": 344
+  },
+  {
+    "key": "BW_messages_script_0322_0345",
+    "original": "ヒロミ『ホワイトフォレストに　いくの！\\f\nいっかしょに　とどまるより\nいろんな　ところ　みたいしね！",
+    "translation": "ヒロミ『ホワイトフォレストに　いくの！\\f\nいっかしょに　とどまるより\nいろんな　ところ　みたいしね！",
+    "index": 345
+  },
+  {
+    "key": "BW_messages_script_0322_0346",
+    "original": "ヒロミ『そろそろ　べつのところに\nいくことを　かんがえてるの\\r\nいろんな　ところ　みたいしね！",
+    "translation": "ヒロミ『そろそろ　べつのところに\nいくことを　かんがえてるの\\r\nいろんな　ところ　みたいしね！",
+    "index": 346
+  },
+  {
+    "key": "BW_messages_script_0322_0347",
+    "original": "ヒロミ『わたし　そろそろ　\nべつのところへ　いきたいなぁ\\r\nどこか　いいところ　しらない？",
+    "translation": "ヒロミ『わたし　そろそろ　\nべつのところへ　いきたいなぁ\\r\nどこか　いいところ　しらない？",
+    "index": 347
+  },
+  {
+    "key": "BW_messages_script_0322_0348",
+    "original": "ヒロミ『よし　きめた！\nわたし　ここを　でるわ！\\r\nそこで　きみに　おねがいなんだけど\\f\nわたしを　ホワイトフォレストに\nつれていって　くれないかなぁ？",
+    "translation": "ヒロミ『よし　きめた！\nわたし　ここを　でるわ！\\r\nそこで　きみに　おねがいなんだけど\\f\nわたしを　ホワイトフォレストに\nつれていって　くれないかなぁ？",
+    "index": 348
+  },
+  {
+    "key": "BW_messages_script_0322_0349",
+    "original": "むー　おねがいしたのにー！\nしょんぼり……",
+    "translation": "むー　おねがいしたのにー！\nしょんぼり……",
+    "index": 349
+  },
+  {
+    "key": "BW_messages_script_0322_0350",
+    "original": "べつのひとに　さそわれちゃってた……\nごめん　そっちに　いくね",
+    "translation": "べつのひとに　さそわれちゃってた……\nごめん　そっちに　いくね",
+    "index": 350
+  },
+  {
+    "key": "BW_messages_script_0322_0351",
+    "original": "no data",
+    "translation": "no data",
+    "index": 351
+  },
+  {
+    "key": "BW_messages_script_0322_0352",
+    "original": "ありがとー！\nすぐに　むかうね\\f\nまた　ホワイトフォレストで\nよろしくねー！",
+    "translation": "ありがとー！\nすぐに　むかうね\\f\nまた　ホワイトフォレストで\nよろしくねー！",
+    "index": 352
+  },
+  {
+    "key": "BW_messages_script_0322_0353",
+    "original": "ツネカズ『すまないな\nわたしは　ホワイトフォレストに\\r\nいく　じゅんびを　しているのだ\\r\nようじなら　ホワイトフォレストでな！",
+    "translation": "ツネカズ『すまないな\nわたしは　ホワイトフォレストに\\r\nいく　じゅんびを　しているのだ\\r\nようじなら　ホワイトフォレストでな！",
+    "index": 353
+  },
+  {
+    "key": "BW_messages_script_0322_0354",
+    "original": "ツネカズ『わたしの　ポケモンがな\nホワイトフォレストに　いきたいと\\r\nしつこく　いうのだよ",
+    "translation": "ツネカズ『わたしの　ポケモンがな\nホワイトフォレストに　いきたいと\\r\nしつこく　いうのだよ",
+    "index": 354
+  },
+  {
+    "key": "BW_messages_script_0322_0355",
+    "original": "ツネカズ『ホワイトフォレストか……\\f\nわたしの　ポケモンが\nいきたい　いきたいと　さわぐのだよ",
+    "translation": "ツネカズ『ホワイトフォレストか……\\f\nわたしの　ポケモンが\nいきたい　いきたいと　さわぐのだよ",
+    "index": 355
+  },
+  {
+    "key": "BW_messages_script_0322_0356",
+    "original": "ツネカズ『ホワイトフォレストか……\\f\nわたしの　ポケモンの　ために\nいってみても　いいな\\f\nん？　きみ！\nたのみが　あるんだ\\f\nわたしを　ホワイトフォレストに\nつれていって　くれないだろうか？",
+    "translation": "ツネカズ『ホワイトフォレストか……\\f\nわたしの　ポケモンの　ために\nいってみても　いいな\\f\nん？　きみ！\nたのみが　あるんだ\\f\nわたしを　ホワイトフォレストに\nつれていって　くれないだろうか？",
+    "index": 356
+  },
+  {
+    "key": "BW_messages_script_0322_0357",
+    "original": "なんと！　じんせいの\nせんぱいからの　たのみだぞ！？\\r\nきがむいたら　たのんだぞ　わかもの",
+    "translation": "なんと！　じんせいの\nせんぱいからの　たのみだぞ！？\\r\nきがむいたら　たのんだぞ　わかもの",
+    "index": 357
+  },
+  {
+    "key": "BW_messages_script_0322_0358",
+    "original": "すまん！\\f\nすっかり　わすれておったが\nせんやくが　あったの　だった",
+    "translation": "すまん！\\f\nすっかり　わすれておったが\nせんやくが　あったの　だった",
+    "index": 358
+  },
+  {
+    "key": "BW_messages_script_0322_0359",
+    "original": "no data",
+    "translation": "no data",
+    "index": 359
+  },
+  {
+    "key": "BW_messages_script_0322_0360",
+    "original": "よくいった　おんに　きるぞ！\\f\nそれでは　ホワイトフォレストに\nさきに　いって　まってるぞ！",
+    "translation": "よくいった　おんに　きるぞ！\\f\nそれでは　ホワイトフォレストに\nさきに　いって　まってるぞ！",
+    "index": 360
+  },
+  {
+    "key": "BW_messages_script_0322_0361",
+    "original": "シオリ『わたくし　つよいヒトを\nさがすのに　なんだか　つかれたわ\\f\nホワイトフォレストで\nしばらく　ゆっくりするわ",
+    "translation": "シオリ『わたくし　つよいヒトを\nさがすのに　なんだか　つかれたわ\\f\nホワイトフォレストで\nしばらく　ゆっくりするわ",
+    "index": 361
+  },
+  {
+    "key": "BW_messages_script_0322_0362",
+    "original": "シオリ『こんな　くらしも\nあきて　きてしまったわ\\r\nしばらく　ゆっくり　いやされたいわ",
+    "translation": "シオリ『こんな　くらしも\nあきて　きてしまったわ\\r\nしばらく　ゆっくり　いやされたいわ",
+    "index": 362
+  },
+  {
+    "key": "BW_messages_script_0322_0363",
+    "original": "シオリ『あなたの　ホワイトフォレスト\\f\nとっても　みりょくてきみたいね\nそっちで　くらしてみたいわ",
+    "translation": "シオリ『あなたの　ホワイトフォレスト\\f\nとっても　みりょくてきみたいね\nそっちで　くらしてみたいわ",
+    "index": 363
+  },
+  {
+    "key": "BW_messages_script_0322_0364",
+    "original": "シオリ『わたくし\nもう　うんめいのヒトを\\r\nさがすのには　あきちゃったの\\f\nあなたの　ホワイトフォレストに\nつれていって　くださらない？",
+    "translation": "シオリ『わたくし\nもう　うんめいのヒトを\\r\nさがすのには　あきちゃったの\\f\nあなたの　ホワイトフォレストに\nつれていって　くださらない？",
+    "index": 364
+  },
+  {
+    "key": "BW_messages_script_0322_0365",
+    "original": "あら！　わたくしの　たのみを\nことわるなんて　しつれいしちゃう",
+    "translation": "あら！　わたくしの　たのみを\nことわるなんて　しつれいしちゃう",
+    "index": 365
+  },
+  {
+    "key": "BW_messages_script_0322_0366",
+    "original": "わたくし　きがかわったわ\\f\nあなたのほかに　ステキなヒトを\nみつけてしまったの……\\r\nごめんあそばせ",
+    "translation": "わたくし　きがかわったわ\\f\nあなたのほかに　ステキなヒトを\nみつけてしまったの……\\r\nごめんあそばせ",
+    "index": 366
+  },
+  {
+    "key": "BW_messages_script_0322_0367",
+    "original": "no data",
+    "translation": "no data",
+    "index": 367
+  },
+  {
+    "key": "BW_messages_script_0322_0368",
+    "original": "れいをいうわ\\f\nゆっくり　ポケモンとのくらしを\nたのしんでみる",
+    "translation": "れいをいうわ\\f\nゆっくり　ポケモンとのくらしを\nたのしんでみる",
+    "index": 368
+  },
+  {
+    "key": "BW_messages_script_0322_0369",
+    "original": "ヒトシ『ぼかぁ　これから　べつの\nホワイトフォレストに　いくんだ\\r\nやっぱり　ゆったりぐらしがしたくてね",
+    "translation": "ヒトシ『ぼかぁ　これから　べつの\nホワイトフォレストに　いくんだ\\r\nやっぱり　ゆったりぐらしがしたくてね",
+    "index": 369
+  },
+  {
+    "key": "BW_messages_script_0322_0370",
+    "original": "ヒトシ『あーあ\\f\nぶんめいてきな　くらしも\nせかせかして　つかれるなぁ",
+    "translation": "ヒトシ『あーあ\\f\nぶんめいてきな　くらしも\nせかせかして　つかれるなぁ",
+    "index": 370
+  },
+  {
+    "key": "BW_messages_script_0322_0371",
+    "original": "ヒトシ『きみの　ホワイトフォレスト\nすごしやすそうで　うらやましい……",
+    "translation": "ヒトシ『きみの　ホワイトフォレスト\nすごしやすそうで　うらやましい……",
+    "index": 371
+  },
+  {
+    "key": "BW_messages_script_0322_0372",
+    "original": "ヒトシ『ぼかぁ\nもう　せかせかした　せいかつに\\r\nつかれちゃったんだよね\\f\nちょっと　ゆっくりした\nせいかつ　したいし\\f\nきみの　ホワイトフォレストに\nつれていって　くれない？",
+    "translation": "ヒトシ『ぼかぁ\nもう　せかせかした　せいかつに\\r\nつかれちゃったんだよね\\f\nちょっと　ゆっくりした\nせいかつ　したいし\\f\nきみの　ホワイトフォレストに\nつれていって　くれない？",
+    "index": 372
+  },
+  {
+    "key": "BW_messages_script_0322_0373",
+    "original": "ざんねん……\\f\nグッバイ\nあいすべき　いなかせいかつ",
+    "translation": "ざんねん……\\f\nグッバイ\nあいすべき　いなかせいかつ",
+    "index": 373
+  },
+  {
+    "key": "BW_messages_script_0322_0374",
+    "original": "あ！　ゴメン！\\f\nやっぱり　ちがうホワイトフォレストに\nいくことにしたよ　ソーリー",
+    "translation": "あ！　ゴメン！\\f\nやっぱり　ちがうホワイトフォレストに\nいくことにしたよ　ソーリー",
+    "index": 374
+  },
+  {
+    "key": "BW_messages_script_0322_0375",
+    "original": "no data",
+    "translation": "no data",
+    "index": 375
+  },
+  {
+    "key": "BW_messages_script_0322_0376",
+    "original": "つれていってくれて　ありがとう！\\f\nしばらくは　ゆったりした\nくらしを　たのしむことに　するよ",
+    "translation": "つれていってくれて　ありがとう！\\f\nしばらくは　ゆったりした\nくらしを　たのしむことに　するよ",
+    "index": 376
+  },
+  {
+    "key": "BW_messages_script_0322_0377",
+    "original": "ガクト『わしは　これから\nホワイトフォレストで　くらすんだ\\f\nしぜんの　なかでの　ポケモンとの\nであいが　いまから　たのしみだよ",
+    "translation": "ガクト『わしは　これから\nホワイトフォレストで　くらすんだ\\f\nしぜんの　なかでの　ポケモンとの\nであいが　いまから　たのしみだよ",
+    "index": 377
+  },
+  {
+    "key": "BW_messages_script_0322_0378",
+    "original": "ガクト『うーん\\f\nちからだめしをする　せいかつにも\nあきてきてしまったな……\\f\nポケモンと　まいにち　であう\nそんな　せいかつが　したいよ",
+    "translation": "ガクト『うーん\\f\nちからだめしをする　せいかつにも\nあきてきてしまったな……\\f\nポケモンと　まいにち　であう\nそんな　せいかつが　したいよ",
+    "index": 378
+  },
+  {
+    "key": "BW_messages_script_0322_0379",
+    "original": "ガクト『きみの　ホワイトフォレスト\\f\nいろんなポケモンと　であえそうで\nみりょくてきだな",
+    "translation": "ガクト『きみの　ホワイトフォレスト\\f\nいろんなポケモンと　であえそうで\nみりょくてきだな",
+    "index": 379
+  },
+  {
+    "key": "BW_messages_script_0322_0380",
+    "original": "ガクト『トレーナーとしての\nじつりょくを　ためす　せいかつも\\r\nしげきてきだったが　あきた！\\f\nポケモンを　ながめて　くらす\nそんな　せいかつが　したくなってきた\\f\nきみの　ホワイトフォレストに\nつれていって　くれんかね？",
+    "translation": "ガクト『トレーナーとしての\nじつりょくを　ためす　せいかつも\\r\nしげきてきだったが　あきた！\\f\nポケモンを　ながめて　くらす\nそんな　せいかつが　したくなってきた\\f\nきみの　ホワイトフォレストに\nつれていって　くれんかね？",
+    "index": 380
+  },
+  {
+    "key": "BW_messages_script_0322_0381",
+    "original": "えー！　がっくり……\nまた　つぎのきかいを　まつ！",
+    "translation": "えー！　がっくり……\nまた　つぎのきかいを　まつ！",
+    "index": 381
+  },
+  {
+    "key": "BW_messages_script_0322_0382",
+    "original": "ム！　やっぱり　きがかわった\\f\nほかの　ホワイトフォレストに\nいくことにしたよ　",
+    "translation": "ム！　やっぱり　きがかわった\\f\nほかの　ホワイトフォレストに\nいくことにしたよ　",
+    "index": 382
+  },
+  {
+    "key": "BW_messages_script_0322_0383",
+    "original": "no data",
+    "translation": "no data",
+    "index": 383
+  },
+  {
+    "key": "BW_messages_script_0322_0384",
+    "original": "ウホホ！\\f\nゆったり　ポケモンとの\nであいを　たのしむ　せいかつ\\r\nたのしみだ！　ありがとう！",
+    "translation": "ウホホ！\\f\nゆったり　ポケモンとの\nであいを　たのしむ　せいかつ\\r\nたのしみだ！　ありがとう！",
+    "index": 384
+  },
+  {
+    "key": "BW_messages_script_0322_0385",
+    "original": "ユミコ『これから\nホワイトフォレストに　ひっこすのよ！\\r\nあたらしいせいかつが　たのしみ！",
+    "translation": "ユミコ『これから\nホワイトフォレストに　ひっこすのよ！\\r\nあたらしいせいかつが　たのしみ！",
+    "index": 385
+  },
+  {
+    "key": "BW_messages_script_0322_0386",
+    "original": "ユミコ『なんだか\nこうりつを　おいもとめる\\r\nせいかつに　つかれてきちゃった\\f\nホワイトフォレストで\nのんびりしたいわ",
+    "translation": "ユミコ『なんだか\nこうりつを　おいもとめる\\r\nせいかつに　つかれてきちゃった\\f\nホワイトフォレストで\nのんびりしたいわ",
+    "index": 386
+  },
+  {
+    "key": "BW_messages_script_0322_0387",
+    "original": "ユミコ『そちらの　ホワイトフォレスト\nしぜんがきれいで　リラックスできそう\\r\nうらやましいわ……",
+    "translation": "ユミコ『そちらの　ホワイトフォレスト\nしぜんがきれいで　リラックスできそう\\r\nうらやましいわ……",
+    "index": 387
+  },
+  {
+    "key": "BW_messages_script_0322_0388",
+    "original": "ユミコ『ホワイトフォレストで\nゆったりとした　じかんを\\r\nすごして　みたいの\\r\nつれていって　くれない？",
+    "translation": "ユミコ『ホワイトフォレストで\nゆったりとした　じかんを\\r\nすごして　みたいの\\r\nつれていって　くれない？",
+    "index": 388
+  },
+  {
+    "key": "BW_messages_script_0322_0389",
+    "original": "……あら\nざんねん　だわ",
+    "translation": "……あら\nざんねん　だわ",
+    "index": 389
+  },
+  {
+    "key": "BW_messages_script_0322_0390",
+    "original": "ごめんなさい\nきもちが　かわって\\f\nべつの　ホワイトフォレストに\nいくことに　しちゃった",
+    "translation": "ごめんなさい\nきもちが　かわって\\f\nべつの　ホワイトフォレストに\nいくことに　しちゃった",
+    "index": 390
+  },
+  {
+    "key": "BW_messages_script_0322_0391",
+    "original": "no data",
+    "translation": "no data",
+    "index": 391
+  },
+  {
+    "key": "BW_messages_script_0322_0392",
+    "original": "ありがとう！\\f\nホワイトフォレストで\nのんびりと　すごすの　たのしみ！",
+    "translation": "ありがとう！\\f\nホワイトフォレストで\nのんびりと　すごすの　たのしみ！",
+    "index": 392
+  },
+  {
+    "key": "BW_messages_script_0322_0393",
+    "original": "ミホ『ワタシ　これから\nホワイトフォレストに　ひっこすの\\f\nかわいい　ポケモンちゃんたちと\nくらすの　たのしみ！",
+    "translation": "ミホ『ワタシ　これから\nホワイトフォレストに　ひっこすの\\f\nかわいい　ポケモンちゃんたちと\nくらすの　たのしみ！",
+    "index": 393
+  },
+  {
+    "key": "BW_messages_script_0322_0394",
+    "original": "ミホ『さいきん\nじぶんを　かざるのに\\r\nつかれてきちゃった……\\f\nホワイトフォレストで\nのんびり　したいわ",
+    "translation": "ミホ『さいきん\nじぶんを　かざるのに\\r\nつかれてきちゃった……\\f\nホワイトフォレストで\nのんびり　したいわ",
+    "index": 394
+  },
+  {
+    "key": "BW_messages_script_0322_0395",
+    "original": "ミホ『そっちの　ホワイトフォレスト\\f\nかわいい　ポケモン　たくさん\nいそうで　うらやましいな",
+    "translation": "ミホ『そっちの　ホワイトフォレスト\\f\nかわいい　ポケモン　たくさん\nいそうで　うらやましいな",
+    "index": 395
+  },
+  {
+    "key": "BW_messages_script_0322_0396",
+    "original": "ミホ『なんだか\nおかいものして　おしゃれするのも\\r\nあきて　きちゃった\\f\nもっと　しぜんたいで　いられる\nホワイトフォレストに　いきたいな\\r\nつれていって　くれない？",
+    "translation": "ミホ『なんだか\nおかいものして　おしゃれするのも\\r\nあきて　きちゃった\\f\nもっと　しぜんたいで　いられる\nホワイトフォレストに　いきたいな\\r\nつれていって　くれない？",
+    "index": 396
+  },
+  {
+    "key": "BW_messages_script_0322_0397",
+    "original": "えー　ケチ！",
+    "translation": "えー　ケチ！",
+    "index": 397
+  },
+  {
+    "key": "BW_messages_script_0322_0398",
+    "original": "うわきしょうな　ワタシ……\\f\nじつは　ほかのひとの\nホワイトフォレストに　いくことにしたの\\r\nごめんなさい",
+    "translation": "うわきしょうな　ワタシ……\\f\nじつは　ほかのひとの\nホワイトフォレストに　いくことにしたの\\r\nごめんなさい",
+    "index": 398
+  },
+  {
+    "key": "BW_messages_script_0322_0399",
+    "original": "no data",
+    "translation": "no data",
+    "index": 399
+  },
+  {
+    "key": "BW_messages_script_0322_0400",
+    "original": "ありがとう！\nホワイトフォレストで\\f\nじぶんを　ムリに　かざらない\nそんな　くらしを　するわ",
+    "translation": "ありがとう！\nホワイトフォレストで\\f\nじぶんを　ムリに　かざらない\nそんな　くらしを　するわ",
+    "index": 400
+  },
+  {
+    "key": "BW_messages_script_0322_0401",
+    "original": "トシノブ『これから\nホワイトフォレストに　いくんだ\\f\nしぜんに　みをゆだねる　せいかつ\nたのしみだな",
+    "translation": "トシノブ『これから\nホワイトフォレストに　いくんだ\\f\nしぜんに　みをゆだねる　せいかつ\nたのしみだな",
+    "index": 401
+  },
+  {
+    "key": "BW_messages_script_0322_0402",
+    "original": "トシノブ『ホワイトフォレストで\nひとのめを　きにせずに\\f\nしぜんたいで　せいかつできたら\nいいなって　さいきんは　おもう",
+    "translation": "トシノブ『ホワイトフォレストで\nひとのめを　きにせずに\\f\nしぜんたいで　せいかつできたら\nいいなって　さいきんは　おもう",
+    "index": 402
+  },
+  {
+    "key": "BW_messages_script_0322_0403",
+    "original": "トシノブ『キミのところの\nホワイトフォレストが　うらやましいよ\\r\nオレも　いってみたい",
+    "translation": "トシノブ『キミのところの\nホワイトフォレストが　うらやましいよ\\r\nオレも　いってみたい",
+    "index": 403
+  },
+  {
+    "key": "BW_messages_script_0322_0404",
+    "original": "トシノブ『いま　みたいに\nひとの　ひょうかを\\r\nきにするんじゃなくて\\f\nありのままの　じぶんで\nくらしたいなって　おもうんだ\\f\nオレを　ホワイトフォレストに\nつれてって　くれないか？",
+    "translation": "トシノブ『いま　みたいに\nひとの　ひょうかを\\r\nきにするんじゃなくて\\f\nありのままの　じぶんで\nくらしたいなって　おもうんだ\\f\nオレを　ホワイトフォレストに\nつれてって　くれないか？",
+    "index": 404
+  },
+  {
+    "key": "BW_messages_script_0322_0405",
+    "original": "キミのまちに　いって\nみたかったから　ざんねんだよ",
+    "translation": "キミのまちに　いって\nみたかったから　ざんねんだよ",
+    "index": 405
+  },
+  {
+    "key": "BW_messages_script_0322_0406",
+    "original": "ごめん　やっぱり\nほかのひとに　ついていくことにしたよ\\r\nわるいね",
+    "translation": "ごめん　やっぱり\nほかのひとに　ついていくことにしたよ\\r\nわるいね",
+    "index": 406
+  },
+  {
+    "key": "BW_messages_script_0322_0407",
+    "original": "no data",
+    "translation": "no data",
+    "index": 407
+  },
+  {
+    "key": "BW_messages_script_0322_0408",
+    "original": "サンキュー！\nホワイトフォレストに　いったら\\f\nありのままの　じぶんで\nくらそうと　おもうよ！",
+    "translation": "サンキュー！\nホワイトフォレストに　いったら\\f\nありのままの　じぶんで\nくらそうと　おもうよ！",
+    "index": 408
+  },
+  {
+    "key": "BW_messages_script_0322_0409",
+    "original": "ソウスケ『じつは　これから\nホワイトフォレストに　いくんだ！\\f\nいろんなひと　いろんなポケモンと\nきもちを　つうじあわせるぞ！",
+    "translation": "ソウスケ『じつは　これから\nホワイトフォレストに　いくんだ！\\f\nいろんなひと　いろんなポケモンと\nきもちを　つうじあわせるぞ！",
+    "index": 409
+  },
+  {
+    "key": "BW_messages_script_0322_0410",
+    "original": "ソウスケ『あーあ……\nもっと　ひととも　ポケモンとも\\f\nおたがいに　きもちを　つうじあわせる\nそんな　せいかつが　したいな……",
+    "translation": "ソウスケ『あーあ……\nもっと　ひととも　ポケモンとも\\f\nおたがいに　きもちを　つうじあわせる\nそんな　せいかつが　したいな……",
+    "index": 410
+  },
+  {
+    "key": "BW_messages_script_0322_0411",
+    "original": "ソウスケ『キミの\nホワイトフォレストは\\f\nみんな　おたがいに\nきもちを　つうじあわせてて\\r\nうらやましいな……",
+    "translation": "ソウスケ『キミの\nホワイトフォレストは\\f\nみんな　おたがいに\nきもちを　つうじあわせてて\\r\nうらやましいな……",
+    "index": 411
+  },
+  {
+    "key": "BW_messages_script_0322_0412",
+    "original": "ソウスケ『さいきん\nじぶんの　きもちを\\r\nあいてに　つたえるだけじゃなくて\\f\nもっと　ひととも　ポケモンとも\nおたがいに　きもちをつうじあわせる\\f\nそんな　せいかつが\nしたいと　おもうんだ\\f\nキミの　ホワイトフォレストに\nつれていってくれよ",
+    "translation": "ソウスケ『さいきん\nじぶんの　きもちを\\r\nあいてに　つたえるだけじゃなくて\\f\nもっと　ひととも　ポケモンとも\nおたがいに　きもちをつうじあわせる\\f\nそんな　せいかつが\nしたいと　おもうんだ\\f\nキミの　ホワイトフォレストに\nつれていってくれよ",
+    "index": 412
+  },
+  {
+    "key": "BW_messages_script_0322_0413",
+    "original": "ええっ……　オレのきもちが\nわかってもらえない　なんて……",
+    "translation": "ええっ……　オレのきもちが\nわかってもらえない　なんて……",
+    "index": 413
+  },
+  {
+    "key": "BW_messages_script_0322_0414",
+    "original": "おっと！\\f\nちょっくら　べつの　ようじで\nいきたいまちが　できちまった\\r\nごめんよ！",
+    "translation": "おっと！\\f\nちょっくら　べつの　ようじで\nいきたいまちが　できちまった\\r\nごめんよ！",
+    "index": 414
+  },
+  {
+    "key": "BW_messages_script_0322_0415",
+    "original": "no data",
+    "translation": "no data",
+    "index": 415
+  },
+  {
+    "key": "BW_messages_script_0322_0416",
+    "original": "うれしいもんだ\nこれで　いろんなひとや　ポケモンと\\f\nきもちを　つうじあわせる\nせいかつが　できる",
+    "translation": "うれしいもんだ\nこれで　いろんなひとや　ポケモンと\\f\nきもちを　つうじあわせる\nせいかつが　できる",
+    "index": 416
+  },
+  {
+    "key": "BW_messages_script_0322_0417",
+    "original": "エリザ『これから　べつの\nホワイトフォレストに　いくんだ\\r\nどんな　ところなんだろう？",
+    "translation": "エリザ『これから　べつの\nホワイトフォレストに　いくんだ\\r\nどんな　ところなんだろう？",
+    "index": 417
+  },
+  {
+    "key": "BW_messages_script_0322_0418",
+    "original": "エリザ『ブラックシティは\nなんでも　てにはいるけど\\r\nなんだか　ものたりないよね",
+    "translation": "エリザ『ブラックシティは\nなんでも　てにはいるけど\\r\nなんだか　ものたりないよね",
+    "index": 418
+  },
+  {
+    "key": "BW_messages_script_0322_0419",
+    "original": "エリザ『ホワイトフォレストか\nなんだか　こころがみたされる\\f\nそんな　せいかつが　できそうで\nうらやましいな",
+    "translation": "エリザ『ホワイトフォレストか\nなんだか　こころがみたされる\\f\nそんな　せいかつが　できそうで\nうらやましいな",
+    "index": 419
+  },
+  {
+    "key": "BW_messages_script_0322_0420",
+    "original": "エリザ『ブラックシティは\nなんでも　てにはいるけど\\r\nなんだか　ものたりないよね\\f\nそうだ！　ホワイトフォレストに\nつれていって　くれない？",
+    "translation": "エリザ『ブラックシティは\nなんでも　てにはいるけど\\r\nなんだか　ものたりないよね\\f\nそうだ！　ホワイトフォレストに\nつれていって　くれない？",
+    "index": 420
+  },
+  {
+    "key": "BW_messages_script_0322_0421",
+    "original": "あらら……\nざんねん",
+    "translation": "あらら……\nざんねん",
+    "index": 421
+  },
+  {
+    "key": "BW_messages_script_0322_0422",
+    "original": "やっぱり　きがかわっちゃった\nほかの　ホワイトフォレストに　いくね",
+    "translation": "やっぱり　きがかわっちゃった\nほかの　ホワイトフォレストに　いくね",
+    "index": 422
+  },
+  {
+    "key": "BW_messages_script_0322_0423",
+    "original": "no data",
+    "translation": "no data",
+    "index": 423
+  },
+  {
+    "key": "BW_messages_script_0322_0424",
+    "original": "うれしいな\\f\nホワイトフォレストでの　くらし\nたのしみだよ",
+    "translation": "うれしいな\\f\nホワイトフォレストでの　くらし\nたのしみだよ",
+    "index": 424
+  },
+  {
+    "key": "BW_messages_script_0322_0425",
+    "original": "ヒロノリ『ホワイトフォレストで\nチャーンっス！　ビジネスチャンス！\\r\nバッチリ　かせいじゃうっスよー！",
+    "translation": "ヒロノリ『ホワイトフォレストで\nチャーンっス！　ビジネスチャンス！\\r\nバッチリ　かせいじゃうっスよー！",
+    "index": 425
+  },
+  {
+    "key": "BW_messages_script_0322_0426",
+    "original": "ヒロノリ『なにか　おもいついても\nだいたい　さきに　やられてるっスねー\\f\nおかねを　かせぐのは\nらくじゃねーっスよ！",
+    "translation": "ヒロノリ『なにか　おもいついても\nだいたい　さきに　やられてるっスねー\\f\nおかねを　かせぐのは\nらくじゃねーっスよ！",
+    "index": 426
+  },
+  {
+    "key": "BW_messages_script_0322_0427",
+    "original": "ヒロノリ『ビッグシティ　ならではの\nビジネスチャンスを　さがしたっスが\\f\nそんなに　うまい　はなし\nころがってなんか　ないっスねぇ……",
+    "translation": "ヒロノリ『ビッグシティ　ならではの\nビジネスチャンスを　さがしたっスが\\f\nそんなに　うまい　はなし\nころがってなんか　ないっスねぇ……",
+    "index": 427
+  },
+  {
+    "key": "BW_messages_script_0322_0428",
+    "original": "ヒロノリ『チャーンスなんて\nここには　なかったっスよー！\\f\nあなばの　ビジネス　さがすほうが\nオレの　しょうに　あうっスよ！\\f\nわるいっスけど　ホワイトフォレストに\nつれていって　くれないっスか？",
+    "translation": "ヒロノリ『チャーンスなんて\nここには　なかったっスよー！\\f\nあなばの　ビジネス　さがすほうが\nオレの　しょうに　あうっスよ！\\f\nわるいっスけど　ホワイトフォレストに\nつれていって　くれないっスか？",
+    "index": 428
+  },
+  {
+    "key": "BW_messages_script_0322_0429",
+    "original": "ビジネスマンは　にんたいっスから\nつれていってくれるまで　まつっスよ！",
+    "translation": "ビジネスマンは　にんたいっスから\nつれていってくれるまで　まつっスよ！",
+    "index": 429
+  },
+  {
+    "key": "BW_messages_script_0322_0430",
+    "original": "あっ！　なんか　ほかの\nビジネス　おもいついちゃったっス！\\r\nごめんっスけど　いくの　やめるっス！",
+    "translation": "あっ！　なんか　ほかの\nビジネス　おもいついちゃったっス！\\r\nごめんっスけど　いくの　やめるっス！",
+    "index": 430
+  },
+  {
+    "key": "BW_messages_script_0322_0431",
+    "original": "no data",
+    "translation": "no data",
+    "index": 431
+  },
+  {
+    "key": "BW_messages_script_0322_0432",
+    "original": "やーりぃーっスよ！\\f\nホワイトフォレストで\nサクセス　しちゃうっスよー！",
+    "translation": "やーりぃーっスよ！\\f\nホワイトフォレストで\nサクセス　しちゃうっスよー！",
+    "index": 432
+  },
+  {
+    "key": "BW_messages_script_0322_0433",
+    "original": "ケン『これから\nホワイトフォレストにいく\\f\nあたらしい　まちで\nひろい　ちしきを　えるのだ！",
+    "translation": "ケン『これから\nホワイトフォレストにいく\\f\nあたらしい　まちで\nひろい　ちしきを　えるのだ！",
+    "index": 433
+  },
+  {
+    "key": "BW_messages_script_0322_0434",
+    "original": "ケン『ブラックシティで\nポケモンしょうぶの　ことばかり\\r\nかんがえて　いても\\r\nトレーナーとして　なにかがたりない\\f\nもっと　ひろい　しやが　もてる\nかんきょうで　すごしたいぜ",
+    "translation": "ケン『ブラックシティで\nポケモンしょうぶの　ことばかり\\r\nかんがえて　いても\\r\nトレーナーとして　なにかがたりない\\f\nもっと　ひろい　しやが　もてる\nかんきょうで　すごしたいぜ",
+    "index": 434
+  },
+  {
+    "key": "BW_messages_script_0322_0435",
+    "original": "ケン『あんたの　ホワイトフォレスト\nいろいろな　ポケモンが　いるな\\f\nしやを　ひろげられそうで\nうらやましいぜ",
+    "translation": "ケン『あんたの　ホワイトフォレスト\nいろいろな　ポケモンが　いるな\\f\nしやを　ひろげられそうで\nうらやましいぜ",
+    "index": 435
+  },
+  {
+    "key": "BW_messages_script_0322_0436",
+    "original": "ケン『トレーナー　として\nもっと　ひろい　しやで\\r\nポケモンのことを　みつめたいんだ\\f\nあんたの　まちに\nつれていって　くれないか？",
+    "translation": "ケン『トレーナー　として\nもっと　ひろい　しやで\\r\nポケモンのことを　みつめたいんだ\\f\nあんたの　まちに\nつれていって　くれないか？",
+    "index": 436
+  },
+  {
+    "key": "BW_messages_script_0322_0437",
+    "original": "そうか\nほかを　あたるよ",
+    "translation": "そうか\nほかを　あたるよ",
+    "index": 437
+  },
+  {
+    "key": "BW_messages_script_0322_0438",
+    "original": "……やはり　きがかわった\\f\nべつの　ホワイトフォレストに\nいくことに　したぜ",
+    "translation": "……やはり　きがかわった\\f\nべつの　ホワイトフォレストに\nいくことに　したぜ",
+    "index": 438
+  },
+  {
+    "key": "BW_messages_script_0322_0439",
+    "original": "no data",
+    "translation": "no data",
+    "index": 439
+  },
+  {
+    "key": "BW_messages_script_0322_0440",
+    "original": "よし！\nホワイトフォレストで\\f\nトレーナーとしての\nしやを　ひろめてみせる！",
+    "translation": "よし！\nホワイトフォレストで\\f\nトレーナーとしての\nしやを　ひろめてみせる！",
+    "index": 440
+  },
+  {
+    "key": "BW_messages_script_0322_0441",
+    "original": "サトル『ぼくは　これから\nたような　こたえを　もとめて\\r\nホワイトフォレストに　いく！",
+    "translation": "サトル『ぼくは　これから\nたような　こたえを　もとめて\\r\nホワイトフォレストに　いく！",
+    "index": 441
+  },
+  {
+    "key": "BW_messages_script_0322_0442",
+    "original": "サトル『フゥ……\nもっと　たような　こたえを\\f\nみつけられる　かんきょうで\nけんきゅうが　したいな……",
+    "translation": "サトル『フゥ……\nもっと　たような　こたえを\\f\nみつけられる　かんきょうで\nけんきゅうが　したいな……",
+    "index": 442
+  },
+  {
+    "key": "BW_messages_script_0322_0443",
+    "original": "サトル『きみの　ホワイトフォレスト\nじつに　たようせいに　みちていて\\r\nけんきゅうが　できそうだ",
+    "translation": "サトル『きみの　ホワイトフォレスト\nじつに　たようせいに　みちていて\\r\nけんきゅうが　できそうだ",
+    "index": 443
+  },
+  {
+    "key": "BW_messages_script_0322_0444",
+    "original": "サトル『きみの　ホワイトフォレスト\nじつに　たようせいに　みちていて\\f\nぼくの　けんきゅうの\nしげきに　なりそうだ……\\r\nぼくを　つれていってくれないか？",
+    "translation": "サトル『きみの　ホワイトフォレスト\nじつに　たようせいに　みちていて\\f\nぼくの　けんきゅうの\nしげきに　なりそうだ……\\r\nぼくを　つれていってくれないか？",
+    "index": 444
+  },
+  {
+    "key": "BW_messages_script_0322_0445",
+    "original": "きみの　めいかくな　こたえには\nがっかり　させられたよ",
+    "translation": "きみの　めいかくな　こたえには\nがっかり　させられたよ",
+    "index": 445
+  },
+  {
+    "key": "BW_messages_script_0322_0446",
+    "original": "ああ　やっぱり\nべつの　ホワイトフォレストに\\r\nいくことに　したよ\\f\nそこに　ぼくの　もとめる\nこたえが　ある！",
+    "translation": "ああ　やっぱり\nべつの　ホワイトフォレストに\\r\nいくことに　したよ\\f\nそこに　ぼくの　もとめる\nこたえが　ある！",
+    "index": 446
+  },
+  {
+    "key": "BW_messages_script_0322_0447",
+    "original": "no data",
+    "translation": "no data",
+    "index": 447
+  },
+  {
+    "key": "BW_messages_script_0322_0448",
+    "original": "おお！\nれいを　いうよ！",
+    "translation": "おお！\nれいを　いうよ！",
+    "index": 448
+  },
+  {
+    "key": "BW_messages_script_0322_0449",
+    "original": "ローザ『これから　あたし\nホワイトフォレストに　いくの\\r\nまいにちを　だいじにして　すごせそう",
+    "translation": "ローザ『これから　あたし\nホワイトフォレストに　いくの\\r\nまいにちを　だいじにして　すごせそう",
+    "index": 449
+  },
+  {
+    "key": "BW_messages_script_0322_0450",
+    "original": "ローザ『ただ　まいにちを\nヒマを　つぶして　いきる……\\f\nそんなふうで　いいのかしら\nそう　おもうときも　あるの",
+    "translation": "ローザ『ただ　まいにちを\nヒマを　つぶして　いきる……\\f\nそんなふうで　いいのかしら\nそう　おもうときも　あるの",
+    "index": 450
+  },
+  {
+    "key": "BW_messages_script_0322_0451",
+    "original": "ローザ『あなたの　ホワイトフォレスト\nまいにち　じゅうじつ　してそうね……\\r\nうらやましいわ",
+    "translation": "ローザ『あなたの　ホワイトフォレスト\nまいにち　じゅうじつ　してそうね……\\r\nうらやましいわ",
+    "index": 451
+  },
+  {
+    "key": "BW_messages_script_0322_0452",
+    "original": "ローザ『わたし　もっと\nまいにちを　だいじにして\\r\nいきて　いきたいの\\f\nホワイトフォレストに\nつれていって　くれないかしら？",
+    "translation": "ローザ『わたし　もっと\nまいにちを　だいじにして\\r\nいきて　いきたいの\\f\nホワイトフォレストに\nつれていって　くれないかしら？",
+    "index": 452
+  },
+  {
+    "key": "BW_messages_script_0322_0453",
+    "original": "あら！\nけちんぼ　ねー",
+    "translation": "あら！\nけちんぼ　ねー",
+    "index": 453
+  },
+  {
+    "key": "BW_messages_script_0322_0454",
+    "original": "きが　かわっちゃった\nやっぱり　べつの　まちに　いくわ",
+    "translation": "きが　かわっちゃった\nやっぱり　べつの　まちに　いくわ",
+    "index": 454
+  },
+  {
+    "key": "BW_messages_script_0322_0455",
+    "original": "no data",
+    "translation": "no data",
+    "index": 455
+  },
+  {
+    "key": "BW_messages_script_0322_0456",
+    "original": "いやーん！\\f\nじゅうじつした　まいにち！\nたのしみだわ！",
+    "translation": "いやーん！\\f\nじゅうじつした　まいにち！\nたのしみだわ！",
+    "index": 456
+  },
+  {
+    "key": "BW_messages_script_0322_0457",
+    "original": "ヒロアキ『つぎは\nホワイトフォレストにいくんだ\\r\nうらやましいだろ！",
+    "translation": "ヒロアキ『つぎは\nホワイトフォレストにいくんだ\\r\nうらやましいだろ！",
+    "index": 457
+  },
+  {
+    "key": "BW_messages_script_0322_0458",
+    "original": "ヒロアキ『あーあ\nホワイトフォレストに　いきたいよ\\f\nわたりあるく　せいかつも\nつかれてきちゃった",
+    "translation": "ヒロアキ『あーあ\nホワイトフォレストに　いきたいよ\\f\nわたりあるく　せいかつも\nつかれてきちゃった",
+    "index": 458
+  },
+  {
+    "key": "BW_messages_script_0322_0459",
+    "original": "ヒロアキ『ホワイトフォレスト\nくらしやすそうな　もりだな\\r\nいってみたいよー",
+    "translation": "ヒロアキ『ホワイトフォレスト\nくらしやすそうな　もりだな\\r\nいってみたいよー",
+    "index": 459
+  },
+  {
+    "key": "BW_messages_script_0322_0460",
+    "original": "ヒロアキ『ここの　くらしに\nあきてきちゃったんだよね\\f\nホワイトフォレストに\nつれていって　くんない？",
+    "translation": "ヒロアキ『ここの　くらしに\nあきてきちゃったんだよね\\f\nホワイトフォレストに\nつれていって　くんない？",
+    "index": 460
+  },
+  {
+    "key": "BW_messages_script_0322_0461",
+    "original": "そっかー　まぁいいよ",
+    "translation": "そっかー　まぁいいよ",
+    "index": 461
+  },
+  {
+    "key": "BW_messages_script_0322_0462",
+    "original": "きがかわった！\nちがうまちに　たびだつことにした！",
+    "translation": "きがかわった！\nちがうまちに　たびだつことにした！",
+    "index": 462
+  },
+  {
+    "key": "BW_messages_script_0322_0463",
+    "original": "no data",
+    "translation": "no data",
+    "index": 463
+  },
+  {
+    "key": "BW_messages_script_0322_0464",
+    "original": "よっしゃあ！　ありがとう！\nつぎのたびが　たのしみだ！",
+    "translation": "よっしゃあ！　ありがとう！\nつぎのたびが　たのしみだ！",
+    "index": 464
+  },
+  {
+    "key": "BW_messages_script_0322_0465",
+    "original": "エミ『これから\nつぎのまちに　たびだつの！\\f\nホワイトフォレストよ\nたのしそうでしょ",
+    "translation": "エミ『これから\nつぎのまちに　たびだつの！\\f\nホワイトフォレストよ\nたのしそうでしょ",
+    "index": 465
+  },
+  {
+    "key": "BW_messages_script_0322_0466",
+    "original": "エミ『あーあ　そろそろ\nつぎのとちに　たびだちたいな",
+    "translation": "エミ『あーあ　そろそろ\nつぎのとちに　たびだちたいな",
+    "index": 466
+  },
+  {
+    "key": "BW_messages_script_0322_0467",
+    "original": "エミ『ホワイトフォレストっていいな！\nいってみたいな",
+    "translation": "エミ『ホワイトフォレストっていいな！\nいってみたいな",
+    "index": 467
+  },
+  {
+    "key": "BW_messages_script_0322_0468",
+    "original": "エミ『つぎの　たびでは\nもくてきを　きめずに\\r\nゆったり　したいの\\f\nホワイトフォレストって　いいじゃない？\nつれていって　くれない？",
+    "translation": "エミ『つぎの　たびでは\nもくてきを　きめずに\\r\nゆったり　したいの\\f\nホワイトフォレストって　いいじゃない？\nつれていって　くれない？",
+    "index": 468
+  },
+  {
+    "key": "BW_messages_script_0322_0469",
+    "original": "えー！　ざんねん……",
+    "translation": "えー！　ざんねん……",
+    "index": 469
+  },
+  {
+    "key": "BW_messages_script_0322_0470",
+    "original": "うーん　やっぱりやめた！\\f\nべつの　ホワイトフォレストに\nいくことに　しちゃった！",
+    "translation": "うーん　やっぱりやめた！\\f\nべつの　ホワイトフォレストに\nいくことに　しちゃった！",
+    "index": 470
+  },
+  {
+    "key": "BW_messages_script_0322_0471",
+    "original": "no data",
+    "translation": "no data",
+    "index": 471
+  },
+  {
+    "key": "BW_messages_script_0322_0472",
+    "original": "ありがとう！\nつぎの　たびは　たのしくなりそう！",
+    "translation": "ありがとう！\nつぎの　たびは　たのしくなりそう！",
+    "index": 472
+  },
+  {
+    "key": "BW_messages_script_0322_0473",
+    "original": "グレース『あらたな\nげいじゅつを　もとめて\\r\nつぎは　ホワイトフォレストに　いくわ",
+    "translation": "グレース『あらたな\nげいじゅつを　もとめて\\r\nつぎは　ホワイトフォレストに　いくわ",
+    "index": 473
+  },
+  {
+    "key": "BW_messages_script_0322_0474",
+    "original": "グレース『ひとが　つくった\nうつくしさ　だけでは\\f\nものたりないと　おもうこと……\nあなたにはない？",
+    "translation": "グレース『ひとが　つくった\nうつくしさ　だけでは\\f\nものたりないと　おもうこと……\nあなたにはない？",
+    "index": 474
+  },
+  {
+    "key": "BW_messages_script_0322_0475",
+    "original": "グレース『ホワイトフォレスト……\nひとには　つくることのできない\\r\nしぜん　という　なの　げいじゅつ\\r\n……この　めで　みたいものだわ",
+    "translation": "グレース『ホワイトフォレスト……\nひとには　つくることのできない\\r\nしぜん　という　なの　げいじゅつ\\r\n……この　めで　みたいものだわ",
+    "index": 475
+  },
+  {
+    "key": "BW_messages_script_0322_0476",
+    "original": "グレース『ホワイトフォレスト……\nひとには　つくることのできない\\r\nしぜん　というなの　げいじゅつ\\r\n……この　めで　みてみたいの\\f\nあなた……\nわたしを　つれていってくれない？",
+    "translation": "グレース『ホワイトフォレスト……\nひとには　つくることのできない\\r\nしぜん　というなの　げいじゅつ\\r\n……この　めで　みてみたいの\\f\nあなた……\nわたしを　つれていってくれない？",
+    "index": 476
+  },
+  {
+    "key": "BW_messages_script_0322_0477",
+    "original": "はっきりとした　そのこたえ\nそれもうつくしいわ",
+    "translation": "はっきりとした　そのこたえ\nそれもうつくしいわ",
+    "index": 477
+  },
+  {
+    "key": "BW_messages_script_0322_0478",
+    "original": "あら　なんでしたっけ？\\f\nそうそう　わたくし\nべつの　ホワイトフォレストにいくの\\r\nはなしのとちゅうで　ごめんなさいね",
+    "translation": "あら　なんでしたっけ？\\f\nそうそう　わたくし\nべつの　ホワイトフォレストにいくの\\r\nはなしのとちゅうで　ごめんなさいね",
+    "index": 478
+  },
+  {
+    "key": "BW_messages_script_0322_0479",
+    "original": "no data",
+    "translation": "no data",
+    "index": 479
+  },
+  {
+    "key": "BW_messages_script_0322_0480",
+    "original": "ありがとう\\f\nホワイトフォレストの　うつくしさ\nたのしみだわ",
+    "translation": "ありがとう\\f\nホワイトフォレストの　うつくしさ\nたのしみだわ",
+    "index": 480
+  }
+]

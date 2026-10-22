@@ -1,0 +1,620 @@
+[
+  {
+    "key": "BW_messages_common_0145_0000",
+    "original": "アイドル",
+    "translation": "アイドル",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0145_0001",
+    "original": "あき",
+    "translation": "あき",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0145_0002",
+    "original": "あした",
+    "translation": "あした",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0145_0003",
+    "original": "あそび",
+    "translation": "あそび",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0145_0004",
+    "original": "アニメ",
+    "translation": "アニメ",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0145_0005",
+    "original": "アルバイト",
+    "translation": "アルバイト",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0145_0006",
+    "original": "うた",
+    "translation": "うた",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0145_0007",
+    "original": "うち",
+    "translation": "うち",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0145_0008",
+    "original": "えいが",
+    "translation": "えいが",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0145_0009",
+    "original": "おかし",
+    "translation": "おかし",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0145_0010",
+    "original": "おかね",
+    "translation": "おかね",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0145_0011",
+    "original": "おこづかい",
+    "translation": "おこづかい",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0145_0012",
+    "original": "おしゃべり",
+    "translation": "おしゃべり",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0145_0013",
+    "original": "おはなし",
+    "translation": "おはなし",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0145_0014",
+    "original": "おふろ",
+    "translation": "おふろ",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0145_0015",
+    "original": "おままごと",
+    "translation": "おままごと",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0145_0016",
+    "original": "おもちゃ",
+    "translation": "おもちゃ",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0145_0017",
+    "original": "おんがく",
+    "translation": "おんがく",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0145_0018",
+    "original": "カード",
+    "translation": "カード",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0145_0019",
+    "original": "かいもの",
+    "translation": "かいもの",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0145_0020",
+    "original": "かいわ",
+    "translation": "かいわ",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0145_0021",
+    "original": "かがく",
+    "translation": "かがく",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0145_0022",
+    "original": "がっこう",
+    "translation": "がっこう",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0145_0023",
+    "original": "カメラ",
+    "translation": "カメラ",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0145_0024",
+    "original": "かんしょう",
+    "translation": "かんしょう",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_common_0145_0025",
+    "original": "かんせん",
+    "translation": "かんせん",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_common_0145_0026",
+    "original": "きねん",
+    "translation": "きねん",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_common_0145_0027",
+    "original": "きのう",
+    "translation": "きのう",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_common_0145_0028",
+    "original": "きょう",
+    "translation": "きょう",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_common_0145_0029",
+    "original": "くせ",
+    "translation": "くせ",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_common_0145_0030",
+    "original": "グルメ",
+    "translation": "グルメ",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_common_0145_0031",
+    "original": "ゲーム",
+    "translation": "ゲーム",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_common_0145_0032",
+    "original": "ことば",
+    "translation": "ことば",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_common_0145_0033",
+    "original": "コンビニ",
+    "translation": "コンビニ",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_common_0145_0034",
+    "original": "サービス",
+    "translation": "サービス",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_common_0145_0035",
+    "original": "ざっし",
+    "translation": "ざっし",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_common_0145_0036",
+    "original": "さんぽ",
+    "translation": "さんぽ",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_common_0145_0037",
+    "original": "しごと",
+    "translation": "しごと",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_common_0145_0038",
+    "original": "じてんしゃ",
+    "translation": "じてんしゃ",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_common_0145_0039",
+    "original": "ジム",
+    "translation": "ジム",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_common_0145_0040",
+    "original": "しゅぎょう",
+    "translation": "しゅぎょう",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_common_0145_0041",
+    "original": "じゅぎょう",
+    "translation": "じゅぎょう",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_common_0145_0042",
+    "original": "じゅく",
+    "translation": "じゅく",
+    "index": 42
+  },
+  {
+    "key": "BW_messages_common_0145_0043",
+    "original": "しゅみ",
+    "translation": "しゅみ",
+    "index": 43
+  },
+  {
+    "key": "BW_messages_common_0145_0044",
+    "original": "じょうほう",
+    "translation": "じょうほう",
+    "index": 44
+  },
+  {
+    "key": "BW_messages_common_0145_0045",
+    "original": "ショップ",
+    "translation": "ショップ",
+    "index": 45
+  },
+  {
+    "key": "BW_messages_common_0145_0046",
+    "original": "スポーツ",
+    "translation": "スポーツ",
+    "index": 46
+  },
+  {
+    "key": "BW_messages_common_0145_0047",
+    "original": "せいかつ",
+    "translation": "せいかつ",
+    "index": 47
+  },
+  {
+    "key": "BW_messages_common_0145_0048",
+    "original": "せんせい",
+    "translation": "せんせい",
+    "index": 48
+  },
+  {
+    "key": "BW_messages_common_0145_0049",
+    "original": "ソフト",
+    "translation": "ソフト",
+    "index": 49
+  },
+  {
+    "key": "BW_messages_common_0145_0050",
+    "original": "ソング",
+    "translation": "ソング",
+    "index": 50
+  },
+  {
+    "key": "BW_messages_common_0145_0051",
+    "original": "ダイエット",
+    "translation": "ダイエット",
+    "index": 51
+  },
+  {
+    "key": "BW_messages_common_0145_0052",
+    "original": "たいかい",
+    "translation": "たいかい",
+    "index": 52
+  },
+  {
+    "key": "BW_messages_common_0145_0053",
+    "original": "たから",
+    "translation": "たから",
+    "index": 53
+  },
+  {
+    "key": "BW_messages_common_0145_0054",
+    "original": "たび",
+    "translation": "たび",
+    "index": 54
+  },
+  {
+    "key": "BW_messages_common_0145_0055",
+    "original": "たんじょうび",
+    "translation": "たんじょうび",
+    "index": 55
+  },
+  {
+    "key": "BW_messages_common_0145_0056",
+    "original": "ダンス",
+    "translation": "ダンス",
+    "index": 56
+  },
+  {
+    "key": "BW_messages_common_0145_0057",
+    "original": "チャンネル",
+    "translation": "チャンネル",
+    "index": 57
+  },
+  {
+    "key": "BW_messages_common_0145_0058",
+    "original": "つり",
+    "translation": "つり",
+    "index": 58
+  },
+  {
+    "key": "BW_messages_common_0145_0059",
+    "original": "デート",
+    "translation": "デート",
+    "index": 59
+  },
+  {
+    "key": "BW_messages_common_0145_0060",
+    "original": "てがみ",
+    "translation": "てがみ",
+    "index": 60
+  },
+  {
+    "key": "BW_messages_common_0145_0061",
+    "original": "できごと",
+    "translation": "できごと",
+    "index": 61
+  },
+  {
+    "key": "BW_messages_common_0145_0062",
+    "original": "テスト",
+    "translation": "テスト",
+    "index": 62
+  },
+  {
+    "key": "BW_messages_common_0145_0063",
+    "original": "デパート",
+    "translation": "デパート",
+    "index": 63
+  },
+  {
+    "key": "BW_messages_common_0145_0064",
+    "original": "テレビ",
+    "translation": "テレビ",
+    "index": 64
+  },
+  {
+    "key": "BW_messages_common_0145_0065",
+    "original": "でんしゃ",
+    "translation": "でんしゃ",
+    "index": 65
+  },
+  {
+    "key": "BW_messages_common_0145_0066",
+    "original": "でんわ",
+    "translation": "でんわ",
+    "index": 66
+  },
+  {
+    "key": "BW_messages_common_0145_0067",
+    "original": "どうぐ",
+    "translation": "どうぐ",
+    "index": 67
+  },
+  {
+    "key": "BW_messages_common_0145_0068",
+    "original": "なつ",
+    "translation": "なつ",
+    "index": 68
+  },
+  {
+    "key": "BW_messages_common_0145_0069",
+    "original": "なまえ",
+    "translation": "なまえ",
+    "index": 69
+  },
+  {
+    "key": "BW_messages_common_0145_0070",
+    "original": "ニュース",
+    "translation": "ニュース",
+    "index": 70
+  },
+  {
+    "key": "BW_messages_common_0145_0071",
+    "original": "にんき",
+    "translation": "にんき",
+    "index": 71
+  },
+  {
+    "key": "BW_messages_common_0145_0072",
+    "original": "ぬいぐるみ",
+    "translation": "ぬいぐるみ",
+    "index": 72
+  },
+  {
+    "key": "BW_messages_common_0145_0073",
+    "original": "パーティー",
+    "translation": "パーティー",
+    "index": 73
+  },
+  {
+    "key": "BW_messages_common_0145_0074",
+    "original": "パソコン",
+    "translation": "パソコン",
+    "index": 74
+  },
+  {
+    "key": "BW_messages_common_0145_0075",
+    "original": "はな",
+    "translation": "はな",
+    "index": 75
+  },
+  {
+    "key": "BW_messages_common_0145_0076",
+    "original": "はる",
+    "translation": "はる",
+    "index": 76
+  },
+  {
+    "key": "BW_messages_common_0145_0077",
+    "original": "ヒーロー",
+    "translation": "ヒーロー",
+    "index": 77
+  },
+  {
+    "key": "BW_messages_common_0145_0078",
+    "original": "ひるね",
+    "translation": "ひるね",
+    "index": 78
+  },
+  {
+    "key": "BW_messages_common_0145_0079",
+    "original": "ヒロイン",
+    "translation": "ヒロイン",
+    "index": 79
+  },
+  {
+    "key": "BW_messages_common_0145_0080",
+    "original": "ファッション",
+    "translation": "ファッション",
+    "index": 80
+  },
+  {
+    "key": "BW_messages_common_0145_0081",
+    "original": "ふゆ",
+    "translation": "ふゆ",
+    "index": 81
+  },
+  {
+    "key": "BW_messages_common_0145_0082",
+    "original": "べんきょう",
+    "translation": "べんきょう",
+    "index": 82
+  },
+  {
+    "key": "BW_messages_common_0145_0083",
+    "original": "ぼうけん",
+    "translation": "ぼうけん",
+    "index": 83
+  },
+  {
+    "key": "BW_messages_common_0145_0084",
+    "original": "ボード",
+    "translation": "ボード",
+    "index": 84
+  },
+  {
+    "key": "BW_messages_common_0145_0085",
+    "original": "ボール",
+    "translation": "ボール",
+    "index": 85
+  },
+  {
+    "key": "BW_messages_common_0145_0086",
+    "original": "ほん",
+    "translation": "ほん",
+    "index": 86
+  },
+  {
+    "key": "BW_messages_common_0145_0087",
+    "original": "マシン",
+    "translation": "マシン",
+    "index": 87
+  },
+  {
+    "key": "BW_messages_common_0145_0088",
+    "original": "まつり",
+    "translation": "まつり",
+    "index": 88
+  },
+  {
+    "key": "BW_messages_common_0145_0089",
+    "original": "まんが",
+    "translation": "まんが",
+    "index": 89
+  },
+  {
+    "key": "BW_messages_common_0145_0090",
+    "original": "ものがたり",
+    "translation": "ものがたり",
+    "index": 90
+  },
+  {
+    "key": "BW_messages_common_0145_0091",
+    "original": "やくそく",
+    "translation": "やくそく",
+    "index": 91
+  },
+  {
+    "key": "BW_messages_common_0145_0092",
+    "original": "やすみ",
+    "translation": "やすみ",
+    "index": 92
+  },
+  {
+    "key": "BW_messages_common_0145_0093",
+    "original": "ゆうえんち",
+    "translation": "ゆうえんち",
+    "index": 93
+  },
+  {
+    "key": "BW_messages_common_0145_0094",
+    "original": "ゆめ",
+    "translation": "ゆめ",
+    "index": 94
+  },
+  {
+    "key": "BW_messages_common_0145_0095",
+    "original": "ようちえん",
+    "translation": "ようちえん",
+    "index": 95
+  },
+  {
+    "key": "BW_messages_common_0145_0096",
+    "original": "よてい",
+    "translation": "よてい",
+    "index": 96
+  },
+  {
+    "key": "BW_messages_common_0145_0097",
+    "original": "ライフ",
+    "translation": "ライフ",
+    "index": 97
+  },
+  {
+    "key": "BW_messages_common_0145_0098",
+    "original": "ラジオ",
+    "translation": "ラジオ",
+    "index": 98
+  },
+  {
+    "key": "BW_messages_common_0145_0099",
+    "original": "りゅうこう",
+    "translation": "りゅうこう",
+    "index": 99
+  },
+  {
+    "key": "BW_messages_common_0145_0100",
+    "original": "りょこう",
+    "translation": "りょこう",
+    "index": 100
+  },
+  {
+    "key": "BW_messages_common_0145_0101",
+    "original": "ルック",
+    "translation": "ルック",
+    "index": 101
+  },
+  {
+    "key": "BW_messages_common_0145_0102",
+    "original": "ワールド",
+    "translation": "ワールド",
+    "index": 102
+  }
+]

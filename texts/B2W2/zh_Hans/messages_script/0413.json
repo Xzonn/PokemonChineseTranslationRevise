@@ -1,0 +1,566 @@
+[
+  {
+    "key": "B2W2_messages_script_0413_0000",
+    "original": "",
+    "translation": "",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_script_0413_0001",
+    "original": "うわーん！　うわわーん！！\nまいごに　なっちゃった　うわーん！\\f\n",
+    "translation": "唔啊！唔啊！！\n我迷路了！\\f\n",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_script_0413_0002",
+    "original": "タウンマップを　みせてあげた！\\f\n\n",
+    "translation": "给他看了城镇地图！\\f\n\n",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_script_0413_0003",
+    "original": "……　……\n……ぐす　ありがとう\\r\n\nおうちの　ばしょ　わかった……\\f\n\nぼく　かえる！\\f\n",
+    "translation": "…………\n……呜，谢谢。\\r\n\n我知道怎么回去了……\\f\n\n我这就回家！\\f\n",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_script_0413_0004",
+    "original": "しょうねんは　かえっていった……",
+    "translation": "少年回去了……",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_script_0413_0005",
+    "original": "わーんわーん！\n[0109,0000]が　ほしーよー\\r\n\nちょうだいよー",
+    "translation": "哇哇！\n我想要[0109,0000]，\\r\n\n给我！",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_script_0413_0006",
+    "original": "けちー！　けちんぼ！",
+    "translation": "小气鬼！",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_script_0413_0007",
+    "original": "もってないじゃん！",
+    "translation": "你根本没有啊！",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_script_0413_0008",
+    "original": "やったー！\nありがとう！！\\f\n",
+    "translation": "太好了！\n谢谢！！\\f\n",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_script_0413_0009",
+    "original": "[0109,0000]を　わたしてあげた\\f\n",
+    "translation": "交出了[0109,0000]。\\f\n",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_script_0413_0010",
+    "original": "たいせつにするね！\\f\n",
+    "translation": "我会好好珍惜的！\\f\n",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_script_0413_0011",
+    "original": "[0109,0000]を　ゆずって\nかわりに　[0109,0001]を　もらった！",
+    "translation": "交出了[0109,0000]，\n得到了[0109,0001]！",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_script_0413_0012",
+    "original": "はい",
+    "translation": "是",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_script_0413_0013",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_script_0413_0014",
+    "original": "ちょっと……",
+    "translation": "等一下……",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_script_0413_0015",
+    "original": "きみきみ！　いいところに　きた\nどうぐを　こうかん　しようじゃないか\\f\n",
+    "translation": "你来得正好，\n和我交换道具吧。\\f\n",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_script_0413_0016",
+    "original": "きみの　[0109,0000]を\n[0109,0001]と　こうかん　しようよ",
+    "translation": "用你的[0109,0000]和\n我的[0109,0001]交换吧。",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_script_0413_0017",
+    "original": "く～　ざんねん！",
+    "translation": "唔，真遗憾！",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_script_0413_0018",
+    "original": "わかった！\nこれなら　どう？\\f\n",
+    "translation": "明白了！\n这个怎么样？\\f\n",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_script_0413_0019",
+    "original": "しかたない！\nあきらめるよ！",
+    "translation": "没办法！\n放弃了！",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_script_0413_0020",
+    "original": "[0109,0000]を　もっていないね",
+    "translation": "你没有[0109,0000]啊。",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_script_0413_0021",
+    "original": "[0109,0001]は\nそれいじょう　もてないよ",
+    "translation": "[0109,0001]\n不能再拿了。",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_script_0413_0022",
+    "original": "よーし　こうかんだ！\\f\n",
+    "translation": "好！交换！\\f\n",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_script_0413_0023",
+    "original": "ありがとう！\nそれじゃあ　またね！\\f\n",
+    "translation": "谢谢！\n我们下次再见吧！\\f\n",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_script_0413_0024",
+    "original": "そこの　かた！\nどうぐこうかんを　しましょうよ！\\f\n",
+    "translation": "那边的！\n和我交换道具吧！\\f\n",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_script_0413_0025",
+    "original": "あなたの　[0109,0000]と\nわたくしの　[0109,0001]を\\r\n\nこうかん　しませんか？",
+    "translation": "用你的[0109,0000]和\n我的[0109,0001]\\r\n\n交换吧？",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_script_0413_0026",
+    "original": "えええ！\nおことわり　ってこと！？",
+    "translation": "哎哎哎？\n拒绝！？",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_script_0413_0027",
+    "original": "……　よろしくてよ\nこれなら　どうかしら？\\f\n",
+    "translation": "……你好，\n那么，怎么样？\\f\n",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_script_0413_0028",
+    "original": "……　ちょっと？？\\f\n\nちょっと　なんなのよ！\nしょうじきに　いいなさいよ！\\f\n\nお　こ　と　わ　り　！\nそういう　ことなんでしょ！",
+    "translation": "……等一下？？\\f\n\n什么啊！\n你直说不就好了！\\f\n\n拒　绝！\n对吧！",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_script_0413_0029",
+    "original": "あなた……！！\n[0109,0000]を　もっていませんわ！\\f\n\nひやかし　ってことかしら？\nしつれい　しちゃうわ！！",
+    "translation": "你……\n没有[0109,0000]啊！\\f\n\n你是在耍我吗？\n太没礼貌了！！",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_script_0413_0030",
+    "original": "あなた……！！\n[0109,0001]は\\r\n\nそれいじょう　もてないわよ！！",
+    "translation": "你……\n[0109,0001]\\r\n\n已经拿不下了啊……",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_script_0413_0031",
+    "original": "それでは\nこうかん　しましょう\\f\n",
+    "translation": "那么，\n交换吧，\\f\n",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_script_0413_0032",
+    "original": "うふふ\nそれでは　ごきげんよう\\f\n",
+    "translation": "呵呵，\n那么再见了。\\f\n",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_script_0413_0033",
+    "original": "[0109,0000]を\n[0205,0001]円で　かいました",
+    "translation": "[0109,0000]\n用[0205,0001]元买下了。",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_script_0413_0034",
+    "original": "こんにちは！\nしゅっちょう　フレンドリィショップです！\\f\n\nただいま　タイムセールちゅう！\n[0109,0000]を　[0205,0001]えんで\\r\n\nこうにゅう　しませんか？",
+    "translation": "您好！\n这里是友好商店外卖店！\\f\n\n现在正在限时抢购中！\n[0109,0000]只需[0205,0001]元，\\r\n\n要买吗？",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_script_0413_0035",
+    "original": "またの　ごりようを\nおまちして　おりまーす！",
+    "translation": "期待您的\n下次光临！",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_script_0413_0036",
+    "original": "あらら\nおかねが　たりませんよ！",
+    "translation": "啊，\n您的钱不够啊！",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_script_0413_0037",
+    "original": "あらあら\nそれいじょう　もてませんよ！",
+    "translation": "啊，\n您已经不能再拿了！",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_script_0413_0038",
+    "original": "まいどありー！\\f\n",
+    "translation": "非常感谢！\\f\n",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_script_0413_0039",
+    "original": "こんごとも　フレンドリィショップを\nよろしく　おねがいしまーす！\\f\n",
+    "translation": "今后也还请多多关照\n友好商店啊！\\f\n",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_script_0413_0040",
+    "original": "フフフ……\n[0109,0000]を　[0205,0001]円で\\r\n\nこうにゅう　しないかね？",
+    "translation": "呵呵……\n[0109,0000]只需[0205,0001]元，\\r\n\n要买吗？",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_script_0413_0041",
+    "original": "ざんねん……\nまた　きなよ\\r\n\nウチは　じか　だからね",
+    "translation": "真遗憾……\n下次再来吧，\\r\n\n我们童叟无欺。",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_script_0413_0042",
+    "original": "かねが　たりないねぇ……",
+    "translation": "你的钱不够啊……",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_script_0413_0043",
+    "original": "オイオイ　もちすぎだよ",
+    "translation": "喂喂喂，你东西太多了。",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_script_0413_0044",
+    "original": "フフフ……\nいい　はんだんだ\\f\n",
+    "translation": "呵呵……\n精明的判断。\\f\n",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_script_0413_0045",
+    "original": "それじゃあ　またな\\f\n",
+    "translation": "那么，再见了。\\f\n",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_script_0413_0046",
+    "original": "グー",
+    "translation": "石头",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_script_0413_0047",
+    "original": "チョキ",
+    "translation": "剪刀",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_script_0413_0048",
+    "original": "パー",
+    "translation": "布",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_script_0413_0049",
+    "original": "ねえねえ！\nジャンケンしよ！\\f\n\nじゃーんけーん……",
+    "translation": "我说我说！\n我们石头剪刀布吧！\\f\n\n石头剪刀……",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_script_0413_0050",
+    "original": "ポォーーン！",
+    "translation": "布！",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_script_0413_0051",
+    "original": "あ～～いこで……",
+    "translation": "啊，平手……",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_script_0413_0052",
+    "original": "ショイ！",
+    "translation": "布！",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_script_0413_0053",
+    "original": "やったわ！\nあなたの　まけね",
+    "translation": "太好了！\n你输了。",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_script_0413_0054",
+    "original": "うわーん　まけたー……\nあなたの　かちよ！\\f\n",
+    "translation": "唔哇，输了……\n你赢了！\\f\n",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_script_0413_0055",
+    "original": "おぼえてらっしゃい！\\f\n",
+    "translation": "给我记住！\\f\n",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_script_0413_0056",
+    "original": "[0101,0000]！",
+    "translation": "[0101,0000]！",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_script_0413_0057",
+    "original": "[0101,0001]",
+    "translation": "[0101,0001]",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_script_0413_0058",
+    "original": "[0101,0002]",
+    "translation": "[0101,0002]",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_script_0413_0059",
+    "original": "[0101,0003]",
+    "translation": "[0101,0003]",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_script_0413_0060",
+    "original": "[0101,0004]",
+    "translation": "[0101,0004]",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_script_0413_0061",
+    "original": "[0101,0005]",
+    "translation": "[0101,0005]",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_script_0413_0062",
+    "original": "さて　もんだいです！\\f\n\nこれから　でてくる　ポケモンの\nなまえを　おぼえてください\\f\n",
+    "translation": "那么，提问！\\f\n\n请记住即将出现的\n宝可梦的名字。\\f\n",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_script_0413_0063",
+    "original": "さてさて！\n[0201,0006]ばんめに　とうじょうした\\r\n\nポケモンの　なまえは？",
+    "translation": "那么！\n第[0201,0006]个出现的\\r\n\n宝可梦叫什么？",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_script_0413_0064",
+    "original": "ざんねん！　ちがいます！",
+    "translation": "遗憾！答错了！",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_script_0413_0065",
+    "original": "せいかい　です！\nエクセレントッ！\\f\n",
+    "translation": "正确！\n太精彩了！\\f\n",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_script_0413_0066",
+    "original": "ではまた　どこかで……\nサヨウナラー！\\f\n",
+    "translation": "那么再见了……\n期待在别的地方相遇！\\f\n",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_script_0413_0067",
+    "original": "たのむ！！\nけいこを　つけてくれないか？",
+    "translation": "拜托了！！\n能和我比试一下吗？",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_script_0413_0068",
+    "original": "むねん！",
+    "translation": "无念！",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_script_0413_0069",
+    "original": "ありがたい！\nいざ　しょうぶ　しょうぶ！\\f\n",
+    "translation": "谢谢！\n那么，开始吧！\\f\n",
+    "index": 69
+  },
+  {
+    "key": "B2W2_messages_script_0413_0070",
+    "original": "くあー　まけたー！\nきみは　つよい！！\\f\n",
+    "translation": "唔啊，输了！\n你好强啊！！\\f\n",
+    "index": 70
+  },
+  {
+    "key": "B2W2_messages_script_0413_0071",
+    "original": "また　たたかってくれ！\nさらばだ！\\f\n",
+    "translation": "下次再战斗吧！\n再见！\\f\n",
+    "index": 71
+  },
+  {
+    "key": "B2W2_messages_script_0413_0072",
+    "original": "むむ　これでは\nけいこに　ならんなあ……\\f\n\n……は！\nわたしが　つよすぎるのか！！\\r\n\nがっはっは！！\\f\n",
+    "translation": "唔唔，\n这样不算是比试啊……\\f\n\n……哈！\n是我太强了吗！！\\r\n\n哈哈哈哈哈！\\f\n",
+    "index": 72
+  },
+  {
+    "key": "B2W2_messages_script_0413_0073",
+    "original": "ほんとうの　つよさとは　なにか……\nおねがいです！！\\r\n\nわたしと　しょうぶ　してください！",
+    "translation": "真正的强大到底是什么……\n拜托了！！\\r\n\n和我对战吧！",
+    "index": 73
+  },
+  {
+    "key": "B2W2_messages_script_0413_0074",
+    "original": "へぶ！",
+    "translation": "呵噗！",
+    "index": 74
+  },
+  {
+    "key": "B2W2_messages_script_0413_0075",
+    "original": "ありがたい　ことば！！\nでは　まいりましょう！\\f\n",
+    "translation": "非常感谢！！\n那么，开始吧！\\f\n",
+    "index": 75
+  },
+  {
+    "key": "B2W2_messages_script_0413_0076",
+    "original": "まけて……　しまった……\nあたしも　まだまだ　なのね\\f\n",
+    "translation": "输了……\n我也还不够啊。\\f\n",
+    "index": 76
+  },
+  {
+    "key": "B2W2_messages_script_0413_0077",
+    "original": "でも！　いつか！\nあなたにだって　かってみせる！！\\r\n\nさよならです！\\f\n",
+    "translation": "但是！总有一天\n我会战胜你的！！\\r\n\n再见了！\\f\n",
+    "index": 77
+  },
+  {
+    "key": "B2W2_messages_script_0413_0078",
+    "original": "……だめだわ\nこんな　かちかたでは　だめなの\\f\n\nほんとうの　つよさ……\nいったい　どうすれば……\\f\n",
+    "translation": "……不行啊，\n这种战斗完全不行啊。\\f\n\n真正的强大……\n到底是什么……\\f\n",
+    "index": 78
+  },
+  {
+    "key": "B2W2_messages_script_0413_0079",
+    "original": "ポケモントレーナーの　みちは\nおわりなき　しゅぎょうの　みち……\\r\n\nさあ　おてあわせ　ねがおう！",
+    "translation": "宝可梦训练师的道路是\n无止境的修行之路……\\r\n\n来吧，和我比试一番吧！",
+    "index": 79
+  },
+  {
+    "key": "B2W2_messages_script_0413_0080",
+    "original": "ときには　きゅうそくも　ひつようか……",
+    "translation": "有时候也需要休息啊……",
+    "index": 80
+  },
+  {
+    "key": "B2W2_messages_script_0413_0081",
+    "original": "さあ　ゆくぞ！！\\f\n",
+    "translation": "好了，上吧！！\\f\n",
+    "index": 81
+  },
+  {
+    "key": "B2W2_messages_script_0413_0082",
+    "original": "まけてしまう　とはな……\nまだまだ　しゅぎょうが　たりんな\\f\n",
+    "translation": "我居然会输……\n看来我的修行还不够啊。\\f\n",
+    "index": 82
+  },
+  {
+    "key": "B2W2_messages_script_0413_0083",
+    "original": "ポケモントレーナーの　みちは\nおわりなき　しゅぎょうの　みち……\\f\n\nまた　どこかで\nであうことも　あるだろう！　さらば！\\f\n",
+    "translation": "宝可梦训练师的道路\n是无止境的修行之路……\\f\n\n我们还会\n再见的！\\f\n",
+    "index": 83
+  },
+  {
+    "key": "B2W2_messages_script_0413_0084",
+    "original": "わたしの　しゅぎょう　あいては\nむずかしかった　ようですね\\f\n\nでも　よいのです\nあなたも　いずれ　つよくなる！\\r\n\nまた　たたかおう！　さらば！\\f\n",
+    "translation": "做我的修行对手\n好像是太难了。\\f\n\n但是无所谓，\n你总有一天也会变强！\\r\n\n下次再战斗吧！再见！\\f\n",
+    "index": 84
+  },
+  {
+    "key": "B2W2_messages_script_0413_0085",
+    "original": "こんにちは！\nポケモントレーナーの\\r\n\nみなさまに　プレゼントです！\\f\n",
+    "translation": "你好！\n这是送给各位\\r\n\n宝可梦训练师的礼物！\\f\n",
+    "index": 85
+  },
+  {
+    "key": "B2W2_messages_script_0413_0086",
+    "original": "ポケモンも　トレーナーも\nつかれたら　やすむのが　いちばん！\\f\n\nこれからも　ポケモンセンターを\nよろしく　おねがいします！\\f\n",
+    "translation": "宝可梦和训练师\n累了都要休息！\\f\n\n今后也还请多多关照\n宝可梦中心啊！\\f\n",
+    "index": 86
+  },
+  {
+    "key": "B2W2_messages_script_0413_0087",
+    "original": "あらあら　[0109,0000]は\nそれいじょう　もてないわね！",
+    "translation": "啊，[0109,0000]\n已经拿不下了啊！",
+    "index": 87
+  },
+  {
+    "key": "B2W2_messages_script_0413_0088",
+    "original": "ポケモントレーナーの　みなさん\nこんにちはー！\\f\n\nとつぜんですが　もんだいです\nこの　ポケモン　しってるかなー？\\f\n",
+    "translation": "各位宝可梦训练师，\n你们好！\\f\n\n有个很突然的问题，\n你知道这只宝可梦吗？\\f\n",
+    "index": 88
+  },
+  {
+    "key": "B2W2_messages_script_0413_0089",
+    "original": "この　ポケモンの\nなまえを　こたえて　くださーい\\f\n",
+    "translation": "请回答这只\n宝可梦的名字。\\f\n",
+    "index": 89
+  },
+  {
+    "key": "B2W2_messages_script_0413_0090",
+    "original": "ん～～\nちょーっと　むずかしかった　かな？",
+    "translation": "唔～～\n稍微有点难吗？",
+    "index": 90
+  },
+  {
+    "key": "B2W2_messages_script_0413_0091",
+    "original": "あーっと　ざんねん！！\n[0101,0000]じゃ　ありませーん！",
+    "translation": "啊，很遗憾！！\n不是[0101,0000]！",
+    "index": 91
+  },
+  {
+    "key": "B2W2_messages_script_0413_0092",
+    "original": "せいかーい！！\nなまえは　[0101,0000]です！\\f\n",
+    "translation": "正确！！\n名字就是[0101,0000]！\\f\n",
+    "index": 92
+  },
+  {
+    "key": "B2W2_messages_script_0413_0093",
+    "original": "ではまた　どこかで\nおあいしましょう　サヨウナラ～\\f\n",
+    "translation": "那么我们下次\n再见吧，拜拜！\\f\n",
+    "index": 93
+  }
+]

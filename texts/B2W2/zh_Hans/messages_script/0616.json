@@ -1,0 +1,224 @@
+[
+  {
+    "key": "B2W2_messages_script_0616_0000",
+    "original": "わしは　そだてや　じいさんじゃ\\f\n\nここで　みんなの　だいじな\nポケモンの　せわを　しておるよ\\f\n\nなにか　そだてて　ほしければ\nばあさんに　たのんで　おくれ",
+    "translation": "我是抚养家爷爷。\\f\n\n我在这里照顾大家\n宝贵的宝可梦。\\f\n\n有什么想培育的\n就找婆婆吧。",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_script_0616_0001",
+    "original": "よくきたな！\n[0102,0000]は　げんきじゃぞ！",
+    "translation": "你来了啊！\n[0102,0000]很好！",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_script_0616_0002",
+    "original": "よくきたな！\\f\n\n[0102,0000]と\n[0102,0001]は　げんきじゃぞ！\\f\n\n２ひきの　なかは\nとっても　よいようじゃ！",
+    "translation": "你来了啊！\\f\n\n[0102,0000]和\n[0102,0001]过得很好！\\f\n\n这两只感情\n也很好的样子！",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_script_0616_0003",
+    "original": "よくきたな！\\f\n\n[0102,0000]と\n[0102,0001]は　げんきじゃぞ！\\f\n\n２ひきの　なかは\nまずまずの　ようじゃ",
+    "translation": "你来了啊！\\f\n\n[0102,0000]和\n[0102,0001]过得很好！\\f\n\n这两只感情\n好像还过得去。",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_script_0616_0004",
+    "original": "よくきたな！\\f\n\n[0102,0000]と\n[0102,0001]は　げんきじゃぞ！\\f\n\n２ひきの　なかは\nそれほど　よくないがなあ",
+    "translation": "你来了啊！\\f\n\n[0102,0000]和\n[0102,0001]过得很好！\\f\n\n这两只感情\n似乎不是很好。",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_script_0616_0005",
+    "original": "よくきたな！\\f\n\n[0102,0000]と\n[0102,0001]は　げんきじゃぞ！\\f\n\n２ひきは　おたがいに\nちがう　ポケモンたちと\\r\n\nあそんでおるがなあ……",
+    "translation": "你来了啊！\\f\n\n[0102,0000]和\n[0102,0001]过得很好！\\f\n\n不过这两只\n都和其他的宝可梦们\\r\n\n在玩……",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_script_0616_0006",
+    "original": "おお！　あんたか\\f\n\nあずかっていた　ポケモンを\nそだてていたら……　なんと！\\f\n\nポケモンが　タマゴを\nもっておったんじゃ！\\f\n\nどこから　もってきたか　わからんが\nあんたの　ポケモンが　もっていた\\r\n\nタマゴ　なんじゃ\\f\n\nやっぱり　ほしいじゃろ？",
+    "translation": "哦哦！是你啊。\\f\n\n你交给我们\n培育的宝可梦……\\f\n\n居然拿着\n一个蛋！\\f\n\n不知道是从哪儿拿来的，\n不过你应该还是很想要\\r\n\n你的宝可梦拿着的\\f\n\n蛋吧？",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_script_0616_0007",
+    "original": "[0100,0000]は　そだてや　じいさんから\nタマゴを　もらった！",
+    "translation": "[0100,0000]从抚养家爷爷那儿\n得到了蛋！",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_script_0616_0008",
+    "original": "だいじに　そだてなさいよ！",
+    "translation": "一定要用心照料啊！",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_script_0616_0009",
+    "original": "てもちが　いっぱいの　ようじゃな……\\f\n\nてもちの　ポケモンを\nせいりしてから　またきなさい",
+    "translation": "你手头上好像已经满了……\\f\n\n整理一下\n再来吧。",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_script_0616_0010",
+    "original": "わしが　もらってしまうぞ\nほんとうは　ほしいんじゃろ？",
+    "translation": "不要的话，那我就收下了，\n还是决定要吗？",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_script_0616_0011",
+    "original": "それじゃ　わしが　もらおう\nありがとよ",
+    "translation": "那我就收下了，\n谢啦。",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_script_0616_0012",
+    "original": "わしは　そだてや　ばあさんじゃ\\f\n\nおまえさんの　かわりに\nポケモンを　そだてて　あげるよ\\f\n\nなにか　そだてて　ほしいのかい？",
+    "translation": "我是抚养家婆婆。\\f\n\n会代替你\n照顾培育宝可梦。\\f\n\n你想要培育什么？",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_script_0616_0013",
+    "original": "わしは　そだてや　ばあさんじゃ\\f\n\nおまえさんの　かわりに　ポケモンを\nそだてて　あげるよ\\f\n\nきょうは　なにを　しにきたんだい？",
+    "translation": "我是抚养家婆婆。\\f\n\n会代替你\n照顾培育宝可梦。\\f\n\n今天有什么事吗？",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_script_0616_0014",
+    "original": "それじゃ　また　きておくれ",
+    "translation": "那就下次再来吧。",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_script_0616_0015",
+    "original": "おお！　じいさんが\nあんたを　さがして　おったぞ",
+    "translation": "哦哦！\n爷爷正在找你呢。",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_script_0616_0016",
+    "original": "その　ポケモンを　あずけると\nたたかえなく　なるぞ\\f\n\nまた　きなさいよ",
+    "translation": "这个宝可梦寄存后就\n不能战斗了。\\f\n\n下次再来吧。",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_script_0616_0017",
+    "original": "どのこを　そだてて　みるかね？\\f\n",
+    "translation": "你要培育哪只？\\f\n",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_script_0616_0018",
+    "original": "おやおや　おまえさん\nそれは　タマゴ　じゃぞ！",
+    "translation": "啊，\n这不是蛋吗！",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_script_0616_0019",
+    "original": "それでは　[0100,0000]を\nしばらく　あずかるぞ\\f\n",
+    "translation": "那么[0100,0000]就\n先寄存在我这儿了。\\f\n",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_script_0616_0020",
+    "original": "てきとうに　じかんが\nたったら　また　きなさい",
+    "translation": "等过一段时间后\n再来吧。",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_script_0616_0021",
+    "original": "２ひき　までなら　あずかれるけど\nもう　１ぴき　そだててみるかい？",
+    "translation": "我这儿能寄存两只，\n要再培养一只吗？",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_script_0616_0022",
+    "original": "おまえさんの　ポケモンは　ゲンキじゃ\nどうする？　ひきとるかい？",
+    "translation": "你的宝可梦很有精神，\n怎么样？要取走吗？",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_script_0616_0023",
+    "original": "[0101,0000]は　レベルで　いうと\n[0201,0001]くらい　そだって　おるぞ\\f\n",
+    "translation": "[0101,0000]的等级培育到了\n[0201,0001]！\\f\n",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_script_0616_0024",
+    "original": "[0101,0000]を　ひきとるなら\nりょうきんは　[0204,0001]円　だよ\\r\n\nひきとるかい？",
+    "translation": "要带走[0101,0000]的话\n需要费用[0204,0001]元，\\r\n\n确定要带走吗？",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_script_0616_0025",
+    "original": "おかねが　たりない　ようじゃのう……",
+    "translation": "你的钱好像不够啊……",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_script_0616_0026",
+    "original": "[0100,0001]は　そだてや　ばあさんから\n[0101,0000]を　ひきとった！\\f\n",
+    "translation": "[0100,0001]从抚养家婆婆那儿\n带走了[0101,0000]！\\f\n",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_script_0616_0027",
+    "original": "もう　１ぴきも　ひきとるかい？",
+    "translation": "要取走另一只吗？",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_script_0616_0028",
+    "original": "おや？　おまえさん\nその　ポケモンを　あずけると\\f\n\nぜんぶで　ポケモンが　１ひき　だけに\nなってしまう　みたいじゃな\\f\n\nもっと　たくさん　つかまえてから\nきてみては　どうじゃ？",
+    "translation": "嗯？你要是把\n那只宝可梦也寄存了，\\f\n\n你总共就只剩下\n一只宝可梦了啊。\\f\n\n多收服一些宝可梦后\n再来吧。",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_script_0616_0029",
+    "original": "[0205,0002]円",
+    "translation": "[0205,0002]元",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_script_0616_0030",
+    "original": "あずける",
+    "translation": "寄存",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_script_0616_0031",
+    "original": "ひきとる",
+    "translation": "取走",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_script_0616_0032",
+    "original": "やめる",
+    "translation": "取消",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_script_0616_0033",
+    "original": "ＬＶ[0202,0001]",
+    "translation": "ＬＶ[0202,0001]",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_script_0616_0034",
+    "original": "[0101,0000]♂　ＬＶ[0202,0001]",
+    "translation": "[0101,0000]♂　ＬＶ[0202,0001]",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_script_0616_0035",
+    "original": "[0101,0000]♀　ＬＶ[0202,0001]",
+    "translation": "[0101,0000]♀　ＬＶ[0202,0001]",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_script_0616_0036",
+    "original": "[0101,0000]　ＬＶ[0202,0001]",
+    "translation": "[0101,0000]　ＬＶ[0202,0001]",
+    "index": 36
+  }
+]

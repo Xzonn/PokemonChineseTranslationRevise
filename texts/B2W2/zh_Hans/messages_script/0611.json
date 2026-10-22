@@ -1,0 +1,158 @@
+[
+  {
+    "key": "B2W2_messages_script_0611_0000",
+    "original": "なかに　でんかせいひんの　はいった\nダンボールが　たくさん　おかれている",
+    "translation": "很多里面有电子产品的\n纸箱。",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_script_0611_0001",
+    "original": "なかに　でんかせいひんの　はいった\nダンボールが　たくさん　おかれている\\f\n\nおや？　ロトムが　でんかせいひんの\nモーターを　きにしている……\\f\n\nロトムを\nなかに　いれてあげますか？",
+    "translation": "很多里面有电子产品的\n纸箱。\\f\n\n嗯？洛托姆对电子产品的\n屏幕很有兴趣……\\f\n\n要让洛托姆\n进去吗？",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_script_0611_0002",
+    "original": "ロトムは　モーターの　なかに\nはいるのを　あきらめた……",
+    "translation": "洛托姆放弃了\n进入屏幕……",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_script_0611_0003",
+    "original": "どの　ロトムを\nモーターに　いれてあげますか？\\f\n",
+    "translation": "要让哪个洛托姆\n进入屏幕？\\f\n",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_script_0611_0004",
+    "original": "そのポケモンでは　モーターの　なかに\nはいることが　できません",
+    "translation": "这个宝可梦无法\n进入屏幕。",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_script_0611_0005",
+    "original": "タマゴでは　モーターの　なかに\nはいることが　できません",
+    "translation": "蛋无法\n进入屏幕。",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_script_0611_0006",
+    "original": "どの　でんかせいひんの　モーターに\n[0102,0000]を　いれてあげますか？",
+    "translation": "要让[0101,0000]\n进入屏幕吗？",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_script_0611_0007",
+    "original": "レンジ",
+    "translation": "电子炉",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_script_0611_0008",
+    "original": "せんたくき",
+    "translation": "洗衣机",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_script_0611_0009",
+    "original": "せんぷうき",
+    "translation": "风扇",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_script_0611_0010",
+    "original": "れいぞうこ",
+    "translation": "冰箱",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_script_0611_0011",
+    "original": "しばかりき",
+    "translation": "割草机",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_script_0611_0012",
+    "original": "もとにもどす",
+    "translation": "还原",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_script_0611_0013",
+    "original": "やめる",
+    "translation": "取消",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_script_0611_0014",
+    "original": "[0102,0000]は\nモーターの　なかに　はいりこんだ！",
+    "translation": "[0102,0000]\n进入了屏幕！",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_script_0611_0015",
+    "original": "[0102,0000]は　あたらしく\n[0107,0001]を　おぼえたい……！\\f\n\nしかし　[0102,0000]は\nすでに　わざを　４つ　おぼえている！\\f\n\n[0107,0001]の　かわりに\nほかの　わざを　わすれさせますか？",
+    "translation": "[0102,0000]要学\n[0107,0001]……！\\f\n\n但是[0102,0000]\n已经有了４个招式！\\f\n\n为学[0107,0001]，\n要忘记其他招式吗？",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_script_0611_0016",
+    "original": "それでは　[0107,0001]を\nおぼえさせるのを　あきらめますか？",
+    "translation": "那么要放弃学习\n[0107,0001]吗？",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_script_0611_0017",
+    "original": "[0102,0000]は　[0107,0001]を\nおぼえずに　おわった！\\f\n\n[0102,0000]は\nモーターの　なかから　でてきた！",
+    "translation": "[0102,0000]没有学会\n[0107,0001]！\\f\n\n[0102,0000]\n从屏幕里出来了！",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_script_0611_0018",
+    "original": "[0107,0001]を\nわすれさせて　よろしいですね？",
+    "translation": "确定要忘记\n[0107,0001]吗？",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_script_0611_0019",
+    "original": "１[BE02,0014]　２の[BE02,0014]　…[BE02,0014]…[BE02,0014]　ポカン！[BE05,0003][BE05,0006]\\f\n\n[0102,0000]は　[0107,0001]の\nつかいかたを　きれいに　わすれた！\\f\n\nそして……！\\f\n\n",
+    "translation": "１[BE02,0014]、２[BE02,0014]…[BE02,0014]…[BE02,0014]完成！[BE05,0003][BE05,0006]\\f\n\n[0101,0000]忘记了[0107,0001]的\n用法！\\f\n\n并且……！\\f\n\n",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_script_0611_0020",
+    "original": "[0102,0000]は　あたらしく\n[0107,0002]を　おぼえた！",
+    "translation": "[0102,0000]学会了\n[0107,0002]！",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_script_0611_0021",
+    "original": "[0102,0000]は\n[0107,0002]を　わすれた……\\f\n",
+    "translation": "[0102,0000]没有学习\n[0107,0002]……\\f\n",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_script_0611_0022",
+    "original": "えらんだ　[0102,0000]は　すでに\nその　でんかせいひんの\\r\n\nモーターに　はいっています！\\f\n",
+    "translation": "选择的[0102,0000]已经\n进入这个电子产品的\\r\n\n屏幕里了！\\f\n",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_script_0611_0023",
+    "original": "[0102,0000]は\nモーターから　でてきた！",
+    "translation": "[0102,0000]\n从屏幕里出来了！",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_script_0611_0024",
+    "original": "[0102,0000]は\nモーターに　はいっていません！\\f\n",
+    "translation": "[0102,0000]\n没有进入屏幕！\\f\n",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_script_0611_0025",
+    "original": "[0102,0000]は　モーターの　なかに\nはいるのを　あきらめた……",
+    "translation": "[0102,0000]放弃了\n进入屏幕……",
+    "index": 25
+  }
+]

@@ -1,0 +1,332 @@
+[
+  {
+    "key": "B2W2_messages_script_0013_0000",
+    "original": "オレは　ほのおタイプの\nポケモンで　あばれる　ポッド！\\f\n\nずばり！　たのむから\nオレの　パートナーに　なってくれよ！",
+    "translation": "我是火属性训练家，\n最强悍的伯特！\\f\n\n开门见山吧！拜托了，\n成为我的搭档吧！",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_script_0013_0001",
+    "original": "イヤッホー！\\f\n\nきょうだいで　いちばん　つよい\nオレさまが　かたせてやるぜ！！\\f\n",
+    "translation": "呀哈！\\f\n\n兄弟中最强的我\n一定会赢的！！\\f\n",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_script_0013_0002",
+    "original": "なんだよーッ！\nオレ　あばれたかったのになー！！",
+    "translation": "什么啊！\n我就是想大闹一番啊！！",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_script_0013_0003",
+    "original": "ということで\nほのおタイプで　もやしまくる\\r\n\nオレ　ポッドの　つよさをみせるぜ！\\f\n",
+    "translation": "以火属性攻击\n燃烧一切的我\\r\n\n伯特的厉害，好好领教吧！\\f\n",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_script_0013_0004",
+    "original": "オレも　つよかったけど\nオマエも　なかなか　やるな！\\f\n\nどーだ！\nデントに　コーン！\\f\n\nみつごで　いちばんの\nポケモントレーナーは　オレだろ！？",
+    "translation": "我很强，\n你也相当不错啊！\\f\n\n怎么样！\n天桐还有寇恩！\\f\n\n三兄弟中最强的\n宝可梦训练家还是我吧！",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_script_0013_0005",
+    "original": "うわーッ！　オマエ　すげえ！！\\f\n\nオマエと　くんでの　しょうぶ\nあつく　もえあがったぜ！\\r\n\nよければ　また　きてくれよ！",
+    "translation": "哇！你好厉害啊！！\\f\n\n和你组队的战斗\n简直热血沸腾啊！\\r\n\n可以的话下次再来吧！",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_script_0013_0006",
+    "original": "オマエと　くんだら　おもしろそうだな\nよーし！　あした　オレと　くめ！",
+    "translation": "和你组队好像挺有意思的，\n好！明天和我组队吧！",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_script_0013_0007",
+    "original": "なっ！　ずばり！　たのむから\nオレの　パートナーに　なってくれよ！",
+    "translation": "什么！开门见山！拜托了，\n做我的搭档吧！",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_script_0013_0008",
+    "original": "みずタイプを　つかいこなす　コーンです\nいご　おみしりおき　を\\f\n\nそうだ　あなた\nこの　コーンの　パートナーになり\\r\n\nきょうだいと　しょうぶ　しませんか？",
+    "translation": "我是精通水属性的寇恩，\n多多关照了。\\f\n\n对了，\n你要不要和我组成搭档，\\r\n\n挑战我的两个兄弟？",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_script_0013_0009",
+    "original": "よかったね！　この　コーンの\nパートナーなら　かならず　かてます\\f\n",
+    "translation": "太好了！有我寇恩做搭档，\n我们肯定会赢的。\\f\n",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_script_0013_0010",
+    "original": "なんと　まあ\nこの　コーンが　あいてされないとは",
+    "translation": "什么，\n不愿意与我寇恩为伍吗？",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_script_0013_0011",
+    "original": "そう！　みずタイプを　あいする\nこの　コーンが　おあいてします\\f\n\nでは　はじめましょう\\f\n\nくさポケモンつかいの　デントに\nほのおポケモンつかいの　ポッド！\\f\n",
+    "translation": "没错！和热爱水属性的\n寇恩联手。\\f\n\n那么，开始吧。\\f\n\n草属性训练家天桐，\n还有火属性训练家伯特！\\f\n",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_script_0013_0012",
+    "original": "この　コーンの\nながれるような　こうげき……\\f\n\nいい　パートナーに　めぐまれました",
+    "translation": "和寇恩搭配的\n流畅攻击……\\f\n\n真是个好搭档啊。",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_script_0013_0013",
+    "original": "あなたと　いっしょに　たたかえて\nこの　コーン　あらたな　かのうせいを\\r\n\nみいだせた……　そう　おもえます\\f\n\nよければ　あしたも　おねがいしますね",
+    "translation": "和你一起战斗，\n让寇恩看到了新的\\r\n\n可能性……\\f\n\n可以的话明天也拜托了。",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_script_0013_0014",
+    "original": "まけて　わかったことが　あります\\f\n\nあなたは　この　コーンと　くめば\nながれるように　たたかえるはずです！",
+    "translation": "这场输了，我明白一件事。\\f\n\n和你组队，可以进行\n非常流畅的战斗！",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_script_0013_0015",
+    "original": "どうですか？　あなた\nこの　コーンの　パートナーになり\\r\n\nきょうだいと　きそいませんか？",
+    "translation": "怎么样？你要和我\n寇恩组成搭档，\\r\n\n与我的两个兄弟战斗吗？",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_script_0013_0016",
+    "original": "ぼくはですね\nくさタイプの　ポケモンが　すきな\\r\n\nデントと　もうします\\f\n\nジムリーダーを　していましたが\nさらに　しょうじん　するため\\f\n\nいまは　レストランで　はたらきつつ\nポケモンと　くらす　まいにち　です\\f\n\nどうでしょう？　ぼくと　くんで\nダブルバトルを　してもらえませんか？",
+    "translation": "我\n最喜欢草系宝可梦了，\\r\n\n我叫天桐。\\f\n\n曾经是道馆馆主，\n但为了更进一步，\\f\n\n现在在餐厅工作，\n每天和宝可梦生活在一起。\\f\n\n怎么样？和我组队，\n来一场双人对战吧？",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_script_0013_0017",
+    "original": "はい　ぼくで　よろしければ\nパートナーとして　まごころを　こめて\\r\n\nたたかいに　いどませて　いただきます\\f\n",
+    "translation": "啊，是！可以的话\n我会拿出诚意来\\r\n\n与你搭档的。\\f\n",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_script_0013_0018",
+    "original": "……うーん　さそう\nタイミングが　ずれてましたか\\f\n\nああ　そうですよね　きみと　くんで\nポケモンしょうぶ　してみたかったです",
+    "translation": "……唔……怎么都\n跟不上舞蹈的节奏啊。\\f\n\n啊对了，我想和你组队\n进行宝可梦对战。",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_script_0013_0019",
+    "original": "はい……　というわけで\nくさタイプの　ポケモンが　すきな\\r\n\nぼく　デントが　えらんだ\\r\n\nパートナーが　こちら　です\\f\n",
+    "translation": "是……也就是说\n喜欢草系宝可梦的\\r\n\n天桐选择的\\r\n\n搭档是这位。\\f\n",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_script_0013_0020",
+    "original": "はい……　というわけで\nくさタイプの　ポケモンが　すきな\\r\n\nぼく　デントが　えらんだ\\r\n\nパートナーが　こちら　でした",
+    "translation": "是……也就是说\n喜欢草属性的\\r\n\n天桐选择的搭档\\r\n\n是这位。",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_script_0013_0021",
+    "original": "……おどろいた\nきみ　すっごく　つよいんだね\\f\n\nまた　くんでもらえますか？\nいろいろ　おそわりたいので",
+    "translation": "……好厉害，\n你实在是太强了。\\f\n\n还能组队吗？\n我想多请教请教。",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_script_0013_0022",
+    "original": "しょうぶの　とちゅう\nあなたの　たたかいぶりに　みとれ\\f\n\nわざを　しじする　タイミングが\nずれるほど　でした\\f\n\nぜひとも　こんどは　くんでみたいです",
+    "translation": "……战斗的时候\n我为你战斗的样子着迷了。\\f\n\n以至于错过了下达\n指示的节奏。\\f\n\n下次一定要再组队啊。",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_script_0013_0023",
+    "original": "どうでしょう？　ぼくと　くんで\nダブルバトルを　してもらえませんか？",
+    "translation": "怎么样？和我组队\n参加双人对战吧？",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_script_0013_0024",
+    "original": "どうも！　じぶんは\nみずを　くばっているっす！",
+    "translation": "谢谢！\n我就负责水属性了！",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_script_0013_0025",
+    "original": "いらっしゃいませ！\\f\n\nこちらは　ショーが　たのしめる\nごきげんな　レストランです！",
+    "translation": "欢迎光临！\\f\n\n这里是能看表演的\n开心餐厅！",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_script_0013_0026",
+    "original": "サンヨウレストラン　めいぶつ\n[0101,0001]ショー　みていかない？",
+    "translation": "三曜餐厅特产\n[0101,0001]表演，要看吗？",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_script_0013_0027",
+    "original": "オッケー　おねえさん\nはりきっちゃうわよー！\\f\n",
+    "translation": "好！大姐姐\n可是精神满满哦！\\f\n",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_script_0013_0028",
+    "original": "そっかあ……　おもしろさは\nおりがみつき　なんだけどな",
+    "translation": "是吗……表演可是\n很有意思的。",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_script_0013_0029",
+    "original": "[0101,0001]！\nぜんいん　しゅうごーう！\\f\n",
+    "translation": "[0101,0001]！\n全员集合！\\f\n",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_script_0013_0030",
+    "original": "この　[0101,0001]の　なかで\nあなたに　あててもらう　こは……\\f\n",
+    "translation": "这[0101,0001]中\n你要猜的是……\\f\n",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_script_0013_0031",
+    "original": "きあいの　はいった\n[0101,0001]　でーす！\\f\n\n[0109,0000]を　もってまーす！\nでは　スタートッ！\\f\n",
+    "translation": "气势满满的\n[0101,0001]！\\f\n\n带着[0109,0000]！\n那么，开始！\\f\n",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_script_0013_0032",
+    "original": "つぶらな　ひとみの\n[0101,0001]　でーす！\\f\n\n[0109,0000]を　もってまーす！\nでは　スタートッ！\\f\n",
+    "translation": "眼睛圆圆的\n[0101,0001]！\\f\n\n带着[0109,0000]！\n那么，开始！\\f\n",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_script_0013_0033",
+    "original": "しっぽが　プリティな\n[0101,0001]　でーす！\\f\n\n[0109,0000]を　もってまーす！\nでは　スタートッ！\\f\n",
+    "translation": "尾巴很可爱的\n[0101,0001]！\\f\n\n带着[0109,0000]！\n那么，开始！\\f\n",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_script_0013_0034",
+    "original": "さあ！　さっきの\n[0101,0001]を　あててみて！",
+    "translation": "好！\n猜猜[0101,0001]吧！",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_script_0013_0035",
+    "original": "その　[0101,0001]が\n[0109,0000]を　もっているのね？",
+    "translation": "这个[0101,0001]拿着\n[0109,0000]是吗？",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_script_0013_0036",
+    "original": "こたえは……！！\\f\n\n……\\f\n\n…………\\f\n\n………………\\f\n\n……………………\\f\n\nおおあたりー！\\f\n\nけいひんの　[0109,0000]は\n[0101,0001]から　もらえまーす！\\f\n",
+    "translation": "答案是……！！\\f\n\n……\\f\n\n…………\\f\n\n………………\\f\n\n……………………\\f\n\n猜中了！\\f\n\n奖品[0109,0000]由\n[0101,0001]送给你！\\f\n",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_script_0013_0037",
+    "original": "こたえは……！！\\f\n\n……\\f\n\n…………\\f\n\n………………\\f\n\nざんねん！　はずれです……\\f\n",
+    "translation": "答案是……！！\\f\n\n……\\f\n\n…………\\f\n\n………………\\f\n\n很遗憾！猜错了……\\f\n",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_script_0013_0038",
+    "original": "それでは　[0101,0001]ショー\nしゅうりょうに　なります！\\r\n\nありがとう　ございましたー！！\\f\n",
+    "translation": "那么，[0101,0001]表演\n就此结束！\\r\n\n非常感谢！！\\f\n",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_script_0013_0039",
+    "original": "また　[0101,0001]ショー　みたいの？\\f\n\nいろいろ　じゅんびとか　あるから\nあした　また　きてね！",
+    "translation": "还想看[0101,0001]表演吗？\\f\n\n这个要准备蛮久的，\n明天再来吧！",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_script_0013_0040",
+    "original": "ミルッグー！",
+    "translation": "咪噜咕！",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_script_0013_0041",
+    "original": "ルホッグー！",
+    "translation": "噜嚯咕！",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_script_0013_0042",
+    "original": "あれ？　あの　ショーって\nミネズミじゃ　ないんだ……",
+    "translation": "哎？那个表演\n不是探探鼠啊……",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_script_0013_0043",
+    "original": "サンヨウシティ\nみつごの　コンビネーション\\f\n\nくさポケモンつかいの　デントが\nいい　ちゃばを　えらぶ\\f\n\nみずポケモンつかいの　コーンが\nさいこうの　みずを　よういする\\f\n\nほのおポケモンつかいの　ポッドが\nベストの　ひかげんで　おゆをそそぐ\\f\n\nなるほど\nさいこうの　ティーが　できるわけネ",
+    "translation": "三曜市\n三兄弟的大合作。\\f\n\n草属性训练家天桐\n选择上好的茶叶。\\f\n\n水属性训练家寇恩\n准备最棒的水。\\f\n\n火属性训练家伯特\n用最适度的火烧水。\\f\n\n这样，\n最棒的茶就诞生了。",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_script_0013_0044",
+    "original": "おお！　おまえが　もってる……\nって　トライバッジは　ないか！",
+    "translation": "哦哦！你拿着的……\n没有三色徽章吗！",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_script_0013_0045",
+    "original": "トライバッジが　なくなった\nりゆうでも　きいていけよ！\\f\n",
+    "translation": "告诉我为什么\n三色徽章会不见了！\\f\n",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_script_0013_0046",
+    "original": "いまはもう　てにはいらない\nトライバッジ……\\f\n\nいや！　また　いつか\nトライバッジを　かがやかせる！",
+    "translation": "现在已经拿不到了的\n三色徽章……\\f\n\n不！总有一天我会让\n三色徽章再闪光的！",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_script_0013_0047",
+    "original": "あなたに　とって　きょうが\nだいじな　ひに　なるといいね",
+    "translation": "希望今天对你来说\n是个重要的日子。",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_script_0013_0048",
+    "original": "この　コーンにとって\nだいじな　ひ……\\f\n",
+    "translation": "对寇恩来说\n重要的日子……\\f\n",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_script_0013_0049",
+    "original": "わすれたい　かこ……\nいいえ　わすれては　いけないのです",
+    "translation": "想要遗忘的过去……\n不，绝对不能忘记。",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_script_0013_0050",
+    "original": "いらっしゃいませ\nこちら　サンヨウレストランです\\f\n\n……もとは　ポケモンジムでしたが\nじじょうが　ありまして",
+    "translation": "欢迎光临。\n这里是三曜餐厅。\\f\n\n……原本是宝可梦道馆，\n因为一些原因……",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_script_0013_0051",
+    "original": "そうですね\nじじょうを　おはなし　しましょうか\\f\n",
+    "translation": "好吧，\n就和你说说吧。\\f\n",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_script_0013_0052",
+    "original": "あのひが　あるから\nぼくたちは　うえを　めざせるんです",
+    "translation": "因为有那一天，\n我们才能不断向上前进。",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_script_0013_0053",
+    "original": "あれー？　おおきなキノコを　もってる\n[0101,0001]を　あててくれないの？",
+    "translation": "哎？不猜猜拿着巨大蘑菇的\n[0101,0001]吗？",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_script_0013_0054",
+    "original": "そっかー\nきが　むいたら　また　きてね！\\f\n",
+    "translation": "是吗？\n等你改变心意了再来吧！\\f\n",
+    "index": 54
+  }
+]

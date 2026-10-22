@@ -1,0 +1,164 @@
+[
+  {
+    "key": "B2W2_messages_common_0413_0000",
+    "original": "トレインナンバーを\nいれてください（０１ー[0202,0000]）\\f\n",
+    "translation": "请输入\n列车号（０１ー[0202,0000]）\\f\n",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0413_0001",
+    "original": "ランク[0201,0001]　トレインナンバー[0202,0000]の\nデータを　うけとっています……",
+    "translation": "正在接收[0201,0001]级别、\n列车号[0202,0000]的数据……",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0413_0002",
+    "original": "そのトレインは　つぎの\nこうしんまで　ちょうせん　できません\\f\n",
+    "translation": "那列车直到下次\n更新之前都无法挑战\\f\n",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0413_0003",
+    "original": "データを　うけとりました！\\f\n",
+    "translation": "资料接收完成！\\f\n",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0413_0004",
+    "original": "ちょうせんを　ちゅうし　しますか？",
+    "translation": "要中止挑战吗？",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0413_0005",
+    "original": "トレインの　ランクを\nいれてください（０１ー１０）\\f\n",
+    "translation": "请输入\n列车的级别（０１ー１０）\\f\n",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0413_0006",
+    "original": "トレインナンバーを\nいれてください（０１ー[0202,0000]）\\f\n",
+    "translation": "请输入\n列车号（０１ー[0202,0000]）\\f\n",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0413_0007",
+    "original": "せいせきデータを　おくっています……\nでんげんを　きらないでください",
+    "translation": "正在发送成绩数据……\n请不要切断电源。",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0413_0008",
+    "original": "データを　おくりました\\f\n",
+    "translation": "数据发送完成\\f\n",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0413_0009",
+    "original": "うけとるのを\nちゅうし　しますか？",
+    "translation": "要中止接收吗？",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0413_0010",
+    "original": "トレインナンバーを\nいれてください（００１ー[0202,0000]）",
+    "translation": "请输入\n列车号（００１ー[0202,0000]）",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0413_0011",
+    "original": "トレインナンバーを\nいれてください（００１ー[0202,0000]）",
+    "translation": "请输入\n列车号（００１ー[0202,0000]）",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0413_0012",
+    "original": "Ｗｉ－Ｆｉコネクションに　せつぞく",
+    "translation": "连接到Ｗｉ－Ｆｉ",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0413_0013",
+    "original": "Ｗｉ－Ｆｉトレインは\nげんざい　メンテナンスちゅう　です\\f\n\nしばらく　おまちいただいたのち　\nごりようください\\f\n\n（エラーコード：１３２８１）\\f\n",
+    "translation": "Ｗｉ－Ｆｉ列车\n正在维护中\\f\n\n请过一段时间后\n再进行尝试\\f\n\n（错误代码：１３２８１）\\f\n",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0413_0014",
+    "original": "Ｗｉ－Ｆｉトレインは\nげんざい　こみあって　おります\\f\n\nしばらく　おまちいただいたのち\nごりようください\\f\n\n（エラーコード：１３２８２）\\f\n",
+    "translation": "Ｗｉ－Ｆｉ列车\n现在已经满员了\\f\n\n请过一段时间后\n再进行尝试\\f\n\n（错误代码：１３２８２）\\f\n",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0413_0015",
+    "original": "Ｗｉ－Ｆｉトレインは\nげんざい　こみあって　おります\\f\n\nしばらく　おまちいただいたのち\nごりようください\\f\n\n（エラーコード：１３２６１）\\f\n",
+    "translation": "Ｗｉ－Ｆｉ列车\n现在已经满员了\\f\n\n请过一段时间后\n再进行尝试\\f\n\n（错误代码：１３２６１）\\f\n",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0413_0016",
+    "original": "Ｗｉ－Ｆｉトレインに\nせつぞく　できませんでした\\f\n\nうけつけに　もどります\n（エラーコード：１３２６２）\\f\n",
+    "translation": "无法连接至\nＷｉ－Ｆｉ列车\\f\n\n将返回接待处\n（错误代码：１３２６２）\\f\n",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0413_0017",
+    "original": "Ｗｉ－Ｆｉトレインに\nせつぞく　できませんでした\\f\n\nうけつけに　もどります\n（エラーコード：１３２６６）\\f\n",
+    "translation": "无法连接至\nＷｉ－Ｆｉ列车\\f\n\n将返回接待处\n（错误代码：１３２６６）\\f\n",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0413_0018",
+    "original": "Ｗｉ－Ｆｉトレインとの　\nつうしんが　せつだん　されました\\f\n\nうけつけに　もどります\n（エラーコード：１３２６４）\\f\n",
+    "translation": "和Ｗｉ－Ｆｉ列车的\n通信被切断了\\f\n\n将返回接待处\n（错误代码：１３２６４）\\f\n",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0413_0019",
+    "original": "Ｗｉ－Ｆｉトレインとの　\nつうしんが　せつだん　されました\\f\n\nうけつけに　もどります\n（エラーコード：１３２６７）\\f\n",
+    "translation": "和Ｗｉ－Ｆｉ列车的\n通信被切断了\\f\n\n将返回接待处\n（错误代码：１３２６７）\\f\n",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0413_0020",
+    "original": "Ｗｉ－Ｆｉトレインに\nしてい　できない　すうじです\\f\n\n（エラーコード：１３２６３）\\f\n",
+    "translation": "是Ｗｉ－Ｆｉ列车\n无法指定的数字\\f\n\n（错误代码：１３２６３）\\f\n",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0413_0021",
+    "original": "つうしんエラーが\nはっせい　しました\\f\n",
+    "translation": "发生了\n通信错误\\f\n",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0413_0022",
+    "original": "つうしんエラーが\nはっせいしました\\f\n\n（エラーコード：１３２６７）\\f\n",
+    "translation": "发生了\n通信错误\\f\n\n（错误代码：１３２６７）\\f\n",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0413_0023",
+    "original": "ポケモンに　もんだいが　あるようです\\f\n",
+    "translation": "宝可梦好像有问题\\f\n",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0413_0024",
+    "original": "Ｗｉ－Ｆｉコネクション　から\nせつだん　しています",
+    "translation": "正在切断和Ｗｉ－Ｆｉ的连接",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0413_0025",
+    "original": "Ｗｉ－Ｆｉコネクション　から\nせつだん　しました",
+    "translation": "已经切断Ｗｉ－Ｆｉ连接",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0413_0026",
+    "original": "つうしん　たいきちゅう　です\nしばらく　おまちください……",
+    "translation": "通信待机中，\n请稍等片刻……",
+    "index": 26
+  }
+]

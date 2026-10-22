@@ -1,0 +1,590 @@
+[
+  {
+    "key": "B2W2_messages_common_0055_0000",
+    "original": "[0100,0000]のせかい　と　\nせつぞく　しました！",
+    "translation": "与[0100,0000]的世界\n连接成功！",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0055_0001",
+    "original": "[0100,0000]のせかい　と　\nせつぞく　しました！",
+    "translation": "与[0100,0000]的世界\n连接成功！",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0055_0002",
+    "original": "[0100,0000]のせかい　と　\nせつぞく　しました！",
+    "translation": "与[0100,0000]的世界\n连接成功！",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0055_0003",
+    "original": "[0100,0000]のせかい　と　\nせつぞく　しました！",
+    "translation": "与[0100,0000]的世界\n连接成功！",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0055_0004",
+    "original": "[0100,0000]が　ハイリンクに　います",
+    "translation": "[0100,0000]正位于潜入连接的世界。",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0055_0005",
+    "original": "[0100,0001]が　ハイリンクに　います",
+    "translation": "[0100,0000]正位于潜入连接的世界。",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0055_0006",
+    "original": "[0100,0002]が　ハイリンクに　います",
+    "translation": "[0100,0000]正位于潜入连接的世界。",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0055_0007",
+    "original": "[0100,0003]が　ハイリンクに　います",
+    "translation": "[0100,0000]正位于潜入连接的世界。",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0055_0008",
+    "original": "[0100,0000]のせかいに\nはいることが　できます",
+    "translation": "可以进入\n[0100,0000]的世界。",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0055_0009",
+    "original": "[0100,0000]のせかいに\nはいることが　できます",
+    "translation": "可以进入\n[0100,0000]的世界。",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0055_0010",
+    "original": "[0100,0000]のせかいに\nはいることが　できます",
+    "translation": "可以进入\n[0100,0000]的世界。",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0055_0011",
+    "original": "[0100,0000]のせかいに\nはいることが　できます",
+    "translation": "可以进入\n[0100,0000]的世界。",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0055_0012",
+    "original": "[0100,0000]が　ハイリンクに　もどりました",
+    "translation": "[0100,0000]返回了潜入连接的世界。",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0055_0013",
+    "original": "[0100,0001]が　ハイリンクに　もどりました",
+    "translation": "[0100,0001]返回了潜入连接的世界。",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0055_0014",
+    "original": "[0100,0002]が　ハイリンクに　もどりました",
+    "translation": "[0100,0002]返回了潜入连接的世界。",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0055_0015",
+    "original": "[0100,0003]が　ハイリンクに　もどりました",
+    "translation": "[0100,0003]返回了潜入连接的世界。",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0055_0016",
+    "original": "[0100,0000]が　ハイリンクから　ぬけました",
+    "translation": "[0100,0000]离开了潜入连接的世界。",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0055_0017",
+    "original": "[0100,0001]が　ハイリンクから　ぬけました",
+    "translation": "[0100,0001]离开了潜入连接的世界。",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0055_0018",
+    "original": "[0100,0002]が　ハイリンクから　ぬけました",
+    "translation": "[0100,0002]离开了潜入连接的世界。",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0055_0019",
+    "original": "[0100,0003]が　ハイリンクから　ぬけました",
+    "translation": "[0100,0003]离开了潜入连接的世界。",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0055_0020",
+    "original": "つうしんを　しゅうりょう　します",
+    "translation": "通信结束。",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0055_0021",
+    "original": "[0100,0000]が　まちに　きました！",
+    "translation": "INTRUDE",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0055_0022",
+    "original": "[0100,0001]が　まちに　きました！",
+    "translation": "INTRUDE",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0055_0023",
+    "original": "[0100,0002]が　まちに　きました！",
+    "translation": "INTRUDE",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0055_0024",
+    "original": "[0100,0003]が　まちに　きました！",
+    "translation": "INTRUDE",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0055_0025",
+    "original": "[0100,0000]の　ハイリンクに　います",
+    "translation": "正位于[0100,0000]的潜入连接世界。",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0055_0026",
+    "original": "[0100,0001]の　ハイリンクに　います",
+    "translation": "正位于[0100,0001]的潜入连接世界。",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0055_0027",
+    "original": "[0100,0002]の　ハイリンクに　います",
+    "translation": "正位于[0100,0002]的潜入连接世界。",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0055_0028",
+    "original": "[0100,0003]の　ハイリンクに　います",
+    "translation": "正位于[0100,0003]的潜入连接世界。",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0055_0029",
+    "original": "[0100,0000]が　[0100,0001]の\nハイリンクに　はいりました",
+    "translation": "[0100,0000]进入了\n[0100,0001]的潜入连接世界。",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0055_0030",
+    "original": "[0100,0000]が\nじぶんのハイリンクに　もどりました",
+    "translation": "[0100,0000]\n返回了自己的潜入连接世界。",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0055_0031",
+    "original": "[0100,0000]のせかい　と　\nせつぞく　しました！",
+    "translation": "与[0100,0000]的世界\n连接成功！",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0055_0032",
+    "original": "[0100,0000]は　もとのせかいに\nかえっていきました",
+    "translation": "[0100,0000]回到了\n原来的世界。",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0055_0033",
+    "original": "まもなく　ミッションを　かいしします\nさんかしゃは　さんかを　おしてください",
+    "translation": "任务即将开始，\n参加者请按下参加键。",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0055_0034",
+    "original": "まもなく　ミッションを　かいしします\nしばらく　おまちください",
+    "translation": "任务即将开始，\n请稍等。",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0055_0035",
+    "original": "ミッションを　しているようです",
+    "translation": "任务正在进行中……",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0055_0036",
+    "original": "ミッションを　たっせい　しました",
+    "translation": "任务完成。",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0055_0037",
+    "original": "ミッションを　しっぱい　しました",
+    "translation": "任务失败。",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0055_0038",
+    "original": "[0100,0000]は　[0100,0001]の\nハイリンクから　デルパワーをもらった",
+    "translation": "[0100,0000]从[0100,0001]的\n潜入连接的世界得到了传递之力。",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0055_0039",
+    "original": "[0100,0000]は　じぶんの\nハイリンクから　デルパワーをもらった",
+    "translation": "[0100,0000]从自己的\n潜入连接的世界得到了传递之力。",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0055_0040",
+    "original": "このばしょには\n[0100,0000]が　います",
+    "translation": "在这里有\n[0100,0000]。",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0055_0041",
+    "original": "[0100,0000]のせかい　と\nせつぞくちゅう……　おまちください",
+    "translation": "正在和[0100,0000]的\n世界连接……请稍等。",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0055_0042",
+    "original": "[0100,0000]と　[0100,0001]のせかい　と\nせつぞくちゅう……　おまちください",
+    "translation": "正在和[0100,0000]、[0100,0001]的世界\n连接……请稍等。",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0055_0043",
+    "original": "「↑」　[0100,0000]は　このばしょの\n　　　　おくのほうに　います！",
+    "translation": "「↑」　[0100,0000]在这个地方的\n　　　　深处！",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0055_0044",
+    "original": "「↓」　[0100,0000]は　このばしょの\n　　　　てまえのほうに　います！",
+    "translation": "「↓」　[0100,0000]在这个地方的\n　　　　前面！",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0055_0045",
+    "original": "「→」　[0100,0000]は　このばしょの\n　　　　みぎのほうに　います！",
+    "translation": "「→」　[0100,0000]在这个地方的\n　　　　右边！",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0055_0046",
+    "original": "「←」　[0100,0000]は　このばしょの\n　　　　ひだりのほうに　います！",
+    "translation": "「←」　[0100,0000]在这个地方的\n　　　　左边！",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0055_0047",
+    "original": "「？」　[0100,0000]を　みうしないました！\n　　　　このちかくのどこかに　かくれています",
+    "translation": "「？」　[0100,0000]跟丢了！\n　　　　他一定藏在这附近的某处。",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0055_0048",
+    "original": "このばしょは　まだ\nいったことのない　ばしょです",
+    "translation": "这个地方以前没有来过。",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0055_0049",
+    "original": "だれかが　ちかくまで\nあそびに　きています",
+    "translation": "有人到这附近\n来玩了。",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0055_0050",
+    "original": "だれかが　このせかいに\nあそびに　きています",
+    "translation": "有人到这个世界\n来玩了。",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0055_0051",
+    "original": "つうしんちゅう……　ハイリンクの\nまわりにいる　あいてを　さがしています",
+    "translation": "通信中……正在寻找\n潜入连接世界附近的对象。",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_common_0055_0052",
+    "original": "だれかが　このせかいに\nあそびにきています",
+    "translation": "有人到这个世界\n来玩了。",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_common_0055_0053",
+    "original": "あいての　せかいが\nきえかかって　います",
+    "translation": "对方的世界\n即将消失。",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_common_0055_0054",
+    "original": "[0100,0000]が　このばしょで\nたたかっています",
+    "translation": "[0100,0000]正在\n这个地方战斗。",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_common_0055_0055",
+    "original": "まもなく　フェスミッションを　かいしします\nしばらく　おまちください",
+    "translation": "庆典任务马上就要开始了，\n请稍等。",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_common_0055_0056",
+    "original": "タッチで　ぼうけんしゃの\nいるばしょに　ワープしてください",
+    "translation": "请利用点击\n传送至冒险者身边。",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_common_0055_0057",
+    "original": "タッチで　ぼうけんしゃの\nいるばしょに　ワープしてください",
+    "translation": "请利用点击\n传送至冒险者身边。",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_common_0055_0058",
+    "original": "タッチで　ぼうけんしゃの\nいるばしょに　ワープしてください",
+    "translation": "请利用点击\n传送至冒险者身边。",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_common_0055_0059",
+    "original": "タッチで　ぼうけんしゃの\nいるばしょに　ワープしてください",
+    "translation": "请利用点击\n传送至冒险者身边。",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_common_0055_0060",
+    "original": "タッチで　どうぐをかくす\nばしょに　ワープしてください",
+    "translation": "请利用点击\n传送至隐藏着道具的地方。",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_common_0055_0061",
+    "original": "タッチで　ぼうけんしゃの\nいるばしょに　ワープしてください",
+    "translation": "请利用点击\n传送至冒险者身边。",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_common_0055_0062",
+    "original": "ミッションちゅう　です",
+    "translation": "正在进行任务。",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_common_0055_0063",
+    "original": "[0100,0000]のせかいに　あそびにきています",
+    "translation": "到[0100,0000]的世界来玩了。",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_common_0055_0064",
+    "original": "[0100,0000]のせかいに　あそびにきています",
+    "translation": "到[0100,0000]的世界来玩了。",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_common_0055_0065",
+    "original": "[0100,0000]のせかいに　あそびにきています",
+    "translation": "到[0100,0000]的世界来玩了。",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_common_0055_0066",
+    "original": "[0100,0000]のせかいに　あそびにきています",
+    "translation": "到[0100,0000]的世界来玩了。",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_common_0055_0067",
+    "original": "タッチをすると　ハイリンクにいけます",
+    "translation": "可用点击进入潜入连接的世界。",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_common_0055_0068",
+    "original": "じぶんのせかい",
+    "translation": "自己的世界",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_common_0055_0069",
+    "original": "[0100,0000]のせかい",
+    "translation": "[0100,0000]的世界",
+    "index": 69
+  },
+  {
+    "key": "B2W2_messages_common_0055_0070",
+    "original": "さんか",
+    "translation": "参加",
+    "index": 70
+  },
+  {
+    "key": "B2W2_messages_common_0055_0071",
+    "original": "もどる",
+    "translation": "返回",
+    "index": 71
+  },
+  {
+    "key": "B2W2_messages_common_0055_0072",
+    "original": "だれとも　つながっていないので\nこれいじょう　すすめません",
+    "translation": "没有通信对象，\n无法继续前进。",
+    "index": 72
+  },
+  {
+    "key": "B2W2_messages_common_0055_0073",
+    "original": "つうしん　せつぞく　しました",
+    "translation": "CONNECTION",
+    "index": 73
+  },
+  {
+    "key": "B2W2_messages_common_0055_0074",
+    "original": "じぶんの　ハイルツリーを　しらべた",
+    "translation": "调查自己的入口之树。",
+    "index": 74
+  },
+  {
+    "key": "B2W2_messages_common_0055_0075",
+    "original": "[0100,0000]の\nハイルツリーを　しらべた",
+    "translation": "调查[0100,0000]\n的入口之树。",
+    "index": 75
+  },
+  {
+    "key": "B2W2_messages_common_0055_0076",
+    "original": "[0100,0000]の　ホワイトハイリンクと\nつながった！",
+    "translation": "和[0100,0000]的白版\n潜入连接的世界成功连接！",
+    "index": 76
+  },
+  {
+    "key": "B2W2_messages_common_0055_0077",
+    "original": "[0100,0000]の　ブラックハイリンクと\nつながった！",
+    "translation": "和[0100,0000]的黑版\n潜入连接的世界成功连接！",
+    "index": 77
+  },
+  {
+    "key": "B2W2_messages_common_0055_0078",
+    "original": "[0100,0000]の　ハイリンクと\nせつぞく　しました！",
+    "translation": "[0100,0000]的潜入连接的世界\n成功连接！",
+    "index": 78
+  },
+  {
+    "key": "B2W2_messages_common_0055_0079",
+    "original": "じぶんのせかいに　もどり\nもとのすがたに　もどった！",
+    "translation": "返回自己的世界，\n变回了原来的样子。",
+    "index": 79
+  },
+  {
+    "key": "B2W2_messages_common_0055_0080",
+    "original": "ミッションちゅう　なので\nほかの　ハイリンクに　いけない！",
+    "translation": "正在进行任务，\n无法进入其它潜入连接的世界！",
+    "index": 80
+  },
+  {
+    "key": "B2W2_messages_common_0055_0081",
+    "original": "ミッションちゅう　なので\nほかの　ハイリンクに　いけない！",
+    "translation": "正在进行任务，\n无法进入其它潜入连接的世界！",
+    "index": 81
+  },
+  {
+    "key": "B2W2_messages_common_0055_0082",
+    "original": "[0100,0000]のせかいに　はいり\nすがたが　かわった！",
+    "translation": "[0100,0000]的世界\n的样子产生了变化。",
+    "index": 82
+  },
+  {
+    "key": "B2W2_messages_common_0055_0083",
+    "original": "……まだ　どのせかいとも\nせつぞく　できていません",
+    "translation": "……还没能和\n任何世界连接。",
+    "index": 83
+  },
+  {
+    "key": "B2W2_messages_common_0055_0084",
+    "original": "あいてが　みつかるまで　しばらく\nはしのうえで　おまちください",
+    "translation": "在没有找到对手之前，\n请在桥上等待。",
+    "index": 84
+  },
+  {
+    "key": "B2W2_messages_common_0055_0085",
+    "original": "ここからは　もとのせかいに\nもどることが　できます\\f\n\nもとのせかい　に\nもどりますか？",
+    "translation": "这里可以返回\n原来的世界。\\f\n\n是否返回\n原来的世界？",
+    "index": 85
+  },
+  {
+    "key": "B2W2_messages_common_0055_0086",
+    "original": "つうしんを　せつだんします",
+    "translation": "断开通信。",
+    "index": 86
+  },
+  {
+    "key": "B2W2_messages_common_0055_0087",
+    "original": "あいてのせかいが　きえさり\nじぶんのハイリンクに　もどってきた",
+    "translation": "对方的世界消失，\n回到了自己的超链接世界。",
+    "index": 87
+  },
+  {
+    "key": "B2W2_messages_common_0055_0088",
+    "original": "ミッション　しっぱい！\nさきを　こされてしまった……\\f\n\nあいてのせかいが　きえさり\nじぶんのハイリンクに　もどってきた",
+    "translation": "任务失败！\n被抢先了一步……\\f\n\n对方的世界消失，\n回到了自己的潜入连接世界。",
+    "index": 88
+  },
+  {
+    "key": "B2W2_messages_common_0055_0089",
+    "original": "ミッション　しっぱい！\nじかんが　なくなった……\\f\n\nあいてのせかいが　きえさり\nじぶんのハイリンクに　もどってきた",
+    "translation": "任务失败！\n超过规定时间……\\f\n\n对方的世界消失，\n回到了自己的潜入连接世界。",
+    "index": 89
+  },
+  {
+    "key": "B2W2_messages_common_0055_0090",
+    "original": "とつぜん　じぶんのハイリンクに\nもどされた！\\f\n\n……どうやら　つながっていた\nハイリンクが　きえてしまったようだ",
+    "translation": "突然回到了\n自己的潜入连接世界！\\f\n\n连接着的潜入连接世界\n消失了。",
+    "index": 90
+  },
+  {
+    "key": "B2W2_messages_common_0055_0091",
+    "original": "とつぜん　じぶんのハイリンクに\nもどされた！\\f\n\n……どうやら　つながっていた\nハイリンクが　きえてしまったようだ",
+    "translation": "突然回到了自己的\n潜入连接世界！\\f\n\n连接着的潜入连接世界\n消失了。",
+    "index": 91
+  },
+  {
+    "key": "B2W2_messages_common_0055_0092",
+    "original": "ミッション　しっぱい！\nあいてが　いなくなった……\\f\n\nあいてのせかいが　きえさり\nじぶんのハイリンクに　もどってきた",
+    "translation": "任务失败！\n对方离开了……\\f\n\n对方的世界消失，\n回到了自己的潜入连接世界。",
+    "index": 92
+  },
+  {
+    "key": "B2W2_messages_common_0055_0093",
+    "original": "ミッション　しっぱい！\nあいてに　ことわられた……\\f\n\nあいてのせかいが　きえさり\nじぶんのハイリンクに　もどってきた",
+    "translation": "任务失败！\n被对方拒绝……\\f\n\n对方的世界消失，\n回到了自己的潜入连接世界。",
+    "index": 93
+  },
+  {
+    "key": "B2W2_messages_common_0055_0094",
+    "original": "ミッション　やりなおし！\nタイム　－６０びょう！",
+    "translation": "重新开始任务！\n时间－－６０秒！",
+    "index": 94
+  },
+  {
+    "key": "B2W2_messages_common_0055_0095",
+    "original": "[0100,0000]は　ハイリンクに\nワープした！\\f\n",
+    "translation": "[0100,0000]\n传送至潜入连接的世界了！\\f\n",
+    "index": 95
+  },
+  {
+    "key": "B2W2_messages_common_0055_0096",
+    "original": "ここでは　ハイリンクに\nワープできない！",
+    "translation": "这里无法向潜入连接\n世界传送！",
+    "index": 96
+  },
+  {
+    "key": "B2W2_messages_common_0055_0097",
+    "original": "じぶんを　たすけるための\nミッションが　かいししたので\\r\n\nもとのせかいに　もどります\\f\n",
+    "translation": "因为帮助自己的\n任务开始了，\\r\n\n返回原来的世界。\\f\n",
+    "index": 97
+  }
+]

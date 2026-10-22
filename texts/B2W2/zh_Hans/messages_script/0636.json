@@ -1,0 +1,182 @@
+[
+  {
+    "key": "B2W2_messages_script_0636_0000",
+    "original": "わたしは\nジムバッジに　こめられた　おもい……\\f\n\nあなたと　いっしょに　たたかった\nポケモンが　わかるのです\\f\n\nあなたの　もっている\nジムバッジを　みても　いいですか？",
+    "translation": "我能看到包含在\n道馆徽章中的意志……\\f\n\n以及和你一同\n战斗过的宝可梦。\\f\n\n要让我看看你的\n道馆徽章吗？",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_script_0636_0001",
+    "original": "……わたしが　みなくても\nきちんと　おぼえているのですね",
+    "translation": "……不用我说，\n你也记得很清楚吗？",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_script_0636_0002",
+    "original": "どの　ジムバッジに\nこめられた　おもいを　みましょうか？",
+    "translation": "要看包含在\n哪个道馆徽章上的意志？",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_script_0636_0003",
+    "original": "あなたが　ベーシックバッジを\nてにしたときの　ポケモンは……\\f\n",
+    "translation": "你得到基础徽章时的\n宝可梦是……\\f\n",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_script_0636_0004",
+    "original": "あなたが　トキシックバッジを\nてにしたときの　ポケモンは……\\f\n",
+    "translation": "你得到毒烟徽章时的\n宝可梦是……\\f\n",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_script_0636_0005",
+    "original": "あなたが　ビートルバッジを\nてにしたときの　ポケモンは……\\f\n",
+    "translation": "你得到甲虫徽章时的\n宝可梦是……\\f\n",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_script_0636_0006",
+    "original": "あなたが　ボルトバッジを\nてにしたときの　ポケモンは……\\f\n",
+    "translation": "你得到伏特徽章时的\n宝可梦是……\\f\n",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_script_0636_0007",
+    "original": "あなたが　クエイクバッジを\nてにしたときの　ポケモンは……\\f\n",
+    "translation": "你得到震动徽章时的\n宝可梦是……\\f\n",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_script_0636_0008",
+    "original": "あなたが　ジェットバッジを\nてにしたときの　ポケモンは……\\f\n",
+    "translation": "你得到喷射徽章时的\n宝可梦是……\\f\n",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_script_0636_0009",
+    "original": "あなたが　レジェンドバッジを\nてにしたときの　ポケモンは……\\f\n",
+    "translation": "你得到传说徽章时的\n宝可梦是……\\f\n",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_script_0636_0010",
+    "original": "あなたが　ウェーブバッジを\nてにしたときの　ポケモンは……\\f\n",
+    "translation": "你得到海浪徽章时的\n宝可梦是……\\f\n",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_script_0636_0011",
+    "original": "[0101,0000]　ですね\\f\n",
+    "translation": "[0101,0000]吧。\\f\n",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_script_0636_0012",
+    "original": "[0101,0000]　[0101,0001]　ですね\\f\n",
+    "translation": "[0101,0000]、[0101,0001]吧。\\f\n",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_script_0636_0013",
+    "original": "[0101,0000]　[0101,0001]\n[0101,0002]　ですね\\f\n",
+    "translation": "[0101,0000]、[0101,0001]、\n[0101,0002]吧。\\f\n",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_script_0636_0014",
+    "original": "[0101,0000]　[0101,0001]\n[0101,0002]　[0101,0003]　ですね\\f\n",
+    "translation": "[0101,0000]、[0101,0001]、\n[0101,0002]、[0101,0003]吧。\\f\n",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_script_0636_0015",
+    "original": "[0101,0000]　[0101,0001]\n[0101,0002]　[0101,0003]\\r\n\n[0101,0004]　ですね\\f\n",
+    "translation": "[0101,0000]、[0101,0001]、\n[0101,0002]、[0101,0003]、\\r\n\n[0101,0004]吧。\\f\n",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_script_0636_0016",
+    "original": "[0101,0000]　[0101,0001]\n[0101,0002]　[0101,0003]\\r\n\n[0101,0004]　[0101,0005]　ですね\\f\n",
+    "translation": "[0101,0000]、[0101,0001]、\n[0101,0002]、[0101,0003]、\\r\n\n[0101,0004]、[0101,0005]吧。\\f\n",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_script_0636_0017",
+    "original": "ほかの　ジムバッジも　みましょうか？",
+    "translation": "要看看其他的徽章吗？",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_script_0636_0018",
+    "original": "ベーシックバッジ",
+    "translation": "基础徽章",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_script_0636_0019",
+    "original": "トキシックバッジ",
+    "translation": "毒烟徽章",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_script_0636_0020",
+    "original": "ビートルバッジ",
+    "translation": "甲虫徽章",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_script_0636_0021",
+    "original": "ボルトバッジ",
+    "translation": "伏特徽章",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_script_0636_0022",
+    "original": "クエイクバッジ",
+    "translation": "震动徽章",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_script_0636_0023",
+    "original": "ジェットバッジ",
+    "translation": "喷射徽章",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_script_0636_0024",
+    "original": "レジェンドバッジ",
+    "translation": "传说徽章",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_script_0636_0025",
+    "original": "ウェーブバッジ",
+    "translation": "海浪徽章",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_script_0636_0026",
+    "original": "やめる",
+    "translation": "取消",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_script_0636_0027",
+    "original": "えっ？　その　ジムバッジは\nまだ　てに　いれてないけど……\\f\n",
+    "translation": "哎？这个徽章\n你还没有啊……\\f\n",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_script_0636_0028",
+    "original": "ほんかん　ここに　ふにんしてから\nなーんも　することが　ないのだ\\f\n\nよるは　そとに　だれも　いないし\nへいわ　そのもの　だからなー",
+    "translation": "本官到此赴任后\n完全无事可做。\\f\n\n晚上外面一个人都没有，\n真是和平啊。",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_script_0636_0029",
+    "original": "よるは　そとに　だれも　いなくて\nへいわ　だった　その　わけが\\f\n\nおそろしーい\nポケモンの　おかげとは　ふくざつだな",
+    "translation": "到了晚上就没人\n出来的原因\\f\n\n居然是可怕的\n宝可梦，真是讽刺啊。",
+    "index": 29
+  }
+]

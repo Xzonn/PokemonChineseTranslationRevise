@@ -1,0 +1,38 @@
+[
+  {
+    "key": "BW_messages_script_0315_0000",
+    "original": "これは　あなたの\nポケモンの　みた　ゆめが\\r\nげんじつに　なった　カケラ　です\\f\nおわたし　します\\f\n",
+    "translation": "这是你的宝可梦\n做的梦实体化后，\\r\n变成的碎片。\\f\n我把它交给你。\\f\n",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_script_0315_0001",
+    "original": "こんかいの　ゆめの　カケラは\nすべて　おわたし　しました\\f\nまた　ポケモンが　ゆめを　みたら\nここに　くると　いいでしょう",
+    "translation": "这次的梦的碎片\n已经全部给你了。\\f\n等下次宝可梦做梦了，\n再来这里吧。",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_script_0315_0002",
+    "original": "また　ポケモンが　ゆめを　みたら\nここに　くると　いいでしょう",
+    "translation": "下次宝可梦做梦了，\n再来这里吧。",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_script_0315_0003",
+    "original": "[0100,0000]は\nどうぐ　を　うけとった！",
+    "translation": "[0100,0000]\n收下了道具！",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_script_0315_0004",
+    "original": "……「[0109,0000]」が\nバッグに　いっぱいの　ようですね\\f\n「[0109,0000]」を　へらしたら\nのこりの　カケラを　わたしましょう\\f\n",
+    "translation": "包包里“[0109,0000]”\n已经满了。\\f\n“[0109,0000]”减少后\n再把剩下的碎片给你吧。\\f\n",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_script_0315_0005",
+    "original": " ×　[0200,0000]",
+    "translation": " ×[0200,0000]",
+    "index": 5
+  }
+]

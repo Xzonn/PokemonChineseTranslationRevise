@@ -1,0 +1,2888 @@
+[
+  {
+    "key": "BW_messages_script_0323_0000",
+    "original": "テストメッセージ",
+    "translation": "测试信息",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_script_0323_0001",
+    "original": "テスト『じつはブラックシティに　ひっこすんだ！\nエキサイティングな　せいかつが　おくれるぜ！",
+    "translation": "测试：其实，我要搬到黑色市去了！\n我要过刺激的生活！",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_script_0323_0002",
+    "original": "テスト『しげきがなくて　つまんない……\\f\nだれか　ブラックシティに\nつれてって　くれないかな",
+    "translation": "测试：这里生活不够刺激，太无聊了……\\f\n有谁能带我去黑色市吗？",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_script_0323_0003",
+    "original": "テスト『はぁ　そっちの\nブラックシティは　たのしそうだな……\\r\nおれも　いってみたいぜ",
+    "translation": "测试：唉，那边的\n黑色市好像很有意思啊……\\r\n我也想去。",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_script_0323_0004",
+    "original": "テスト『さいきん　しげきがなくて\nつまんない……\\f\nなあ　よかったら\nおれを　ブラックシティに\\r\nつれてって　くれないか！？",
+    "translation": "测试：最近生活太平淡了，\n真无聊……\\f\n喂，可以的话，\n你能带我去黑色市吗！？",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_script_0323_0005",
+    "original": "えー！？\nつれてって　くれよー！",
+    "translation": "啊！\n带我去吧！",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_script_0323_0006",
+    "original": "ん！？　ちょっとまって\nおれやっぱり　べつのひとに　ついていくぜ",
+    "translation": "嗯？等一下。\n我还是跟别人一起去吧。",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_script_0323_0007",
+    "original": "やった！　ありがとう！\nひとあし　さきに　いってるぜ！\\f\nまた　ブラックシティで　あおうな\nエキサイティングだぜ！！",
+    "translation": "太好了！谢谢！\n那我先走一步！\\f\n我们黑色市再见吧。\n太刺激了！",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_script_0323_0008",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_script_0323_0009",
+    "original": "おれBCに　いくんだ　いいだろ～",
+    "translation": "我要去黑色市。不错吧～",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_script_0323_0010",
+    "original": "つまんない　BCにいきたいな……",
+    "translation": "好无聊啊。好想去黑色市……",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_script_0323_0011",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_script_0323_0012",
+    "original": "BCへ　つれてって！",
+    "translation": "带我去黑色市吧！",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_script_0323_0013",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_script_0323_0014",
+    "original": "やっぱり　べつのBCヘいくね！",
+    "translation": "我还是去别的黑色市吧！",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_script_0323_0015",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_script_0323_0016",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_script_0323_0017",
+    "original": "おれBCに　いくんだ　いいだろ～",
+    "translation": "我要去黑色市。不错吧～",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_script_0323_0018",
+    "original": "つまんない　BCにいきたいな……",
+    "translation": "好无聊啊。好想去黑色市……",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_script_0323_0019",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_script_0323_0020",
+    "original": "BCへ　つれてって！",
+    "translation": "带我去黑色市吧！",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_script_0323_0021",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_script_0323_0022",
+    "original": "やっぱり　べつのBCヘいくね！",
+    "translation": "我还是去别的黑色市吧！",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_script_0323_0023",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_script_0323_0024",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_script_0323_0025",
+    "original": "おれBCに　いくんだ　いいだろ～",
+    "translation": "我要去黑色市。不错吧～",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_script_0323_0026",
+    "original": "つまんない　BCにいきたいな……",
+    "translation": "好无聊啊。好想去黑色市……",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_script_0323_0027",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_script_0323_0028",
+    "original": "BCへ　つれてって！",
+    "translation": "带我去黑色市吧！",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_script_0323_0029",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_script_0323_0030",
+    "original": "やっぱり　べつのBCヘいくね！",
+    "translation": "我还是去别的黑色市吧！",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_script_0323_0031",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_script_0323_0032",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_script_0323_0033",
+    "original": "おれBCに　いくんだ　いいだろ～",
+    "translation": "我要去黑色市。不错吧～",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_script_0323_0034",
+    "original": "つまんない　BCにいきたいな……",
+    "translation": "好无聊啊。好想去黑色市……",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_script_0323_0035",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_script_0323_0036",
+    "original": "BCへ　つれてって！",
+    "translation": "带我去黑色市吧！",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_script_0323_0037",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_script_0323_0038",
+    "original": "やっぱり　べつのBCヘいくね！",
+    "translation": "我还是去别的黑色市吧！",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_script_0323_0039",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_script_0323_0040",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_script_0323_0041",
+    "original": "おれBCに　いくんだ　いいだろ～",
+    "translation": "我要去黑色市。不错吧～",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_script_0323_0042",
+    "original": "つまんない　BCにいきたいな……",
+    "translation": "好无聊啊。好想去黑色市……",
+    "index": 42
+  },
+  {
+    "key": "BW_messages_script_0323_0043",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 43
+  },
+  {
+    "key": "BW_messages_script_0323_0044",
+    "original": "BCへ　つれてって！",
+    "translation": "带我去黑色市吧！",
+    "index": 44
+  },
+  {
+    "key": "BW_messages_script_0323_0045",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 45
+  },
+  {
+    "key": "BW_messages_script_0323_0046",
+    "original": "やっぱり　べつのBCヘいくね！",
+    "translation": "我还是去别的黑色市吧！",
+    "index": 46
+  },
+  {
+    "key": "BW_messages_script_0323_0047",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 47
+  },
+  {
+    "key": "BW_messages_script_0323_0048",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 48
+  },
+  {
+    "key": "BW_messages_script_0323_0049",
+    "original": "おれBCに　いくんだ　いいだろ～",
+    "translation": "我要去黑色市。不错吧～",
+    "index": 49
+  },
+  {
+    "key": "BW_messages_script_0323_0050",
+    "original": "つまんない　BCにいきたいな……",
+    "translation": "好无聊啊。好想去黑色市……",
+    "index": 50
+  },
+  {
+    "key": "BW_messages_script_0323_0051",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 51
+  },
+  {
+    "key": "BW_messages_script_0323_0052",
+    "original": "BCへ　つれてって！",
+    "translation": "带我去黑色市吧！",
+    "index": 52
+  },
+  {
+    "key": "BW_messages_script_0323_0053",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 53
+  },
+  {
+    "key": "BW_messages_script_0323_0054",
+    "original": "やっぱり　べつのBCヘいくね！",
+    "translation": "我还是去别的黑色市吧！",
+    "index": 54
+  },
+  {
+    "key": "BW_messages_script_0323_0055",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 55
+  },
+  {
+    "key": "BW_messages_script_0323_0056",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 56
+  },
+  {
+    "key": "BW_messages_script_0323_0057",
+    "original": "おれBCに　いくんだ　いいだろ～",
+    "translation": "我要去黑色市。不错吧～",
+    "index": 57
+  },
+  {
+    "key": "BW_messages_script_0323_0058",
+    "original": "つまんない　BCにいきたいな……",
+    "translation": "好无聊啊。好想去黑色市……",
+    "index": 58
+  },
+  {
+    "key": "BW_messages_script_0323_0059",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 59
+  },
+  {
+    "key": "BW_messages_script_0323_0060",
+    "original": "BCへ　つれてって！",
+    "translation": "带我去黑色市吧！",
+    "index": 60
+  },
+  {
+    "key": "BW_messages_script_0323_0061",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 61
+  },
+  {
+    "key": "BW_messages_script_0323_0062",
+    "original": "やっぱり　べつのBCヘいくね！",
+    "translation": "我还是去别的黑色市吧！",
+    "index": 62
+  },
+  {
+    "key": "BW_messages_script_0323_0063",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 63
+  },
+  {
+    "key": "BW_messages_script_0323_0064",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 64
+  },
+  {
+    "key": "BW_messages_script_0323_0065",
+    "original": "おれBCに　いくんだ　いいだろ～",
+    "translation": "我要去黑色市。不错吧～",
+    "index": 65
+  },
+  {
+    "key": "BW_messages_script_0323_0066",
+    "original": "つまんない　BCにいきたいな……",
+    "translation": "好无聊啊。好想去黑色市……",
+    "index": 66
+  },
+  {
+    "key": "BW_messages_script_0323_0067",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 67
+  },
+  {
+    "key": "BW_messages_script_0323_0068",
+    "original": "BCへ　つれてって！",
+    "translation": "带我去黑色市吧！",
+    "index": 68
+  },
+  {
+    "key": "BW_messages_script_0323_0069",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 69
+  },
+  {
+    "key": "BW_messages_script_0323_0070",
+    "original": "やっぱり　べつのBCヘいくね！",
+    "translation": "我还是去别的黑色市吧！",
+    "index": 70
+  },
+  {
+    "key": "BW_messages_script_0323_0071",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 71
+  },
+  {
+    "key": "BW_messages_script_0323_0072",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 72
+  },
+  {
+    "key": "BW_messages_script_0323_0073",
+    "original": "おれBCに　いくんだ　いいだろ～",
+    "translation": "我要去黑色市。不错吧～",
+    "index": 73
+  },
+  {
+    "key": "BW_messages_script_0323_0074",
+    "original": "つまんない　BCにいきたいな……",
+    "translation": "好无聊啊。好想去黑色市……",
+    "index": 74
+  },
+  {
+    "key": "BW_messages_script_0323_0075",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 75
+  },
+  {
+    "key": "BW_messages_script_0323_0076",
+    "original": "BCへ　つれてって！",
+    "translation": "带我去黑色市吧！",
+    "index": 76
+  },
+  {
+    "key": "BW_messages_script_0323_0077",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 77
+  },
+  {
+    "key": "BW_messages_script_0323_0078",
+    "original": "やっぱり　べつのBCヘいくね！",
+    "translation": "我还是去别的黑色市吧！",
+    "index": 78
+  },
+  {
+    "key": "BW_messages_script_0323_0079",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 79
+  },
+  {
+    "key": "BW_messages_script_0323_0080",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 80
+  },
+  {
+    "key": "BW_messages_script_0323_0081",
+    "original": "おれBCに　いくんだ　いいだろ～",
+    "translation": "我要去黑色市。不错吧～",
+    "index": 81
+  },
+  {
+    "key": "BW_messages_script_0323_0082",
+    "original": "つまんない　BCにいきたいな……",
+    "translation": "好无聊啊。好想去黑色市……",
+    "index": 82
+  },
+  {
+    "key": "BW_messages_script_0323_0083",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 83
+  },
+  {
+    "key": "BW_messages_script_0323_0084",
+    "original": "BCへ　つれてって！",
+    "translation": "带我去黑色市吧！",
+    "index": 84
+  },
+  {
+    "key": "BW_messages_script_0323_0085",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 85
+  },
+  {
+    "key": "BW_messages_script_0323_0086",
+    "original": "やっぱり　べつのBCヘいくね！",
+    "translation": "我还是去别的黑色市吧！",
+    "index": 86
+  },
+  {
+    "key": "BW_messages_script_0323_0087",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 87
+  },
+  {
+    "key": "BW_messages_script_0323_0088",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 88
+  },
+  {
+    "key": "BW_messages_script_0323_0089",
+    "original": "おれBCに　いくんだ　いいだろ～",
+    "translation": "我要去黑色市。不错吧～",
+    "index": 89
+  },
+  {
+    "key": "BW_messages_script_0323_0090",
+    "original": "つまんない　BCにいきたいな……",
+    "translation": "好无聊啊。好想去黑色市……",
+    "index": 90
+  },
+  {
+    "key": "BW_messages_script_0323_0091",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 91
+  },
+  {
+    "key": "BW_messages_script_0323_0092",
+    "original": "BCへ　つれてって！",
+    "translation": "带我去黑色市吧！",
+    "index": 92
+  },
+  {
+    "key": "BW_messages_script_0323_0093",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 93
+  },
+  {
+    "key": "BW_messages_script_0323_0094",
+    "original": "やっぱり　べつのBCヘいくね！",
+    "translation": "我还是去别的黑色市吧！",
+    "index": 94
+  },
+  {
+    "key": "BW_messages_script_0323_0095",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 95
+  },
+  {
+    "key": "BW_messages_script_0323_0096",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 96
+  },
+  {
+    "key": "BW_messages_script_0323_0097",
+    "original": "おれBCに　いくんだ　いいだろ～",
+    "translation": "我要去黑色市。不错吧～",
+    "index": 97
+  },
+  {
+    "key": "BW_messages_script_0323_0098",
+    "original": "つまんない　BCにいきたいな……",
+    "translation": "好无聊啊。好想去黑色市……",
+    "index": 98
+  },
+  {
+    "key": "BW_messages_script_0323_0099",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 99
+  },
+  {
+    "key": "BW_messages_script_0323_0100",
+    "original": "BCへ　つれてって！",
+    "translation": "带我去黑色市吧！",
+    "index": 100
+  },
+  {
+    "key": "BW_messages_script_0323_0101",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 101
+  },
+  {
+    "key": "BW_messages_script_0323_0102",
+    "original": "やっぱり　べつのBCヘいくね！",
+    "translation": "我还是去别的黑色市吧！",
+    "index": 102
+  },
+  {
+    "key": "BW_messages_script_0323_0103",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 103
+  },
+  {
+    "key": "BW_messages_script_0323_0104",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 104
+  },
+  {
+    "key": "BW_messages_script_0323_0105",
+    "original": "おれBCに　いくんだ　いいだろ～",
+    "translation": "我要去黑色市。不错吧～",
+    "index": 105
+  },
+  {
+    "key": "BW_messages_script_0323_0106",
+    "original": "つまんない　BCにいきたいな……",
+    "translation": "好无聊啊。好想去黑色市……",
+    "index": 106
+  },
+  {
+    "key": "BW_messages_script_0323_0107",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 107
+  },
+  {
+    "key": "BW_messages_script_0323_0108",
+    "original": "BCへ　つれてって！",
+    "translation": "带我去黑色市吧！",
+    "index": 108
+  },
+  {
+    "key": "BW_messages_script_0323_0109",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 109
+  },
+  {
+    "key": "BW_messages_script_0323_0110",
+    "original": "やっぱり　べつのBCヘいくね！",
+    "translation": "我还是去别的黑色市吧！",
+    "index": 110
+  },
+  {
+    "key": "BW_messages_script_0323_0111",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 111
+  },
+  {
+    "key": "BW_messages_script_0323_0112",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 112
+  },
+  {
+    "key": "BW_messages_script_0323_0113",
+    "original": "おれBCに　いくんだ　いいだろ～",
+    "translation": "我要去黑色市。不错吧～",
+    "index": 113
+  },
+  {
+    "key": "BW_messages_script_0323_0114",
+    "original": "つまんない　BCにいきたいな……",
+    "translation": "好无聊啊。好想去黑色市……",
+    "index": 114
+  },
+  {
+    "key": "BW_messages_script_0323_0115",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 115
+  },
+  {
+    "key": "BW_messages_script_0323_0116",
+    "original": "BCへ　つれてって！",
+    "translation": "带我去黑色市吧！",
+    "index": 116
+  },
+  {
+    "key": "BW_messages_script_0323_0117",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 117
+  },
+  {
+    "key": "BW_messages_script_0323_0118",
+    "original": "やっぱり　べつのBCヘいくね！",
+    "translation": "我还是去别的黑色市吧！",
+    "index": 118
+  },
+  {
+    "key": "BW_messages_script_0323_0119",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 119
+  },
+  {
+    "key": "BW_messages_script_0323_0120",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 120
+  },
+  {
+    "key": "BW_messages_script_0323_0121",
+    "original": "おれBCに　いくんだ　いいだろ～",
+    "translation": "我要去黑色市。不错吧～",
+    "index": 121
+  },
+  {
+    "key": "BW_messages_script_0323_0122",
+    "original": "つまんない　BCにいきたいな……",
+    "translation": "好无聊啊。好想去黑色市……",
+    "index": 122
+  },
+  {
+    "key": "BW_messages_script_0323_0123",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 123
+  },
+  {
+    "key": "BW_messages_script_0323_0124",
+    "original": "BCへ　つれてって！",
+    "translation": "带我去黑色市吧！",
+    "index": 124
+  },
+  {
+    "key": "BW_messages_script_0323_0125",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 125
+  },
+  {
+    "key": "BW_messages_script_0323_0126",
+    "original": "やっぱり　べつのBCヘいくね！",
+    "translation": "我还是去别的黑色市吧！",
+    "index": 126
+  },
+  {
+    "key": "BW_messages_script_0323_0127",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 127
+  },
+  {
+    "key": "BW_messages_script_0323_0128",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 128
+  },
+  {
+    "key": "BW_messages_script_0323_0129",
+    "original": "おれBCに　いくんだ　いいだろ～",
+    "translation": "我要去黑色市。不错吧～",
+    "index": 129
+  },
+  {
+    "key": "BW_messages_script_0323_0130",
+    "original": "つまんない　BCにいきたいな……",
+    "translation": "好无聊啊。好想去黑色市……",
+    "index": 130
+  },
+  {
+    "key": "BW_messages_script_0323_0131",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 131
+  },
+  {
+    "key": "BW_messages_script_0323_0132",
+    "original": "BCへ　つれてって！",
+    "translation": "带我去黑色市吧！",
+    "index": 132
+  },
+  {
+    "key": "BW_messages_script_0323_0133",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 133
+  },
+  {
+    "key": "BW_messages_script_0323_0134",
+    "original": "やっぱり　べつのBCヘいくね！",
+    "translation": "我还是去别的黑色市吧！",
+    "index": 134
+  },
+  {
+    "key": "BW_messages_script_0323_0135",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 135
+  },
+  {
+    "key": "BW_messages_script_0323_0136",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 136
+  },
+  {
+    "key": "BW_messages_script_0323_0137",
+    "original": "おれBCに　いくんだ　いいだろ～",
+    "translation": "我要去黑色市。不错吧～",
+    "index": 137
+  },
+  {
+    "key": "BW_messages_script_0323_0138",
+    "original": "つまんない　BCにいきたいな……",
+    "translation": "好无聊啊。好想去黑色市……",
+    "index": 138
+  },
+  {
+    "key": "BW_messages_script_0323_0139",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 139
+  },
+  {
+    "key": "BW_messages_script_0323_0140",
+    "original": "BCへ　つれてって！",
+    "translation": "带我去黑色市吧！",
+    "index": 140
+  },
+  {
+    "key": "BW_messages_script_0323_0141",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 141
+  },
+  {
+    "key": "BW_messages_script_0323_0142",
+    "original": "やっぱり　べつのBCヘいくね！",
+    "translation": "我还是去别的黑色市吧！",
+    "index": 142
+  },
+  {
+    "key": "BW_messages_script_0323_0143",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 143
+  },
+  {
+    "key": "BW_messages_script_0323_0144",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 144
+  },
+  {
+    "key": "BW_messages_script_0323_0145",
+    "original": "おれBCに　いくんだ　いいだろ～",
+    "translation": "我要去黑色市。不错吧～",
+    "index": 145
+  },
+  {
+    "key": "BW_messages_script_0323_0146",
+    "original": "つまんない　BCにいきたいな……",
+    "translation": "好无聊啊。好想去黑色市……",
+    "index": 146
+  },
+  {
+    "key": "BW_messages_script_0323_0147",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 147
+  },
+  {
+    "key": "BW_messages_script_0323_0148",
+    "original": "BCへ　つれてって！",
+    "translation": "带我去黑色市吧！",
+    "index": 148
+  },
+  {
+    "key": "BW_messages_script_0323_0149",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 149
+  },
+  {
+    "key": "BW_messages_script_0323_0150",
+    "original": "やっぱり　べつのBCヘいくね！",
+    "translation": "我还是去别的黑色市吧！",
+    "index": 150
+  },
+  {
+    "key": "BW_messages_script_0323_0151",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 151
+  },
+  {
+    "key": "BW_messages_script_0323_0152",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 152
+  },
+  {
+    "key": "BW_messages_script_0323_0153",
+    "original": "おれBCに　いくんだ　いいだろ～",
+    "translation": "我要去黑色市。不错吧～",
+    "index": 153
+  },
+  {
+    "key": "BW_messages_script_0323_0154",
+    "original": "つまんない　BCにいきたいな……",
+    "translation": "好无聊啊。好想去黑色市……",
+    "index": 154
+  },
+  {
+    "key": "BW_messages_script_0323_0155",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 155
+  },
+  {
+    "key": "BW_messages_script_0323_0156",
+    "original": "BCへ　つれてって！",
+    "translation": "带我去黑色市吧！",
+    "index": 156
+  },
+  {
+    "key": "BW_messages_script_0323_0157",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 157
+  },
+  {
+    "key": "BW_messages_script_0323_0158",
+    "original": "やっぱり　べつのBCヘいくね！",
+    "translation": "我还是去别的黑色市吧！",
+    "index": 158
+  },
+  {
+    "key": "BW_messages_script_0323_0159",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 159
+  },
+  {
+    "key": "BW_messages_script_0323_0160",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 160
+  },
+  {
+    "key": "BW_messages_script_0323_0161",
+    "original": "おれBCに　いくんだ　いいだろ～",
+    "translation": "我要去黑色市。不错吧～",
+    "index": 161
+  },
+  {
+    "key": "BW_messages_script_0323_0162",
+    "original": "つまんない　BCにいきたいな……",
+    "translation": "好无聊啊。好想去黑色市……",
+    "index": 162
+  },
+  {
+    "key": "BW_messages_script_0323_0163",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 163
+  },
+  {
+    "key": "BW_messages_script_0323_0164",
+    "original": "BCへ　つれてって！",
+    "translation": "带我去黑色市吧！",
+    "index": 164
+  },
+  {
+    "key": "BW_messages_script_0323_0165",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 165
+  },
+  {
+    "key": "BW_messages_script_0323_0166",
+    "original": "やっぱり　べつのBCヘいくね！",
+    "translation": "我还是去别的黑色市吧！",
+    "index": 166
+  },
+  {
+    "key": "BW_messages_script_0323_0167",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 167
+  },
+  {
+    "key": "BW_messages_script_0323_0168",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 168
+  },
+  {
+    "key": "BW_messages_script_0323_0169",
+    "original": "おれBCに　いくんだ　いいだろ～",
+    "translation": "我要去黑色市。不错吧～",
+    "index": 169
+  },
+  {
+    "key": "BW_messages_script_0323_0170",
+    "original": "つまんない　BCにいきたいな……",
+    "translation": "好无聊啊。好想去黑色市……",
+    "index": 170
+  },
+  {
+    "key": "BW_messages_script_0323_0171",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 171
+  },
+  {
+    "key": "BW_messages_script_0323_0172",
+    "original": "BCへ　つれてって！",
+    "translation": "带我去黑色市吧！",
+    "index": 172
+  },
+  {
+    "key": "BW_messages_script_0323_0173",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 173
+  },
+  {
+    "key": "BW_messages_script_0323_0174",
+    "original": "やっぱり　べつのBCヘいくね！",
+    "translation": "我还是去别的黑色市吧！",
+    "index": 174
+  },
+  {
+    "key": "BW_messages_script_0323_0175",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 175
+  },
+  {
+    "key": "BW_messages_script_0323_0176",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 176
+  },
+  {
+    "key": "BW_messages_script_0323_0177",
+    "original": "おれBCに　いくんだ　いいだろ～",
+    "translation": "我要去黑色市。不错吧～",
+    "index": 177
+  },
+  {
+    "key": "BW_messages_script_0323_0178",
+    "original": "つまんない　BCにいきたいな……",
+    "translation": "好无聊啊。好想去黑色市……",
+    "index": 178
+  },
+  {
+    "key": "BW_messages_script_0323_0179",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 179
+  },
+  {
+    "key": "BW_messages_script_0323_0180",
+    "original": "BCへ　つれてって！",
+    "translation": "带我去黑色市吧！",
+    "index": 180
+  },
+  {
+    "key": "BW_messages_script_0323_0181",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 181
+  },
+  {
+    "key": "BW_messages_script_0323_0182",
+    "original": "やっぱり　べつのBCヘいくね！",
+    "translation": "我还是去别的黑色市吧！",
+    "index": 182
+  },
+  {
+    "key": "BW_messages_script_0323_0183",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 183
+  },
+  {
+    "key": "BW_messages_script_0323_0184",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 184
+  },
+  {
+    "key": "BW_messages_script_0323_0185",
+    "original": "おれBCに　いくんだ　いいだろ～",
+    "translation": "我要去黑色市。不错吧～",
+    "index": 185
+  },
+  {
+    "key": "BW_messages_script_0323_0186",
+    "original": "つまんない　BCにいきたいな……",
+    "translation": "好无聊啊。好想去黑色市……",
+    "index": 186
+  },
+  {
+    "key": "BW_messages_script_0323_0187",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 187
+  },
+  {
+    "key": "BW_messages_script_0323_0188",
+    "original": "BCへ　つれてって！",
+    "translation": "带我去黑色市吧！",
+    "index": 188
+  },
+  {
+    "key": "BW_messages_script_0323_0189",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 189
+  },
+  {
+    "key": "BW_messages_script_0323_0190",
+    "original": "やっぱり　べつのBCヘいくね！",
+    "translation": "我还是去别的黑色市吧！",
+    "index": 190
+  },
+  {
+    "key": "BW_messages_script_0323_0191",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 191
+  },
+  {
+    "key": "BW_messages_script_0323_0192",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 192
+  },
+  {
+    "key": "BW_messages_script_0323_0193",
+    "original": "おれBCに　いくんだ　いいだろ～",
+    "translation": "我要去黑色市。不错吧～",
+    "index": 193
+  },
+  {
+    "key": "BW_messages_script_0323_0194",
+    "original": "つまんない　BCにいきたいな……",
+    "translation": "好无聊啊。好想去黑色市……",
+    "index": 194
+  },
+  {
+    "key": "BW_messages_script_0323_0195",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 195
+  },
+  {
+    "key": "BW_messages_script_0323_0196",
+    "original": "BCへ　つれてって！",
+    "translation": "带我去黑色市吧！",
+    "index": 196
+  },
+  {
+    "key": "BW_messages_script_0323_0197",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 197
+  },
+  {
+    "key": "BW_messages_script_0323_0198",
+    "original": "やっぱり　べつのBCヘいくね！",
+    "translation": "我还是去别的黑色市吧！",
+    "index": 198
+  },
+  {
+    "key": "BW_messages_script_0323_0199",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 199
+  },
+  {
+    "key": "BW_messages_script_0323_0200",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 200
+  },
+  {
+    "key": "BW_messages_script_0323_0201",
+    "original": "おれBCに　いくんだ　いいだろ～",
+    "translation": "我要去黑色市。不错吧～",
+    "index": 201
+  },
+  {
+    "key": "BW_messages_script_0323_0202",
+    "original": "つまんない　BCにいきたいな……",
+    "translation": "好无聊啊。好想去黑色市……",
+    "index": 202
+  },
+  {
+    "key": "BW_messages_script_0323_0203",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 203
+  },
+  {
+    "key": "BW_messages_script_0323_0204",
+    "original": "BCへ　つれてって！",
+    "translation": "带我去黑色市吧！",
+    "index": 204
+  },
+  {
+    "key": "BW_messages_script_0323_0205",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 205
+  },
+  {
+    "key": "BW_messages_script_0323_0206",
+    "original": "やっぱり　べつのBCヘいくね！",
+    "translation": "我还是去别的黑色市吧！",
+    "index": 206
+  },
+  {
+    "key": "BW_messages_script_0323_0207",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 207
+  },
+  {
+    "key": "BW_messages_script_0323_0208",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 208
+  },
+  {
+    "key": "BW_messages_script_0323_0209",
+    "original": "おれBCに　いくんだ　いいだろ～",
+    "translation": "我要去黑色市。不错吧～",
+    "index": 209
+  },
+  {
+    "key": "BW_messages_script_0323_0210",
+    "original": "つまんない　BCにいきたいな……",
+    "translation": "好无聊啊。好想去黑色市……",
+    "index": 210
+  },
+  {
+    "key": "BW_messages_script_0323_0211",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 211
+  },
+  {
+    "key": "BW_messages_script_0323_0212",
+    "original": "BCへ　つれてって！",
+    "translation": "带我去黑色市吧！",
+    "index": 212
+  },
+  {
+    "key": "BW_messages_script_0323_0213",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 213
+  },
+  {
+    "key": "BW_messages_script_0323_0214",
+    "original": "やっぱり　べつのBCヘいくね！",
+    "translation": "我还是去别的黑色市吧！",
+    "index": 214
+  },
+  {
+    "key": "BW_messages_script_0323_0215",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 215
+  },
+  {
+    "key": "BW_messages_script_0323_0216",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 216
+  },
+  {
+    "key": "BW_messages_script_0323_0217",
+    "original": "おれBCに　いくんだ　いいだろ～",
+    "translation": "我要去黑色市。不错吧～",
+    "index": 217
+  },
+  {
+    "key": "BW_messages_script_0323_0218",
+    "original": "つまんない　BCにいきたいな……",
+    "translation": "好无聊啊。好想去黑色市……",
+    "index": 218
+  },
+  {
+    "key": "BW_messages_script_0323_0219",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 219
+  },
+  {
+    "key": "BW_messages_script_0323_0220",
+    "original": "BCへ　つれてって！",
+    "translation": "带我去黑色市吧！",
+    "index": 220
+  },
+  {
+    "key": "BW_messages_script_0323_0221",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 221
+  },
+  {
+    "key": "BW_messages_script_0323_0222",
+    "original": "やっぱり　べつのBCヘいくね！",
+    "translation": "我还是去别的黑色市吧！",
+    "index": 222
+  },
+  {
+    "key": "BW_messages_script_0323_0223",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 223
+  },
+  {
+    "key": "BW_messages_script_0323_0224",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 224
+  },
+  {
+    "key": "BW_messages_script_0323_0225",
+    "original": "おれBCに　いくんだ　いいだろ～",
+    "translation": "我要去黑色市。不错吧～",
+    "index": 225
+  },
+  {
+    "key": "BW_messages_script_0323_0226",
+    "original": "つまんない　BCにいきたいな……",
+    "translation": "好无聊啊。好想去黑色市……",
+    "index": 226
+  },
+  {
+    "key": "BW_messages_script_0323_0227",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 227
+  },
+  {
+    "key": "BW_messages_script_0323_0228",
+    "original": "BCへ　つれてって！",
+    "translation": "带我去黑色市吧！",
+    "index": 228
+  },
+  {
+    "key": "BW_messages_script_0323_0229",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 229
+  },
+  {
+    "key": "BW_messages_script_0323_0230",
+    "original": "やっぱり　べつのBCヘいくね！",
+    "translation": "我还是去别的黑色市吧！",
+    "index": 230
+  },
+  {
+    "key": "BW_messages_script_0323_0231",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 231
+  },
+  {
+    "key": "BW_messages_script_0323_0232",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 232
+  },
+  {
+    "key": "BW_messages_script_0323_0233",
+    "original": "おれBCに　いくんだ　いいだろ～",
+    "translation": "我要去黑色市。不错吧～",
+    "index": 233
+  },
+  {
+    "key": "BW_messages_script_0323_0234",
+    "original": "つまんない　BCにいきたいな……",
+    "translation": "好无聊啊。好想去黑色市……",
+    "index": 234
+  },
+  {
+    "key": "BW_messages_script_0323_0235",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 235
+  },
+  {
+    "key": "BW_messages_script_0323_0236",
+    "original": "BCへ　つれてって！",
+    "translation": "带我去黑色市吧！",
+    "index": 236
+  },
+  {
+    "key": "BW_messages_script_0323_0237",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 237
+  },
+  {
+    "key": "BW_messages_script_0323_0238",
+    "original": "やっぱり　べつのBCヘいくね！",
+    "translation": "我还是去别的黑色市吧！",
+    "index": 238
+  },
+  {
+    "key": "BW_messages_script_0323_0239",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 239
+  },
+  {
+    "key": "BW_messages_script_0323_0240",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 240
+  },
+  {
+    "key": "BW_messages_script_0323_0241",
+    "original": "おれWFに　いくんだ　いいだろ～",
+    "translation": "我要去白色森林。不错吧～",
+    "index": 241
+  },
+  {
+    "key": "BW_messages_script_0323_0242",
+    "original": "つまんない　WFにいきたいな……",
+    "translation": "好无聊啊。好想去白色森林……",
+    "index": 242
+  },
+  {
+    "key": "BW_messages_script_0323_0243",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 243
+  },
+  {
+    "key": "BW_messages_script_0323_0244",
+    "original": "WFへ　つれてって！",
+    "translation": "带我去白色森林吧！",
+    "index": 244
+  },
+  {
+    "key": "BW_messages_script_0323_0245",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 245
+  },
+  {
+    "key": "BW_messages_script_0323_0246",
+    "original": "やっぱり　べつのWFヘいくね！",
+    "translation": "我还是去别的白色森林吧！",
+    "index": 246
+  },
+  {
+    "key": "BW_messages_script_0323_0247",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 247
+  },
+  {
+    "key": "BW_messages_script_0323_0248",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 248
+  },
+  {
+    "key": "BW_messages_script_0323_0249",
+    "original": "おれWFに　いくんだ　いいだろ～",
+    "translation": "我要去白色森林。不错吧～",
+    "index": 249
+  },
+  {
+    "key": "BW_messages_script_0323_0250",
+    "original": "つまんない　WFにいきたいな……",
+    "translation": "好无聊啊。好想去白色森林……",
+    "index": 250
+  },
+  {
+    "key": "BW_messages_script_0323_0251",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 251
+  },
+  {
+    "key": "BW_messages_script_0323_0252",
+    "original": "WFへ　つれてって！",
+    "translation": "带我去白色森林吧！",
+    "index": 252
+  },
+  {
+    "key": "BW_messages_script_0323_0253",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 253
+  },
+  {
+    "key": "BW_messages_script_0323_0254",
+    "original": "やっぱり　べつのWFヘいくね！",
+    "translation": "我还是去别的白色森林吧！",
+    "index": 254
+  },
+  {
+    "key": "BW_messages_script_0323_0255",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 255
+  },
+  {
+    "key": "BW_messages_script_0323_0256",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 256
+  },
+  {
+    "key": "BW_messages_script_0323_0257",
+    "original": "おれWFに　いくんだ　いいだろ～",
+    "translation": "我要去白色森林。不错吧～",
+    "index": 257
+  },
+  {
+    "key": "BW_messages_script_0323_0258",
+    "original": "つまんない　WFにいきたいな……",
+    "translation": "好无聊啊。好想去白色森林……",
+    "index": 258
+  },
+  {
+    "key": "BW_messages_script_0323_0259",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 259
+  },
+  {
+    "key": "BW_messages_script_0323_0260",
+    "original": "WFへ　つれてって！",
+    "translation": "带我去白色森林吧！",
+    "index": 260
+  },
+  {
+    "key": "BW_messages_script_0323_0261",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 261
+  },
+  {
+    "key": "BW_messages_script_0323_0262",
+    "original": "やっぱり　べつのWFヘいくね！",
+    "translation": "我还是去别的白色森林吧！",
+    "index": 262
+  },
+  {
+    "key": "BW_messages_script_0323_0263",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 263
+  },
+  {
+    "key": "BW_messages_script_0323_0264",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 264
+  },
+  {
+    "key": "BW_messages_script_0323_0265",
+    "original": "おれWFに　いくんだ　いいだろ～",
+    "translation": "我要去白色森林。不错吧～",
+    "index": 265
+  },
+  {
+    "key": "BW_messages_script_0323_0266",
+    "original": "つまんない　WFにいきたいな……",
+    "translation": "好无聊啊。好想去白色森林……",
+    "index": 266
+  },
+  {
+    "key": "BW_messages_script_0323_0267",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 267
+  },
+  {
+    "key": "BW_messages_script_0323_0268",
+    "original": "WFへ　つれてって！",
+    "translation": "带我去白色森林吧！",
+    "index": 268
+  },
+  {
+    "key": "BW_messages_script_0323_0269",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 269
+  },
+  {
+    "key": "BW_messages_script_0323_0270",
+    "original": "やっぱり　べつのWFヘいくね！",
+    "translation": "我还是去别的白色森林吧！",
+    "index": 270
+  },
+  {
+    "key": "BW_messages_script_0323_0271",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 271
+  },
+  {
+    "key": "BW_messages_script_0323_0272",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 272
+  },
+  {
+    "key": "BW_messages_script_0323_0273",
+    "original": "おれWFに　いくんだ　いいだろ～",
+    "translation": "我要去白色森林。不错吧～",
+    "index": 273
+  },
+  {
+    "key": "BW_messages_script_0323_0274",
+    "original": "つまんない　WFにいきたいな……",
+    "translation": "好无聊啊。好想去白色森林……",
+    "index": 274
+  },
+  {
+    "key": "BW_messages_script_0323_0275",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 275
+  },
+  {
+    "key": "BW_messages_script_0323_0276",
+    "original": "WFへ　つれてって！",
+    "translation": "带我去白色森林吧！",
+    "index": 276
+  },
+  {
+    "key": "BW_messages_script_0323_0277",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 277
+  },
+  {
+    "key": "BW_messages_script_0323_0278",
+    "original": "やっぱり　べつのWFヘいくね！",
+    "translation": "我还是去别的白色森林吧！",
+    "index": 278
+  },
+  {
+    "key": "BW_messages_script_0323_0279",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 279
+  },
+  {
+    "key": "BW_messages_script_0323_0280",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 280
+  },
+  {
+    "key": "BW_messages_script_0323_0281",
+    "original": "おれWFに　いくんだ　いいだろ～",
+    "translation": "我要去白色森林。不错吧～",
+    "index": 281
+  },
+  {
+    "key": "BW_messages_script_0323_0282",
+    "original": "つまんない　WFにいきたいな……",
+    "translation": "好无聊啊。好想去白色森林……",
+    "index": 282
+  },
+  {
+    "key": "BW_messages_script_0323_0283",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 283
+  },
+  {
+    "key": "BW_messages_script_0323_0284",
+    "original": "WFへ　つれてって！",
+    "translation": "带我去白色森林吧！",
+    "index": 284
+  },
+  {
+    "key": "BW_messages_script_0323_0285",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 285
+  },
+  {
+    "key": "BW_messages_script_0323_0286",
+    "original": "やっぱり　べつのWFヘいくね！",
+    "translation": "我还是去别的白色森林吧！",
+    "index": 286
+  },
+  {
+    "key": "BW_messages_script_0323_0287",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 287
+  },
+  {
+    "key": "BW_messages_script_0323_0288",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 288
+  },
+  {
+    "key": "BW_messages_script_0323_0289",
+    "original": "おれWFに　いくんだ　いいだろ～",
+    "translation": "我要去白色森林。不错吧～",
+    "index": 289
+  },
+  {
+    "key": "BW_messages_script_0323_0290",
+    "original": "つまんない　WFにいきたいな……",
+    "translation": "好无聊啊。好想去白色森林……",
+    "index": 290
+  },
+  {
+    "key": "BW_messages_script_0323_0291",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 291
+  },
+  {
+    "key": "BW_messages_script_0323_0292",
+    "original": "WFへ　つれてって！",
+    "translation": "带我去白色森林吧！",
+    "index": 292
+  },
+  {
+    "key": "BW_messages_script_0323_0293",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 293
+  },
+  {
+    "key": "BW_messages_script_0323_0294",
+    "original": "やっぱり　べつのWFヘいくね！",
+    "translation": "我还是去别的白色森林吧！",
+    "index": 294
+  },
+  {
+    "key": "BW_messages_script_0323_0295",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 295
+  },
+  {
+    "key": "BW_messages_script_0323_0296",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 296
+  },
+  {
+    "key": "BW_messages_script_0323_0297",
+    "original": "おれWFに　いくんだ　いいだろ～",
+    "translation": "我要去白色森林。不错吧～",
+    "index": 297
+  },
+  {
+    "key": "BW_messages_script_0323_0298",
+    "original": "つまんない　WFにいきたいな……",
+    "translation": "好无聊啊。好想去白色森林……",
+    "index": 298
+  },
+  {
+    "key": "BW_messages_script_0323_0299",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 299
+  },
+  {
+    "key": "BW_messages_script_0323_0300",
+    "original": "WFへ　つれてって！",
+    "translation": "带我去白色森林吧！",
+    "index": 300
+  },
+  {
+    "key": "BW_messages_script_0323_0301",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 301
+  },
+  {
+    "key": "BW_messages_script_0323_0302",
+    "original": "やっぱり　べつのWFヘいくね！",
+    "translation": "我还是去别的白色森林吧！",
+    "index": 302
+  },
+  {
+    "key": "BW_messages_script_0323_0303",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 303
+  },
+  {
+    "key": "BW_messages_script_0323_0304",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 304
+  },
+  {
+    "key": "BW_messages_script_0323_0305",
+    "original": "おれWFに　いくんだ　いいだろ～",
+    "translation": "我要去白色森林。不错吧～",
+    "index": 305
+  },
+  {
+    "key": "BW_messages_script_0323_0306",
+    "original": "つまんない　WFにいきたいな……",
+    "translation": "好无聊啊。好想去白色森林……",
+    "index": 306
+  },
+  {
+    "key": "BW_messages_script_0323_0307",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 307
+  },
+  {
+    "key": "BW_messages_script_0323_0308",
+    "original": "WFへ　つれてって！",
+    "translation": "带我去白色森林吧！",
+    "index": 308
+  },
+  {
+    "key": "BW_messages_script_0323_0309",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 309
+  },
+  {
+    "key": "BW_messages_script_0323_0310",
+    "original": "やっぱり　べつのWFヘいくね！",
+    "translation": "我还是去别的白色森林吧！",
+    "index": 310
+  },
+  {
+    "key": "BW_messages_script_0323_0311",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 311
+  },
+  {
+    "key": "BW_messages_script_0323_0312",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 312
+  },
+  {
+    "key": "BW_messages_script_0323_0313",
+    "original": "おれWFに　いくんだ　いいだろ～",
+    "translation": "我要去白色森林。不错吧～",
+    "index": 313
+  },
+  {
+    "key": "BW_messages_script_0323_0314",
+    "original": "つまんない　WFにいきたいな……",
+    "translation": "好无聊啊。好想去白色森林……",
+    "index": 314
+  },
+  {
+    "key": "BW_messages_script_0323_0315",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 315
+  },
+  {
+    "key": "BW_messages_script_0323_0316",
+    "original": "WFへ　つれてって！",
+    "translation": "带我去白色森林吧！",
+    "index": 316
+  },
+  {
+    "key": "BW_messages_script_0323_0317",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 317
+  },
+  {
+    "key": "BW_messages_script_0323_0318",
+    "original": "やっぱり　べつのWFヘいくね！",
+    "translation": "我还是去别的白色森林吧！",
+    "index": 318
+  },
+  {
+    "key": "BW_messages_script_0323_0319",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 319
+  },
+  {
+    "key": "BW_messages_script_0323_0320",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 320
+  },
+  {
+    "key": "BW_messages_script_0323_0321",
+    "original": "おれWFに　いくんだ　いいだろ～",
+    "translation": "我要去白色森林。不错吧～",
+    "index": 321
+  },
+  {
+    "key": "BW_messages_script_0323_0322",
+    "original": "つまんない　WFにいきたいな……",
+    "translation": "好无聊啊。好想去白色森林……",
+    "index": 322
+  },
+  {
+    "key": "BW_messages_script_0323_0323",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 323
+  },
+  {
+    "key": "BW_messages_script_0323_0324",
+    "original": "WFへ　つれてって！",
+    "translation": "带我去白色森林吧！",
+    "index": 324
+  },
+  {
+    "key": "BW_messages_script_0323_0325",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 325
+  },
+  {
+    "key": "BW_messages_script_0323_0326",
+    "original": "やっぱり　べつのWFヘいくね！",
+    "translation": "我还是去别的白色森林吧！",
+    "index": 326
+  },
+  {
+    "key": "BW_messages_script_0323_0327",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 327
+  },
+  {
+    "key": "BW_messages_script_0323_0328",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 328
+  },
+  {
+    "key": "BW_messages_script_0323_0329",
+    "original": "おれWFに　いくんだ　いいだろ～",
+    "translation": "我要去白色森林。不错吧～",
+    "index": 329
+  },
+  {
+    "key": "BW_messages_script_0323_0330",
+    "original": "つまんない　WFにいきたいな……",
+    "translation": "好无聊啊。好想去白色森林……",
+    "index": 330
+  },
+  {
+    "key": "BW_messages_script_0323_0331",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 331
+  },
+  {
+    "key": "BW_messages_script_0323_0332",
+    "original": "WFへ　つれてって！",
+    "translation": "带我去白色森林吧！",
+    "index": 332
+  },
+  {
+    "key": "BW_messages_script_0323_0333",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 333
+  },
+  {
+    "key": "BW_messages_script_0323_0334",
+    "original": "やっぱり　べつのWFヘいくね！",
+    "translation": "我还是去别的白色森林吧！",
+    "index": 334
+  },
+  {
+    "key": "BW_messages_script_0323_0335",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 335
+  },
+  {
+    "key": "BW_messages_script_0323_0336",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 336
+  },
+  {
+    "key": "BW_messages_script_0323_0337",
+    "original": "おれWFに　いくんだ　いいだろ～",
+    "translation": "我要去白色森林。不错吧～",
+    "index": 337
+  },
+  {
+    "key": "BW_messages_script_0323_0338",
+    "original": "つまんない　WFにいきたいな……",
+    "translation": "好无聊啊。好想去白色森林……",
+    "index": 338
+  },
+  {
+    "key": "BW_messages_script_0323_0339",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 339
+  },
+  {
+    "key": "BW_messages_script_0323_0340",
+    "original": "WFへ　つれてって！",
+    "translation": "带我去白色森林吧！",
+    "index": 340
+  },
+  {
+    "key": "BW_messages_script_0323_0341",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 341
+  },
+  {
+    "key": "BW_messages_script_0323_0342",
+    "original": "やっぱり　べつのWFヘいくね！",
+    "translation": "我还是去别的白色森林吧！",
+    "index": 342
+  },
+  {
+    "key": "BW_messages_script_0323_0343",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 343
+  },
+  {
+    "key": "BW_messages_script_0323_0344",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 344
+  },
+  {
+    "key": "BW_messages_script_0323_0345",
+    "original": "おれWFに　いくんだ　いいだろ～",
+    "translation": "我要去白色森林。不错吧～",
+    "index": 345
+  },
+  {
+    "key": "BW_messages_script_0323_0346",
+    "original": "つまんない　WFにいきたいな……",
+    "translation": "好无聊啊。好想去白色森林……",
+    "index": 346
+  },
+  {
+    "key": "BW_messages_script_0323_0347",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 347
+  },
+  {
+    "key": "BW_messages_script_0323_0348",
+    "original": "WFへ　つれてって！",
+    "translation": "带我去白色森林吧！",
+    "index": 348
+  },
+  {
+    "key": "BW_messages_script_0323_0349",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 349
+  },
+  {
+    "key": "BW_messages_script_0323_0350",
+    "original": "やっぱり　べつのWFヘいくね！",
+    "translation": "我还是去别的白色森林吧！",
+    "index": 350
+  },
+  {
+    "key": "BW_messages_script_0323_0351",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 351
+  },
+  {
+    "key": "BW_messages_script_0323_0352",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 352
+  },
+  {
+    "key": "BW_messages_script_0323_0353",
+    "original": "おれWFに　いくんだ　いいだろ～",
+    "translation": "我要去白色森林。不错吧～",
+    "index": 353
+  },
+  {
+    "key": "BW_messages_script_0323_0354",
+    "original": "つまんない　WFにいきたいな……",
+    "translation": "好无聊啊。好想去白色森林……",
+    "index": 354
+  },
+  {
+    "key": "BW_messages_script_0323_0355",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 355
+  },
+  {
+    "key": "BW_messages_script_0323_0356",
+    "original": "WFへ　つれてって！",
+    "translation": "带我去白色森林吧！",
+    "index": 356
+  },
+  {
+    "key": "BW_messages_script_0323_0357",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 357
+  },
+  {
+    "key": "BW_messages_script_0323_0358",
+    "original": "やっぱり　べつのWFヘいくね！",
+    "translation": "我还是去别的白色森林吧！",
+    "index": 358
+  },
+  {
+    "key": "BW_messages_script_0323_0359",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 359
+  },
+  {
+    "key": "BW_messages_script_0323_0360",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 360
+  },
+  {
+    "key": "BW_messages_script_0323_0361",
+    "original": "おれWFに　いくんだ　いいだろ～",
+    "translation": "我要去白色森林。不错吧～",
+    "index": 361
+  },
+  {
+    "key": "BW_messages_script_0323_0362",
+    "original": "つまんない　WFにいきたいな……",
+    "translation": "好无聊啊。好想去白色森林……",
+    "index": 362
+  },
+  {
+    "key": "BW_messages_script_0323_0363",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 363
+  },
+  {
+    "key": "BW_messages_script_0323_0364",
+    "original": "WFへ　つれてって！",
+    "translation": "带我去白色森林吧！",
+    "index": 364
+  },
+  {
+    "key": "BW_messages_script_0323_0365",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 365
+  },
+  {
+    "key": "BW_messages_script_0323_0366",
+    "original": "やっぱり　べつのWFヘいくね！",
+    "translation": "我还是去别的白色森林吧！",
+    "index": 366
+  },
+  {
+    "key": "BW_messages_script_0323_0367",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 367
+  },
+  {
+    "key": "BW_messages_script_0323_0368",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 368
+  },
+  {
+    "key": "BW_messages_script_0323_0369",
+    "original": "おれWFに　いくんだ　いいだろ～",
+    "translation": "我要去白色森林。不错吧～",
+    "index": 369
+  },
+  {
+    "key": "BW_messages_script_0323_0370",
+    "original": "つまんない　WFにいきたいな……",
+    "translation": "好无聊啊。好想去白色森林……",
+    "index": 370
+  },
+  {
+    "key": "BW_messages_script_0323_0371",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 371
+  },
+  {
+    "key": "BW_messages_script_0323_0372",
+    "original": "WFへ　つれてって！",
+    "translation": "带我去白色森林吧！",
+    "index": 372
+  },
+  {
+    "key": "BW_messages_script_0323_0373",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 373
+  },
+  {
+    "key": "BW_messages_script_0323_0374",
+    "original": "やっぱり　べつのWFヘいくね！",
+    "translation": "我还是去别的白色森林吧！",
+    "index": 374
+  },
+  {
+    "key": "BW_messages_script_0323_0375",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 375
+  },
+  {
+    "key": "BW_messages_script_0323_0376",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 376
+  },
+  {
+    "key": "BW_messages_script_0323_0377",
+    "original": "おれWFに　いくんだ　いいだろ～",
+    "translation": "我要去白色森林。不错吧～",
+    "index": 377
+  },
+  {
+    "key": "BW_messages_script_0323_0378",
+    "original": "つまんない　WFにいきたいな……",
+    "translation": "好无聊啊。好想去白色森林……",
+    "index": 378
+  },
+  {
+    "key": "BW_messages_script_0323_0379",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 379
+  },
+  {
+    "key": "BW_messages_script_0323_0380",
+    "original": "WFへ　つれてって！",
+    "translation": "带我去白色森林吧！",
+    "index": 380
+  },
+  {
+    "key": "BW_messages_script_0323_0381",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 381
+  },
+  {
+    "key": "BW_messages_script_0323_0382",
+    "original": "やっぱり　べつのWFヘいくね！",
+    "translation": "我还是去别的白色森林吧！",
+    "index": 382
+  },
+  {
+    "key": "BW_messages_script_0323_0383",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 383
+  },
+  {
+    "key": "BW_messages_script_0323_0384",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 384
+  },
+  {
+    "key": "BW_messages_script_0323_0385",
+    "original": "おれWFに　いくんだ　いいだろ～",
+    "translation": "我要去白色森林。不错吧～",
+    "index": 385
+  },
+  {
+    "key": "BW_messages_script_0323_0386",
+    "original": "つまんない　WFにいきたいな……",
+    "translation": "好无聊啊。好想去白色森林……",
+    "index": 386
+  },
+  {
+    "key": "BW_messages_script_0323_0387",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 387
+  },
+  {
+    "key": "BW_messages_script_0323_0388",
+    "original": "WFへ　つれてって！",
+    "translation": "带我去白色森林吧！",
+    "index": 388
+  },
+  {
+    "key": "BW_messages_script_0323_0389",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 389
+  },
+  {
+    "key": "BW_messages_script_0323_0390",
+    "original": "やっぱり　べつのWFヘいくね！",
+    "translation": "我还是去别的白色森林吧！",
+    "index": 390
+  },
+  {
+    "key": "BW_messages_script_0323_0391",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 391
+  },
+  {
+    "key": "BW_messages_script_0323_0392",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 392
+  },
+  {
+    "key": "BW_messages_script_0323_0393",
+    "original": "おれWFに　いくんだ　いいだろ～",
+    "translation": "我要去白色森林。不错吧～",
+    "index": 393
+  },
+  {
+    "key": "BW_messages_script_0323_0394",
+    "original": "つまんない　WFにいきたいな……",
+    "translation": "好无聊啊。好想去白色森林……",
+    "index": 394
+  },
+  {
+    "key": "BW_messages_script_0323_0395",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 395
+  },
+  {
+    "key": "BW_messages_script_0323_0396",
+    "original": "WFへ　つれてって！",
+    "translation": "带我去白色森林吧！",
+    "index": 396
+  },
+  {
+    "key": "BW_messages_script_0323_0397",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 397
+  },
+  {
+    "key": "BW_messages_script_0323_0398",
+    "original": "やっぱり　べつのWFヘいくね！",
+    "translation": "我还是去别的白色森林吧！",
+    "index": 398
+  },
+  {
+    "key": "BW_messages_script_0323_0399",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 399
+  },
+  {
+    "key": "BW_messages_script_0323_0400",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 400
+  },
+  {
+    "key": "BW_messages_script_0323_0401",
+    "original": "おれWFに　いくんだ　いいだろ～",
+    "translation": "我要去白色森林。不错吧～",
+    "index": 401
+  },
+  {
+    "key": "BW_messages_script_0323_0402",
+    "original": "つまんない　WFにいきたいな……",
+    "translation": "好无聊啊。好想去白色森林……",
+    "index": 402
+  },
+  {
+    "key": "BW_messages_script_0323_0403",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 403
+  },
+  {
+    "key": "BW_messages_script_0323_0404",
+    "original": "WFへ　つれてって！",
+    "translation": "带我去白色森林吧！",
+    "index": 404
+  },
+  {
+    "key": "BW_messages_script_0323_0405",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 405
+  },
+  {
+    "key": "BW_messages_script_0323_0406",
+    "original": "やっぱり　べつのWFヘいくね！",
+    "translation": "我还是去别的白色森林吧！",
+    "index": 406
+  },
+  {
+    "key": "BW_messages_script_0323_0407",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 407
+  },
+  {
+    "key": "BW_messages_script_0323_0408",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 408
+  },
+  {
+    "key": "BW_messages_script_0323_0409",
+    "original": "おれWFに　いくんだ　いいだろ～",
+    "translation": "我要去白色森林。不错吧～",
+    "index": 409
+  },
+  {
+    "key": "BW_messages_script_0323_0410",
+    "original": "つまんない　WFにいきたいな……",
+    "translation": "好无聊啊。好想去白色森林……",
+    "index": 410
+  },
+  {
+    "key": "BW_messages_script_0323_0411",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 411
+  },
+  {
+    "key": "BW_messages_script_0323_0412",
+    "original": "WFへ　つれてって！",
+    "translation": "带我去白色森林吧！",
+    "index": 412
+  },
+  {
+    "key": "BW_messages_script_0323_0413",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 413
+  },
+  {
+    "key": "BW_messages_script_0323_0414",
+    "original": "やっぱり　べつのWFヘいくね！",
+    "translation": "我还是去别的白色森林吧！",
+    "index": 414
+  },
+  {
+    "key": "BW_messages_script_0323_0415",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 415
+  },
+  {
+    "key": "BW_messages_script_0323_0416",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 416
+  },
+  {
+    "key": "BW_messages_script_0323_0417",
+    "original": "おれWFに　いくんだ　いいだろ～",
+    "translation": "我要去白色森林。不错吧～",
+    "index": 417
+  },
+  {
+    "key": "BW_messages_script_0323_0418",
+    "original": "つまんない　WFにいきたいな……",
+    "translation": "好无聊啊。好想去白色森林……",
+    "index": 418
+  },
+  {
+    "key": "BW_messages_script_0323_0419",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 419
+  },
+  {
+    "key": "BW_messages_script_0323_0420",
+    "original": "WFへ　つれてって！",
+    "translation": "带我去白色森林吧！",
+    "index": 420
+  },
+  {
+    "key": "BW_messages_script_0323_0421",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 421
+  },
+  {
+    "key": "BW_messages_script_0323_0422",
+    "original": "やっぱり　べつのWFヘいくね！",
+    "translation": "我还是去别的白色森林吧！",
+    "index": 422
+  },
+  {
+    "key": "BW_messages_script_0323_0423",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 423
+  },
+  {
+    "key": "BW_messages_script_0323_0424",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 424
+  },
+  {
+    "key": "BW_messages_script_0323_0425",
+    "original": "おれWFに　いくんだ　いいだろ～",
+    "translation": "我要去白色森林。不错吧～",
+    "index": 425
+  },
+  {
+    "key": "BW_messages_script_0323_0426",
+    "original": "つまんない　WFにいきたいな……",
+    "translation": "好无聊啊。好想去白色森林……",
+    "index": 426
+  },
+  {
+    "key": "BW_messages_script_0323_0427",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 427
+  },
+  {
+    "key": "BW_messages_script_0323_0428",
+    "original": "WFへ　つれてって！",
+    "translation": "带我去白色森林吧！",
+    "index": 428
+  },
+  {
+    "key": "BW_messages_script_0323_0429",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 429
+  },
+  {
+    "key": "BW_messages_script_0323_0430",
+    "original": "やっぱり　べつのWFヘいくね！",
+    "translation": "我还是去别的白色森林吧！",
+    "index": 430
+  },
+  {
+    "key": "BW_messages_script_0323_0431",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 431
+  },
+  {
+    "key": "BW_messages_script_0323_0432",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 432
+  },
+  {
+    "key": "BW_messages_script_0323_0433",
+    "original": "おれWFに　いくんだ　いいだろ～",
+    "translation": "我要去白色森林。不错吧～",
+    "index": 433
+  },
+  {
+    "key": "BW_messages_script_0323_0434",
+    "original": "つまんない　WFにいきたいな……",
+    "translation": "好无聊啊。好想去白色森林……",
+    "index": 434
+  },
+  {
+    "key": "BW_messages_script_0323_0435",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 435
+  },
+  {
+    "key": "BW_messages_script_0323_0436",
+    "original": "WFへ　つれてって！",
+    "translation": "带我去白色森林吧！",
+    "index": 436
+  },
+  {
+    "key": "BW_messages_script_0323_0437",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 437
+  },
+  {
+    "key": "BW_messages_script_0323_0438",
+    "original": "やっぱり　べつのWFヘいくね！",
+    "translation": "我还是去别的白色森林吧！",
+    "index": 438
+  },
+  {
+    "key": "BW_messages_script_0323_0439",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 439
+  },
+  {
+    "key": "BW_messages_script_0323_0440",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 440
+  },
+  {
+    "key": "BW_messages_script_0323_0441",
+    "original": "おれWFに　いくんだ　いいだろ～",
+    "translation": "我要去白色森林。不错吧～",
+    "index": 441
+  },
+  {
+    "key": "BW_messages_script_0323_0442",
+    "original": "つまんない　WFにいきたいな……",
+    "translation": "好无聊啊。好想去白色森林……",
+    "index": 442
+  },
+  {
+    "key": "BW_messages_script_0323_0443",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 443
+  },
+  {
+    "key": "BW_messages_script_0323_0444",
+    "original": "WFへ　つれてって！",
+    "translation": "带我去白色森林吧！",
+    "index": 444
+  },
+  {
+    "key": "BW_messages_script_0323_0445",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 445
+  },
+  {
+    "key": "BW_messages_script_0323_0446",
+    "original": "やっぱり　べつのWFヘいくね！",
+    "translation": "我还是去别的白色森林吧！",
+    "index": 446
+  },
+  {
+    "key": "BW_messages_script_0323_0447",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 447
+  },
+  {
+    "key": "BW_messages_script_0323_0448",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 448
+  },
+  {
+    "key": "BW_messages_script_0323_0449",
+    "original": "おれWFに　いくんだ　いいだろ～",
+    "translation": "我要去白色森林。不错吧～",
+    "index": 449
+  },
+  {
+    "key": "BW_messages_script_0323_0450",
+    "original": "つまんない　WFにいきたいな……",
+    "translation": "好无聊啊。好想去白色森林……",
+    "index": 450
+  },
+  {
+    "key": "BW_messages_script_0323_0451",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 451
+  },
+  {
+    "key": "BW_messages_script_0323_0452",
+    "original": "WFへ　つれてって！",
+    "translation": "带我去白色森林吧！",
+    "index": 452
+  },
+  {
+    "key": "BW_messages_script_0323_0453",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 453
+  },
+  {
+    "key": "BW_messages_script_0323_0454",
+    "original": "やっぱり　べつのWFヘいくね！",
+    "translation": "我还是去别的白色森林吧！",
+    "index": 454
+  },
+  {
+    "key": "BW_messages_script_0323_0455",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 455
+  },
+  {
+    "key": "BW_messages_script_0323_0456",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 456
+  },
+  {
+    "key": "BW_messages_script_0323_0457",
+    "original": "おれWFに　いくんだ　いいだろ～",
+    "translation": "我要去白色森林。不错吧～",
+    "index": 457
+  },
+  {
+    "key": "BW_messages_script_0323_0458",
+    "original": "つまんない　WFにいきたいな……",
+    "translation": "好无聊啊。好想去白色森林……",
+    "index": 458
+  },
+  {
+    "key": "BW_messages_script_0323_0459",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 459
+  },
+  {
+    "key": "BW_messages_script_0323_0460",
+    "original": "WFへ　つれてって！",
+    "translation": "带我去白色森林吧！",
+    "index": 460
+  },
+  {
+    "key": "BW_messages_script_0323_0461",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 461
+  },
+  {
+    "key": "BW_messages_script_0323_0462",
+    "original": "やっぱり　べつのWFヘいくね！",
+    "translation": "我还是去别的白色森林吧！",
+    "index": 462
+  },
+  {
+    "key": "BW_messages_script_0323_0463",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 463
+  },
+  {
+    "key": "BW_messages_script_0323_0464",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 464
+  },
+  {
+    "key": "BW_messages_script_0323_0465",
+    "original": "おれWFに　いくんだ　いいだろ～",
+    "translation": "我要去白色森林。不错吧～",
+    "index": 465
+  },
+  {
+    "key": "BW_messages_script_0323_0466",
+    "original": "つまんない　WFにいきたいな……",
+    "translation": "好无聊啊。好想去白色森林……",
+    "index": 466
+  },
+  {
+    "key": "BW_messages_script_0323_0467",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 467
+  },
+  {
+    "key": "BW_messages_script_0323_0468",
+    "original": "WFへ　つれてって！",
+    "translation": "带我去白色森林吧！",
+    "index": 468
+  },
+  {
+    "key": "BW_messages_script_0323_0469",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 469
+  },
+  {
+    "key": "BW_messages_script_0323_0470",
+    "original": "やっぱり　べつのWFヘいくね！",
+    "translation": "我还是去别的白色森林吧！",
+    "index": 470
+  },
+  {
+    "key": "BW_messages_script_0323_0471",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 471
+  },
+  {
+    "key": "BW_messages_script_0323_0472",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 472
+  },
+  {
+    "key": "BW_messages_script_0323_0473",
+    "original": "おれWFに　いくんだ　いいだろ～",
+    "translation": "我要去白色森林。不错吧～",
+    "index": 473
+  },
+  {
+    "key": "BW_messages_script_0323_0474",
+    "original": "つまんない　WFにいきたいな……",
+    "translation": "好无聊啊。好想去白色森林……",
+    "index": 474
+  },
+  {
+    "key": "BW_messages_script_0323_0475",
+    "original": "そっちにまちに　たのしそうだな……",
+    "translation": "那边的城镇好像很有意思啊……",
+    "index": 475
+  },
+  {
+    "key": "BW_messages_script_0323_0476",
+    "original": "WFへ　つれてって！",
+    "translation": "带我去白色森林吧！",
+    "index": 476
+  },
+  {
+    "key": "BW_messages_script_0323_0477",
+    "original": "そとに　つれだしてよー！",
+    "translation": "带我去外面吧！",
+    "index": 477
+  },
+  {
+    "key": "BW_messages_script_0323_0478",
+    "original": "やっぱり　べつのWFヘいくね！",
+    "translation": "我还是去别的白色森林吧！",
+    "index": 478
+  },
+  {
+    "key": "BW_messages_script_0323_0479",
+    "original": "うーん　やっぱりかんがえなおす！",
+    "translation": "唔，我再考虑一下！",
+    "index": 479
+  },
+  {
+    "key": "BW_messages_script_0323_0480",
+    "original": "やったー！",
+    "translation": "好极了ーー！",
+    "index": 480
+  }
+]

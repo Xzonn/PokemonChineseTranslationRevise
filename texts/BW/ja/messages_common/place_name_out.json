@@ -1,0 +1,656 @@
+[
+  {
+    "key": "BW_messages_common_0090_0000",
+    "original": "すてきなばしょ",
+    "translation": "すてきなばしょ",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0090_0001",
+    "original": "とおいばしょ",
+    "translation": "とおいばしょ",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0090_0002",
+    "original": "ポケモンえいが",
+    "translation": "ポケモンえいが",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0090_0003",
+    "original": "ポケモンえいが１０",
+    "translation": "ポケモンえいが１０",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0090_0004",
+    "original": "ポケモンえいが１１",
+    "translation": "ポケモンえいが１１",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0090_0005",
+    "original": "ポケモンえいが１２",
+    "translation": "ポケモンえいが１２",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0090_0006",
+    "original": "ポケモンえいが１３",
+    "translation": "ポケモンえいが１３",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0090_0007",
+    "original": "ポケモンえいが１４",
+    "translation": "ポケモンえいが１４",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0090_0008",
+    "original": "ポケモンえいが１５",
+    "translation": "ポケモンえいが１５",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0090_0009",
+    "original": "ポケモンえいが１６",
+    "translation": "ポケモンえいが１６",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0090_0010",
+    "original": "ポケモンえいが１７",
+    "translation": "ポケモンえいが１７",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0090_0011",
+    "original": "ポケモンえいが１８",
+    "translation": "ポケモンえいが１８",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0090_0012",
+    "original": "ポケモンえいが１９",
+    "translation": "ポケモンえいが１９",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0090_0013",
+    "original": "ポケモンえいが２０",
+    "translation": "ポケモンえいが２０",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0090_0014",
+    "original": "ポケモンセンター",
+    "translation": "ポケモンセンター",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0090_0015",
+    "original": "ポケモンアニメ",
+    "translation": "ポケモンアニメ",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0090_0016",
+    "original": "ＰＣトウキョー",
+    "translation": "ＰＣトウキョー",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0090_0017",
+    "original": "ＰＣオーサカ",
+    "translation": "ＰＣオーサカ",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0090_0018",
+    "original": "ＰＣフクオカ",
+    "translation": "ＰＣフクオカ",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0090_0019",
+    "original": "ＰＣナゴヤ",
+    "translation": "ＰＣナゴヤ",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0090_0020",
+    "original": "ＰＣサッポロ",
+    "translation": "ＰＣサッポロ",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0090_0021",
+    "original": "ＰＣヨコハマ",
+    "translation": "ＰＣヨコハマ",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0090_0022",
+    "original": "WCS",
+    "translation": "WCS",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0090_0023",
+    "original": "WCS２０１０",
+    "translation": "WCS２０１０",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0090_0024",
+    "original": "WCS２０１１",
+    "translation": "WCS２０１１",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_common_0090_0025",
+    "original": "WCS２０１２",
+    "translation": "WCS２０１２",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_common_0090_0026",
+    "original": "WCS２０１３",
+    "translation": "WCS２０１３",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_common_0090_0027",
+    "original": "WCS２０１４",
+    "translation": "WCS２０１４",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_common_0090_0028",
+    "original": "WCS２０１５",
+    "translation": "WCS２０１５",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_common_0090_0029",
+    "original": "WCS２０１６",
+    "translation": "WCS２０１６",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_common_0090_0030",
+    "original": "WCS２０１７",
+    "translation": "WCS２０１７",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_common_0090_0031",
+    "original": "WCS２０１８",
+    "translation": "WCS２０１８",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_common_0090_0032",
+    "original": "WCS２０１９",
+    "translation": "WCS２０１９",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_common_0090_0033",
+    "original": "WCS２０２０",
+    "translation": "WCS２０２０",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_common_0090_0034",
+    "original": "Ｗｏｒｌｄｓ",
+    "translation": "Ｗｏｒｌｄｓ",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_common_0090_0035",
+    "original": "Ｗｏｒｌｄｓ２０１０",
+    "translation": "Ｗｏｒｌｄｓ２０１０",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_common_0090_0036",
+    "original": "Ｗｏｒｌｄｓ２０１１",
+    "translation": "Ｗｏｒｌｄｓ２０１１",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_common_0090_0037",
+    "original": "Ｗｏｒｌｄｓ２０１２",
+    "translation": "Ｗｏｒｌｄｓ２０１２",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_common_0090_0038",
+    "original": "Ｗｏｒｌｄｓ２０１３",
+    "translation": "Ｗｏｒｌｄｓ２０１３",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_common_0090_0039",
+    "original": "Ｗｏｒｌｄｓ２０１４",
+    "translation": "Ｗｏｒｌｄｓ２０１４",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_common_0090_0040",
+    "original": "Ｗｏｒｌｄｓ２０１５",
+    "translation": "Ｗｏｒｌｄｓ２０１５",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_common_0090_0041",
+    "original": "Ｗｏｒｌｄｓ２０１６",
+    "translation": "Ｗｏｒｌｄｓ２０１６",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_common_0090_0042",
+    "original": "Ｗｏｒｌｄｓ２０１７",
+    "translation": "Ｗｏｒｌｄｓ２０１７",
+    "index": 42
+  },
+  {
+    "key": "BW_messages_common_0090_0043",
+    "original": "Ｗｏｒｌｄｓ２０１８",
+    "translation": "Ｗｏｒｌｄｓ２０１８",
+    "index": 43
+  },
+  {
+    "key": "BW_messages_common_0090_0044",
+    "original": "Ｗｏｒｌｄｓ２０１９",
+    "translation": "Ｗｏｒｌｄｓ２０１９",
+    "index": 44
+  },
+  {
+    "key": "BW_messages_common_0090_0045",
+    "original": "Ｗｏｒｌｄｓ２０２０",
+    "translation": "Ｗｏｒｌｄｓ２０２０",
+    "index": 45
+  },
+  {
+    "key": "BW_messages_common_0090_0046",
+    "original": "VGE",
+    "translation": "VGE",
+    "index": 46
+  },
+  {
+    "key": "BW_messages_common_0090_0047",
+    "original": "VGE２０１０",
+    "translation": "VGE２０１０",
+    "index": 47
+  },
+  {
+    "key": "BW_messages_common_0090_0048",
+    "original": "VGE２０１１",
+    "translation": "VGE２０１１",
+    "index": 48
+  },
+  {
+    "key": "BW_messages_common_0090_0049",
+    "original": "VGE２０１２",
+    "translation": "VGE２０１２",
+    "index": 49
+  },
+  {
+    "key": "BW_messages_common_0090_0050",
+    "original": "VGE２０１３",
+    "translation": "VGE２０１３",
+    "index": 50
+  },
+  {
+    "key": "BW_messages_common_0090_0051",
+    "original": "VGE２０１４",
+    "translation": "VGE２０１４",
+    "index": 51
+  },
+  {
+    "key": "BW_messages_common_0090_0052",
+    "original": "VGE２０１５",
+    "translation": "VGE２０１５",
+    "index": 52
+  },
+  {
+    "key": "BW_messages_common_0090_0053",
+    "original": "VGE２０１６",
+    "translation": "VGE２０１６",
+    "index": 53
+  },
+  {
+    "key": "BW_messages_common_0090_0054",
+    "original": "VGE２０１７",
+    "translation": "VGE２０１７",
+    "index": 54
+  },
+  {
+    "key": "BW_messages_common_0090_0055",
+    "original": "VGE２０１８",
+    "translation": "VGE２０１８",
+    "index": 55
+  },
+  {
+    "key": "BW_messages_common_0090_0056",
+    "original": "VGE２０１９",
+    "translation": "VGE２０１９",
+    "index": 56
+  },
+  {
+    "key": "BW_messages_common_0090_0057",
+    "original": "VGE２０２０",
+    "translation": "VGE２０２０",
+    "index": 57
+  },
+  {
+    "key": "BW_messages_common_0090_0058",
+    "original": "ポケモンイベント",
+    "translation": "ポケモンイベント",
+    "index": 58
+  },
+  {
+    "key": "BW_messages_common_0090_0059",
+    "original": "バトルたいかい",
+    "translation": "バトルたいかい",
+    "index": 59
+  },
+  {
+    "key": "BW_messages_common_0090_0060",
+    "original": "ゲームイベント",
+    "translation": "ゲームイベント",
+    "index": 60
+  },
+  {
+    "key": "BW_messages_common_0090_0061",
+    "original": "だいすきクラブ",
+    "translation": "だいすきクラブ",
+    "index": 61
+  },
+  {
+    "key": "BW_messages_common_0090_0062",
+    "original": "ポケモンサンデー",
+    "translation": "ポケモンサンデー",
+    "index": 62
+  },
+  {
+    "key": "BW_messages_common_0090_0063",
+    "original": "チャレンジひろば",
+    "translation": "チャレンジひろば",
+    "index": 63
+  },
+  {
+    "key": "BW_messages_common_0090_0064",
+    "original": "バトルチャレンジ",
+    "translation": "バトルチャレンジ",
+    "index": 64
+  },
+  {
+    "key": "BW_messages_common_0090_0065",
+    "original": "トレーナーズコート",
+    "translation": "トレーナーズコート",
+    "index": 65
+  },
+  {
+    "key": "BW_messages_common_0090_0066",
+    "original": "バトルツアー",
+    "translation": "バトルツアー",
+    "index": 66
+  },
+  {
+    "key": "BW_messages_common_0090_0067",
+    "original": "コンサート",
+    "translation": "コンサート",
+    "index": 67
+  },
+  {
+    "key": "BW_messages_common_0090_0068",
+    "original": "Wi-Fiプレゼント",
+    "translation": "Wi-Fiプレゼント",
+    "index": 68
+  },
+  {
+    "key": "BW_messages_common_0090_0069",
+    "original": "ポケモンレンジャー",
+    "translation": "ポケモンレンジャー",
+    "index": 69
+  },
+  {
+    "key": "BW_messages_common_0090_0070",
+    "original": "レンジャーユニオン",
+    "translation": "レンジャーユニオン",
+    "index": 70
+  },
+  {
+    "key": "BW_messages_common_0090_0071",
+    "original": "PBR",
+    "translation": "PBR",
+    "index": 71
+  },
+  {
+    "key": "BW_messages_common_0090_0072",
+    "original": "PDW",
+    "translation": "PDW",
+    "index": 72
+  },
+  {
+    "key": "BW_messages_common_0090_0073",
+    "original": "ポケモンイベント１０",
+    "translation": "ポケモンイベント１０",
+    "index": 73
+  },
+  {
+    "key": "BW_messages_common_0090_0074",
+    "original": "ポケモンイベント１１",
+    "translation": "ポケモンイベント１１",
+    "index": 74
+  },
+  {
+    "key": "BW_messages_common_0090_0075",
+    "original": "ポケモンイベント１２",
+    "translation": "ポケモンイベント１２",
+    "index": 75
+  },
+  {
+    "key": "BW_messages_common_0090_0076",
+    "original": "ポケモンイベント１３",
+    "translation": "ポケモンイベント１３",
+    "index": 76
+  },
+  {
+    "key": "BW_messages_common_0090_0077",
+    "original": "ポケモンイベント１４",
+    "translation": "ポケモンイベント１４",
+    "index": 77
+  },
+  {
+    "key": "BW_messages_common_0090_0078",
+    "original": "ポケモンイベント１５",
+    "translation": "ポケモンイベント１５",
+    "index": 78
+  },
+  {
+    "key": "BW_messages_common_0090_0079",
+    "original": "ポケモンイベント１６",
+    "translation": "ポケモンイベント１６",
+    "index": 79
+  },
+  {
+    "key": "BW_messages_common_0090_0080",
+    "original": "ポケモンイベント１７",
+    "translation": "ポケモンイベント１７",
+    "index": 80
+  },
+  {
+    "key": "BW_messages_common_0090_0081",
+    "original": "ポケモンイベント１８",
+    "translation": "ポケモンイベント１８",
+    "index": 81
+  },
+  {
+    "key": "BW_messages_common_0090_0082",
+    "original": "ポケモンイベント１９",
+    "translation": "ポケモンイベント１９",
+    "index": 82
+  },
+  {
+    "key": "BW_messages_common_0090_0083",
+    "original": "ポケモンイベント２０",
+    "translation": "ポケモンイベント２０",
+    "index": 83
+  },
+  {
+    "key": "BW_messages_common_0090_0084",
+    "original": "ポケモンフェスタ",
+    "translation": "ポケモンフェスタ",
+    "index": 84
+  },
+  {
+    "key": "BW_messages_common_0090_0085",
+    "original": "ポケモンフェスタ１０",
+    "translation": "ポケモンフェスタ１０",
+    "index": 85
+  },
+  {
+    "key": "BW_messages_common_0090_0086",
+    "original": "ポケモンフェスタ１１",
+    "translation": "ポケモンフェスタ１１",
+    "index": 86
+  },
+  {
+    "key": "BW_messages_common_0090_0087",
+    "original": "ポケモンフェスタ１２",
+    "translation": "ポケモンフェスタ１２",
+    "index": 87
+  },
+  {
+    "key": "BW_messages_common_0090_0088",
+    "original": "ポケモンフェスタ１３",
+    "translation": "ポケモンフェスタ１３",
+    "index": 88
+  },
+  {
+    "key": "BW_messages_common_0090_0089",
+    "original": "ポケモンフェスタ１４",
+    "translation": "ポケモンフェスタ１４",
+    "index": 89
+  },
+  {
+    "key": "BW_messages_common_0090_0090",
+    "original": "ポケモンフェスタ１５",
+    "translation": "ポケモンフェスタ１５",
+    "index": 90
+  },
+  {
+    "key": "BW_messages_common_0090_0091",
+    "original": "ポケモンフェスタ１６",
+    "translation": "ポケモンフェスタ１６",
+    "index": 91
+  },
+  {
+    "key": "BW_messages_common_0090_0092",
+    "original": "ポケモンフェスタ１７",
+    "translation": "ポケモンフェスタ１７",
+    "index": 92
+  },
+  {
+    "key": "BW_messages_common_0090_0093",
+    "original": "ポケモンフェスタ１８",
+    "translation": "ポケモンフェスタ１８",
+    "index": 93
+  },
+  {
+    "key": "BW_messages_common_0090_0094",
+    "original": "ポケモンフェスタ１９",
+    "translation": "ポケモンフェスタ１９",
+    "index": 94
+  },
+  {
+    "key": "BW_messages_common_0090_0095",
+    "original": "ポケモンフェスタ２０",
+    "translation": "ポケモンフェスタ２０",
+    "index": 95
+  },
+  {
+    "key": "BW_messages_common_0090_0096",
+    "original": "ポケパーク",
+    "translation": "ポケパーク",
+    "index": 96
+  },
+  {
+    "key": "BW_messages_common_0090_0097",
+    "original": "ポケパーク１０",
+    "translation": "ポケパーク１０",
+    "index": 97
+  },
+  {
+    "key": "BW_messages_common_0090_0098",
+    "original": "ポケパーク１１",
+    "translation": "ポケパーク１１",
+    "index": 98
+  },
+  {
+    "key": "BW_messages_common_0090_0099",
+    "original": "ポケパーク１２",
+    "translation": "ポケパーク１２",
+    "index": 99
+  },
+  {
+    "key": "BW_messages_common_0090_0100",
+    "original": "ポケパーク１３",
+    "translation": "ポケパーク１３",
+    "index": 100
+  },
+  {
+    "key": "BW_messages_common_0090_0101",
+    "original": "ポケパーク１４",
+    "translation": "ポケパーク１４",
+    "index": 101
+  },
+  {
+    "key": "BW_messages_common_0090_0102",
+    "original": "ポケパーク１５",
+    "translation": "ポケパーク１５",
+    "index": 102
+  },
+  {
+    "key": "BW_messages_common_0090_0103",
+    "original": "ポケパーク１６",
+    "translation": "ポケパーク１６",
+    "index": 103
+  },
+  {
+    "key": "BW_messages_common_0090_0104",
+    "original": "ポケパーク１７",
+    "translation": "ポケパーク１７",
+    "index": 104
+  },
+  {
+    "key": "BW_messages_common_0090_0105",
+    "original": "ポケパーク１８",
+    "translation": "ポケパーク１８",
+    "index": 105
+  },
+  {
+    "key": "BW_messages_common_0090_0106",
+    "original": "ポケパーク１９",
+    "translation": "ポケパーク１９",
+    "index": 106
+  },
+  {
+    "key": "BW_messages_common_0090_0107",
+    "original": "ポケパーク２０",
+    "translation": "ポケパーク２０",
+    "index": 107
+  },
+  {
+    "key": "BW_messages_common_0090_0108",
+    "original": "イベントかいじょう",
+    "translation": "イベントかいじょう",
+    "index": 108
+  }
+]

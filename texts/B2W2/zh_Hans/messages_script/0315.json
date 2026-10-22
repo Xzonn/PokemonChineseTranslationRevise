@@ -1,0 +1,308 @@
+[
+  {
+    "key": "B2W2_messages_script_0315_0000",
+    "original": "[0100,0001]『おっ　いいぞ！\nきたえるために　きたんだろ！\\f\n\nよし！　どれだけ　つよくなったか\nみてやる！　かかってきなッ！！\\f\n",
+    "translation": "[0100,0001]：哦！很好！\n你是来锻炼的吧！\\f\n\n好！让我看看你现在\n到底有多强！放马过来吧！！\\f\n",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_script_0315_0001",
+    "original": "[0100,0001]『なかなか　だな\\f\n\nポケモンの　ちからを　ひきだせるよう\nちょっとは　かんがえているし\\f\n\nこれなら　オレの\nサポートとして　たよれる\\f\n\nで　なにしに　きたんだ？\\f\n\nえっ……\nタウンマップ！？\\f\n",
+    "translation": "[0100,0001]：很不错啊。\\f\n\n激发宝可梦的力量这一点\n我也有想过。\\f\n\n这样你就能\n帮上我的忙了。\\f\n\n对了，你是来做什么的？\\f\n\n哎？\n城镇地图！？\\f\n",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_script_0315_0002",
+    "original": "[0100,0000]は\nタウンマップを　てわたした！\\f\n",
+    "translation": "[0100,0000]\n交出了城镇地图！\\f\n",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_script_0315_0003",
+    "original": "[0100,0001]『アイツめ\nいもうとの　くせに……\\f\n\nオマエも　ありがとよ\nさっそく　オレの　やくにたったな！\\f\n",
+    "translation": "[0100,0001]：我居然要\n妹妹来照顾了……\\f\n\n多谢了，\n这么快就帮上我的忙了！\\f\n",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_script_0315_0004",
+    "original": "？？？『にぎやかーと　おもえば\nポケモンしょうぶ　だったのですね\\r\n\nいいねー　わかいねー\\f\n",
+    "translation": "？？？：我说这么热闹呢，\n原来是在宝可梦对战啊，\\r\n\n年轻真是好啊。\\f\n",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_script_0315_0005",
+    "original": "[0100,0001]『ダレ？\\f\n",
+    "translation": "[0100,0001]：谁？\\f\n",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_script_0315_0006",
+    "original": "？？？『ダレって……\\f\n\nぼくは　この　ぼくじょうの　オーナー！\nとなりに　いるのは　おくさん！\\f\n",
+    "translation": "？？？：什么谁啊……\\f\n\n我是这牧场的主人！\n旁边的是我的妻子！\\f\n",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_script_0315_0007",
+    "original": "おくさん『ポケモンしょうぶの　あとは\nげんきに　かいふく！　でしょ\\r\n\nこれを　あげるわ！\\f\n",
+    "translation": "妻子：宝可梦对战之后就要\n回复精神！\\r\n\n这个给你吧！\\f\n",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_script_0315_0008",
+    "original": "あなたにも！\\f\n",
+    "translation": "你也有份！\\f\n",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_script_0315_0009",
+    "original": "ポケモンセンターが　とおいとき\nキズぐすりが　あると　たすかるもんね\\f\n",
+    "translation": "在远离宝可梦中心的时候，\n有伤药在身边就好很多了。\\f\n",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_script_0315_0010",
+    "original": "オーナー『ところで　きみたち\nこのあたりで　ぼくの\\r\n\nハーデリアを　みなかったー？\\f\n\nどこへ　いったか　みあたらないんだよ\\f\n\nいつも　２ひき　いっしょ　なのに\nこんなことは　はじめて　だから\\r\n\nちょっと　しんぱい　なんだなー\\f\n",
+    "translation": "主人：对了，\n你们有在这附近\\r\n\n看到我的哈约克吗？\\f\n\n我不知道它去哪儿了。\\f\n\n它们两个经常在一起的，\n现在这事还是第一次出现，\\r\n\n稍微有点担心。\\f\n",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_script_0315_0011",
+    "original": "[0100,0001]『なんだ　ソレ！\nほんとうに　しんぱい　なのかよッ！？\\f\n\nポケモンが　いなくなったかも\nしれないってのに！\\f\n\nいい！　オレが　さがすッ！\n[0100,0000]！　オマエも　てつだえ！！\\f\n",
+    "translation": "[0100,0001]：什么啊！\n你真的在担心吗！？\\f\n\n宝可梦可能\n失踪了啊！\\f\n\n算了！我来找吧！\n[0100,0000]！你也来帮忙！！\\f\n",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_script_0315_0012",
+    "original": "オーナー『なぜ　かれは　おこったの？\\f\n\nぼくじょうの　どこかで\nあそんでいるだけだと　おもうけど\\f\n",
+    "translation": "老板：他干嘛生那么大的气？\\f\n\n我觉得哈约克肯定\n是在牧场的什么地方玩啊。\\f\n",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_script_0315_0013",
+    "original": "おくさん『そうねえ……\\f\n\nねえ　あなたの\nポケモンが　キズついたら　いってね\\r\n\nあたしが　げんきに　してあげるから！",
+    "translation": "妻子：嗯……\\f\n\n如果你的宝可梦\n受伤了就来找我吧，\\r\n\n我负责回复！",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_script_0315_0014",
+    "original": "ハーデリア\nどこへ　いったんだ……？",
+    "translation": "哈约克\n去哪儿了呢……",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_script_0315_0015",
+    "original": "[0100,0001]『ハーデリア……\nもっと　おくに　まよいこんだのか？\\f\n\nよしッ！！\\f\n",
+    "translation": "[0100,0001]：哈约克……\n会在这里面吗？\\f\n\n好！！\\f\n",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_script_0315_0016",
+    "original": "しっかし　ひろい　ぼくじょうだなッ！",
+    "translation": "不过这牧场可真是大啊！",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_script_0315_0017",
+    "original": "まだ　みつからないのかよ\nしんぱい　だな……　ハーデリア",
+    "translation": "还没有找到吗，\n真是担心啊……哈约克。",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_script_0315_0018",
+    "original": "そうだ！\nいいものを　わけてやるよッ！\\f\n",
+    "translation": "对了！\n这个给你一点吧！\\f\n",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_script_0315_0019",
+    "original": "マヒして　しびれた\nポケモンに　つかってやれよ\\f\n",
+    "translation": "给麻痹的\n宝可梦用吧。\\f\n",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_script_0315_0020",
+    "original": "……にしても　ポケモンが　かってに\nいなくなるとか　ありえないだろ？\\f\n\nさいあくの　ばあい　じけんに\nまきこまれてるかも　しれないな",
+    "translation": "……不过宝可梦怎么会\n无缘无故消失呢？\\f\n\n最坏的情况就是\n被人给抓走了。",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_script_0315_0021",
+    "original": "……きゃうん",
+    "translation": "……汪。",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_script_0315_0022",
+    "original": "いまの　なきごえ……！\\f\n",
+    "translation": "刚才的声音……\\f\n",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_script_0315_0023",
+    "original": "オレは　この　あたりを　さがす！\\f\n\nオマエは　もっと\nおくを　さがしてくれッ！！\\f\n",
+    "translation": "我在这附近找找！\\f\n\n你去更里面的\n地方看看！！\\f\n",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_script_0315_0024",
+    "original": "おくを　さがせってッ！",
+    "translation": "去里面看看！",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_script_0315_0025",
+    "original": "ハーデリア『……きゃうーん",
+    "translation": "哈约克：……汪。",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_script_0315_0026",
+    "original": "[0100,0001]『いまの　なきごえ！\nみつかったんだな！！\\f\n\nよかったあ！！\\f\n\nじゃ　オーナーを　よんでくるから\nそいつの　そばに　いてやれよッ！\\f\n",
+    "translation": "[0100,0001]：刚才的声音！\n找到了！！\\f\n\n太好了！！\\f\n\n我这就去叫牧场主，\n你留在它身边！\\f\n",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_script_0315_0027",
+    "original": "？？？『クッ\nじゃまもの　め！\\f\n\nオレは　なくこも　だまる\nプラズマだんの　メンバー！\\f\n\nおまえ……\nプラズマだんを　しっているか？",
+    "translation": "？？？：可恶，\n碍事的家伙！\\f\n\n我可是让人闻风丧胆的\n等离子队成员啊！\\f\n\n你……\n知道等离子队吗？",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_script_0315_0028",
+    "original": "そうとも！　２ねんまえ\nポケモンを　かいほうするため\\f\n\nイッシュを　しはい　しようとしていた\nせいぎの　しゅうだん　だ！\\f\n",
+    "translation": "没错！就是两年前\n为了解放宝可梦\\f\n\n而想要统治合众的\n正义集团！\\f\n",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_script_0315_0029",
+    "original": "なんだと！？　２ねんまえ\nポケモンを　かいほう　するため\\f\n\nイッシュを　しはい　しようとしていた\nせいぎの　しゅうだん　だぞ！\\f\n",
+    "translation": "什么！？就是两年前\n为了解放宝可梦\\f\n\n而想要统治合众的\n正义集团啊！\\f\n",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_script_0315_0030",
+    "original": "……まあいい\\f\n\nおろかものに　おれたちのことは\nりかい　できないのだ\\f\n\nそれにしても……\\f\n\nハーデリアを　おいかけていたら\nこんなところに　まよいこむし……\\r\n\nこどもに　みつかってしまうし……\\f\n\nぜんぶ　おまえの　せいだ！\nこれでも　くらえ！！\\f\n",
+    "translation": "……算了。\\f\n\n愚蠢的人是理解不了\n我们所做的事的。\\f\n\n不过……\\f\n\n想不到追着哈约克却\n在这里迷了路……\\r\n\n还被小孩子发现了……\\f\n\n全部都是你的错！\n接招吧！！\\f\n",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_script_0315_0031",
+    "original": "よし！　この　すきに\nひとまず　たいさん！\\f\n",
+    "translation": "好！趁现在\n快逃吧！\\f\n",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_script_0315_0032",
+    "original": "ぎゃうっ！　ばう！",
+    "translation": "啾唔！啊唔！",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_script_0315_0033",
+    "original": "オーナー『おー！　ハーデリア！\\f\n\nひとりで　こんな　おくまで\nきちゃって　なにが　あったんだい？\\f\n\nなには　ともあれ\nきみたちには　かんしゃ　だよー！\\f\n",
+    "translation": "主人：哦！哈约克！\\f\n\n你一个人怎么到这里来了，\n是出什么事了吗？\\f\n\n不管怎么样，\n都要谢谢你们啊！\\f\n",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_script_0315_0034",
+    "original": "[0100,0001]『のんきだな！\\f\n\nもしかしたら　ほんとうに　ポケモンが\nいなくなってたかも　しれないんだぞ！\\f\n\nもっと　たいせつに　しろよな！\\f\n",
+    "translation": "[0100,0001]：真悠哉啊！\\f\n\n搞不好你的宝可梦\n真的会不见啊！\\f\n\n好好看着啊！\\f\n",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_script_0315_0035",
+    "original": "オーナー『……ふむう\nかれは　なにか　あったのかなー？\\f\n\nポケモンが　いなくなることを\nおびえているような……\\f\n\nさあ　ハーデリア\nみんなが　まってるよ！　かえろー\\f\n",
+    "translation": "主人：……唔，\n他是不是有什么往事啊？\\f\n\n好像很害怕\n宝可梦会消失一样……\\f\n\n好了哈约克，\n大家都在等着你呢！回去吧！\\f\n",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_script_0315_0036",
+    "original": "オーナー『ありがとう！　きみと\nきみの　ポケモンの　おかげだねー！\\f\n\nすごいねー！　あれかい？\nアデクさんに　きたえてもらったのー？",
+    "translation": "主人：谢谢你！多亏了你和\n你的宝可梦！\\f\n\n好厉害啊！话说是\n阿戴克先生锻炼了你吗？",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_script_0315_0037",
+    "original": "この　ぼくじょうは\nもともと　ポケモンを　まもるため\\f\n\nかきねを　つくったのが\nはじまり　なんだよねー！",
+    "translation": "这牧场\n原本是为了保护宝可梦\\f\n\n而搭建的一些\n栅栏！",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_script_0315_0038",
+    "original": "オーナー『たしかに　ハーデリアが\nかってに　いなくなるのは　へんだねー\\f\n\nいつも　２ひきで　あそんだり\nぼくじょうの　しごとを　しているのに",
+    "translation": "主人：哈约克这次的\n失踪确实有点奇怪。\\f\n\n它们一直都是两只一起玩，\n一起工作的。",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_script_0315_0039",
+    "original": "うん！　あなたの　ポケモン\nげんき　いっぱいね！！",
+    "translation": "嗯！你的宝可梦也\n活力十足了！！",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_script_0315_0040",
+    "original": "あなたの　ポケモン……\nなんだか　げんきが　ないみたい\\f\n\nちょっと　やすんで　いきなさい\nげんきがないと　どこにも　いけないわ\\f\n",
+    "translation": "你的宝可梦……\n好像没什么精神的样子。\\f\n\n稍微休息一下吧，\n没有精神的话哪儿都去不了了。\\f\n",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_script_0315_0041",
+    "original": "あなたと　あなたの　ポケモンが\nハーデリアを　みつけてくれたのね！",
+    "translation": "你和你的宝可梦\n找到了哈约克啊！",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_script_0315_0042",
+    "original": "ハーデリア『ばううう……",
+    "translation": "哈约克：吧唔唔唔……",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_script_0315_0043",
+    "original": "ばう！　ばうっ！！",
+    "translation": "吧唔！吧唔！！",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_script_0315_0044",
+    "original": "ばうっ！！　ばう！",
+    "translation": "吧唔！！吧唔！",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_script_0315_0045",
+    "original": "めええェ",
+    "translation": "咩！",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_script_0315_0046",
+    "original": "メー",
+    "translation": "咩！",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_script_0315_0047",
+    "original": "むにむに",
+    "translation": "唔尼唔尼",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_script_0315_0048",
+    "original": "めえめえ！",
+    "translation": "咩咩！",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_script_0315_0049",
+    "original": "むふっ！",
+    "translation": "唔呼！",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_script_0315_0050",
+    "original": "んめええ！",
+    "translation": "咩！！",
+    "index": 50
+  }
+]

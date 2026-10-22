@@ -1,0 +1,38 @@
+[
+  {
+    "key": "B2W2_messages_script_0549_0000",
+    "original": "ライブキャスターが　なっている！",
+    "translation": "即时通讯器起！",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_script_0549_0001",
+    "original": "[0100,0000]は\nライブキャスターを　つなげた\\f\n",
+    "translation": "[0100,0000]\n接通了即时通讯器。\\f\n",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_script_0549_0002",
+    "original": "いっぽんばしの　うえで\nたちどまると　おちちゃうわよ！",
+    "translation": "在窄桥上\n站太久就会掉下去！",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_script_0549_0003",
+    "original": "７ばんどうろ",
+    "translation": "７号道路",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_script_0549_0004",
+    "original": "タワーオブヘブン\nただしき　たましい　ここにねむる",
+    "translation": "天堂之塔\n正义灵魂在此沉睡",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_script_0549_0005",
+    "original": "おとくな　けいじばん！\\f\n\n\nたたかったときに　もらえる\nけいけんち　ですが\\f\n\nあいてより　じぶんの　ポケモンが\nよわいと　たくさん　もらえます\\f\n\nはんたいに　あいてより\nじぶんの　ポケモンが　つよいときは\\f\n\nつよいほど　もらえる\nけいけんちは　へっていきます",
+    "translation": "不能错过的提示板！\\f\n\n\n战斗后会得到\n经验值。\\f\n\n如果对方比你强的话\n就能得到更多经验值。\\f\n\n相反如果对方\n比你弱的话\\f\n\n得到的经验值\n就会减少。",
+    "index": 5
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "key": "BW_messages_script_0168_0000",
+    "original": "アタシ　ポケモンのカセキを　２つ\nもっているんだけど　おもくって……\\f\nよければ　あなた　どちらか\nすきな　カセキを　もらってくれない？",
+    "translation": "我身上带了两个宝可梦化石，\n真是重得要命……\\f\n你如果想要，\n就挑一个喜欢的拿走吧。",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_script_0168_0001",
+    "original": "ふたのカセキ　なんだ！\\f\nそれは　おおむかしの　うみを\nじゆうに　およいでいた\\r\nポケモンの　カセキ　らしいよ！\\f\n",
+    "translation": "背盖化石！\\f\n这个是远古时代\n畅游于海洋中的\\r\n宝可梦的化石！\\f\n",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_script_0168_0002",
+    "original": "はねのカセキ　なんだ！\\f\nそれは　おおむかしの　しんりんで\nくらしていた　とりポケモンの　カセキ\\r\n……だけど　とべなかったらしいよ\\f\n",
+    "translation": "羽毛化石！\\f\n这个是远古时代生活在森林中的\n鸟类宝可梦化石……\\r\n但是好像不会飞。\\f\n",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_script_0168_0003",
+    "original": "あれれ……\nえんりょ　しなくて　いいのに",
+    "translation": "哎呀……\n不用这么客气。",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_script_0168_0004",
+    "original": "やっぱり　カセキが　きになる？\\f\n\nいいよ！　どちらか\nえらんだ　カセキを　あげるから！",
+    "translation": "果然，你还是想要化石？\\f\n\n你挑一个\n自己喜欢的吧！",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_script_0168_0005",
+    "original": "シッポウシティの　はくぶつかん\\f\n\nあそこでなら　カセキを　ふくげんして\nポケモンに　もどせるって　はなしよ\\f\n\nなんたって　アロエさんは\nホネや　カセキが　だいすき　だもんね！",
+    "translation": "七宝市的博物馆……\\f\n\n据说在那里\n可以使化石复活成宝可梦。\\f\n\n因为芦荟\n非常喜欢骨头和化石！",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_script_0168_0006",
+    "original": "ふたのカセキ",
+    "translation": "背盖化石",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_script_0168_0007",
+    "original": "はねのカセキ",
+    "translation": "羽毛化石",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_script_0168_0008",
+    "original": "やめる",
+    "translation": "取消",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_script_0168_0009",
+    "original": "トレーナー！　このさき\nすなばかりで　まだ　すすめん！\\f\nおっさん　がんばって\nすなを　とりのぞくので　まってくれ！",
+    "translation": "训练家！前方都是沙子，\n现在还不能前进！\\f\n叔叔正在努力\n铲除沙子，稍微等一下啊！",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_script_0168_0010",
+    "original": "トレーナー！　このさき\nすなばかりで　まだ　すすめん！\\f\nおっさん　がんばって\nすなを　とりのぞくので　まってくれ！\\f\n",
+    "translation": "训练家！前方都是沙子，\n现在还不能前进！\\f\n叔叔正在努力\n铲除沙子，稍微等一下啊！\\f\n",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_script_0168_0011",
+    "original": "すなが　どんどん　おちていって\nしたまで　すすめるように　なったぞ！",
+    "translation": "沙子陷了下去，\n现在能向下面前进了！",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_script_0168_0012",
+    "original": "りゅうさに　ついて\nわかったことが　２つ　ある！\\f\nまんなかは　かならず　おちる！\\f\nはしって　とおろうとすると\nすなに　のみこまれて　おちる！",
+    "translation": "关于流沙，\n现在只知道两点！\\f\n通过正中央的话，\n一定会掉下去！\\f\n跑过流沙的话，\n会被沙子吞噬后掉下去！",
+    "index": 12
+  }
+]

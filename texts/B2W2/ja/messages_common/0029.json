@@ -1,0 +1,422 @@
+[
+  {
+    "key": "B2W2_messages_common_0029_0000",
+    "original": "Ｘボタン",
+    "translation": "Ｘボタン",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0029_0001",
+    "original": "ＳＥＬＥＣＴ",
+    "translation": "ＳＥＬＥＣＴ",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0029_0002",
+    "original": "Ｂボタン",
+    "translation": "Ｂボタン",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0029_0003",
+    "original": "らくがきツールを　つかう",
+    "translation": "らくがきツールを　つかう",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0029_0004",
+    "original": "がぞうを　とめる",
+    "translation": "がぞうを　とめる",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0029_0005",
+    "original": "らくがきを　やめる",
+    "translation": "らくがきを　やめる",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0029_0006",
+    "original": "ペンサイズを　へんこう",
+    "translation": "ペンサイズを　へんこう",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0029_0007",
+    "original": "いろを　スポイト",
+    "translation": "いろを　スポイト",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0029_0008",
+    "original": "けしゴムに　へんこう",
+    "translation": "けしゴムに　へんこう",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0029_0009",
+    "original": "らくがきツールを　とじる",
+    "translation": "らくがきツールを　とじる",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0029_0010",
+    "original": "スタンプ",
+    "translation": "スタンプ",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0029_0011",
+    "original": "らくがきモード",
+    "translation": "らくがきモード",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0029_0012",
+    "original": "ＲＥＣ",
+    "translation": "ＲＥＣ",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0029_0013",
+    "original": "らくがき",
+    "translation": "らくがき",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0029_0014",
+    "original": "ＩＤ[0204,0000]",
+    "translation": "ＩＤ[0204,0000]",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0029_0015",
+    "original": "―／―",
+    "translation": "―／―",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0029_0016",
+    "original": "[0200,0000]／４",
+    "translation": "[0200,0000]／４",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0029_0017",
+    "original": "ともだちを　えらんでください",
+    "translation": "ともだちを　えらんでください",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0029_0018",
+    "original": "ともだちを　よびだす",
+    "translation": "ともだちを　よびだす",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0029_0019",
+    "original": "さんかする",
+    "translation": "さんかする",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0029_0020",
+    "original": "ともだちを　よびだしちゅう！",
+    "translation": "ともだちを　よびだしちゅう！",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0029_0021",
+    "original": "ともだちを　よびだしちゅう・",
+    "translation": "ともだちを　よびだしちゅう・",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0029_0022",
+    "original": "ともだちを　よびだしちゅう・・",
+    "translation": "ともだちを　よびだしちゅう・・",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0029_0023",
+    "original": "ともだちを　よびだしちゅう・・・",
+    "translation": "ともだちを　よびだしちゅう・・・",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0029_0024",
+    "original": "せつぞくちゅう！",
+    "translation": "せつぞくちゅう！",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0029_0025",
+    "original": "せつぞくちゅう・",
+    "translation": "せつぞくちゅう・",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0029_0026",
+    "original": "せつぞくちゅう・・",
+    "translation": "せつぞくちゅう・・",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0029_0027",
+    "original": "せつぞくちゅう・・・",
+    "translation": "せつぞくちゅう・・・",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0029_0028",
+    "original": "ともだちを　さがしています！",
+    "translation": "ともだちを　さがしています！",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0029_0029",
+    "original": "ともだちを　さがしています・",
+    "translation": "ともだちを　さがしています・",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0029_0030",
+    "original": "ともだちを　さがしています・・",
+    "translation": "ともだちを　さがしています・・",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0029_0031",
+    "original": "ともだちを　さがしています・・・",
+    "translation": "ともだちを　さがしています・・・",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0029_0032",
+    "original": "ライブキャスターを\nしゅうりょう　しますか？",
+    "translation": "ライブキャスターを\nしゅうりょう　しますか？",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0029_0033",
+    "original": "リーダーが　やめると　かいさんに\nなりますが　よろしいですか？",
+    "translation": "リーダーが　やめると　かいさんに\nなりますが　よろしいですか？",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0029_0034",
+    "original": "はい",
+    "translation": "はい",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0029_0035",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0029_0036",
+    "original": "リーダーが　しゅうりょうしたので　\nかいさんします",
+    "translation": "リーダーが　しゅうりょうしたので　\nかいさんします",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0029_0037",
+    "original": "あいてが　しゅうりょうしたので　\nかいさんします",
+    "translation": "あいてが　しゅうりょうしたので　\nかいさんします",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0029_0038",
+    "original": "メンバーが　いなくなったので\nしゅうりょうします",
+    "translation": "メンバーが　いなくなったので\nしゅうりょうします",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0029_0039",
+    "original": "よびだしに　しっぱいしました",
+    "translation": "よびだしに　しっぱいしました",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0029_0040",
+    "original": "せつぞくに　しっぱいしました",
+    "translation": "せつぞくに　しっぱいしました",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0029_0041",
+    "original": "ペアレンタルコントロールの\nせっていにより　しゃしんデータの\nそうじゅしんが\nせいげん　されています\nがぞうを　だしたいときは\nほんたいせっていで\nせいげんを　かいじょ　してください",
+    "translation": "ペアレンタルコントロールの\nせっていにより　しゃしんデータの\nそうじゅしんが\nせいげん　されています\nがぞうを　だしたいときは\nほんたいせっていで\nせいげんを　かいじょ　してください",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0029_0042",
+    "original": "あいての　しゅうりょうを　まっています",
+    "translation": "あいての　しゅうりょうを　まっています",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0029_0043",
+    "original": "ただいま　『[011C,0000]』の\nさんかしゃを　ぼしゅうちゅうです！\nしめきりまで　あと[0201,0001]びょうです！",
+    "translation": "ただいま　『[011C,0000]』の\nさんかしゃを　ぼしゅうちゅうです！\nしめきりまで　あと[0201,0001]びょうです！",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0029_0044",
+    "original": "『[011C,0000]』の\nかいしまで　しばらくおまちください",
+    "translation": "『[011C,0000]』の\nかいしまで　しばらくおまちください",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0029_0045",
+    "original": "『[011C,0000]』が\nちゅうし　されました",
+    "translation": "『[011C,0000]』が\nちゅうし　されました",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0029_0046",
+    "original": "[0100,0000]さんから\n『[011C,0001]』の　おさそいが\nきています　さんかしますか？",
+    "translation": "[0100,0000]さんから\n『[011C,0001]』の　おさそいが\nきています　さんかしますか？",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0029_0047",
+    "original": "『[011C,0000]』の\nさんかを　ことわりました\nゲームを　ちゅうし　します",
+    "translation": "『[011C,0000]』の\nさんかを　ことわりました\nゲームを　ちゅうし　します",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0029_0048",
+    "original": "ゲームに　しようする　しゃしんを\n３まい　さつえいします",
+    "translation": "ゲームに　しようする　しゃしんを\n３まい　さつえいします",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0029_0049",
+    "original": "[0200,0000]まいめの　しゃしんを\nさつえいします",
+    "translation": "[0200,0000]まいめの　しゃしんを\nさつえいします",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0029_0050",
+    "original": "すました　おかおで……",
+    "translation": "すました　おかおで……",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0029_0051",
+    "original": "えがおで　スマイル……",
+    "translation": "えがおで　スマイル……",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_common_0029_0052",
+    "original": "こまった　おかおで……",
+    "translation": "こまった　おかおで……",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_common_0029_0053",
+    "original": "びっくり　おどろきがおで……",
+    "translation": "びっくり　おどろきがおで……",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_common_0029_0054",
+    "original": "ゲームに　しようする　かおを\nえらびます",
+    "translation": "ゲームに　しようする　かおを\nえらびます",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_common_0029_0055",
+    "original": "よーい……\nスタート！",
+    "translation": "よーい……\nスタート！",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_common_0029_0056",
+    "original": "ほかの　ひとの　じゅんびが\nおわるまで　おまちください",
+    "translation": "ほかの　ひとの　じゅんびが\nおわるまで　おまちください",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_common_0029_0057",
+    "original": "じゅんびが　ととのいました！\nそれでは　ゲーム　スタートです！",
+    "translation": "じゅんびが　ととのいました！\nそれでは　ゲーム　スタートです！",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_common_0029_0058",
+    "original": "[011C,0000]いろの　ふうせんを　タッチして\nたくさんの　ふうせんを　キャッチしよう！\nほかのいろを　タッチすると　げんてんだぞ！",
+    "translation": "[011C,0000]いろの　ふうせんを　タッチして\nたくさんの　ふうせんを　キャッチしよう！\nほかのいろを　タッチすると　げんてんだぞ！",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_common_0029_0059",
+    "original": "タッチスクリーンを　こうごに　タッチ！\nふうせんに　くうきを　いれて\nたくさん　はれつさせよう！",
+    "translation": "タッチスクリーンを　こうごに　タッチ！\nふうせんに　くうきを　いれて\nたくさん　はれつさせよう！",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_common_0029_0060",
+    "original": "もういちど\n『[011C,0000]』を　\nあそびますか？",
+    "translation": "もういちど\n『[011C,0000]』を　\nあそびますか？",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_common_0029_0061",
+    "original": "バルーンキャッチ",
+    "translation": "バルーンキャッチ",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_common_0029_0062",
+    "original": "バルーンスマッシュ",
+    "translation": "バルーンスマッシュ",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_common_0029_0063",
+    "original": "ゲームルール",
+    "translation": "ゲームルール",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_common_0029_0064",
+    "original": "ちゅうし",
+    "translation": "ちゅうし",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_common_0029_0065",
+    "original": "[0202,0000]",
+    "translation": "[0202,0000]",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_common_0029_0066",
+    "original": "あか",
+    "translation": "あか",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_common_0029_0067",
+    "original": "あお",
+    "translation": "あお",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_common_0029_0068",
+    "original": "き",
+    "translation": "き",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_common_0029_0069",
+    "original": "みどり",
+    "translation": "みどり",
+    "index": 69
+  }
+]

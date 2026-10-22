@@ -1,0 +1,416 @@
+[
+  {
+    "key": "BW_messages_common_0211_0000",
+    "original": "ともだち　てちょう",
+    "translation": "ともだち　てちょう",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0211_0001",
+    "original": "ともだちリストを　みる",
+    "translation": "ともだちリストを　みる",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0211_0002",
+    "original": "ともだちコードを　とうろく",
+    "translation": "ともだちコードを　とうろく",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0211_0003",
+    "original": "[0100,0000]の　ともだちコード",
+    "translation": "[0100,0000]の　ともだちコード",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0211_0004",
+    "original": "とじる",
+    "translation": "とじる",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0211_0005",
+    "original": "ともだちリスト",
+    "translation": "ともだちリスト",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0211_0006",
+    "original": "[0100,0000]",
+    "translation": "[0100,0000]",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0211_0007",
+    "original": "[BD02]もどる",
+    "translation": "[BD02]もどる",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0211_0008",
+    "original": "くわしく　みる",
+    "translation": "くわしく　みる",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0211_0009",
+    "original": "なまえを　かきかえる",
+    "translation": "なまえを　かきかえる",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0211_0010",
+    "original": "さくじょ　する",
+    "translation": "さくじょ　する",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0211_0011",
+    "original": "やめる",
+    "translation": "やめる",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0211_0012",
+    "original": "[0100,0000]の　データを\nどうしますか？",
+    "translation": "[0100,0000]の　データを\nどうしますか？",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0211_0013",
+    "original": "[0100,0000]との　きろく",
+    "translation": "[0100,0000]との　きろく",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0211_0014",
+    "original": "[BD02]Ａ：まえの　がめんに　もどります",
+    "translation": "[BD02]Ａ：まえの　がめんに　もどります",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0211_0015",
+    "original": "グループ",
+    "translation": "グループ",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0211_0016",
+    "original": "[0100,0000]",
+    "translation": "[0100,0000]",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0211_0017",
+    "original": "[BD02][0100,0000]",
+    "translation": "[BD02][0100,0000]",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0211_0018",
+    "original": "[BD02][0201,0000]／[0201,0001]",
+    "translation": "[BD02][0201,0000]／[0201,0001]",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0211_0019",
+    "original": "たいせんせいせき",
+    "translation": "たいせんせいせき",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0211_0020",
+    "original": "かち",
+    "translation": "かち",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0211_0021",
+    "original": "まけ",
+    "translation": "まけ",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0211_0022",
+    "original": "[BD03,0000][0203,0000]",
+    "translation": "[BD03,0000][0203,0000]",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0211_0023",
+    "original": "ポケモンこうかん",
+    "translation": "ポケモンこうかん",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0211_0024",
+    "original": "[BD03,0000][0203,0000]",
+    "translation": "[BD03,0000][0203,0000]",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_common_0211_0025",
+    "original": "りょうりかいすう",
+    "translation": "りょうりかいすう",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_common_0211_0026",
+    "original": "[0203,0000]",
+    "translation": "[0203,0000]",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_common_0211_0027",
+    "original": "さいごにあそんだひづけ",
+    "translation": "さいごにあそんだひづけ",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_common_0211_0028",
+    "original": "[0203,0000]／[0201,0001]／[0201,0002]",
+    "translation": "[0203,0000]／[0201,0001]／[0201,0002]",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_common_0211_0029",
+    "original": "バトルタワー",
+    "translation": "バトルタワー",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_common_0211_0030",
+    "original": "バトルファクトリー",
+    "translation": "バトルファクトリー",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_common_0211_0031",
+    "original": "バトルキャッスル",
+    "translation": "バトルキャッスル",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_common_0211_0032",
+    "original": "バトルステージ",
+    "translation": "バトルステージ",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_common_0211_0033",
+    "original": "バトルルーレット",
+    "translation": "バトルルーレット",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_common_0211_0034",
+    "original": "ぜんかい",
+    "translation": "ぜんかい",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_common_0211_0035",
+    "original": "げんざい",
+    "translation": "げんざい",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_common_0211_0036",
+    "original": "さいこう",
+    "translation": "さいこう",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_common_0211_0037",
+    "original": "[0203,0000]れんしょう",
+    "translation": "[0203,0000]れんしょう",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_common_0211_0038",
+    "original": "レベル５０",
+    "translation": "レベル５０",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_common_0211_0039",
+    "original": "オープンレベル",
+    "translation": "オープンレベル",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_common_0211_0040",
+    "original": "レンタル／こうかん",
+    "translation": "レンタル／こうかん",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_common_0211_0041",
+    "original": "[BD03]キャッスルポイント",
+    "translation": "[BD03]キャッスルポイント",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_common_0211_0042",
+    "original": "[0101,0000]の　きろく",
+    "translation": "[0101,0000]の　きろく",
+    "index": 42
+  },
+  {
+    "key": "BW_messages_common_0211_0043",
+    "original": "[BD03][0203,0000]かい",
+    "translation": "[BD03][0203,0000]かい",
+    "index": 43
+  },
+  {
+    "key": "BW_messages_common_0211_0044",
+    "original": "[BD03][0203,0000]ＣＰ",
+    "translation": "[BD03][0203,0000]ＣＰ",
+    "index": 44
+  },
+  {
+    "key": "BW_messages_common_0211_0045",
+    "original": "[0203,0000]れんしょう",
+    "translation": "[0203,0000]れんしょう",
+    "index": 45
+  },
+  {
+    "key": "BW_messages_common_0211_0046",
+    "original": "[0203,0000]ゲーム　クリア",
+    "translation": "[0203,0000]ゲーム　クリア",
+    "index": 46
+  },
+  {
+    "key": "BW_messages_common_0211_0047",
+    "original": "ひろばゲームのかいすう",
+    "translation": "ひろばゲームのかいすう",
+    "index": 47
+  },
+  {
+    "key": "BW_messages_common_0211_0048",
+    "original": "ひろばミニゲーム",
+    "translation": "ひろばミニゲーム",
+    "index": 48
+  },
+  {
+    "key": "BW_messages_common_0211_0049",
+    "original": "[0203,0000]かい",
+    "translation": "[0203,0000]かい",
+    "index": 49
+  },
+  {
+    "key": "BW_messages_common_0211_0050",
+    "original": "[0100,0000]の　ともだちコード",
+    "translation": "[0100,0000]の　ともだちコード",
+    "index": 50
+  },
+  {
+    "key": "BW_messages_common_0211_0051",
+    "original": "[BD02]もどる",
+    "translation": "[BD02]もどる",
+    "index": 51
+  },
+  {
+    "key": "BW_messages_common_0211_0052",
+    "original": "[BD02][0203,0001]　[0203,0002]　[0203,0003]",
+    "translation": "[BD02][0203,0001]　[0203,0002]　[0203,0003]",
+    "index": 52
+  },
+  {
+    "key": "BW_messages_common_0211_0053",
+    "original": "ともだちコードを　おしえあうと\nＷｉ－Ｆｉコネクションを　つかって\nとおくのともだちと\nたいせんやこうかんが　たのしめます",
+    "translation": "ともだちコードを　おしえあうと\nＷｉ－Ｆｉコネクションを　つかって\nとおくのともだちと\nたいせんやこうかんが　たのしめます",
+    "index": 53
+  },
+  {
+    "key": "BW_messages_common_0211_0054",
+    "original": "ともだちコードを　もらうには\nいちど　Ｗｉ－Ｆｉコネクションに\nせつぞく　してください",
+    "translation": "ともだちコードを　もらうには\nいちど　Ｗｉ－Ｆｉコネクションに\nせつぞく　してください",
+    "index": 54
+  },
+  {
+    "key": "BW_messages_common_0211_0055",
+    "original": "[0203,0001]　[0203,0002]　[0203,0003]\n[0100,0000]を　とうろくします",
+    "translation": "[0203,0001]　[0203,0002]　[0203,0003]\n[0100,0000]を　とうろくします",
+    "index": 55
+  },
+  {
+    "key": "BW_messages_common_0211_0056",
+    "original": "ともだちコードが　まちがっています\n[0203,0001]　[0203,0002]　[0203,0003]",
+    "translation": "ともだちコードが　まちがっています\n[0203,0001]　[0203,0002]　[0203,0003]",
+    "index": 56
+  },
+  {
+    "key": "BW_messages_common_0211_0057",
+    "original": "[0100,0000]を　けします\nほんとうに　よろしいですか？",
+    "translation": "[0100,0000]を　けします\nほんとうに　よろしいですか？",
+    "index": 57
+  },
+  {
+    "key": "BW_messages_common_0211_0058",
+    "original": "ともだちリストが　いっぱい　です！",
+    "translation": "ともだちリストが　いっぱい　です！",
+    "index": 58
+  },
+  {
+    "key": "BW_messages_common_0211_0059",
+    "original": "おなじ　ともだちコードが\nとうろく　されていました",
+    "translation": "おなじ　ともだちコードが\nとうろく　されていました",
+    "index": 59
+  },
+  {
+    "key": "BW_messages_common_0211_0060",
+    "original": "[0100,0000]の　ともだちコード\n[0203,0001]　[0203,0002]　[0203,0003]",
+    "translation": "[0100,0000]の　ともだちコード\n[0203,0001]　[0203,0002]　[0203,0003]",
+    "index": 60
+  },
+  {
+    "key": "BW_messages_common_0211_0061",
+    "original": "ともだちコードをみる",
+    "translation": "ともだちコードをみる",
+    "index": 61
+  },
+  {
+    "key": "BW_messages_common_0211_0062",
+    "original": "[0100,0000]さんを　ともだちてちょう　に\nとうろく　しますか？",
+    "translation": "[0100,0000]さんを　ともだちてちょう　に\nとうろく　しますか？",
+    "index": 62
+  },
+  {
+    "key": "BW_messages_common_0211_0063",
+    "original": "ともだちリストが　いっぱい　です！\nだれか　さくじょ　しますか？",
+    "translation": "ともだちリストが　いっぱい　です！\nだれか　さくじょ　しますか？",
+    "index": 63
+  },
+  {
+    "key": "BW_messages_common_0211_0064",
+    "original": "[0100,0000]さんの　とうろく　を\nあきらめますか？",
+    "translation": "[0100,0000]さんの　とうろく　を\nあきらめますか？",
+    "index": 64
+  },
+  {
+    "key": "BW_messages_common_0211_0065",
+    "original": "[0100,0000]の　データを\nさくじょ　しますか？",
+    "translation": "[0100,0000]の　データを\nさくじょ　しますか？",
+    "index": 65
+  },
+  {
+    "key": "BW_messages_common_0211_0066",
+    "original": "はい",
+    "translation": "はい",
+    "index": 66
+  },
+  {
+    "key": "BW_messages_common_0211_0067",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 67
+  },
+  {
+    "key": "BW_messages_common_0211_0068",
+    "original": "[0100,0000]さんと　いっしょに\nＷｉ－Ｆｉクラブへ　いってください",
+    "translation": "[0100,0000]さんと　いっしょに\nＷｉ－Ｆｉクラブへ　いってください",
+    "index": 68
+  }
+]

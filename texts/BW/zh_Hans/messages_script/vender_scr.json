@@ -1,0 +1,62 @@
+[
+  {
+    "key": "BW_messages_script_0464_0000",
+    "original": "じどう　はんばいき　がある！\nほしい　のみもの　は……",
+    "translation": "有自动售货机！\n想要买什么饮料呢……",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_script_0464_0001",
+    "original": "[0109,0000]が　でてきた！\\f\n",
+    "translation": "[0109,0000]出来了！\\f\n",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_script_0464_0002",
+    "original": "あたりだ！　もういっぽん\n[0109,0000]が　でてきた！\\f\n",
+    "translation": "中奖了！再来一瓶！\n[0109,0000]！\\f\n",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_script_0464_0003",
+    "original": "おかねが　たりない！",
+    "translation": "钱不够！",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_script_0464_0004",
+    "original": "……やっぱり　やめた！",
+    "translation": "……还是算了！",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_script_0464_0005",
+    "original": "もういっぽん　かう？",
+    "translation": "再买一瓶吗？",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_script_0464_0006",
+    "original": "おいしいみず[BD03,0001]２００円",
+    "translation": "美味之水[BD03,0001]$２００",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_script_0464_0007",
+    "original": "サイコソーダ[BD03,0001]３００円",
+    "translation": "劲爽汽水[BD03,0001]$３００",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_script_0464_0008",
+    "original": "ミックスオレ[BD03,0001]３５０円",
+    "translation": "果汁牛奶[BD03,0001]$３５０",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_script_0464_0009",
+    "original": "やめる",
+    "translation": "取消",
+    "index": 9
+  }
+]

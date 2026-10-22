@@ -1,0 +1,62 @@
+[
+  {
+    "key": "BW_messages_script_0424_0000",
+    "original": "ようこそ！\nおかいもの　ですね？",
+    "translation": "您好！\n您要买东西吗？",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_script_0424_0001",
+    "original": "わざマシン　うりばへ　ようこそ！\nおかいもの　ですね？",
+    "translation": "欢迎来到招式学习器卖场！\n您要买东西吗？",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_script_0424_0002",
+    "original": "その　ほかに　わたしどもで\nなにか　おちからに　なれることは？",
+    "translation": "还有什么\n我们能为您效劳的吗？",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_script_0424_0003",
+    "original": "また　どうぞ！",
+    "translation": "欢迎再次光临！",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_script_0424_0004",
+    "original": "いらっしゃいませ！\\f\n",
+    "translation": "欢迎光临！\\f\n",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_script_0424_0005",
+    "original": "かいに　きた",
+    "translation": "购买",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_script_0424_0006",
+    "original": "うりに　きた",
+    "translation": "出售",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_script_0424_0007",
+    "original": "なんでもないです",
+    "translation": "什么也不做",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_script_0424_0008",
+    "original": "ようこそ！\nポイント　ひきかえ　コーナーへ！\\f\n\nＢＰと　けいひんを\nこうかん　しますか？",
+    "translation": "您好！\n这里是点数兑换柜台！\\f\n\n要用ＢＰ兑换\n奖品吗？",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_script_0424_0009",
+    "original": "ＢＰを　ためて\nまた　おこしくださいね！",
+    "translation": "请下次攒够ＢＰ后\n再来哦！",
+    "index": 9
+  }
+]

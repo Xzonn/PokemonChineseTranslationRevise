@@ -1,0 +1,152 @@
+[
+  {
+    "key": "BW_messages_common_0173_0000",
+    "original": "[FF00,0002]じてんしゃ[FF00,0000]",
+    "translation": "[FF00,0002]じてんしゃ[FF00,0000]",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0173_0001",
+    "original": "[FF00,0002]タウンマップ[FF00,0000]",
+    "translation": "[FF00,0002]タウンマップ[FF00,0000]",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0173_0002",
+    "original": "[FF00,0002]バトルレコーダー[FF00,0000]",
+    "translation": "[FF00,0002]バトルレコーダー[FF00,0000]",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0173_0003",
+    "original": "[FF00,0002]ともだちてちょう[FF00,0000]",
+    "translation": "[FF00,0002]ともだちてちょう[FF00,0000]",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0173_0004",
+    "original": "[FF00,0002]すごいつりざお[FF00,0000]",
+    "translation": "[FF00,0002]すごいつりざお[FF00,0000]",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0173_0005",
+    "original": "[FF00,0002]ダウジングマシン[FF00,0000]",
+    "translation": "[FF00,0002]ダウジングマシン[FF00,0000]",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0173_0006",
+    "original": "[FF00,0002]グラシデアのはな[FF00,0000]",
+    "translation": "[FF00,0002]グラシデアのはな[FF00,0000]",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0173_0007",
+    "original": "ポケモンじょうほう[FF00,0001]＞[FF00,0000]ステータス",
+    "translation": "ポケモンじょうほう[FF00,0001]＞[FF00,0000]ステータス",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0173_0008",
+    "original": "ポケモンじょうほう[FF00,0001]＞[FF00,0000]のうりょく",
+    "translation": "ポケモンじょうほう[FF00,0001]＞[FF00,0000]のうりょく",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0173_0009",
+    "original": "ポケモンじょうほう[FF00,0001]＞[FF00,0000]きねんリボン",
+    "translation": "ポケモンじょうほう[FF00,0001]＞[FF00,0000]きねんリボン",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0173_0010",
+    "original": "バッグ[FF00,0001]＞[FF00,0000]どうぐ",
+    "translation": "バッグ[FF00,0001]＞[FF00,0000]どうぐ",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0173_0011",
+    "original": "バッグ[FF00,0001]＞[FF00,0000]かいふく",
+    "translation": "バッグ[FF00,0001]＞[FF00,0000]かいふく",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0173_0012",
+    "original": "バッグ[FF00,0001]＞[FF00,0000]わざマシン",
+    "translation": "バッグ[FF00,0001]＞[FF00,0000]わざマシン",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0173_0013",
+    "original": "バッグ[FF00,0001]＞[FF00,0000]きのみ",
+    "translation": "バッグ[FF00,0001]＞[FF00,0000]きのみ",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0173_0014",
+    "original": "バッグ[FF00,0001]＞[FF00,0000]たいせつなもの",
+    "translation": "バッグ[FF00,0001]＞[FF00,0000]たいせつなもの",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0173_0015",
+    "original": "ずかん[FF00,0001]＞[FF00,0000]リスト",
+    "translation": "ずかん[FF00,0001]＞[FF00,0000]リスト",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0173_0016",
+    "original": "ずかん[FF00,0001]＞[FF00,0000]けんさく",
+    "translation": "ずかん[FF00,0001]＞[FF00,0000]けんさく",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0173_0017",
+    "original": "ずかん[FF00,0001]＞[FF00,0000]せつめい",
+    "translation": "ずかん[FF00,0001]＞[FF00,0000]せつめい",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0173_0018",
+    "original": "ずかん[FF00,0001]＞[FF00,0000]ぶんぷ",
+    "translation": "ずかん[FF00,0001]＞[FF00,0000]ぶんぷ",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0173_0019",
+    "original": "ずかん[FF00,0001]＞[FF00,0000]なきごえ　",
+    "translation": "ずかん[FF00,0001]＞[FF00,0000]なきごえ　",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0173_0020",
+    "original": "ずかん[FF00,0001]＞[FF00,0000]すがた",
+    "translation": "ずかん[FF00,0001]＞[FF00,0000]すがた",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0173_0021",
+    "original": "トレーナーカード[FF00,0001]＞[FF00,0000]ぜんめん",
+    "translation": "トレーナーカード[FF00,0001]＞[FF00,0000]ぜんめん",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0173_0022",
+    "original": "トレーナーカード[FF00,0001]＞[FF00,0000]うらめん",
+    "translation": "トレーナーカード[FF00,0001]＞[FF00,0000]うらめん",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0173_0023",
+    "original": "トレーナーカード[FF00,0001]＞[FF00,0000]ジムバッジ",
+    "translation": "トレーナーカード[FF00,0001]＞[FF00,0000]ジムバッジ",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0173_0024",
+    "original": "せってい",
+    "translation": "せってい",
+    "index": 24
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "key": "BW_messages_common_0084_0000",
+    "original": "てもち",
+    "translation": "同行",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0084_0001",
+    "original": "バトルボックス",
+    "translation": "对战盒子",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0084_0002",
+    "original": "やめる",
+    "translation": "取消",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0084_0003",
+    "original": "てもちか　バトルボックスの\nどちらを　つかうか　えらんでください",
+    "translation": "请选择使用同行的\n还是对战盒子中的宝可梦。",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0084_0004",
+    "original": "L[0202,0000]",
+    "translation": "L[0202,0000]",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0084_0005",
+    "original": "[FF00,0002]♂[FF00,0000]",
+    "translation": "[FF00,0002]♂[FF00,0000]",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0084_0006",
+    "original": "[FF00,0001]♀[FF00,0000]",
+    "translation": "[FF00,0001]♀[FF00,0000]",
+    "index": 6
+  }
+]

@@ -1,0 +1,422 @@
+[
+  {
+    "key": "B2W2_messages_common_0029_0000",
+    "original": "Ｘボタン",
+    "translation": "Ｘ键",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0029_0001",
+    "original": "ＳＥＬＥＣＴ",
+    "translation": "ＳＥＬＥＣＴ",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0029_0002",
+    "original": "Ｂボタン",
+    "translation": "Ｂ键",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0029_0003",
+    "original": "らくがきツールを　つかう",
+    "translation": "使用涂鸦功能",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0029_0004",
+    "original": "がぞうを　とめる",
+    "translation": "停止画像",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0029_0005",
+    "original": "らくがきを　やめる",
+    "translation": "停止涂鸦",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0029_0006",
+    "original": "ペンサイズを　へんこう",
+    "translation": "改变画笔大小",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0029_0007",
+    "original": "いろを　スポイト",
+    "translation": "取色",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0029_0008",
+    "original": "けしゴムに　へんこう",
+    "translation": "切换至橡皮",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0029_0009",
+    "original": "らくがきツールを　とじる",
+    "translation": "关闭涂鸦功能",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0029_0010",
+    "original": "スタンプ",
+    "translation": "印章",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0029_0011",
+    "original": "らくがきモード",
+    "translation": "涂鸦模式",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0029_0012",
+    "original": "ＲＥＣ",
+    "translation": "ＲＥＣ",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0029_0013",
+    "original": "らくがき",
+    "translation": "涂鸦",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0029_0014",
+    "original": "ＩＤ[0204,0000]",
+    "translation": "ＩＤ[0204,0000]",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0029_0015",
+    "original": "―／―",
+    "translation": "―／―",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0029_0016",
+    "original": "[0200,0000]／４",
+    "translation": "[0200,0000]／４",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0029_0017",
+    "original": "ともだちを　えらんでください",
+    "translation": "请选择朋友",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0029_0018",
+    "original": "ともだちを　よびだす",
+    "translation": "呼叫朋友",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0029_0019",
+    "original": "さんかする",
+    "translation": "参加",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0029_0020",
+    "original": "ともだちを　よびだしちゅう！",
+    "translation": "正在呼叫朋友！",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0029_0021",
+    "original": "ともだちを　よびだしちゅう・",
+    "translation": "正在呼叫朋友・",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0029_0022",
+    "original": "ともだちを　よびだしちゅう・・",
+    "translation": "正在呼叫朋友・・",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0029_0023",
+    "original": "ともだちを　よびだしちゅう・・・",
+    "translation": "正在呼叫朋友・・・",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0029_0024",
+    "original": "せつぞくちゅう！",
+    "translation": "连接中！",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0029_0025",
+    "original": "せつぞくちゅう・",
+    "translation": "连接中・",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0029_0026",
+    "original": "せつぞくちゅう・・",
+    "translation": "连接中・・",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0029_0027",
+    "original": "せつぞくちゅう・・・",
+    "translation": "连接中・・・",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0029_0028",
+    "original": "ともだちを　さがしています！",
+    "translation": "寻找朋友！",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0029_0029",
+    "original": "ともだちを　さがしています・",
+    "translation": "寻找朋友・",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0029_0030",
+    "original": "ともだちを　さがしています・・",
+    "translation": "寻找朋友・・",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0029_0031",
+    "original": "ともだちを　さがしています・・・",
+    "translation": "寻找朋友・・・",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0029_0032",
+    "original": "ライブキャスターを\nしゅうりょう　しますか？",
+    "translation": "是否结束\n实况转播器？",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0029_0033",
+    "original": "リーダーが　やめると　かいさんに\nなりますが　よろしいですか？",
+    "translation": "若队长离开，队伍就会解散，\n是否要离开？",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0029_0034",
+    "original": "はい",
+    "translation": "是",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0029_0035",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0029_0036",
+    "original": "リーダーが　しゅうりょうしたので　\nかいさんします",
+    "translation": "由于队长离开，队伍解散。",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0029_0037",
+    "original": "あいてが　しゅうりょうしたので　\nかいさんします",
+    "translation": "由于对手离开，队伍解散。",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0029_0038",
+    "original": "メンバーが　いなくなったので\nしゅうりょうします",
+    "translation": "由于队员离开了，\n就此结束。",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0029_0039",
+    "original": "よびだしに　しっぱいしました",
+    "translation": "呼叫失败。",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0029_0040",
+    "original": "せつぞくに　しっぱいしました",
+    "translation": "连接失败。",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0029_0041",
+    "original": "ペアレンタルコントロールの\nせっていにより　しゃしんデータの\nそうじゅしんが\nせいげん　されています\nがぞうを　だしたいときは\nほんたいせっていで\nせいげんを　かいじょ　してください",
+    "translation": "照片数据的传送已被\n家长监控的\n设定限制。\n传送画像时，\n请在主机设定中\n解除限制。",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0029_0042",
+    "original": "あいての　しゅうりょうを　まっています",
+    "translation": "正在等待对方结束。",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0029_0043",
+    "original": "ただいま　『[011C,0000]』の\nさんかしゃを　ぼしゅうちゅうです！\nしめきりまで　あと[0201,0001]びょうです！",
+    "translation": "现在“[011C,0000]”的\n参加者招募中！\n离截止还有[0201,0001]秒！",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0029_0044",
+    "original": "『[011C,0000]』の\nかいしまで　しばらくおまちください",
+    "translation": "离“[011C,0000]”\n开始还有段时间，请稍等。",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0029_0045",
+    "original": "『[011C,0000]』が\nちゅうし　されました",
+    "translation": "“[011C,0000]”\n中止了。",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0029_0046",
+    "original": "[0100,0000]さんから\n『[011C,0001]』の　おさそいが\nきています　さんかしますか？",
+    "translation": "[0100,0000]邀请你\n参加“[011C,0001]”，\n是否接受邀请？",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0029_0047",
+    "original": "『[011C,0000]』の\nさんかを　ことわりました\nゲームを　ちゅうし　します",
+    "translation": "拒绝参加\n“[011C,0000]”，\n游戏中止。",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0029_0048",
+    "original": "ゲームに　しようする　しゃしんを\n３まい　さつえいします",
+    "translation": "将拍摄3张用于\n游戏的照片。",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0029_0049",
+    "original": "[0200,0000]まいめの　しゃしんを\nさつえいします",
+    "translation": "正在拍摄第[0200,0000]张\n照片。",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0029_0050",
+    "original": "すました　おかおで……",
+    "translation": "毫不在意的样子……",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0029_0051",
+    "original": "えがおで　スマイル……",
+    "translation": "面带笑脸……",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_common_0029_0052",
+    "original": "こまった　おかおで……",
+    "translation": "困扰的样子……",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_common_0029_0053",
+    "original": "びっくり　おどろきがおで……",
+    "translation": "惊讶的样子……",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_common_0029_0054",
+    "original": "ゲームに　しようする　かおを\nえらびます",
+    "translation": "请选择游戏中\n使用的表情。",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_common_0029_0055",
+    "original": "よーい……\nスタート！",
+    "translation": "好……\n开始！",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_common_0029_0056",
+    "original": "ほかの　ひとの　じゅんびが\nおわるまで　おまちください",
+    "translation": "请等待\n其他人开始。",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_common_0029_0057",
+    "original": "じゅんびが　ととのいました！\nそれでは　ゲーム　スタートです！",
+    "translation": "已经准备好了哟！\n那么游戏马上要开始喽！",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_common_0029_0058",
+    "original": "[011C,0000]いろの　ふうせんを　タッチして\nたくさんの　ふうせんを　キャッチしよう！\nほかのいろを　タッチすると　げんてんだぞ！",
+    "translation": "戳[011C,0000]色的气球，\n看清这些气球！\n戳到其它颜色的会扣分！",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_common_0029_0059",
+    "original": "タッチスクリーンを　こうごに　タッチ！\nふうせんに　くうきを　いれて\nたくさん　はれつさせよう！",
+    "translation": "触摸屏两边顺次点击！\n给气球充气，\n让气球被冲爆吧！",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_common_0029_0060",
+    "original": "もういちど\n『[011C,0000]』を　\nあそびますか？",
+    "translation": "要再玩一次\n“[011C,0000]”吗？",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_common_0029_0061",
+    "original": "バルーンキャッチ",
+    "translation": "戳气球",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_common_0029_0062",
+    "original": "バルーンスマッシュ",
+    "translation": "吹气球",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_common_0029_0063",
+    "original": "ゲームルール",
+    "translation": "游戏规则",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_common_0029_0064",
+    "original": "ちゅうし",
+    "translation": "中止",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_common_0029_0065",
+    "original": "[0202,0000]",
+    "translation": "[0202,0000]",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_common_0029_0066",
+    "original": "あか",
+    "translation": "红",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_common_0029_0067",
+    "original": "あお",
+    "translation": "蓝",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_common_0029_0068",
+    "original": "き",
+    "translation": "黄",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_common_0029_0069",
+    "original": "みどり",
+    "translation": "绿",
+    "index": 69
+  }
+]

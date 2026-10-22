@@ -1,0 +1,62 @@
+[
+  {
+    "key": "BW_messages_script_0427_0000",
+    "original": "[0101,0000]は\nいきいきと　うごきまわっている！",
+    "translation": "[0101,0000]\n精力充沛，跑来跑去！",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_script_0427_0001",
+    "original": "[0101,0000]は　[0100,0001]に\nあえて　うれしそうに　している\\f\n",
+    "translation": "[0101,0000]遇到了[0100,0001]，\n好像很开心的样子。\\f\n",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_script_0427_0002",
+    "original": "[0101,0000]は　[0100,0001]の\nなかまに　なりたそうに　している……\\f\n",
+    "translation": "[0101,0000]似乎想成为\n[0100,0001]的同伴……\\f\n",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_script_0427_0003",
+    "original": "なかまに　しますか？",
+    "translation": "要让它成为同伴吗？",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_script_0427_0004",
+    "original": "[0101,0000]に　もりのおくへ\nいどうして　もらいますか？",
+    "translation": "要将[0101,0000]移动到\n森林深处吗？",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_script_0427_0005",
+    "original": "もりのおくは　いっぱい　だったので\n[0101,0000]は　いどう　できなかった！",
+    "translation": "森林深处已经满了，\n无法将[0101,0000]移动过去！",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_script_0427_0006",
+    "original": "[0101,0000]に　もりのひろばへ\nいどうして　もらいますか？",
+    "translation": "要将[0101,0000]移动到\n森林广场吗？",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_script_0427_0007",
+    "original": "もりのひろばは　いっぱい　だったので\n[0101,0000]は　いどう　できなかった！",
+    "translation": "森林广场已经满了，\n无法将[0101,0000]移动过去！",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_script_0427_0008",
+    "original": "[0101,0000]が\nもりのおくへ　いどうした！\\f\n",
+    "translation": "[0101,0000]\n去森林深处了！\\f\n",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_script_0427_0009",
+    "original": "[0101,0000]が\nもりのひろばへ　いどうした！\\f\n",
+    "translation": "[0101,0000]\n去森林广场了！\\f\n",
+    "index": 9
+  }
+]

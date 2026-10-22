@@ -1,0 +1,704 @@
+[
+  {
+    "key": "BW_messages_common_0089_0000",
+    "original": "－－－－－－－－－－",
+    "translation": "－－－－－－－－－－",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0089_0001",
+    "original": "なぞのばしょ",
+    "translation": "神秘的地方",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0089_0002",
+    "original": "とおいばしょ",
+    "translation": "遥远的地方",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0089_0003",
+    "original": "[0100,0000]の[0105,0001]",
+    "translation": "[0100,0000]的[0105,0001]",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0089_0004",
+    "original": "カノコタウン",
+    "translation": "鹿子镇",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0089_0005",
+    "original": "カラクサタウン",
+    "translation": "唐草镇",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0089_0006",
+    "original": "サンヨウシティ",
+    "translation": "三曜市",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0089_0007",
+    "original": "シッポウシティ",
+    "translation": "七宝市",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0089_0008",
+    "original": "ヒウンシティ",
+    "translation": "飞云市",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0089_0009",
+    "original": "ライモンシティ",
+    "translation": "雷文市",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0089_0010",
+    "original": "ホドモエシティ",
+    "translation": "帆巴市",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0089_0011",
+    "original": "フキヨセシティ",
+    "translation": "吹寄市",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0089_0012",
+    "original": "セッカシティ",
+    "translation": "雪花市",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0089_0013",
+    "original": "ソウリュウシティ",
+    "translation": "双龙市",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0089_0014",
+    "original": "１ばんどうろ",
+    "translation": "１号道路",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0089_0015",
+    "original": "２ばんどうろ",
+    "translation": "２号道路",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0089_0016",
+    "original": "３ばんどうろ",
+    "translation": "３号道路",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0089_0017",
+    "original": "４ばんどうろ",
+    "translation": "４号道路",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0089_0018",
+    "original": "５ばんどうろ",
+    "translation": "５号道路",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0089_0019",
+    "original": "６ばんどうろ",
+    "translation": "６号道路",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0089_0020",
+    "original": "７ばんどうろ",
+    "translation": "７号道路",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0089_0021",
+    "original": "８ばんどうろ",
+    "translation": "８号道路",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0089_0022",
+    "original": "９ばんどうろ",
+    "translation": "９号道路",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0089_0023",
+    "original": "１０ばんどうろ",
+    "translation": "１０号道路",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0089_0024",
+    "original": "１１ばんどうろ",
+    "translation": "１１号道路",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_common_0089_0025",
+    "original": "１２ばんどうろ",
+    "translation": "１２号道路",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_common_0089_0026",
+    "original": "１３ばんどうろ",
+    "translation": "１３号道路",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_common_0089_0027",
+    "original": "１４ばんどうろ",
+    "translation": "１４号道路",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_common_0089_0028",
+    "original": "１５ばんどうろ",
+    "translation": "１５号道路",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_common_0089_0029",
+    "original": "１６ばんどうろ",
+    "translation": "１６号道路",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_common_0089_0030",
+    "original": "１７ばんすいどう",
+    "translation": "１７号水路",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_common_0089_0031",
+    "original": "１８ばんどうろ",
+    "translation": "１８号道路",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_common_0089_0032",
+    "original": "ゆめのあとち",
+    "translation": "梦的遗址",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_common_0089_0033",
+    "original": "ヤグルマのもり",
+    "translation": "矢车森林",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_common_0089_0034",
+    "original": "リゾートデザート",
+    "translation": "沙漠地带度假地",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_common_0089_0035",
+    "original": "こだいのしろ",
+    "translation": "古代城堡",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_common_0089_0036",
+    "original": "れいとうコンテナ",
+    "translation": "冷冻仓库",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_common_0089_0037",
+    "original": "でんきいしのほらあな",
+    "translation": "电石洞穴",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_common_0089_0038",
+    "original": "ネジやま",
+    "translation": "罗斯山",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_common_0089_0039",
+    "original": "リュウラセンのとう",
+    "translation": "龙螺旋之塔",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_common_0089_0040",
+    "original": "チャンピオンロード",
+    "translation": "冠军之路",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_common_0089_0041",
+    "original": "カゴメタウン",
+    "translation": "笼目镇",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_common_0089_0042",
+    "original": "サザナミタウン",
+    "translation": "涟漪镇",
+    "index": 42
+  },
+  {
+    "key": "BW_messages_common_0089_0043",
+    "original": "カナワタウン",
+    "translation": "金轮镇",
+    "index": 43
+  },
+  {
+    "key": "BW_messages_common_0089_0044",
+    "original": "ポケモンリーグ",
+    "translation": "宝可梦联盟",
+    "index": 44
+  },
+  {
+    "key": "BW_messages_common_0089_0045",
+    "original": "Ｎのしろ",
+    "translation": "Ｎ的城堡",
+    "index": 45
+  },
+  {
+    "key": "BW_messages_common_0089_0046",
+    "original": "ロイヤルイッシュごう",
+    "translation": "皇家合众号",
+    "index": 46
+  },
+  {
+    "key": "BW_messages_common_0089_0047",
+    "original": "ギアステーション",
+    "translation": "齿轮站",
+    "index": 47
+  },
+  {
+    "key": "BW_messages_common_0089_0048",
+    "original": "バトルサブウェイ",
+    "translation": "对战地铁",
+    "index": 48
+  },
+  {
+    "key": "BW_messages_common_0089_0049",
+    "original": "ミュージカルホール",
+    "translation": "音乐剧会馆",
+    "index": 49
+  },
+  {
+    "key": "BW_messages_common_0089_0050",
+    "original": "ブラックシティ",
+    "translation": "黑色市",
+    "index": 50
+  },
+  {
+    "key": "BW_messages_common_0089_0051",
+    "original": "ホワイトフォレスト",
+    "translation": "白色森林",
+    "index": 51
+  },
+  {
+    "key": "BW_messages_common_0089_0052",
+    "original": "ユナイテッドタワー",
+    "translation": "联合塔",
+    "index": 52
+  },
+  {
+    "key": "BW_messages_common_0089_0053",
+    "original": "ちかすいみゃくのあな",
+    "translation": "地下水脉之穴",
+    "index": 53
+  },
+  {
+    "key": "BW_messages_common_0089_0054",
+    "original": "フキヨセのほらあな",
+    "translation": "吹寄洞穴",
+    "index": 54
+  },
+  {
+    "key": "BW_messages_common_0089_0055",
+    "original": "しさくのはら",
+    "translation": "思索之原",
+    "index": 55
+  },
+  {
+    "key": "BW_messages_common_0089_0056",
+    "original": "タワーオブヘブン",
+    "translation": "天堂之塔",
+    "index": 56
+  },
+  {
+    "key": "BW_messages_common_0089_0057",
+    "original": "セッカのしつげん",
+    "translation": "雪花湿地",
+    "index": 57
+  },
+  {
+    "key": "BW_messages_common_0089_0058",
+    "original": "ショッピングモール",
+    "translation": "购物广场",
+    "index": 58
+  },
+  {
+    "key": "BW_messages_common_0089_0059",
+    "original": "しゅぎょうのいわや",
+    "translation": "修行岩洞",
+    "index": 59
+  },
+  {
+    "key": "BW_messages_common_0089_0060",
+    "original": "シフトファクトリー",
+    "translation": "传送工厂",
+    "index": 60
+  },
+  {
+    "key": "BW_messages_common_0089_0061",
+    "original": "ジャイアントホール",
+    "translation": "巨人洞窟",
+    "index": 61
+  },
+  {
+    "key": "BW_messages_common_0089_0062",
+    "original": "リバティガーデンとう",
+    "translation": "自由庭园岛",
+    "index": 62
+  },
+  {
+    "key": "BW_messages_common_0089_0063",
+    "original": "Ｐ２ラボ",
+    "translation": "Ｐ２实验室",
+    "index": 63
+  },
+  {
+    "key": "BW_messages_common_0089_0064",
+    "original": "スカイアローブリッジ",
+    "translation": "天箭桥",
+    "index": 64
+  },
+  {
+    "key": "BW_messages_common_0089_0065",
+    "original": "ホドモエのはねばし",
+    "translation": "帆巴吊桥",
+    "index": 65
+  },
+  {
+    "key": "BW_messages_common_0089_0066",
+    "original": "シリンダーブリッジ",
+    "translation": "圆筒桥",
+    "index": 66
+  },
+  {
+    "key": "BW_messages_common_0089_0067",
+    "original": "ビレッジブリッジ",
+    "translation": "村庄桥",
+    "index": 67
+  },
+  {
+    "key": "BW_messages_common_0089_0068",
+    "original": "ワンダーブリッジ",
+    "translation": "奇幻桥",
+    "index": 68
+  },
+  {
+    "key": "BW_messages_common_0089_0069",
+    "original": "ハイリンク",
+    "translation": "连入",
+    "index": 69
+  },
+  {
+    "key": "BW_messages_common_0089_0070",
+    "original": "ほうじょうのやしろ",
+    "translation": "丰饶之社",
+    "index": 70
+  },
+  {
+    "key": "BW_messages_common_0089_0071",
+    "original": "サザナミわん",
+    "translation": "涟漪湾",
+    "index": 71
+  },
+  {
+    "key": "BW_messages_common_0089_0072",
+    "original": "まよいのもり",
+    "translation": "迷幻森林",
+    "index": 72
+  },
+  {
+    "key": "BW_messages_common_0089_0073",
+    "original": "しれんのむろ",
+    "translation": "试炼之室",
+    "index": 73
+  },
+  {
+    "key": "BW_messages_common_0089_0074",
+    "original": "しるべのま",
+    "translation": "引导之间",
+    "index": 74
+  },
+  {
+    "key": "BW_messages_common_0089_0075",
+    "original": "ハイリンクのもり",
+    "translation": "连入之森",
+    "index": 75
+  },
+  {
+    "key": "BW_messages_common_0089_0076",
+    "original": "ライモンシティ",
+    "translation": "雷文市",
+    "index": 76
+  },
+  {
+    "key": "BW_messages_common_0089_0077",
+    "original": "ホドモエシティ",
+    "translation": "帆巴市",
+    "index": 77
+  },
+  {
+    "key": "BW_messages_common_0089_0078",
+    "original": "フキヨセシティ",
+    "translation": "吹寄市",
+    "index": 78
+  },
+  {
+    "key": "BW_messages_common_0089_0079",
+    "original": "セッカシティ",
+    "translation": "雪花市",
+    "index": 79
+  },
+  {
+    "key": "BW_messages_common_0089_0080",
+    "original": "ソウリュウシティ",
+    "translation": "双龙市",
+    "index": 80
+  },
+  {
+    "key": "BW_messages_common_0089_0081",
+    "original": "カノコタウン",
+    "translation": "鹿子镇",
+    "index": 81
+  },
+  {
+    "key": "BW_messages_common_0089_0082",
+    "original": "ホワイトフォレスト",
+    "translation": "白色森林",
+    "index": 82
+  },
+  {
+    "key": "BW_messages_common_0089_0083",
+    "original": "ブラックシティ",
+    "translation": "黑色市",
+    "index": 83
+  },
+  {
+    "key": "BW_messages_common_0089_0084",
+    "original": "れいとうコンテナ",
+    "translation": "冷冻仓库",
+    "index": 84
+  },
+  {
+    "key": "BW_messages_common_0089_0085",
+    "original": "でんきいしのほらあな",
+    "translation": "电石洞穴",
+    "index": 85
+  },
+  {
+    "key": "BW_messages_common_0089_0086",
+    "original": "ネジやま",
+    "translation": "罗斯山",
+    "index": 86
+  },
+  {
+    "key": "BW_messages_common_0089_0087",
+    "original": "リュウラセンのとう",
+    "translation": "龙螺旋之塔",
+    "index": 87
+  },
+  {
+    "key": "BW_messages_common_0089_0088",
+    "original": "ジャイアントホール",
+    "translation": "巨人洞窟",
+    "index": 88
+  },
+  {
+    "key": "BW_messages_common_0089_0089",
+    "original": "ホドモエのはねばし",
+    "translation": "帆巴吊桥",
+    "index": 89
+  },
+  {
+    "key": "BW_messages_common_0089_0090",
+    "original": "シリンダーブリッジ",
+    "translation": "圆筒桥",
+    "index": 90
+  },
+  {
+    "key": "BW_messages_common_0089_0091",
+    "original": "ビレッジブリッジ",
+    "translation": "村庄桥",
+    "index": 91
+  },
+  {
+    "key": "BW_messages_common_0089_0092",
+    "original": "ワンダーブリッジ",
+    "translation": "奇幻桥",
+    "index": 92
+  },
+  {
+    "key": "BW_messages_common_0089_0093",
+    "original": "５ばんどうろ",
+    "translation": "５号道路",
+    "index": 93
+  },
+  {
+    "key": "BW_messages_common_0089_0094",
+    "original": "６ばんどうろ",
+    "translation": "６号道路",
+    "index": 94
+  },
+  {
+    "key": "BW_messages_common_0089_0095",
+    "original": "７ばんどうろ",
+    "translation": "７号道路",
+    "index": 95
+  },
+  {
+    "key": "BW_messages_common_0089_0096",
+    "original": "８ばんどうろ",
+    "translation": "８号道路",
+    "index": 96
+  },
+  {
+    "key": "BW_messages_common_0089_0097",
+    "original": "９ばんどうろ",
+    "translation": "９号道路",
+    "index": 97
+  },
+  {
+    "key": "BW_messages_common_0089_0098",
+    "original": "１１ばんどうろ",
+    "translation": "１１号道路",
+    "index": 98
+  },
+  {
+    "key": "BW_messages_common_0089_0099",
+    "original": "１２ばんどうろ",
+    "translation": "１２号道路",
+    "index": 99
+  },
+  {
+    "key": "BW_messages_common_0089_0100",
+    "original": "１３ばんどうろ",
+    "translation": "１３号道路",
+    "index": 100
+  },
+  {
+    "key": "BW_messages_common_0089_0101",
+    "original": "１４ばんどうろ",
+    "translation": "１４号道路",
+    "index": 101
+  },
+  {
+    "key": "BW_messages_common_0089_0102",
+    "original": "１５ばんどうろ",
+    "translation": "１５号道路",
+    "index": 102
+  },
+  {
+    "key": "BW_messages_common_0089_0103",
+    "original": "１６ばんどうろ",
+    "translation": "１６号道路",
+    "index": 103
+  },
+  {
+    "key": "BW_messages_common_0089_0104",
+    "original": "カゴメタウン",
+    "translation": "笼目镇",
+    "index": 104
+  },
+  {
+    "key": "BW_messages_common_0089_0105",
+    "original": "サザナミタウン",
+    "translation": "涟漪镇",
+    "index": 105
+  },
+  {
+    "key": "BW_messages_common_0089_0106",
+    "original": "カラクサゲート",
+    "translation": "唐草门口",
+    "index": 106
+  },
+  {
+    "key": "BW_messages_common_0089_0107",
+    "original": "サザナミゲート",
+    "translation": "涟漪门口",
+    "index": 107
+  },
+  {
+    "key": "BW_messages_common_0089_0108",
+    "original": "シッポウゲート",
+    "translation": "七宝门口",
+    "index": 108
+  },
+  {
+    "key": "BW_messages_common_0089_0109",
+    "original": "ヒウンゲート",
+    "translation": "飞云门口",
+    "index": 109
+  },
+  {
+    "key": "BW_messages_common_0089_0110",
+    "original": "ライモンゲート",
+    "translation": "雷文门口",
+    "index": 110
+  },
+  {
+    "key": "BW_messages_common_0089_0111",
+    "original": "ソウリュウゲート",
+    "translation": "双龙门口",
+    "index": 111
+  },
+  {
+    "key": "BW_messages_common_0089_0112",
+    "original": "ブラックゲート",
+    "translation": "黑色门口",
+    "index": 112
+  },
+  {
+    "key": "BW_messages_common_0089_0113",
+    "original": "ホワイトゲート",
+    "translation": "白色门口",
+    "index": 113
+  },
+  {
+    "key": "BW_messages_common_0089_0114",
+    "original": "ブリッジゲート",
+    "translation": "桥梁门口",
+    "index": 114
+  },
+  {
+    "key": "BW_messages_common_0089_0115",
+    "original": "ロードゲート",
+    "translation": "道路门口",
+    "index": 115
+  },
+  {
+    "key": "BW_messages_common_0089_0116",
+    "original": "かいていいせき",
+    "translation": "海底遗迹",
+    "index": 116
+  }
+]

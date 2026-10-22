@@ -1,0 +1,416 @@
+[
+  {
+    "key": "BW_messages_common_0211_0000",
+    "original": "ともだち　てちょう",
+    "translation": "朋友手册",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0211_0001",
+    "original": "ともだちリストを　みる",
+    "translation": "查看好友列表",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0211_0002",
+    "original": "ともだちコードを　とうろく",
+    "translation": "登录好友编号",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0211_0003",
+    "original": "[0100,0000]の　ともだちコード",
+    "translation": "[0100,0000]的好友编号",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0211_0004",
+    "original": "とじる",
+    "translation": "关闭",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0211_0005",
+    "original": "ともだちリスト",
+    "translation": "好友列表",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0211_0006",
+    "original": "[0100,0000]",
+    "translation": "[0100,0000]",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0211_0007",
+    "original": "[BD02]もどる",
+    "translation": "[BD02]返回",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0211_0008",
+    "original": "くわしく　みる",
+    "translation": "详细信息",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0211_0009",
+    "original": "なまえを　かきかえる",
+    "translation": "改变名字",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0211_0010",
+    "original": "さくじょ　する",
+    "translation": "删除",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0211_0011",
+    "original": "やめる",
+    "translation": "取消",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0211_0012",
+    "original": "[0100,0000]の　データを\nどうしますか？",
+    "translation": "要如何处理[0100,0000]的\n数据？",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0211_0013",
+    "original": "[0100,0000]との　きろく",
+    "translation": "和[0100,0000]的记录",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0211_0014",
+    "original": "[BD02]Ａ：まえの　がめんに　もどります",
+    "translation": "[BD02]Ａ：返回前面的画面",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0211_0015",
+    "original": "グループ",
+    "translation": "分组",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0211_0016",
+    "original": "[0100,0000]",
+    "translation": "[0100,0000]",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0211_0017",
+    "original": "[BD02][0100,0000]",
+    "translation": "[BD02][0100,0000]",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0211_0018",
+    "original": "[BD02][0201,0000]／[0201,0001]",
+    "translation": "[BD02][0201,0000]／[0201,0001]",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0211_0019",
+    "original": "たいせんせいせき",
+    "translation": "对战成绩",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0211_0020",
+    "original": "かち",
+    "translation": "胜利",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0211_0021",
+    "original": "まけ",
+    "translation": "失败",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0211_0022",
+    "original": "[BD03,0000][0203,0000]",
+    "translation": "[BD03,0000][0203,0000]",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0211_0023",
+    "original": "ポケモンこうかん",
+    "translation": "宝可梦交换",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0211_0024",
+    "original": "[BD03,0000][0203,0000]",
+    "translation": "[BD03,0000][0203,0000]",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_common_0211_0025",
+    "original": "りょうりかいすう",
+    "translation": "料理次数",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_common_0211_0026",
+    "original": "[0203,0000]",
+    "translation": "[0203,0000]",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_common_0211_0027",
+    "original": "さいごにあそんだひづけ",
+    "translation": "最后游玩日期",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_common_0211_0028",
+    "original": "[0203,0000]／[0201,0001]／[0201,0002]",
+    "translation": "[0203,0000]／[0201,0001]／[0201,0002]",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_common_0211_0029",
+    "original": "バトルタワー",
+    "translation": "对战塔",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_common_0211_0030",
+    "original": "バトルファクトリー",
+    "translation": "对战工厂",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_common_0211_0031",
+    "original": "バトルキャッスル",
+    "translation": "对战城堡",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_common_0211_0032",
+    "original": "バトルステージ",
+    "translation": "对战舞台",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_common_0211_0033",
+    "original": "バトルルーレット",
+    "translation": "对战轮盘",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_common_0211_0034",
+    "original": "ぜんかい",
+    "translation": "上回",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_common_0211_0035",
+    "original": "げんざい",
+    "translation": "现在",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_common_0211_0036",
+    "original": "さいこう",
+    "translation": "最棒",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_common_0211_0037",
+    "original": "[0203,0000]れんしょう",
+    "translation": "[0203,0000]连胜",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_common_0211_0038",
+    "original": "レベル５０",
+    "translation": "５０级",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_common_0211_0039",
+    "original": "オープンレベル",
+    "translation": "无限制",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_common_0211_0040",
+    "original": "レンタル／こうかん",
+    "translation": "租借／交换",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_common_0211_0041",
+    "original": "[BD03]キャッスルポイント",
+    "translation": "[BD03]城堡点数",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_common_0211_0042",
+    "original": "[0101,0000]の　きろく",
+    "translation": "[0101,0000]的记录",
+    "index": 42
+  },
+  {
+    "key": "BW_messages_common_0211_0043",
+    "original": "[BD03][0203,0000]かい",
+    "translation": "[BD03][0203,0000]次",
+    "index": 43
+  },
+  {
+    "key": "BW_messages_common_0211_0044",
+    "original": "[BD03][0203,0000]ＣＰ",
+    "translation": "[BD03][0203,0000]ＣＰ",
+    "index": 44
+  },
+  {
+    "key": "BW_messages_common_0211_0045",
+    "original": "[0203,0000]れんしょう",
+    "translation": "[0203,0000]连胜",
+    "index": 45
+  },
+  {
+    "key": "BW_messages_common_0211_0046",
+    "original": "[0203,0000]ゲーム　クリア",
+    "translation": "[0203,0000]清除游戏",
+    "index": 46
+  },
+  {
+    "key": "BW_messages_common_0211_0047",
+    "original": "ひろばゲームのかいすう",
+    "translation": "广场游戏的次数",
+    "index": 47
+  },
+  {
+    "key": "BW_messages_common_0211_0048",
+    "original": "ひろばミニゲーム",
+    "translation": "广场迷你游戏",
+    "index": 48
+  },
+  {
+    "key": "BW_messages_common_0211_0049",
+    "original": "[0203,0000]かい",
+    "translation": "[0203,0000]次",
+    "index": 49
+  },
+  {
+    "key": "BW_messages_common_0211_0050",
+    "original": "[0100,0000]の　ともだちコード",
+    "translation": "[0100,0000]的好友编号",
+    "index": 50
+  },
+  {
+    "key": "BW_messages_common_0211_0051",
+    "original": "[BD02]もどる",
+    "translation": "[BD02]返回",
+    "index": 51
+  },
+  {
+    "key": "BW_messages_common_0211_0052",
+    "original": "[BD02][0203,0001]　[0203,0002]　[0203,0003]",
+    "translation": "[BD02][0203,0001][0203,0002][0203,0003]",
+    "index": 52
+  },
+  {
+    "key": "BW_messages_common_0211_0053",
+    "original": "ともだちコードを　おしえあうと\nＷｉ－Ｆｉコネクションを　つかって\nとおくのともだちと\nたいせんやこうかんが　たのしめます",
+    "translation": "交换过好友编号后，\n就可以通过Ｗｉ－Ｆｉ\n和远方的朋友\n进行对战与交换了。",
+    "index": 53
+  },
+  {
+    "key": "BW_messages_common_0211_0054",
+    "original": "ともだちコードを　もらうには\nいちど　Ｗｉ－Ｆｉコネクションに\nせつぞく　してください",
+    "translation": "要得到好友编号，\n先要连接上一次Ｗｉ－Ｆｉ。",
+    "index": 54
+  },
+  {
+    "key": "BW_messages_common_0211_0055",
+    "original": "[0203,0001]　[0203,0002]　[0203,0003]\n[0100,0000]を　とうろくします",
+    "translation": "[0203,0001][0203,0002][0203,0003]\n[0100,0000]将会进行登录。",
+    "index": 55
+  },
+  {
+    "key": "BW_messages_common_0211_0056",
+    "original": "ともだちコードが　まちがっています\n[0203,0001]　[0203,0002]　[0203,0003]",
+    "translation": "好友编号错误\n[0203,0001][0203,0002][0203,0003]。",
+    "index": 56
+  },
+  {
+    "key": "BW_messages_common_0211_0057",
+    "original": "[0100,0000]を　けします\nほんとうに　よろしいですか？",
+    "translation": "将会删除[0100,0000]，\n请问您确定吗？",
+    "index": 57
+  },
+  {
+    "key": "BW_messages_common_0211_0058",
+    "original": "ともだちリストが　いっぱい　です！",
+    "translation": "好友列表满了！",
+    "index": 58
+  },
+  {
+    "key": "BW_messages_common_0211_0059",
+    "original": "おなじ　ともだちコードが\nとうろく　されていました",
+    "translation": "相同的好友编号\n已经被登录了。",
+    "index": 59
+  },
+  {
+    "key": "BW_messages_common_0211_0060",
+    "original": "[0100,0000]の　ともだちコード\n[0203,0001]　[0203,0002]　[0203,0003]",
+    "translation": "[0100,0000]的好友编号\n[0203,0001][0203,0002][0203,0003]。",
+    "index": 60
+  },
+  {
+    "key": "BW_messages_common_0211_0061",
+    "original": "ともだちコードをみる",
+    "translation": "查看好友编号",
+    "index": 61
+  },
+  {
+    "key": "BW_messages_common_0211_0062",
+    "original": "[0100,0000]さんを　ともだちてちょう　に\nとうろく　しますか？",
+    "translation": "要将[0100,0000]添加进朋友手册吗？",
+    "index": 62
+  },
+  {
+    "key": "BW_messages_common_0211_0063",
+    "original": "ともだちリストが　いっぱい　です！\nだれか　さくじょ　しますか？",
+    "translation": "好友列表已经满了！\n要删除谁吗？",
+    "index": 63
+  },
+  {
+    "key": "BW_messages_common_0211_0064",
+    "original": "[0100,0000]さんの　とうろく　を\nあきらめますか？",
+    "translation": "要放弃登录[0100,0000]吗？",
+    "index": 64
+  },
+  {
+    "key": "BW_messages_common_0211_0065",
+    "original": "[0100,0000]の　データを\nさくじょ　しますか？",
+    "translation": "要删除\n[0100,0000]的数据吗？",
+    "index": 65
+  },
+  {
+    "key": "BW_messages_common_0211_0066",
+    "original": "はい",
+    "translation": "是",
+    "index": 66
+  },
+  {
+    "key": "BW_messages_common_0211_0067",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 67
+  },
+  {
+    "key": "BW_messages_common_0211_0068",
+    "original": "[0100,0000]さんと　いっしょに\nＷｉ－Ｆｉクラブへ　いってください",
+    "translation": "请和[0100,0000]一起去\nＷｉ－Ｆｉ俱乐部。",
+    "index": 68
+  }
+]

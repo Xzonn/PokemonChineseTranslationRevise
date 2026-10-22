@@ -1,0 +1,728 @@
+[
+  {
+    "key": "B2W2_messages_common_0417_0000",
+    "original": "[BD02]ランダムマッチ　フリーモード",
+    "translation": "[BD02]ランダムマッチ　フリーモード",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0417_0001",
+    "original": "[BD02]ランダムマッチ　レーティングモード",
+    "translation": "[BD02]ランダムマッチ　レーティングモード",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0417_0002",
+    "original": "[BD02]シングルバトル",
+    "translation": "[BD02]シングルバトル",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0417_0003",
+    "original": "[BD02]ダブルバトル",
+    "translation": "[BD02]ダブルバトル",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0417_0004",
+    "original": "[BD02]トリプルバトル",
+    "translation": "[BD02]トリプルバトル",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0417_0005",
+    "original": "[BD02]ローテーションバトル",
+    "translation": "[BD02]ローテーションバトル",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0417_0006",
+    "original": "[BD02]シューターバトル",
+    "translation": "[BD02]シューターバトル",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0417_0007",
+    "original": "[BD02][0100,0000]　のせいせき",
+    "translation": "[BD02][0100,0000]　のせいせき",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0417_0008",
+    "original": "[BD03,0000]レーティング：",
+    "translation": "[BD03,0000]レーティング：",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0417_0009",
+    "original": "[BD03,0000][0203,0000]",
+    "translation": "[BD03,0000][0203,0000]",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0417_0010",
+    "original": "[BD03,0000]たいせん　かいすう：",
+    "translation": "[BD03,0000]たいせん　かいすう：",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0417_0011",
+    "original": "[BD03,0000][0205,0000]",
+    "translation": "[BD03,0000][0205,0000]",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0417_0012",
+    "original": "[BD03,0000]かったかず：",
+    "translation": "[BD03,0000]かったかず：",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0417_0013",
+    "original": "[BD03,0000][0204,0000]",
+    "translation": "[BD03,0000][0204,0000]",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0417_0014",
+    "original": "[BD03,0000]まけたかず：",
+    "translation": "[BD03,0000]まけたかず：",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0417_0015",
+    "original": "[BD03,0000][0204,0000]",
+    "translation": "[BD03,0000][0204,0000]",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0417_0016",
+    "original": "[BD03,0000][0203,0000].[0201,0001].[0201,0002]－[0203,0003].[0201,0004].[0201,0005]",
+    "translation": "[BD03,0000][0203,0000].[0201,0001].[0201,0002]－[0203,0003].[0201,0004].[0201,0005]",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0417_0017",
+    "original": "とうろく　ポケモン",
+    "translation": "とうろく　ポケモン",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0417_0018",
+    "original": "とうろく　ポケモン",
+    "translation": "とうろく　ポケモン",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0417_0019",
+    "original": "とうろく　ポケモン",
+    "translation": "とうろく　ポケモン",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0417_0020",
+    "original": "すんでいるところ",
+    "translation": "すんでいるところ",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0417_0021",
+    "original": "あいさつ",
+    "translation": "あいさつ",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0417_0022",
+    "original": "[0124,0000]",
+    "translation": "[0124,0000]",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0417_0023",
+    "original": "[0125,0000]",
+    "translation": "[0125,0000]",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0417_0024",
+    "original": "データを　うけとっています……\nしばらく　おまちください",
+    "translation": "データを　うけとっています……\nしばらく　おまちください",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0417_0025",
+    "original": "どの　モードで\nちょうせん　しますか？",
+    "translation": "どの　モードで\nちょうせん　しますか？",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0417_0026",
+    "original": "ランダムマッチ　フリーモードを\nかいし　します\\f\n",
+    "translation": "ランダムマッチ　フリーモードを\nかいし　します\\f\n",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0417_0027",
+    "original": "フリー",
+    "translation": "フリー",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0417_0028",
+    "original": "レーティング",
+    "translation": "レーティング",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0417_0029",
+    "original": "やめる",
+    "translation": "やめる",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0417_0030",
+    "original": "ランダムマッチを\nおわりに　しますか？",
+    "translation": "ランダムマッチを\nおわりに　しますか？",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0417_0031",
+    "original": "はい",
+    "translation": "はい",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0417_0032",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0417_0033",
+    "original": "たいせん　あいてを\nさがして　います……",
+    "translation": "たいせん　あいてを\nさがして　います……",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0417_0034",
+    "original": "たいせん　あいてが\nみつかりました！",
+    "translation": "たいせん　あいてが\nみつかりました！",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0417_0035",
+    "original": "たいせん　あいてを\nさがすのを　やめますか？",
+    "translation": "たいせん　あいてを\nさがすのを　やめますか？",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0417_0036",
+    "original": "ポケモンを\nえらんで　ください",
+    "translation": "ポケモンを\nえらんで　ください",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0417_0037",
+    "original": "データを　おくっています……\nしばらく　おまちください",
+    "translation": "データを　おくっています……\nしばらく　おまちください",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0417_0038",
+    "original": "たいせんを　つづけますか？",
+    "translation": "たいせんを　つづけますか？",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0417_0039",
+    "original": "ランダムマッチを\nおわりに　しますか？",
+    "translation": "ランダムマッチを\nおわりに　しますか？",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0417_0040",
+    "original": "レポートに　かきこんでいます\nでんげんを　きらないでください",
+    "translation": "レポートに　かきこんでいます\nでんげんを　きらないでください",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0417_0041",
+    "original": "ランダムマッチ　レーティングモードを\nかいし　します\\f\n",
+    "translation": "ランダムマッチ　レーティングモードを\nかいし　します\\f\n",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0417_0042",
+    "original": "サーバー　たいきちゅう　です\nしばらく　おまちください",
+    "translation": "サーバー　たいきちゅう　です\nしばらく　おまちください",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0417_0043",
+    "original": "つうしん　たいきちゅうです……\nしばらく　おまちください",
+    "translation": "つうしん　たいきちゅうです……\nしばらく　おまちください",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0417_0044",
+    "original": "ブラック．",
+    "translation": "ブラック．",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0417_0045",
+    "original": "ホワイト．",
+    "translation": "ホワイト．",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0417_0046",
+    "original": "ポケモンバトル　Ｗｉ－Ｆｉたいかいに\nさんか　しますか？",
+    "translation": "ポケモンバトル　Ｗｉ－Ｆｉたいかいに\nさんか　しますか？",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0417_0047",
+    "original": "さんかする",
+    "translation": "さんかする",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0417_0048",
+    "original": "せつめいを　きく",
+    "translation": "せつめいを　きく",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0417_0049",
+    "original": "やめる",
+    "translation": "やめる",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0417_0050",
+    "original": "Ｗｉ－Ｆｉたいかいは\nポケモングローバルリンクで\\r\n\nとうろく　すると　さんか　できます\\f\n\nたいかいの　ルールや\nかいさい　きかんは\\f\n\nポケモングロバールリンクを\nhttp://www.pokemon-gl.com/\\r\n\nかくにん　してください\\f\n",
+    "translation": "Ｗｉ－Ｆｉたいかいは\nポケモングローバルリンクで\\r\n\nとうろく　すると　さんか　できます\\f\n\nたいかいの　ルールや\nかいさい　きかんは\\f\n\nポケモングロバールリンクを\nhttp://www.pokemon-gl.com/\\r\n\nかくにん　してください\\f\n",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0417_0051",
+    "original": "たいかいへ　さんかするのを\nやめますか？",
+    "translation": "たいかいへ　さんかするのを\nやめますか？",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_common_0417_0052",
+    "original": "はい",
+    "translation": "はい",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_common_0417_0053",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_common_0417_0054",
+    "original": "たいかい　データを\nさがしています……",
+    "translation": "たいかい　データを\nさがしています……",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_common_0417_0055",
+    "original": "ポケモングローバルリンクに\nゲームシンクＩＤコードが\\r\n\nとうろく　されていません\\f\n\nゲームシンク　せっていを　おこない\nおてもとの　パソコンで\\r\n\nポケモングローバルリンクの\\r\n\nホームページで\\r\n\nとうろくを　おこなってください\\f\n\nhttp://www.pokemon-gl.com/\\f\n",
+    "translation": "ポケモングローバルリンクに\nゲームシンクＩＤコードが\\r\n\nとうろく　されていません\\f\n\nゲームシンク　せっていを　おこない\nおてもとの　パソコンで\\r\n\nポケモングローバルリンクの\\r\n\nホームページで\\r\n\nとうろくを　おこなってください\\f\n\nhttp://www.pokemon-gl.com/\\f\n",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_common_0417_0056",
+    "original": "さんか　できる\nたいかいが　ありません\\f\n\nバトルたいかいは　\nいぜん　さんかした　たいかいには\\r\n\nさんか　できません\\f\n",
+    "translation": "さんか　できる\nたいかいが　ありません\\f\n\nバトルたいかいは　\nいぜん　さんかした　たいかいには\\r\n\nさんか　できません\\f\n",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_common_0417_0057",
+    "original": "さんか　できる　たいかいが\nみつかりませんでした\\f\n\nまた　バトルたいかいは　\nいぜん　さんかした　たいかいには\\r\n\nさんか　できません\\f\n",
+    "translation": "さんか　できる　たいかいが\nみつかりませんでした\\f\n\nまた　バトルたいかいは　\nいぜん　さんかした　たいかいには\\r\n\nさんか　できません\\f\n",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_common_0417_0058",
+    "original": "せんしゅしょうを　こうしん　します\nでんげんを　きらないで　ください",
+    "translation": "せんしゅしょうを　こうしん　します\nでんげんを　きらないで　ください",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_common_0417_0059",
+    "original": "さんか　できる　たいかいは\nげんざい　かいさい　されていません\\f\n",
+    "translation": "さんか　できる　たいかいは\nげんざい　かいさい　されていません\\f\n",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_common_0417_0060",
+    "original": "Ｗｉ－Ｆｉたいかいに　さんかするため\nデジタルせんしゅしょうを\\r\n\nこうしん　します\\f\n\nデジタルせんしゅしょうを\nうわがきしても　よろしいですか？",
+    "translation": "Ｗｉ－Ｆｉたいかいに　さんかするため\nデジタルせんしゅしょうを\\r\n\nこうしん　します\\f\n\nデジタルせんしゅしょうを\nうわがきしても　よろしいですか？",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_common_0417_0061",
+    "original": "Ｗｉ－Ｆｉたいかいに　さんかするため\nデジタルせんしゅしょうを\\r\n\nこうしん　します\\f\n\nぜんかいの　たいかいで　おこなった\nバトルボックスの　とうろくは\\r\n\nかいじょ　されます\\f\n\nデジタルせんしゅしょうを\nうわがきしても　よろしいですか？",
+    "translation": "Ｗｉ－Ｆｉたいかいに　さんかするため\nデジタルせんしゅしょうを\\r\n\nこうしん　します\\f\n\nぜんかいの　たいかいで　おこなった\nバトルボックスの　とうろくは\\r\n\nかいじょ　されます\\f\n\nデジタルせんしゅしょうを\nうわがきしても　よろしいですか？",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_common_0417_0062",
+    "original": "デジタルせんしゅしょうを\nこうしん　しないと　たいかいに\\r\n\nさんか　できません\\f\n\nこうしんを　やめますか？",
+    "translation": "デジタルせんしゅしょうを\nこうしん　しないと　たいかいに\\r\n\nさんか　できません\\f\n\nこうしんを　やめますか？",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_common_0417_0063",
+    "original": "デジタルせんしゅしょうを\nこうしん　しています\\f\n\nでんげんを　きらないでください",
+    "translation": "デジタルせんしゅしょうを\nこうしん　しています\\f\n\nでんげんを　きらないでください",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_common_0417_0064",
+    "original": "デジタルせんしゅしょうを\nこうしん　できませんでした",
+    "translation": "デジタルせんしゅしょうを\nこうしん　できませんでした",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_common_0417_0065",
+    "original": "バトルボックスの　ポケモンを\nたいかいに　とうろく　します\\f\n\nちゅうい！\nいちど　とうろく　すると\\r\n\nさんかを　かいじょ　するまで\\r\n\nバトルボックスへ　ポケモンを\\r\n\nだしいれ　できなくなります\\f\n\nバトルボックスの　ポケモンを\nとうろく　しても　よろしいですか？",
+    "translation": "バトルボックスの　ポケモンを\nたいかいに　とうろく　します\\f\n\nちゅうい！\nいちど　とうろく　すると\\r\n\nさんかを　かいじょ　するまで\\r\n\nバトルボックスへ　ポケモンを\\r\n\nだしいれ　できなくなります\\f\n\nバトルボックスの　ポケモンを\nとうろく　しても　よろしいですか？",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_common_0417_0066",
+    "original": "はい",
+    "translation": "はい",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_common_0417_0067",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_common_0417_0068",
+    "original": "とうろく　するのを\nやめますか？",
+    "translation": "とうろく　するのを\nやめますか？",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_common_0417_0069",
+    "original": "たいかいの　とうろくを\nちゅうだん　しますか？",
+    "translation": "たいかいの　とうろくを\nちゅうだん　しますか？",
+    "index": 69
+  },
+  {
+    "key": "B2W2_messages_common_0417_0070",
+    "original": "データを　おくっています……\nでんげんを　きらないでください",
+    "translation": "データを　おくっています……\nでんげんを　きらないでください",
+    "index": 70
+  },
+  {
+    "key": "B2W2_messages_common_0417_0071",
+    "original": "ポケモンに　もんだいが　あるため\nさんか　できませんでした\\f\n",
+    "translation": "ポケモンに　もんだいが　あるため\nさんか　できませんでした\\f\n",
+    "index": 71
+  },
+  {
+    "key": "B2W2_messages_common_0417_0072",
+    "original": "たいかいへの\nとうろくが　かんりょうしました！\\f\n",
+    "translation": "たいかいへの\nとうろくが　かんりょうしました！\\f\n",
+    "index": 72
+  },
+  {
+    "key": "B2W2_messages_common_0417_0073",
+    "original": "たいかいの　じょうけんを\nみたしていません\\f\n\nたいかいの　ルールを　かくにんして\nバトルボックスに　ポケモンを\\r\n\nセットしてください\\f\n",
+    "translation": "たいかいの　じょうけんを\nみたしていません\\f\n\nたいかいの　ルールを　かくにんして\nバトルボックスに　ポケモンを\\r\n\nセットしてください\\f\n",
+    "index": 73
+  },
+  {
+    "key": "B2W2_messages_common_0417_0074",
+    "original": "ポケモンバトル　Ｗｉ－Ｆｉたいかい！\nなにを　しますか？",
+    "translation": "ポケモンバトル　Ｗｉ－Ｆｉたいかい！\nなにを　しますか？",
+    "index": 74
+  },
+  {
+    "key": "B2W2_messages_common_0417_0075",
+    "original": "たいせんする",
+    "translation": "たいせんする",
+    "index": 75
+  },
+  {
+    "key": "B2W2_messages_common_0417_0076",
+    "original": "さんかを　かいじょする",
+    "translation": "さんかを　かいじょする",
+    "index": 76
+  },
+  {
+    "key": "B2W2_messages_common_0417_0077",
+    "original": "やめる",
+    "translation": "やめる",
+    "index": 77
+  },
+  {
+    "key": "B2W2_messages_common_0417_0078",
+    "original": "たいかいを　ちゅうだん　しますか？",
+    "translation": "たいかいを　ちゅうだん　しますか？",
+    "index": 78
+  },
+  {
+    "key": "B2W2_messages_common_0417_0079",
+    "original": "たいせんを　つづけますか？",
+    "translation": "たいせんを　つづけますか？",
+    "index": 79
+  },
+  {
+    "key": "B2W2_messages_common_0417_0080",
+    "original": "かいさい　きかんが　すぎました\nたいかいを　しゅうりょうします\\f\n",
+    "translation": "かいさい　きかんが　すぎました\nたいかいを　しゅうりょうします\\f\n",
+    "index": 80
+  },
+  {
+    "key": "B2W2_messages_common_0417_0081",
+    "original": "バトルボックスの　とうろくを\nかいじょ　しました\\f\n",
+    "translation": "バトルボックスの　とうろくを\nかいじょ　しました\\f\n",
+    "index": 81
+  },
+  {
+    "key": "B2W2_messages_common_0417_0082",
+    "original": "げんざい　とうろく　している\nたいかいは　ありません\\f\n",
+    "translation": "げんざい　とうろく　している\nたいかいは　ありません\\f\n",
+    "index": 82
+  },
+  {
+    "key": "B2W2_messages_common_0417_0083",
+    "original": "さんかを　かいじょすると\nおなじ　たいかいには\\r\n\nさんか　できません\\f\n\nかいじょしても　よろしいですか？",
+    "translation": "さんかを　かいじょすると\nおなじ　たいかいには\\r\n\nさんか　できません\\f\n\nかいじょしても　よろしいですか？",
+    "index": 83
+  },
+  {
+    "key": "B2W2_messages_common_0417_0084",
+    "original": "たいかいの　さんかを　かいじょ　します\nほんとうに　よろしいですか？",
+    "translation": "たいかいの　さんかを　かいじょ　します\nほんとうに　よろしいですか？",
+    "index": 84
+  },
+  {
+    "key": "B2W2_messages_common_0417_0085",
+    "original": "たいせん　あいてを\nさがして　います……",
+    "translation": "たいせん　あいてを\nさがして　います……",
+    "index": 85
+  },
+  {
+    "key": "B2W2_messages_common_0417_0086",
+    "original": "たいせん　あいてを\nさがすのを　やめますか？",
+    "translation": "たいせん　あいてを\nさがすのを　やめますか？",
+    "index": 86
+  },
+  {
+    "key": "B2W2_messages_common_0417_0087",
+    "original": "たいせん　あいてが\nみつかりました！",
+    "translation": "たいせん　あいてが\nみつかりました！",
+    "index": 87
+  },
+  {
+    "key": "B2W2_messages_common_0417_0088",
+    "original": "たいせん　けっかを\nサーバーに　おくりました\\f\n\nレーティングの　けいさんは\nすこし　じかんが　かかります\\f\n\nけいさんが　おわると\nたいせん　あいてを　さがすとき\\r\n\nせいせきに　はんえい　されます\\f\n",
+    "translation": "たいせん　けっかを\nサーバーに　おくりました\\f\n\nレーティングの　けいさんは\nすこし　じかんが　かかります\\f\n\nけいさんが　おわると\nたいせん　あいてを　さがすとき\\r\n\nせいせきに　はんえい　されます\\f\n",
+    "index": 88
+  },
+  {
+    "key": "B2W2_messages_common_0417_0089",
+    "original": "つうしん　たいきちゅう　です\nでんげんを　きらないで　ください",
+    "translation": "つうしん　たいきちゅう　です\nでんげんを　きらないで　ください",
+    "index": 89
+  },
+  {
+    "key": "B2W2_messages_common_0417_0090",
+    "original": "データを　うけとっています\nでんげんを　きらないで　ください",
+    "translation": "データを　うけとっています\nでんげんを　きらないで　ください",
+    "index": 90
+  },
+  {
+    "key": "B2W2_messages_common_0417_0091",
+    "original": "たいかい　データを\nかくにん　しています……",
+    "translation": "たいかい　データを\nかくにん　しています……",
+    "index": 91
+  },
+  {
+    "key": "B2W2_messages_common_0417_0092",
+    "original": "ポケモンバトル　Ｗｉ－Ｆｉたいかい！\nたいせんを　つづけますか？",
+    "translation": "ポケモンバトル　Ｗｉ－Ｆｉたいかい！\nたいせんを　つづけますか？",
+    "index": 92
+  },
+  {
+    "key": "B2W2_messages_common_0417_0093",
+    "original": "たいせんする",
+    "translation": "たいせんする",
+    "index": 93
+  },
+  {
+    "key": "B2W2_messages_common_0417_0094",
+    "original": "さんかを　かいじょする",
+    "translation": "さんかを　かいじょする",
+    "index": 94
+  },
+  {
+    "key": "B2W2_messages_common_0417_0095",
+    "original": "やめる",
+    "translation": "やめる",
+    "index": 95
+  },
+  {
+    "key": "B2W2_messages_common_0417_0096",
+    "original": "さんか　とうろくした　たいかいは\nげんざい　かいさい　されていません\\f\n\nたいかいの　にっていを\nかくにんして　おまちください\\f\n",
+    "translation": "さんか　とうろくした　たいかいは\nげんざい　かいさい　されていません\\f\n\nたいかいの　にっていを\nかくにんして　おまちください\\f\n",
+    "index": 96
+  },
+  {
+    "key": "B2W2_messages_common_0417_0097",
+    "original": "バトルボックスに\nポケモンが　１ひきも　いません\\f\n\nたいかいの　ルールを　かくにんして\nバトルボックスに　ポケモンを\\r\n\nセットして　ください\\f\n",
+    "translation": "バトルボックスに\nポケモンが　１ひきも　いません\\f\n\nたいかいの　ルールを　かくにんして\nバトルボックスに　ポケモンを\\r\n\nセットして　ください\\f\n",
+    "index": 97
+  },
+  {
+    "key": "B2W2_messages_common_0417_0098",
+    "original": "たいせんの　けっかを\nサーバーに　おくりました\\f\n",
+    "translation": "たいせんの　けっかを\nサーバーに　おくりました\\f\n",
+    "index": 98
+  },
+  {
+    "key": "B2W2_messages_common_0417_0099",
+    "original": "L[0202,0000]",
+    "translation": "L[0202,0000]",
+    "index": 99
+  },
+  {
+    "key": "B2W2_messages_common_0417_0100",
+    "original": "♂",
+    "translation": "♂",
+    "index": 100
+  },
+  {
+    "key": "B2W2_messages_common_0417_0101",
+    "original": "♀",
+    "translation": "♀",
+    "index": 101
+  },
+  {
+    "key": "B2W2_messages_common_0417_0102",
+    "original": "",
+    "translation": "",
+    "index": 102
+  },
+  {
+    "key": "B2W2_messages_common_0417_0103",
+    "original": "この　たいかいに　さんかちゅう　です\nポケモンを　とうろく　してください",
+    "translation": "この　たいかいに　さんかちゅう　です\nポケモンを　とうろく　してください",
+    "index": 103
+  },
+  {
+    "key": "B2W2_messages_common_0417_0104",
+    "original": "この　たいかいに　さんかちゅう　です\nバトルボックスを　ロックしています",
+    "translation": "この　たいかいに　さんかちゅう　です\nバトルボックスを　ロックしています",
+    "index": 104
+  },
+  {
+    "key": "B2W2_messages_common_0417_0105",
+    "original": "さんかを　かいじょすると\nおなじ　たいかいには\\r\n\nさんか　できません\\f\n\nかいじょしても　よろしいですか？",
+    "translation": "さんかを　かいじょすると\nおなじ　たいかいには\\r\n\nさんか　できません\\f\n\nかいじょしても　よろしいですか？",
+    "index": 105
+  },
+  {
+    "key": "B2W2_messages_common_0417_0106",
+    "original": "たいかいの　さんかを　かいじょ　します\nほんとうに　よろしいですか？",
+    "translation": "たいかいの　さんかを　かいじょ　します\nほんとうに　よろしいですか？",
+    "index": 106
+  },
+  {
+    "key": "B2W2_messages_common_0417_0107",
+    "original": "かいじょちゅう　です\nでんげんを　きらないで　ください",
+    "translation": "かいじょちゅう　です\nでんげんを　きらないで　ください",
+    "index": 107
+  },
+  {
+    "key": "B2W2_messages_common_0417_0108",
+    "original": "バトルボックスの　とうろくを\nかいじょ　しました\\f\n",
+    "translation": "バトルボックスの　とうろくを\nかいじょ　しました\\f\n",
+    "index": 108
+  },
+  {
+    "key": "B2W2_messages_common_0417_0109",
+    "original": "この　たいかいの　かいさいは\nしゅうりょう　しました",
+    "translation": "この　たいかいの　かいさいは\nしゅうりょう　しました",
+    "index": 109
+  },
+  {
+    "key": "B2W2_messages_common_0417_0110",
+    "original": "この　たいかいは　とちゅうで\nさんかを　かいじょ　しました",
+    "translation": "この　たいかいは　とちゅうで\nさんかを　かいじょ　しました",
+    "index": 110
+  },
+  {
+    "key": "B2W2_messages_common_0417_0111",
+    "original": "デジタルせんしゅしょうの\nデータが　ありません\\f\n",
+    "translation": "デジタルせんしゅしょうの\nデータが　ありません\\f\n",
+    "index": 111
+  },
+  {
+    "key": "B2W2_messages_common_0417_0112",
+    "original": "この　たいかいは\nほんたいと　ＤＳカードを\\r\n\nさしかえた　ため\\f\n\nたいかい　への　さんかが\nかいじょに　なりました\\f\n",
+    "translation": "この　たいかいは\nほんたいと　ＤＳカードを\\r\n\nさしかえた　ため\\f\n\nたいかい　への　さんかが\nかいじょに　なりました\\f\n",
+    "index": 112
+  },
+  {
+    "key": "B2W2_messages_common_0417_0113",
+    "original": "さんかを　かいじょすると\nおなじ　たいかいには\\r\n\nさんか　できません\\f\n\nかいじょしても　よろしいですか？",
+    "translation": "さんかを　かいじょすると\nおなじ　たいかいには\\r\n\nさんか　できません\\f\n\nかいじょしても　よろしいですか？",
+    "index": 113
+  },
+  {
+    "key": "B2W2_messages_common_0417_0114",
+    "original": "たいかいの　さんかを　かいじょ　します\nほんとうに　よろしいですか？",
+    "translation": "たいかいの　さんかを　かいじょ　します\nほんとうに　よろしいですか？",
+    "index": 114
+  },
+  {
+    "key": "B2W2_messages_common_0417_0115",
+    "original": "たいかいへの　さんかを\nかいじょ　しました\\f\n",
+    "translation": "たいかいへの　さんかを\nかいじょ　しました\\f\n",
+    "index": 115
+  },
+  {
+    "key": "B2W2_messages_common_0417_0116",
+    "original": "もどる",
+    "translation": "もどる",
+    "index": 116
+  },
+  {
+    "key": "B2W2_messages_common_0417_0117",
+    "original": "さんかの　かいじょ",
+    "translation": "さんかの　かいじょ",
+    "index": 117
+  },
+  {
+    "key": "B2W2_messages_common_0417_0118",
+    "original": "はい",
+    "translation": "はい",
+    "index": 118
+  },
+  {
+    "key": "B2W2_messages_common_0417_0119",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 119
+  },
+  {
+    "key": "B2W2_messages_common_0417_0120",
+    "original": "ポケモンに　もんだいが　あるため\nさんか　できませんでした\\f\n",
+    "translation": "ポケモンに　もんだいが　あるため\nさんか　できませんでした\\f\n",
+    "index": 120
+  }
+]

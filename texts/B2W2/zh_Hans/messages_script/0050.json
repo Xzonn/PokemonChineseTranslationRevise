@@ -1,0 +1,80 @@
+[
+  {
+    "key": "B2W2_messages_script_0050_0000",
+    "original": "あなたの　おきにいりって\n[0101,0000]でしょ？",
+    "translation": "你喜欢的是\n[0101,0000]吧？",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_script_0050_0001",
+    "original": "あなたの　おきにいりって\nタマゴ　なんでしょ？",
+    "translation": "你喜欢的是\n蛋吗？",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_script_0050_0002",
+    "original": "でしょ！　でしょ！\nやっぱり　そうだと　おもったんだ！",
+    "translation": "是吧！是吧！\n果然是的！",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_script_0050_0003",
+    "original": "えー　あなたの　おきにいりって\n[0101,0000]じゃ　ないのー！？",
+    "translation": "哎？你喜欢的\n不是[0101,0000]吗！？",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_script_0050_0004",
+    "original": "えー　あなたの　おきにいりって\nタマゴじゃ　ないのー！？",
+    "translation": "哎？你喜欢的\n不是蛋吗！？",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_script_0050_0005",
+    "original": "みんなの　おきにいりの\nポケモンが　しりたいの！",
+    "translation": "我想知道大家\n喜欢的宝可梦！",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_script_0050_0006",
+    "original": "マコモさんが\nヒウンシティに　ひっこしてきた！\\f\n\nマコモさんは\nポケモントレーナーに　ついて\\r\n\nけんきゅう　している　はかせ　だよ！",
+    "translation": "真菰搬到了\n飞云市！\\f\n\n真菰是研究\n宝可梦训练家\\r\n\n的博士！",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_script_0050_0007",
+    "original": "たーぶーねー？",
+    "translation": "差ー不ー多ー？",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_script_0050_0008",
+    "original": "ポケモンの　かいふく？\nオー　ごめんなさーい！\\f\n",
+    "translation": "回复宝可梦？\n哦哦，对不起！\\f\n",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_script_0050_0009",
+    "original": "アナタ　ジオネット　しってる？",
+    "translation": "你知道地球网络吗？",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_script_0050_0010",
+    "original": "アナタ！　ジオネット　つかってるね！\nすごいから　いいこと　おしえるヨ\\f\n\nさいしんの　カガクでハ\nとおく　はなれタ　ひととも\\r\n\nポケモン　こうかん　できるとヨ！\\f\n\n……ダマされたと　おもっテ\nためすネ！　ビックリするヨ！",
+    "translation": "你快用用地球网络吧！\n那很厉害的，我跟你说啊。\\f\n\n最新的科技\n可以和很远地方的人\\r\n\n交换宝可梦了！\\f\n\n……我还以为是骗人的，\n结果试了一下！居然是真的！",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_script_0050_0011",
+    "original": "オー！　ジオネット　しってる！\nアナタ　すごーい！\\f\n\nだけど　アナタ　もっともっと\nすごくなる　ほうほう　おしえるヨ！\\f\n\nジオネットを　しらべたラ\nじぶんの　すんでいる　ところを\\r\n\nばっちり　とうろく　できるヨ！",
+    "translation": "哦！你知道！\n你好厉害！\\f\n\n但是我告诉你一个\n能变得更厉害的方法！\\f\n\n只要调查地球网络，\n就能很快登录\\r\n\n自己住的地方！",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_script_0050_0012",
+    "original": "この　ポケモンセンターの\n２かいに　ちきゅうぎ　あるでしょ\\f\n\nあれ　ジオネット　って　なまえ\\f\n\nあの　ジオネットを　しらべたラ\nじぶんの　すんでいる　ところ\\r\n\nばっちり　とうろく　できるヨ！",
+    "translation": "这个宝可梦中心的二楼\n有一个地球仪对吧？\\f\n\n那叫地球网络。\\f\n\n只要调查地球网络\n就能马上登录\\r\n\n自己住的地方！",
+    "index": 12
+  }
+]

@@ -1,0 +1,3836 @@
+[
+  {
+    "key": "B2W2_messages_common_0064_0000",
+    "original": "なし",
+    "translation": "なし",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0064_0001",
+    "original": "マスターボール",
+    "translation": "マスターボール",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0064_0002",
+    "original": "ハイパーボール",
+    "translation": "ハイパーボール",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0064_0003",
+    "original": "スーパーボール",
+    "translation": "スーパーボール",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0064_0004",
+    "original": "モンスターボール",
+    "translation": "モンスターボール",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0064_0005",
+    "original": "サファリボール",
+    "translation": "サファリボール",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0064_0006",
+    "original": "ネットボール",
+    "translation": "ネットボール",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0064_0007",
+    "original": "ダイブボール",
+    "translation": "ダイブボール",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0064_0008",
+    "original": "ネストボール",
+    "translation": "ネストボール",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0064_0009",
+    "original": "リピートボール",
+    "translation": "リピートボール",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0064_0010",
+    "original": "タイマーボール",
+    "translation": "タイマーボール",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0064_0011",
+    "original": "ゴージャスボール",
+    "translation": "ゴージャスボール",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0064_0012",
+    "original": "プレミアボール",
+    "translation": "プレミアボール",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0064_0013",
+    "original": "ダークボール",
+    "translation": "ダークボール",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0064_0014",
+    "original": "ヒールボール",
+    "translation": "ヒールボール",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0064_0015",
+    "original": "クイックボール",
+    "translation": "クイックボール",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0064_0016",
+    "original": "プレシャスボール",
+    "translation": "プレシャスボール",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0064_0017",
+    "original": "キズぐすり",
+    "translation": "キズぐすり",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0064_0018",
+    "original": "どくけし",
+    "translation": "どくけし",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0064_0019",
+    "original": "やけどなおし",
+    "translation": "やけどなおし",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0064_0020",
+    "original": "こおりなおし",
+    "translation": "こおりなおし",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0064_0021",
+    "original": "ねむけざまし",
+    "translation": "ねむけざまし",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0064_0022",
+    "original": "まひなおし",
+    "translation": "まひなおし",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0064_0023",
+    "original": "かいふくのくすり",
+    "translation": "かいふくのくすり",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0064_0024",
+    "original": "まんたんのくすり",
+    "translation": "まんたんのくすり",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0064_0025",
+    "original": "すごいキズぐすり",
+    "translation": "すごいキズぐすり",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0064_0026",
+    "original": "いいキズぐすり",
+    "translation": "いいキズぐすり",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0064_0027",
+    "original": "なんでもなおし",
+    "translation": "なんでもなおし",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0064_0028",
+    "original": "げんきのかけら",
+    "translation": "げんきのかけら",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0064_0029",
+    "original": "げんきのかたまり",
+    "translation": "げんきのかたまり",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0064_0030",
+    "original": "おいしいみず",
+    "translation": "おいしいみず",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0064_0031",
+    "original": "サイコソーダ",
+    "translation": "サイコソーダ",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0064_0032",
+    "original": "ミックスオレ",
+    "translation": "ミックスオレ",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0064_0033",
+    "original": "モーモーミルク",
+    "translation": "モーモーミルク",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0064_0034",
+    "original": "ちからのこな",
+    "translation": "ちからのこな",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0064_0035",
+    "original": "ちからのねっこ",
+    "translation": "ちからのねっこ",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0064_0036",
+    "original": "ばんのうごな",
+    "translation": "ばんのうごな",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0064_0037",
+    "original": "ふっかつそう",
+    "translation": "ふっかつそう",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0064_0038",
+    "original": "ピーピーエイド",
+    "translation": "ピーピーエイド",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0064_0039",
+    "original": "ピーピーリカバー",
+    "translation": "ピーピーリカバー",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0064_0040",
+    "original": "ピーピーエイダー",
+    "translation": "ピーピーエイダー",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0064_0041",
+    "original": "ピーピーマックス",
+    "translation": "ピーピーマックス",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0064_0042",
+    "original": "フエンせんべい",
+    "translation": "フエンせんべい",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0064_0043",
+    "original": "きのみジュース",
+    "translation": "きのみジュース",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0064_0044",
+    "original": "せいなるはい",
+    "translation": "せいなるはい",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0064_0045",
+    "original": "マックスアップ",
+    "translation": "マックスアップ",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0064_0046",
+    "original": "タウリン",
+    "translation": "タウリン",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0064_0047",
+    "original": "ブロムヘキシン",
+    "translation": "ブロムヘキシン",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0064_0048",
+    "original": "インドメタシン",
+    "translation": "インドメタシン",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0064_0049",
+    "original": "リゾチウム",
+    "translation": "リゾチウム",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0064_0050",
+    "original": "ふしぎなアメ",
+    "translation": "ふしぎなアメ",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0064_0051",
+    "original": "ポイントアップ",
+    "translation": "ポイントアップ",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_common_0064_0052",
+    "original": "キトサン",
+    "translation": "キトサン",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_common_0064_0053",
+    "original": "ポイントマックス",
+    "translation": "ポイントマックス",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_common_0064_0054",
+    "original": "もりのヨウカン",
+    "translation": "もりのヨウカン",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_common_0064_0055",
+    "original": "エフェクトガード",
+    "translation": "エフェクトガード",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_common_0064_0056",
+    "original": "クリティカット",
+    "translation": "クリティカット",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_common_0064_0057",
+    "original": "プラスパワー",
+    "translation": "プラスパワー",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_common_0064_0058",
+    "original": "ディフェンダー",
+    "translation": "ディフェンダー",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_common_0064_0059",
+    "original": "スピーダー",
+    "translation": "スピーダー",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_common_0064_0060",
+    "original": "ヨクアタール",
+    "translation": "ヨクアタール",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_common_0064_0061",
+    "original": "スペシャルアップ",
+    "translation": "スペシャルアップ",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_common_0064_0062",
+    "original": "スペシャルガード",
+    "translation": "スペシャルガード",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_common_0064_0063",
+    "original": "ピッピにんぎょう",
+    "translation": "ピッピにんぎょう",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_common_0064_0064",
+    "original": "エネコのシッポ",
+    "translation": "エネコのシッポ",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_common_0064_0065",
+    "original": "あおいビードロ",
+    "translation": "あおいビードロ",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_common_0064_0066",
+    "original": "きいろビードロ",
+    "translation": "きいろビードロ",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_common_0064_0067",
+    "original": "あかいビードロ",
+    "translation": "あかいビードロ",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_common_0064_0068",
+    "original": "くろいビードロ",
+    "translation": "くろいビードロ",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_common_0064_0069",
+    "original": "しろいビードロ",
+    "translation": "しろいビードロ",
+    "index": 69
+  },
+  {
+    "key": "B2W2_messages_common_0064_0070",
+    "original": "あさせのしお",
+    "translation": "あさせのしお",
+    "index": 70
+  },
+  {
+    "key": "B2W2_messages_common_0064_0071",
+    "original": "あさせのかいがら",
+    "translation": "あさせのかいがら",
+    "index": 71
+  },
+  {
+    "key": "B2W2_messages_common_0064_0072",
+    "original": "あかいかけら",
+    "translation": "あかいかけら",
+    "index": 72
+  },
+  {
+    "key": "B2W2_messages_common_0064_0073",
+    "original": "あおいかけら",
+    "translation": "あおいかけら",
+    "index": 73
+  },
+  {
+    "key": "B2W2_messages_common_0064_0074",
+    "original": "きいろいかけら",
+    "translation": "きいろいかけら",
+    "index": 74
+  },
+  {
+    "key": "B2W2_messages_common_0064_0075",
+    "original": "みどりのかけら",
+    "translation": "みどりのかけら",
+    "index": 75
+  },
+  {
+    "key": "B2W2_messages_common_0064_0076",
+    "original": "シルバースプレー",
+    "translation": "シルバースプレー",
+    "index": 76
+  },
+  {
+    "key": "B2W2_messages_common_0064_0077",
+    "original": "ゴールドスプレー",
+    "translation": "ゴールドスプレー",
+    "index": 77
+  },
+  {
+    "key": "B2W2_messages_common_0064_0078",
+    "original": "あなぬけのヒモ",
+    "translation": "あなぬけのヒモ",
+    "index": 78
+  },
+  {
+    "key": "B2W2_messages_common_0064_0079",
+    "original": "むしよけスプレー",
+    "translation": "むしよけスプレー",
+    "index": 79
+  },
+  {
+    "key": "B2W2_messages_common_0064_0080",
+    "original": "たいようのいし",
+    "translation": "たいようのいし",
+    "index": 80
+  },
+  {
+    "key": "B2W2_messages_common_0064_0081",
+    "original": "つきのいし",
+    "translation": "つきのいし",
+    "index": 81
+  },
+  {
+    "key": "B2W2_messages_common_0064_0082",
+    "original": "ほのおのいし",
+    "translation": "ほのおのいし",
+    "index": 82
+  },
+  {
+    "key": "B2W2_messages_common_0064_0083",
+    "original": "かみなりのいし",
+    "translation": "かみなりのいし",
+    "index": 83
+  },
+  {
+    "key": "B2W2_messages_common_0064_0084",
+    "original": "みずのいし",
+    "translation": "みずのいし",
+    "index": 84
+  },
+  {
+    "key": "B2W2_messages_common_0064_0085",
+    "original": "リーフのいし",
+    "translation": "リーフのいし",
+    "index": 85
+  },
+  {
+    "key": "B2W2_messages_common_0064_0086",
+    "original": "ちいさなキノコ",
+    "translation": "ちいさなキノコ",
+    "index": 86
+  },
+  {
+    "key": "B2W2_messages_common_0064_0087",
+    "original": "おおきなキノコ",
+    "translation": "おおきなキノコ",
+    "index": 87
+  },
+  {
+    "key": "B2W2_messages_common_0064_0088",
+    "original": "しんじゅ",
+    "translation": "しんじゅ",
+    "index": 88
+  },
+  {
+    "key": "B2W2_messages_common_0064_0089",
+    "original": "おおきなしんじゅ",
+    "translation": "おおきなしんじゅ",
+    "index": 89
+  },
+  {
+    "key": "B2W2_messages_common_0064_0090",
+    "original": "ほしのすな",
+    "translation": "ほしのすな",
+    "index": 90
+  },
+  {
+    "key": "B2W2_messages_common_0064_0091",
+    "original": "ほしのかけら",
+    "translation": "ほしのかけら",
+    "index": 91
+  },
+  {
+    "key": "B2W2_messages_common_0064_0092",
+    "original": "きんのたま",
+    "translation": "きんのたま",
+    "index": 92
+  },
+  {
+    "key": "B2W2_messages_common_0064_0093",
+    "original": "ハートのウロコ",
+    "translation": "ハートのウロコ",
+    "index": 93
+  },
+  {
+    "key": "B2W2_messages_common_0064_0094",
+    "original": "あまいミツ",
+    "translation": "あまいミツ",
+    "index": 94
+  },
+  {
+    "key": "B2W2_messages_common_0064_0095",
+    "original": "すくすくこやし",
+    "translation": "すくすくこやし",
+    "index": 95
+  },
+  {
+    "key": "B2W2_messages_common_0064_0096",
+    "original": "じめじめこやし",
+    "translation": "じめじめこやし",
+    "index": 96
+  },
+  {
+    "key": "B2W2_messages_common_0064_0097",
+    "original": "ながながこやし",
+    "translation": "ながながこやし",
+    "index": 97
+  },
+  {
+    "key": "B2W2_messages_common_0064_0098",
+    "original": "ねばねばこやし",
+    "translation": "ねばねばこやし",
+    "index": 98
+  },
+  {
+    "key": "B2W2_messages_common_0064_0099",
+    "original": "ねっこのカセキ",
+    "translation": "ねっこのカセキ",
+    "index": 99
+  },
+  {
+    "key": "B2W2_messages_common_0064_0100",
+    "original": "ツメのカセキ",
+    "translation": "ツメのカセキ",
+    "index": 100
+  },
+  {
+    "key": "B2W2_messages_common_0064_0101",
+    "original": "かいのカセキ",
+    "translation": "かいのカセキ",
+    "index": 101
+  },
+  {
+    "key": "B2W2_messages_common_0064_0102",
+    "original": "こうらのカセキ",
+    "translation": "こうらのカセキ",
+    "index": 102
+  },
+  {
+    "key": "B2W2_messages_common_0064_0103",
+    "original": "ひみつのコハク",
+    "translation": "ひみつのコハク",
+    "index": 103
+  },
+  {
+    "key": "B2W2_messages_common_0064_0104",
+    "original": "たてのカセキ",
+    "translation": "たてのカセキ",
+    "index": 104
+  },
+  {
+    "key": "B2W2_messages_common_0064_0105",
+    "original": "ずがいのカセキ",
+    "translation": "ずがいのカセキ",
+    "index": 105
+  },
+  {
+    "key": "B2W2_messages_common_0064_0106",
+    "original": "きちょうなホネ",
+    "translation": "きちょうなホネ",
+    "index": 106
+  },
+  {
+    "key": "B2W2_messages_common_0064_0107",
+    "original": "ひかりのいし",
+    "translation": "ひかりのいし",
+    "index": 107
+  },
+  {
+    "key": "B2W2_messages_common_0064_0108",
+    "original": "やみのいし",
+    "translation": "やみのいし",
+    "index": 108
+  },
+  {
+    "key": "B2W2_messages_common_0064_0109",
+    "original": "めざめいし",
+    "translation": "めざめいし",
+    "index": 109
+  },
+  {
+    "key": "B2W2_messages_common_0064_0110",
+    "original": "まんまるいし",
+    "translation": "まんまるいし",
+    "index": 110
+  },
+  {
+    "key": "B2W2_messages_common_0064_0111",
+    "original": "かなめいし",
+    "translation": "かなめいし",
+    "index": 111
+  },
+  {
+    "key": "B2W2_messages_common_0064_0112",
+    "original": "はっきんだま",
+    "translation": "はっきんだま",
+    "index": 112
+  },
+  {
+    "key": "B2W2_messages_common_0064_0113",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 113
+  },
+  {
+    "key": "B2W2_messages_common_0064_0114",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 114
+  },
+  {
+    "key": "B2W2_messages_common_0064_0115",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 115
+  },
+  {
+    "key": "B2W2_messages_common_0064_0116",
+    "original": "アクアカセット",
+    "translation": "アクアカセット",
+    "index": 116
+  },
+  {
+    "key": "B2W2_messages_common_0064_0117",
+    "original": "イナズマカセット",
+    "translation": "イナズマカセット",
+    "index": 117
+  },
+  {
+    "key": "B2W2_messages_common_0064_0118",
+    "original": "ブレイズカセット",
+    "translation": "ブレイズカセット",
+    "index": 118
+  },
+  {
+    "key": "B2W2_messages_common_0064_0119",
+    "original": "フリーズカセット",
+    "translation": "フリーズカセット",
+    "index": 119
+  },
+  {
+    "key": "B2W2_messages_common_0064_0120",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 120
+  },
+  {
+    "key": "B2W2_messages_common_0064_0121",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 121
+  },
+  {
+    "key": "B2W2_messages_common_0064_0122",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 122
+  },
+  {
+    "key": "B2W2_messages_common_0064_0123",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 123
+  },
+  {
+    "key": "B2W2_messages_common_0064_0124",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 124
+  },
+  {
+    "key": "B2W2_messages_common_0064_0125",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 125
+  },
+  {
+    "key": "B2W2_messages_common_0064_0126",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 126
+  },
+  {
+    "key": "B2W2_messages_common_0064_0127",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 127
+  },
+  {
+    "key": "B2W2_messages_common_0064_0128",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 128
+  },
+  {
+    "key": "B2W2_messages_common_0064_0129",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 129
+  },
+  {
+    "key": "B2W2_messages_common_0064_0130",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 130
+  },
+  {
+    "key": "B2W2_messages_common_0064_0131",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 131
+  },
+  {
+    "key": "B2W2_messages_common_0064_0132",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 132
+  },
+  {
+    "key": "B2W2_messages_common_0064_0133",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 133
+  },
+  {
+    "key": "B2W2_messages_common_0064_0134",
+    "original": "ハートスイーツ",
+    "translation": "ハートスイーツ",
+    "index": 134
+  },
+  {
+    "key": "B2W2_messages_common_0064_0135",
+    "original": "こんごうだま",
+    "translation": "こんごうだま",
+    "index": 135
+  },
+  {
+    "key": "B2W2_messages_common_0064_0136",
+    "original": "しらたま",
+    "translation": "しらたま",
+    "index": 136
+  },
+  {
+    "key": "B2W2_messages_common_0064_0137",
+    "original": "はじめてメール",
+    "translation": "はじめてメール",
+    "index": 137
+  },
+  {
+    "key": "B2W2_messages_common_0064_0138",
+    "original": "だいすきメール",
+    "translation": "だいすきメール",
+    "index": 138
+  },
+  {
+    "key": "B2W2_messages_common_0064_0139",
+    "original": "おさそいメール",
+    "translation": "おさそいメール",
+    "index": 139
+  },
+  {
+    "key": "B2W2_messages_common_0064_0140",
+    "original": "かんしゃメール",
+    "translation": "かんしゃメール",
+    "index": 140
+  },
+  {
+    "key": "B2W2_messages_common_0064_0141",
+    "original": "しつもんメール",
+    "translation": "しつもんメール",
+    "index": 141
+  },
+  {
+    "key": "B2W2_messages_common_0064_0142",
+    "original": "おすすめメール",
+    "translation": "おすすめメール",
+    "index": 142
+  },
+  {
+    "key": "B2W2_messages_common_0064_0143",
+    "original": "おかえしメール",
+    "translation": "おかえしメール",
+    "index": 143
+  },
+  {
+    "key": "B2W2_messages_common_0064_0144",
+    "original": "ブリッジメールＳ",
+    "translation": "ブリッジメールＳ",
+    "index": 144
+  },
+  {
+    "key": "B2W2_messages_common_0064_0145",
+    "original": "ブリッジメールＨ",
+    "translation": "ブリッジメールＨ",
+    "index": 145
+  },
+  {
+    "key": "B2W2_messages_common_0064_0146",
+    "original": "ブリッジメールＣ",
+    "translation": "ブリッジメールＣ",
+    "index": 146
+  },
+  {
+    "key": "B2W2_messages_common_0064_0147",
+    "original": "ブリッジメールＶ",
+    "translation": "ブリッジメールＶ",
+    "index": 147
+  },
+  {
+    "key": "B2W2_messages_common_0064_0148",
+    "original": "ブリッジメールＷ",
+    "translation": "ブリッジメールＷ",
+    "index": 148
+  },
+  {
+    "key": "B2W2_messages_common_0064_0149",
+    "original": "クラボのみ",
+    "translation": "クラボのみ",
+    "index": 149
+  },
+  {
+    "key": "B2W2_messages_common_0064_0150",
+    "original": "カゴのみ",
+    "translation": "カゴのみ",
+    "index": 150
+  },
+  {
+    "key": "B2W2_messages_common_0064_0151",
+    "original": "モモンのみ",
+    "translation": "モモンのみ",
+    "index": 151
+  },
+  {
+    "key": "B2W2_messages_common_0064_0152",
+    "original": "チーゴのみ",
+    "translation": "チーゴのみ",
+    "index": 152
+  },
+  {
+    "key": "B2W2_messages_common_0064_0153",
+    "original": "ナナシのみ",
+    "translation": "ナナシのみ",
+    "index": 153
+  },
+  {
+    "key": "B2W2_messages_common_0064_0154",
+    "original": "ヒメリのみ",
+    "translation": "ヒメリのみ",
+    "index": 154
+  },
+  {
+    "key": "B2W2_messages_common_0064_0155",
+    "original": "オレンのみ",
+    "translation": "オレンのみ",
+    "index": 155
+  },
+  {
+    "key": "B2W2_messages_common_0064_0156",
+    "original": "キーのみ",
+    "translation": "キーのみ",
+    "index": 156
+  },
+  {
+    "key": "B2W2_messages_common_0064_0157",
+    "original": "ラムのみ",
+    "translation": "ラムのみ",
+    "index": 157
+  },
+  {
+    "key": "B2W2_messages_common_0064_0158",
+    "original": "オボンのみ",
+    "translation": "オボンのみ",
+    "index": 158
+  },
+  {
+    "key": "B2W2_messages_common_0064_0159",
+    "original": "フィラのみ",
+    "translation": "フィラのみ",
+    "index": 159
+  },
+  {
+    "key": "B2W2_messages_common_0064_0160",
+    "original": "ウイのみ",
+    "translation": "ウイのみ",
+    "index": 160
+  },
+  {
+    "key": "B2W2_messages_common_0064_0161",
+    "original": "マゴのみ",
+    "translation": "マゴのみ",
+    "index": 161
+  },
+  {
+    "key": "B2W2_messages_common_0064_0162",
+    "original": "バンジのみ",
+    "translation": "バンジのみ",
+    "index": 162
+  },
+  {
+    "key": "B2W2_messages_common_0064_0163",
+    "original": "イアのみ",
+    "translation": "イアのみ",
+    "index": 163
+  },
+  {
+    "key": "B2W2_messages_common_0064_0164",
+    "original": "ズリのみ",
+    "translation": "ズリのみ",
+    "index": 164
+  },
+  {
+    "key": "B2W2_messages_common_0064_0165",
+    "original": "ブリーのみ",
+    "translation": "ブリーのみ",
+    "index": 165
+  },
+  {
+    "key": "B2W2_messages_common_0064_0166",
+    "original": "ナナのみ",
+    "translation": "ナナのみ",
+    "index": 166
+  },
+  {
+    "key": "B2W2_messages_common_0064_0167",
+    "original": "セシナのみ",
+    "translation": "セシナのみ",
+    "index": 167
+  },
+  {
+    "key": "B2W2_messages_common_0064_0168",
+    "original": "パイルのみ",
+    "translation": "パイルのみ",
+    "index": 168
+  },
+  {
+    "key": "B2W2_messages_common_0064_0169",
+    "original": "ザロクのみ",
+    "translation": "ザロクのみ",
+    "index": 169
+  },
+  {
+    "key": "B2W2_messages_common_0064_0170",
+    "original": "ネコブのみ",
+    "translation": "ネコブのみ",
+    "index": 170
+  },
+  {
+    "key": "B2W2_messages_common_0064_0171",
+    "original": "タポルのみ",
+    "translation": "タポルのみ",
+    "index": 171
+  },
+  {
+    "key": "B2W2_messages_common_0064_0172",
+    "original": "ロメのみ",
+    "translation": "ロメのみ",
+    "index": 172
+  },
+  {
+    "key": "B2W2_messages_common_0064_0173",
+    "original": "ウブのみ",
+    "translation": "ウブのみ",
+    "index": 173
+  },
+  {
+    "key": "B2W2_messages_common_0064_0174",
+    "original": "マトマのみ",
+    "translation": "マトマのみ",
+    "index": 174
+  },
+  {
+    "key": "B2W2_messages_common_0064_0175",
+    "original": "モコシのみ",
+    "translation": "モコシのみ",
+    "index": 175
+  },
+  {
+    "key": "B2W2_messages_common_0064_0176",
+    "original": "ゴスのみ",
+    "translation": "ゴスのみ",
+    "index": 176
+  },
+  {
+    "key": "B2W2_messages_common_0064_0177",
+    "original": "ラブタのみ",
+    "translation": "ラブタのみ",
+    "index": 177
+  },
+  {
+    "key": "B2W2_messages_common_0064_0178",
+    "original": "ノメルのみ",
+    "translation": "ノメルのみ",
+    "index": 178
+  },
+  {
+    "key": "B2W2_messages_common_0064_0179",
+    "original": "ノワキのみ",
+    "translation": "ノワキのみ",
+    "index": 179
+  },
+  {
+    "key": "B2W2_messages_common_0064_0180",
+    "original": "シーヤのみ",
+    "translation": "シーヤのみ",
+    "index": 180
+  },
+  {
+    "key": "B2W2_messages_common_0064_0181",
+    "original": "カイスのみ",
+    "translation": "カイスのみ",
+    "index": 181
+  },
+  {
+    "key": "B2W2_messages_common_0064_0182",
+    "original": "ドリのみ",
+    "translation": "ドリのみ",
+    "index": 182
+  },
+  {
+    "key": "B2W2_messages_common_0064_0183",
+    "original": "ベリブのみ",
+    "translation": "ベリブのみ",
+    "index": 183
+  },
+  {
+    "key": "B2W2_messages_common_0064_0184",
+    "original": "オッカのみ",
+    "translation": "オッカのみ",
+    "index": 184
+  },
+  {
+    "key": "B2W2_messages_common_0064_0185",
+    "original": "イトケのみ",
+    "translation": "イトケのみ",
+    "index": 185
+  },
+  {
+    "key": "B2W2_messages_common_0064_0186",
+    "original": "ソクノのみ",
+    "translation": "ソクノのみ",
+    "index": 186
+  },
+  {
+    "key": "B2W2_messages_common_0064_0187",
+    "original": "リンドのみ",
+    "translation": "リンドのみ",
+    "index": 187
+  },
+  {
+    "key": "B2W2_messages_common_0064_0188",
+    "original": "ヤチェのみ",
+    "translation": "ヤチェのみ",
+    "index": 188
+  },
+  {
+    "key": "B2W2_messages_common_0064_0189",
+    "original": "ヨプのみ",
+    "translation": "ヨプのみ",
+    "index": 189
+  },
+  {
+    "key": "B2W2_messages_common_0064_0190",
+    "original": "ビアーのみ",
+    "translation": "ビアーのみ",
+    "index": 190
+  },
+  {
+    "key": "B2W2_messages_common_0064_0191",
+    "original": "シュカのみ",
+    "translation": "シュカのみ",
+    "index": 191
+  },
+  {
+    "key": "B2W2_messages_common_0064_0192",
+    "original": "バコウのみ",
+    "translation": "バコウのみ",
+    "index": 192
+  },
+  {
+    "key": "B2W2_messages_common_0064_0193",
+    "original": "ウタンのみ",
+    "translation": "ウタンのみ",
+    "index": 193
+  },
+  {
+    "key": "B2W2_messages_common_0064_0194",
+    "original": "タンガのみ",
+    "translation": "タンガのみ",
+    "index": 194
+  },
+  {
+    "key": "B2W2_messages_common_0064_0195",
+    "original": "ヨロギのみ",
+    "translation": "ヨロギのみ",
+    "index": 195
+  },
+  {
+    "key": "B2W2_messages_common_0064_0196",
+    "original": "カシブのみ",
+    "translation": "カシブのみ",
+    "index": 196
+  },
+  {
+    "key": "B2W2_messages_common_0064_0197",
+    "original": "ハバンのみ",
+    "translation": "ハバンのみ",
+    "index": 197
+  },
+  {
+    "key": "B2W2_messages_common_0064_0198",
+    "original": "ナモのみ",
+    "translation": "ナモのみ",
+    "index": 198
+  },
+  {
+    "key": "B2W2_messages_common_0064_0199",
+    "original": "リリバのみ",
+    "translation": "リリバのみ",
+    "index": 199
+  },
+  {
+    "key": "B2W2_messages_common_0064_0200",
+    "original": "ホズのみ",
+    "translation": "ホズのみ",
+    "index": 200
+  },
+  {
+    "key": "B2W2_messages_common_0064_0201",
+    "original": "チイラのみ",
+    "translation": "チイラのみ",
+    "index": 201
+  },
+  {
+    "key": "B2W2_messages_common_0064_0202",
+    "original": "リュガのみ",
+    "translation": "リュガのみ",
+    "index": 202
+  },
+  {
+    "key": "B2W2_messages_common_0064_0203",
+    "original": "カムラのみ",
+    "translation": "カムラのみ",
+    "index": 203
+  },
+  {
+    "key": "B2W2_messages_common_0064_0204",
+    "original": "ヤタピのみ",
+    "translation": "ヤタピのみ",
+    "index": 204
+  },
+  {
+    "key": "B2W2_messages_common_0064_0205",
+    "original": "ズアのみ",
+    "translation": "ズアのみ",
+    "index": 205
+  },
+  {
+    "key": "B2W2_messages_common_0064_0206",
+    "original": "サンのみ",
+    "translation": "サンのみ",
+    "index": 206
+  },
+  {
+    "key": "B2W2_messages_common_0064_0207",
+    "original": "スターのみ",
+    "translation": "スターのみ",
+    "index": 207
+  },
+  {
+    "key": "B2W2_messages_common_0064_0208",
+    "original": "ナゾのみ",
+    "translation": "ナゾのみ",
+    "index": 208
+  },
+  {
+    "key": "B2W2_messages_common_0064_0209",
+    "original": "ミクルのみ",
+    "translation": "ミクルのみ",
+    "index": 209
+  },
+  {
+    "key": "B2W2_messages_common_0064_0210",
+    "original": "イバンのみ",
+    "translation": "イバンのみ",
+    "index": 210
+  },
+  {
+    "key": "B2W2_messages_common_0064_0211",
+    "original": "ジャポのみ",
+    "translation": "ジャポのみ",
+    "index": 211
+  },
+  {
+    "key": "B2W2_messages_common_0064_0212",
+    "original": "レンブのみ",
+    "translation": "レンブのみ",
+    "index": 212
+  },
+  {
+    "key": "B2W2_messages_common_0064_0213",
+    "original": "ひかりのこな",
+    "translation": "ひかりのこな",
+    "index": 213
+  },
+  {
+    "key": "B2W2_messages_common_0064_0214",
+    "original": "しろいハーブ",
+    "translation": "しろいハーブ",
+    "index": 214
+  },
+  {
+    "key": "B2W2_messages_common_0064_0215",
+    "original": "きょうせいギプス",
+    "translation": "きょうせいギプス",
+    "index": 215
+  },
+  {
+    "key": "B2W2_messages_common_0064_0216",
+    "original": "がくしゅうそうち",
+    "translation": "がくしゅうそうち",
+    "index": 216
+  },
+  {
+    "key": "B2W2_messages_common_0064_0217",
+    "original": "せんせいのツメ",
+    "translation": "せんせいのツメ",
+    "index": 217
+  },
+  {
+    "key": "B2W2_messages_common_0064_0218",
+    "original": "やすらぎのすず",
+    "translation": "やすらぎのすず",
+    "index": 218
+  },
+  {
+    "key": "B2W2_messages_common_0064_0219",
+    "original": "メンタルハーブ",
+    "translation": "メンタルハーブ",
+    "index": 219
+  },
+  {
+    "key": "B2W2_messages_common_0064_0220",
+    "original": "こだわりハチマキ",
+    "translation": "こだわりハチマキ",
+    "index": 220
+  },
+  {
+    "key": "B2W2_messages_common_0064_0221",
+    "original": "おうじゃのしるし",
+    "translation": "おうじゃのしるし",
+    "index": 221
+  },
+  {
+    "key": "B2W2_messages_common_0064_0222",
+    "original": "ぎんのこな",
+    "translation": "ぎんのこな",
+    "index": 222
+  },
+  {
+    "key": "B2W2_messages_common_0064_0223",
+    "original": "おまもりこばん",
+    "translation": "おまもりこばん",
+    "index": 223
+  },
+  {
+    "key": "B2W2_messages_common_0064_0224",
+    "original": "きよめのおふだ",
+    "translation": "きよめのおふだ",
+    "index": 224
+  },
+  {
+    "key": "B2W2_messages_common_0064_0225",
+    "original": "こころのしずく",
+    "translation": "こころのしずく",
+    "index": 225
+  },
+  {
+    "key": "B2W2_messages_common_0064_0226",
+    "original": "しんかいのキバ",
+    "translation": "しんかいのキバ",
+    "index": 226
+  },
+  {
+    "key": "B2W2_messages_common_0064_0227",
+    "original": "しんかいのウロコ",
+    "translation": "しんかいのウロコ",
+    "index": 227
+  },
+  {
+    "key": "B2W2_messages_common_0064_0228",
+    "original": "けむりだま",
+    "translation": "けむりだま",
+    "index": 228
+  },
+  {
+    "key": "B2W2_messages_common_0064_0229",
+    "original": "かわらずのいし",
+    "translation": "かわらずのいし",
+    "index": 229
+  },
+  {
+    "key": "B2W2_messages_common_0064_0230",
+    "original": "きあいのハチマキ",
+    "translation": "きあいのハチマキ",
+    "index": 230
+  },
+  {
+    "key": "B2W2_messages_common_0064_0231",
+    "original": "しあわせタマゴ",
+    "translation": "しあわせタマゴ",
+    "index": 231
+  },
+  {
+    "key": "B2W2_messages_common_0064_0232",
+    "original": "ピントレンズ",
+    "translation": "ピントレンズ",
+    "index": 232
+  },
+  {
+    "key": "B2W2_messages_common_0064_0233",
+    "original": "メタルコート",
+    "translation": "メタルコート",
+    "index": 233
+  },
+  {
+    "key": "B2W2_messages_common_0064_0234",
+    "original": "たべのこし",
+    "translation": "たべのこし",
+    "index": 234
+  },
+  {
+    "key": "B2W2_messages_common_0064_0235",
+    "original": "りゅうのウロコ",
+    "translation": "りゅうのウロコ",
+    "index": 235
+  },
+  {
+    "key": "B2W2_messages_common_0064_0236",
+    "original": "でんきだま",
+    "translation": "でんきだま",
+    "index": 236
+  },
+  {
+    "key": "B2W2_messages_common_0064_0237",
+    "original": "やわらかいすな",
+    "translation": "やわらかいすな",
+    "index": 237
+  },
+  {
+    "key": "B2W2_messages_common_0064_0238",
+    "original": "かたいいし",
+    "translation": "かたいいし",
+    "index": 238
+  },
+  {
+    "key": "B2W2_messages_common_0064_0239",
+    "original": "きせきのタネ",
+    "translation": "きせきのタネ",
+    "index": 239
+  },
+  {
+    "key": "B2W2_messages_common_0064_0240",
+    "original": "くろいメガネ",
+    "translation": "くろいメガネ",
+    "index": 240
+  },
+  {
+    "key": "B2W2_messages_common_0064_0241",
+    "original": "くろおび",
+    "translation": "くろおび",
+    "index": 241
+  },
+  {
+    "key": "B2W2_messages_common_0064_0242",
+    "original": "じしゃく",
+    "translation": "じしゃく",
+    "index": 242
+  },
+  {
+    "key": "B2W2_messages_common_0064_0243",
+    "original": "しんぴのしずく",
+    "translation": "しんぴのしずく",
+    "index": 243
+  },
+  {
+    "key": "B2W2_messages_common_0064_0244",
+    "original": "するどいくちばし",
+    "translation": "するどいくちばし",
+    "index": 244
+  },
+  {
+    "key": "B2W2_messages_common_0064_0245",
+    "original": "どくバリ",
+    "translation": "どくバリ",
+    "index": 245
+  },
+  {
+    "key": "B2W2_messages_common_0064_0246",
+    "original": "とけないこおり",
+    "translation": "とけないこおり",
+    "index": 246
+  },
+  {
+    "key": "B2W2_messages_common_0064_0247",
+    "original": "のろいのおふだ",
+    "translation": "のろいのおふだ",
+    "index": 247
+  },
+  {
+    "key": "B2W2_messages_common_0064_0248",
+    "original": "まがったスプーン",
+    "translation": "まがったスプーン",
+    "index": 248
+  },
+  {
+    "key": "B2W2_messages_common_0064_0249",
+    "original": "もくたん",
+    "translation": "もくたん",
+    "index": 249
+  },
+  {
+    "key": "B2W2_messages_common_0064_0250",
+    "original": "りゅうのキバ",
+    "translation": "りゅうのキバ",
+    "index": 250
+  },
+  {
+    "key": "B2W2_messages_common_0064_0251",
+    "original": "シルクのスカーフ",
+    "translation": "シルクのスカーフ",
+    "index": 251
+  },
+  {
+    "key": "B2W2_messages_common_0064_0252",
+    "original": "アップグレード",
+    "translation": "アップグレード",
+    "index": 252
+  },
+  {
+    "key": "B2W2_messages_common_0064_0253",
+    "original": "かいがらのすず",
+    "translation": "かいがらのすず",
+    "index": 253
+  },
+  {
+    "key": "B2W2_messages_common_0064_0254",
+    "original": "うしおのおこう",
+    "translation": "うしおのおこう",
+    "index": 254
+  },
+  {
+    "key": "B2W2_messages_common_0064_0255",
+    "original": "のんきのおこう",
+    "translation": "のんきのおこう",
+    "index": 255
+  },
+  {
+    "key": "B2W2_messages_common_0064_0256",
+    "original": "ラッキーパンチ",
+    "translation": "ラッキーパンチ",
+    "index": 256
+  },
+  {
+    "key": "B2W2_messages_common_0064_0257",
+    "original": "メタルパウダー",
+    "translation": "メタルパウダー",
+    "index": 257
+  },
+  {
+    "key": "B2W2_messages_common_0064_0258",
+    "original": "ふといホネ",
+    "translation": "ふといホネ",
+    "index": 258
+  },
+  {
+    "key": "B2W2_messages_common_0064_0259",
+    "original": "ながねぎ",
+    "translation": "ながねぎ",
+    "index": 259
+  },
+  {
+    "key": "B2W2_messages_common_0064_0260",
+    "original": "あかいバンダナ",
+    "translation": "あかいバンダナ",
+    "index": 260
+  },
+  {
+    "key": "B2W2_messages_common_0064_0261",
+    "original": "あおいバンダナ",
+    "translation": "あおいバンダナ",
+    "index": 261
+  },
+  {
+    "key": "B2W2_messages_common_0064_0262",
+    "original": "ピンクのバンダナ",
+    "translation": "ピンクのバンダナ",
+    "index": 262
+  },
+  {
+    "key": "B2W2_messages_common_0064_0263",
+    "original": "みどりのバンダナ",
+    "translation": "みどりのバンダナ",
+    "index": 263
+  },
+  {
+    "key": "B2W2_messages_common_0064_0264",
+    "original": "きいろのバンダナ",
+    "translation": "きいろのバンダナ",
+    "index": 264
+  },
+  {
+    "key": "B2W2_messages_common_0064_0265",
+    "original": "こうかくレンズ",
+    "translation": "こうかくレンズ",
+    "index": 265
+  },
+  {
+    "key": "B2W2_messages_common_0064_0266",
+    "original": "ちからのハチマキ",
+    "translation": "ちからのハチマキ",
+    "index": 266
+  },
+  {
+    "key": "B2W2_messages_common_0064_0267",
+    "original": "ものしりメガネ",
+    "translation": "ものしりメガネ",
+    "index": 267
+  },
+  {
+    "key": "B2W2_messages_common_0064_0268",
+    "original": "たつじんのおび",
+    "translation": "たつじんのおび",
+    "index": 268
+  },
+  {
+    "key": "B2W2_messages_common_0064_0269",
+    "original": "ひかりのねんど",
+    "translation": "ひかりのねんど",
+    "index": 269
+  },
+  {
+    "key": "B2W2_messages_common_0064_0270",
+    "original": "いのちのたま",
+    "translation": "いのちのたま",
+    "index": 270
+  },
+  {
+    "key": "B2W2_messages_common_0064_0271",
+    "original": "パワフルハーブ",
+    "translation": "パワフルハーブ",
+    "index": 271
+  },
+  {
+    "key": "B2W2_messages_common_0064_0272",
+    "original": "どくどくだま",
+    "translation": "どくどくだま",
+    "index": 272
+  },
+  {
+    "key": "B2W2_messages_common_0064_0273",
+    "original": "かえんだま",
+    "translation": "かえんだま",
+    "index": 273
+  },
+  {
+    "key": "B2W2_messages_common_0064_0274",
+    "original": "スピードパウダー",
+    "translation": "スピードパウダー",
+    "index": 274
+  },
+  {
+    "key": "B2W2_messages_common_0064_0275",
+    "original": "きあいのタスキ",
+    "translation": "きあいのタスキ",
+    "index": 275
+  },
+  {
+    "key": "B2W2_messages_common_0064_0276",
+    "original": "フォーカスレンズ",
+    "translation": "フォーカスレンズ",
+    "index": 276
+  },
+  {
+    "key": "B2W2_messages_common_0064_0277",
+    "original": "メトロノーム",
+    "translation": "メトロノーム",
+    "index": 277
+  },
+  {
+    "key": "B2W2_messages_common_0064_0278",
+    "original": "くろいてっきゅう",
+    "translation": "くろいてっきゅう",
+    "index": 278
+  },
+  {
+    "key": "B2W2_messages_common_0064_0279",
+    "original": "こうこうのしっぽ",
+    "translation": "こうこうのしっぽ",
+    "index": 279
+  },
+  {
+    "key": "B2W2_messages_common_0064_0280",
+    "original": "あかいいと",
+    "translation": "あかいいと",
+    "index": 280
+  },
+  {
+    "key": "B2W2_messages_common_0064_0281",
+    "original": "くろいヘドロ",
+    "translation": "くろいヘドロ",
+    "index": 281
+  },
+  {
+    "key": "B2W2_messages_common_0064_0282",
+    "original": "つめたいいわ",
+    "translation": "つめたいいわ",
+    "index": 282
+  },
+  {
+    "key": "B2W2_messages_common_0064_0283",
+    "original": "さらさらいわ",
+    "translation": "さらさらいわ",
+    "index": 283
+  },
+  {
+    "key": "B2W2_messages_common_0064_0284",
+    "original": "あついいわ",
+    "translation": "あついいわ",
+    "index": 284
+  },
+  {
+    "key": "B2W2_messages_common_0064_0285",
+    "original": "しめったいわ",
+    "translation": "しめったいわ",
+    "index": 285
+  },
+  {
+    "key": "B2W2_messages_common_0064_0286",
+    "original": "ねばりのかぎづめ",
+    "translation": "ねばりのかぎづめ",
+    "index": 286
+  },
+  {
+    "key": "B2W2_messages_common_0064_0287",
+    "original": "こだわりスカーフ",
+    "translation": "こだわりスカーフ",
+    "index": 287
+  },
+  {
+    "key": "B2W2_messages_common_0064_0288",
+    "original": "くっつきバリ",
+    "translation": "くっつきバリ",
+    "index": 288
+  },
+  {
+    "key": "B2W2_messages_common_0064_0289",
+    "original": "パワーリスト",
+    "translation": "パワーリスト",
+    "index": 289
+  },
+  {
+    "key": "B2W2_messages_common_0064_0290",
+    "original": "パワーベルト",
+    "translation": "パワーベルト",
+    "index": 290
+  },
+  {
+    "key": "B2W2_messages_common_0064_0291",
+    "original": "パワーレンズ",
+    "translation": "パワーレンズ",
+    "index": 291
+  },
+  {
+    "key": "B2W2_messages_common_0064_0292",
+    "original": "パワーバンド",
+    "translation": "パワーバンド",
+    "index": 292
+  },
+  {
+    "key": "B2W2_messages_common_0064_0293",
+    "original": "パワーアンクル",
+    "translation": "パワーアンクル",
+    "index": 293
+  },
+  {
+    "key": "B2W2_messages_common_0064_0294",
+    "original": "パワーウエイト",
+    "translation": "パワーウエイト",
+    "index": 294
+  },
+  {
+    "key": "B2W2_messages_common_0064_0295",
+    "original": "きれいなぬけがら",
+    "translation": "きれいなぬけがら",
+    "index": 295
+  },
+  {
+    "key": "B2W2_messages_common_0064_0296",
+    "original": "おおきなねっこ",
+    "translation": "おおきなねっこ",
+    "index": 296
+  },
+  {
+    "key": "B2W2_messages_common_0064_0297",
+    "original": "こだわりメガネ",
+    "translation": "こだわりメガネ",
+    "index": 297
+  },
+  {
+    "key": "B2W2_messages_common_0064_0298",
+    "original": "ひのたまプレート",
+    "translation": "ひのたまプレート",
+    "index": 298
+  },
+  {
+    "key": "B2W2_messages_common_0064_0299",
+    "original": "しずくプレート",
+    "translation": "しずくプレート",
+    "index": 299
+  },
+  {
+    "key": "B2W2_messages_common_0064_0300",
+    "original": "いかずちプレート",
+    "translation": "いかずちプレート",
+    "index": 300
+  },
+  {
+    "key": "B2W2_messages_common_0064_0301",
+    "original": "みどりのプレート",
+    "translation": "みどりのプレート",
+    "index": 301
+  },
+  {
+    "key": "B2W2_messages_common_0064_0302",
+    "original": "つららのプレート",
+    "translation": "つららのプレート",
+    "index": 302
+  },
+  {
+    "key": "B2W2_messages_common_0064_0303",
+    "original": "こぶしのプレート",
+    "translation": "こぶしのプレート",
+    "index": 303
+  },
+  {
+    "key": "B2W2_messages_common_0064_0304",
+    "original": "もうどくプレート",
+    "translation": "もうどくプレート",
+    "index": 304
+  },
+  {
+    "key": "B2W2_messages_common_0064_0305",
+    "original": "だいちのプレート",
+    "translation": "だいちのプレート",
+    "index": 305
+  },
+  {
+    "key": "B2W2_messages_common_0064_0306",
+    "original": "あおぞらプレート",
+    "translation": "あおぞらプレート",
+    "index": 306
+  },
+  {
+    "key": "B2W2_messages_common_0064_0307",
+    "original": "ふしぎのプレート",
+    "translation": "ふしぎのプレート",
+    "index": 307
+  },
+  {
+    "key": "B2W2_messages_common_0064_0308",
+    "original": "たまむしプレート",
+    "translation": "たまむしプレート",
+    "index": 308
+  },
+  {
+    "key": "B2W2_messages_common_0064_0309",
+    "original": "がんせきプレート",
+    "translation": "がんせきプレート",
+    "index": 309
+  },
+  {
+    "key": "B2W2_messages_common_0064_0310",
+    "original": "もののけプレート",
+    "translation": "もののけプレート",
+    "index": 310
+  },
+  {
+    "key": "B2W2_messages_common_0064_0311",
+    "original": "りゅうのプレート",
+    "translation": "りゅうのプレート",
+    "index": 311
+  },
+  {
+    "key": "B2W2_messages_common_0064_0312",
+    "original": "こわもてプレート",
+    "translation": "こわもてプレート",
+    "index": 312
+  },
+  {
+    "key": "B2W2_messages_common_0064_0313",
+    "original": "こうてつプレート",
+    "translation": "こうてつプレート",
+    "index": 313
+  },
+  {
+    "key": "B2W2_messages_common_0064_0314",
+    "original": "あやしいおこう",
+    "translation": "あやしいおこう",
+    "index": 314
+  },
+  {
+    "key": "B2W2_messages_common_0064_0315",
+    "original": "がんせきおこう",
+    "translation": "がんせきおこう",
+    "index": 315
+  },
+  {
+    "key": "B2W2_messages_common_0064_0316",
+    "original": "まんぷくおこう",
+    "translation": "まんぷくおこう",
+    "index": 316
+  },
+  {
+    "key": "B2W2_messages_common_0064_0317",
+    "original": "さざなみのおこう",
+    "translation": "さざなみのおこう",
+    "index": 317
+  },
+  {
+    "key": "B2W2_messages_common_0064_0318",
+    "original": "おはなのおこう",
+    "translation": "おはなのおこう",
+    "index": 318
+  },
+  {
+    "key": "B2W2_messages_common_0064_0319",
+    "original": "こううんのおこう",
+    "translation": "こううんのおこう",
+    "index": 319
+  },
+  {
+    "key": "B2W2_messages_common_0064_0320",
+    "original": "きよめのおこう",
+    "translation": "きよめのおこう",
+    "index": 320
+  },
+  {
+    "key": "B2W2_messages_common_0064_0321",
+    "original": "プロテクター",
+    "translation": "プロテクター",
+    "index": 321
+  },
+  {
+    "key": "B2W2_messages_common_0064_0322",
+    "original": "エレキブースター",
+    "translation": "エレキブースター",
+    "index": 322
+  },
+  {
+    "key": "B2W2_messages_common_0064_0323",
+    "original": "マグマブースター",
+    "translation": "マグマブースター",
+    "index": 323
+  },
+  {
+    "key": "B2W2_messages_common_0064_0324",
+    "original": "あやしいパッチ",
+    "translation": "あやしいパッチ",
+    "index": 324
+  },
+  {
+    "key": "B2W2_messages_common_0064_0325",
+    "original": "れいかいのぬの",
+    "translation": "れいかいのぬの",
+    "index": 325
+  },
+  {
+    "key": "B2W2_messages_common_0064_0326",
+    "original": "するどいツメ",
+    "translation": "するどいツメ",
+    "index": 326
+  },
+  {
+    "key": "B2W2_messages_common_0064_0327",
+    "original": "するどいキバ",
+    "translation": "するどいキバ",
+    "index": 327
+  },
+  {
+    "key": "B2W2_messages_common_0064_0328",
+    "original": "わざマシン０１",
+    "translation": "わざマシン０１",
+    "index": 328
+  },
+  {
+    "key": "B2W2_messages_common_0064_0329",
+    "original": "わざマシン０２",
+    "translation": "わざマシン０２",
+    "index": 329
+  },
+  {
+    "key": "B2W2_messages_common_0064_0330",
+    "original": "わざマシン０３",
+    "translation": "わざマシン０３",
+    "index": 330
+  },
+  {
+    "key": "B2W2_messages_common_0064_0331",
+    "original": "わざマシン０４",
+    "translation": "わざマシン０４",
+    "index": 331
+  },
+  {
+    "key": "B2W2_messages_common_0064_0332",
+    "original": "わざマシン０５",
+    "translation": "わざマシン０５",
+    "index": 332
+  },
+  {
+    "key": "B2W2_messages_common_0064_0333",
+    "original": "わざマシン０６",
+    "translation": "わざマシン０６",
+    "index": 333
+  },
+  {
+    "key": "B2W2_messages_common_0064_0334",
+    "original": "わざマシン０７",
+    "translation": "わざマシン０７",
+    "index": 334
+  },
+  {
+    "key": "B2W2_messages_common_0064_0335",
+    "original": "わざマシン０８",
+    "translation": "わざマシン０８",
+    "index": 335
+  },
+  {
+    "key": "B2W2_messages_common_0064_0336",
+    "original": "わざマシン０９",
+    "translation": "わざマシン０９",
+    "index": 336
+  },
+  {
+    "key": "B2W2_messages_common_0064_0337",
+    "original": "わざマシン１０",
+    "translation": "わざマシン１０",
+    "index": 337
+  },
+  {
+    "key": "B2W2_messages_common_0064_0338",
+    "original": "わざマシン１１",
+    "translation": "わざマシン１１",
+    "index": 338
+  },
+  {
+    "key": "B2W2_messages_common_0064_0339",
+    "original": "わざマシン１２",
+    "translation": "わざマシン１２",
+    "index": 339
+  },
+  {
+    "key": "B2W2_messages_common_0064_0340",
+    "original": "わざマシン１３",
+    "translation": "わざマシン１３",
+    "index": 340
+  },
+  {
+    "key": "B2W2_messages_common_0064_0341",
+    "original": "わざマシン１４",
+    "translation": "わざマシン１４",
+    "index": 341
+  },
+  {
+    "key": "B2W2_messages_common_0064_0342",
+    "original": "わざマシン１５",
+    "translation": "わざマシン１５",
+    "index": 342
+  },
+  {
+    "key": "B2W2_messages_common_0064_0343",
+    "original": "わざマシン１６",
+    "translation": "わざマシン１６",
+    "index": 343
+  },
+  {
+    "key": "B2W2_messages_common_0064_0344",
+    "original": "わざマシン１７",
+    "translation": "わざマシン１７",
+    "index": 344
+  },
+  {
+    "key": "B2W2_messages_common_0064_0345",
+    "original": "わざマシン１８",
+    "translation": "わざマシン１８",
+    "index": 345
+  },
+  {
+    "key": "B2W2_messages_common_0064_0346",
+    "original": "わざマシン１９",
+    "translation": "わざマシン１９",
+    "index": 346
+  },
+  {
+    "key": "B2W2_messages_common_0064_0347",
+    "original": "わざマシン２０",
+    "translation": "わざマシン２０",
+    "index": 347
+  },
+  {
+    "key": "B2W2_messages_common_0064_0348",
+    "original": "わざマシン２１",
+    "translation": "わざマシン２１",
+    "index": 348
+  },
+  {
+    "key": "B2W2_messages_common_0064_0349",
+    "original": "わざマシン２２",
+    "translation": "わざマシン２２",
+    "index": 349
+  },
+  {
+    "key": "B2W2_messages_common_0064_0350",
+    "original": "わざマシン２３",
+    "translation": "わざマシン２３",
+    "index": 350
+  },
+  {
+    "key": "B2W2_messages_common_0064_0351",
+    "original": "わざマシン２４",
+    "translation": "わざマシン２４",
+    "index": 351
+  },
+  {
+    "key": "B2W2_messages_common_0064_0352",
+    "original": "わざマシン２５",
+    "translation": "わざマシン２５",
+    "index": 352
+  },
+  {
+    "key": "B2W2_messages_common_0064_0353",
+    "original": "わざマシン２６",
+    "translation": "わざマシン２６",
+    "index": 353
+  },
+  {
+    "key": "B2W2_messages_common_0064_0354",
+    "original": "わざマシン２７",
+    "translation": "わざマシン２７",
+    "index": 354
+  },
+  {
+    "key": "B2W2_messages_common_0064_0355",
+    "original": "わざマシン２８",
+    "translation": "わざマシン２８",
+    "index": 355
+  },
+  {
+    "key": "B2W2_messages_common_0064_0356",
+    "original": "わざマシン２９",
+    "translation": "わざマシン２９",
+    "index": 356
+  },
+  {
+    "key": "B2W2_messages_common_0064_0357",
+    "original": "わざマシン３０",
+    "translation": "わざマシン３０",
+    "index": 357
+  },
+  {
+    "key": "B2W2_messages_common_0064_0358",
+    "original": "わざマシン３１",
+    "translation": "わざマシン３１",
+    "index": 358
+  },
+  {
+    "key": "B2W2_messages_common_0064_0359",
+    "original": "わざマシン３２",
+    "translation": "わざマシン３２",
+    "index": 359
+  },
+  {
+    "key": "B2W2_messages_common_0064_0360",
+    "original": "わざマシン３３",
+    "translation": "わざマシン３３",
+    "index": 360
+  },
+  {
+    "key": "B2W2_messages_common_0064_0361",
+    "original": "わざマシン３４",
+    "translation": "わざマシン３４",
+    "index": 361
+  },
+  {
+    "key": "B2W2_messages_common_0064_0362",
+    "original": "わざマシン３５",
+    "translation": "わざマシン３５",
+    "index": 362
+  },
+  {
+    "key": "B2W2_messages_common_0064_0363",
+    "original": "わざマシン３６",
+    "translation": "わざマシン３６",
+    "index": 363
+  },
+  {
+    "key": "B2W2_messages_common_0064_0364",
+    "original": "わざマシン３７",
+    "translation": "わざマシン３７",
+    "index": 364
+  },
+  {
+    "key": "B2W2_messages_common_0064_0365",
+    "original": "わざマシン３８",
+    "translation": "わざマシン３８",
+    "index": 365
+  },
+  {
+    "key": "B2W2_messages_common_0064_0366",
+    "original": "わざマシン３９",
+    "translation": "わざマシン３９",
+    "index": 366
+  },
+  {
+    "key": "B2W2_messages_common_0064_0367",
+    "original": "わざマシン４０",
+    "translation": "わざマシン４０",
+    "index": 367
+  },
+  {
+    "key": "B2W2_messages_common_0064_0368",
+    "original": "わざマシン４１",
+    "translation": "わざマシン４１",
+    "index": 368
+  },
+  {
+    "key": "B2W2_messages_common_0064_0369",
+    "original": "わざマシン４２",
+    "translation": "わざマシン４２",
+    "index": 369
+  },
+  {
+    "key": "B2W2_messages_common_0064_0370",
+    "original": "わざマシン４３",
+    "translation": "わざマシン４３",
+    "index": 370
+  },
+  {
+    "key": "B2W2_messages_common_0064_0371",
+    "original": "わざマシン４４",
+    "translation": "わざマシン４４",
+    "index": 371
+  },
+  {
+    "key": "B2W2_messages_common_0064_0372",
+    "original": "わざマシン４５",
+    "translation": "わざマシン４５",
+    "index": 372
+  },
+  {
+    "key": "B2W2_messages_common_0064_0373",
+    "original": "わざマシン４６",
+    "translation": "わざマシン４６",
+    "index": 373
+  },
+  {
+    "key": "B2W2_messages_common_0064_0374",
+    "original": "わざマシン４７",
+    "translation": "わざマシン４７",
+    "index": 374
+  },
+  {
+    "key": "B2W2_messages_common_0064_0375",
+    "original": "わざマシン４８",
+    "translation": "わざマシン４８",
+    "index": 375
+  },
+  {
+    "key": "B2W2_messages_common_0064_0376",
+    "original": "わざマシン４９",
+    "translation": "わざマシン４９",
+    "index": 376
+  },
+  {
+    "key": "B2W2_messages_common_0064_0377",
+    "original": "わざマシン５０",
+    "translation": "わざマシン５０",
+    "index": 377
+  },
+  {
+    "key": "B2W2_messages_common_0064_0378",
+    "original": "わざマシン５１",
+    "translation": "わざマシン５１",
+    "index": 378
+  },
+  {
+    "key": "B2W2_messages_common_0064_0379",
+    "original": "わざマシン５２",
+    "translation": "わざマシン５２",
+    "index": 379
+  },
+  {
+    "key": "B2W2_messages_common_0064_0380",
+    "original": "わざマシン５３",
+    "translation": "わざマシン５３",
+    "index": 380
+  },
+  {
+    "key": "B2W2_messages_common_0064_0381",
+    "original": "わざマシン５４",
+    "translation": "わざマシン５４",
+    "index": 381
+  },
+  {
+    "key": "B2W2_messages_common_0064_0382",
+    "original": "わざマシン５５",
+    "translation": "わざマシン５５",
+    "index": 382
+  },
+  {
+    "key": "B2W2_messages_common_0064_0383",
+    "original": "わざマシン５６",
+    "translation": "わざマシン５６",
+    "index": 383
+  },
+  {
+    "key": "B2W2_messages_common_0064_0384",
+    "original": "わざマシン５７",
+    "translation": "わざマシン５７",
+    "index": 384
+  },
+  {
+    "key": "B2W2_messages_common_0064_0385",
+    "original": "わざマシン５８",
+    "translation": "わざマシン５８",
+    "index": 385
+  },
+  {
+    "key": "B2W2_messages_common_0064_0386",
+    "original": "わざマシン５９",
+    "translation": "わざマシン５９",
+    "index": 386
+  },
+  {
+    "key": "B2W2_messages_common_0064_0387",
+    "original": "わざマシン６０",
+    "translation": "わざマシン６０",
+    "index": 387
+  },
+  {
+    "key": "B2W2_messages_common_0064_0388",
+    "original": "わざマシン６１",
+    "translation": "わざマシン６１",
+    "index": 388
+  },
+  {
+    "key": "B2W2_messages_common_0064_0389",
+    "original": "わざマシン６２",
+    "translation": "わざマシン６２",
+    "index": 389
+  },
+  {
+    "key": "B2W2_messages_common_0064_0390",
+    "original": "わざマシン６３",
+    "translation": "わざマシン６３",
+    "index": 390
+  },
+  {
+    "key": "B2W2_messages_common_0064_0391",
+    "original": "わざマシン６４",
+    "translation": "わざマシン６４",
+    "index": 391
+  },
+  {
+    "key": "B2W2_messages_common_0064_0392",
+    "original": "わざマシン６５",
+    "translation": "わざマシン６５",
+    "index": 392
+  },
+  {
+    "key": "B2W2_messages_common_0064_0393",
+    "original": "わざマシン６６",
+    "translation": "わざマシン６６",
+    "index": 393
+  },
+  {
+    "key": "B2W2_messages_common_0064_0394",
+    "original": "わざマシン６７",
+    "translation": "わざマシン６７",
+    "index": 394
+  },
+  {
+    "key": "B2W2_messages_common_0064_0395",
+    "original": "わざマシン６８",
+    "translation": "わざマシン６８",
+    "index": 395
+  },
+  {
+    "key": "B2W2_messages_common_0064_0396",
+    "original": "わざマシン６９",
+    "translation": "わざマシン６９",
+    "index": 396
+  },
+  {
+    "key": "B2W2_messages_common_0064_0397",
+    "original": "わざマシン７０",
+    "translation": "わざマシン７０",
+    "index": 397
+  },
+  {
+    "key": "B2W2_messages_common_0064_0398",
+    "original": "わざマシン７１",
+    "translation": "わざマシン７１",
+    "index": 398
+  },
+  {
+    "key": "B2W2_messages_common_0064_0399",
+    "original": "わざマシン７２",
+    "translation": "わざマシン７２",
+    "index": 399
+  },
+  {
+    "key": "B2W2_messages_common_0064_0400",
+    "original": "わざマシン７３",
+    "translation": "わざマシン７３",
+    "index": 400
+  },
+  {
+    "key": "B2W2_messages_common_0064_0401",
+    "original": "わざマシン７４",
+    "translation": "わざマシン７４",
+    "index": 401
+  },
+  {
+    "key": "B2W2_messages_common_0064_0402",
+    "original": "わざマシン７５",
+    "translation": "わざマシン７５",
+    "index": 402
+  },
+  {
+    "key": "B2W2_messages_common_0064_0403",
+    "original": "わざマシン７６",
+    "translation": "わざマシン７６",
+    "index": 403
+  },
+  {
+    "key": "B2W2_messages_common_0064_0404",
+    "original": "わざマシン７７",
+    "translation": "わざマシン７７",
+    "index": 404
+  },
+  {
+    "key": "B2W2_messages_common_0064_0405",
+    "original": "わざマシン７８",
+    "translation": "わざマシン７８",
+    "index": 405
+  },
+  {
+    "key": "B2W2_messages_common_0064_0406",
+    "original": "わざマシン７９",
+    "translation": "わざマシン７９",
+    "index": 406
+  },
+  {
+    "key": "B2W2_messages_common_0064_0407",
+    "original": "わざマシン８０",
+    "translation": "わざマシン８０",
+    "index": 407
+  },
+  {
+    "key": "B2W2_messages_common_0064_0408",
+    "original": "わざマシン８１",
+    "translation": "わざマシン８１",
+    "index": 408
+  },
+  {
+    "key": "B2W2_messages_common_0064_0409",
+    "original": "わざマシン８２",
+    "translation": "わざマシン８２",
+    "index": 409
+  },
+  {
+    "key": "B2W2_messages_common_0064_0410",
+    "original": "わざマシン８３",
+    "translation": "わざマシン８３",
+    "index": 410
+  },
+  {
+    "key": "B2W2_messages_common_0064_0411",
+    "original": "わざマシン８４",
+    "translation": "わざマシン８４",
+    "index": 411
+  },
+  {
+    "key": "B2W2_messages_common_0064_0412",
+    "original": "わざマシン８５",
+    "translation": "わざマシン８５",
+    "index": 412
+  },
+  {
+    "key": "B2W2_messages_common_0064_0413",
+    "original": "わざマシン８６",
+    "translation": "わざマシン８６",
+    "index": 413
+  },
+  {
+    "key": "B2W2_messages_common_0064_0414",
+    "original": "わざマシン８７",
+    "translation": "わざマシン８７",
+    "index": 414
+  },
+  {
+    "key": "B2W2_messages_common_0064_0415",
+    "original": "わざマシン８８",
+    "translation": "わざマシン８８",
+    "index": 415
+  },
+  {
+    "key": "B2W2_messages_common_0064_0416",
+    "original": "わざマシン８９",
+    "translation": "わざマシン８９",
+    "index": 416
+  },
+  {
+    "key": "B2W2_messages_common_0064_0417",
+    "original": "わざマシン９０",
+    "translation": "わざマシン９０",
+    "index": 417
+  },
+  {
+    "key": "B2W2_messages_common_0064_0418",
+    "original": "わざマシン９１",
+    "translation": "わざマシン９１",
+    "index": 418
+  },
+  {
+    "key": "B2W2_messages_common_0064_0419",
+    "original": "わざマシン９２",
+    "translation": "わざマシン９２",
+    "index": 419
+  },
+  {
+    "key": "B2W2_messages_common_0064_0420",
+    "original": "ひでんマシン０１",
+    "translation": "ひでんマシン０１",
+    "index": 420
+  },
+  {
+    "key": "B2W2_messages_common_0064_0421",
+    "original": "ひでんマシン０２",
+    "translation": "ひでんマシン０２",
+    "index": 421
+  },
+  {
+    "key": "B2W2_messages_common_0064_0422",
+    "original": "ひでんマシン０３",
+    "translation": "ひでんマシン０３",
+    "index": 422
+  },
+  {
+    "key": "B2W2_messages_common_0064_0423",
+    "original": "ひでんマシン０４",
+    "translation": "ひでんマシン０４",
+    "index": 423
+  },
+  {
+    "key": "B2W2_messages_common_0064_0424",
+    "original": "ひでんマシン０５",
+    "translation": "ひでんマシン０５",
+    "index": 424
+  },
+  {
+    "key": "B2W2_messages_common_0064_0425",
+    "original": "ひでんマシン０６",
+    "translation": "ひでんマシン０６",
+    "index": 425
+  },
+  {
+    "key": "B2W2_messages_common_0064_0426",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 426
+  },
+  {
+    "key": "B2W2_messages_common_0064_0427",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 427
+  },
+  {
+    "key": "B2W2_messages_common_0064_0428",
+    "original": "たんけんセット",
+    "translation": "たんけんセット",
+    "index": 428
+  },
+  {
+    "key": "B2W2_messages_common_0064_0429",
+    "original": "たからぶくろ",
+    "translation": "たからぶくろ",
+    "index": 429
+  },
+  {
+    "key": "B2W2_messages_common_0064_0430",
+    "original": "ルールブック",
+    "translation": "ルールブック",
+    "index": 430
+  },
+  {
+    "key": "B2W2_messages_common_0064_0431",
+    "original": "ポケトレ",
+    "translation": "ポケトレ",
+    "index": 431
+  },
+  {
+    "key": "B2W2_messages_common_0064_0432",
+    "original": "ポイントカード",
+    "translation": "ポイントカード",
+    "index": 432
+  },
+  {
+    "key": "B2W2_messages_common_0064_0433",
+    "original": "ぼうけんノート",
+    "translation": "ぼうけんノート",
+    "index": 433
+  },
+  {
+    "key": "B2W2_messages_common_0064_0434",
+    "original": "シールいれ",
+    "translation": "シールいれ",
+    "index": 434
+  },
+  {
+    "key": "B2W2_messages_common_0064_0435",
+    "original": "アクセサリーいれ",
+    "translation": "アクセサリーいれ",
+    "index": 435
+  },
+  {
+    "key": "B2W2_messages_common_0064_0436",
+    "original": "シールぶくろ",
+    "translation": "シールぶくろ",
+    "index": 436
+  },
+  {
+    "key": "B2W2_messages_common_0064_0437",
+    "original": "ともだちてちょう",
+    "translation": "ともだちてちょう",
+    "index": 437
+  },
+  {
+    "key": "B2W2_messages_common_0064_0438",
+    "original": "はつでんしょキー",
+    "translation": "はつでんしょキー",
+    "index": 438
+  },
+  {
+    "key": "B2W2_messages_common_0064_0439",
+    "original": "こだいのおまもり",
+    "translation": "こだいのおまもり",
+    "index": 439
+  },
+  {
+    "key": "B2W2_messages_common_0064_0440",
+    "original": "ギンガだんのカギ",
+    "translation": "ギンガだんのカギ",
+    "index": 440
+  },
+  {
+    "key": "B2W2_messages_common_0064_0441",
+    "original": "あかいくさり",
+    "translation": "あかいくさり",
+    "index": 441
+  },
+  {
+    "key": "B2W2_messages_common_0064_0442",
+    "original": "タウンマップ",
+    "translation": "タウンマップ",
+    "index": 442
+  },
+  {
+    "key": "B2W2_messages_common_0064_0443",
+    "original": "バトルサーチャー",
+    "translation": "バトルサーチャー",
+    "index": 443
+  },
+  {
+    "key": "B2W2_messages_common_0064_0444",
+    "original": "コインケース",
+    "translation": "コインケース",
+    "index": 444
+  },
+  {
+    "key": "B2W2_messages_common_0064_0445",
+    "original": "ボロのつりざお",
+    "translation": "ボロのつりざお",
+    "index": 445
+  },
+  {
+    "key": "B2W2_messages_common_0064_0446",
+    "original": "いいつりざお",
+    "translation": "いいつりざお",
+    "index": 446
+  },
+  {
+    "key": "B2W2_messages_common_0064_0447",
+    "original": "すごいつりざお",
+    "translation": "すごいつりざお",
+    "index": 447
+  },
+  {
+    "key": "B2W2_messages_common_0064_0448",
+    "original": "コダックじょうろ",
+    "translation": "コダックじょうろ",
+    "index": 448
+  },
+  {
+    "key": "B2W2_messages_common_0064_0449",
+    "original": "ポフィンケース",
+    "translation": "ポフィンケース",
+    "index": 449
+  },
+  {
+    "key": "B2W2_messages_common_0064_0450",
+    "original": "じてんしゃ",
+    "translation": "じてんしゃ",
+    "index": 450
+  },
+  {
+    "key": "B2W2_messages_common_0064_0451",
+    "original": "ルームキー",
+    "translation": "ルームキー",
+    "index": 451
+  },
+  {
+    "key": "B2W2_messages_common_0064_0452",
+    "original": "オーキドのてがみ",
+    "translation": "オーキドのてがみ",
+    "index": 452
+  },
+  {
+    "key": "B2W2_messages_common_0064_0453",
+    "original": "みかづきのはね",
+    "translation": "みかづきのはね",
+    "index": 453
+  },
+  {
+    "key": "B2W2_messages_common_0064_0454",
+    "original": "メンバーズカード",
+    "translation": "メンバーズカード",
+    "index": 454
+  },
+  {
+    "key": "B2W2_messages_common_0064_0455",
+    "original": "てんかいのふえ",
+    "translation": "てんかいのふえ",
+    "index": 455
+  },
+  {
+    "key": "B2W2_messages_common_0064_0456",
+    "original": "ふねのチケット",
+    "translation": "ふねのチケット",
+    "index": 456
+  },
+  {
+    "key": "B2W2_messages_common_0064_0457",
+    "original": "コンテストパス",
+    "translation": "コンテストパス",
+    "index": 457
+  },
+  {
+    "key": "B2W2_messages_common_0064_0458",
+    "original": "かざんのおきいし",
+    "translation": "かざんのおきいし",
+    "index": 458
+  },
+  {
+    "key": "B2W2_messages_common_0064_0459",
+    "original": "おとどけもの",
+    "translation": "おとどけもの",
+    "index": 459
+  },
+  {
+    "key": "B2W2_messages_common_0064_0460",
+    "original": "ひきかえけん１",
+    "translation": "ひきかえけん１",
+    "index": 460
+  },
+  {
+    "key": "B2W2_messages_common_0064_0461",
+    "original": "ひきかえけん２",
+    "translation": "ひきかえけん２",
+    "index": 461
+  },
+  {
+    "key": "B2W2_messages_common_0064_0462",
+    "original": "ひきかえけん３",
+    "translation": "ひきかえけん３",
+    "index": 462
+  },
+  {
+    "key": "B2W2_messages_common_0064_0463",
+    "original": "そうこのカギ",
+    "translation": "そうこのカギ",
+    "index": 463
+  },
+  {
+    "key": "B2W2_messages_common_0064_0464",
+    "original": "ひでんのくすり",
+    "translation": "ひでんのくすり",
+    "index": 464
+  },
+  {
+    "key": "B2W2_messages_common_0064_0465",
+    "original": "バトルレコーダー",
+    "translation": "バトルレコーダー",
+    "index": 465
+  },
+  {
+    "key": "B2W2_messages_common_0064_0466",
+    "original": "グラシデアのはな",
+    "translation": "グラシデアのはな",
+    "index": 466
+  },
+  {
+    "key": "B2W2_messages_common_0064_0467",
+    "original": "ひみつのカギ",
+    "translation": "ひみつのカギ",
+    "index": 467
+  },
+  {
+    "key": "B2W2_messages_common_0064_0468",
+    "original": "ぼんぐりケース",
+    "translation": "ぼんぐりケース",
+    "index": 468
+  },
+  {
+    "key": "B2W2_messages_common_0064_0469",
+    "original": "アンノーンノート",
+    "translation": "アンノーンノート",
+    "index": 469
+  },
+  {
+    "key": "B2W2_messages_common_0064_0470",
+    "original": "きのみプランター",
+    "translation": "きのみプランター",
+    "index": 470
+  },
+  {
+    "key": "B2W2_messages_common_0064_0471",
+    "original": "ダウジングマシン",
+    "translation": "ダウジングマシン",
+    "index": 471
+  },
+  {
+    "key": "B2W2_messages_common_0064_0472",
+    "original": "ブルーカード",
+    "translation": "ブルーカード",
+    "index": 472
+  },
+  {
+    "key": "B2W2_messages_common_0064_0473",
+    "original": "おいしいシッポ",
+    "translation": "おいしいシッポ",
+    "index": 473
+  },
+  {
+    "key": "B2W2_messages_common_0064_0474",
+    "original": "とうめいなスズ",
+    "translation": "とうめいなスズ",
+    "index": 474
+  },
+  {
+    "key": "B2W2_messages_common_0064_0475",
+    "original": "カードキー",
+    "translation": "カードキー",
+    "index": 475
+  },
+  {
+    "key": "B2W2_messages_common_0064_0476",
+    "original": "ちかのかぎ",
+    "translation": "ちかのかぎ",
+    "index": 476
+  },
+  {
+    "key": "B2W2_messages_common_0064_0477",
+    "original": "ゼニガメじょうろ",
+    "translation": "ゼニガメじょうろ",
+    "index": 477
+  },
+  {
+    "key": "B2W2_messages_common_0064_0478",
+    "original": "あかいウロコ",
+    "translation": "あかいウロコ",
+    "index": 478
+  },
+  {
+    "key": "B2W2_messages_common_0064_0479",
+    "original": "おとしもの",
+    "translation": "おとしもの",
+    "index": 479
+  },
+  {
+    "key": "B2W2_messages_common_0064_0480",
+    "original": "リニアパス",
+    "translation": "リニアパス",
+    "index": 480
+  },
+  {
+    "key": "B2W2_messages_common_0064_0481",
+    "original": "きかいのぶひん",
+    "translation": "きかいのぶひん",
+    "index": 481
+  },
+  {
+    "key": "B2W2_messages_common_0064_0482",
+    "original": "ぎんいろのはね",
+    "translation": "ぎんいろのはね",
+    "index": 482
+  },
+  {
+    "key": "B2W2_messages_common_0064_0483",
+    "original": "にじいろのはね",
+    "translation": "にじいろのはね",
+    "index": 483
+  },
+  {
+    "key": "B2W2_messages_common_0064_0484",
+    "original": "ふしぎなタマゴ",
+    "translation": "ふしぎなタマゴ",
+    "index": 484
+  },
+  {
+    "key": "B2W2_messages_common_0064_0485",
+    "original": "あかぼんぐり",
+    "translation": "あかぼんぐり",
+    "index": 485
+  },
+  {
+    "key": "B2W2_messages_common_0064_0486",
+    "original": "あおぼんぐり",
+    "translation": "あおぼんぐり",
+    "index": 486
+  },
+  {
+    "key": "B2W2_messages_common_0064_0487",
+    "original": "きぼんぐり",
+    "translation": "きぼんぐり",
+    "index": 487
+  },
+  {
+    "key": "B2W2_messages_common_0064_0488",
+    "original": "みどぼんぐり",
+    "translation": "みどぼんぐり",
+    "index": 488
+  },
+  {
+    "key": "B2W2_messages_common_0064_0489",
+    "original": "ももぼんぐり",
+    "translation": "ももぼんぐり",
+    "index": 489
+  },
+  {
+    "key": "B2W2_messages_common_0064_0490",
+    "original": "しろぼんぐり",
+    "translation": "しろぼんぐり",
+    "index": 490
+  },
+  {
+    "key": "B2W2_messages_common_0064_0491",
+    "original": "くろぼんぐり",
+    "translation": "くろぼんぐり",
+    "index": 491
+  },
+  {
+    "key": "B2W2_messages_common_0064_0492",
+    "original": "スピードボール",
+    "translation": "スピードボール",
+    "index": 492
+  },
+  {
+    "key": "B2W2_messages_common_0064_0493",
+    "original": "レベルボール",
+    "translation": "レベルボール",
+    "index": 493
+  },
+  {
+    "key": "B2W2_messages_common_0064_0494",
+    "original": "ルアーボール",
+    "translation": "ルアーボール",
+    "index": 494
+  },
+  {
+    "key": "B2W2_messages_common_0064_0495",
+    "original": "ヘビーボール",
+    "translation": "ヘビーボール",
+    "index": 495
+  },
+  {
+    "key": "B2W2_messages_common_0064_0496",
+    "original": "ラブラブボール",
+    "translation": "ラブラブボール",
+    "index": 496
+  },
+  {
+    "key": "B2W2_messages_common_0064_0497",
+    "original": "フレンドボール",
+    "translation": "フレンドボール",
+    "index": 497
+  },
+  {
+    "key": "B2W2_messages_common_0064_0498",
+    "original": "ムーンボール",
+    "translation": "ムーンボール",
+    "index": 498
+  },
+  {
+    "key": "B2W2_messages_common_0064_0499",
+    "original": "コンペボール",
+    "translation": "コンペボール",
+    "index": 499
+  },
+  {
+    "key": "B2W2_messages_common_0064_0500",
+    "original": "パークボール",
+    "translation": "パークボール",
+    "index": 500
+  },
+  {
+    "key": "B2W2_messages_common_0064_0501",
+    "original": "フォトアルバム",
+    "translation": "フォトアルバム",
+    "index": 501
+  },
+  {
+    "key": "B2W2_messages_common_0064_0502",
+    "original": "ＧＢプレイヤー",
+    "translation": "ＧＢプレイヤー",
+    "index": 502
+  },
+  {
+    "key": "B2W2_messages_common_0064_0503",
+    "original": "うみなりのスズ",
+    "translation": "うみなりのスズ",
+    "index": 503
+  },
+  {
+    "key": "B2W2_messages_common_0064_0504",
+    "original": "いかりまんじゅう",
+    "translation": "いかりまんじゅう",
+    "index": 504
+  },
+  {
+    "key": "B2W2_messages_common_0064_0505",
+    "original": "データカード０１",
+    "translation": "データカード０１",
+    "index": 505
+  },
+  {
+    "key": "B2W2_messages_common_0064_0506",
+    "original": "データカード０２",
+    "translation": "データカード０２",
+    "index": 506
+  },
+  {
+    "key": "B2W2_messages_common_0064_0507",
+    "original": "データカード０３",
+    "translation": "データカード０３",
+    "index": 507
+  },
+  {
+    "key": "B2W2_messages_common_0064_0508",
+    "original": "データカード０４",
+    "translation": "データカード０４",
+    "index": 508
+  },
+  {
+    "key": "B2W2_messages_common_0064_0509",
+    "original": "データカード０５",
+    "translation": "データカード０５",
+    "index": 509
+  },
+  {
+    "key": "B2W2_messages_common_0064_0510",
+    "original": "データカード０６",
+    "translation": "データカード０６",
+    "index": 510
+  },
+  {
+    "key": "B2W2_messages_common_0064_0511",
+    "original": "データカード０７",
+    "translation": "データカード０７",
+    "index": 511
+  },
+  {
+    "key": "B2W2_messages_common_0064_0512",
+    "original": "データカード０８",
+    "translation": "データカード０８",
+    "index": 512
+  },
+  {
+    "key": "B2W2_messages_common_0064_0513",
+    "original": "データカード０９",
+    "translation": "データカード０９",
+    "index": 513
+  },
+  {
+    "key": "B2W2_messages_common_0064_0514",
+    "original": "データカード１０",
+    "translation": "データカード１０",
+    "index": 514
+  },
+  {
+    "key": "B2W2_messages_common_0064_0515",
+    "original": "データカード１１",
+    "translation": "データカード１１",
+    "index": 515
+  },
+  {
+    "key": "B2W2_messages_common_0064_0516",
+    "original": "データカード１２",
+    "translation": "データカード１２",
+    "index": 516
+  },
+  {
+    "key": "B2W2_messages_common_0064_0517",
+    "original": "データカード１３",
+    "translation": "データカード１３",
+    "index": 517
+  },
+  {
+    "key": "B2W2_messages_common_0064_0518",
+    "original": "データカード１４",
+    "translation": "データカード１４",
+    "index": 518
+  },
+  {
+    "key": "B2W2_messages_common_0064_0519",
+    "original": "データカード１５",
+    "translation": "データカード１５",
+    "index": 519
+  },
+  {
+    "key": "B2W2_messages_common_0064_0520",
+    "original": "データカード１６",
+    "translation": "データカード１６",
+    "index": 520
+  },
+  {
+    "key": "B2W2_messages_common_0064_0521",
+    "original": "データカード１７",
+    "translation": "データカード１７",
+    "index": 521
+  },
+  {
+    "key": "B2W2_messages_common_0064_0522",
+    "original": "データカード１８",
+    "translation": "データカード１８",
+    "index": 522
+  },
+  {
+    "key": "B2W2_messages_common_0064_0523",
+    "original": "データカード１９",
+    "translation": "データカード１９",
+    "index": 523
+  },
+  {
+    "key": "B2W2_messages_common_0064_0524",
+    "original": "データカード２０",
+    "translation": "データカード２０",
+    "index": 524
+  },
+  {
+    "key": "B2W2_messages_common_0064_0525",
+    "original": "データカード２１",
+    "translation": "データカード２１",
+    "index": 525
+  },
+  {
+    "key": "B2W2_messages_common_0064_0526",
+    "original": "データカード２２",
+    "translation": "データカード２２",
+    "index": 526
+  },
+  {
+    "key": "B2W2_messages_common_0064_0527",
+    "original": "データカード２３",
+    "translation": "データカード２３",
+    "index": 527
+  },
+  {
+    "key": "B2W2_messages_common_0064_0528",
+    "original": "データカード２４",
+    "translation": "データカード２４",
+    "index": 528
+  },
+  {
+    "key": "B2W2_messages_common_0064_0529",
+    "original": "データカード２５",
+    "translation": "データカード２５",
+    "index": 529
+  },
+  {
+    "key": "B2W2_messages_common_0064_0530",
+    "original": "データカード２６",
+    "translation": "データカード２６",
+    "index": 530
+  },
+  {
+    "key": "B2W2_messages_common_0064_0531",
+    "original": "データカード２７",
+    "translation": "データカード２７",
+    "index": 531
+  },
+  {
+    "key": "B2W2_messages_common_0064_0532",
+    "original": "もえぎいろのたま",
+    "translation": "もえぎいろのたま",
+    "index": 532
+  },
+  {
+    "key": "B2W2_messages_common_0064_0533",
+    "original": "ロックカプセル",
+    "translation": "ロックカプセル",
+    "index": 533
+  },
+  {
+    "key": "B2W2_messages_common_0064_0534",
+    "original": "べにいろのたま",
+    "translation": "べにいろのたま",
+    "index": 534
+  },
+  {
+    "key": "B2W2_messages_common_0064_0535",
+    "original": "あいいろのたま",
+    "translation": "あいいろのたま",
+    "index": 535
+  },
+  {
+    "key": "B2W2_messages_common_0064_0536",
+    "original": "なぞのすいしょう",
+    "translation": "なぞのすいしょう",
+    "index": 536
+  },
+  {
+    "key": "B2W2_messages_common_0064_0537",
+    "original": "きれいなウロコ",
+    "translation": "きれいなウロコ",
+    "index": 537
+  },
+  {
+    "key": "B2W2_messages_common_0064_0538",
+    "original": "しんかのきせき",
+    "translation": "しんかのきせき",
+    "index": 538
+  },
+  {
+    "key": "B2W2_messages_common_0064_0539",
+    "original": "かるいし",
+    "translation": "かるいし",
+    "index": 539
+  },
+  {
+    "key": "B2W2_messages_common_0064_0540",
+    "original": "ゴツゴツメット",
+    "translation": "ゴツゴツメット",
+    "index": 540
+  },
+  {
+    "key": "B2W2_messages_common_0064_0541",
+    "original": "ふうせん",
+    "translation": "ふうせん",
+    "index": 541
+  },
+  {
+    "key": "B2W2_messages_common_0064_0542",
+    "original": "レッドカード",
+    "translation": "レッドカード",
+    "index": 542
+  },
+  {
+    "key": "B2W2_messages_common_0064_0543",
+    "original": "ねらいのまと",
+    "translation": "ねらいのまと",
+    "index": 543
+  },
+  {
+    "key": "B2W2_messages_common_0064_0544",
+    "original": "しめつけバンド",
+    "translation": "しめつけバンド",
+    "index": 544
+  },
+  {
+    "key": "B2W2_messages_common_0064_0545",
+    "original": "きゅうこん",
+    "translation": "きゅうこん",
+    "index": 545
+  },
+  {
+    "key": "B2W2_messages_common_0064_0546",
+    "original": "じゅうでんち",
+    "translation": "じゅうでんち",
+    "index": 546
+  },
+  {
+    "key": "B2W2_messages_common_0064_0547",
+    "original": "だっしゅつボタン",
+    "translation": "だっしゅつボタン",
+    "index": 547
+  },
+  {
+    "key": "B2W2_messages_common_0064_0548",
+    "original": "ほのおのジュエル",
+    "translation": "ほのおのジュエル",
+    "index": 548
+  },
+  {
+    "key": "B2W2_messages_common_0064_0549",
+    "original": "みずのジュエル",
+    "translation": "みずのジュエル",
+    "index": 549
+  },
+  {
+    "key": "B2W2_messages_common_0064_0550",
+    "original": "でんきのジュエル",
+    "translation": "でんきのジュエル",
+    "index": 550
+  },
+  {
+    "key": "B2W2_messages_common_0064_0551",
+    "original": "くさのジュエル",
+    "translation": "くさのジュエル",
+    "index": 551
+  },
+  {
+    "key": "B2W2_messages_common_0064_0552",
+    "original": "こおりのジュエル",
+    "translation": "こおりのジュエル",
+    "index": 552
+  },
+  {
+    "key": "B2W2_messages_common_0064_0553",
+    "original": "かくとうジュエル",
+    "translation": "かくとうジュエル",
+    "index": 553
+  },
+  {
+    "key": "B2W2_messages_common_0064_0554",
+    "original": "どくのジュエル",
+    "translation": "どくのジュエル",
+    "index": 554
+  },
+  {
+    "key": "B2W2_messages_common_0064_0555",
+    "original": "じめんのジュエル",
+    "translation": "じめんのジュエル",
+    "index": 555
+  },
+  {
+    "key": "B2W2_messages_common_0064_0556",
+    "original": "ひこうのジュエル",
+    "translation": "ひこうのジュエル",
+    "index": 556
+  },
+  {
+    "key": "B2W2_messages_common_0064_0557",
+    "original": "エスパージュエル",
+    "translation": "エスパージュエル",
+    "index": 557
+  },
+  {
+    "key": "B2W2_messages_common_0064_0558",
+    "original": "むしのジュエル",
+    "translation": "むしのジュエル",
+    "index": 558
+  },
+  {
+    "key": "B2W2_messages_common_0064_0559",
+    "original": "いわのジュエル",
+    "translation": "いわのジュエル",
+    "index": 559
+  },
+  {
+    "key": "B2W2_messages_common_0064_0560",
+    "original": "ゴーストジュエル",
+    "translation": "ゴーストジュエル",
+    "index": 560
+  },
+  {
+    "key": "B2W2_messages_common_0064_0561",
+    "original": "ドラゴンジュエル",
+    "translation": "ドラゴンジュエル",
+    "index": 561
+  },
+  {
+    "key": "B2W2_messages_common_0064_0562",
+    "original": "あくのジュエル",
+    "translation": "あくのジュエル",
+    "index": 562
+  },
+  {
+    "key": "B2W2_messages_common_0064_0563",
+    "original": "はがねのジュエル",
+    "translation": "はがねのジュエル",
+    "index": 563
+  },
+  {
+    "key": "B2W2_messages_common_0064_0564",
+    "original": "ノーマルジュエル",
+    "translation": "ノーマルジュエル",
+    "index": 564
+  },
+  {
+    "key": "B2W2_messages_common_0064_0565",
+    "original": "たいりょくのハネ",
+    "translation": "たいりょくのハネ",
+    "index": 565
+  },
+  {
+    "key": "B2W2_messages_common_0064_0566",
+    "original": "きんりょくのハネ",
+    "translation": "きんりょくのハネ",
+    "index": 566
+  },
+  {
+    "key": "B2W2_messages_common_0064_0567",
+    "original": "ていこうのハネ",
+    "translation": "ていこうのハネ",
+    "index": 567
+  },
+  {
+    "key": "B2W2_messages_common_0064_0568",
+    "original": "ちりょくのハネ",
+    "translation": "ちりょくのハネ",
+    "index": 568
+  },
+  {
+    "key": "B2W2_messages_common_0064_0569",
+    "original": "せいしんのハネ",
+    "translation": "せいしんのハネ",
+    "index": 569
+  },
+  {
+    "key": "B2W2_messages_common_0064_0570",
+    "original": "しゅんぱつのハネ",
+    "translation": "しゅんぱつのハネ",
+    "index": 570
+  },
+  {
+    "key": "B2W2_messages_common_0064_0571",
+    "original": "きれいなハネ",
+    "translation": "きれいなハネ",
+    "index": 571
+  },
+  {
+    "key": "B2W2_messages_common_0064_0572",
+    "original": "ふたのカセキ",
+    "translation": "ふたのカセキ",
+    "index": 572
+  },
+  {
+    "key": "B2W2_messages_common_0064_0573",
+    "original": "はねのカセキ",
+    "translation": "はねのカセキ",
+    "index": 573
+  },
+  {
+    "key": "B2W2_messages_common_0064_0574",
+    "original": "リバティチケット",
+    "translation": "リバティチケット",
+    "index": 574
+  },
+  {
+    "key": "B2W2_messages_common_0064_0575",
+    "original": "デルダマ",
+    "translation": "デルダマ",
+    "index": 575
+  },
+  {
+    "key": "B2W2_messages_common_0064_0576",
+    "original": "ドリームボール",
+    "translation": "ドリームボール",
+    "index": 576
+  },
+  {
+    "key": "B2W2_messages_common_0064_0577",
+    "original": "ポケじゃらし",
+    "translation": "ポケじゃらし",
+    "index": 577
+  },
+  {
+    "key": "B2W2_messages_common_0064_0578",
+    "original": "グッズケース",
+    "translation": "グッズケース",
+    "index": 578
+  },
+  {
+    "key": "B2W2_messages_common_0064_0579",
+    "original": "ドラゴンのホネ",
+    "translation": "ドラゴンのホネ",
+    "index": 579
+  },
+  {
+    "key": "B2W2_messages_common_0064_0580",
+    "original": "かおるキノコ",
+    "translation": "かおるキノコ",
+    "index": 580
+  },
+  {
+    "key": "B2W2_messages_common_0064_0581",
+    "original": "でかいきんのたま",
+    "translation": "でかいきんのたま",
+    "index": 581
+  },
+  {
+    "key": "B2W2_messages_common_0064_0582",
+    "original": "おだんごしんじゅ",
+    "translation": "おだんごしんじゅ",
+    "index": 582
+  },
+  {
+    "key": "B2W2_messages_common_0064_0583",
+    "original": "すいせいのかけら",
+    "translation": "すいせいのかけら",
+    "index": 583
+  },
+  {
+    "key": "B2W2_messages_common_0064_0584",
+    "original": "こだいのどうか",
+    "translation": "こだいのどうか",
+    "index": 584
+  },
+  {
+    "key": "B2W2_messages_common_0064_0585",
+    "original": "こだいのぎんか",
+    "translation": "こだいのぎんか",
+    "index": 585
+  },
+  {
+    "key": "B2W2_messages_common_0064_0586",
+    "original": "こだいのきんか",
+    "translation": "こだいのきんか",
+    "index": 586
+  },
+  {
+    "key": "B2W2_messages_common_0064_0587",
+    "original": "こだいのツボ",
+    "translation": "こだいのツボ",
+    "index": 587
+  },
+  {
+    "key": "B2W2_messages_common_0064_0588",
+    "original": "こだいのうでわ",
+    "translation": "こだいのうでわ",
+    "index": 588
+  },
+  {
+    "key": "B2W2_messages_common_0064_0589",
+    "original": "こだいのせきぞう",
+    "translation": "こだいのせきぞう",
+    "index": 589
+  },
+  {
+    "key": "B2W2_messages_common_0064_0590",
+    "original": "こだいのおうかん",
+    "translation": "こだいのおうかん",
+    "index": 590
+  },
+  {
+    "key": "B2W2_messages_common_0064_0591",
+    "original": "ヒウンアイス",
+    "translation": "ヒウンアイス",
+    "index": 591
+  },
+  {
+    "key": "B2W2_messages_common_0064_0592",
+    "original": "クリティカット２",
+    "translation": "クリティカット２",
+    "index": 592
+  },
+  {
+    "key": "B2W2_messages_common_0064_0593",
+    "original": "スピーダー２",
+    "translation": "スピーダー２",
+    "index": 593
+  },
+  {
+    "key": "B2W2_messages_common_0064_0594",
+    "original": "ＳＰアップ２",
+    "translation": "ＳＰアップ２",
+    "index": 594
+  },
+  {
+    "key": "B2W2_messages_common_0064_0595",
+    "original": "ＳＰガード２",
+    "translation": "ＳＰガード２",
+    "index": 595
+  },
+  {
+    "key": "B2W2_messages_common_0064_0596",
+    "original": "ディフェンダー２",
+    "translation": "ディフェンダー２",
+    "index": 596
+  },
+  {
+    "key": "B2W2_messages_common_0064_0597",
+    "original": "プラスパワー２",
+    "translation": "プラスパワー２",
+    "index": 597
+  },
+  {
+    "key": "B2W2_messages_common_0064_0598",
+    "original": "ヨクアタール２",
+    "translation": "ヨクアタール２",
+    "index": 598
+  },
+  {
+    "key": "B2W2_messages_common_0064_0599",
+    "original": "スピーダー３",
+    "translation": "スピーダー３",
+    "index": 599
+  },
+  {
+    "key": "B2W2_messages_common_0064_0600",
+    "original": "ＳＰアップ３",
+    "translation": "ＳＰアップ３",
+    "index": 600
+  },
+  {
+    "key": "B2W2_messages_common_0064_0601",
+    "original": "ＳＰガード３",
+    "translation": "ＳＰガード３",
+    "index": 601
+  },
+  {
+    "key": "B2W2_messages_common_0064_0602",
+    "original": "ディフェンダー３",
+    "translation": "ディフェンダー３",
+    "index": 602
+  },
+  {
+    "key": "B2W2_messages_common_0064_0603",
+    "original": "プラスパワー３",
+    "translation": "プラスパワー３",
+    "index": 603
+  },
+  {
+    "key": "B2W2_messages_common_0064_0604",
+    "original": "ヨクアタール３",
+    "translation": "ヨクアタール３",
+    "index": 604
+  },
+  {
+    "key": "B2W2_messages_common_0064_0605",
+    "original": "スピーダー６",
+    "translation": "スピーダー６",
+    "index": 605
+  },
+  {
+    "key": "B2W2_messages_common_0064_0606",
+    "original": "ＳＰアップ６",
+    "translation": "ＳＰアップ６",
+    "index": 606
+  },
+  {
+    "key": "B2W2_messages_common_0064_0607",
+    "original": "ＳＰガード６",
+    "translation": "ＳＰガード６",
+    "index": 607
+  },
+  {
+    "key": "B2W2_messages_common_0064_0608",
+    "original": "ディフェンダー６",
+    "translation": "ディフェンダー６",
+    "index": 608
+  },
+  {
+    "key": "B2W2_messages_common_0064_0609",
+    "original": "プラスパワー６",
+    "translation": "プラスパワー６",
+    "index": 609
+  },
+  {
+    "key": "B2W2_messages_common_0064_0610",
+    "original": "ヨクアタール６",
+    "translation": "ヨクアタール６",
+    "index": 610
+  },
+  {
+    "key": "B2W2_messages_common_0064_0611",
+    "original": "スキルコール",
+    "translation": "スキルコール",
+    "index": 611
+  },
+  {
+    "key": "B2W2_messages_common_0064_0612",
+    "original": "アイテムドロップ",
+    "translation": "アイテムドロップ",
+    "index": 612
+  },
+  {
+    "key": "B2W2_messages_common_0064_0613",
+    "original": "アイテムコール",
+    "translation": "アイテムコール",
+    "index": 613
+  },
+  {
+    "key": "B2W2_messages_common_0064_0614",
+    "original": "フラットコール",
+    "translation": "フラットコール",
+    "index": 614
+  },
+  {
+    "key": "B2W2_messages_common_0064_0615",
+    "original": "クリティカット３",
+    "translation": "クリティカット３",
+    "index": 615
+  },
+  {
+    "key": "B2W2_messages_common_0064_0616",
+    "original": "ライトストーン",
+    "translation": "ライトストーン",
+    "index": 616
+  },
+  {
+    "key": "B2W2_messages_common_0064_0617",
+    "original": "ダークストーン",
+    "translation": "ダークストーン",
+    "index": 617
+  },
+  {
+    "key": "B2W2_messages_common_0064_0618",
+    "original": "わざマシン９３",
+    "translation": "わざマシン９３",
+    "index": 618
+  },
+  {
+    "key": "B2W2_messages_common_0064_0619",
+    "original": "わざマシン９４",
+    "translation": "わざマシン９４",
+    "index": 619
+  },
+  {
+    "key": "B2W2_messages_common_0064_0620",
+    "original": "わざマシン９５",
+    "translation": "わざマシン９５",
+    "index": 620
+  },
+  {
+    "key": "B2W2_messages_common_0064_0621",
+    "original": "ライブキャスター",
+    "translation": "ライブキャスター",
+    "index": 621
+  },
+  {
+    "key": "B2W2_messages_common_0064_0622",
+    "original": "ゴッドストーン",
+    "translation": "ゴッドストーン",
+    "index": 622
+  },
+  {
+    "key": "B2W2_messages_common_0064_0623",
+    "original": "はいたつぶつ１",
+    "translation": "はいたつぶつ１",
+    "index": 623
+  },
+  {
+    "key": "B2W2_messages_common_0064_0624",
+    "original": "はいたつぶつ２",
+    "translation": "はいたつぶつ２",
+    "index": 624
+  },
+  {
+    "key": "B2W2_messages_common_0064_0625",
+    "original": "はいたつぶつ３",
+    "translation": "はいたつぶつ３",
+    "index": 625
+  },
+  {
+    "key": "B2W2_messages_common_0064_0626",
+    "original": "ライブキャスター",
+    "translation": "ライブキャスター",
+    "index": 626
+  },
+  {
+    "key": "B2W2_messages_common_0064_0627",
+    "original": "メダルボックス",
+    "translation": "メダルボックス",
+    "index": 627
+  },
+  {
+    "key": "B2W2_messages_common_0064_0628",
+    "original": "いでんしのくさび",
+    "translation": "いでんしのくさび",
+    "index": 628
+  },
+  {
+    "key": "B2W2_messages_common_0064_0629",
+    "original": "いでんしのくさび",
+    "translation": "いでんしのくさび",
+    "index": 629
+  },
+  {
+    "key": "B2W2_messages_common_0064_0630",
+    "original": "きょかしょう",
+    "translation": "きょかしょう",
+    "index": 630
+  },
+  {
+    "key": "B2W2_messages_common_0064_0631",
+    "original": "まるいおまもり",
+    "translation": "まるいおまもり",
+    "index": 631
+  },
+  {
+    "key": "B2W2_messages_common_0064_0632",
+    "original": "ひかるおまもり",
+    "translation": "ひかるおまもり",
+    "index": 632
+  },
+  {
+    "key": "B2W2_messages_common_0064_0633",
+    "original": "プラズマカード",
+    "translation": "プラズマカード",
+    "index": 633
+  },
+  {
+    "key": "B2W2_messages_common_0064_0634",
+    "original": "よごれたハンカチ",
+    "translation": "よごれたハンカチ",
+    "index": 634
+  },
+  {
+    "key": "B2W2_messages_common_0064_0635",
+    "original": "アクロママシーン",
+    "translation": "アクロママシーン",
+    "index": 635
+  },
+  {
+    "key": "B2W2_messages_common_0064_0636",
+    "original": "わすれもの",
+    "translation": "わすれもの",
+    "index": 636
+  },
+  {
+    "key": "B2W2_messages_common_0064_0637",
+    "original": "わすれもの",
+    "translation": "わすれもの",
+    "index": 637
+  },
+  {
+    "key": "B2W2_messages_common_0064_0638",
+    "original": "うつしかがみ",
+    "translation": "うつしかがみ",
+    "index": 638
+  }
+]

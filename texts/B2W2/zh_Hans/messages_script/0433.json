@@ -1,0 +1,206 @@
+[
+  {
+    "key": "B2W2_messages_script_0433_0000",
+    "original": "この　きは　なんだか　きれそうだ！\nいあいぎりで　きりますか？",
+    "translation": "这棵树好像可以砍断！\n要用居合斩砍断吗？",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_script_0433_0001",
+    "original": "[0102,0000]は\nいあいぎりを　つかった！\\f\n",
+    "translation": "[0102,0000]\n使用了居合斩！\\f\n",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_script_0433_0002",
+    "original": "この　きは\nなんだか　きれそうだ！",
+    "translation": "这棵树\n好像可以砍断！",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_script_0433_0003",
+    "original": "ポケモンの　わざで　こわせそうだ！\nいわくだきを　つかいますか？",
+    "translation": "这小岩石看起来不结实好像可以击碎！\n要使用碎岩吗？",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_script_0433_0004",
+    "original": "かたそうな　いわ　だけど……\nポケモンの　わざで　こわせるかも？",
+    "translation": "看似不怎么结实的岩石……\n用宝可梦的招式好像可以击碎。",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_script_0433_0005",
+    "original": "[0102,0000]は\nいわくだきを　つかった！\\f\n",
+    "translation": "[0102,0000]\n使用了碎岩！\\f\n",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_script_0433_0006",
+    "original": "おおきな　いわ　だけど……\nポケモンの　わざで　おせるかも？\\f\n\nかいりきを　つかいますか？",
+    "translation": "巨大的岩石……\n用宝可梦的招式应该可以推动。\\f\n\n要使用怪力吗？",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_script_0433_0007",
+    "original": "[0102,0000]は\nかいりきを　はっき　した！\\f\n\n[0102,0000]の　かいりきの　おかげで\nいわを　おせるように　なった！",
+    "translation": "[0102,0000]\n使用了怪力！\\f\n\n[0102,0000]在怪力的帮助下\n可以推动岩石了！",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_script_0433_0008",
+    "original": "おおきな　いわ　だけど……\nポケモンの　わざで　おせるかも？",
+    "translation": "巨大的岩石……\n用宝可梦的招式可能可以推动。",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_script_0433_0009",
+    "original": "かいりきの　おかげで\nいわを　おして　うごかせる！",
+    "translation": "在怪力的帮助下，\n可以推动岩石了！",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_script_0433_0010",
+    "original": "[0102,0000]は\nかいりきを　はっき　した！\\f\n",
+    "translation": "[0102,0000]\n使用了怪力！\\f\n",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_script_0433_0011",
+    "original": "[0102,0000]の　かいりきの　おかげで\nいわを　おせるように　なった！",
+    "translation": "[0102,0000]在怪力的帮助下\n可以推动岩石了！",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_script_0433_0012",
+    "original": "おとした　いわの　うえを\nとおれるように　なった！",
+    "translation": "可以从落下的岩石上\n通过了！",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_script_0433_0013",
+    "original": "みずは　ふかい　あおに　そまっている\nなみのりを　つかいますか？",
+    "translation": "水一片蔚蓝，\n要使用冲浪吗？",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_script_0433_0014",
+    "original": "[0102,0000]は\nなみのりを　つかった！\\f\n",
+    "translation": "[0102,0000]\n使用了冲浪！\\f\n",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_script_0433_0015",
+    "original": "つれあるいている　ときは\nなみのりを　つかえません！",
+    "translation": "有同伴的时候\n无法使用冲浪！",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_script_0433_0016",
+    "original": "ふかい　きりに　おおわれている……\nきりばらいを　つかいますか？",
+    "translation": "浓雾重重……\n要使用清除浓雾吗？",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_script_0433_0017",
+    "original": "[0102,0000]は\nきりばらいを　つかった！\\f\n",
+    "translation": "[0102,0000]\n使用了清除浓雾！\\f\n",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_script_0433_0018",
+    "original": "ふかい　きりに　おおわれている……\nポケモンの　わざで　はらえるかも？",
+    "translation": "浓雾重重……\n用宝可梦的招式也许会驱散。",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_script_0433_0019",
+    "original": "いわはだが　ゴツゴツしている……\nロッククライムを　つかいますか？",
+    "translation": "岩石表面凹凸不齐……\n要使用攀岩吗？",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_script_0433_0020",
+    "original": "[0102,0000]は\nロッククライムを　つかった！\\f\n",
+    "translation": "[0102,0000]\n使用了攀岩！\\f\n",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_script_0433_0021",
+    "original": "いわはだが　ゴツゴツしている……\nポケモンのわざで　いどうできるかも？",
+    "translation": "岩石表面凹凸不齐……\n用宝可梦的招式可能可以在上面移动。",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_script_0433_0022",
+    "original": "つれあるいている　ときは\nロッククライムを　つかえません！",
+    "translation": "有同伴的时候\n无法使用攀岩！",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_script_0433_0023",
+    "original": "おおきな　たきだ！\nたきのぼりを　つかいますか？",
+    "translation": "巨大瀑布！\n要使用攀瀑吗？",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_script_0433_0024",
+    "original": "[0102,0000]は\nたきのぼりを　つかった！\\f\n",
+    "translation": "[0102,0000]\n使用了攀瀑！\\f\n",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_script_0433_0025",
+    "original": "おおきな　おとを　たてて\nみずが　ながれおちている！",
+    "translation": "水流伴随着巨大的\n声音落下！",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_script_0433_0026",
+    "original": "さいごに　やすんだ\n[0105,0000]に　テレポートする？",
+    "translation": "要传送到最后休息过的\n[0105,0000]吗？",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_script_0433_0027",
+    "original": "[0102,0000]は\nフラッシュを　つかった！\\f\n",
+    "translation": "[0102,0000]\n使用了闪光！\\f\n",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_script_0433_0028",
+    "original": "[0102,0000]は\nテレポートを　つかった！\\f\n",
+    "translation": "[0102,0000]\n使用了瞬间移动！\\f\n",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_script_0433_0029",
+    "original": "[0102,0000]は\nあなをほるを　つかった！\\f\n",
+    "translation": "[0102,0000]\n使用了挖洞！\\f\n",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_script_0433_0030",
+    "original": "ふかい　うみだ！\nポケモンの　わざで　もぐれるかも？",
+    "translation": "深海！\n好像可以用宝可梦的招式潜入！",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_script_0433_0031",
+    "original": "ふかい　うみだ！\nダイビングを　つかいますか？",
+    "translation": "深海！\n要使用潜水吗？",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_script_0433_0032",
+    "original": "[0102,0000]は\nダイビングを　つかった！\\f\n",
+    "translation": "[0102,0000]\n使用了潜水！\\f\n",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_script_0433_0033",
+    "original": "ふたりで　いるときは\n[0107,0000]は　つかえません！",
+    "translation": "双人的时候无法\n使用[0107,0000]！",
+    "index": 33
+  }
+]

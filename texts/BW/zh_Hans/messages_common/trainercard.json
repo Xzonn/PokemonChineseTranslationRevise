@@ -1,0 +1,674 @@
+[
+  {
+    "key": "BW_messages_common_0187_0000",
+    "original": "なまえ",
+    "translation": "名字",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0187_0001",
+    "original": "　",
+    "translation": "　",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0187_0002",
+    "original": "せいかく",
+    "translation": "性格",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0187_0003",
+    "original": "ずかん",
+    "translation": "图鉴",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0187_0004",
+    "original": "おこづかい",
+    "translation": "零花钱",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0187_0005",
+    "original": "ＩＤＮｏ．",
+    "translation": "ＩＤＮｏ．",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0187_0006",
+    "original": "プレイじかん",
+    "translation": "游玩时间",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0187_0007",
+    "original": "ぼうけんを　はじめたとき",
+    "translation": "开始冒险的时间",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0187_0008",
+    "original": "はじめての　でんどういり",
+    "translation": "初次登入名人堂",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0187_0009",
+    "original": "つうしん　かいすう",
+    "translation": "连接回数",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0187_0010",
+    "original": "つうしん　たいせん",
+    "translation": "连接对战",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0187_0011",
+    "original": "つうしん　たいせん　かち",
+    "translation": "连接对战 胜利",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0187_0012",
+    "original": "つうしん　たいせん　まけ",
+    "translation": "连接对战 战败",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0187_0013",
+    "original": "つうしん　こうかん",
+    "translation": "连接交换",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0187_0014",
+    "original": "とびだしてきた　ポケモンの　かず",
+    "translation": "草丛中扑过来的宝可梦数量",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0187_0015",
+    "original": "トレーナーと　めが　あった　かいすう",
+    "translation": "和训练家四目相对的次数",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0187_0016",
+    "original": "すれちがった　にんずう",
+    "translation": "瞬缘连接的人数",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0187_0017",
+    "original": "フィーリングチェック",
+    "translation": "默契测试",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0187_0018",
+    "original": "つかえる　デルパワー",
+    "translation": "可以使用的释出之力",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0187_0019",
+    "original": "ミュージカル　さんか　かいすう",
+    "translation": "参加音乐剧的次数",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0187_0020",
+    "original": "ポケシフター　ハイスコア",
+    "translation": "宝可梦传送 高分",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0187_0021",
+    "original": "バトルけんてい　ハイスコア",
+    "translation": "对战测定 高分",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0187_0022",
+    "original": "バトルけんてい",
+    "translation": "对战测定",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0187_0023",
+    "original": "：",
+    "translation": "：",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0187_0024",
+    "original": "－－－－年 －－月 －－日 －－時 －－分",
+    "translation": "－－－－年 －－月 －－日 －－时 －－分",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_common_0187_0025",
+    "original": "ーー：ーー",
+    "translation": "ーー：ーー",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_common_0187_0026",
+    "original": "もどる",
+    "translation": "返回",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_common_0187_0027",
+    "original": "タッチで　めくる",
+    "translation": "点击翻页",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_common_0187_0028",
+    "original": "サインを　かく",
+    "translation": "写签名",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_common_0187_0029",
+    "original": "トレーナーカードに\nサインを　かきますか？",
+    "translation": "要在训练家卡上写签名吗？",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_common_0187_0030",
+    "original": "いま　かかれている　サインは\nきえますが　よろしいですか？",
+    "translation": "原先的签名将被替换，\n可以吗？",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_common_0187_0031",
+    "original": "がんばりや",
+    "translation": "勤奋",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_common_0187_0032",
+    "original": "さみしがり",
+    "translation": "怕寂寞",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_common_0187_0033",
+    "original": "ゆうかん",
+    "translation": "勇敢",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_common_0187_0034",
+    "original": "いじっぱり",
+    "translation": "固执",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_common_0187_0035",
+    "original": "やんちゃ",
+    "translation": "顽皮",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_common_0187_0036",
+    "original": "ずぶとい",
+    "translation": "大胆",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_common_0187_0037",
+    "original": "すなお",
+    "translation": "坦率",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_common_0187_0038",
+    "original": "のんき",
+    "translation": "悠闲",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_common_0187_0039",
+    "original": "わんぱく",
+    "translation": "淘气",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_common_0187_0040",
+    "original": "のうてんき",
+    "translation": "乐天",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_common_0187_0041",
+    "original": "おくびょう",
+    "translation": "胆小",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_common_0187_0042",
+    "original": "せっかち",
+    "translation": "急躁",
+    "index": 42
+  },
+  {
+    "key": "BW_messages_common_0187_0043",
+    "original": "まじめ",
+    "translation": "认真",
+    "index": 43
+  },
+  {
+    "key": "BW_messages_common_0187_0044",
+    "original": "ようき",
+    "translation": "爽朗",
+    "index": 44
+  },
+  {
+    "key": "BW_messages_common_0187_0045",
+    "original": "むじゃき",
+    "translation": "天真",
+    "index": 45
+  },
+  {
+    "key": "BW_messages_common_0187_0046",
+    "original": "ひかえめ",
+    "translation": "内敛",
+    "index": 46
+  },
+  {
+    "key": "BW_messages_common_0187_0047",
+    "original": "おっとり",
+    "translation": "慢吞吞",
+    "index": 47
+  },
+  {
+    "key": "BW_messages_common_0187_0048",
+    "original": "れいせい",
+    "translation": "冷静",
+    "index": 48
+  },
+  {
+    "key": "BW_messages_common_0187_0049",
+    "original": "てれや",
+    "translation": "害羞",
+    "index": 49
+  },
+  {
+    "key": "BW_messages_common_0187_0050",
+    "original": "うっかり",
+    "translation": "马虎",
+    "index": 50
+  },
+  {
+    "key": "BW_messages_common_0187_0051",
+    "original": "おだやか",
+    "translation": "温和",
+    "index": 51
+  },
+  {
+    "key": "BW_messages_common_0187_0052",
+    "original": "おとなしい",
+    "translation": "温顺",
+    "index": 52
+  },
+  {
+    "key": "BW_messages_common_0187_0053",
+    "original": "なまいき",
+    "translation": "自大",
+    "index": 53
+  },
+  {
+    "key": "BW_messages_common_0187_0054",
+    "original": "しんちょう",
+    "translation": "慎重",
+    "index": 54
+  },
+  {
+    "key": "BW_messages_common_0187_0055",
+    "original": "きまぐれ",
+    "translation": "浮躁",
+    "index": 55
+  },
+  {
+    "key": "BW_messages_common_0187_0056",
+    "original": "[0204,0000]",
+    "translation": "[0204,0000]",
+    "index": 56
+  },
+  {
+    "key": "BW_messages_common_0187_0057",
+    "original": "[0206,0000]円",
+    "translation": "$[0206,0000]",
+    "index": 57
+  },
+  {
+    "key": "BW_messages_common_0187_0058",
+    "original": "[0203,0000]年 [0201,0001]月 [0201,0002]日",
+    "translation": "[0203,0000]年 [0201,0001]月 [0201,0002]日",
+    "index": 58
+  },
+  {
+    "key": "BW_messages_common_0187_0059",
+    "original": "[0203,0000]年 [0201,0001]月 [0201,0002]日 [0201,0003]時 [0201,0004]分",
+    "translation": "[0203,0000]年 [0201,0001]月 [0201,0002]日 [0201,0003]时 [0201,0004]分",
+    "index": 59
+  },
+  {
+    "key": "BW_messages_common_0187_0060",
+    "original": "[0202,0000]ひき",
+    "translation": "[0202,0000]只",
+    "index": 60
+  },
+  {
+    "key": "BW_messages_common_0187_0061",
+    "original": "サンヨウシティ　ジムリーダー\nポッド　コーン　デント",
+    "translation": "三曜市道馆馆主\n伯特 寇恩 天桐",
+    "index": 61
+  },
+  {
+    "key": "BW_messages_common_0187_0062",
+    "original": "トライアル　トライアングル",
+    "translation": "试炼三人组",
+    "index": 62
+  },
+  {
+    "key": "BW_messages_common_0187_0063",
+    "original": "ポケモンしょうぶの　きほんは\nタイプあいしょう！　これ　だいじ！",
+    "translation": "宝可梦对战的基础是\n属性相克！这很重要！",
+    "index": 63
+  },
+  {
+    "key": "BW_messages_common_0187_0064",
+    "original": "シッポウシティ　ジムリーダー\nアロエ",
+    "translation": "七宝市道馆馆主\n芦荟",
+    "index": 64
+  },
+  {
+    "key": "BW_messages_common_0187_0065",
+    "original": "ナチュラル　ボーン　ママ",
+    "translation": "自然骸骨之母",
+    "index": 65
+  },
+  {
+    "key": "BW_messages_common_0187_0066",
+    "original": "こうきしんは　じんせいの　スパイス\nなくすと　あじけなく　なっちゃうよ！",
+    "translation": "好奇心就是人生的调味料，\n没有的话就没有味道了！",
+    "index": 66
+  },
+  {
+    "key": "BW_messages_common_0187_0067",
+    "original": "ヒウンシティ　ジムリーダー\nアーティ",
+    "translation": "飞云市道馆馆主\n亚堤",
+    "index": 67
+  },
+  {
+    "key": "BW_messages_common_0187_0068",
+    "original": "モスト　インセクト　アーティスト",
+    "translation": "最强昆虫艺术家",
+    "index": 68
+  },
+  {
+    "key": "BW_messages_common_0187_0069",
+    "original": "あー　そーだねー　キミ\nむしポケモン　つかいなよ",
+    "translation": "啊ーー就是说啊ーー\n你用虫属性宝可梦吧。",
+    "index": 69
+  },
+  {
+    "key": "BW_messages_common_0187_0070",
+    "original": "ライモンシティ　ジムリーダー\nカミツレ",
+    "translation": "雷文市道馆馆主\n小菊儿",
+    "index": 70
+  },
+  {
+    "key": "BW_messages_common_0187_0071",
+    "original": "シャイニング　ビューティ",
+    "translation": "闪亮美人",
+    "index": 71
+  },
+  {
+    "key": "BW_messages_common_0187_0072",
+    "original": "あなたが　これからも　まわりを\nかがやかせる　ひとで　ありますように",
+    "translation": "希望你从今往后也能做一个\n向身边播撒光芒的人。",
+    "index": 72
+  },
+  {
+    "key": "BW_messages_common_0187_0073",
+    "original": "ホドモエシティ　ジムリーダー\nヤーコン",
+    "translation": "帆巴市道馆馆主\n菊老大",
+    "index": 73
+  },
+  {
+    "key": "BW_messages_common_0187_0074",
+    "original": "アンダーグラウンド　ボス",
+    "translation": "地下老大",
+    "index": 74
+  },
+  {
+    "key": "BW_messages_common_0187_0075",
+    "original": "いつだって　じぶんと　ポケモンには\nしょうじきに　いきていたいよな",
+    "translation": "无论什么时候，自己都该和宝可梦\n坦诚相待。",
+    "index": 75
+  },
+  {
+    "key": "BW_messages_common_0187_0076",
+    "original": "フキヨセシティ　ジムリーダー\nフウロ",
+    "translation": "吹寄市道馆馆主\n风露",
+    "index": 76
+  },
+  {
+    "key": "BW_messages_common_0187_0077",
+    "original": "おおぞらの　ぶっとびガール",
+    "translation": "翱翔天际的女孩",
+    "index": 77
+  },
+  {
+    "key": "BW_messages_common_0187_0078",
+    "original": "キミが　みてる　そらのした\nみんなが　わらってるんだよ！",
+    "translation": "在你注视的蓝天之下，\n大家都充满了笑容！",
+    "index": 78
+  },
+  {
+    "key": "BW_messages_common_0187_0079",
+    "original": "セッカシティ　ジムリーダー\nハチク",
+    "translation": "雪花市道馆馆主\n哈奇库",
+    "index": 79
+  },
+  {
+    "key": "BW_messages_common_0187_0080",
+    "original": "アイス　マスク",
+    "translation": "冰之蒙面侠",
+    "index": 80
+  },
+  {
+    "key": "BW_messages_common_0187_0081",
+    "original": "あついだけでなく　つめたいだけでなく\nふたつを　じざいに　コントロールせよ",
+    "translation": "不能沉醉于热情，也不能执着于冷漠，\n学着自由支配两者吧。",
+    "index": 81
+  },
+  {
+    "key": "BW_messages_common_0187_0082",
+    "original": "ソウリュウシティ　ジムリーダー\nシャガ",
+    "translation": "双龙市道馆馆主\n夏卡",
+    "index": 82
+  },
+  {
+    "key": "BW_messages_common_0187_0083",
+    "original": "スパルタン　メイヤー",
+    "translation": "朴实刚强的市长",
+    "index": 83
+  },
+  {
+    "key": "BW_messages_common_0187_0084",
+    "original": "まっすぐな　こころの　トレーナーよ\nそのまま　たくましくなれ！",
+    "translation": "怀着赤子之心的训练家啊，\n就这样茁壮成长吧！",
+    "index": 84
+  },
+  {
+    "key": "BW_messages_common_0187_0085",
+    "original": "ソウリュウシティ　ジムリーダー\nアイリス",
+    "translation": "双龙市道馆馆主\n艾莉丝",
+    "index": 85
+  },
+  {
+    "key": "BW_messages_common_0187_0086",
+    "original": "りゅうの　こころを　しる　むすめ",
+    "translation": "了解龙之心的女孩",
+    "index": 86
+  },
+  {
+    "key": "BW_messages_common_0187_0087",
+    "original": "アイリスねー！　とっても　つよかった\nきみのこと　ぜったいに　わすれない！",
+    "translation": "艾莉丝呢，绝对不会忘记\n非常强大的你！",
+    "index": 87
+  },
+  {
+    "key": "BW_messages_common_0187_0088",
+    "original": "トライバッジ\n[0203,0000]ねん[0201,0001]がつ[0201,0002]にち　かくとく",
+    "translation": "三元徽章\n[0203,0000]年[0201,0001]月[0201,0002]日获得。",
+    "index": 88
+  },
+  {
+    "key": "BW_messages_common_0187_0089",
+    "original": "ひとからもらった　レベル２０までの\nポケモンが　いうことをきいてくれる",
+    "translation": "从别人那里得到的等级20为止的\n宝可梦都会听从你的命令。",
+    "index": 89
+  },
+  {
+    "key": "BW_messages_common_0187_0090",
+    "original": "",
+    "translation": "",
+    "index": 90
+  },
+  {
+    "key": "BW_messages_common_0187_0091",
+    "original": "ベーシックバッジ\n[0203,0000]ねん[0201,0001]がつ[0201,0002]にち　かくとく",
+    "translation": "基础徽章\n[0203,0000]年[0201,0001]月[0201,0002]日获得。",
+    "index": 91
+  },
+  {
+    "key": "BW_messages_common_0187_0092",
+    "original": "ひとからもらった　レベル３０までの\nポケモンが　いうことをきいてくれる",
+    "translation": "从别人那里得到的等级30为止的\n宝可梦都会听从你的命令。",
+    "index": 92
+  },
+  {
+    "key": "BW_messages_common_0187_0093",
+    "original": "",
+    "translation": "",
+    "index": 93
+  },
+  {
+    "key": "BW_messages_common_0187_0094",
+    "original": "ビートルバッジ\n[0203,0000]ねん[0201,0001]がつ[0201,0002]にち　かくとく",
+    "translation": "甲虫徽章\n[0203,0000]年[0201,0001]月[0201,0002]日获得。",
+    "index": 94
+  },
+  {
+    "key": "BW_messages_common_0187_0095",
+    "original": "ひとからもらった　レベル４０までの\nポケモンが　いうことをきいてくれる",
+    "translation": "从别人那里得到的等级40为止的\n宝可梦都会听从你的命令。",
+    "index": 95
+  },
+  {
+    "key": "BW_messages_common_0187_0096",
+    "original": "",
+    "translation": "",
+    "index": 96
+  },
+  {
+    "key": "BW_messages_common_0187_0097",
+    "original": "ボルトバッジ\n[0203,0000]ねん[0201,0001]がつ[0201,0002]にち　かくとく",
+    "translation": "伏特徽章\n[0203,0000]年[0201,0001]月[0201,0002]日获得。",
+    "index": 97
+  },
+  {
+    "key": "BW_messages_common_0187_0098",
+    "original": "ひとからもらった　レベル５０までの\nポケモンが　いうことをきいてくれる",
+    "translation": "从别人那里得到的等级50为止的\n宝可梦都会听从你的命令。",
+    "index": 98
+  },
+  {
+    "key": "BW_messages_common_0187_0099",
+    "original": "",
+    "translation": "",
+    "index": 99
+  },
+  {
+    "key": "BW_messages_common_0187_0100",
+    "original": "クエイクバッジ\n[0203,0000]ねん[0201,0001]がつ[0201,0002]にち　かくとく",
+    "translation": "震动徽章\n[0203,0000]年[0201,0001]月[0201,0002]日获得。",
+    "index": 100
+  },
+  {
+    "key": "BW_messages_common_0187_0101",
+    "original": "ひとからもらった　レベル６０までの\nポケモンが　いうことをきいてくれる",
+    "translation": "从别人那里得到的等级60为止的\n宝可梦都会听从你的命令。",
+    "index": 101
+  },
+  {
+    "key": "BW_messages_common_0187_0102",
+    "original": "",
+    "translation": "",
+    "index": 102
+  },
+  {
+    "key": "BW_messages_common_0187_0103",
+    "original": "ジェットバッジ\n[0203,0000]ねん[0201,0001]がつ[0201,0002]にち　かくとく",
+    "translation": "喷射徽章\n[0203,0000]年[0201,0001]月[0201,0002]日获得。",
+    "index": 103
+  },
+  {
+    "key": "BW_messages_common_0187_0104",
+    "original": "ひとからもらった　レベル７０までの\nポケモンが　いうことをきいてくれる",
+    "translation": "从别人那里得到的等级70为止的\n宝可梦都会听从你的命令。",
+    "index": 104
+  },
+  {
+    "key": "BW_messages_common_0187_0105",
+    "original": "",
+    "translation": "",
+    "index": 105
+  },
+  {
+    "key": "BW_messages_common_0187_0106",
+    "original": "アイシクルバッジ\n[0203,0000]ねん[0201,0001]がつ[0201,0002]にち　かくとく",
+    "translation": "冰柱徽章\n[0203,0000]年[0201,0001]月[0201,0002]日获得。",
+    "index": 106
+  },
+  {
+    "key": "BW_messages_common_0187_0107",
+    "original": "ひとからもらった　レベル８０までの\nポケモンが　いうことをきいてくれる",
+    "translation": "从别人那里得到的等级80为止的\n宝可梦都会听从你的命令。",
+    "index": 107
+  },
+  {
+    "key": "BW_messages_common_0187_0108",
+    "original": "",
+    "translation": "",
+    "index": 108
+  },
+  {
+    "key": "BW_messages_common_0187_0109",
+    "original": "レジェンドバッジ\n[0203,0000]ねん[0201,0001]がつ[0201,0002]にち　かくとく",
+    "translation": "传说徽章\n[0203,0000]年[0201,0001]月[0201,0002]日获得。",
+    "index": 109
+  },
+  {
+    "key": "BW_messages_common_0187_0110",
+    "original": "ひとからもらった　すべての\nポケモンが　いうことをきいてくれる",
+    "translation": "从别人那里得到的所有的\n宝可梦都会听从你的命令。",
+    "index": 110
+  },
+  {
+    "key": "BW_messages_common_0187_0111",
+    "original": "",
+    "translation": "",
+    "index": 111
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "key": "BW_messages_script_0001_0000",
+    "original": "[BD02]プレイヤー　[0100,0000]さま",
+    "translation": "[BD02]玩家　[0100,0000]",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_script_0001_0001",
+    "original": "[BD02]イッシュちほうの　ポケモン\n[BD02]すべてを　つかまえた\n[BD02]いだいなこうせきを　たたえ\n[BD02]ここに　しょうめい　します",
+    "translation": "[BD02]恭喜您捕捉到了\n[BD02]合众地区所有的宝可梦！\n[BD02]为表彰您取得的这一伟大功绩，\n[BD02]特发此状，以资鼓励！",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_script_0001_0002",
+    "original": "ぜんこく　ポケモンずかんを\nみごと　かんせい　させた\nいだいなこうせきを　たたえ\nここに　しょうめい　します",
+    "translation": "您出色地完成了\n全国宝可梦图鉴！\n为表彰您取得的这一伟大功绩，\n特发此状，以资鼓励！",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_script_0001_0003",
+    "original": "[BD02]ゲームフリーク\n[BD02]スタッフいちどう",
+    "translation": "[BD02]ＧＡＭＥ　ＦＲＥＡＫ\n[BD02]全体员工一同",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_script_0001_0004",
+    "original": "プレイヤー　[0100,0000]さま",
+    "translation": "玩家　[0100,0000]",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_script_0001_0005",
+    "original": "[BD03,0000]ゲームフリーク\n[BD03,0000]スタッフいちどう",
+    "translation": "[BD03,0000]ＧＡＭＥ　ＦＲＥＡＫ\n[BD03,0000]全体员工一同",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_script_0001_0006",
+    "original": "ぜんこく　ポケモンずかんを\nみごと　かんせい　させた\nいだいなこうせきを　たたえ\nここに　しょうめい　します",
+    "translation": "您出色地完成了\n全国宝可梦图鉴！\n为表彰您取得的这一伟大功绩，\n特发此状，以资鼓励！",
+    "index": 6
+  }
+]

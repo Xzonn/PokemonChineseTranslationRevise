@@ -1,0 +1,86 @@
+[
+  {
+    "key": "BW_messages_script_0369_0000",
+    "original": "ライブキャスターが　なっている",
+    "translation": "即时通讯器响了起来。",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_script_0369_0001",
+    "original": "[0100,0000]は\nライブキャスターを　つなげた\\f\n",
+    "translation": "[0100,0000]\n接通了即时通讯器。\\f\n",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_script_0369_0002",
+    "original": "あの　いっぽんばし……\\f\nうえで　じっと　していると\nおちちゃうから　たちどまらないでね！",
+    "translation": "那个独木桥……\\f\n一直站在上面的话会掉下去的，\n不要在上面停下来啊！",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_script_0369_0003",
+    "original": "むむ！　この　わたしに\nはなしかけるとは……\\f\nなかなかの　トレーナーね\nあなた　きにいったわ！\\r\nわざマシンを　うけとりなさい！\\f\n",
+    "translation": "唔！竟然主动跟我搭话……\\f\n挺厉害的训练家呢。\n我看好你啊！\\r\n收下这个招式学习器吧！\\f\n",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_script_0369_0004",
+    "original": "チャージビームは　つかった\nポケモンの　とくこうを\\r\nたまに　あげることが　あるの\\f\nうまくいけば　どんどん\nいりょくが　あがっていくのよ！",
+    "translation": "使用充电光束的宝可梦\n特攻有时候会上升的哦。\\f\n运气好的话，\n招式的威力会越来越大的哦！",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_script_0369_0005",
+    "original": "ありゃりゃー\nポケモンさんが　やってきおったのうー\\f\n",
+    "translation": "哎呀呀！\n宝可梦过来了！\\f\n",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_script_0369_0006",
+    "original": "おやおや　あんた\nくさむら　なんかに\\r\n\nはいったら　いかんぞー\\r\n\nポケモンさんに　どつかれるでー\\f\n",
+    "translation": "哦呀，\n你可不要进到草丛里哦！\\r\n\n会被宝可梦修理得很惨的噢！\\f\n",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_script_0369_0007",
+    "original": "こんな　あめかぜの　なかで\nたちばなしも　なんじゃろなー\\f\n\nなーんも　ない　いえじゃが\nちと　よっていきなさいなー\\f\n",
+    "translation": "在这么大的风雨中说话\n也不像话呀。\\f\n\n快到寒舍来坐坐吧！\\f\n",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_script_0369_0008",
+    "original": "しゅるばばばーっ！！",
+    "translation": "咻噜吧吧吧ーー！！",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_script_0369_0009",
+    "original": "ばりゅるるるるーっ！！",
+    "translation": "啪流噜噜噜噜ーー！！",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_script_0369_0010",
+    "original": "ひどい　あらし…！\\f\n\nあの　ポケモンの　しわざらしい！\\f\n",
+    "translation": "好大的暴风雨啊！\\f\n\n好像是那只宝可梦干的！\\f\n",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_script_0369_0011",
+    "original": "７ばんどうろ",
+    "translation": "７号道路",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_script_0369_0012",
+    "original": "タワーオブヘブン\nただしき　たましい　ここにねむる",
+    "translation": "天堂之塔\n正义之魂在此沉眠",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_script_0369_0013",
+    "original": "おとくな　けいじばん！\\f\n\n\nたたかったときに　もらえる\nけいけんち　ですが\\f\n\nあいてより　じぶんの　ポケモンが\nよわいと　たくさん　もらえます\\f\n\nはんたいに　あいてより\nじぶんの　ポケモンが　つよいときは\\f\n\nつよいほど　もらえる\nけいけんちは　へっていきます",
+    "translation": "有用的公告牌！\\f\n\n\n对战时，如果自己比对手弱的话，\n就会获得大量经验值。\\f\n\n相反，自己比对手强的话，\n获得的经验值就会减少。",
+    "index": 13
+  }
+]

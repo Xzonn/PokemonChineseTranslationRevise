@@ -1,0 +1,158 @@
+[
+  {
+    "key": "BW_messages_script_0071_0000",
+    "original": "こちら　ギアステーションから\nバトルサブウェイに　のれますよ！",
+    "translation": "这里可以乘车从齿轮站\n坐到对战地铁哦！",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_script_0071_0001",
+    "original": "バトルサブウェイ！\\f\n\nそのなのとおり　トレーナーが\nしょうぶを　くりひろげる　ちかてつです",
+    "translation": "对战地铁！\\f\n\n正如其名，是训练家们\n不断展开对战的地铁。",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_script_0071_0002",
+    "original": "バトルサブウェイは\nぜんぶで　７ろせん！\\f\n\nだが　さいしょから　のれるのは\nシングル　ダブル　マルチ　とよばれる\\r\nトレインだけ　らしいぞ！",
+    "translation": "对战地铁一共有７条路线！\\f\n\n但是一开始能乘坐的只有\n单打、双打、多人\\r\n三辆列车！",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_script_0071_0003",
+    "original": "バトルサブウェイは\nぜんぶで　７ろせん！\\f\n\nスーパーがつく　トレインは\nちょっと　ふんばらないと　のれないよ",
+    "translation": "对战地铁一共有７条路线！\\f\n\n不加把劲的话，\n是乘坐不了有超级字样的列车的哦！",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_script_0071_0004",
+    "original": "ねえねえ！\\f\nしょうぶの　まえの　じこしょうかい\nとか　かったり　まけたり　したときの\\r\nきもちを　おしえて　くれない？",
+    "translation": "喂喂！\\f\n可以做一下自我介绍，\n或者告诉我对战后，\\r\n胜利后或失败后的心情吗？",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_script_0071_0005",
+    "original": "じゃあ　しょうぶの　まえの\nじこしょうかいを　ひとつ　ヨロシク！\\f\n",
+    "translation": "那么在对战之前\n请做一下自我介绍！\\f\n",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_script_0071_0006",
+    "original": "じゃあ　しょうぶに　まけたときの\nきもちを　ひとつ　ヨロシク！\\f\n",
+    "translation": "那么请说一下\n对战输掉之后的心情！\\f\n",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_script_0071_0007",
+    "original": "じゃあ　しょうぶに　かったときの\nきもちを　ひとつ　ヨロシク！\\f\n",
+    "translation": "那么请说一下\n对战胜利之后的心情！\\f\n",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_script_0071_0008",
+    "original": "じゃあ　いちばんに　なったときの\nきもちを　ひとつ　ヨロシク！\\f\n",
+    "translation": "那么请说一下\n成为第一之后的心情！\\f\n",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_script_0071_0009",
+    "original": "わかったよ　ありがとう！\nそうか　[011C,0000]　か……",
+    "translation": "我明白了，谢谢！\n这样啊，是[011C,0000]啊……",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_script_0071_0010",
+    "original": "あれ？　おしえて　くれないの？\nざんねん……",
+    "translation": "咦？不告诉我吗？\n真是太可惜了……",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_script_0071_0011",
+    "original": "ありがとう！\nほかにも　おしえてくれる？",
+    "translation": "谢谢！\n其他也能告诉我吗？",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_script_0071_0012",
+    "original": "じこしょうかい",
+    "translation": "自我介绍",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_script_0071_0013",
+    "original": "かったとき",
+    "translation": "胜利时",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_script_0071_0014",
+    "original": "まけたとき",
+    "translation": "战败时",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_script_0071_0015",
+    "original": "いちばんになったとき",
+    "translation": "成为第一时",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_script_0071_0016",
+    "original": "おしえない",
+    "translation": "不告诉你",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_script_0071_0017",
+    "original": "シングルトレイン　のりば",
+    "translation": "单打列车站台",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_script_0071_0018",
+    "original": "ダブルトレイン　のりば",
+    "translation": "双打列车站台",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_script_0071_0019",
+    "original": "マルチトレイン　のりば",
+    "translation": "多人列车站台",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_script_0071_0020",
+    "original": "Ｗｉ－Ｆｉトレイン　のりば",
+    "translation": "Ｗｉ－Ｆｉ列车站台",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_script_0071_0021",
+    "original": "スーパーシングルトレイン　のりば",
+    "translation": "超级单打列车站台",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_script_0071_0022",
+    "original": "スーパーダブルトレイン　のりば",
+    "translation": "超级双打列车站台",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_script_0071_0023",
+    "original": "スーパーマルチトレイン　のりば",
+    "translation": "超级多人列车站台",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_script_0071_0024",
+    "original": "カナワタウンいき　トレイン　のりば",
+    "translation": "金轮镇方向列车站台",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_script_0071_0025",
+    "original": "ただいま　ちょうせいちゅう　です",
+    "translation": "现在仍在调试中。",
+    "index": 25
+  }
+]

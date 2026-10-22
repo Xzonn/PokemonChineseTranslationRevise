@@ -1,0 +1,338 @@
+[
+  {
+    "key": "B2W2_messages_common_0014_0000",
+    "original": "[0102,0000]を　どうする？",
+    "translation": "要对[0102,0000]做什么？",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0014_0001",
+    "original": "マーキング　してください",
+    "translation": "请进行标记",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0014_0002",
+    "original": "ほんとうに　にがしますか？",
+    "translation": "真的要放生吗？",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0014_0003",
+    "original": "[0102,0000]を　そとに　にがしてあげた",
+    "translation": "[0102,0000]放生了。",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0014_0004",
+    "original": "ばいばい　[0102,0000]！",
+    "translation": "拜拜，[0102,0000]！",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0014_0005",
+    "original": "てもちが　いっぱいです！",
+    "translation": "已经不能再携带了！",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0014_0006",
+    "original": "たたかうポケモンが　いなくなります！",
+    "translation": "没有能够战斗的宝可梦了！",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0014_0007",
+    "original": "このボックスを　どうしますか？",
+    "translation": "要对这个盒子做什么？",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0014_0008",
+    "original": "どのボックスに\nジャンプしますか？",
+    "translation": "要跳转到哪个盒子？",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0014_0009",
+    "original": "どのテーマに　しますか？",
+    "translation": "要换成哪个主题？",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0014_0010",
+    "original": "どの　かべがみに　しますか？",
+    "translation": "要更换为哪张壁纸？",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0014_0011",
+    "original": "ボックスそうさを　つづけますか？",
+    "translation": "是否继续盒子操作？",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0014_0012",
+    "original": "このボックスは　いっぱいです！",
+    "translation": "这个盒子已经满了！",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0014_0013",
+    "original": "バッグが　いっぱいです！",
+    "translation": "背包已经满了！",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0014_0014",
+    "original": "[0109,0000]を　あずかった！",
+    "translation": "寄放了[0109,0000]！",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0014_0015",
+    "original": "[0109,0000]を　もたせた！",
+    "translation": "让其携带了[0109,0000]！",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0014_0016",
+    "original": "ポケモンを　タッチ！",
+    "translation": "点击宝可梦！",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0014_0017",
+    "original": "どのボックスへ　あずける？",
+    "translation": "寄放在哪个盒子呢？",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0014_0018",
+    "original": "もちものなし",
+    "translation": "无持有物",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0014_0019",
+    "original": "♂",
+    "translation": "♂",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0014_0020",
+    "original": "♀",
+    "translation": "♀",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0014_0021",
+    "original": "[0109,0000]を　あずかりますか？",
+    "translation": "是否要寄放[0109,0000]？",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0014_0022",
+    "original": "メールをしまうことは　できません！",
+    "translation": "无法将邮件收起来！",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0014_0023",
+    "original": "[0109,0000]を　どうしますか？",
+    "translation": "要怎么处理[0109,0000]？",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0014_0024",
+    "original": "[0109,0000]を　しまいますか？",
+    "translation": "是否要将[0109,0000]收起？",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0014_0025",
+    "original": "[0109,0000]を　バッグに　いれた！",
+    "translation": "将[0109,0000]放入了背包！",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0014_0026",
+    "original": "どうぐを　もつことが　できます",
+    "translation": "无法持有道具。",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0014_0027",
+    "original": "メールを　はずしてください！",
+    "translation": "请取下邮件！",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0014_0028",
+    "original": "タマゴを　にがすことは　できません！",
+    "translation": "无法将蛋放生！",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0014_0029",
+    "original": "がったいした　キュレムは　にがせません！",
+    "translation": "无法放生合体的酋雷姆！",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0014_0030",
+    "original": "[0102,0000]が　もどってきちゃった！",
+    "translation": "[0102,0000]回来了！",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0014_0031",
+    "original": "しんぱい　だったのかな……",
+    "translation": "好担心啊……",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0014_0032",
+    "original": "タマゴは　どうぐを　もてません！",
+    "translation": "蛋无法持有道具！",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0014_0033",
+    "original": "マークを　タッチしよう！",
+    "translation": "点击标记吧！",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0014_0034",
+    "original": "ボックスに　おけます！",
+    "translation": "放到盒子里！",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0014_0035",
+    "original": "てもちに　くわえることが　できます！",
+    "translation": "可以增加到随身携带中！",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0014_0036",
+    "original": "このボックスは　いっぱいです！",
+    "translation": "这个盒子已经满了！",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0014_0037",
+    "original": "てもちが　いっぱいです！",
+    "translation": "已经不能再携带了！",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0014_0038",
+    "original": "ポケモンを　あずける",
+    "translation": "寄放宝可梦",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0014_0039",
+    "original": "ポケモンを　つれていく",
+    "translation": "带走宝可梦",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0014_0040",
+    "original": "ボックスを　せいりする",
+    "translation": "整理盒子",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0014_0041",
+    "original": "もちものを　せいりする",
+    "translation": "整理持有物",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0014_0042",
+    "original": "バトルボックス",
+    "translation": "对战盒子",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0014_0043",
+    "original": "ねかすポケモンをえらぶ",
+    "translation": "选择要入睡的宝可梦",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0014_0044",
+    "original": "メールは　いどうできません！",
+    "translation": "邮件无法移动！",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0014_0045",
+    "original": "[0109,0000]を　もてない！",
+    "translation": "未持有[0109,0000]！",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0014_0046",
+    "original": "メールを　もっています！",
+    "translation": "持有邮件！",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0014_0047",
+    "original": "たたかうポケモンが　いなくなります！",
+    "translation": "没有能够战斗的宝可梦了！",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0014_0048",
+    "original": "メールは　いどうできません！",
+    "translation": "邮件无法移动！",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0014_0049",
+    "original": "ここでは　メールを　もたせられません",
+    "translation": "在这里无法让宝可梦持有邮件。",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0014_0050",
+    "original": "タマゴは　えらべません！",
+    "translation": "无法选择蛋！",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0014_0051",
+    "original": "[0102,0000]を　ねむらせます\nよろしいですか？",
+    "translation": "是否要让[0102,0000]入睡？",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_common_0014_0052",
+    "original": "このポケモンは\nいまは　ねむくないみたいです",
+    "translation": "这个宝可梦\n现在没有入睡。",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_common_0014_0053",
+    "original": "ポケモンせんたくを　つづけますか？",
+    "translation": "是否继续选择宝可梦？",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_common_0014_0054",
+    "original": "バトルボックスが　ロックされています\nポケモンは　いどう　できません",
+    "translation": "对战盒子已被锁定，\n无法移动宝可梦。",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_common_0014_0055",
+    "original": "バトルボックスが　ロックされています\nもちものは　へんこう　できません",
+    "translation": "对战盒子已被锁定，\n无法变更持有物。",
+    "index": 55
+  }
+]

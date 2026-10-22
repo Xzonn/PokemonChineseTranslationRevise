@@ -1,0 +1,260 @@
+[
+  {
+    "key": "BW_messages_common_0069_0000",
+    "original": "[0100,0000]の　ハイルツリー",
+    "translation": "[0100,0000]の　ハイルツリー",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0069_0001",
+    "original": "ミッションを　うける",
+    "translation": "ミッションを　うける",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0069_0002",
+    "original": "デルパワーを　うけとる",
+    "translation": "デルパワーを　うけとる",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0069_0003",
+    "original": "じょうたいを　みる",
+    "translation": "じょうたいを　みる",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0069_0004",
+    "original": "すでに　ミッションが\nおこなわれています",
+    "translation": "すでに　ミッションが\nおこなわれています",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0069_0005",
+    "original": "ハイルツリーのごうけいＬｖ：　[0202,0000]",
+    "translation": "ハイルツリーのごうけいＬｖ：　[0202,0000]",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0069_0006",
+    "original": "あんこくのハイルツリー",
+    "translation": "あんこくのハイルツリー",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0069_0007",
+    "original": "レベルバランス",
+    "translation": "レベルバランス",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0069_0008",
+    "original": "◆ホワイトＬｖ：　[0203,0000]",
+    "translation": "◆ホワイトＬｖ：　[0203,0000]",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0069_0009",
+    "original": "◇ブラックＬｖ：　[0203,0000]",
+    "translation": "◇ブラックＬｖ：　[0203,0000]",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0069_0010",
+    "original": "つかえるデルパワー　　「[0203,0000]こ」",
+    "translation": "つかえるデルパワー　　「[0203,0000]こ」",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0069_0011",
+    "original": "ハイリンクにいたじかん　　「[0201,0000]：[0201,0001]」",
+    "translation": "ハイリンクにいたじかん　　「[0201,0000]：[0201,0001]」",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0069_0012",
+    "original": "たっせいしたミッション　　「[0204,0000]かい」",
+    "translation": "たっせいしたミッション　　「[0204,0000]かい」",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0069_0013",
+    "original": "ハイルツリーのじょうたい",
+    "translation": "ハイルツリーのじょうたい",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0069_0014",
+    "original": "ミッションを　かいしする",
+    "translation": "ミッションを　かいしする",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0069_0015",
+    "original": "ミッションを　じっしちゅう",
+    "translation": "ミッションを　じっしちゅう",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0069_0016",
+    "original": "ミッションを　かいし　します！[BE02,005A]",
+    "translation": "ミッションを　かいし　します！[BE02,005A]",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0069_0017",
+    "original": "すでに　べつの　ミッションが\nかいしされて　います",
+    "translation": "すでに　べつの　ミッションが\nかいしされて　います",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0069_0018",
+    "original": "６つの　ミッションから\n１つ　えらんでください",
+    "translation": "６つの　ミッションから\n１つ　えらんでください",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0069_0019",
+    "original": "ミッションを　えらんでください",
+    "translation": "ミッションを　えらんでください",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0069_0020",
+    "original": "せかいが３つ　つながっているときは\nこのミッションを　うけられません",
+    "translation": "せかいが３つ　つながっているときは\nこのミッションを　うけられません",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0069_0021",
+    "original": "ぼうけんしゃが　ハイリンクにいるので\nミッションを　うけることが　できません",
+    "translation": "ぼうけんしゃが　ハイリンクにいるので\nミッションを　うけることが　できません",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0069_0022",
+    "original": "ミッションを　えらぶことで\nあいてを　たすけることが　できます\\f\nまず　はじめに　このなかから\n『サポート　ミッション』を　えらび\\r\nミッションを　かいしして　ください",
+    "translation": "ミッションを　えらぶことで\nあいてを　たすけることが　できます\\f\nまず　はじめに　このなかから\n『サポート　ミッション』を　えらび\\r\nミッションを　かいしして　ください",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0069_0023",
+    "original": "べつの　ミッションを\nえらんで　います\\f\nまずは　『サポート　ミッション』を\nえらんで　かいしして　ください",
+    "translation": "べつの　ミッションを\nえらんで　います\\f\nまずは　『サポート　ミッション』を\nえらんで　かいしして　ください",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0069_0024",
+    "original": "つかう　デルダマの　かず",
+    "translation": "つかう　デルダマの　かず",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_common_0069_0025",
+    "original": "[0203,0000]こ",
+    "translation": "[0203,0000]こ",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_common_0069_0026",
+    "original": "はっせいじかん",
+    "translation": "はっせいじかん",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_common_0069_0027",
+    "original": "[0203,0000]ふん",
+    "translation": "[0203,0000]ふん",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_common_0069_0028",
+    "original": "デルパワー",
+    "translation": "デルパワー",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_common_0069_0029",
+    "original": "ー",
+    "translation": "ー",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_common_0069_0030",
+    "original": "はい",
+    "translation": "はい",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_common_0069_0031",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_common_0069_0032",
+    "original": "このデルパワー　を\nハイルツリーから　うけとりますか？",
+    "translation": "このデルパワー　を\nハイルツリーから　うけとりますか？",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_common_0069_0033",
+    "original": "ポイントが　たりません",
+    "translation": "ポイントが　たりません",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_common_0069_0034",
+    "original": "うけとれる　デルパワー",
+    "translation": "うけとれる　デルパワー",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_common_0069_0035",
+    "original": "『[011C,0000]』　を\nハイルツリーから　うけとった！\\f\nうけとった『[011C,0000]』を\nＣギアに　とうろくした！",
+    "translation": "『[011C,0000]』　を\nハイルツリーから　うけとった！\\f\nうけとった『[011C,0000]』を\nＣギアに　とうろくした！",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_common_0069_0036",
+    "original": "パワーをうけとる",
+    "translation": "パワーをうけとる",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_common_0069_0037",
+    "original": "ハイルツリーから　うけとる\nデルパワーを　えらんでください",
+    "translation": "ハイルツリーから　うけとる\nデルパワーを　えらんでください",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_common_0069_0038",
+    "original": "いま　うけとっている　デルパワー",
+    "translation": "いま　うけとっている　デルパワー",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_common_0069_0039",
+    "original": "デルパワーは　まだ　うけとっていません",
+    "translation": "デルパワーは　まだ　うけとっていません",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_common_0069_0040",
+    "original": "１かい／デルダマ[0203,0000]こ",
+    "translation": "１かい／デルダマ[0203,0000]こ",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_common_0069_0041",
+    "original": "[BD02]◆　ホワイトＬｖ：[0202,0000]　でうけとれます　◆\n\nいまのＬｖ\n◇ブラックＬｖ：[0202,0002]　　　◆ホワイトＬｖ：[0202,0001]",
+    "translation": "[BD02]◆　ホワイトＬｖ：[0202,0000]　でうけとれます　◆\n\nいまのＬｖ\n◇ブラックＬｖ：[0202,0002]　　　◆ホワイトＬｖ：[0202,0001]",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_common_0069_0042",
+    "original": "[BD02]◇　ブラックＬｖ：[0202,0000]　でうけとれます　◇\n\nいまのＬｖ\n◇ブラックＬｖ：[0202,0002]　　　◆ホワイトＬｖ：[0202,0001]",
+    "translation": "[BD02]◇　ブラックＬｖ：[0202,0000]　でうけとれます　◇\n\nいまのＬｖ\n◇ブラックＬｖ：[0202,0002]　　　◆ホワイトＬｖ：[0202,0001]",
+    "index": 42
+  }
+]

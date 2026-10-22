@@ -1,0 +1,374 @@
+[
+  {
+    "key": "B2W2_messages_common_0040_0000",
+    "original": "もくひょう[0203,0000]",
+    "translation": "目标[0203,0000]",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0040_0001",
+    "original": "もくひょう[0203,0000]にん",
+    "translation": "目标[0203,0000]人",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0040_0002",
+    "original": "もくひょう[0203,0000]ひき",
+    "translation": "目标[0203,0000]只",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0040_0003",
+    "original": "もくひょう[0203,0000]こ",
+    "translation": "目标[0203,0000]个",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0040_0004",
+    "original": "もくひょう[0203,0000]かい",
+    "translation": "目标[0203,0000]次",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0040_0005",
+    "original": "[BD03,0000]さんか[0202,0000]にん",
+    "translation": "[BD03,0000]参加[0202,0000]人",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0040_0006",
+    "original": "[0100,0000]さんが　はつどうした\n[0110,0001]を\nつかいますか？",
+    "translation": "是否要使用[0100,0000]发动的\n[0110,0001]？",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0040_0007",
+    "original": "『[011C,0000]』と\nはつげんしました！",
+    "translation": "说了『[011C,0000]』！",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0040_0008",
+    "original": "フェスミッションを\nリタイア　しますか？",
+    "translation": "是否要放弃\n庆典任务？",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0040_0009",
+    "original": "かくにん",
+    "translation": "确认",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0040_0010",
+    "original": "はい",
+    "translation": "是",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0040_0011",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0040_0012",
+    "original": "かくにん",
+    "translation": "确认",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0040_0013",
+    "original": "とじる",
+    "translation": "关闭",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0040_0014",
+    "original": "[BD03,0000]スコア[0203,0000]",
+    "translation": "[BD03,0000]得分[0203,0000]",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0040_0015",
+    "original": "かいさい　しました！",
+    "translation": "举办了！",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0040_0016",
+    "original": "さんか　しました！",
+    "translation": "参加了！",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0040_0017",
+    "original": "[0105,0000]に　いどう",
+    "translation": "向[0105,0000]移动！",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0040_0018",
+    "original": "[0101,0000]と　せんとうちゅう！",
+    "translation": "和[0101,0000]对战中！",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0040_0019",
+    "original": "[0101,0000]を　たおした！",
+    "translation": "打到了[0101,0000]！",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0040_0020",
+    "original": "[0101,0000]を　つかまえた！",
+    "translation": "抓到了[0101,0000]！",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0040_0021",
+    "original": "せんとうから　にげだした！",
+    "translation": "从战斗中逃跑了！",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0040_0022",
+    "original": "トレーナーと　せんとうちゅう！",
+    "translation": "和训练家对战中！",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0040_0023",
+    "original": "トレーナーを　たおした！",
+    "translation": "打败了训练家！",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0040_0024",
+    "original": "ぜんめつした！",
+    "translation": "被全灭了！",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0040_0025",
+    "original": "[0109,0000]を　つかった",
+    "translation": "使用了[0109,0000]",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0040_0026",
+    "original": "[0109,0000]を　ひろった！",
+    "translation": "捡到了[0109,0000]！",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0040_0027",
+    "original": "[0107,0000]を　つかった",
+    "translation": "使用了[0107,0000]",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0040_0028",
+    "original": "かいものちゅう……",
+    "translation": "购物中……",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0040_0029",
+    "original": "デルパワーを　つかった！",
+    "translation": "使用了传递之力！",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0040_0030",
+    "original": "かんらんしゃに　のった！",
+    "translation": "坐上了摩天轮！",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0040_0031",
+    "original": "かんばんを　しらべています",
+    "translation": "正在查看指示牌",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0040_0032",
+    "original": "タマゴを　うけとった！",
+    "translation": "获得了蛋！",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0040_0033",
+    "original": "[0101,0000]を　たおした！",
+    "translation": "打倒了[0101,0000]！",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0040_0034",
+    "original": "[0101,0000]を　つかまえた！",
+    "translation": "抓到了[0101,0000]！",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0040_0035",
+    "original": "[0101,0000]を　たおした！",
+    "translation": "打倒了[0101,0000]！",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0040_0036",
+    "original": "[0101,0000]を　つかまえた！",
+    "translation": "抓到了[0101,0000]！",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0040_0037",
+    "original": "[0109,0000]を　みつけた！",
+    "translation": "发现了[0109,0000]！",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0040_0038",
+    "original": "かねを　ならした！",
+    "translation": "钟声响起！",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0040_0039",
+    "original": "[0109,0000]を　みつけた！",
+    "translation": "发现了[0109,0000]！",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0040_0040",
+    "original": "[0109,0000]を　みつけた！",
+    "translation": "发现了[0109,0000]！",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0040_0041",
+    "original": "[0101,0000]が　うまれた！",
+    "translation": "[0101,0000]诞生了！",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0040_0042",
+    "original": "[0101,0000]を　つりあげた！",
+    "translation": "钓到了[0101,0000]！",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0040_0043",
+    "original": "[0101,0000]を　みつけた！",
+    "translation": "发现了[0101,0000]！",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0040_0044",
+    "original": "まいごを　たすけてあげた！",
+    "translation": "帮助了迷路的孩子！",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0040_0045",
+    "original": "[0109,0000]を　わたした",
+    "translation": "交出了[0109,0000]",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0040_0046",
+    "original": "どうぐこうかん　せいこう！",
+    "translation": "道具交换成功！",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0040_0047",
+    "original": "[0109,0000]を　かった！",
+    "translation": "买到了[0109,0000]！",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0040_0048",
+    "original": "じゃんけんに　かった！",
+    "translation": "猜拳赢了！",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0040_0049",
+    "original": "クイズに　せいかいした！",
+    "translation": "问题回答正确！",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0040_0050",
+    "original": "しゅぎょうを　てつだった！",
+    "translation": "帮助了修行！",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0040_0051",
+    "original": "[0109,0000]を　もらった！",
+    "translation": "得到了[0109,0000]！",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_common_0040_0052",
+    "original": "クイズに　せいかいした！",
+    "translation": "问题回答正确！",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_common_0040_0053",
+    "original": "おかねが　たりない！",
+    "translation": "金钱不足！",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_common_0040_0054",
+    "original": "じゃんけんに　まけた！",
+    "translation": "猜拳输了！",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_common_0040_0055",
+    "original": "クイズに　まちがえた！",
+    "translation": "问题回答错误！",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_common_0040_0056",
+    "original": "[0101,0000]が　ひんしです",
+    "translation": "[0101,0000]处于濒死状态",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_common_0040_0057",
+    "original": "[0101,0000]のHPが　すくない！",
+    "translation": "[0101,0000]的ＨＰ很少了！",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_common_0040_0058",
+    "original": "[0101,0000]のPPが　すくない！",
+    "translation": "[0101,0000]的ＰＰ快用完了！",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_common_0040_0059",
+    "original": "[011C,0000]",
+    "translation": "[011C,0000]",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_common_0040_0060",
+    "original": "[0100,0000]の\n[0110,0001]を\nつかいますか？",
+    "translation": "是否使用\n[0100,0000]的\n[0110,0001]？",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_common_0040_0061",
+    "original": "[0105,0000]と\nはつげん　しました",
+    "translation": "说了[0105,0000]",
+    "index": 61
+  }
+]

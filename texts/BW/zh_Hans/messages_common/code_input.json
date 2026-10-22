@@ -1,0 +1,44 @@
+[
+  {
+    "key": "BW_messages_common_0026_0000",
+    "original": "ともだちコードを　いれてください",
+    "translation": "请输入好友编号。",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0026_0001",
+    "original": "トレインナンバーを\nいれてください（０１－[0201,0000]）",
+    "translation": "请输入列车号码。\n（０１－[0201,0000]）",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0026_0002",
+    "original": "ランクを　いれてください（０１－[0201,0000]）",
+    "translation": "请输入排名。\n（０１－[0201,0000]）",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0026_0003",
+    "original": "けす",
+    "translation": "删除",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0026_0004",
+    "original": "おわり",
+    "translation": "结束",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0026_0005",
+    "original": "そのトレインナンバーは　ありません\n[0201,0000]までの　すうじを　いれてください",
+    "translation": "未找到匹配的列车号码。\n请输入到[0201,0000]为止的号码。",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0026_0006",
+    "original": "そのランクは　ありません\n[0201,0000]までの　すうじを　いれてください",
+    "translation": "未找到排名。\n请输入到[0201,0000]为止的排名。",
+    "index": 6
+  }
+]

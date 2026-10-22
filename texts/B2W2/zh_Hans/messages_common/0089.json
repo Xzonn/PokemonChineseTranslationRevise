@@ -1,0 +1,452 @@
+[
+  {
+    "key": "B2W2_messages_common_0089_0000",
+    "original": "ハイルツリー",
+    "translation": "入口之树",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0089_0001",
+    "original": "デルパワーを　うけとる",
+    "translation": "接收传递之力",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0089_0002",
+    "original": "フェスミッションを　うける",
+    "translation": "接受庆典任务",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0089_0003",
+    "original": "きろくを　みる",
+    "translation": "查看记录",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0089_0004",
+    "original": "ミッションの　きろく",
+    "translation": "任务记录",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0089_0005",
+    "original": "フェスミッションを　うけてください！",
+    "translation": "请接受庆典任务！",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0089_0006",
+    "original": "デルパワーを\nうけとって　ください！",
+    "translation": "请接收传递之力！",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0089_0007",
+    "original": "ハイルツリーのごうけいＬｖ：　[0202,0000]",
+    "translation": "入口之树总等级Ｌｖ：[0202,0000]",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0089_0008",
+    "original": "◆ホワイトＬｖ：　[0203,0000]",
+    "translation": "◆白色Ｌｖ：[0203,0000]",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0089_0009",
+    "original": "◇ブラックＬｖ：　[0203,0000]",
+    "translation": "◇黑色Ｌｖ：[0203,0000]",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0089_0010",
+    "original": "つかえるデルパワー　　「[0203,0000]こ」",
+    "translation": "可使用的传递之力　“[0203,0000]个”",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0089_0011",
+    "original": "たっせいしたミッション",
+    "translation": "完成任务",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0089_0012",
+    "original": "かいさいしたミッション",
+    "translation": "进行任务",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0089_0013",
+    "original": "さんかしたミッション",
+    "translation": "参加任务",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0089_0014",
+    "original": "さいこうにんずう",
+    "translation": "最高参加人数",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0089_0015",
+    "original": "トップスコア",
+    "translation": "最高得分",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0089_0016",
+    "original": "[0204,0000]かい",
+    "translation": "[0204,0000]次",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0089_0017",
+    "original": "[0204,0000]かい",
+    "translation": "[0204,0000]次",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0089_0018",
+    "original": "[0204,0000]かい",
+    "translation": "[0204,0000]次",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0089_0019",
+    "original": "[0202,0000]にん",
+    "translation": "[0202,0000]人",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0089_0020",
+    "original": "[0204,0000]かい",
+    "translation": "[0204,0000]次",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0089_0021",
+    "original": "ミッションを　かいしする",
+    "translation": "开始任务",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0089_0022",
+    "original": "ミッションを　じっしちゅう",
+    "translation": "任务进行中",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0089_0023",
+    "original": "ミッションを　かいし　します！[BE02,005A]",
+    "translation": "开始任务！[BE02,005A]",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0089_0024",
+    "original": "すでに　べつの　ミッションが\nかいしされて　います",
+    "translation": "已经接受了\n其他任务。",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0089_0025",
+    "original": "６つの　ミッションから\n１つ　えらんでください",
+    "translation": "请在６个任务中\n选择其中的１个。",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0089_0026",
+    "original": "ミッションを　えらんでください",
+    "translation": "请选择任务",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0089_0027",
+    "original": "せかいが３つ　つながっているときは\nこのミッションを　うけられません",
+    "translation": "当３个世界连在一起时，\n无法接受这个任务。",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0089_0028",
+    "original": "ぼうけんしゃが　ハイリンクにいるので\nミッションを　うけることが　できません",
+    "translation": "冒险者正位于潜入连接的世界，\n无法接受任务。",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0089_0029",
+    "original": "ミッションを　えらぶことで\nあいてを　たすけることが　できます\\f\n\nまず　はじめに　このなかから\n『サポート　ミッション』を　えらび\\r\n\nミッションを　かいしして　ください",
+    "translation": "可通过选择任务\n帮助对方。\\f\n\n请先在选项中选择\n“支援任务”\\r\n\n开始任务。",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0089_0030",
+    "original": "べつの　ミッションを\nえらんで　います\\f\n\nまずは　『サポート　ミッション』を\nえらんで　かいしして　ください",
+    "translation": "已选择了\n其他任务。\\f\n\n请先选择\n“支援任务”。",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0089_0031",
+    "original": "[0203,0000]こ",
+    "translation": "[0203,0000]个",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0089_0032",
+    "original": "はい",
+    "translation": "是",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0089_0033",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0089_0034",
+    "original": "このデルパワー　を\nハイルツリーから　うけとりますか？",
+    "translation": "要从入口之树\n取得这个传递之力吗？",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0089_0035",
+    "original": "うけとれる　デルパワー",
+    "translation": "可取得的传递之力",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0089_0036",
+    "original": "『[011C,0000]』　を\nハイルツリーから　うけとった！\\f\n\nうけとった『[011C,0000]』を\nＣギアに　とうろくした！",
+    "translation": "从入口之树\n取得了“[011C,0000]”！\\f\n\n将取得的“[011C,0000]”\n登录到Ｃ－ＧＥＡＲ了！",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0089_0037",
+    "original": "パワーをうけとる",
+    "translation": "取得力量",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0089_0038",
+    "original": "ハイルツリーから　うけとる\nデルパワーを　えらんでください",
+    "translation": "请选择要从入口之树\n取得的传递之力",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0089_0039",
+    "original": "いま　うけとっている　デルパワー",
+    "translation": "现在取得的传递之力",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0089_0040",
+    "original": "デルパワーは　まだ　うけとっていません",
+    "translation": "还未取得传递之力",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0089_0041",
+    "original": "１かい／デルダマ[0203,0000]こ",
+    "translation": "１次／传递宝珠[0203,0000]个",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0089_0042",
+    "original": "[BD02]◆　ホワイトＬｖ：[0202,0000]　でうけとれます　◆\n\nいまのＬｖ\n◇ブラックＬｖ：[0202,0002]　　　◆ホワイトＬｖ：[0202,0001]",
+    "translation": "[BD02]◆　白色Ｌｖ：在[0202,0000]接受　◆\n\n当前的Ｌｖ\n◇黑色Ｌｖ：[0202,0002]　　　◆白色Ｌｖ：[0202,0001]",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0089_0043",
+    "original": "[BD02]◇　ブラックＬｖ：[0202,0000]　でうけとれます　◇\n\nいまのＬｖ\n◇ブラックＬｖ：[0202,0002]　　　◆ホワイトＬｖ：[0202,0001]",
+    "translation": "[BD02]◇　黑色Ｌｖ：在[0202,0000]接受　◇\n\n当前的Ｌｖ\n◇黑色Ｌｖ：[0202,0002]　　　◆白色Ｌｖ：[0202,0001]",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0089_0044",
+    "original": "チャレンジできる　フェスミッション",
+    "translation": "可挑战的庆典任务",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0089_0045",
+    "original": "チャレンジする　フェスミッションを\nえらんでください",
+    "translation": "请选择要挑战的庆典任务",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0089_0046",
+    "original": "ミッションかいし",
+    "translation": "任务开始",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0089_0047",
+    "original": "[0140,0000]　Lv[0200,0001]を\nかいし　しますか？",
+    "translation": "是否要开始\n[0140,0000]　Lv[0200,0001]？",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0089_0048",
+    "original": "フェスミッション　を\nかいし　します",
+    "translation": "开始庆典任务",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0089_0049",
+    "original": "はつどうちゅうの　デルパワー",
+    "translation": "使用中的传递之力",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0089_0050",
+    "original": "なし",
+    "translation": "无",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0089_0051",
+    "original": "ハイリンク",
+    "translation": "潜入连接",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_common_0089_0052",
+    "original": "[0201,0000]：[0201,0001]",
+    "translation": "[0201,0000]：[0201,0001]",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_common_0089_0053",
+    "original": "[011C,0000]を\nつかいますか？\nひつよう[0203,0001]こ／もってる[0203,0002]こ",
+    "translation": "是否使用[011C,0000]？\n需要[0203,0001]个／拥有[0203,0002]个",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_common_0089_0054",
+    "original": "デルダマが　たりません\n\nひつよう[0203,0000]こ／もってる[0203,0001]こ",
+    "translation": "传递宝珠不足\n\n需要[0203,0000]个／拥有[0203,0001]个",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_common_0089_0055",
+    "original": "ミッションせつめい",
+    "translation": "任务说明",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_common_0089_0056",
+    "original": "せいげんじかん",
+    "translation": "限制时间",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_common_0089_0057",
+    "original": "クリアもくひょう",
+    "translation": "完成目标",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_common_0089_0058",
+    "original": "ほうしゅう",
+    "translation": "报酬",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_common_0089_0059",
+    "original": "ハイスコア",
+    "translation": "最高分",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_common_0089_0060",
+    "original": "[0201,0000]ふん[0201,0001]びょう",
+    "translation": "[0201,0000]分[0201,0001]秒",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_common_0089_0061",
+    "original": "[0203,0000]ひき",
+    "translation": "[0203,0000]只",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_common_0089_0062",
+    "original": "[0109,0000][0202,0001]こ",
+    "translation": "[0109,0000][0202,0001]个",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_common_0089_0063",
+    "original": "L[0200,0000]",
+    "translation": "L[0200,0000]",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_common_0089_0064",
+    "original": "[0201,0000]ふん",
+    "translation": "[0201,0000]分",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_common_0089_0065",
+    "original": "[0109,0000][0202,0001]こ～",
+    "translation": "[0109,0000][0202,0001]个～",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_common_0089_0066",
+    "original": "[0203,0000]にん",
+    "translation": "[0203,0000]人",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_common_0089_0067",
+    "original": "[0203,0000]かい",
+    "translation": "[0203,0000]次",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_common_0089_0068",
+    "original": "[0203,0000]",
+    "translation": "[0203,0000]",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_common_0089_0069",
+    "original": "トータル",
+    "translation": "合计",
+    "index": 69
+  },
+  {
+    "key": "B2W2_messages_common_0089_0070",
+    "original": "マイスコア",
+    "translation": "我的得分",
+    "index": 70
+  },
+  {
+    "key": "B2W2_messages_common_0089_0071",
+    "original": "さいこうきろく",
+    "translation": "最高记录",
+    "index": 71
+  },
+  {
+    "key": "B2W2_messages_common_0089_0072",
+    "original": "デルパワーは　３つまでしか\nうけとれません！\\f\n\nあたらしく　デルパワーを\nうけとる　ために\\r\n\nハイルツリーに　かえす\\r\n\nデルパワーを　えらんでください",
+    "translation": "最多只能取得\n３个传递之力！\\f\n\n为了取得\n新的传递之力，\\r\n\n请选择要还给\\r\n\n入口之树的传递之力。",
+    "index": 72
+  },
+  {
+    "key": "B2W2_messages_common_0089_0073",
+    "original": "『[011C,0000]』　を\nハイルツリーに　かえし\\f\n\n『[011C,0001]』を\nハイルツリーから　うけとった！\\f\n\nうけとった『[011C,0001]』を\nＣギアに　とうろくした！",
+    "translation": "将“[011C,0000]”\n还给了入口之树，\\f\n\n并从入口之树\n取得了“[011C,0000]”！\\f\n\n将取得的“[011C,0000]”\n登录到Ｃ－ＧＥＡＲ了！",
+    "index": 73
+  },
+  {
+    "key": "B2W2_messages_common_0089_0074",
+    "original": "やめる",
+    "translation": "取消",
+    "index": 74
+  }
+]

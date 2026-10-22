@@ -1,0 +1,842 @@
+[
+  {
+    "key": "BW_messages_common_0006_0000",
+    "original": "つかう",
+    "translation": "使用",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0006_0001",
+    "original": "すてる",
+    "translation": "丢弃",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0006_0002",
+    "original": "とうろく",
+    "translation": "登录",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0006_0003",
+    "original": "もたせる",
+    "translation": "携带",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0006_0004",
+    "original": "タグをみる",
+    "translation": "查看标签",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0006_0005",
+    "original": "けってい",
+    "translation": "确定",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0006_0006",
+    "original": "おりる",
+    "translation": "取下",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0006_0007",
+    "original": "もどる",
+    "translation": "返回",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0006_0008",
+    "original": "やめる",
+    "translation": "取消",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0006_0009",
+    "original": "みせる",
+    "translation": "出示",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0006_0010",
+    "original": "ダミー",
+    "translation": "替身",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0006_0011",
+    "original": "キャンセル",
+    "translation": "取消",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0006_0012",
+    "original": "もちもの",
+    "translation": "持有物",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0006_0013",
+    "original": "メール",
+    "translation": "邮件",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0006_0014",
+    "original": "あずかる",
+    "translation": "收回",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0006_0015",
+    "original": "あずける",
+    "translation": "寄放",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0006_0016",
+    "original": "みる",
+    "translation": "看",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0006_0017",
+    "original": "なし",
+    "translation": "无",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0006_0018",
+    "original": "かいじょ",
+    "translation": "解除",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0006_0019",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0006_0020",
+    "original": "？？？？？",
+    "translation": "？？？？？",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0006_0021",
+    "original": "／",
+    "translation": "／",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0006_0022",
+    "original": "[0201,0000]／[0201,0001]",
+    "translation": "[0201,0000]／[0201,0001]",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0006_0023",
+    "original": "―",
+    "translation": "―",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0006_0024",
+    "original": "――",
+    "translation": "――",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_common_0006_0025",
+    "original": "―――",
+    "translation": "―――",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_common_0006_0026",
+    "original": "♂",
+    "translation": "♂",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_common_0006_0027",
+    "original": "♀",
+    "translation": "♀",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_common_0006_0028",
+    "original": "Ｌｖ．",
+    "translation": "Lv．",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_common_0006_0029",
+    "original": "Ｎｏ",
+    "translation": "Ｎｏ",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_common_0006_0030",
+    "original": "＋",
+    "translation": "＋",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_common_0006_0031",
+    "original": "→",
+    "translation": "→",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_common_0006_0032",
+    "original": "ＩＤＮｏ",
+    "translation": "ＩＤＮｏ",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_common_0006_0033",
+    "original": "　",
+    "translation": "　",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_common_0006_0034",
+    "original": "カーソル",
+    "translation": "光标",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_common_0006_0035",
+    "original": "まえに　もどります！",
+    "translation": "返回上一页！",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_common_0006_0036",
+    "original": "なにを　しますか？",
+    "translation": "要做什么？",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_common_0006_0037",
+    "original": "あげる",
+    "translation": "给予",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_common_0006_0038",
+    "original": "[0202,0000]",
+    "translation": "[0202,0000]",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_common_0006_0039",
+    "original": "×",
+    "translation": "×",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_common_0006_0040",
+    "original": "のみ",
+    "translation": "只要",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_common_0006_0041",
+    "original": "[0203,0000]まい",
+    "translation": "[0203,0000]封",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_common_0006_0042",
+    "original": "とじる",
+    "translation": "关闭",
+    "index": 42
+  },
+  {
+    "key": "BW_messages_common_0006_0043",
+    "original": "[0109,0000]を　どうしますか？",
+    "translation": "要拿[0109,0000]怎么办？",
+    "index": 43
+  },
+  {
+    "key": "BW_messages_common_0006_0044",
+    "original": "ここで　メールを\nかくことは　できません！",
+    "translation": "无法在这里\n写邮件！",
+    "index": 44
+  },
+  {
+    "key": "BW_messages_common_0006_0045",
+    "original": "ポケモンが　いませんよ！",
+    "translation": "没有宝可梦哦！",
+    "index": 45
+  },
+  {
+    "key": "BW_messages_common_0006_0046",
+    "original": "[0109,0000]を　いどうさせます",
+    "translation": "使[0109,0000]移动了。",
+    "index": 46
+  },
+  {
+    "key": "BW_messages_common_0006_0047",
+    "original": "[0109,0000]を\nもたせることは　できません！",
+    "translation": "无法携带[0109,0000]！",
+    "index": 47
+  },
+  {
+    "key": "BW_messages_common_0006_0048",
+    "original": "ここでは　[0109,0000]を\nもたせることは　できません！",
+    "translation": "无法在这里携带[0109,0000]！",
+    "index": 48
+  },
+  {
+    "key": "BW_messages_common_0006_0049",
+    "original": "[0109,0000]を\nいくつ　あずけますか？",
+    "translation": "要寄放多少[0109,0000]呢？",
+    "index": 49
+  },
+  {
+    "key": "BW_messages_common_0006_0050",
+    "original": "[0109,0000]を\n[0201,0001]コ　あずけました",
+    "translation": "寄放了[0201,0001]个\n[0109,0000]。",
+    "index": 50
+  },
+  {
+    "key": "BW_messages_common_0006_0051",
+    "original": "これいじょう　あずけられません！",
+    "translation": "无法再继续寄放了！",
+    "index": 51
+  },
+  {
+    "key": "BW_messages_common_0006_0052",
+    "original": "これは　たいせつなもの　なので\nすてることが　できません！",
+    "translation": "因为这是重要物品，\n所以不能丢弃！",
+    "index": 52
+  },
+  {
+    "key": "BW_messages_common_0006_0053",
+    "original": "[0109,0000]を　いくつ　すてますか？",
+    "translation": "要丢掉多少个[0109,0000]呢？",
+    "index": 53
+  },
+  {
+    "key": "BW_messages_common_0006_0054",
+    "original": "[0109,0000]を\n[0202,0001]コ　すてました",
+    "translation": "丢弃了[0202,0001]个\n[0109,0000]。",
+    "index": 54
+  },
+  {
+    "key": "BW_messages_common_0006_0055",
+    "original": "[0109,0000]を\n[0202,0001]コ　すてても　よろしいですか？",
+    "translation": "要丢弃[0202,0001]个\n[0109,0000]，可以吗？",
+    "index": 55
+  },
+  {
+    "key": "BW_messages_common_0006_0056",
+    "original": "アララギの　ことば……\n[0100,0000]！　こういう　ものには\\r\nつかいどきが　あるのよ",
+    "translation": "红豆杉博士说过……\n[0100,0000]！这种东西\\r\n是要看场合来用的啊！",
+    "index": 56
+  },
+  {
+    "key": "BW_messages_common_0006_0057",
+    "original": "ここでは　おりられない！",
+    "translation": "在这里无法下车！",
+    "index": 57
+  },
+  {
+    "key": "BW_messages_common_0006_0058",
+    "original": "アララギの　ことば……\n[0100,0000]！　こういう　ものには\\r\nつかいどきが　あるのよ",
+    "translation": "红豆杉博士说过……\n[0100,0000]！这种东西\\r\n是要看场合来用的啊！",
+    "index": 58
+  },
+  {
+    "key": "BW_messages_common_0006_0059",
+    "original": "あなたの　コイン　[0204,0000]まい",
+    "translation": "您的硬币：[0204,0000]枚",
+    "index": 59
+  },
+  {
+    "key": "BW_messages_common_0006_0060",
+    "original": "わざマシンを　きどうした！",
+    "translation": "启动了招式学习器！",
+    "index": 60
+  },
+  {
+    "key": "BW_messages_common_0006_0061",
+    "original": "ひでんマシンを　きどうした！",
+    "translation": "启动了秘传学习器！",
+    "index": 61
+  },
+  {
+    "key": "BW_messages_common_0006_0062",
+    "original": "なかには　[0107,0000]が\nきろく　されていた！\\f\n[0107,0000]を\nポケモンに　おぼえさせますか？",
+    "translation": "里面记录了[0107,0000]！\\f\n要让宝可梦学习[0107,0000]吗？",
+    "index": 62
+  },
+  {
+    "key": "BW_messages_common_0006_0063",
+    "original": "[0100,0000]は\n[0109,0001]を　つかった！",
+    "translation": "[0100,0000]使用了\n[0109,0001]！",
+    "index": 63
+  },
+  {
+    "key": "BW_messages_common_0006_0064",
+    "original": "まだ　まえに　つかった\nスプレーの　こうかが　のこってます！",
+    "translation": "之前使用的喷雾\n效果还留着！",
+    "index": 64
+  },
+  {
+    "key": "BW_messages_common_0006_0065",
+    "original": "[0100,0000]は\n[0109,0001]を　つかった！\\f\nポケモンと\nそうぐう　しやすくなった！",
+    "translation": "[0100,0000]使用了[0109,0001]！\\f\n变得更容易遇到宝可梦了！",
+    "index": 65
+  },
+  {
+    "key": "BW_messages_common_0006_0066",
+    "original": "[0100,0000]は\n[0109,0001]を　つかった！\\f\nポケモンと\nそうぐう　しにくくなった！",
+    "translation": "[0100,0000]使用了[0109,0001]！\\f\n变得更难遇到宝可梦了！",
+    "index": 66
+  },
+  {
+    "key": "BW_messages_common_0006_0067",
+    "original": "ボックスが　いっぱい　です！",
+    "translation": "盒子满了！",
+    "index": 67
+  },
+  {
+    "key": "BW_messages_common_0006_0068",
+    "original": "こなの　りょう　[0203,0000]",
+    "translation": "少量[0203,0000]",
+    "index": 68
+  },
+  {
+    "key": "BW_messages_common_0006_0069",
+    "original": "[BD02]Ｎｏ．[0201,0000]　[0107,0001]",
+    "translation": "[BD02]Ｎｏ．[0201,0000][0107,0001]",
+    "index": 69
+  },
+  {
+    "key": "BW_messages_common_0006_0070",
+    "original": "Ｎｏ[0202,0000][0107,0001]",
+    "translation": "Ｎｏ[0202,0000][0107,0001]",
+    "index": 70
+  },
+  {
+    "key": "BW_messages_common_0006_0071",
+    "original": "[BD02]ひでん[0201,0000]　[0107,0001]",
+    "translation": "[BD02]秘传[0201,0000][0107,0001]",
+    "index": 71
+  },
+  {
+    "key": "BW_messages_common_0006_0072",
+    "original": "きのみのこな",
+    "translation": "树果粉末",
+    "index": 72
+  },
+  {
+    "key": "BW_messages_common_0006_0073",
+    "original": "ポケモンのふえを　ふいた！\nうーん！　すばらしい　ねいろだ！",
+    "translation": "吹响了宝可梦之笛！\n嗯！很棒的音色！",
+    "index": 73
+  },
+  {
+    "key": "BW_messages_common_0006_0074",
+    "original": "ポケモンのふえを　ふいた！",
+    "translation": "吹响了宝可梦之笛！",
+    "index": 74
+  },
+  {
+    "key": "BW_messages_common_0006_0075",
+    "original": "ふえのねを　きいた\nポケモンは　めを　さました",
+    "translation": "听到笛声的宝可梦\n醒过来了。",
+    "index": 75
+  },
+  {
+    "key": "BW_messages_common_0006_0076",
+    "original": "いどう",
+    "translation": "移动",
+    "index": 76
+  },
+  {
+    "key": "BW_messages_common_0006_0077",
+    "original": "[0109,0000]を\nかいとることは　できません",
+    "translation": "无法收购[0109,0000]。",
+    "index": 77
+  },
+  {
+    "key": "BW_messages_common_0006_0078",
+    "original": "[0109,0000]を\nいくつ　うりますか？",
+    "translation": "要卖出多少个[0109,0000]？",
+    "index": 78
+  },
+  {
+    "key": "BW_messages_common_0006_0079",
+    "original": "それなら　[0206,0000]円で\nおひきとり　いたしましょう",
+    "translation": "那么，我用$[0206,0000]\n跟您收购吧。",
+    "index": 79
+  },
+  {
+    "key": "BW_messages_common_0006_0080",
+    "original": "[0109,0000]を　わたして\n[0206,0001]円を　うけとった",
+    "translation": "给出[0109,0000]，\n拿到了$[0206,0001]。",
+    "index": 80
+  },
+  {
+    "key": "BW_messages_common_0006_0081",
+    "original": "おこづかい",
+    "translation": "零花钱",
+    "index": 81
+  },
+  {
+    "key": "BW_messages_common_0006_0082",
+    "original": "[0206,0000]円",
+    "translation": "$[0206,0000]",
+    "index": 82
+  },
+  {
+    "key": "BW_messages_common_0006_0083",
+    "original": "×[0201,0000]",
+    "translation": "×[0201,0000]",
+    "index": 83
+  },
+  {
+    "key": "BW_messages_common_0006_0084",
+    "original": "＋[0206,0000]円",
+    "translation": "＋$[0206,0000]",
+    "index": 84
+  },
+  {
+    "key": "BW_messages_common_0006_0085",
+    "original": "はい",
+    "translation": "是",
+    "index": 85
+  },
+  {
+    "key": "BW_messages_common_0006_0086",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 86
+  },
+  {
+    "key": "BW_messages_common_0006_0087",
+    "original": "うる",
+    "translation": "出售",
+    "index": 87
+  },
+  {
+    "key": "BW_messages_common_0006_0088",
+    "original": "×[0202,0000]",
+    "translation": "×[0202,0000]",
+    "index": 88
+  },
+  {
+    "key": "BW_messages_common_0006_0089",
+    "original": "とりだす",
+    "translation": "取出",
+    "index": 89
+  },
+  {
+    "key": "BW_messages_common_0006_0090",
+    "original": "ＰＰ",
+    "translation": "ＰＰ",
+    "index": 90
+  },
+  {
+    "key": "BW_messages_common_0006_0091",
+    "original": "いりょく",
+    "translation": "威力",
+    "index": 91
+  },
+  {
+    "key": "BW_messages_common_0006_0092",
+    "original": "めいちゅう",
+    "translation": "命中",
+    "index": 92
+  },
+  {
+    "key": "BW_messages_common_0006_0093",
+    "original": "ぶんるい",
+    "translation": "分类",
+    "index": 93
+  },
+  {
+    "key": "BW_messages_common_0006_0094",
+    "original": "[0201,0000]",
+    "translation": "[0201,0000]",
+    "index": 94
+  },
+  {
+    "key": "BW_messages_common_0006_0095",
+    "original": "[0202,0000]",
+    "translation": "[0202,0000]",
+    "index": 95
+  },
+  {
+    "key": "BW_messages_common_0006_0096",
+    "original": "シール　[0203,0000]まい",
+    "translation": "贴纸[0203,0000]枚",
+    "index": 96
+  },
+  {
+    "key": "BW_messages_common_0006_0097",
+    "original": "アクセサリー　[0202,0000]こ\nかべがみ　　　　[0201,0001]まい",
+    "translation": "饰品[0202,0000]个\n壁纸[0201,0001]枚",
+    "index": 97
+  },
+  {
+    "key": "BW_messages_common_0006_0098",
+    "original": "バッグを　とじます",
+    "translation": "合上包包",
+    "index": 98
+  },
+  {
+    "key": "BW_messages_common_0006_0099",
+    "original": "うめる",
+    "translation": "掩埋",
+    "index": 99
+  },
+  {
+    "key": "BW_messages_common_0006_0100",
+    "original": "ひらく",
+    "translation": "开启",
+    "index": 100
+  },
+  {
+    "key": "BW_messages_common_0006_0101",
+    "original": "たまった　バトルポイント\n[0203,0000]ＢＰ",
+    "translation": "积累的对战点数\n[0203,0000]ＢＰ",
+    "index": 101
+  },
+  {
+    "key": "BW_messages_common_0006_0102",
+    "original": "タイプ",
+    "translation": "属性",
+    "index": 102
+  },
+  {
+    "key": "BW_messages_common_0006_0103",
+    "original": "バッグに　いれてある　どうぐを\nべんりボタンに　とうろく　できます",
+    "translation": "放在包包里的道具能够\n登录成快捷键方便使用。",
+    "index": 103
+  },
+  {
+    "key": "BW_messages_common_0006_0104",
+    "original": "べんりボタンに　とうろく　できる\nどうぐは　２つ　までです！",
+    "translation": "能在快捷键里登陆的道具最多两个！",
+    "index": 104
+  },
+  {
+    "key": "BW_messages_common_0006_0105",
+    "original": "ＧＢプレイヤーの　でんげんを　\nいれた！",
+    "translation": "ＧＢ播放器的电源打开了！",
+    "index": 105
+  },
+  {
+    "key": "BW_messages_common_0006_0106",
+    "original": "ＧＢプレイヤーの　でんげんを\nきった！",
+    "translation": "ＧＢ播放器的电源切断了！",
+    "index": 106
+  },
+  {
+    "key": "BW_messages_common_0006_0107",
+    "original": "[0109,0000]は　つかえません",
+    "translation": "不能使用[0109,0000]。",
+    "index": 107
+  },
+  {
+    "key": "BW_messages_common_0006_0108",
+    "original": "たからぶくろ　の　なかを\nのぞいた！",
+    "translation": "查看了宝物袋！",
+    "index": 108
+  },
+  {
+    "key": "BW_messages_common_0006_0109",
+    "original": "[0109,0000]　を\nとりだした！",
+    "translation": "取出了[0109,0000]！",
+    "index": 109
+  },
+  {
+    "key": "BW_messages_common_0006_0110",
+    "original": "[0109,0000]　を\n[0109,0001]　に　しまった",
+    "translation": "将[0109,0000]\n放入了[0109,0001]。",
+    "index": 110
+  },
+  {
+    "key": "BW_messages_common_0006_0111",
+    "original": "ぜんぶ　とりだした！",
+    "translation": "全部取出来了！",
+    "index": 111
+  },
+  {
+    "key": "BW_messages_common_0006_0112",
+    "original": "なかには　なにも\nなかった……",
+    "translation": "里面什么也没有……",
+    "index": 112
+  },
+  {
+    "key": "BW_messages_common_0006_0113",
+    "original": "しかし　いっぱいで\nとりだせ　なかった……",
+    "translation": "可是太多了\n取不出来……",
+    "index": 113
+  },
+  {
+    "key": "BW_messages_common_0006_0114",
+    "original": "バッテリー　が　たりない！\nじゅうでん　かんりょうまで\\r\nあと　[0201,0000]ほ　",
+    "translation": "电量不足！\n距离充电完成\\r\n还有[0201,0000]步。",
+    "index": 114
+  },
+  {
+    "key": "BW_messages_common_0006_0115",
+    "original": "くさむらは\nしずか　だった……",
+    "translation": "草丛很安静……",
+    "index": 115
+  },
+  {
+    "key": "BW_messages_common_0006_0116",
+    "original": "ポフィンのかず",
+    "translation": "宝芬的数量",
+    "index": 116
+  },
+  {
+    "key": "BW_messages_common_0006_0117",
+    "original": "[0202,0000]／１００",
+    "translation": "[0202,0000]／１００",
+    "index": 117
+  },
+  {
+    "key": "BW_messages_common_0006_0118",
+    "original": "りょうりに　つかう　きのみを\nバッグから　えらんで　ください！",
+    "translation": "请从包包里选择料理\n所需要使用的树果！",
+    "index": 118
+  },
+  {
+    "key": "BW_messages_common_0006_0119",
+    "original": "つれあるいている　ときは\nつかえません！",
+    "translation": "带着走的时候，\n无法使用！",
+    "index": 119
+  },
+  {
+    "key": "BW_messages_common_0006_0120",
+    "original": "いまは　それどころじゃ　ない！",
+    "translation": "现在不是做这件事的时候！",
+    "index": 120
+  },
+  {
+    "key": "BW_messages_common_0006_0121",
+    "original": "どうぐ　ポケット\nぼうけんに　やくだつ\nべんりな　どうぐを　いれます",
+    "translation": "道具口袋\n装有对冒险有用的\n方便的道具。",
+    "index": 121
+  },
+  {
+    "key": "BW_messages_common_0006_0122",
+    "original": "かいふく　ポケット\nポケモンの　ＨＰや　ＰＰを\nかいふくさせる　どうぐを　いれます",
+    "translation": "回复类口袋\n装有回复宝可梦ＨＰ或ＰＰ的\n回复类道具。",
+    "index": 122
+  },
+  {
+    "key": "BW_messages_common_0006_0123",
+    "original": "ボール　ポケット\nさまざまな　しゅるいの\nモンスターボールを　いれます",
+    "translation": "精灵球口袋\n装着各种各样的精灵球。",
+    "index": 123
+  },
+  {
+    "key": "BW_messages_common_0006_0124",
+    "original": "わざマシン　ポケット\nさまざまな　しゅるいの\nわざマシンを　いれます",
+    "translation": "招式学习器口袋\n装着各种各样的招式学习器。",
+    "index": 124
+  },
+  {
+    "key": "BW_messages_common_0006_0125",
+    "original": "きのみ　ポケット\nたくさんの　きのみを\nせいりして　いれます",
+    "translation": "树果口袋\n整理了大量的树果。",
+    "index": 125
+  },
+  {
+    "key": "BW_messages_common_0006_0126",
+    "original": "メール　ポケット\nカラフルな　びんせんを\nせいりして　いれます",
+    "translation": "邮件口袋\n整理了色彩鲜艳的信笺。",
+    "index": 126
+  },
+  {
+    "key": "BW_messages_common_0006_0127",
+    "original": "せんとうよう　ポケット\nポケモンしょうぶで　やくだつ\nどうぐを　いれます",
+    "translation": "对战用品口袋\n装有对宝可梦对战有用的道具。",
+    "index": 127
+  },
+  {
+    "key": "BW_messages_common_0006_0128",
+    "original": "たいせつなもの　ポケット\nぼうけんに　なくてはならない\nどうぐを　いれます",
+    "translation": "重要物品口袋\n装有冒险必备的重要道具。",
+    "index": 128
+  },
+  {
+    "key": "BW_messages_common_0006_0129",
+    "original": "とめる",
+    "translation": "停下",
+    "index": 129
+  },
+  {
+    "key": "BW_messages_common_0006_0130",
+    "original": "[0109,0000]",
+    "translation": "[0109,0000]",
+    "index": 130
+  },
+  {
+    "key": "BW_messages_common_0006_0131",
+    "original": "×[0202,0000]",
+    "translation": "×[0202,0000]",
+    "index": 131
+  },
+  {
+    "key": "BW_messages_common_0006_0132",
+    "original": "はい",
+    "translation": "是",
+    "index": 132
+  },
+  {
+    "key": "BW_messages_common_0006_0133",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 133
+  },
+  {
+    "key": "BW_messages_common_0006_0134",
+    "original": "[BD02][0109,0000]",
+    "translation": "[BD02][0109,0000]",
+    "index": 134
+  },
+  {
+    "key": "BW_messages_common_0006_0135",
+    "original": "もっていません",
+    "translation": "空空如也",
+    "index": 135
+  },
+  {
+    "key": "BW_messages_common_0006_0136",
+    "original": "ダークストーンを　つかったが\nまったく　はんのう　しない……",
+    "translation": "使用了黑暗石，\n但完全没有反应……",
+    "index": 136
+  },
+  {
+    "key": "BW_messages_common_0006_0137",
+    "original": "ライトストーンを　つかったが\nまったく　はんのう　しない……",
+    "translation": "使用了光明石，\n但完全没有反应……",
+    "index": 137
+  },
+  {
+    "key": "BW_messages_common_0006_0138",
+    "original": "もちものを　せいり　しました！",
+    "translation": "整理了持有物！",
+    "index": 138
+  },
+  {
+    "key": "BW_messages_common_0006_0139",
+    "original": "[0112,0000]",
+    "translation": "[0112,0000]",
+    "index": 139
+  }
+]

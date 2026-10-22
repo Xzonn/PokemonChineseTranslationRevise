@@ -1,0 +1,92 @@
+[
+  {
+    "key": "BW_messages_script_0443_0000",
+    "original": "これは　むかし　てにいれた\nモンスターボール　だが\\r\n\nきみに　あげようではないか\\f\n",
+    "translation": "这是我以前得到的\n精灵球，\\r\n\n送给你吧。\\f\n",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_script_0443_0001",
+    "original": "モンスターボールが　ないと\nポケモンは　つかまえられない！\\f\n\nいろんな　モンスターボールがあるから\nうまく　つかいわけなさいよ",
+    "translation": "没有精灵球\n是捉不到宝可梦的！\\f\n\n精灵球有很多种类，\n要区别使用哦！",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_script_0443_0002",
+    "original": "ちちぃ！",
+    "translation": "哼哼！",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_script_0443_0003",
+    "original": "ねえねえ\nポケモンじゃんけん　しようよ！",
+    "translation": "喂，\n我们来玩宝可梦猜拳吧！",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_script_0443_0004",
+    "original": "なんだ　がっかり……\nつまんないの",
+    "translation": "什么啊……\n真无趣。",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_script_0443_0005",
+    "original": "じゃあ　いくよ！\nポケモン　じゃんけん　いっせーの……",
+    "translation": "那就来吧！\n宝可梦猜拳，预备……",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_script_0443_0006",
+    "original": "あなたが　ほのおで\nあたしは　くさ……\\f\nくさタイプは\nほのおタイプに　よわい……\\r\nということで　あたしの　まけね",
+    "translation": "你是火，\n我是草……\\f\n火克草……\n所以\\r\n是我输了。",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_script_0443_0007",
+    "original": "あなたが　ほのおで\nあたしは　みず……\\f\nほのおタイプは\nみずタイプに　よわい！\\r\nということで　あたしの　かち！",
+    "translation": "你是火，\n我是水……\\f\n水克火！\n所以\\r\n是我赢了！",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_script_0443_0008",
+    "original": "あなたが　みずで\nあたしは　ほのお……\\f\nほのおタイプは\nみずタイプに　よわい……\\r\nということで　あたしの　まけね",
+    "translation": "你是水，\n我是火……\\f\n水克火……\n所以\\r\n是我输了。",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_script_0443_0009",
+    "original": "あなたが　みずで\nあたしは　くさ……\\f\nみずタイプは\nくさタイプに　よわい！\\r\nということで　あたしの　かち！",
+    "translation": "你是水，\n我是草……\\f\n草克水！\n所以\\r\n是我赢了！",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_script_0443_0010",
+    "original": "あなたが　くさで\nあたしは　みず……\\f\nみずタイプは\nくさタイプに　よわい……\\r\nということで　あたしの　まけね",
+    "translation": "你是草，\n我是水……\\f\n草克水……\n所以\\r\n是我输了。",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_script_0443_0011",
+    "original": "あなたが　くさで\nあたしは　ほのお……\\f\nくさタイプは\nほのおタイプに　よわい！\\r\nということで　あたしの　かち！",
+    "translation": "你是草，\n我是火……\\f\n火克草！\n所以\\r\n是我赢了！",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_script_0443_0012",
+    "original": "ほのお",
+    "translation": "火",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_script_0443_0013",
+    "original": "くさ",
+    "translation": "草",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_script_0443_0014",
+    "original": "みず",
+    "translation": "水",
+    "index": 14
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "key": "BW_messages_common_0173_0000",
+    "original": "[FF00,0002]じてんしゃ[FF00,0000]",
+    "translation": "[FF00,0002]自行车[FF00,0000]",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0173_0001",
+    "original": "[FF00,0002]タウンマップ[FF00,0000]",
+    "translation": "[FF00,0002]城镇地图[FF00,0000]",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0173_0002",
+    "original": "[FF00,0002]バトルレコーダー[FF00,0000]",
+    "translation": "[FF00,0002]对战记录器[FF00,0000]",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0173_0003",
+    "original": "[FF00,0002]ともだちてちょう[FF00,0000]",
+    "translation": "[FF00,0002]朋友手册[FF00,0000]",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0173_0004",
+    "original": "[FF00,0002]すごいつりざお[FF00,0000]",
+    "translation": "[FF00,0002]厉害钓竿[FF00,0000]",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0173_0005",
+    "original": "[FF00,0002]ダウジングマシン[FF00,0000]",
+    "translation": "[FF00,0002]探宝器[FF00,0000]",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0173_0006",
+    "original": "[FF00,0002]グラシデアのはな[FF00,0000]",
+    "translation": "[FF00,0002]葛拉西蒂亚花[FF00,0000]",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0173_0007",
+    "original": "ポケモンじょうほう[FF00,0001]＞[FF00,0000]ステータス",
+    "translation": "宝可梦情报[FF00,0001]＞[FF00,0000]能力",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0173_0008",
+    "original": "ポケモンじょうほう[FF00,0001]＞[FF00,0000]のうりょく",
+    "translation": "宝可梦情报[FF00,0001]＞[FF00,0000]能力",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0173_0009",
+    "original": "ポケモンじょうほう[FF00,0001]＞[FF00,0000]きねんリボン",
+    "translation": "宝可梦情报[FF00,0001]＞[FF00,0000]纪念奖章",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0173_0010",
+    "original": "バッグ[FF00,0001]＞[FF00,0000]どうぐ",
+    "translation": "包包[FF00,0001]＞[FF00,0000]道具",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0173_0011",
+    "original": "バッグ[FF00,0001]＞[FF00,0000]かいふく",
+    "translation": "包包[FF00,0001]＞[FF00,0000]回复",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0173_0012",
+    "original": "バッグ[FF00,0001]＞[FF00,0000]わざマシン",
+    "translation": "包包[FF00,0001]＞[FF00,0000]招式学习器",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0173_0013",
+    "original": "バッグ[FF00,0001]＞[FF00,0000]きのみ",
+    "translation": "包包[FF00,0001]＞[FF00,0000]树果",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0173_0014",
+    "original": "バッグ[FF00,0001]＞[FF00,0000]たいせつなもの",
+    "translation": "包包[FF00,0001]＞[FF00,0000]重要物品",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0173_0015",
+    "original": "ずかん[FF00,0001]＞[FF00,0000]リスト",
+    "translation": "图鉴[FF00,0001]＞[FF00,0000]列表",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0173_0016",
+    "original": "ずかん[FF00,0001]＞[FF00,0000]けんさく",
+    "translation": "图鉴[FF00,0001]＞[FF00,0000]搜寻",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0173_0017",
+    "original": "ずかん[FF00,0001]＞[FF00,0000]せつめい",
+    "translation": "图鉴[FF00,0001]＞[FF00,0000]说明",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0173_0018",
+    "original": "ずかん[FF00,0001]＞[FF00,0000]ぶんぷ",
+    "translation": "图鉴[FF00,0001]＞[FF00,0000]分布",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0173_0019",
+    "original": "ずかん[FF00,0001]＞[FF00,0000]なきごえ　",
+    "translation": "图鉴[FF00,0001]＞[FF00,0000]叫声",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0173_0020",
+    "original": "ずかん[FF00,0001]＞[FF00,0000]すがた",
+    "translation": "图鉴[FF00,0001]＞[FF00,0000]样子",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0173_0021",
+    "original": "トレーナーカード[FF00,0001]＞[FF00,0000]ぜんめん",
+    "translation": "训练家卡片[FF00,0001]＞[FF00,0000]正面",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0173_0022",
+    "original": "トレーナーカード[FF00,0001]＞[FF00,0000]うらめん",
+    "translation": "训练家卡片[FF00,0001]＞[FF00,0000]背面",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0173_0023",
+    "original": "トレーナーカード[FF00,0001]＞[FF00,0000]ジムバッジ",
+    "translation": "训练家卡片[FF00,0001]＞[FF00,0000]道馆徽章",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0173_0024",
+    "original": "せってい",
+    "translation": "设置",
+    "index": 24
+  }
+]

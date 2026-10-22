@@ -1,0 +1,722 @@
+[
+  {
+    "key": "B2W2_messages_common_0036_0000",
+    "original": "タイトルダミー",
+    "translation": "タイトルダミー",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0036_0001",
+    "original": "ミッションダミー",
+    "translation": "ミッションダミー",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0036_0002",
+    "original": "はじめての　きのみ　さがし！",
+    "translation": "第一次寻找树果！",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0036_0003",
+    "original": "かけらを　さがせ！",
+    "translation": "寻找碎片吧！",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0036_0004",
+    "original": "いっかく　せんきん！",
+    "translation": "一获千金！",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0036_0005",
+    "original": "トレジャー　ハント！",
+    "translation": "财宝发掘！",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0036_0006",
+    "original": "きえた　[0203,0001]この　ざいほう",
+    "translation": "消失的　[0203,0001]个财宝",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0036_0007",
+    "original": "なぞの　こうせきを　さがせ！",
+    "translation": "寻找迷之矿石！",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0036_0008",
+    "original": "ひかる　こうせきを　さがせ！",
+    "translation": "寻找发光的矿石！",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0036_0009",
+    "original": "きのみを　あつめろ！",
+    "translation": "收集树果吧！",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0036_0010",
+    "original": "きのみ　だいしゅうかく！",
+    "translation": "树果，大丰收！",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0036_0011",
+    "original": "おとしものを　さがせ！",
+    "translation": "寻找失物！",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0036_0012",
+    "original": "わすれられた　おとしもの",
+    "translation": "被遗忘的失物",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0036_0013",
+    "original": "みつからない　おとしもの",
+    "translation": "找不到的失物",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0036_0014",
+    "original": "こやし　コレクター！",
+    "translation": "肥料收集家！",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0036_0015",
+    "original": "ときめく　ハートは　どこに？",
+    "translation": "激动跳跃的心在哪里？",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0036_0016",
+    "original": "まぼろしの　きのみを　さがせ！",
+    "translation": "寻找幻之树果！",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0036_0017",
+    "original": "まぼろしの　いっぴん！",
+    "translation": "幻之一品！",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0036_0018",
+    "original": "きのみさがしで　だいぼうけん！",
+    "translation": "寻找树果大冒险！",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0036_0019",
+    "original": "きのみ　フェスティバル！",
+    "translation": "树果庆典！",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0036_0020",
+    "original": "まいごの　しょうねんを　さがせ",
+    "translation": "寻找迷路的少年！",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0036_0021",
+    "original": "そのどうぐ　ちょうだいな！",
+    "translation": "那个道具送我吧！",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0036_0022",
+    "original": "かくとうかと　しゅぎょう！",
+    "translation": "与格斗家修行！",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0036_0023",
+    "original": "[0203,0001]にん　くみて！",
+    "translation": "[0203,0001]人交手！",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0036_0024",
+    "original": "エリートへの　みちのり！",
+    "translation": "通向精英之路！",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0036_0025",
+    "original": "めざせ　わらしべちょうじゃ！",
+    "translation": "目标：稻秸富翁！",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0036_0026",
+    "original": "ドキドキ　ぶつぶつこうかん！",
+    "translation": "兴奋不已地物品交换！",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0036_0027",
+    "original": "ウキウキ　ぶつぶつこうかん！",
+    "translation": "兴高采烈地物品交换！",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0036_0028",
+    "original": "エンジョイ　ショッピング！",
+    "translation": "欢乐的购物！",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0036_0029",
+    "original": "ショッキング　ショッピング！",
+    "translation": "吃惊的购物！",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0036_0030",
+    "original": "りそうの　おねだんは……？",
+    "translation": "理想价位是……？",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0036_0031",
+    "original": "ホントの　おねだんは……？",
+    "translation": "真实价位是……？",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0036_0032",
+    "original": "きおくの　げんかいへ……",
+    "translation": "记忆的边界……",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0036_0033",
+    "original": "きおくりょく　トレーニング！",
+    "translation": "记忆力训练！",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0036_0034",
+    "original": "じゃんけん　たいかい！",
+    "translation": "猜拳大会！",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0036_0035",
+    "original": "ポケモンセンターの　おねえさん",
+    "translation": "宝可梦中心的大姐姐",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0036_0036",
+    "original": "ポケモン　ずかんクイズ！",
+    "translation": "宝可梦图鉴机智问答！",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0036_0037",
+    "original": "おかいもの　だいさくせん！",
+    "translation": "购物大作战！",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0036_0038",
+    "original": "おわりなき　たたかい……！",
+    "translation": "无止境的战斗……！",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0036_0039",
+    "original": "ポケモンセンター　クイズおう！",
+    "translation": "宝可梦中心　解谜帝！",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0036_0040",
+    "original": "クイズおう　けっていせん",
+    "translation": "解谜帝　决战",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0036_0041",
+    "original": "めざせ！　ポケモンクイズおう！",
+    "translation": "目标！宝可梦解谜帝！",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0036_0042",
+    "original": "おねえさんからの　プレゼント",
+    "translation": "大姐姐送的礼物",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0036_0043",
+    "original": "ゆれる　くさむらを　さがせ！",
+    "translation": "寻找晃动的草丛！",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0036_0044",
+    "original": "ポケモンサーチ[0203,0001]！",
+    "translation": "宝可梦大调查[0203,0001]！",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0036_0045",
+    "original": "[0101,0000]を　さがせ！",
+    "translation": "寻找[0101,0000]！",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0036_0046",
+    "original": "かねを　ならして……",
+    "translation": "敲响钟……",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0036_0047",
+    "original": "[0203,0001]かい　なりひびく　かね",
+    "translation": "钟敲响了[0203,0001]次",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0036_0048",
+    "original": "きのこの　かくれんぼ！",
+    "translation": "蘑菇捉迷藏！",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0036_0049",
+    "original": "はねばしに　まいおちる　ハネ",
+    "translation": "飘落在吊桥上的羽毛",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0036_0050",
+    "original": "おたから　はっくつ！",
+    "translation": "发现宝物！",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0036_0051",
+    "original": "タマゴと　おさんぽ！",
+    "translation": "和蛋散步！",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_common_0036_0052",
+    "original": "つり　たいかい！",
+    "translation": "钓鱼大会！",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_common_0036_0053",
+    "original": "かくしあなを　さぐれ！",
+    "translation": "寻找隐藏洞穴！",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_common_0036_0054",
+    "original": "ざわめきの　かくしあな！",
+    "translation": "嘈杂的隐藏洞穴！",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_common_0036_0055",
+    "original": "しずかなる　かくしあな！",
+    "translation": "安静的隐藏洞穴！",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_common_0036_0056",
+    "original": "ポケモンを　さがせ！",
+    "translation": "寻找宝可梦！",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_common_0036_0057",
+    "original": "ホウエンの　ポケモンを　さがせ",
+    "translation": "寻找丰缘地区的宝可梦",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_common_0036_0058",
+    "original": "ポケモンしょうぶを　しよう！",
+    "translation": "进行宝可梦对战吧！",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_common_0036_0059",
+    "original": "せいげんじかんないに　きのみを\n[0203,0001]こいじょう　あつめよう！\nまちや　みちの　キラキラひかる\nばしょを　さがせ！",
+    "translation": "在规定时间内收集\n[0203,0001]个以上的树果！\n寻找街道上\n闪闪发光的地方吧！",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_common_0036_0060",
+    "original": "せいげんじかんないに　かけらを\n[0203,0001]こいじょう　あつめよう！\nまちや　みちの　キラキラひかる\nばしょを　さがせ！",
+    "translation": "在规定时间内收集\n[0203,0001]个以上的碎片！\n寻找街道上\n闪闪发光的地方吧！",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_common_0036_0061",
+    "original": "せいげんじかんないに　おたからを\n[0203,0001]こいじょう　さがせ！\nほらあなや　もりの　キラキラひかる\nばしょを　さがせ！",
+    "translation": "在规定时间内寻找\n[0203,0001]个以上的宝物！\n寻找洞穴和森林里\n闪闪发光的地方吧！",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_common_0036_0062",
+    "original": "ほらあなや　もりに　おちている\nどうぐを　ひろい　あつめろ！\nおたからが　みつかるかも！？",
+    "translation": "收集掉落在\n洞穴和森林的道具！\n有可能会发现宝物哦！？",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_common_0036_0063",
+    "original": "うしなわれた　こだいの\nざいほうを　さがしだせ！\nもちろん　そんな　かんたんに\nみつかる　はずも　ないだろうが……",
+    "translation": "寻找被遗失的\n古代财宝！\n不过肯定不会\n被轻易地发现吧……",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_common_0036_0064",
+    "original": "キラキラひかる　こうせきを　さがせ！\nほらあなや　みちを　さがして\nおちている　どうぐを\n[0203,0001]こいじょう　あつめよう！",
+    "translation": "寻找闪闪发光的矿石！\n在洞穴和道路\n收集[0203,0001]个以上\n掉落的道具！",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_common_0036_0065",
+    "original": "キラキラひかる　こうせきを　さがせ！\nほらあなや　みちを　さがして\nおちている　どうぐを\n[0203,0001]こいじょう　あつめよう！",
+    "translation": "寻找闪闪发光的矿石！\n在洞穴和道路\n收集[0203,0001]个以上\n掉落的道具！",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_common_0036_0066",
+    "original": "せいげんじかんないに　きのみを\n[0203,0001]こいじょう　あつめよう！\nまちや　みちの　キラキラひかる\nばしょを　さがせ！",
+    "translation": "在规定时间内收集\n[0203,0001]个以上的树果！\n寻找街道上\n闪闪发光的地方吧！",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_common_0036_0067",
+    "original": "せいげんじかんないに　きのみを\n[0203,0001]こいじょう　あつめよう！\nもりや　みちで\nたくさん　みつかるらしい！",
+    "translation": "在规定时间内收集\n[0203,0001]个以上的树果！\n在森林和道路可以找到很多！",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_common_0036_0068",
+    "original": "せいげんじかんないに　おとしものを\n[0203,0001]こいじょう　あつめよう！\nまちや　みちで　おおく　みつかるぞ！",
+    "translation": "在规定时间内收集\n[0203,0001]个以上的失物！\n在街道可以找到很多！",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_common_0036_0069",
+    "original": "せいげんじかんないに　おとしものを\n[0203,0001]こいじょう　あつめよう！\nまちや　みちで　おおく　みつかるぞ！",
+    "translation": "在规定时间内收集\n[0203,0001]个以上的失物！\n在街道可以找到很多！",
+    "index": 69
+  },
+  {
+    "key": "B2W2_messages_common_0036_0070",
+    "original": "せいげんじかんないに　おとしものを\n[0203,0001]こいじょう　あつめよう！\nまちや　みちで　おおく　みつかるぞ！",
+    "translation": "在规定时间内收集\n[0203,0001]个以上的失物！\n在街道可以找到很多！",
+    "index": 70
+  },
+  {
+    "key": "B2W2_messages_common_0036_0071",
+    "original": "せいげんじかんないに　こやしを\n[0203,0001]こいじょう　あつめよう！\nほらあなや　もりの　キラキラひかる\nばしょを　さがせ！",
+    "translation": "在规定时间内收集\n[0203,0001]个以上的肥料！\n寻找洞穴和森林里\n闪闪发光的地方吧！",
+    "index": 71
+  },
+  {
+    "key": "B2W2_messages_common_0036_0072",
+    "original": "まちや　みちに　おちている　どうぐを\n[0203,0001]こいじょう　あつめよう！\nキラキラひかる　ばしょを　さがせ！",
+    "translation": "在规定时间内收集[0203,0001]个\n以上掉落在街道上的道具！\n寻找闪闪发光的地方吧！",
+    "index": 72
+  },
+  {
+    "key": "B2W2_messages_common_0036_0073",
+    "original": "めずらしい　きのみが　みつかった！\nもりや　ほらあなの　キラキラひかる\nばしょを　さがして\nきのみを　あつめよう！",
+    "translation": "发现了稀少的树果！\n在森林和洞穴\n闪闪发光的地方\n寻找吧！",
+    "index": 73
+  },
+  {
+    "key": "B2W2_messages_common_0036_0074",
+    "original": "おおむかしに　つくられた　という\nきちょうな　どうぐを　てにいれろ！\nほらあなや　みちの　キラキラひかる\nばしょを　さがせ！",
+    "translation": "去得到很久以前制作出来的\n贵重道具吧！\n在洞穴和道路闪闪发光\n的地方寻找！",
+    "index": 74
+  },
+  {
+    "key": "B2W2_messages_common_0036_0075",
+    "original": "きのみを　さがしに\nいろんな　ばしょへ　でかけよう！\nもりや　ほらあなの　キラキラひかる\nばしょを　さがしてみよう！",
+    "translation": "去各种地方\n寻找树果吧！\n在森林和洞穴闪闪发光的\n地方寻找吧！",
+    "index": 75
+  },
+  {
+    "key": "B2W2_messages_common_0036_0076",
+    "original": "めずらしい　きのみが　みつかった！\nもりや　ほらあなの　キラキラひかる\nばしょを　さがして\nきのみを　あつめよう！",
+    "translation": "发现了稀少的树果！\n在森林和洞穴\n闪闪发光的地方\n寻找吧！",
+    "index": 76
+  },
+  {
+    "key": "B2W2_messages_common_0036_0077",
+    "original": "せいげんじかんないに　まいごを\n[0203,0001]にんいじょう　さがせ！\nまちや　みちにいる\nおとこのこに　はなしかけよう！",
+    "translation": "在规定时间内寻找\n[0203,0001]人以上的迷路小孩！\n跟街道上的小男孩\n说话，帮助他们吧！",
+    "index": 77
+  },
+  {
+    "key": "B2W2_messages_common_0036_0078",
+    "original": "どうぐを　なくして　こまっている\nたんぱんこぞうを　さがせ！\nせいげんじかんないに\n[0203,0001]にんいじょう　たすけよう！",
+    "translation": "短裤少年因遗失了道具\n二烦恼着，快去寻找他们！\n在规定的时间内帮助\n[0203,0001]人以上！",
+    "index": 78
+  },
+  {
+    "key": "B2W2_messages_common_0036_0079",
+    "original": "かけだしの　かくとうかと　たたかい\nしゅぎょうの　おてつだいを　しよう！\nせいげんじかんないに\n[0203,0001]にんいじょう　たおせ！",
+    "translation": "和初出茅庐的格斗家对战，\n帮助他修行！\n在规定的时间内打倒\n[0203,0001]人以上！",
+    "index": 79
+  },
+  {
+    "key": "B2W2_messages_common_0036_0080",
+    "original": "かけだしの　かくとうかと　たたかい\nしゅぎょうの　おてつだいを　しよう！\n[0203,0001]にん　たおせば　せいこう！",
+    "translation": "和初出茅庐的格斗家对战，\n帮助他修行！！\n打倒[0203,0001]人即成功！",
+    "index": 80
+  },
+  {
+    "key": "B2W2_messages_common_0036_0081",
+    "original": "エリートトレーナーの\nしゅぎょうの　あいてを　しよう！\nせいげんじかんないに\n[0203,0001]にんいじょう　たおせ！",
+    "translation": "帮助精英训练师修行！\n在规定的时间内打倒\n[0203,0001]人以上！",
+    "index": 81
+  },
+  {
+    "key": "B2W2_messages_common_0036_0082",
+    "original": "[0203,0001]にんいじょうと\nどうぐを　こうかんしよう！\nまちや　みちにいる\nおじょうさまに　はなしかけよう！",
+    "translation": "和[0203,0001]人以上\n交换道具！\n跟街道上的\n大小姐说话吧！",
+    "index": 82
+  },
+  {
+    "key": "B2W2_messages_common_0036_0083",
+    "original": "[0203,0001]にんいじょうと\nどうぐを　こうかんしよう！\nせかいの　かくちを　たびする\nバックパッカーに　はなしかけよう！",
+    "translation": "和[0203,0001]人以上\n交换道具！\n和在世界各地旅行的\n背包旅行者说话吧！",
+    "index": 83
+  },
+  {
+    "key": "B2W2_messages_common_0036_0084",
+    "original": "[0203,0001]にんいじょうと\nどうぐを　こうかんしよう！\nせかいの　かくちを　たびする\nバックパッカーに　はなしかけよう！",
+    "translation": "和[0203,0001]人以上\n交换道具！\n和在世界各地旅行的\n背包旅行者说话吧！",
+    "index": 84
+  },
+  {
+    "key": "B2W2_messages_common_0036_0085",
+    "original": "おかいどくな　ねだんで　ショッピング！\nまちや　みちにいる\nショップてんいんに　はなしかけて\n[0203,0001]かいいじょう　こうにゅう！",
+    "translation": "以划算的价格购物！\n跟街道上的\n商店店员说话，购物\n[0203,0001]次以上！",
+    "index": 85
+  },
+  {
+    "key": "B2W2_messages_common_0036_0086",
+    "original": "くろいふくの　おとこに　はなしかけて\nきちょうな　どうぐを　かってみよう！\nはなすたびに　ねだんが　かわる\nだまされないように　ちゅういしろ！",
+    "translation": "和黑衣男说话，\n购买贵重的道具！\n每一次的谈话价格都会变化，\n小心不要被骗哦！",
+    "index": 86
+  },
+  {
+    "key": "B2W2_messages_common_0036_0087",
+    "original": "くろいふくの　おとこに　はなしかけて\nきちょうな　どうぐを　かってみよう！\nはなすたびに　ねだんが　かわる\nだまされないように　ちゅういしろ！",
+    "translation": "和黑衣男说话，\n购买贵重的道具！\n每一次的谈话价格都会变化，\n小心不要被骗哦！",
+    "index": 87
+  },
+  {
+    "key": "B2W2_messages_common_0036_0088",
+    "original": "くろいふくの　おとこに　はなしかけて\nきちょうな　どうぐを　かってみよう！\nはなすたびに　ねだんが　かわる\nだまされないように　ちゅういしろ！",
+    "translation": "和黑衣男说话，\n购买贵重的道具！\n每一次的谈话价格都会变化，\n小心不要被骗哦！",
+    "index": 88
+  },
+  {
+    "key": "B2W2_messages_common_0036_0089",
+    "original": "まちや　みちにいる　ピエロに\nはなしかけて　クイズに　こたえよう！\nどんどん　むずかしくなる　クイズに\nせいかい　しつづけろ！",
+    "translation": "跟街道上的小丑说话，\n回答谜题！\n谜题难度逐题递增，\n要保持全对哦！",
+    "index": 89
+  },
+  {
+    "key": "B2W2_messages_common_0036_0090",
+    "original": "まちや　みちにいる　ピエロに\nはなしかけて　クイズに　こたえよう！\n[0203,0001]かい　せいかいしたら\nミッション　たっせい！",
+    "translation": "跟街道上的小丑说话，\n回答谜题！\n[0203,0001]次回答正确，\n则任务完成！",
+    "index": 90
+  },
+  {
+    "key": "B2W2_messages_common_0036_0091",
+    "original": "えんじを　さがして\nじゃんけん　しょうぶを　しよう！\n[0203,0001]にんいじょうに　かて！\nこううんに　めぐまれるのは　だれ！？",
+    "translation": "寻找幼儿园小朋友，\n猜拳决胜负！\n要赢[0203,0001]人以上！\n幸运女神将会眷顾谁呢！？",
+    "index": 91
+  },
+  {
+    "key": "B2W2_messages_common_0036_0092",
+    "original": "まちや　みちにいる\nポケモンセンターの　おねえさんに\nはなしかけて　みよう！\nステキな　プレゼントが　あるかも？？",
+    "translation": "跟街道上的\n宝可梦中心的大姐姐\n说话吧！\n说不定会收到很棒的礼物哦？？",
+    "index": 92
+  },
+  {
+    "key": "B2W2_messages_common_0036_0093",
+    "original": "まちや　みちにいる\nけんきゅういんに　はなしかけて\nポケモンクイズに　こたえよう！\nトレーナーの　ちしきが　ためされる！",
+    "translation": "跟街道上的\n研究员说话，\n回答宝可梦谜题！\n检验训练师知识的时候到了！",
+    "index": 93
+  },
+  {
+    "key": "B2W2_messages_common_0036_0094",
+    "original": "くろふくの　おとこ　ふたたび！\nとっても　きちょうな　どうぐを\nかって　かって　かいまくれ！\nただし　ねだんには　ちゅうい！",
+    "translation": "再次相遇黑衣男！\n一定要买到、买到\n非常贵重的道具！\n但是要注意价格哦！",
+    "index": 94
+  },
+  {
+    "key": "B2W2_messages_common_0036_0095",
+    "original": "ベテラントレーナーとの\nおわりなき　しゅぎょうに　いどめ！\nせいげんじかんないに\n[0203,0001]にんいじょう　たおせ！",
+    "translation": "挑战资深训练师，\n进行无止境的修行！\n在规定时间内打倒\n[0203,0001]人以上！",
+    "index": 95
+  },
+  {
+    "key": "B2W2_messages_common_0036_0096",
+    "original": "まちや　みちにいる\nけんきゅういんに　はなしかけて\nポケモンクイズに　こたえよう！\nトレーナーの　ちしきが　ためされる！",
+    "translation": "跟街道上的\n研究员说话，\n回答宝可梦谜题！\n检验训练师知识的时候到了！",
+    "index": 96
+  },
+  {
+    "key": "B2W2_messages_common_0036_0097",
+    "original": "まちや　みちにいる\nけんきゅういんに　はなしかけて\nポケモンクイズに　こたえよう！\nトレーナーの　ちしきが　ためされる！",
+    "translation": "跟街道上的\n研究员说话，\n回答宝可梦谜题！\n检验训练师知识的时候到了！",
+    "index": 97
+  },
+  {
+    "key": "B2W2_messages_common_0036_0098",
+    "original": "まちや　みちにいる\nけんきゅういんに　はなしかけて\nポケモンクイズに　こたえよう！\nトレーナーの　ちしきが　ためされる！",
+    "translation": "跟街道上的\n研究员说话，\n回答宝可梦谜题！\n检验训练师知识的时候到了！",
+    "index": 98
+  },
+  {
+    "key": "B2W2_messages_common_0036_0099",
+    "original": "まちや　みちにいる\nポケモンセンターの　おねえさんに\nはなしかけて　みよう！\nステキな　プレゼントが　あるかも？？",
+    "translation": "跟街道上的\n宝可梦中心的大姐姐\n说话吧！\n说不定会收到很棒的礼物哦？？",
+    "index": 99
+  },
+  {
+    "key": "B2W2_messages_common_0036_0100",
+    "original": "ゆれる　くさむらや\nつちけむりの　なかに　いる\nポケモンを　さがしてみよう！",
+    "translation": "在晃动的草丛\n和烟团中\n寻找宝可梦吧！",
+    "index": 100
+  },
+  {
+    "key": "B2W2_messages_common_0036_0101",
+    "original": "ゆれる　くさむらや\nつちけむりの　あがる　ばしょにいる\nポケモンを　さがしてみよう！\n[0203,0001]ひき　さがせば　たっせい！",
+    "translation": "寻找在晃动的草丛\n和烟团中的宝可梦！\n找到[0203,0001]只即成功！",
+    "index": 101
+  },
+  {
+    "key": "B2W2_messages_common_0036_0102",
+    "original": "ゆれる　くさむらにいる\n[0101,0000]を　さがしてみよう！\n[0203,0001]ひきいじょう　たおすか\nつかまえたら　ミッション　たっせい！",
+    "translation": "寻找在晃动的草丛中\n的[0101,0000]！\n打倒或者捕捉[0203,0001]只以上\n则任务成功！",
+    "index": 102
+  },
+  {
+    "key": "B2W2_messages_common_0036_0103",
+    "original": "ゆれる　くさむらにいる\n[0101,0000]を　さがしてみよう！\n５ばんどうろで　であえる　らしい\nとくせいを　うまく　りようしろ！",
+    "translation": "在晃动的草丛中\n寻找[0101,0000]！\n好像在５号公路可以遇到？\n合理利用特性哦！",
+    "index": 103
+  },
+  {
+    "key": "B2W2_messages_common_0036_0104",
+    "original": "ゆれる　くさむらにいる\n[0101,0000]を　さがしてみよう！\nどこかに　いるのか　いないのか……\nデルパワーの　ちからを　かりるべきか",
+    "translation": "寻找在晃动的草丛中\n的[0101,0000]！\n在这里还是在那里……\n借助传递之力的力量吧。",
+    "index": 104
+  },
+  {
+    "key": "B2W2_messages_common_0036_0105",
+    "original": "[0101,0000]を　さがせ！\nほらあなで　つちけむりの\nあがる　ばしょを　さがしてみよう！",
+    "translation": "寻找[0101,0000]！\n在洞穴里的\n烟团中寻找！",
+    "index": 105
+  },
+  {
+    "key": "B2W2_messages_common_0036_0106",
+    "original": "ゆれる　くさむらにいる\n[0101,0000]を　さがしてみよう！\n５ばんどうろに　いるかも？？",
+    "translation": "寻找在晃动的草丛中\n的[0101,0000]！\n可能在５号公路？？",
+    "index": 106
+  },
+  {
+    "key": "B2W2_messages_common_0036_0107",
+    "original": "タワーオブヘブンの　てっぺんにある\nかねを　ならせ！\nいりぐちから　やりなおせば\nなんどでも　カウント！",
+    "translation": "敲响天堂之塔之顶的钟吧！\n只要从入口开始\n都会被计数！",
+    "index": 107
+  },
+  {
+    "key": "B2W2_messages_common_0036_0108",
+    "original": "タワーオブヘブンの　てっぺんにある\nかねを　ならせ！\n[0203,0001]かい　ならせば　クリア！",
+    "translation": "敲响天堂之塔之顶的钟吧！\n敲响[0203,0001]次即完成！",
+    "index": 108
+  },
+  {
+    "key": "B2W2_messages_common_0036_0109",
+    "original": "くさむらに　かくれている\nタマゲタケを　さがせ！\nモンスターボールのような\nみためを　しているぞ！",
+    "translation": "寻找隐藏在草丛中\n的精灵球菇！\n看起来就像一个\n精灵球一样！",
+    "index": 109
+  },
+  {
+    "key": "B2W2_messages_common_0036_0110",
+    "original": "ホドモエのはねばしに\nおちている　はねを　あつめよう！\nポケモンの　はばたく　おとが\nきこえたら　そのちかくを　さがせ！",
+    "translation": "收集掉落在帆巴吊桥\n上的羽毛！\n听到了宝可梦扇动翅膀的\n声音后，就在附近寻找吧！",
+    "index": 110
+  },
+  {
+    "key": "B2W2_messages_common_0036_0111",
+    "original": "かくちの　ほらあなで\nみつかる　おたからを　あつめよう！\nボコボコと　つちけむりの\nあがる　ばしょを　さがせ！",
+    "translation": "收集在各个洞穴\n发现的宝物！\n在烟团中寻找！",
+    "index": 111
+  },
+  {
+    "key": "B2W2_messages_common_0036_0112",
+    "original": "ポケモンの　タマゴを\nふか　させよう！\nたくさん　あるいて！\nたくさん　はしって！！",
+    "translation": "孵化宝可梦的蛋！\n多走一走！\n多跑一跑！！",
+    "index": 112
+  },
+  {
+    "key": "B2W2_messages_common_0036_0113",
+    "original": "すごいつりざおを　つかって\nポケモンを　つりあげろ！",
+    "translation": "使用超级鱼饵\n去钓宝可梦吧！",
+    "index": 113
+  },
+  {
+    "key": "B2W2_messages_common_0036_0114",
+    "original": "かくちの　かくしあなを　めぐって\nポケモンを　みつけよう！\n[0203,0001]ひきいじょう\nであうことが　できれば　たっせい！",
+    "translation": "游走各地的隐藏洞穴，\n寻找宝可梦！\n遇到[0203,0001]只以上\n即成功！",
+    "index": 114
+  },
+  {
+    "key": "B2W2_messages_common_0036_0115",
+    "original": "かくちの　かくしあなを　めぐって\nポケモンを　みつけよう！\nめずらしい　ポケモンに\nであえる　かも？？",
+    "translation": "游走各地的隐藏洞穴，\n寻找宝可梦！\n可能会遇到\n珍惜宝可梦哦？？",
+    "index": 115
+  },
+  {
+    "key": "B2W2_messages_common_0036_0116",
+    "original": "かくちの　かくしあなを　めぐって\nポケモンを　みつけよう！\nめずらしい　ポケモンに\nであえるかも？？",
+    "translation": "游走各地的隐藏洞穴，\n寻找宝可梦！\n可能会遇到\n珍惜宝可梦哦？？",
+    "index": 116
+  },
+  {
+    "key": "B2W2_messages_common_0036_0117",
+    "original": "めずらしい　ポケモンの\nはっけん　ほうこくが　あった！\nかくちの　かくしあなを　めぐって\nポケモンを　みつけよう！",
+    "translation": "据说发现了\n珍惜宝可梦！\n游走各地的隐藏洞穴，\n寻找宝可梦吧！",
+    "index": 117
+  },
+  {
+    "key": "B2W2_messages_common_0036_0118",
+    "original": "ホウエンちほうの　ポケモンが\nかくしあなで　みつかった　らしい！\nかくちの　かくしあなを　めぐって\nポケモンを　みつけよう！",
+    "translation": "据说在隐藏洞穴里\n发现了丰缘地区的宝可梦！\n游走各地的隐藏洞穴，\n寻找宝可梦吧！",
+    "index": 118
+  },
+  {
+    "key": "B2W2_messages_common_0036_0119",
+    "original": "かくちの　かくしあなを　めぐって\nめずらしい　ポケモンを　みつけよう！\nつかまえて　そだてれば\nポケモンしょうぶで　かつやく　するぞ",
+    "translation": "游走各地的隐藏洞穴，\n寻找珍惜宝可梦！\n捕捉好好培育的话，宝可梦也\n可以在对战中大显身手哦！",
+    "index": 119
+  }
+]

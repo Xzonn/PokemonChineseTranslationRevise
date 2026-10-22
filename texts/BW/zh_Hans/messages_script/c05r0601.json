@@ -1,0 +1,152 @@
+[
+  {
+    "key": "BW_messages_script_0110_0000",
+    "original": "ポケモンを　げんきにする\nふしぎな　かんぽうやく　あるよ\\f\n",
+    "translation": "我这有能让宝可梦恢复活力的\n不可思议的中药哦！\\f\n",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_script_0110_0001",
+    "original": "がいこくから　とりよせた\nかんぽうやくは　ききめ　バッチリ！\\f\nだけど　ちょっぴり　にがいから\nポケモン　いやがっちゃうみたいなの",
+    "translation": "这些进口中药\n效果太棒了！\\f\n但是有一点苦，\n宝可梦好像不喜欢。",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_script_0110_0002",
+    "original": "いらっしゃいませ！\nさんちちょくそう　でーす！\\f\n\nモーモーミルク　いっぽん　５００円\nたびのおともに　いかがですか？",
+    "translation": "欢迎！\n这里是产地直送！\\f\n\n哞哞鲜奶一瓶$５００，\n为旅途准备一瓶怎么样？",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_script_0110_0003",
+    "original": "モーモーミルク　どうぞ！\\f\n",
+    "translation": "哞哞鲜奶给你！\\f\n",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_script_0110_0004",
+    "original": "あらららら！\nバッグが　いっぱいですね！",
+    "translation": "哎呀呀！\n你的包已经满了！",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_script_0110_0005",
+    "original": "あらららら！\nおかねが　たりないですね！",
+    "translation": "哎呀呀！\n你的钱不够啊！",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_script_0110_0006",
+    "original": "また　こんど\nかってくださいね！\\f\n\nちなみに　うちの　モーモーミルクは\nさんち　ちょくそう\\r\nしぼりたて　しんせん　なんですよ！",
+    "translation": "下次再来买吧！\\f\n\n顺便告诉你，我们的哞哞鲜奶是\n产地直送的\\r\n鲜・牛・奶哦！",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_script_0110_0007",
+    "original": "１ダース　１２ほんの\nモーモーミルク　どうぞです！\\f\n",
+    "translation": "１打１２瓶\n哞哞鲜奶给你！\\f\n",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_script_0110_0008",
+    "original": "１ほん",
+    "translation": "１瓶",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_script_0110_0009",
+    "original": "１ダース",
+    "translation": "１打",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_script_0110_0010",
+    "original": "いらない",
+    "translation": "不需要",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_script_0110_0011",
+    "original": "……ごめんね\\f\nチャールズって　ヤツが\nぜーんぶ　かってっちゃったの",
+    "translation": "抱歉啊……\\f\n已经被查尔斯\n全部买走了。",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_script_0110_0012",
+    "original": "あなたー　よくきたー！\nいいもの　ほしいかー？",
+    "translation": "你来的正好！\n想要好东西吗？",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_script_0110_0013",
+    "original": "だったら　レベル３０いじょうの\nポケモン　みせてくれー！\\f\n",
+    "translation": "那就给我看看３０级以上的宝可梦吧！\\f\n",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_script_0110_0014",
+    "original": "おー！　もーれつ！\\f\nあなた　すごいねー！\\f\nこれ　もってけー！\\f\n",
+    "translation": "哇！好厉害啊！\\f\n你真不得了啊！\\f\n这个给你！\\f\n",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_script_0110_0015",
+    "original": "おー！　まだまだ　これからー！\\f\nポケモン　きたえたら\nまた　ここに　くると　いいー！",
+    "translation": "喂！从现在起！\\f\n如果要训练宝可梦的话，\n希望你能再来这里！",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_script_0110_0016",
+    "original": "あなたー　ひかえめー！\nいいもの　ほしがれば　いいのにー！",
+    "translation": "你太不直接了！\n你还是想要的，对吧？！",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_script_0110_0017",
+    "original": "あなたー　よくきたー！\nたつじんのおび　つかいこなせー！\\f\nたつじんのおび　もっていると\nこうかバツグンの　ときに\\r\nちょっと　いりょく　あがるー！",
+    "translation": "你来的正好！\n试试用达人带吧！\\f\n宝可梦如果带上了达人带，\n在招式效果绝佳的时候，\\r\n威力会稍稍提升！",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_script_0110_0018",
+    "original": "なんでも　ゆにゅう　して\nいつでも　モノが　そろっている\\r\nきっと　べんりな　まちが　あるわ",
+    "translation": "这里什么进口货都有！\n种类非常齐全，\\r\n真是相当便利的城市啊！",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_script_0110_0019",
+    "original": "きせつを　だいじにする\nゆったりとした　まちが　あるの\\f\nその　まちから　いろいろ\nゆしゅつ　しているんだって！",
+    "translation": "有一个很注重季节变化的\n舒适城镇。\\f\n从那里\n出口了很多东西！",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_script_0110_0020",
+    "original": "きせつごとの　やさいを\nみているだけでも　たのしくなっちゃう\\f\n\nだって　きせつが　かわると\nやさいの　いろあいも　かわるのよ！",
+    "translation": "仅仅是看着这些不同季节的蔬菜，\n也让人心情愉悦！\\f\n\n因为这些蔬菜的颜色\n会随着季节变化改变哦！",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_script_0110_0021",
+    "original": "いつ　きても\nあらゆる　きせつの　やさいが\\r\n\nそろっているのって　すごいよね",
+    "translation": "不管什么时候来\n都有卖各个季节的蔬菜，\\r\n\n真是太棒了！",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_script_0110_0022",
+    "original": "ホドモエから　はこばれた　にもつが\nどこかの　まちに　とどく……\\f\n\nせかいって　こうやって\nどこかに　つながっているんだよな",
+    "translation": "把从帆巴市运来的货物\n送到其他的城市……\\f\n\n如此往来，\n世界就这样被连接在了一起哦！",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_script_0110_0023",
+    "original": "どこかの　まちから　はこばれた\nにもつが　ホドモエに　とどく……\\f\n\nせかいって　こうやって\nどこかに　つながっているんだよな",
+    "translation": "把从其他的城市运来的货物\n送到帆巴市……\\f\n\n如此往来，\n世界就这样被连接在了一起哦！",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_script_0110_0024",
+    "original": "ぼく　もとプラズマだん　です\nいろんな　おこうを　もっています\\f\n",
+    "translation": "我以前是等离子队的成员，\n做了很多坏事。\\f\n",
+    "index": 24
+  }
+]

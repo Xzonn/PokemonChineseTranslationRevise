@@ -1,0 +1,92 @@
+[
+  {
+    "key": "BW_messages_script_0045_0000",
+    "original": "ヤナップ　バオップ　ヒヤップ　の\n３びきは　とくべつな　いしで\\r\nしんかをする　ポケモンなんだ！\\f\nきみなら　どの　ポケモンを\nしんか　させてみたい？",
+    "translation": "花椰猴、爆香猴和冷水猴，\n这三只宝可梦是使用特殊的石头\\r\n进化的宝可梦哦！\\f\n你想让哪只\n进化呢？",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_script_0045_0001",
+    "original": "ヤナップ　か……\nそれじゃあ　リーフのいし　だね\\f\n",
+    "translation": "花椰猴吗……\n那么就要用叶之石。\\f\n",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_script_0045_0002",
+    "original": "バオップ　か……\nそれじゃあ　ほのおのいし　だね\\f\n",
+    "translation": "爆香猴吗……\n那么就要用火之石。\\f\n",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_script_0045_0003",
+    "original": "ヒヤップ　か……\nそれじゃあ　みずのいし　だね\\f\n",
+    "translation": "冷水猴吗……\n那么就要用水之石。\\f\n",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_script_0045_0004",
+    "original": "きみが　しっているか　しらないか\nぼくには　わからないが　アドバイス！\\f\nポケモンは　しんか　すると\nちからづよく　なるけれど　かわりに\\r\nわざを　おぼえにくくなる\\f\nとくに　いしで　しんか　する\nポケモンは　その　けいこうが　つよい\\f\nなので　いい　わざを　おぼえてから\nいしを　つかって　しんか　させるか\\f\nさっさと　いしで　しんか　させてから\nわざマシンで　わざを　おぼえさせるか\\r\nそれは　きみに　おまかせさ！",
+    "translation": "我不清楚你知不知道，\n不过还是告诉你一下吧！\\f\n宝可梦进化了的话，\n虽然能变强，但是取而代之的是\\r\n学习招式会变得困难。\\f\n特别是通过进化石进化的宝可梦，\n这种倾向更加明显。\\f\n所以，是等学会好的招式后\n再用石头进化，\\r\n还是早早地用石头进化，\\r\n再用招式学习器学习招式，\\r\n那就由你来决定了！",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_script_0045_0005",
+    "original": "ヤナップ",
+    "translation": "花椰猴",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_script_0045_0006",
+    "original": "バオップ",
+    "translation": "爆香猴",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_script_0045_0007",
+    "original": "ヒヤップ",
+    "translation": "冷水猴",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_script_0045_0008",
+    "original": "やめる",
+    "translation": "取消",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_script_0045_0009",
+    "original": "ヤナップ　なんだね？",
+    "translation": "是花椰猴吗？",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_script_0045_0010",
+    "original": "バオップ　なんだね？",
+    "translation": "是爆香猴吗？",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_script_0045_0011",
+    "original": "ヒヤップ　なんだね？",
+    "translation": "是冷水猴吗？",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_script_0045_0012",
+    "original": "じゃあ　きみなら\nヤナップ　バオップ　ヒヤップ　の\\r\nどの　ポケモンを\\r\nしんか　させてみたい？",
+    "translation": "那么，你想让\n花椰猴、爆香猴和冷水猴中的\\r\n哪一只宝可梦\\r\n进化呢？",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_script_0045_0013",
+    "original": "うん　そうだね\\f\nえらぶのは　むずかしいよね\nきまったら　また　はなしてよ！",
+    "translation": "嗯，是啊。\\f\n的确难以抉择呢。\n等决定好了，再来找我吧！",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_script_0045_0014",
+    "original": "おやゆびを　うえに　むけ\nそれいがいの　ゆびを　にぎりしめる\\f\nそれが　サムズアップの　ポーズ\nオーケーや　グッドって　ことさ！",
+    "translation": "将大拇指朝上，\n紧握其他的手指，\\r\n这就是竖起大拇指的手势，\\r\n也就是ＯＫ或者很棒的意思！",
+    "index": 14
+  }
+]

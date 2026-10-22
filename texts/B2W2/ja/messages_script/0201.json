@@ -1,0 +1,806 @@
+[
+  {
+    "key": "B2W2_messages_script_0201_0000",
+    "original": "いやあー　えいがって\nホントに　いいもの　ですねぇ",
+    "translation": "いやあー　えいがって\nホントに　いいもの　ですねぇ",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_script_0201_0001",
+    "original": "ここにある　ボードには\nポケウッドで　こうかいされた\\r\n\nえいがの　きろくが　のこるのよ！",
+    "translation": "ここにある　ボードには\nポケウッドで　こうかいされた\\r\n\nえいがの　きろくが　のこるのよ！",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_script_0201_0002",
+    "original": "あ！　[0100,0000]さん！\\f\n\nじぶん　[0100,0000]さんの\nさくひんの　だいファンなんすよ！",
+    "translation": "あ！　[0100,0000]さん！\\f\n\nじぶん　[0100,0000]さんの\nさくひんの　だいファンなんすよ！",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_script_0201_0003",
+    "original": "いま　こうかいしてる　えいがも\n[0100,0000]さん　じゃないと\\r\n\nありえないっスよ！　さすがっス！",
+    "translation": "いま　こうかいしてる　えいがも\n[0100,0000]さん　じゃないと\\r\n\nありえないっスよ！　さすがっス！",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_script_0201_0004",
+    "original": "やー！　さっきのも　おもしろかった！\\f\n\nやっぱ　[0100,0000]さんの\nえいがって　さいこう　っスよ！",
+    "translation": "やー！　さっきのも　おもしろかった！\\f\n\nやっぱ　[0100,0000]さんの\nえいがって　さいこう　っスよ！",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_script_0201_0005",
+    "original": "こんかいの　さくひん　なんスけど……\\f\n\n[0100,0000]さんが　でてなきゃ\nみてないかも　しれないっス……",
+    "translation": "こんかいの　さくひん　なんスけど……\\f\n\n[0100,0000]さんが　でてなきゃ\nみてないかも　しれないっス……",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_script_0201_0006",
+    "original": "いつも　おつかれさまっス！\nこれ　うけとってくださいよ！",
+    "translation": "いつも　おつかれさまっス！\nこれ　うけとってくださいよ！",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_script_0201_0007",
+    "original": "もちものが　いっぱいッスね……",
+    "translation": "もちものが　いっぱいッスね……",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_script_0201_0008",
+    "original": "[0100,0000]さん ですよね！？\nいつも　おうえん　してます！",
+    "translation": "[0100,0000]さん ですよね！？\nいつも　おうえん　してます！",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_script_0201_0009",
+    "original": "こんかいの　えいがも　すごかった！！\\f\n\n[0100,0000]さん　って\nやっぱり　てんさい　ですよ！！",
+    "translation": "こんかいの　えいがも　すごかった！！\\f\n\n[0100,0000]さん　って\nやっぱり　てんさい　ですよ！！",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_script_0201_0010",
+    "original": "こんかいの　さくひんも　サイコー！！\nつぎの　えいがも\\r\n\nたのしみに　まってますね！！",
+    "translation": "こんかいの　さくひんも　サイコー！！\nつぎの　えいがも\\r\n\nたのしみに　まってますね！！",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_script_0201_0011",
+    "original": "[0100,0000]さん！！\\f\n\nさくひんは　ともかく　わたしは\n[0100,0000]さんを\\r\n\nおうえん　してますから！",
+    "translation": "[0100,0000]さん！！\\f\n\nさくひんは　ともかく　わたしは\n[0100,0000]さんを\\r\n\nおうえん　してますから！",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_script_0201_0012",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_script_0201_0013",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_script_0201_0014",
+    "original": "スッゲー！　[0100,0000]さんだ！\nボク　あなたの　ファンなんです！",
+    "translation": "スッゲー！　[0100,0000]さんだ！\nボク　あなたの　ファンなんです！",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_script_0201_0015",
+    "original": "さっきの　えいが　すごかったです！\nまさか　あんなラストに　なるなんて！",
+    "translation": "さっきの　えいが　すごかったです！\nまさか　あんなラストに　なるなんて！",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_script_0201_0016",
+    "original": "さっきの　えいが　よかったです！\n[0100,0000]さん　かがやいてました！",
+    "translation": "さっきの　えいが　よかったです！\n[0100,0000]さん　かがやいてました！",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_script_0201_0017",
+    "original": "さっきの　えいが……\nなんていうか　ぼくは　よかったです！",
+    "translation": "さっきの　えいが……\nなんていうか　ぼくは　よかったです！",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_script_0201_0018",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_script_0201_0019",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_script_0201_0020",
+    "original": "ヒュー！　[0100,0000]　じゃん！\nアンタの　でてる　えいが　って\\r\n\nマジで　イイ　あじ　してるよねー！",
+    "translation": "ヒュー！　[0100,0000]　じゃん！\nアンタの　でてる　えいが　って\\r\n\nマジで　イイ　あじ　してるよねー！",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_script_0201_0021",
+    "original": "さっきの　えいが　ガッツリ　きたわ！\nあんなのアリ？　って　かんじでさ！",
+    "translation": "さっきの　えいが　ガッツリ　きたわ！\nあんなのアリ？　って　かんじでさ！",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_script_0201_0022",
+    "original": "いまのも　コッテリな　ストーリーでさ\nまんぷく　しあわせ　って　かんじー！",
+    "translation": "いまのも　コッテリな　ストーリーでさ\nまんぷく　しあわせ　って　かんじー！",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_script_0201_0023",
+    "original": "まー　こんかいの　さくひんは\nノビノビって　かんじ　だけどさー",
+    "translation": "まー　こんかいの　さくひんは\nノビノビって　かんじ　だけどさー",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_script_0201_0024",
+    "original": "いつも　まんぞくな　えいがを\nみせてくれる　アンタに！　ホラ！",
+    "translation": "いつも　まんぞくな　えいがを\nみせてくれる　アンタに！　ホラ！",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_script_0201_0025",
+    "original": "あれー？\nもちものが　いっぱい　じゃーん！",
+    "translation": "あれー？\nもちものが　いっぱい　じゃーん！",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_script_0201_0026",
+    "original": "おわっ！　ち　ちょっと！　あなたはっ！\nあっ　あの　[0100,0000]　だよなっ！？　",
+    "translation": "おわっ！　ち　ちょっと！　あなたはっ！\nあっ　あの　[0100,0000]　だよなっ！？　",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_script_0201_0027",
+    "original": "あなたの　こんかいの　さくひんっ！！\nほんかん　グッと　きちゃったの！\n",
+    "translation": "あなたの　こんかいの　さくひんっ！！\nほんかん　グッと　きちゃったの！\n",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_script_0201_0028",
+    "original": "こんかいのさくひんも　さいこう　ですな！\nほんかん　[0100,0000]に　むちゅう！　",
+    "translation": "こんかいのさくひんも　さいこう　ですな！\nほんかん　[0100,0000]に　むちゅう！　",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_script_0201_0029",
+    "original": "なに！？　こんかいの　さくひんはっ！\\f\n\nあんな　さくひんに　[0100,0000]は\nふさわしくないと　おもうがっ！",
+    "translation": "なに！？　こんかいの　さくひんはっ！\\f\n\nあんな　さくひんに　[0100,0000]は\nふさわしくないと　おもうがっ！",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_script_0201_0030",
+    "original": "かんげきの　ほんかんから　コレを！\nワイロではなく　プレゼントをっ！",
+    "translation": "かんげきの　ほんかんから　コレを！\nワイロではなく　プレゼントをっ！",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_script_0201_0031",
+    "original": "なぬっ！？\nもちものが　いっぱい　ですと！？",
+    "translation": "なぬっ！？\nもちものが　いっぱい　ですと！？",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_script_0201_0032",
+    "original": "[0100,0000]さん　ですよね！？\nいつも　おうえん　してます！",
+    "translation": "[0100,0000]さん　ですよね！？\nいつも　おうえん　してます！",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_script_0201_0033",
+    "original": "こんかいの　えいがも　すごかった！！\\f\n\n[0100,0000]さん　って\nやっぱり　えんぎのてんさい　ですよ！！",
+    "translation": "こんかいの　えいがも　すごかった！！\\f\n\n[0100,0000]さん　って\nやっぱり　えんぎのてんさい　ですよ！！",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_script_0201_0034",
+    "original": "こんかいの　さくひんも　サイコー！！\\f\n\nつぎの　えいがも\nたのしみに　まってますね！！",
+    "translation": "こんかいの　さくひんも　サイコー！！\\f\n\nつぎの　えいがも\nたのしみに　まってますね！！",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_script_0201_0035",
+    "original": "[0100,0000]さん！！\\f\n\nさくひんは　ともかく　わたしは\n[0100,0000]さんを\\r\n\nおうえん　してますから！",
+    "translation": "[0100,0000]さん！！\\f\n\nさくひんは　ともかく　わたしは\n[0100,0000]さんを\\r\n\nおうえん　してますから！",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_script_0201_0036",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_script_0201_0037",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_script_0201_0038",
+    "original": "わー　ほんものの　[0100,0000]　だー\nなんで　こんなとこ　いるんだー？",
+    "translation": "わー　ほんものの　[0100,0000]　だー\nなんで　こんなとこ　いるんだー？",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_script_0201_0039",
+    "original": "さっきの　えいが　すごかったー\n[0100,0000]は　かっこいいなー",
+    "translation": "さっきの　えいが　すごかったー\n[0100,0000]は　かっこいいなー",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_script_0201_0040",
+    "original": "さっきの　えいが　おもしろかったぞー\n[0100,0000]は　おもしろいなー",
+    "translation": "さっきの　えいが　おもしろかったぞー\n[0100,0000]は　おもしろいなー",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_script_0201_0041",
+    "original": "さっきの　えいが　よく　わかんないー\n[0100,0000]は　ヘンだなー",
+    "translation": "さっきの　えいが　よく　わかんないー\n[0100,0000]は　ヘンだなー",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_script_0201_0042",
+    "original": "これ　[0100,0000]に　やるー！\nたいせつに　するんだぞー",
+    "translation": "これ　[0100,0000]に　やるー！\nたいせつに　するんだぞー",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_script_0201_0043",
+    "original": "もー　なんだよー　おまえー\nもちもの　へらしてきてー",
+    "translation": "もー　なんだよー　おまえー\nもちもの　へらしてきてー",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_script_0201_0044",
+    "original": "キャッ！　もしかして　[0100,0000]？\nわたしったら　マジで　ラッキー！！",
+    "translation": "キャッ！　もしかして　[0100,0000]？\nわたしったら　マジで　ラッキー！！",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_script_0201_0045",
+    "original": "さっきの　えいがの　[0100,0000]！\nいままでにないくらい　ステキだった！",
+    "translation": "さっきの　えいがの　[0100,0000]！\nいままでにないくらい　ステキだった！",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_script_0201_0046",
+    "original": "さっきの　えいがの　[0100,0000]！\nいつもどおり　ステキ　だった！",
+    "translation": "さっきの　えいがの　[0100,0000]！\nいつもどおり　ステキ　だった！",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_script_0201_0047",
+    "original": "さっきの　えいがの　[0100,0000]！\nいつもの　ステキさが　なかった！",
+    "translation": "さっきの　えいがの　[0100,0000]！\nいつもの　ステキさが　なかった！",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_script_0201_0048",
+    "original": "がんばってる　[0100,0000]に\nナースの　さしいれを　あげちゃう！",
+    "translation": "がんばってる　[0100,0000]に\nナースの　さしいれを　あげちゃう！",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_script_0201_0049",
+    "original": "まあ　しょうがないわねー\nもちものが　いっぱいじゃない！",
+    "translation": "まあ　しょうがないわねー\nもちものが　いっぱいじゃない！",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_script_0201_0050",
+    "original": "オマエの　ファンの　ものだ\nあくしゅ　して　くれるよな？",
+    "translation": "オマエの　ファンの　ものだ\nあくしゅ　して　くれるよな？",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_script_0201_0051",
+    "original": "さっきの　さくひんだが　どうしたら\nあんな　えんぎが　できるんだ？",
+    "translation": "さっきの　さくひんだが　どうしたら\nあんな　えんぎが　できるんだ？",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_script_0201_0052",
+    "original": "さっきの　さくひん　だがな\nオマエの　えんぎ　なかなかだったな",
+    "translation": "さっきの　さくひん　だがな\nオマエの　えんぎ　なかなかだったな",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_script_0201_0053",
+    "original": "さっきの　さくひんだがな　わるいのは\nカントクだな　これは　まちがいない\n",
+    "translation": "さっきの　さくひんだがな　わるいのは\nカントクだな　これは　まちがいない\n",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_script_0201_0054",
+    "original": "わずかながらの　オレの　きもちだ\nえんりょ　しつつ　うけとってくれ",
+    "translation": "わずかながらの　オレの　きもちだ\nえんりょ　しつつ　うけとってくれ",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_script_0201_0055",
+    "original": "チッ……　なんてことだ\nもちものが　いっぱいだと？",
+    "translation": "チッ……　なんてことだ\nもちものが　いっぱいだと？",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_script_0201_0056",
+    "original": "[0100,0000]さん　ですよね！？\nいつも　おうえん　してます！",
+    "translation": "[0100,0000]さん　ですよね！？\nいつも　おうえん　してます！",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_script_0201_0057",
+    "original": "こんかいの　えいがも　すごかった！！\\f\n\n[0100,0000]さん　って\nやっぱり　てんさい　ですよ！！",
+    "translation": "こんかいの　えいがも　すごかった！！\\f\n\n[0100,0000]さん　って\nやっぱり　てんさい　ですよ！！",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_script_0201_0058",
+    "original": "こんかいの　さくひんも　サイコー！！\\f\n\nつぎの　えいがも\nたのしみに　まってますね！！",
+    "translation": "こんかいの　さくひんも　サイコー！！\\f\n\nつぎの　えいがも\nたのしみに　まってますね！！",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_script_0201_0059",
+    "original": "[0100,0000]さん！！\\f\n\nさくひんは　ともかく　わたしは\n[0100,0000]さんを\\r\n\nおうえん　してますから！",
+    "translation": "[0100,0000]さん！！\\f\n\nさくひんは　ともかく　わたしは\n[0100,0000]さんを\\r\n\nおうえん　してますから！",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_script_0201_0060",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_script_0201_0061",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_script_0201_0062",
+    "original": "あ　[0100,0000]　だ……\nフーン　ほんものは　いがいに　じみだ",
+    "translation": "あ　[0100,0000]　だ……\nフーン　ほんものは　いがいに　じみだ",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_script_0201_0063",
+    "original": "さっきの　えいが　なかなかだ\nでも　なんつーか　やくしゃ　って\\r\n\nえいがのなかで　みるもん　だな",
+    "translation": "さっきの　えいが　なかなかだ\nでも　なんつーか　やくしゃ　って\\r\n\nえいがのなかで　みるもん　だな",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_script_0201_0064",
+    "original": "さっきの　えいがも　マジよかった\nまた　いい　えいが　でろよな",
+    "translation": "さっきの　えいがも　マジよかった\nまた　いい　えいが　でろよな",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_script_0201_0065",
+    "original": "さっきの　えいがは　キツかったわ\nまっ　じかいさくに　きたいしてるから",
+    "translation": "さっきの　えいがは　キツかったわ\nまっ　じかいさくに　きたいしてるから",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_script_0201_0066",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_script_0201_0067",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_script_0201_0068",
+    "original": "ははわ……　ス　ス　スターじゃ……\nスターの　[0100,0000]　じゃ……\\f\n\nおお……　なんと　まばゆい……\nかおを　おがませて　くだされ……",
+    "translation": "ははわ……　ス　ス　スターじゃ……\nスターの　[0100,0000]　じゃ……\\f\n\nおお……　なんと　まばゆい……\nかおを　おがませて　くだされ……",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_script_0201_0069",
+    "original": "なあ　スター　[0100,0000]……\nさっきの　えいがで　おどろきすぎたら\\r\n\nワシ　じいさんが　みえたんじゃ\\r\n\nスターの　さくひんは　さすがですのお",
+    "translation": "なあ　スター　[0100,0000]……\nさっきの　えいがで　おどろきすぎたら\\r\n\nワシ　じいさんが　みえたんじゃ\\r\n\nスターの　さくひんは　さすがですのお",
+    "index": 69
+  },
+  {
+    "key": "B2W2_messages_script_0201_0070",
+    "original": "なあ　スター　[0100,0000]……\nさっきの　さくひんで　わらいすぎて\\r\n\nいればが　なくなってしまいましたわ\\r\n\nスターの　さくひんは　こわいですのお",
+    "translation": "なあ　スター　[0100,0000]……\nさっきの　さくひんで　わらいすぎて\\r\n\nいればが　なくなってしまいましたわ\\r\n\nスターの　さくひんは　こわいですのお",
+    "index": 70
+  },
+  {
+    "key": "B2W2_messages_script_0201_0071",
+    "original": "なあ　スター　[0100,0000]……\nさっきの　さくひんが　むずかしくて\\r\n\nぐっすり　ねむれたんですじゃ……\\r\n\nスターの　さくひんは　べんりですのお",
+    "translation": "なあ　スター　[0100,0000]……\nさっきの　さくひんが　むずかしくて\\r\n\nぐっすり　ねむれたんですじゃ……\\r\n\nスターの　さくひんは　べんりですのお",
+    "index": 71
+  },
+  {
+    "key": "B2W2_messages_script_0201_0072",
+    "original": "スターには　ものたらんかも　しれんが\nこれを　もって　いって　くだされ……",
+    "translation": "スターには　ものたらんかも　しれんが\nこれを　もって　いって　くだされ……",
+    "index": 72
+  },
+  {
+    "key": "B2W2_messages_script_0201_0073",
+    "original": "さすがは　スターじゃ……\nもちものが　いっぱい　じゃ……",
+    "translation": "さすがは　スターじゃ……\nもちものが　いっぱい　じゃ……",
+    "index": 73
+  },
+  {
+    "key": "B2W2_messages_script_0201_0074",
+    "original": "スゲー！　[0100,0000]さんだ！\nボク　あなたの　ファンなんです！",
+    "translation": "スゲー！　[0100,0000]さんだ！\nボク　あなたの　ファンなんです！",
+    "index": 74
+  },
+  {
+    "key": "B2W2_messages_script_0201_0075",
+    "original": "さっきの　えいが　すごかったです！\nまさか　あんなラストに　なるなんて！",
+    "translation": "さっきの　えいが　すごかったです！\nまさか　あんなラストに　なるなんて！",
+    "index": 75
+  },
+  {
+    "key": "B2W2_messages_script_0201_0076",
+    "original": "さっきの　えいが　よかったです！\n[0100,0000]さん　かがやいてました！",
+    "translation": "さっきの　えいが　よかったです！\n[0100,0000]さん　かがやいてました！",
+    "index": 76
+  },
+  {
+    "key": "B2W2_messages_script_0201_0077",
+    "original": "さっきの　えいが……\nなんていうか　ぼくは　よかったです！",
+    "translation": "さっきの　えいが……\nなんていうか　ぼくは　よかったです！",
+    "index": 77
+  },
+  {
+    "key": "B2W2_messages_script_0201_0078",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 78
+  },
+  {
+    "key": "B2W2_messages_script_0201_0079",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 79
+  },
+  {
+    "key": "B2W2_messages_script_0201_0080",
+    "original": "ちょっと　アンタ　[0100,0000]やろ！？\nウチな　めっちゃ　ファンやねん！",
+    "translation": "ちょっと　アンタ　[0100,0000]やろ！？\nウチな　めっちゃ　ファンやねん！",
+    "index": 80
+  },
+  {
+    "key": "B2W2_messages_script_0201_0081",
+    "original": "やー　さっきのも　ゴツかったわー！\nアンタの　えんぎ　キレキレやわ！\n",
+    "translation": "やー　さっきのも　ゴツかったわー！\nアンタの　えんぎ　キレキレやわ！\n",
+    "index": 81
+  },
+  {
+    "key": "B2W2_messages_script_0201_0082",
+    "original": "さっきの　めっちゃ　おもろかったー！\nアンタの　えいが　さいこうや！",
+    "translation": "さっきの　めっちゃ　おもろかったー！\nアンタの　えいが　さいこうや！",
+    "index": 82
+  },
+  {
+    "key": "B2W2_messages_script_0201_0083",
+    "original": "さっきの　えいがって　どうなん？\nしょうじき　ウチは　すかんなあ",
+    "translation": "さっきの　えいがって　どうなん？\nしょうじき　ウチは　すかんなあ",
+    "index": 83
+  },
+  {
+    "key": "B2W2_messages_script_0201_0084",
+    "original": "これな　ウチからの　さしいれ！\nさつえいの　あいまに　つかってな！",
+    "translation": "これな　ウチからの　さしいれ！\nさつえいの　あいまに　つかってな！",
+    "index": 84
+  },
+  {
+    "key": "B2W2_messages_script_0201_0085",
+    "original": "え？\nもちものが　いっぱい　なん？",
+    "translation": "え？\nもちものが　いっぱい　なん？",
+    "index": 85
+  },
+  {
+    "key": "B2W2_messages_script_0201_0086",
+    "original": "スゲー！　[0100,0000]さんだ！\nボク　あなたの　ファンなんです！",
+    "translation": "スゲー！　[0100,0000]さんだ！\nボク　あなたの　ファンなんです！",
+    "index": 86
+  },
+  {
+    "key": "B2W2_messages_script_0201_0087",
+    "original": "さっきの　えいが　すごかったです！\nまさか　あんなラストに　なるなんて！",
+    "translation": "さっきの　えいが　すごかったです！\nまさか　あんなラストに　なるなんて！",
+    "index": 87
+  },
+  {
+    "key": "B2W2_messages_script_0201_0088",
+    "original": "さっきの　えいが　よかったです！\n[0100,0000]さん　かがやいてました！",
+    "translation": "さっきの　えいが　よかったです！\n[0100,0000]さん　かがやいてました！",
+    "index": 88
+  },
+  {
+    "key": "B2W2_messages_script_0201_0089",
+    "original": "さっきの　えいが……\nなんていうか　ぼくは　よかったです！",
+    "translation": "さっきの　えいが……\nなんていうか　ぼくは　よかったです！",
+    "index": 89
+  },
+  {
+    "key": "B2W2_messages_script_0201_0090",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 90
+  },
+  {
+    "key": "B2W2_messages_script_0201_0091",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 91
+  },
+  {
+    "key": "B2W2_messages_script_0201_0092",
+    "original": "[0100,0000]さん　ですよね！？\nいつも　おうえん　してます！",
+    "translation": "[0100,0000]さん　ですよね！？\nいつも　おうえん　してます！",
+    "index": 92
+  },
+  {
+    "key": "B2W2_messages_script_0201_0093",
+    "original": "こんかいの　えいがも　すごかった！！\\f\n\n[0100,0000]さん　って\nやっぱり　てんさい　ですよ！！",
+    "translation": "こんかいの　えいがも　すごかった！！\\f\n\n[0100,0000]さん　って\nやっぱり　てんさい　ですよ！！",
+    "index": 93
+  },
+  {
+    "key": "B2W2_messages_script_0201_0094",
+    "original": "こんかいの　さくひんも　サイコー！！\\f\n\nつぎの　えいがも\nたのしみに　まってますね！！",
+    "translation": "こんかいの　さくひんも　サイコー！！\\f\n\nつぎの　えいがも\nたのしみに　まってますね！！",
+    "index": 94
+  },
+  {
+    "key": "B2W2_messages_script_0201_0095",
+    "original": "[0100,0000]さん！！\\f\n\nさくひんは　ともかく　わたしは\n[0100,0000]さんを\\r\n\nおうえん　してますから！",
+    "translation": "[0100,0000]さん！！\\f\n\nさくひんは　ともかく　わたしは\n[0100,0000]さんを\\r\n\nおうえん　してますから！",
+    "index": 95
+  },
+  {
+    "key": "B2W2_messages_script_0201_0096",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 96
+  },
+  {
+    "key": "B2W2_messages_script_0201_0097",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 97
+  },
+  {
+    "key": "B2W2_messages_script_0201_0098",
+    "original": "あ！　えいがのなかの　ひとだ！\nすごい！　ほんもの　だよね？",
+    "translation": "あ！　えいがのなかの　ひとだ！\nすごい！　ほんもの　だよね？",
+    "index": 98
+  },
+  {
+    "key": "B2W2_messages_script_0201_0099",
+    "original": "さっきの　えいが　すごかったよ！\nぼくも　パパも　ビックリだもん！",
+    "translation": "さっきの　えいが　すごかったよ！\nぼくも　パパも　ビックリだもん！",
+    "index": 99
+  },
+  {
+    "key": "B2W2_messages_script_0201_0100",
+    "original": "さっきの　えいが　おもしろかった！\nぼくも　ママも　ウットリだもん！",
+    "translation": "さっきの　えいが　おもしろかった！\nぼくも　ママも　ウットリだもん！",
+    "index": 100
+  },
+  {
+    "key": "B2W2_messages_script_0201_0101",
+    "original": "さっきの　えいが　つまんない！\nかぞくみんなで　ガックリだもん！",
+    "translation": "さっきの　えいが　つまんない！\nかぞくみんなで　ガックリだもん！",
+    "index": 101
+  },
+  {
+    "key": "B2W2_messages_script_0201_0102",
+    "original": "ねえねえ　えいがのなかの　ひと！\nこれ　あげるから　つかってよ！",
+    "translation": "ねえねえ　えいがのなかの　ひと！\nこれ　あげるから　つかってよ！",
+    "index": 102
+  },
+  {
+    "key": "B2W2_messages_script_0201_0103",
+    "original": "あれ？\nもちものが　いっぱいなの？",
+    "translation": "あれ？\nもちものが　いっぱいなの？",
+    "index": 103
+  },
+  {
+    "key": "B2W2_messages_script_0201_0104",
+    "original": "[0100,0000]さん　ですよね！？\nいつも　おうえん　してます！",
+    "translation": "[0100,0000]さん　ですよね！？\nいつも　おうえん　してます！",
+    "index": 104
+  },
+  {
+    "key": "B2W2_messages_script_0201_0105",
+    "original": "こんかいの　えいがも　すごかった！！\\f\n\n[0100,0000]さん　って\nやっぱり　てんさい　ですよ！！",
+    "translation": "こんかいの　えいがも　すごかった！！\\f\n\n[0100,0000]さん　って\nやっぱり　てんさい　ですよ！！",
+    "index": 105
+  },
+  {
+    "key": "B2W2_messages_script_0201_0106",
+    "original": "こんかいの　さくひんも　サイコー！！\\f\n\nつぎの　えいがも\nたのしみに　まってますね！！",
+    "translation": "こんかいの　さくひんも　サイコー！！\\f\n\nつぎの　えいがも\nたのしみに　まってますね！！",
+    "index": 106
+  },
+  {
+    "key": "B2W2_messages_script_0201_0107",
+    "original": "[0100,0000]さん！！\\f\n\nさくひんは　ともかく　わたしは\n[0100,0000]さんを\\r\n\nおうえん　してますから！",
+    "translation": "[0100,0000]さん！！\\f\n\nさくひんは　ともかく　わたしは\n[0100,0000]さんを\\r\n\nおうえん　してますから！",
+    "index": 107
+  },
+  {
+    "key": "B2W2_messages_script_0201_0108",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 108
+  },
+  {
+    "key": "B2W2_messages_script_0201_0109",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 109
+  },
+  {
+    "key": "B2W2_messages_script_0201_0110",
+    "original": "あ　[0100,0000]　だ……\nフーン　ほんものは　いがいに　じみだ",
+    "translation": "あ　[0100,0000]　だ……\nフーン　ほんものは　いがいに　じみだ",
+    "index": 110
+  },
+  {
+    "key": "B2W2_messages_script_0201_0111",
+    "original": "さっきの　えいが　なかなかだ\nでも　なんつーか　やくしゃ　って\\r\n\nえいがのなかで　みるもん　だな",
+    "translation": "さっきの　えいが　なかなかだ\nでも　なんつーか　やくしゃ　って\\r\n\nえいがのなかで　みるもん　だな",
+    "index": 111
+  },
+  {
+    "key": "B2W2_messages_script_0201_0112",
+    "original": "さっきの　えいがも　マジよかった\nまた　いい　えいが　でろよな",
+    "translation": "さっきの　えいがも　マジよかった\nまた　いい　えいが　でろよな",
+    "index": 112
+  },
+  {
+    "key": "B2W2_messages_script_0201_0113",
+    "original": "さっきの　えいがは　キツかったわ\nまっ　じかいさくに　きたいしてるから",
+    "translation": "さっきの　えいがは　キツかったわ\nまっ　じかいさくに　きたいしてるから",
+    "index": 113
+  },
+  {
+    "key": "B2W2_messages_script_0201_0114",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 114
+  },
+  {
+    "key": "B2W2_messages_script_0201_0115",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 115
+  },
+  {
+    "key": "B2W2_messages_script_0201_0116",
+    "original": "[0100,0000]さん　ですよね！？\nいつも　おうえん　してます！",
+    "translation": "[0100,0000]さん　ですよね！？\nいつも　おうえん　してます！",
+    "index": 116
+  },
+  {
+    "key": "B2W2_messages_script_0201_0117",
+    "original": "こんかいの　えいがも　すごかった！！\\f\n\n[0100,0000]さん　って\nやっぱり　てんさい　ですよ！！",
+    "translation": "こんかいの　えいがも　すごかった！！\\f\n\n[0100,0000]さん　って\nやっぱり　てんさい　ですよ！！",
+    "index": 117
+  },
+  {
+    "key": "B2W2_messages_script_0201_0118",
+    "original": "こんかいの　さくひんも　サイコー！！\\f\n\nつぎの　えいがも\nたのしみに　まってますね！！",
+    "translation": "こんかいの　さくひんも　サイコー！！\\f\n\nつぎの　えいがも\nたのしみに　まってますね！！",
+    "index": 118
+  },
+  {
+    "key": "B2W2_messages_script_0201_0119",
+    "original": "[0100,0000]さん！！\\f\n\nさくひんは　ともかく　わたしは\n[0100,0000]さんを\\r\n\nおうえん　してますから！",
+    "translation": "[0100,0000]さん！！\\f\n\nさくひんは　ともかく　わたしは\n[0100,0000]さんを\\r\n\nおうえん　してますから！",
+    "index": 119
+  },
+  {
+    "key": "B2W2_messages_script_0201_0120",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 120
+  },
+  {
+    "key": "B2W2_messages_script_0201_0121",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 121
+  },
+  {
+    "key": "B2W2_messages_script_0201_0122",
+    "original": "うおー！　スターの　[0100,0000]だっ！\nプラズマだん　やめて　よかったぜ！！",
+    "translation": "うおー！　スターの　[0100,0000]だっ！\nプラズマだん　やめて　よかったぜ！！",
+    "index": 122
+  },
+  {
+    "key": "B2W2_messages_script_0201_0123",
+    "original": "さっきのヤツも　オドロキだぜ！\nあんな　えいがは　みたことねえよ！",
+    "translation": "さっきのヤツも　オドロキだぜ！\nあんな　えいがは　みたことねえよ！",
+    "index": 123
+  },
+  {
+    "key": "B2W2_messages_script_0201_0124",
+    "original": "さっきのヤツも　ゴキゲンだぜ！\nオマエの　えいがは　ハズレなし！！",
+    "translation": "さっきのヤツも　ゴキゲンだぜ！\nオマエの　えいがは　ハズレなし！！",
+    "index": 124
+  },
+  {
+    "key": "B2W2_messages_script_0201_0125",
+    "original": "さっきのヤツ！　ありゃ　いけねえ！\nオマエが　ぜんぜん　いきてねえよ！",
+    "translation": "さっきのヤツ！　ありゃ　いけねえ！\nオマエが　ぜんぜん　いきてねえよ！",
+    "index": 125
+  },
+  {
+    "key": "B2W2_messages_script_0201_0126",
+    "original": "プラズマだん　だったときの　もんだ！\nいいから　うけとって　くんな！",
+    "translation": "プラズマだん　だったときの　もんだ！\nいいから　うけとって　くんな！",
+    "index": 126
+  },
+  {
+    "key": "B2W2_messages_script_0201_0127",
+    "original": "オーイ　オイオイ！\nもちものを　へらしてきて　くれよ！",
+    "translation": "オーイ　オイオイ！\nもちものを　へらしてきて　くれよ！",
+    "index": 127
+  },
+  {
+    "key": "B2W2_messages_script_0201_0128",
+    "original": "アタイ　アンタの　ファンなんだ……\nアタイが　ファンだって　いいよね……",
+    "translation": "アタイ　アンタの　ファンなんだ……\nアタイが　ファンだって　いいよね……",
+    "index": 128
+  },
+  {
+    "key": "B2W2_messages_script_0201_0129",
+    "original": "いまの　えいが　だけど……\nアンタの　えんぎ　ミラクルね……\\r\n\nさすが　アタイのスター……\\r\n\nえいえんに　おうえん　するから……",
+    "translation": "いまの　えいが　だけど……\nアンタの　えんぎ　ミラクルね……\\r\n\nさすが　アタイのスター……\\r\n\nえいえんに　おうえん　するから……",
+    "index": 129
+  },
+  {
+    "key": "B2W2_messages_script_0201_0130",
+    "original": "いまの　えいが　だけど……\nアンタの　えんぎ　ヤバい……\\r\n\nアタシ　ゾクゾクした……\\r\n\nやっぱり　さいこう　アンタ……",
+    "translation": "いまの　えいが　だけど……\nアンタの　えんぎ　ヤバい……\\r\n\nアタシ　ゾクゾクした……\\r\n\nやっぱり　さいこう　アンタ……",
+    "index": 130
+  },
+  {
+    "key": "B2W2_messages_script_0201_0131",
+    "original": "さっきの　えいが　だけど……\nあんな　アンタ　みたくない……\\f\n\n……あれは　だれの　せい？\nアンタの　ジャマする　ヤツは\\r\n\nアタイ　ぶっつぶす　から　いって……",
+    "translation": "さっきの　えいが　だけど……\nあんな　アンタ　みたくない……\\f\n\n……あれは　だれの　せい？\nアンタの　ジャマする　ヤツは\\r\n\nアタイ　ぶっつぶす　から　いって……",
+    "index": 131
+  },
+  {
+    "key": "B2W2_messages_script_0201_0132",
+    "original": "これを　うけとって……\nアタイだと　おもって……",
+    "translation": "これを　うけとって……\nアタイだと　おもって……",
+    "index": 132
+  },
+  {
+    "key": "B2W2_messages_script_0201_0133",
+    "original": "もちもの　いっぱい……",
+    "translation": "もちもの　いっぱい……",
+    "index": 133
+  }
+]

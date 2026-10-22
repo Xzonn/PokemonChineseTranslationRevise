@@ -1,0 +1,86 @@
+[
+  {
+    "key": "B2W2_messages_common_0077_0000",
+    "original": "ロードちゅう……\nしばらく　おまちください",
+    "translation": "ロードちゅう……\nしばらく　おまちください",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0077_0001",
+    "original": "ただしい　ソフトが　ささっていません\nでんげんをきり　ただしい　ソフトを\nさしてから　てんそうマシンを\nきどうしなおして　ください",
+    "translation": "ただしい　ソフトが　ささっていません\nでんげんをきり　ただしい　ソフトを\nさしてから　てんそうマシンを\nきどうしなおして　ください",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0077_0002",
+    "original": "レポートに　かきこんでいます\nでんげんを　きらないでください",
+    "translation": "レポートに　かきこんでいます\nでんげんを　きらないでください",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0077_0003",
+    "original": "レポートに　かきこみました[BE02,003C]",
+    "translation": "レポートに　かきこみました[BE02,003C]",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0077_0004",
+    "original": "てんそうマシンを　しゅうりょうします\nでんげんを　きって\nしゅうりょうしてください",
+    "translation": "てんそうマシンを　しゅうりょうします\nでんげんを　きって\nしゅうりょうしてください",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0077_0005",
+    "original": "データの　よみこみに\nしっぱい　しました\nてんそうマシンを　しゅうりょうします",
+    "translation": "データの　よみこみに\nしっぱい　しました\nてんそうマシンを　しゅうりょうします",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0077_0006",
+    "original": "もう１つの　ＤＳの\nせつぞくに　しっぱい　しました\\f\n",
+    "translation": "もう１つの　ＤＳの\nせつぞくに　しっぱい　しました\\f\n",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0077_0007",
+    "original": "データの　かきこみに\nしっぱい　しました\\r\n\nてんそうマシンを　しゅうりょうします\\f\n",
+    "translation": "データの　かきこみに\nしっぱい　しました\\r\n\nてんそうマシンを　しゅうりょうします\\f\n",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0077_0008",
+    "original": "てんそうマシンが　きどうしています！\nポケモンを　さがしていますので\nこのまま　しばらく　おまちください",
+    "translation": "てんそうマシンが　きどうしています！\nポケモンを　さがしていますので\nこのまま　しばらく　おまちください",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0077_0009",
+    "original": "レポートを　よみこむことが\nできませんでした\nレポートが　かかれていないか\nこわれている　かのうせいがあります",
+    "translation": "レポートを　よみこむことが\nできませんでした\nレポートが　かかれていないか\nこわれている　かのうせいがあります",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0077_0010",
+    "original": "ただしい　ソフトが　ささっていません\nでんげんをきり　ただしい　ソフトを\nさしてから　てんそうマシンを\nきどうしなおして　ください",
+    "translation": "ただしい　ソフトが　ささっていません\nでんげんをきり　ただしい　ソフトを\nさしてから　てんそうマシンを\nきどうしなおして　ください",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0077_0011",
+    "original": "はい",
+    "translation": "はい",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0077_0012",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0077_0013",
+    "original": "デバッグROM\nDP　Y\nPT　X\nGS　A",
+    "translation": "デバッグROM\nDP　Y\nPT　X\nGS　A",
+    "index": 13
+  }
+]

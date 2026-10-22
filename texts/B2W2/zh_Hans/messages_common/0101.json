@@ -1,0 +1,176 @@
+[
+  {
+    "key": "B2W2_messages_common_0101_0000",
+    "original": "あなたの　なまえは？",
+    "translation": "你的名字是？",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0101_0001",
+    "original": "[0101,0000]の　なまえは？",
+    "translation": "[0101,0000]的名字是？",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0101_0002",
+    "original": "ボックスの　なまえは？",
+    "translation": "盒子的名字是？",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0101_0003",
+    "original": "ライバルの　なまえは？",
+    "translation": "劲敌的名字是？",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0101_0004",
+    "original": "ともだちの　なまえは？",
+    "translation": "朋友的名字是？",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0101_0005",
+    "original": "すれちがった　あいてへの　あいさつは？",
+    "translation": "瞬缘通信时给对方的寒暄语是？",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0101_0006",
+    "original": "すれちがった　あいてへの　おれいは？",
+    "translation": "瞬缘通信时给对方的谢语是？",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0101_0007",
+    "original": "すれちがった　あいてへ\nつたえたい　メッセージは？",
+    "translation": "瞬缘通信时\n传递给对方的信息是？",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0101_0008",
+    "original": "この　まちの　なまえは？\n（トレーナーカードに　のります）",
+    "translation": "这条大道的名字是？\n（将会写入训练师名片）",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0101_0009",
+    "original": "あなたの　かたがきは？\n（このまち　だけの　よばれかた　です）",
+    "translation": "对您的称呼是？\n（只在这条大道上使用的称呼）",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0101_0010",
+    "original": "じぶんの　くちぐせは？\n（せかいの　みんなに　つたわります）",
+    "translation": "您的口头禅是？\n（全世界的玩家都可以看到）",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0101_0011",
+    "original": "パスワードを　にゅうりょくせよ",
+    "translation": "请输入密码。",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0101_0012",
+    "original": "ゲームシンクＩＤコードを\nにゅうりょく　してください",
+    "translation": "请输入游戏同步器ＩＤ号码。",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0101_0013",
+    "original": "かんどう　したときの　ことばは？\n（せかいの　みんなに　つたわります）",
+    "translation": "您在感动时要说的话是？\n（全世界的玩家都可以看到）",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0101_0014",
+    "original": "さんかしている　トレーナーへ\nつたえたい　メッセージは？",
+    "translation": "向参加的训练师\n要传达什么信息呢？",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0101_0015",
+    "original": "すれちがった　あいてへの\nよろこびの　メッセージは？",
+    "translation": "瞬缘通信时，\n向对方传递的喜悦信息是？",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0101_0016",
+    "original": "ポケモンの　なまえは？",
+    "translation": "宝可梦的名字是？",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0101_0017",
+    "original": "なまえを　いれてください！",
+    "translation": "请输入名字！",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0101_0018",
+    "original": "にゅうりょく　できる　すうじは\n４もじ　まで　です",
+    "translation": "可以输入的字数，\n请控制在４个以内。",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0101_0019",
+    "original": "ゲームシンクＩＤコードが\nまちがっています",
+    "translation": "游戏同步器ＩＤ号码不正确。",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0101_0020",
+    "original": "　",
+    "translation": "　",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0101_0021",
+    "original": "　",
+    "translation": "　",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0101_0022",
+    "original": "よろしく！",
+    "translation": "请多关照！",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0101_0023",
+    "original": "ありがとう！",
+    "translation": "非常感谢！",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0101_0024",
+    "original": "ホワイト．",
+    "translation": "白．",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0101_0025",
+    "original": "ブラック．",
+    "translation": "黑．",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0101_0026",
+    "original": "♂",
+    "translation": "♂",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0101_0027",
+    "original": "♀",
+    "translation": "♀",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0101_0028",
+    "original": "にゅうりょくしてください",
+    "translation": "请输入",
+    "index": 28
+  }
+]

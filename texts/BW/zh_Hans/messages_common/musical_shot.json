@@ -1,0 +1,44 @@
+[
+  {
+    "key": "BW_messages_common_0079_0000",
+    "original": "[0201,0000]/[0201,0001]/[0201,0002]",
+    "translation": "[0201,0000]/[0201,0001]/[0201,0002]",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0079_0001",
+    "original": "[0201,0001]/[0201,0002]/[0201,0000]",
+    "translation": "[0201,0001]/[0201,0002]/[0201,0000]",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0079_0002",
+    "original": "[0201,0002]/[0201,0001]/[0201,0000]",
+    "translation": "[0201,0002]/[0201,0001]/[0201,0000]",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0079_0003",
+    "original": "こんかいの　ミュージカルショットを\nミュージカルホールに　かざりますか？",
+    "translation": "要将这次的音乐剧照片\n装饰在音乐剧会馆吗？",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0079_0004",
+    "original": "はい",
+    "translation": "是",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0079_0005",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0079_0006",
+    "original": "ほかの　さんかしゃの\nせんたくを まっています",
+    "translation": "正在等待\n其他参加者的选择。",
+    "index": 6
+  }
+]
