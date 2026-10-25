@@ -13,5 +13,4 @@ repos:
       - id: ruff
         args: [--fix, --exit-non-zero-on-fix, --select, I]
       - id: ruff-format
-        args: [--config, indent-width=2, --config, line-length=120]
 exclude: ^(files|original_files|texts)/
