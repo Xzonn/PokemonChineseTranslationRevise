@@ -13,5 +13,7 @@ SECTIONS
     . = ALIGN(4);
     __size__ = . - ADDR(.text);
     __bss_size__ = . - ADDR(.bss);
+    .ap_hook AP_HOOK_ADDRESS : { *(.ap_hook) }
+    .ap_code AP_CODE_ADDRESS : { *(.ap_code) }
     /DISCARD/ : { *(.comment*) *(.ARM.attributes*) *(.ARM.exidx*) *(.ARM.extab*) }
 }
