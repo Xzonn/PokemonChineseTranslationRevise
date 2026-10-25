@@ -3,7 +3,7 @@ import struct
 import subprocess
 
 from create_pinyin_table import create_binary_pinyin_table, read_pinyin_table
-from gen5_common import original_path, read_bytes, write_bytes
+from gen5_common import original_path, read_bytes, read_json, write_bytes
 from ndspy.narc import NARC
 from ndspy.nftr import NFTR
 
@@ -31,6 +31,9 @@ def build_pinyin(game: str):
   kana = NARC(read_bytes(original_path(group, game, f"data/{kana_path}")))
   write_bytes(f"{build}/hiragana.data", kana.files[0])
   write_bytes(f"{build}/katakana.data", kana.files[1])
+  if group == "BW":
+    ranks = read_json("files/BW/sort.json")["items"]
+    write_bytes(f"{build}/items.data", struct.pack(f"<{len(ranks)}H", *ranks))
   subprocess.run(["make", "-C", f"asm/{group}/pinyin", f"GAME={game}"], check=True)
   with open(f"{build}/module.sym", "r", -1, "utf8") as reader:
     symbols = {name: int(value, 16) for value, kind, name in (line.split() for line in reader.read().splitlines())}
@@ -80,6 +83,16 @@ def build_pinyin(game: str):
   overlay_table = bytearray(read_bytes(f"{output}/overarm9.bin")[: len(original_table)])
   overlay_table[index * 32 : (index + 1) * 32] = code.saveOverlayTable(overlays)
   write_bytes(f"{output}/overarm9.bin", overlay_table)
+  if group == "BW":
+    bag = code.loadOverlayTable(
+      original_table,
+      lambda index, file_id: read_bytes(original_path(group, game, f"overlay/overlay_{index:04}.bin")),
+      {70},
+    )[70]
+    bag.data[0x1E90:0x1E98] = bytes.fromhex("05 98 28 5a") + thumb_bl(bag.ramAddress + 0x1E94, symbols["Sort_ItemRank"])
+    write_bytes(f"{output}/overlay/overlay_0070.bin", bag.save(compress=True))
+    overlay_table[70 * 32 : 71 * 32] = code.saveOverlayTable({70: bag})
+    write_bytes(f"{output}/overarm9.bin", overlay_table)
 
   original = codeCompression.decompress(read_bytes(original_path(group, game, "arm9.bin")))
   table_start = {"B": 0xA6520, "W": 0xA6540, "B2": 0x9A5A0, "W2": 0x9A5C0}[game]
