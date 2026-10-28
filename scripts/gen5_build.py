@@ -13,6 +13,7 @@ from gen5_common import (
   write_bytes,
 )
 from gen5_font import create_font, read_characters
+from gen5_image import import_images, read_image_config
 from gen5_pinyin import build_pinyin
 from gen5_sort import build_sort
 from gen5_text import TextGen5
@@ -41,6 +42,7 @@ def import_text(group: str, path: str, data: bytes) -> bytes:
 
 def build_game(group: str, game: str):
   output = f"out/{game}"
+  images = read_image_config(group, game)
   text_lists = {folder: read_text_list(group, folder) for folder in TEXT_ARCHIVES.values()}
   for name in os.listdir(f"files/{group}"):
     if name in {"fonts", "sort.json", *GROUPS[group]}:
@@ -64,11 +66,13 @@ def build_game(group: str, game: str):
     if data[:4] != b"NARC":
       continue
     archive = NARC(data)
+    original = [bytes(member) for member in archive.files]
     for base in [f"textures/{group}", f"textures/{group}/{game}"]:
       for index in range(len(archive.files)):
         replacement = f"{base}/{resource}/{index:04}.bin"
         if os.path.isfile(replacement):
           archive.files[index] = read_bytes(replacement)
+    import_images(archive, original, images.get(resource, []))
     if resource in TEXT_ARCHIVES:
       for index, (source_group, name) in text_lists[TEXT_ARCHIVES[resource]].items():
         archive.files[index] = import_text(source_group, name, bytes(archive.files[index]))

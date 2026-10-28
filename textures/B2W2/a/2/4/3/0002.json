@@ -1,0 +1,2029 @@
+{
+  "labelEnabled": true,
+  "extended": true,
+  "imageHeight": 264,
+  "imageWidth": 520,
+  "cellCount": 39,
+  "mappingType": 1,
+  "TEXU": 0,
+  "cells": [
+    {
+      "readOnly": 2048,
+      "maxX": 0,
+      "maxY": 0,
+      "minX": 0,
+      "minY": 0,
+      "OAM": []
+    },
+    {
+      "readOnly": 2053,
+      "maxX": 7,
+      "maxY": 15,
+      "minX": 0,
+      "minY": 0,
+      "OAM": {
+        "Attr0": {
+          "YCoordinate": 0,
+          "Rotation": false,
+          "SizeDisable": false,
+          "Mode": 0,
+          "Mosaic": false,
+          "Colours": 16,
+          "Shape": 2
+        },
+        "Attr1": {
+          "XCoordinate": 0,
+          "RotationScaling": 0,
+          "Size": 0
+        },
+        "Attr2": {
+          "CharName": 0,
+          "Priority": 0,
+          "Palette": 0
+        }
+      }
+    },
+    {
+      "readOnly": 2053,
+      "maxX": 7,
+      "maxY": 15,
+      "minX": 0,
+      "minY": 0,
+      "OAM": {
+        "Attr0": {
+          "YCoordinate": 0,
+          "Rotation": false,
+          "SizeDisable": false,
+          "Mode": 0,
+          "Mosaic": false,
+          "Colours": 16,
+          "Shape": 2
+        },
+        "Attr1": {
+          "XCoordinate": 0,
+          "RotationScaling": 0,
+          "Size": 0
+        },
+        "Attr2": {
+          "CharName": 1,
+          "Priority": 0,
+          "Palette": 0
+        }
+      }
+    },
+    {
+      "readOnly": 2053,
+      "maxX": 7,
+      "maxY": 15,
+      "minX": 0,
+      "minY": 0,
+      "OAM": {
+        "Attr0": {
+          "YCoordinate": 0,
+          "Rotation": false,
+          "SizeDisable": false,
+          "Mode": 0,
+          "Mosaic": false,
+          "Colours": 16,
+          "Shape": 2
+        },
+        "Attr1": {
+          "XCoordinate": 0,
+          "RotationScaling": 0,
+          "Size": 0
+        },
+        "Attr2": {
+          "CharName": 2,
+          "Priority": 0,
+          "Palette": 0
+        }
+      }
+    },
+    {
+      "readOnly": 2053,
+      "maxX": 7,
+      "maxY": 15,
+      "minX": 0,
+      "minY": 0,
+      "OAM": {
+        "Attr0": {
+          "YCoordinate": 0,
+          "Rotation": false,
+          "SizeDisable": false,
+          "Mode": 0,
+          "Mosaic": false,
+          "Colours": 16,
+          "Shape": 2
+        },
+        "Attr1": {
+          "XCoordinate": 0,
+          "RotationScaling": 0,
+          "Size": 0
+        },
+        "Attr2": {
+          "CharName": 3,
+          "Priority": 0,
+          "Palette": 0
+        }
+      }
+    },
+    {
+      "readOnly": 2053,
+      "maxX": 7,
+      "maxY": 15,
+      "minX": 0,
+      "minY": 0,
+      "OAM": {
+        "Attr0": {
+          "YCoordinate": 0,
+          "Rotation": false,
+          "SizeDisable": false,
+          "Mode": 0,
+          "Mosaic": false,
+          "Colours": 16,
+          "Shape": 2
+        },
+        "Attr1": {
+          "XCoordinate": 0,
+          "RotationScaling": 0,
+          "Size": 0
+        },
+        "Attr2": {
+          "CharName": 4,
+          "Priority": 0,
+          "Palette": 0
+        }
+      }
+    },
+    {
+      "readOnly": 2053,
+      "maxX": 7,
+      "maxY": 15,
+      "minX": 0,
+      "minY": 0,
+      "OAM": {
+        "Attr0": {
+          "YCoordinate": 0,
+          "Rotation": false,
+          "SizeDisable": false,
+          "Mode": 0,
+          "Mosaic": false,
+          "Colours": 16,
+          "Shape": 2
+        },
+        "Attr1": {
+          "XCoordinate": 0,
+          "RotationScaling": 0,
+          "Size": 0
+        },
+        "Attr2": {
+          "CharName": 5,
+          "Priority": 0,
+          "Palette": 0
+        }
+      }
+    },
+    {
+      "readOnly": 2053,
+      "maxX": 7,
+      "maxY": 15,
+      "minX": 0,
+      "minY": 0,
+      "OAM": {
+        "Attr0": {
+          "YCoordinate": 0,
+          "Rotation": false,
+          "SizeDisable": false,
+          "Mode": 0,
+          "Mosaic": false,
+          "Colours": 16,
+          "Shape": 2
+        },
+        "Attr1": {
+          "XCoordinate": 0,
+          "RotationScaling": 0,
+          "Size": 0
+        },
+        "Attr2": {
+          "CharName": 6,
+          "Priority": 0,
+          "Palette": 0
+        }
+      }
+    },
+    {
+      "readOnly": 2053,
+      "maxX": 7,
+      "maxY": 15,
+      "minX": 0,
+      "minY": 0,
+      "OAM": {
+        "Attr0": {
+          "YCoordinate": 0,
+          "Rotation": false,
+          "SizeDisable": false,
+          "Mode": 0,
+          "Mosaic": false,
+          "Colours": 16,
+          "Shape": 2
+        },
+        "Attr1": {
+          "XCoordinate": 0,
+          "RotationScaling": 0,
+          "Size": 0
+        },
+        "Attr2": {
+          "CharName": 7,
+          "Priority": 0,
+          "Palette": 0
+        }
+      }
+    },
+    {
+      "readOnly": 2053,
+      "maxX": 7,
+      "maxY": 15,
+      "minX": 0,
+      "minY": 0,
+      "OAM": {
+        "Attr0": {
+          "YCoordinate": 0,
+          "Rotation": false,
+          "SizeDisable": false,
+          "Mode": 0,
+          "Mosaic": false,
+          "Colours": 16,
+          "Shape": 2
+        },
+        "Attr1": {
+          "XCoordinate": 0,
+          "RotationScaling": 0,
+          "Size": 0
+        },
+        "Attr2": {
+          "CharName": 8,
+          "Priority": 0,
+          "Palette": 0
+        }
+      }
+    },
+    {
+      "readOnly": 2053,
+      "maxX": 7,
+      "maxY": 15,
+      "minX": 0,
+      "minY": 0,
+      "OAM": {
+        "Attr0": {
+          "YCoordinate": 0,
+          "Rotation": false,
+          "SizeDisable": false,
+          "Mode": 0,
+          "Mosaic": false,
+          "Colours": 16,
+          "Shape": 2
+        },
+        "Attr1": {
+          "XCoordinate": 0,
+          "RotationScaling": 0,
+          "Size": 0
+        },
+        "Attr2": {
+          "CharName": 9,
+          "Priority": 0,
+          "Palette": 0
+        }
+      }
+    },
+    {
+      "readOnly": 2053,
+      "maxX": 7,
+      "maxY": 15,
+      "minX": 0,
+      "minY": 0,
+      "OAM": {
+        "Attr0": {
+          "YCoordinate": 0,
+          "Rotation": false,
+          "SizeDisable": false,
+          "Mode": 0,
+          "Mosaic": false,
+          "Colours": 16,
+          "Shape": 2
+        },
+        "Attr1": {
+          "XCoordinate": 0,
+          "RotationScaling": 0,
+          "Size": 0
+        },
+        "Attr2": {
+          "CharName": 10,
+          "Priority": 0,
+          "Palette": 0
+        }
+      }
+    },
+    {
+      "readOnly": 2053,
+      "maxX": 7,
+      "maxY": 15,
+      "minX": 0,
+      "minY": 0,
+      "OAM": {
+        "Attr0": {
+          "YCoordinate": 0,
+          "Rotation": false,
+          "SizeDisable": false,
+          "Mode": 0,
+          "Mosaic": false,
+          "Colours": 16,
+          "Shape": 2
+        },
+        "Attr1": {
+          "XCoordinate": 0,
+          "RotationScaling": 0,
+          "Size": 0
+        },
+        "Attr2": {
+          "CharName": 11,
+          "Priority": 0,
+          "Palette": 0
+        }
+      }
+    },
+    {
+      "readOnly": 2053,
+      "maxX": 7,
+      "maxY": 15,
+      "minX": 0,
+      "minY": 0,
+      "OAM": {
+        "Attr0": {
+          "YCoordinate": 0,
+          "Rotation": false,
+          "SizeDisable": false,
+          "Mode": 0,
+          "Mosaic": false,
+          "Colours": 16,
+          "Shape": 2
+        },
+        "Attr1": {
+          "XCoordinate": 0,
+          "RotationScaling": 0,
+          "Size": 0
+        },
+        "Attr2": {
+          "CharName": 12,
+          "Priority": 0,
+          "Palette": 0
+        }
+      }
+    },
+    {
+      "readOnly": 2053,
+      "maxX": 7,
+      "maxY": 15,
+      "minX": 0,
+      "minY": 0,
+      "OAM": {
+        "Attr0": {
+          "YCoordinate": 0,
+          "Rotation": false,
+          "SizeDisable": false,
+          "Mode": 0,
+          "Mosaic": false,
+          "Colours": 16,
+          "Shape": 2
+        },
+        "Attr1": {
+          "XCoordinate": 0,
+          "RotationScaling": 0,
+          "Size": 0
+        },
+        "Attr2": {
+          "CharName": 13,
+          "Priority": 0,
+          "Palette": 0
+        }
+      }
+    },
+    {
+      "readOnly": 2053,
+      "maxX": 7,
+      "maxY": 15,
+      "minX": 0,
+      "minY": 0,
+      "OAM": {
+        "Attr0": {
+          "YCoordinate": 0,
+          "Rotation": false,
+          "SizeDisable": false,
+          "Mode": 0,
+          "Mosaic": false,
+          "Colours": 16,
+          "Shape": 2
+        },
+        "Attr1": {
+          "XCoordinate": 0,
+          "RotationScaling": 0,
+          "Size": 0
+        },
+        "Attr2": {
+          "CharName": 14,
+          "Priority": 0,
+          "Palette": 0
+        }
+      }
+    },
+    {
+      "readOnly": 2053,
+      "maxX": 7,
+      "maxY": 15,
+      "minX": 0,
+      "minY": 0,
+      "OAM": {
+        "Attr0": {
+          "YCoordinate": 0,
+          "Rotation": false,
+          "SizeDisable": false,
+          "Mode": 0,
+          "Mosaic": false,
+          "Colours": 16,
+          "Shape": 2
+        },
+        "Attr1": {
+          "XCoordinate": 0,
+          "RotationScaling": 0,
+          "Size": 0
+        },
+        "Attr2": {
+          "CharName": 15,
+          "Priority": 0,
+          "Palette": 0
+        }
+      }
+    },
+    {
+      "readOnly": 2053,
+      "maxX": 7,
+      "maxY": 15,
+      "minX": 0,
+      "minY": 0,
+      "OAM": {
+        "Attr0": {
+          "YCoordinate": 0,
+          "Rotation": false,
+          "SizeDisable": false,
+          "Mode": 0,
+          "Mosaic": false,
+          "Colours": 16,
+          "Shape": 2
+        },
+        "Attr1": {
+          "XCoordinate": 0,
+          "RotationScaling": 0,
+          "Size": 0
+        },
+        "Attr2": {
+          "CharName": 16,
+          "Priority": 0,
+          "Palette": 0
+        }
+      }
+    },
+    {
+      "readOnly": 2053,
+      "maxX": 7,
+      "maxY": 15,
+      "minX": 0,
+      "minY": 0,
+      "OAM": {
+        "Attr0": {
+          "YCoordinate": 0,
+          "Rotation": false,
+          "SizeDisable": false,
+          "Mode": 0,
+          "Mosaic": false,
+          "Colours": 16,
+          "Shape": 2
+        },
+        "Attr1": {
+          "XCoordinate": 0,
+          "RotationScaling": 0,
+          "Size": 0
+        },
+        "Attr2": {
+          "CharName": 17,
+          "Priority": 0,
+          "Palette": 0
+        }
+      }
+    },
+    {
+      "readOnly": 2053,
+      "maxX": 7,
+      "maxY": 15,
+      "minX": 0,
+      "minY": 0,
+      "OAM": {
+        "Attr0": {
+          "YCoordinate": 0,
+          "Rotation": false,
+          "SizeDisable": false,
+          "Mode": 0,
+          "Mosaic": false,
+          "Colours": 16,
+          "Shape": 2
+        },
+        "Attr1": {
+          "XCoordinate": 0,
+          "RotationScaling": 0,
+          "Size": 0
+        },
+        "Attr2": {
+          "CharName": 18,
+          "Priority": 0,
+          "Palette": 0
+        }
+      }
+    },
+    {
+      "readOnly": 2053,
+      "maxX": 7,
+      "maxY": 15,
+      "minX": 0,
+      "minY": 0,
+      "OAM": {
+        "Attr0": {
+          "YCoordinate": 0,
+          "Rotation": false,
+          "SizeDisable": false,
+          "Mode": 0,
+          "Mosaic": false,
+          "Colours": 16,
+          "Shape": 2
+        },
+        "Attr1": {
+          "XCoordinate": 0,
+          "RotationScaling": 0,
+          "Size": 0
+        },
+        "Attr2": {
+          "CharName": 19,
+          "Priority": 0,
+          "Palette": 0
+        }
+      }
+    },
+    {
+      "readOnly": 2053,
+      "maxX": 7,
+      "maxY": 15,
+      "minX": 0,
+      "minY": 0,
+      "OAM": {
+        "Attr0": {
+          "YCoordinate": 0,
+          "Rotation": false,
+          "SizeDisable": false,
+          "Mode": 0,
+          "Mosaic": false,
+          "Colours": 16,
+          "Shape": 2
+        },
+        "Attr1": {
+          "XCoordinate": 0,
+          "RotationScaling": 0,
+          "Size": 0
+        },
+        "Attr2": {
+          "CharName": 20,
+          "Priority": 0,
+          "Palette": 0
+        }
+      }
+    },
+    {
+      "readOnly": 2053,
+      "maxX": 7,
+      "maxY": 15,
+      "minX": 0,
+      "minY": 0,
+      "OAM": {
+        "Attr0": {
+          "YCoordinate": 0,
+          "Rotation": false,
+          "SizeDisable": false,
+          "Mode": 0,
+          "Mosaic": false,
+          "Colours": 16,
+          "Shape": 2
+        },
+        "Attr1": {
+          "XCoordinate": 0,
+          "RotationScaling": 0,
+          "Size": 0
+        },
+        "Attr2": {
+          "CharName": 21,
+          "Priority": 0,
+          "Palette": 0
+        }
+      }
+    },
+    {
+      "readOnly": 2069,
+      "maxX": 79,
+      "maxY": 15,
+      "minX": 0,
+      "minY": 0,
+      "OAM": [
+        {
+          "Attr0": {
+            "YCoordinate": 0,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 0
+          },
+          "Attr1": {
+            "XCoordinate": 64,
+            "RotationScaling": 0,
+            "Size": 1
+          },
+          "Attr2": {
+            "CharName": 22,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 0,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 1
+          },
+          "Attr1": {
+            "XCoordinate": 0,
+            "RotationScaling": 0,
+            "Size": 2
+          },
+          "Attr2": {
+            "CharName": 24,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 0,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 1
+          },
+          "Attr1": {
+            "XCoordinate": 32,
+            "RotationScaling": 0,
+            "Size": 2
+          },
+          "Attr2": {
+            "CharName": 28,
+            "Priority": 0,
+            "Palette": 0
+          }
+        }
+      ]
+    },
+    {
+      "readOnly": 2073,
+      "maxX": 95,
+      "maxY": 23,
+      "minX": 0,
+      "minY": 0,
+      "OAM": [
+        {
+          "Attr0": {
+            "YCoordinate": 0,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 1
+          },
+          "Attr1": {
+            "XCoordinate": 64,
+            "RotationScaling": 0,
+            "Size": 2
+          },
+          "Attr2": {
+            "CharName": 32,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 16,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 1
+          },
+          "Attr1": {
+            "XCoordinate": 64,
+            "RotationScaling": 0,
+            "Size": 1
+          },
+          "Attr2": {
+            "CharName": 36,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 0,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 1
+          },
+          "Attr1": {
+            "XCoordinate": 0,
+            "RotationScaling": 0,
+            "Size": 2
+          },
+          "Attr2": {
+            "CharName": 38,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 0,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 1
+          },
+          "Attr1": {
+            "XCoordinate": 32,
+            "RotationScaling": 0,
+            "Size": 2
+          },
+          "Attr2": {
+            "CharName": 42,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 16,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 1
+          },
+          "Attr1": {
+            "XCoordinate": 0,
+            "RotationScaling": 0,
+            "Size": 1
+          },
+          "Attr2": {
+            "CharName": 46,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 16,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 1
+          },
+          "Attr1": {
+            "XCoordinate": 32,
+            "RotationScaling": 0,
+            "Size": 1
+          },
+          "Attr2": {
+            "CharName": 48,
+            "Priority": 0,
+            "Palette": 0
+          }
+        }
+      ]
+    },
+    {
+      "readOnly": 2069,
+      "maxX": 79,
+      "maxY": 23,
+      "minX": 0,
+      "minY": 0,
+      "OAM": [
+        {
+          "Attr0": {
+            "YCoordinate": 0,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 0
+          },
+          "Attr1": {
+            "XCoordinate": 8,
+            "RotationScaling": 0,
+            "Size": 1
+          },
+          "Attr2": {
+            "CharName": 50,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 16,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 1
+          },
+          "Attr1": {
+            "XCoordinate": 0,
+            "RotationScaling": 0,
+            "Size": 1
+          },
+          "Attr2": {
+            "CharName": 52,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 16,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 1
+          },
+          "Attr1": {
+            "XCoordinate": 32,
+            "RotationScaling": 0,
+            "Size": 1
+          },
+          "Attr2": {
+            "CharName": 54,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 16,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 1
+          },
+          "Attr1": {
+            "XCoordinate": 64,
+            "RotationScaling": 0,
+            "Size": 0
+          },
+          "Attr2": {
+            "CharName": 56,
+            "Priority": 0,
+            "Palette": 0
+          }
+        }
+      ]
+    },
+    {
+      "readOnly": 2064,
+      "maxX": 63,
+      "maxY": 7,
+      "minX": 0,
+      "minY": 0,
+      "OAM": [
+        {
+          "Attr0": {
+            "YCoordinate": 0,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 1
+          },
+          "Attr1": {
+            "XCoordinate": 0,
+            "RotationScaling": 0,
+            "Size": 1
+          },
+          "Attr2": {
+            "CharName": 57,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 0,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 1
+          },
+          "Attr1": {
+            "XCoordinate": 32,
+            "RotationScaling": 0,
+            "Size": 1
+          },
+          "Attr2": {
+            "CharName": 59,
+            "Priority": 0,
+            "Palette": 0
+          }
+        }
+      ]
+    },
+    {
+      "readOnly": 2068,
+      "maxX": 79,
+      "maxY": 7,
+      "minX": 0,
+      "minY": 0,
+      "OAM": [
+        {
+          "Attr0": {
+            "YCoordinate": 0,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 1
+          },
+          "Attr1": {
+            "XCoordinate": 64,
+            "RotationScaling": 0,
+            "Size": 0
+          },
+          "Attr2": {
+            "CharName": 61,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 0,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 1
+          },
+          "Attr1": {
+            "XCoordinate": 0,
+            "RotationScaling": 0,
+            "Size": 1
+          },
+          "Attr2": {
+            "CharName": 62,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 0,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 1
+          },
+          "Attr1": {
+            "XCoordinate": 32,
+            "RotationScaling": 0,
+            "Size": 1
+          },
+          "Attr2": {
+            "CharName": 64,
+            "Priority": 0,
+            "Palette": 0
+          }
+        }
+      ]
+    },
+    {
+      "readOnly": 2051,
+      "maxX": 7,
+      "maxY": 7,
+      "minX": -8,
+      "minY": -8,
+      "OAM": {
+        "Attr0": {
+          "YCoordinate": 248,
+          "Rotation": false,
+          "SizeDisable": false,
+          "Mode": 0,
+          "Mosaic": false,
+          "Colours": 16,
+          "Shape": 0
+        },
+        "Attr1": {
+          "XCoordinate": 504,
+          "RotationScaling": 0,
+          "Size": 1
+        },
+        "Attr2": {
+          "CharName": 66,
+          "Priority": 0,
+          "Palette": 0
+        }
+      }
+    },
+    {
+      "readOnly": 2051,
+      "maxX": 7,
+      "maxY": 7,
+      "minX": -8,
+      "minY": -8,
+      "OAM": {
+        "Attr0": {
+          "YCoordinate": 248,
+          "Rotation": false,
+          "SizeDisable": false,
+          "Mode": 0,
+          "Mosaic": false,
+          "Colours": 16,
+          "Shape": 0
+        },
+        "Attr1": {
+          "XCoordinate": 504,
+          "RotationScaling": 0,
+          "Size": 1
+        },
+        "Attr2": {
+          "CharName": 68,
+          "Priority": 0,
+          "Palette": 0
+        }
+      }
+    },
+    {
+      "readOnly": 3846,
+      "maxX": 15,
+      "maxY": 15,
+      "minX": -16,
+      "minY": -16,
+      "OAM": [
+        {
+          "Attr0": {
+            "YCoordinate": 0,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 0
+          },
+          "Attr1": {
+            "XCoordinate": 0,
+            "RotationScaling": 24,
+            "Size": 1
+          },
+          "Attr2": {
+            "CharName": 70,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 240,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 0
+          },
+          "Attr1": {
+            "XCoordinate": 0,
+            "RotationScaling": 8,
+            "Size": 1
+          },
+          "Attr2": {
+            "CharName": 72,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 0,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 0
+          },
+          "Attr1": {
+            "XCoordinate": 496,
+            "RotationScaling": 16,
+            "Size": 1
+          },
+          "Attr2": {
+            "CharName": 74,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 240,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 0
+          },
+          "Attr1": {
+            "XCoordinate": 496,
+            "RotationScaling": 0,
+            "Size": 1
+          },
+          "Attr2": {
+            "CharName": 76,
+            "Priority": 0,
+            "Palette": 0
+          }
+        }
+      ]
+    },
+    {
+      "readOnly": 3846,
+      "maxX": 15,
+      "maxY": 15,
+      "minX": -16,
+      "minY": -16,
+      "OAM": [
+        {
+          "Attr0": {
+            "YCoordinate": 0,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 0
+          },
+          "Attr1": {
+            "XCoordinate": 0,
+            "RotationScaling": 24,
+            "Size": 1
+          },
+          "Attr2": {
+            "CharName": 78,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 240,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 0
+          },
+          "Attr1": {
+            "XCoordinate": 0,
+            "RotationScaling": 8,
+            "Size": 1
+          },
+          "Attr2": {
+            "CharName": 80,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 0,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 0
+          },
+          "Attr1": {
+            "XCoordinate": 496,
+            "RotationScaling": 16,
+            "Size": 1
+          },
+          "Attr2": {
+            "CharName": 82,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 240,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 0
+          },
+          "Attr1": {
+            "XCoordinate": 496,
+            "RotationScaling": 0,
+            "Size": 1
+          },
+          "Attr2": {
+            "CharName": 84,
+            "Priority": 0,
+            "Palette": 0
+          }
+        }
+      ]
+    },
+    {
+      "readOnly": 3847,
+      "maxX": 23,
+      "maxY": 23,
+      "minX": -24,
+      "minY": -24,
+      "OAM": [
+        {
+          "Attr0": {
+            "YCoordinate": 16,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 1
+          },
+          "Attr1": {
+            "XCoordinate": 0,
+            "RotationScaling": 24,
+            "Size": 0
+          },
+          "Attr2": {
+            "CharName": 86,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 0,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 0
+          },
+          "Attr1": {
+            "XCoordinate": 8,
+            "RotationScaling": 24,
+            "Size": 1
+          },
+          "Attr2": {
+            "CharName": 87,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 232,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 1
+          },
+          "Attr1": {
+            "XCoordinate": 0,
+            "RotationScaling": 8,
+            "Size": 0
+          },
+          "Attr2": {
+            "CharName": 89,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 240,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 0
+          },
+          "Attr1": {
+            "XCoordinate": 8,
+            "RotationScaling": 8,
+            "Size": 1
+          },
+          "Attr2": {
+            "CharName": 90,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 16,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 1
+          },
+          "Attr1": {
+            "XCoordinate": 496,
+            "RotationScaling": 16,
+            "Size": 0
+          },
+          "Attr2": {
+            "CharName": 92,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 0,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 0
+          },
+          "Attr1": {
+            "XCoordinate": 488,
+            "RotationScaling": 16,
+            "Size": 1
+          },
+          "Attr2": {
+            "CharName": 93,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 232,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 1
+          },
+          "Attr1": {
+            "XCoordinate": 496,
+            "RotationScaling": 0,
+            "Size": 0
+          },
+          "Attr2": {
+            "CharName": 95,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 240,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 0
+          },
+          "Attr1": {
+            "XCoordinate": 488,
+            "RotationScaling": 0,
+            "Size": 1
+          },
+          "Attr2": {
+            "CharName": 96,
+            "Priority": 0,
+            "Palette": 0
+          }
+        }
+      ]
+    },
+    {
+      "readOnly": 3849,
+      "maxX": 23,
+      "maxY": 23,
+      "minX": -24,
+      "minY": -24,
+      "OAM": [
+        {
+          "Attr0": {
+            "YCoordinate": 232,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 0
+          },
+          "Attr1": {
+            "XCoordinate": 16,
+            "RotationScaling": 8,
+            "Size": 0
+          },
+          "Attr2": {
+            "CharName": 98,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 16,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 0
+          },
+          "Attr1": {
+            "XCoordinate": 16,
+            "RotationScaling": 24,
+            "Size": 0
+          },
+          "Attr2": {
+            "CharName": 99,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 16,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 0
+          },
+          "Attr1": {
+            "XCoordinate": 488,
+            "RotationScaling": 16,
+            "Size": 0
+          },
+          "Attr2": {
+            "CharName": 100,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 232,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 0
+          },
+          "Attr1": {
+            "XCoordinate": 488,
+            "RotationScaling": 0,
+            "Size": 0
+          },
+          "Attr2": {
+            "CharName": 101,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 16,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 1
+          },
+          "Attr1": {
+            "XCoordinate": 0,
+            "RotationScaling": 24,
+            "Size": 0
+          },
+          "Attr2": {
+            "CharName": 102,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 0,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 0
+          },
+          "Attr1": {
+            "XCoordinate": 8,
+            "RotationScaling": 24,
+            "Size": 1
+          },
+          "Attr2": {
+            "CharName": 103,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 232,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 1
+          },
+          "Attr1": {
+            "XCoordinate": 0,
+            "RotationScaling": 8,
+            "Size": 0
+          },
+          "Attr2": {
+            "CharName": 105,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 240,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 0
+          },
+          "Attr1": {
+            "XCoordinate": 8,
+            "RotationScaling": 8,
+            "Size": 1
+          },
+          "Attr2": {
+            "CharName": 106,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 16,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 1
+          },
+          "Attr1": {
+            "XCoordinate": 496,
+            "RotationScaling": 16,
+            "Size": 0
+          },
+          "Attr2": {
+            "CharName": 108,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 0,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 0
+          },
+          "Attr1": {
+            "XCoordinate": 488,
+            "RotationScaling": 16,
+            "Size": 1
+          },
+          "Attr2": {
+            "CharName": 109,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 232,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 1
+          },
+          "Attr1": {
+            "XCoordinate": 496,
+            "RotationScaling": 0,
+            "Size": 0
+          },
+          "Attr2": {
+            "CharName": 111,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 240,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 0
+          },
+          "Attr1": {
+            "XCoordinate": 488,
+            "RotationScaling": 0,
+            "Size": 1
+          },
+          "Attr2": {
+            "CharName": 112,
+            "Priority": 0,
+            "Palette": 0
+          }
+        }
+      ]
+    },
+    {
+      "readOnly": 3852,
+      "maxX": 31,
+      "maxY": 31,
+      "minX": -32,
+      "minY": -32,
+      "OAM": [
+        {
+          "Attr0": {
+            "YCoordinate": 0,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 0
+          },
+          "Attr1": {
+            "XCoordinate": 0,
+            "RotationScaling": 24,
+            "Size": 2
+          },
+          "Attr2": {
+            "CharName": 114,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 224,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 0
+          },
+          "Attr1": {
+            "XCoordinate": 0,
+            "RotationScaling": 8,
+            "Size": 2
+          },
+          "Attr2": {
+            "CharName": 122,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 0,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 0
+          },
+          "Attr1": {
+            "XCoordinate": 480,
+            "RotationScaling": 16,
+            "Size": 2
+          },
+          "Attr2": {
+            "CharName": 130,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 224,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 0
+          },
+          "Attr1": {
+            "XCoordinate": 480,
+            "RotationScaling": 0,
+            "Size": 2
+          },
+          "Attr2": {
+            "CharName": 138,
+            "Priority": 0,
+            "Palette": 0
+          }
+        }
+      ]
+    },
+    {
+      "readOnly": 2055,
+      "maxX": 23,
+      "maxY": 15,
+      "minX": 0,
+      "minY": 0,
+      "OAM": [
+        {
+          "Attr0": {
+            "YCoordinate": 0,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 0
+          },
+          "Attr1": {
+            "XCoordinate": 0,
+            "RotationScaling": 0,
+            "Size": 1
+          },
+          "Attr2": {
+            "CharName": 146,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 0,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 2
+          },
+          "Attr1": {
+            "XCoordinate": 16,
+            "RotationScaling": 0,
+            "Size": 0
+          },
+          "Attr2": {
+            "CharName": 148,
+            "Priority": 0,
+            "Palette": 0
+          }
+        }
+      ]
+    },
+    {
+      "readOnly": 2055,
+      "maxX": 23,
+      "maxY": 15,
+      "minX": 0,
+      "minY": 0,
+      "OAM": [
+        {
+          "Attr0": {
+            "YCoordinate": 0,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 0
+          },
+          "Attr1": {
+            "XCoordinate": 0,
+            "RotationScaling": 0,
+            "Size": 1
+          },
+          "Attr2": {
+            "CharName": 149,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 0,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 2
+          },
+          "Attr1": {
+            "XCoordinate": 16,
+            "RotationScaling": 0,
+            "Size": 0
+          },
+          "Attr2": {
+            "CharName": 151,
+            "Priority": 0,
+            "Palette": 0
+          }
+        }
+      ]
+    },
+    {
+      "readOnly": 2053,
+      "maxX": 7,
+      "maxY": 15,
+      "minX": 0,
+      "minY": 0,
+      "OAM": {
+        "Attr0": {
+          "YCoordinate": 0,
+          "Rotation": false,
+          "SizeDisable": false,
+          "Mode": 0,
+          "Mosaic": false,
+          "Colours": 16,
+          "Shape": 2
+        },
+        "Attr1": {
+          "XCoordinate": 0,
+          "RotationScaling": 0,
+          "Size": 0
+        },
+        "Attr2": {
+          "CharName": 152,
+          "Priority": 0,
+          "Palette": 0
+        }
+      }
+    },
+    {
+      "readOnly": 2055,
+      "maxX": 23,
+      "maxY": 15,
+      "minX": 0,
+      "minY": 0,
+      "OAM": [
+        {
+          "Attr0": {
+            "YCoordinate": 0,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 0
+          },
+          "Attr1": {
+            "XCoordinate": 0,
+            "RotationScaling": 0,
+            "Size": 1
+          },
+          "Attr2": {
+            "CharName": 153,
+            "Priority": 0,
+            "Palette": 0
+          }
+        },
+        {
+          "Attr0": {
+            "YCoordinate": 0,
+            "Rotation": false,
+            "SizeDisable": false,
+            "Mode": 0,
+            "Mosaic": false,
+            "Colours": 16,
+            "Shape": 2
+          },
+          "Attr1": {
+            "XCoordinate": 16,
+            "RotationScaling": 0,
+            "Size": 0
+          },
+          "Attr2": {
+            "CharName": 155,
+            "Priority": 0,
+            "Palette": 0
+          }
+        }
+      ]
+    }
+  ],
+  "labels": [
+    "small",
+    "large",
+    "large_c",
+    "target",
+    "total_score",
+    "time",
+    "score_up",
+    "time_bonus",
+    "kira",
+    "blank_unit",
+    "nin",
+    "hiki",
+    "ko",
+    "kai"
+  ],
+  "labelCount": 14
+}
