@@ -15,6 +15,7 @@ from gen5_common import (
 from gen5_font import create_font, read_characters
 from gen5_image import import_images, read_image_config
 from gen5_pinyin import build_pinyin
+from gen5_pokewood import import_text as import_pokewood_text
 from gen5_sort import build_sort
 from gen5_text import TextGen5
 from ndspy.narc import NARC
@@ -79,6 +80,8 @@ def build_game(group: str, game: str):
     elif group == "B2W2" and resource in EMBEDDED_TEXTS:
       index = EMBEDDED_TEXTS[resource]
       archive.files[index] = import_text(group, f"{resource}/{index:04}", bytes(archive.files[index]))
+    elif group == "B2W2" and resource == "a/2/6/9":
+      archive.files[41] = import_pokewood_text(original[41])
     elif resource == "a/0/2/3":
       characters = read_characters()
       for index in range(3):
