@@ -97,6 +97,17 @@ Pinyin_DispatchHook:
     bx r0
 .pool
 
+.global Font_LoadMappingHook
+.thumb_func
+Font_LoadMappingHook:
+    movs r1, r0
+    movs r0, r5
+    movs r2, r7
+    bl Font_LoadMapping
+    ldr r0, =FontMappingContinue
+    bx r0
+.pool
+
 .section .rodata
 .balign 4
 .global gPinyinTableBin

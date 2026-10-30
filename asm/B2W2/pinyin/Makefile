@@ -36,7 +36,7 @@ CFLAGS := -mthumb -mthumb-interwork -march=armv5te -mtune=arm946e-s -Os \
   -ffreestanding -fno-builtin -fno-unwind-tables -fno-asynchronous-unwind-tables \
   -fno-stack-protector -Wall -Werror \
   -I"$(DEVKITARM)/../libnds/include" -I"$(DEVKITARM)/../calico/include" -I$(PINYIN_DIR)/include -D$(GAME)
-OBJECTS := $(BUILD_DIR)/native_pinyin.o $(BUILD_DIR)/native_namein.o $(BUILD_DIR)/hooks.o $(BUILD_DIR)/imports.o $(BUILD_DIR)/ap.o
+OBJECTS := $(BUILD_DIR)/native_pinyin.o $(BUILD_DIR)/native_namein.o $(BUILD_DIR)/font_runtime.o $(BUILD_DIR)/hooks.o $(BUILD_DIR)/imports.o $(BUILD_DIR)/ap.o
 PATCH_OBJECTS := $(BUILD_DIR)/font.o $(BUILD_DIR)/patches.o $(BUILD_DIR)/sort_patches.o
 
 .PHONY: all
@@ -46,6 +46,9 @@ $(BUILD_DIR)/native_pinyin.o: $(PINYIN_DIR)/src/native_pinyin.c $(PINYIN_DIR)/in
 	"$(CC)" $(CFLAGS) -c $< -o $@
 
 $(BUILD_DIR)/native_namein.o: $(SOURCE_DIR)/native_namein.c $(PINYIN_DIR)/include/native_pinyin.h
+	"$(CC)" $(CFLAGS) -c $< -o $@
+
+$(BUILD_DIR)/font_runtime.o: $(SOURCE_DIR)/font_runtime.c
 	"$(CC)" $(CFLAGS) -c $< -o $@
 
 $(BUILD_DIR)/hooks.o: $(SOURCE_DIR)/hooks.S $(BUILD_DIR)/pinyin_table.data $(BUILD_DIR)/hiragana.data $(BUILD_DIR)/katakana.data

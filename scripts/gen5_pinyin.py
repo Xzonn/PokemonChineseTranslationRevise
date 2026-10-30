@@ -37,9 +37,32 @@ def build_pinyin(game: str):
 
   original_table = read_bytes(original_path(group, game, "overarm9.bin"))
   indices = (
-    {"field": 21, "pc": 170, "dex": 208, "namein": 194, "bag": 70, "search": 119, "country": 135, "trainer": 210}
+    {
+      "field": 21,
+      "pc": 170,
+      "dex": 208,
+      "namein": 194,
+      "bag": 70,
+      "search": 119,
+      "country": 135,
+      "trainer": 210,
+      "gsync": 123,
+      "wireless": 122,
+      "multi": 97,
+    }
     if group == "BW"
-    else {"field": 36, "pc": 255, "dex": 298, "namein": 280, "search": 194, "country": 214, "trainer": 300}
+    else {
+      "field": 36,
+      "pc": 255,
+      "dex": 298,
+      "namein": 280,
+      "search": 194,
+      "country": 214,
+      "trainer": 300,
+      "gsync": 199,
+      "wireless": 198,
+      "multi": 171,
+    }
   )
   sorted_indices = {119, 135, 210} if group == "BW" else {194, 214, 255, 300}
   output = f"out/{game}"
@@ -54,7 +77,7 @@ def build_pinyin(game: str):
   )
   with open(f"{build}/patches.elf", "rb") as reader:
     for section in ELFFile(reader).iter_sections():
-      if "_patch_" in section.name:
+      if "_patch_" in section.name and not section.name.startswith(".arm9_"):
         index = indices[section.name[1:].split("_patch_")[0]]
         offset = section["sh_addr"] - overlays[index].ramAddress
         overlays[index].data[offset : offset + section["sh_size"]] = section.data()
@@ -68,6 +91,11 @@ def build_pinyin(game: str):
   table_start = {"B": 0xA6520, "W": 0xA6540, "B2": 0x9A5A0, "W2": 0x9A5C0}[game]
   ram_address = struct.unpack_from("<I", original, 0xFB0)[0] - table_start
   arm9 = bytearray(original[:table_start])
+  with open(f"{build}/patches.elf", "rb") as reader:
+    for section in ELFFile(reader).iter_sections():
+      if section.name.startswith(".arm9_patch_"):
+        offset = section["sh_addr"] - ram_address
+        arm9[offset : offset + section["sh_size"]] = section.data()
   with open(f"{build}/module.elf", "rb") as reader:
     elf = ELFFile(reader)
     for name in [".ap_hook", ".ap_code"]:

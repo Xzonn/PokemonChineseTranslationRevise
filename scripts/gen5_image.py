@@ -38,8 +38,11 @@ def palette_colors(data: bytes) -> list[tuple[int, int, int]]:
 def save_graphics(graphics: NCGR, original: bytes) -> bytes:
   template = decode(original)
   header = list(_common.NDS_STD_FILE_HEADER.unpack_from(template))
+  dimensions = graphics.width * graphics.height
   data = bytearray(graphics.pack())
-  data[0x18:0x24] = template[0x18:0x24]
+  data[0x1C:0x24] = template[0x1C:0x24]
+  if len(graphics.tiles) <= dimensions:
+    data[0x18:0x1C] = template[0x18:0x1C]
   if header[-1] == 1 and not graphics.ncbr:
     data = data[:-16]
   elif header[-1] == 2:
@@ -139,32 +142,51 @@ def read_png(path, colors):
     return PngImage(source, colors)
 
 
-def import_screens(archive, original, folder, job):
+def import_screens(archive, original, folder, job, edited):
   index = job["graphics"]
   graphics = NCGR.unpack(decode(original[index]))
+  limit = job.get("tile_limit", 1024)
+  used = set()
+  for number, member in enumerate(original):
+    if number in edited:
+      continue
+    data = decode(member)
+    if data[:4] == b"RCSN":
+      screen = NSCR.unpack(data)
+      if screen.is8bpp == (graphics.bpp == 8):
+        used.update(entry.tile for entry in screen.map)
   tiles = TilesetBuilder()
-  tiles.add(Tile(bytes(64)))
+  tile_indices = []
+  for number, tile in enumerate(graphics.tiles[:limit]):
+    if number not in used:
+      continue
+    entry = tiles.get_map_entry(tile)
+    if entry.tile == len(tile_indices):
+      tile_indices.append(number)
+  available = iter(number for number in range(limit) if number not in used)
   for view in job["screens"]:
+    if "png" not in view:
+      continue
     layout = view["layout"]
     screen = NSCR.unpack(decode(original[layout]))
-    image = read_png(f"{folder}/{view['png']}", palette_colors(original[view["palette"]])) if "png" in view else None
-    if image is not None:
-      assert image.image.size == (screen.width, screen.height), view["png"]
+    image = read_png(f"{folder}/{view['png']}", palette_colors(original[view["palette"]]))
+    assert image.image.size == (screen.width, screen.height), view["png"]
     for position in range(len(screen.map)):
       mapped = map_position(position, screen.width)
       bank = screen.map[mapped].pal if graphics.bpp == 4 else 0
       x, y = position % (screen.width // 8) * 8, position // (screen.width // 8) * 8
-      if image is None:
-        source = screen.map[mapped]
-        tile = graphics.tiles[source.tile].flipped(source.xflip, source.yflip)
-      else:
-        tile = Tile(bytes(image.pixel(x + dx, y + dy, bank, graphics.bpp) for dy in range(8) for dx in range(8)))
+      tile = Tile(bytes(image.pixel(x + dx, y + dy, bank, graphics.bpp) for dy in range(8) for dx in range(8)))
       entry = tiles.get_map_entry(tile)
+      if entry.tile == len(tile_indices):
+        number = next(available)
+        tile_indices.append(number)
+        while len(graphics.tiles) <= number:
+          graphics.tiles.append(Tile(bytes(64)))
+        graphics.tiles[number] = tile
+      entry.tile = tile_indices[entry.tile]
       entry.pal = bank
       screen.map[mapped] = entry
     archive.files[layout] = encode(screen.pack(), original[layout])
-  graphics.tiles = tiles.get_tiles()
-  assert len(graphics.tiles) <= 1024, index
   archive.files[index] = save_graphics(graphics, original[index])
 
 
@@ -264,6 +286,10 @@ def read_image_config(group: str, game: str):
 
 
 def import_images(archive, original, jobs):
-  handlers = {"screen": import_screens, "sprite": import_sprites, "direct": import_direct, "bitmap": import_bitmap}
+  edited = {view["layout"] for job in jobs if job["type"] == "screen" for view in job["screens"] if "png" in view}
+  handlers = {"sprite": import_sprites, "direct": import_direct, "bitmap": import_bitmap}
   for job in jobs:
-    handlers[job["type"]](archive, original, "textures", job)
+    if job["type"] == "screen":
+      import_screens(archive, original, "textures", job, edited)
+    else:
+      handlers[job["type"]](archive, original, "textures", job)

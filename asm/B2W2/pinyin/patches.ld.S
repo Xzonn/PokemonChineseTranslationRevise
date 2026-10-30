@@ -1,10 +1,23 @@
 SECTIONS
 {
+    .arm9_patch_font_mapping FontMappingPatch : { *(.arm9_patch_font_mapping) }
+    .arm9_patch_font_free FontMappingFreePatch : { *(.arm9_patch_font_free) }
+    .arm9_patch_font_cache FontCachePatch : { *(.arm9_patch_font_cache) }
+    .wireless_patch_size WirelessBase + 0x106E : { *(.wireless_patch_size) }
+    .wireless_patch_font_create WirelessBase + 0x654 : { *(.wireless_patch_font_create) }
+    .wireless_patch_font_setup WirelessBase + 0x786 : { *(.wireless_patch_font_setup) }
+    .multi_patch_size MultiBase + 0x4 : { *(.multi_patch_size) }
     .field_patch_size FieldBase + 0x3E : { *(.field_patch_size) }
     .field_patch_shift FieldBase + 0x44 : { *(.field_patch_shift) }
     .dex_patch_size DexBase + 0x82E : { *(.dex_patch_size) }
     .trainer_patch_count TrainerBase + 0x413E : { *(.trainer_patch_count) }
 #if defined(B) || defined(W)
+    .field_patch_intrude_reserve FieldBase + 0x22 : { *(.field_patch_intrude_reserve) }
+    .field_patch_intrude_size FieldBase + 0x32 : { *(.field_patch_intrude_size) }
+    .field_patch_comm_size FieldBase + 0xF96A : { *(.field_patch_comm_size) }
+    .gsync_patch_font_create GsyncBase + 0x616 : { *(.gsync_patch_font_create) }
+    .gsync_patch_font_setup GsyncBase + 0x76A : { *(.gsync_patch_font_setup) }
+    .gsync_patch_size GsyncBase + 0xE96 : { *(.gsync_patch_size) }
     .pc_patch_size PcBase + 0x5640 : { *(.pc_patch_size) }
     .pc_patch_free PcBase + 0x56F8 : { *(.pc_patch_free) }
     .namein_patch_size NameinBase + 0x1A : { *(.namein_patch_size) }
@@ -22,6 +35,10 @@ SECTIONS
     .search_patch_count_second SearchBase + 0xD45C : { *(.search_patch_count_second) }
     .country_patch_group CountryBase + 0x578E : { *(.country_patch_group) }
 #else
+    .field_patch_comm_size FieldBase + 0xF33E : { *(.field_patch_comm_size) }
+    .gsync_patch_font_create GsyncBase + 0x618 : { *(.gsync_patch_font_create) }
+    .gsync_patch_font_setup GsyncBase + 0x76E : { *(.gsync_patch_font_setup) }
+    .gsync_patch_size GsyncBase + 0xE9A : { *(.gsync_patch_size) }
     .pc_patch_size PcBase + 0x7234 : { *(.pc_patch_size) }
     .pc_patch_free PcBase + 0x72EC : { *(.pc_patch_free) }
     .namein_patch_size NameinBase + 0x46 : { *(.namein_patch_size) }

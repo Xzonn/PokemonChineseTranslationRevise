@@ -1,5 +1,8 @@
+import json
 import os
+import re
 import shutil
+import subprocess
 import zipfile
 
 from gen5_common import (
@@ -20,6 +23,10 @@ from gen5_sort import build_sort
 from gen5_text import TextGen5
 from ndspy.narc import NARC
 
+PATCH_VERSION = os.environ.get("XZ_PATCH_VERSION")
+if PATCH_VERSION is None:
+  PATCH_VERSION = subprocess.check_output(["git", "rev-parse", "HEAD"], encoding="utf8").strip()
+
 
 def copy_files(source: str, destination: str):
   for folder, _, names in os.walk(source):
@@ -31,14 +38,29 @@ def copy_files(source: str, destination: str):
 
 
 def import_text(group: str, path: str, data: bytes) -> bytes:
+  version = PATCH_VERSION[:7]
   text = TextGen5(data)
   entries = read_json(f"texts/{group}/zh_Hans/{path}.json")
+  hant_path = f"texts/{group}/zh_Hant/{path}.json"
+  hant_entries = (
+    {entry["key"]: entry["translation"] for entry in read_json(hant_path)} if os.path.isfile(hant_path) else {}
+  )
   for section in range(text.section_count):
     for entry in entries:
+      translated = entry["translation"]
+      if section == 1:
+        translated = hant_entries.get(entry["key"]) or translated
       text.texts[section][entry["index"]] = (
-        entry["translation"].replace("\\f\n", "\\f").replace("\\r\n", "\\r").replace("\n", "\\n")
+        translated.replace("\\f\n", "\\f").replace("\\r\n", "\\r").replace("\n", "\\n").replace("${VERSION}", version)
       )
   return text.save()
+
+
+def create_metadata(group: str, game: str, output: str):
+  metadata = read_json(original_path(group, game, "metadata.json"))
+  metadata["version"] = PATCH_VERSION[:7]
+  metadata["isBeta"] = re.fullmatch(r"\d+\.\d+\.\d+", PATCH_VERSION) is None
+  write_bytes(f"{output}/metadata.json", json.dumps(metadata, ensure_ascii=False, indent=2).encode("utf8"))
 
 
 def build_game(group: str, game: str):
@@ -54,6 +76,7 @@ def build_game(group: str, game: str):
     else:
       write_bytes(f"{output}/{name}", read_bytes(source))
   copy_files(f"files/{group}/{game}", output)
+  write_bytes(f"{output}/data/dwc/utility.bin", read_bytes("files/utility-gen-5.bin"))
 
   archives = {}
   for base in [f"original_files/{group}/data", f"original_files/{group}/{game}/data"]:
@@ -87,8 +110,8 @@ def build_game(group: str, game: str):
       for index in range(3):
         archive.files[index] = create_font(bytes(archive.files[index]), characters, index)
     write_bytes(f"{output}/data/{resource}", archive.save())
-  for name in ["md5.txt", "metadata.json"]:
-    write_bytes(f"{output}/{name}", read_bytes(original_path(group, game, name)))
+  write_bytes(f"{output}/md5.txt", read_bytes(original_path(group, game, "md5.txt")))
+  create_metadata(group, game, output)
   write_bytes(f"{output}/overarm9.bin", read_bytes(original_path(group, game, "overarm9.bin")))
   build_sort(game)
   build_pinyin(game)

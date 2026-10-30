@@ -17,3 +17,9 @@ IMPORT_WINDOW void ShowWindowLayer(int layer) {}
 IMPORT void PlaySound(int sound) {}
 IMPORT void DrawKeyboard(void *work, void *layout, int x, int y, int heap) {}
 IMPORT int DeleteName(void *work) {}
+IMPORT_WINDOW void *FontAllocate(u32 heap, u32 size, int clear, const char *source, int line) {}
+IMPORT_WINDOW void FontFree(void *data) {}
+IMPORT_WINDOW void FontReadArchive(void *archive, u32 member, u32 offset, u32 size, void *data) {}
+IMPORT void *FontCreate(int archive, int member, int mode, int widthMode, u32 heap) {}
+IMPORT void WirelessSetup(void *scene) {}
+IMPORT void GsyncSetup(void *scene) {}

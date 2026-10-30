@@ -12,6 +12,31 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  build-gen5:
+    runs-on: ubuntu-latest
+    container:
+      image: xzonn/devkitarm:20250824
+    env:
+      XZ_PATCH_VERSION: "${{ github.sha }}"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Black and White
+        run: python scripts/BW.py
+      - name: Black 2 and White 2
+        run: python scripts/B2W2.py
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: gen5-patches
+          if-no-files-found: error
+          retention-days: 1
+          path: out/Patch-*.xzp
+
   compile-binaries:
     runs-on: ubuntu-latest
     container:
@@ -48,7 +73,7 @@ jobs:
             out/
 
   full-build:
-    needs: compile-binaries
+    needs: [compile-binaries, build-gen5]
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
@@ -60,6 +85,10 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: binaries
+          path: out
+      - uses: actions/download-artifact@v4
+        with:
+          name: gen5-patches
           path: out
       - name: Get tools commit id
         id: get-tools-commit-id

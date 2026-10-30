@@ -201,6 +201,7 @@
     "resource": "a/0/2/6",
     "type": "screen",
     "graphics": 9,
+    "tile_limit": 512,
     "screens": [
       {
         "layout": 10,
@@ -215,6 +216,7 @@
     "resource": "a/0/2/6",
     "type": "screen",
     "graphics": 0,
+    "tile_limit": 512,
     "screens": [
       {
         "layout": 1,
@@ -233,6 +235,7 @@
     "resource": "a/0/2/6",
     "type": "screen",
     "graphics": 0,
+    "tile_limit": 512,
     "screens": [
       {
         "layout": 1,
@@ -2884,6 +2887,7 @@
     "resource": "a/0/2/6",
     "type": "screen",
     "graphics": 0,
+    "tile_limit": 512,
     "screens": [
       {
         "layout": 1,
@@ -2902,6 +2906,7 @@
     "resource": "a/0/2/6",
     "type": "screen",
     "graphics": 0,
+    "tile_limit": 512,
     "screens": [
       {
         "layout": 1,
