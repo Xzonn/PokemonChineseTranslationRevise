@@ -26,7 +26,7 @@
   {
     "key": "BW_messages_common_0030_0004",
     "original": "サウンド",
-    "translation": "音效",
+    "translation": "声音",
     "index": 4
   },
   {
@@ -56,7 +56,7 @@
   {
     "key": "BW_messages_common_0030_0009",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 9
   },
   {
@@ -80,7 +80,7 @@
   {
     "key": "BW_messages_common_0030_0013",
     "original": "みる",
-    "translation": "看",
+    "translation": "查看",
     "index": 13
   },
   {
@@ -116,25 +116,25 @@
   {
     "key": "BW_messages_common_0030_0019",
     "original": "ひらがな",
-    "translation": "官译",
+    "translation": "中文",
     "index": 19
   },
   {
     "key": "BW_messages_common_0030_0020",
     "original": "かんじ",
-    "translation": "旧译",
+    "translation": "日文",
     "index": 20
   },
   {
     "key": "BW_messages_common_0030_0021",
     "original": "オン",
-    "translation": "ＯＮ",
+    "translation": "打开",
     "index": 21
   },
   {
     "key": "BW_messages_common_0030_0022",
     "original": "オフ",
-    "translation": "ＯＦＦ",
+    "translation": "关闭",
     "index": 22
   },
   {
@@ -152,31 +152,31 @@
   {
     "key": "BW_messages_common_0030_0025",
     "original": "メッセージの　はやさを\n３しゅるいから　えらべます",
-    "translation": "能从以下３种类型中\n选择信息显示的速度。",
+    "translation": "可以选择３种\n不同的消息显示速度。",
     "index": 25
   },
   {
     "key": "BW_messages_common_0030_0026",
     "original": "せんとうのとき　ポケモンの　わざの\nアニメを　みるかどうか　えらべます",
-    "translation": "选择是否观看宝可梦\n使用招式的动画。",
+    "translation": "选择是否观看宝可梦使用招式的动画",
     "index": 26
   },
   {
     "key": "BW_messages_common_0030_0027",
     "original": "しょうぶの　ルールを\nえらぶことが　できます",
-    "translation": "选择对战规则。",
+    "translation": "可以选择比赛规则。",
     "index": 27
   },
   {
     "key": "BW_messages_common_0030_0028",
     "original": "ゲームの　おとを\nえらぶことが　できます",
-    "translation": "选择游戏音效。",
+    "translation": "选择游戏的音效",
     "index": 28
   },
   {
     "key": "BW_messages_common_0030_0029",
     "original": "もじの　ひょうじを\nきりかえることが　できます",
-    "translation": "切换译名显示。",
+    "translation": "可以切换名字的\n中文或日文显示。",
     "index": 29
   },
   {
@@ -218,7 +218,7 @@
   {
     "key": "BW_messages_common_0030_0036",
     "original": "ダミーメッセージ",
-    "translation": "示范信息",
+    "translation": "ダミーメッセージ",
     "index": 36
   }
 ]

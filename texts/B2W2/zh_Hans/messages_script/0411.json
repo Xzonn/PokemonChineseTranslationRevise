@@ -14,25 +14,25 @@
   {
     "key": "B2W2_messages_script_0411_0002",
     "original": "[0100,0000]は\n[0109,0001]を　つかった！",
-    "translation": "[0100,0000]使用了\n[0109,0001]！",
+    "translation": "[0100,0000]\n使用了[0109,0001]！",
     "index": 2
   },
   {
     "key": "B2W2_messages_script_0411_0003",
     "original": "ここには\nなにも　いないようだ……",
-    "translation": "这里好像\n什么都没有……",
+    "translation": "这里似乎什么都没有……",
     "index": 3
   },
   {
     "key": "B2W2_messages_script_0411_0004",
     "original": "なぜだか\nあまいかおりは　きえてしまった……",
-    "translation": "不知道为什么\n甜甜的气味消失了……",
+    "translation": "不知为何，\n甜甜香气消散了……",
     "index": 4
   },
   {
     "key": "B2W2_messages_script_0411_0005",
     "original": "ポケモンを　つりあげた！\\f\n",
-    "translation": "钓上了宝可梦！\\f\n",
+    "translation": "钓到宝可梦了！\\f\n",
     "index": 5
   },
   {
@@ -56,43 +56,43 @@
   {
     "key": "B2W2_messages_script_0411_0009",
     "original": "[0100,0000]は　ハイリンクに\nワープした！\\f\n",
-    "translation": "[0100,0000]传送到了\n潜入连接！\\f\n",
+    "translation": "[0100,0000]传送到\n连入了！\\f\n",
     "index": 9
   },
   {
     "key": "B2W2_messages_script_0411_0010",
     "original": "ここでは　ハイリンクに\nワープできない！",
-    "translation": "这里不能传送到\n潜入连接！",
+    "translation": "这里不能传送到\n连入！",
     "index": 10
   },
   {
     "key": "B2W2_messages_script_0411_0011",
     "original": "ハイリンクで　ミッションを\nおこなっているため　ワープできません",
-    "translation": "潜入连接正在执行任务，\n没办法传送。",
+    "translation": "由于连入中有任务\n正在进行，所以无法进行传送。",
     "index": 11
   },
   {
     "key": "B2W2_messages_script_0411_0012",
     "original": "だれかと　コネクトちゅう　なので\nハイリンクに　ワープできません",
-    "translation": "有人正在连接，\n无法传送到潜入连接。",
+    "translation": "正在和别人连接，\n无法传送至连入。",
     "index": 12
   },
   {
     "key": "B2W2_messages_script_0411_0013",
     "original": "……ハイリンクで　おこなわれている\nミッションに　さんかします！\\f\n\nしゅうりょうごは　ここに　もどります\\f\n\nミッションに　さんかするため\nあいてのハイリンクに　ワープした！\\f\n",
-    "translation": "……参加正在潜入连接\n进行的任务！\\f\n\n结束后将会返回这里。\\f\n\n为参加任务\n传送到了对方的潜入连接！\\f\n",
+    "translation": "……参加正在连入\n进行的任务！\\f\n\n结束后将会返回这里。\\f\n\n为参加任务\n传送到了对方的连入！\\f\n",
     "index": 13
   },
   {
     "key": "B2W2_messages_script_0411_0014",
     "original": "つうしんが　きれました",
-    "translation": "通信切断。",
+    "translation": "连接已断开。",
     "index": 14
   },
   {
     "key": "B2W2_messages_script_0411_0015",
     "original": "ふたりで　いるときは\nハイリンクに　ワープできません",
-    "translation": "两个人的时候\n无法传送到潜入连接。",
+    "translation": "两个人的时候\n无法传送到连入。",
     "index": 15
   }
 ]

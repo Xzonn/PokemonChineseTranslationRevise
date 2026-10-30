@@ -20,19 +20,19 @@
   {
     "key": "BW_messages_common_0046_0003",
     "original": "チェックが　おわりました　あいてと\nせきがいせんつうしんを　してください",
-    "translation": "检查完成，\n请和对方进行红外线连接。",
+    "translation": "检测完成，\n请和对方进行红外线连接。",
     "index": 3
   },
   {
     "key": "BW_messages_common_0046_0004",
     "original": "チェックちゅう　です\nつうしんを　つづけてください",
-    "translation": "正在检查中，\n请保持红外线连接。",
+    "translation": "正在核对，\n请勿关闭红外线连接。",
     "index": 4
   },
   {
     "key": "BW_messages_common_0046_0005",
     "original": "せきがいせんつうしんが\nつながりました！",
-    "translation": "红外线连接已成功！",
+    "translation": "红外线连接成功！",
     "index": 5
   },
   {

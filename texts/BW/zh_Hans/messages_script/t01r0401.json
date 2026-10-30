@@ -116,7 +116,7 @@
   {
     "key": "BW_messages_script_0435_0019",
     "original": "[0100,0000]は\n[FF00,0002]ポケモンずかん[FF00,0000]を　てにいれた！",
-    "translation": "[0100,0000]\n得到了[FF00,0002]宝可梦图鉴[FF00,0000]！",
+    "translation": "[0100,0000]获得了\n[FF00,0002]宝可梦图鉴[FF00,0000]！",
     "index": 19
   },
   {
@@ -296,25 +296,25 @@
   {
     "key": "BW_messages_script_0435_0049",
     "original": "たんけんの　こころえ　その１\nＸボタンで　メニューがひらく",
-    "translation": "冒险心得１\n按Ｘ键打开菜单。",
+    "translation": "冒险心得其一：\n按Ｘ键打开菜单。",
     "index": 49
   },
   {
     "key": "BW_messages_script_0435_0050",
     "original": "たんけんの　こころえ　その２\nポケモン　レポートで　きろくできる",
-    "translation": "冒险心得２\n可以用宝可梦记录进行记录。",
+    "translation": "冒险心得其二：\n用记录功能保存冒险记录。",
     "index": 50
   },
   {
     "key": "BW_messages_script_0435_0051",
     "original": "ポケモンに　ついて　かかれた\nほんが　いっぱい　ある！",
-    "translation": "放满了有关宝可梦的书籍！",
+    "translation": "有很多关于宝可梦的书！",
     "index": 51
   },
   {
     "key": "BW_messages_script_0435_0052",
     "original": "ポケモンに　かんする　しりょうや\nけんきゅうほうこくが　たくさん！",
-    "translation": "全部都是有关宝可梦的\n资料和研究报告！",
+    "translation": "有很多关于宝可梦的资料\n和研究报告！",
     "index": 52
   }
 ]

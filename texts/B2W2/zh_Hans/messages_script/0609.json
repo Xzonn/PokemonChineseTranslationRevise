@@ -8,7 +8,7 @@
   {
     "key": "B2W2_messages_script_0609_0001",
     "original": "[0100,0000]『[0137,0002]\\f\n\nランダムマッチ　で\nたたかったこと　おぼえている？\\f\n",
-    "translation": "[0100,0000]：[0137,0002]。\\f\n\n还记得我们在\n随机比赛中战斗过吗？\\f\n",
+    "translation": "[0100,0000]：[0137,0002]。\\f\n\n还记得我们在\n随机匹配中战斗过吗？\\f\n",
     "index": 1
   },
   {
@@ -20,19 +20,19 @@
   {
     "key": "B2W2_messages_script_0609_0003",
     "original": "[0100,0000]『[0137,0002]\\f\n\nユニオンルームでは\nおせわに　なったね\\f\n",
-    "translation": "[0100,0000]：[0137,0002]。\\f\n\n我们在联机房间\n说过话啊。\\f\n",
+    "translation": "[0100,0000]：[0137,0002]。\\f\n\n我们在联盟交谊厅\n说过话啊。\\f\n",
     "index": 3
   },
   {
     "key": "B2W2_messages_script_0609_0004",
     "original": "[0100,0000]『[0137,0002]\\f\n\nせきがいせん　つうしんで　いっしょに\nあそんだこと　おぼえている？\\f\n",
-    "translation": "[0100,0000]：[0137,0002]。\\f\n\n还记得我们一起\n红外线通信过吗？\\f\n",
+    "translation": "[0100,0000]：[0137,0002]。\\f\n\n还记得我们一起\n红外线连接过吗？\\f\n",
     "index": 4
   },
   {
     "key": "B2W2_messages_script_0609_0005",
     "original": "[0100,0000]『[0137,0002]\\f\n\nハイリンクで　であったこと\nおぼえている？\\f\n",
-    "translation": "[0100,0000]：[0137,0002]。\\f\n\n还记得我们在潜入连接\n见过面吗？\\f\n",
+    "translation": "[0100,0000]：[0137,0002]。\\f\n\n还记得我们在连入\n见过面吗？\\f\n",
     "index": 5
   },
   {
@@ -92,7 +92,7 @@
   {
     "key": "B2W2_messages_script_0609_0015",
     "original": "[0100,0000]『[0137,0002]\\f\n\nハイリンクフェス　かいさい\nしてたの　しってた？\\f\n",
-    "translation": "[0100,0000]：[0137,0002]。\\f\n\n你知道潜入连接\n接任务了吗？\\f\n",
+    "translation": "[0100,0000]：[0137,0002]。\\f\n\n你知道连入\n接任务了吗？\\f\n",
     "index": 15
   },
   {
@@ -134,19 +134,19 @@
   {
     "key": "B2W2_messages_script_0609_0022",
     "original": "[0100,0000]『[0137,0002]\\f\n\nユニオンルームでは\nおせわに　なったね\\f\n",
-    "translation": "[0100,0000]：[0137,0002]。\\f\n\n我们在联机房间\n说过话啊。\\f\n",
+    "translation": "[0100,0000]：[0137,0002]。\\f\n\n我们在联盟交谊厅\n说过话啊。\\f\n",
     "index": 22
   },
   {
     "key": "B2W2_messages_script_0609_0023",
     "original": "[0100,0000]『[0137,0002]\\f\n\nせきがいせん　つうしんで　いっしょに\nあそんだこと　おぼえている？\\f\n",
-    "translation": "[0100,0000]：[0137,0002]。\\f\n\n还记得我们一起\n红外线通信过吗？\\f\n",
+    "translation": "[0100,0000]：[0137,0002]。\\f\n\n还记得我们一起\n红外线连接过吗？\\f\n",
     "index": 23
   },
   {
     "key": "B2W2_messages_script_0609_0024",
     "original": "[0100,0000]『[0137,0002]\\f\n\nハイリンクで　であったこと\nおぼえている？\\f\n",
-    "translation": "[0100,0000]：[0137,0002]。\\f\n\n还记得我们在潜入连接\n见过面吗？\\f\n",
+    "translation": "[0100,0000]：[0137,0002]。\\f\n\n还记得我们在连入\n见过面吗？\\f\n",
     "index": 24
   },
   {
@@ -206,7 +206,7 @@
   {
     "key": "B2W2_messages_script_0609_0034",
     "original": "[0100,0000]『[0137,0002]\\f\n\nハイリンクフェス　かいさい\nしてたの　しってた？\\f\n",
-    "translation": "[0100,0000]：[0137,0002]。\\f\n\n你知道潜入连接\n接任务了吗？\\f\n",
+    "translation": "[0100,0000]：[0137,0002]。\\f\n\n你知道连入\n接任务了吗？\\f\n",
     "index": 34
   },
   {
@@ -506,7 +506,7 @@
   {
     "key": "B2W2_messages_script_0609_0084",
     "original": "[0138,0001]の　ランクは\nげんざい　[0202,0002]　です\\f\n\nにんきが　あと　[0203,0000]　あつまると\nつぎの　ランクに　あがれて\\r\n\n[0137,0004]　なんです！\\f\n\n[013A,0003]\nよろしく　おねがいします！！\\f\n",
-    "translation": "[0138,0001]的等级\n现在是[0202,0002]。\\f\n\n再有[0203,0000]的人气就能\n升级到下一个等级了。\\r\n\n[0137,0004]！\\f\n\n[013A,0003]，\n还请多多关照了！\\f\n",
+    "translation": "[0138,0001]的等级\n现在是[0202,0002]。\\f\n\n再有[0203,0000]人气就能\n升级到\\r\n\n[0137,0004]了！\\f\n\n[013A,0003]，\n还请多多关照了！\\f\n",
     "index": 84
   },
   {
@@ -620,7 +620,7 @@
   {
     "key": "B2W2_messages_script_0609_0103",
     "original": "……きいてきいて！\\f\n\nぼく　このまちで\nつうしんこうかんを　した　かずが\\r\n\nいちばん　おおいんだ！\\f\n\nもう　[0137,0000]\nって　かんじだよ\\f\n",
-    "translation": "……听我说！\\f\n\n我在这里\n通信交换的次数\\r\n\n是最多的！\\f\n\n已经差不多是\n[0137,0000]次了！\\f\n",
+    "translation": "……听我说！\\f\n\n我在这里\n连接交换的次数\\r\n\n是最多的！\\f\n\n已经差不多是\n[0137,0000]次了！\\f\n",
     "index": 103
   },
   {
@@ -638,7 +638,7 @@
   {
     "key": "B2W2_messages_script_0609_0106",
     "original": "……きいてきいて！\\f\n\nぼく　このまちで\nかいもので　つかった　きんがくが\\r\n\nいちばん　おおいんだ！\\f\n\nもう　[0137,0000]\nって　かんじだよ\\f\n",
-    "translation": "……听我说！\\f\n\n我在这里\n买东西用掉的钱\\r\n\n是最多的！\\f\n\n已经差不多是\n[0137,0000]元了！\\f\n",
+    "translation": "……听我说！\\f\n\n我在这里\n买东西用掉的钱\\r\n\n是最多的！\\f\n\n已经差不多是\n$[0137,0000]了！\\f\n",
     "index": 106
   },
   {
@@ -650,7 +650,7 @@
   {
     "key": "B2W2_messages_script_0609_0108",
     "original": "……きいてきいて！\\f\n\nぼく　このまちで\nつうしんたいせんを　した　かずが\\r\n\nいちばん　おおいんだ！\\f\n\nもう　[0137,0000]\nって　かんじだよ\\f\n",
-    "translation": "……听我说！\\f\n\n我在这里\n通信对战的次数\\r\n\n是最多的！\\f\n\n已经差不多是\n[0137,0000]次了！\\f\n",
+    "translation": "……听我说！\\f\n\n我在这里\n连接对战的次数\\r\n\n是最多的！\\f\n\n已经差不多是\n[0137,0000]次了！\\f\n",
     "index": 108
   },
   {
@@ -674,7 +674,7 @@
   {
     "key": "B2W2_messages_script_0609_0112",
     "original": "……きいてきいて！\\f\n\nわたし　このまちで\nつうしんこうかんを　した　かずが\\r\n\nいちばん　おおいの！\\f\n\nもう　[0137,0000]\nって　かんじなの\\f\n",
-    "translation": "……听我说！\\f\n\n我在这里\n通信交换的次数\\r\n\n是最多的！\\f\n\n已经差不多是\n[0137,0000]次了！\\f\n",
+    "translation": "……听我说！\\f\n\n我在这里\n连接交换的次数\\r\n\n是最多的！\\f\n\n已经差不多是\n[0137,0000]次了！\\f\n",
     "index": 112
   },
   {
@@ -692,7 +692,7 @@
   {
     "key": "B2W2_messages_script_0609_0115",
     "original": "……きいてきいて！\\f\n\nわたし　このまちで\nかいもので　つかった　きんがくが\\r\n\nいちばん　おおいの！\\f\n\nもう　[0137,0000]\nって　かんじなの\\f\n",
-    "translation": "……听我说！\\f\n\n我在这里\n买东西用掉的钱\\r\n\n是最多的！\\f\n\n已经差不多是\n[0137,0000]元了！\\f\n",
+    "translation": "……听我说！\\f\n\n我在这里\n买东西用掉的钱\\r\n\n是最多的！\\f\n\n已经差不多是\n$[0137,0000]了！\\f\n",
     "index": 115
   },
   {
@@ -704,7 +704,7 @@
   {
     "key": "B2W2_messages_script_0609_0117",
     "original": "……きいてきいて！\\f\n\nわたし　このまちで\nつうしんたいせんを　した　かずが\\r\n\nいちばん　おおいの！\\f\n\nもう　[0137,0000]\nって　かんじなの\\f\n",
-    "translation": "……听我说！\\f\n\n我在这里\n通信对战的次数\\r\n\n是最多的！\\f\n\n已经差不多是\n[0137,0000]次了！\\f\n",
+    "translation": "……听我说！\\f\n\n我在这里\n连接对战的次数\\r\n\n是最多的！\\f\n\n已经差不多是\n[0137,0000]次了！\\f\n",
     "index": 117
   },
   {
@@ -1064,7 +1064,7 @@
   {
     "key": "B2W2_messages_script_0609_0177",
     "original": "さいきん　どう？",
-    "translation": "最近怎么样？",
+    "translation": "最近如何？",
     "index": 177
   },
   {
@@ -1094,13 +1094,13 @@
   {
     "key": "B2W2_messages_script_0609_0182",
     "original": "ちょうしは　どう？",
-    "translation": "情况怎么样？",
+    "translation": "状态如何？",
     "index": 182
   },
   {
     "key": "B2W2_messages_script_0609_0183",
     "original": "またね",
-    "translation": "还没",
+    "translation": "再见啦～",
     "index": 183
   },
   {
@@ -1178,13 +1178,13 @@
   {
     "key": "B2W2_messages_script_0609_0196",
     "original": "バトルボックス",
-    "translation": "对战盒子的",
+    "translation": "对战盒子",
     "index": 196
   },
   {
     "key": "B2W2_messages_script_0609_0197",
     "original": "もちもの　せいり",
-    "translation": "整理所持物",
+    "translation": "持有物整理",
     "index": 197
   },
   {
@@ -1208,7 +1208,7 @@
   {
     "key": "B2W2_messages_script_0609_0201",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 201
   },
   {
@@ -1220,7 +1220,7 @@
   {
     "key": "B2W2_messages_script_0609_0203",
     "original": "どこへ　いどうしますか？",
-    "translation": "要移动到哪儿？",
+    "translation": "移动到哪里？",
     "index": 203
   },
   {
@@ -1250,7 +1250,7 @@
   {
     "key": "B2W2_messages_script_0609_0208",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 208
   },
   {
@@ -1316,7 +1316,7 @@
   {
     "key": "B2W2_messages_script_0609_0219",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 219
   },
   {
@@ -1340,13 +1340,13 @@
   {
     "key": "B2W2_messages_script_0609_0223",
     "original": "へんこうする",
-    "translation": "变更",
+    "translation": "更改",
     "index": 223
   },
   {
     "key": "B2W2_messages_script_0609_0224",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 224
   },
   {
@@ -1550,7 +1550,7 @@
   {
     "key": "B2W2_messages_script_0609_0258",
     "original": "[0100,0000]は　\n[0205,0001]円　しはらった！\\f\n",
-    "translation": "[0100,0000]支付了　\n[0205,0001]元！\\f\n",
+    "translation": "[0100,0000]支付了　\n$[0205,0001]！\\f\n",
     "index": 258
   },
   {
@@ -1724,7 +1724,7 @@
   {
     "key": "B2W2_messages_script_0609_0287",
     "original": "カフェ",
-    "translation": "咖啡店",
+    "translation": "咖啡馆",
     "index": 287
   },
   {
@@ -1952,7 +1952,7 @@
   {
     "key": "B2W2_messages_script_0609_0325",
     "original": "あずける",
-    "translation": "寄存",
+    "translation": "寄放",
     "index": 325
   },
   {
@@ -1988,7 +1988,7 @@
   {
     "key": "B2W2_messages_script_0609_0331",
     "original": "しぜんの　めぐみの　きのみはんばい\n[0138,0000]へ　ようこそ！",
-    "translation": "出售自然恩惠的果实。\n欢迎光临[0138,0000]！",
+    "translation": "出售自然恩惠的树果。\n欢迎光临[0138,0000]！",
     "index": 331
   },
   {
@@ -2036,7 +2036,7 @@
   {
     "key": "B2W2_messages_script_0609_0339",
     "original": "しぜんの　めぐみの　きのみはんばい\n[0138,0000]へ　ようこそ！",
-    "translation": "出售自然恩惠的果实。\n欢迎光临[0138,0000]！",
+    "translation": "出售自然恩惠的树果。\n欢迎光临[0138,0000]！",
     "index": 339
   },
   {
@@ -2150,13 +2150,13 @@
   {
     "key": "B2W2_messages_script_0609_0358",
     "original": "その　ポケモン　げんきが\nないみたいですよ！\\f\n\nげんきに　なってから\nごりよう　ください！\\f\n",
-    "translation": "这个宝可梦好像\n没什么精神的样子啊！\\f\n\n请等恢复活力后\n再来吧！\\f\n",
+    "translation": "这只宝可梦好像\n没什么精神的样子啊！\\f\n\n请等恢复活力后\n再来吧！\\f\n",
     "index": 358
   },
   {
     "key": "B2W2_messages_script_0609_0359",
     "original": "その　ポケモン　げんきが\nないみたいですよ！\\f\n\nげんきに　なってから\nごりよう　ください！\\f\n",
-    "translation": "这个宝可梦好像\n没什么精神的样子啊！\\f\n\n请等恢复活力后\n再来吧！\\f\n",
+    "translation": "这只宝可梦好像\n没什么精神的样子啊！\\f\n\n请等恢复活力后\n再来吧！\\f\n",
     "index": 359
   },
   {
@@ -2168,7 +2168,7 @@
   {
     "key": "B2W2_messages_script_0609_0361",
     "original": "[0201,0000]とう\n[0109,0001]が　あたりました！",
-    "translation": "[0201,0000]等奖，\n中了[0109,0001]！",
+    "translation": "抽中了[0201,0000]等奖的\n[0109,0001]！",
     "index": 361
   },
   {
@@ -2204,7 +2204,7 @@
   {
     "key": "B2W2_messages_script_0609_0367",
     "original": "[0201,0000]とう\n[0109,0001]が　あたりました！",
-    "translation": "[0201,0000]等奖，\n中了[0109,0001]！",
+    "translation": "抽中了[0201,0000]等奖的\n[0109,0001]！",
     "index": 367
   },
   {
@@ -2234,7 +2234,7 @@
   {
     "key": "B2W2_messages_script_0609_0372",
     "original": "どの　ポケモンに　しますか？\\f\n",
-    "translation": "选择哪个宝可梦？\\f\n",
+    "translation": "要选择哪只宝可梦？\\f\n",
     "index": 372
   },
   {
@@ -2246,7 +2246,7 @@
   {
     "key": "B2W2_messages_script_0609_0374",
     "original": "どの　ポケモンに　しますか？\\f\n",
-    "translation": "选择哪个宝可梦？\\f\n",
+    "translation": "要选择哪只宝可梦？\\f\n",
     "index": 374
   },
   {
@@ -3368,13 +3368,13 @@
   {
     "key": "B2W2_messages_script_0609_0561",
     "original": "げんきのかたまり",
-    "translation": "特级活力碎片",
+    "translation": "活力块",
     "index": 561
   },
   {
     "key": "B2W2_messages_script_0609_0562",
     "original": "ピーピーエイド",
-    "translation": "ＰＰ小补剂",
+    "translation": "ＰＰ单项小补剂",
     "index": 562
   },
   {
@@ -3386,7 +3386,7 @@
   {
     "key": "B2W2_messages_script_0609_0564",
     "original": "ミツのつめあわせ",
-    "translation": "甜蜜混合装",
+    "translation": "蜜套装",
     "index": 564
   },
   {
@@ -3680,7 +3680,7 @@
   {
     "key": "B2W2_messages_script_0609_0613",
     "original": "ナナシのみ×４",
-    "translation": "梨木果×４",
+    "translation": "利木果×４",
     "index": 613
   },
   {
@@ -3698,7 +3698,7 @@
   {
     "key": "B2W2_messages_script_0609_0616",
     "original": "キーのみ×４",
-    "translation": "柿子果×４",
+    "translation": "柿仔果×４",
     "index": 616
   },
   {
@@ -3716,7 +3716,7 @@
   {
     "key": "B2W2_messages_script_0609_0619",
     "original": "チイラのみ×４",
-    "translation": "奇拉果×４",
+    "translation": "枝荔果×４",
     "index": 619
   },
   {
@@ -3968,7 +3968,7 @@
   {
     "key": "B2W2_messages_script_0609_0661",
     "original": "なかなか　かえない　きちょうひん。\nひんしに　なった　ポケモンの\nＨＰを　すべて　かいふくする。",
-    "translation": "很难买到的贵重物。\n可以瞬间将濒死宝可梦的\nＨＰ回满。",
+    "translation": "很难买到的贵重物。\n可以瞬间将昏厥宝可梦的\nＨＰ回满。",
     "index": 661
   },
   {
@@ -3986,7 +3986,7 @@
   {
     "key": "B2W2_messages_script_0609_0664",
     "original": "あまいミツ　１２コ　セット。\nつかうと　あまいにおいに　さそわれて\nやせいポケモンが　あらわれる。",
-    "translation": "１２个甜蜜的套装。\n使用后野生宝可梦会被\n吸引而来。",
+    "translation": "１２个甜甜蜜的套装。\n使用后野生宝可梦会被\n吸引而来。",
     "index": 664
   },
   {
@@ -4016,25 +4016,25 @@
   {
     "key": "B2W2_messages_script_0609_0669",
     "original": "げんきのかけら　１２コ　セット。\nひんしの　ポケモン　１ひきの　ＨＰを\nはんぶんまで　かいふくする。",
-    "translation": "１２个活力碎片的套装。\n能回复濒死宝可梦的\n一半ＨＰ。",
+    "translation": "１２个活力碎片的套装。\n能回复昏厥宝可梦的\n一半ＨＰ。",
     "index": 669
   },
   {
     "key": "B2W2_messages_script_0609_0670",
     "original": "げんきのかけら　２４コ　セット。\nひんしの　ポケモン　１ひきの　ＨＰを\nはんぶんまで　かいふくする。",
-    "translation": "２４个活力碎片的套装。\n能回复濒死宝可梦的\n一半ＨＰ。",
+    "translation": "２４个活力碎片的套装。\n能回复昏厥宝可梦的\n一半ＨＰ。",
     "index": 670
   },
   {
     "key": "B2W2_messages_script_0609_0671",
     "original": "げんきのかけら　３６コ　セット。\nひんしの　ポケモン　１ひきの　ＨＰを\nはんぶんまで　かいふくする。",
-    "translation": "３６个活力碎片的套装。\n能回复濒死宝可梦的\n一半ＨＰ。",
+    "translation": "３６个活力碎片的套装。\n能回复昏厥宝可梦的\n一半ＨＰ。",
     "index": 671
   },
   {
     "key": "B2W2_messages_script_0609_0672",
     "original": "げんきのかけら　４８コ　セット。\nひんしの　ポケモン　１ひきの　ＨＰを\nはんぶんまで　かいふくする。",
-    "translation": "４８个活力碎片的套装。\n能回复濒死宝可梦的\n一半ＨＰ。",
+    "translation": "４８个活力碎片的套装。\n能回复昏厥宝可梦的\n一半ＨＰ。",
     "index": 672
   },
   {
@@ -4244,13 +4244,13 @@
   {
     "key": "B2W2_messages_script_0609_0707",
     "original": "ズリのみ　４コ　セット。\nとても　めずらしい　きのみ。\nマニアが　たかく　かってくれる。",
-    "translation": "４个蔓莓果的套装。\n非常珍贵的果实，\n可以高价卖给爱好者。",
+    "translation": "４个蔓莓果的套装。\n非常珍贵的树果，\n可以高价卖给爱好者。",
     "index": 707
   },
   {
     "key": "B2W2_messages_script_0609_0708",
     "original": "ブリーのみ　４コ　セット。\nとても　めずらしい　きのみ。\nマニアが　たかく　かってくれる。",
-    "translation": "４个墨莓果的套装。\n非常珍贵的果实，\n可以高价卖给爱好者。",
+    "translation": "４个墨莓果的套装。\n非常珍贵的树果，\n可以高价卖给爱好者。",
     "index": 708
   },
   {
@@ -4262,7 +4262,7 @@
   {
     "key": "B2W2_messages_script_0609_0710",
     "original": "カゴのみ　４コ　セット。\nポケモンに　もたせると\nねむりを　かいふくする。",
-    "translation": "４个桃桃果套装。\n让那个宝可梦带着可以\n回复睡眠状态。",
+    "translation": "４个零余果套装。\n让宝可梦带着可以\n回复睡眠状态。",
     "index": 710
   },
   {
@@ -4274,31 +4274,31 @@
   {
     "key": "B2W2_messages_script_0609_0712",
     "original": "チーゴのみ　４コ　セット。\nポケモンに　もたせると\nやけどを　かいふくする。",
-    "translation": "４个莓莓果套装。\n让宝可梦带着可以\n回复烧伤状态。",
+    "translation": "４个莓莓果套装。\n让宝可梦带着可以\n回复灼伤状态。",
     "index": 712
   },
   {
     "key": "B2W2_messages_script_0609_0713",
     "original": "ナナシのみ　４コ　セット。\nポケモンに　もたせると\nこおりを　かいふくする。",
-    "translation": "４个梨木果套装。\n让宝可梦带着可以\n回复冰冻状态。",
+    "translation": "４个利木果套装。\n让宝可梦带着可以\n回复冰冻状态。",
     "index": 713
   },
   {
     "key": "B2W2_messages_script_0609_0714",
     "original": "ポケモンに　もたせると\nＰＰを　１０だけ　かいふくする。",
-    "translation": "让宝可梦带着可以\n回复１０点ＰＰ。",
+    "translation": "让宝可梦携带后，\n可以回复１０ＰＰ。",
     "index": 714
   },
   {
     "key": "B2W2_messages_script_0609_0715",
     "original": "ポケモンに　もたせると\nＨＰを　１０だけ　かいふくする。",
-    "translation": "让宝可梦带着\n可以回复１０点ＨＰ。",
+    "translation": "让宝可梦携带后，\n可以回复１０ＨＰ。",
     "index": 715
   },
   {
     "key": "B2W2_messages_script_0609_0716",
     "original": "キーのみ　４コ　セット。\nポケモンに　もたせると\nこんらんを　かいふくする。",
-    "translation": "４个柿子果套装。\n让宝可梦带着可以\n回复混乱状态。",
+    "translation": "４个柿仔果套装。\n让宝可梦带着可以\n回复混乱状态。",
     "index": 716
   },
   {
@@ -4316,7 +4316,7 @@
   {
     "key": "B2W2_messages_script_0609_0719",
     "original": "チイラのみ　４コ　セット。\nポケモンに　もたせると　ピンチのとき\nじぶんの　こうげきが　あがる。",
-    "translation": "４个奇拉果套装。\n让宝可梦带上可以在危急时刻\n提升自己的攻击。",
+    "translation": "４个枝荔果套装。\n让宝可梦带上可以在危急时刻\n提升自己的攻击。",
     "index": 719
   },
   {
@@ -4346,97 +4346,97 @@
   {
     "key": "B2W2_messages_script_0609_0724",
     "original": "オッカのみ　４コ　セット。\nこうかばつぐんの　ほのお　わざを\nうけたとき　いりょくが　よわまる。",
-    "translation": "４个巧可果的套装。\n受到效果拔群的火属性招式时\n伤害减轻。",
+    "translation": "４个巧可果的套装。\n受到效果绝佳的火属性招式时\n伤害减轻。",
     "index": 724
   },
   {
     "key": "B2W2_messages_script_0609_0725",
     "original": "イトケのみ　４コ　セット。\nこうかばつぐんの　みず　わざを\nうけたとき　いりょくが　よわまる。",
-    "translation": "４个千香果的套装。\n受到效果拔群的水属性招式时\n伤害减轻。",
+    "translation": "４个千香果的套装。\n受到效果绝佳的水属性招式时\n伤害减轻。",
     "index": 725
   },
   {
     "key": "B2W2_messages_script_0609_0726",
     "original": "ソクノのみ　４コ　セット。\nこうかばつぐんの　でんき　わざを\nうけたとき　いりょくが　よわまる。",
-    "translation": "４个烛木果的套装。\n受到效果拔群的电属性招式时\n伤害减轻。",
+    "translation": "４个烛木果的套装。\n受到效果绝佳的电属性招式时\n伤害减轻。",
     "index": 726
   },
   {
     "key": "B2W2_messages_script_0609_0727",
     "original": "リンドのみ　４コ　セット。\nこうかばつぐんの　くさ　わざを\nうけたとき　いりょくが　よわまる。",
-    "translation": "４个罗子果的套装。\n受到效果拔群的草属性招式时\n伤害减轻。",
+    "translation": "４个罗子果的套装。\n受到效果绝佳的草属性招式时\n伤害减轻。",
     "index": 727
   },
   {
     "key": "B2W2_messages_script_0609_0728",
     "original": "ヤチェのみ　４コ　セット。\nこうかばつぐんの　こおり　わざを\nうけたとき　いりょくが　よわまる。",
-    "translation": "４个番荔果的套装。\n受到效果拔群的冰系招式时\n伤害减轻。",
+    "translation": "４个番荔果的套装。\n受到效果绝佳的冰属性招式时\n伤害减轻。",
     "index": 728
   },
   {
     "key": "B2W2_messages_script_0609_0729",
     "original": "ヨプのみ　４コ　セット。\nこうかばつぐんの　かくとう　わざを\nうけたとき　いりょくが　よわまる。",
-    "translation": "４个莲蒲果的套装。\n受到效果拔群的格斗属性招式时\n伤害减轻。",
+    "translation": "４个莲蒲果的套装。\n受到效果绝佳的格斗属性招式时\n伤害减轻。",
     "index": 729
   },
   {
     "key": "B2W2_messages_script_0609_0730",
     "original": "ビアーのみ　４コ　セット。\nこうかばつぐんの　どく　わざを\nうけたとき　いりょくが　よわまる。",
-    "translation": "４个通通果的套装。\n受到效果拔群的毒属性招式时\n伤害减轻。",
+    "translation": "４个通通果的套装。\n受到效果绝佳的毒属性招式时\n伤害减轻。",
     "index": 730
   },
   {
     "key": "B2W2_messages_script_0609_0731",
     "original": "シュカのみ　４コ　セット。\nこうかばつぐんの　じめん　わざを\nうけたとき　いりょくが　よわまる。",
-    "translation": "４个腰木果的套装。\n受到效果拔群的地面属性招式时\n伤害减轻。",
+    "translation": "４个腰木果的套装。\n受到效果绝佳的地面属性招式时\n伤害减轻。",
     "index": 731
   },
   {
     "key": "B2W2_messages_script_0609_0732",
     "original": "バコウのみ　４コ　セット。\nこうかばつぐんの　ひこう　わざを\nうけたとき　いりょくが　よわまる。",
-    "translation": "４个棱瓜果的套装。\n受到效果拔群的飞行属性招式时\n伤害减轻。",
+    "translation": "４个棱瓜果的套装。\n受到效果绝佳的飞行属性招式时\n伤害减轻。",
     "index": 732
   },
   {
     "key": "B2W2_messages_script_0609_0733",
     "original": "ウタンのみ　４コ　セット。\nこうかばつぐんの　エスパー　わざを\nうけたとき　いりょくが　よわまる。",
-    "translation": "４个福禄果的套装。\n受到效果拔群的超能力属性招式时\n伤害减轻。",
+    "translation": "４个福禄果的套装。\n受到效果绝佳的超能力属性招式时\n伤害减轻。",
     "index": 733
   },
   {
     "key": "B2W2_messages_script_0609_0734",
     "original": "タンガのみ　４コ　セット。\nこうかばつぐんの　むし　わざを\nうけたとき　いりょくが　よわまる。",
-    "translation": "４个扁樱果的套装。\n受到效果拔群的虫属性招式时\n伤害减轻。",
+    "translation": "４个扁樱果的套装。\n受到效果绝佳的虫属性招式时\n伤害减轻。",
     "index": 734
   },
   {
     "key": "B2W2_messages_script_0609_0735",
     "original": "ヨロギのみ　４コ　セット。\nこうかばつぐんの　いわ　わざを\nうけたとき　いりょくが　よわまる。",
-    "translation": "４个草蚕果的套装。\n受到效果拔群的岩石属性招式时\n伤害减轻。",
+    "translation": "４个草蚕果的套装。\n受到效果绝佳的岩石属性招式时\n伤害减轻。",
     "index": 735
   },
   {
     "key": "B2W2_messages_script_0609_0736",
     "original": "カシブのみ　４コ　セット。\nこうかばつぐんの　ゴースト　わざを\nうけたとき　いりょくが　よわまる。",
-    "translation": "４个佛柑果的套装。\n受到效果拔群的岩石属性招式时\n伤害减轻。",
+    "translation": "４个佛柑果的套装。\n受到效果绝佳的幽灵属性招式时\n伤害减轻。",
     "index": 736
   },
   {
     "key": "B2W2_messages_script_0609_0737",
     "original": "ハバンのみ　４コ　セット。\nこうかばつぐんの　ドラゴン　わざを\nうけたとき　いりょくが　よわまる。",
-    "translation": "４个莓榴果的套装。\n受到效果拔群的龙属性招式时\n伤害减轻。",
+    "translation": "４个莓榴果的套装。\n受到效果绝佳的龙属性招式时\n伤害减轻。",
     "index": 737
   },
   {
     "key": "B2W2_messages_script_0609_0738",
     "original": "ナモのみ　４コ　セット。\nこうかばつぐんの　あく　わざを\nうけたとき　いりょくが　よわまる。",
-    "translation": "４个刺耳果的套装。\n受到效果拔群的恶属性招式时\n伤害减轻。",
+    "translation": "４个刺耳果的套装。\n受到效果绝佳的恶属性招式时\n伤害减轻。",
     "index": 738
   },
   {
     "key": "B2W2_messages_script_0609_0739",
     "original": "リリバのみ　４コ　セット。\nこうかばつぐんの　はがね　わざを\nうけたとき　いりょくが　よわまる。",
-    "translation": "４个霹霹果的套装。\n受到效果拔群的钢属性招式时\n伤害减轻。",
+    "translation": "４个霹霹果的套装。\n受到效果绝佳的钢属性招式时\n伤害减轻。",
     "index": 739
   },
   {
@@ -4892,25 +4892,25 @@
   {
     "key": "B2W2_messages_script_0609_0815",
     "original": "なつきコンボ",
-    "translation": "亲密组合",
+    "translation": "亲密组合套餐",
     "index": 815
   },
   {
     "key": "B2W2_messages_script_0609_0816",
     "original": "ふしぎブランチ",
-    "translation": "不可思议早午餐",
+    "translation": "神奇早午餐",
     "index": 816
   },
   {
     "key": "B2W2_messages_script_0609_0817",
     "original": "ふしぎディナー",
-    "translation": "不可思议晚餐",
+    "translation": "神奇正餐",
     "index": 817
   },
   {
     "key": "B2W2_messages_script_0609_0818",
     "original": "ふしぎデザート",
-    "translation": "不可思议点心",
+    "translation": "神奇点心",
     "index": 818
   },
   {
@@ -4958,37 +4958,37 @@
   {
     "key": "B2W2_messages_script_0609_0826",
     "original": "うらメニューＡ",
-    "translation": "里菜单Ａ",
+    "translation": "隐藏菜品Ａ",
     "index": 826
   },
   {
     "key": "B2W2_messages_script_0609_0827",
     "original": "うらメニューＢ",
-    "translation": "里菜单Ｂ",
+    "translation": "隐藏菜品Ｂ",
     "index": 827
   },
   {
     "key": "B2W2_messages_script_0609_0828",
     "original": "うらメニューＣ",
-    "translation": "里菜单Ｃ",
+    "translation": "隐藏菜品Ｃ",
     "index": 828
   },
   {
     "key": "B2W2_messages_script_0609_0829",
     "original": "うらメニューＤ",
-    "translation": "里菜单Ｄ",
+    "translation": "隐藏菜品Ｄ",
     "index": 829
   },
   {
     "key": "B2W2_messages_script_0609_0830",
     "original": "うらメニューＥ",
-    "translation": "里菜单Ｅ",
+    "translation": "隐藏菜品Ｅ",
     "index": 830
   },
   {
     "key": "B2W2_messages_script_0609_0831",
     "original": "うらメニューＦ",
-    "translation": "里菜单Ｆ",
+    "translation": "隐藏菜品Ｆ",
     "index": 831
   },
   {
@@ -6068,13 +6068,13 @@
   {
     "key": "B2W2_messages_script_0609_1011",
     "original": "テスト",
-    "translation": "テスト",
+    "translation": "测试",
     "index": 1011
   },
   {
     "key": "B2W2_messages_script_0609_1012",
     "original": "テスト",
-    "translation": "テスト",
+    "translation": "测试",
     "index": 1012
   },
   {
@@ -6308,13 +6308,13 @@
   {
     "key": "B2W2_messages_script_0609_1051",
     "original": "２０[0201,0000]ねん[0201,0002]がつ[0201,0003]にち　に\nポケウッドで　えいがを\\r\n\nさつえい　してきました！\\f\n",
-    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n在宝可坞拍摄了\\r\n\n电影！\\f\n",
+    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n在宝可梦好莱坞拍摄了\\r\n\n电影！\\f\n",
     "index": 1051
   },
   {
     "key": "B2W2_messages_script_0609_1052",
     "original": "２０[0201,0000]ねん[0201,0002]がつ[0201,0003]にち　に\nトライアルハウスで\\r\n\nバトルけんてい　してきました！\\f\n",
-    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n在试炼之屋\\r\n\n进行了对战鉴定！\\f\n",
+    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n在试炼屋\\r\n\n进行了对战鉴定！\\f\n",
     "index": 1052
   },
   {
@@ -6326,13 +6326,13 @@
   {
     "key": "B2W2_messages_script_0609_1054",
     "original": "２０[0201,0000]ねん[0201,0002]がつ[0201,0003]にち　に\nハイリンクで　あいての　せかいへ\\r\n\nしんにゅう　してきました！\\f\n",
-    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n入侵了别人的\\r\n\n潜入连接！\\f\n",
+    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n入侵了别人的\\r\n\n连入！\\f\n",
     "index": 1054
   },
   {
     "key": "B2W2_messages_script_0609_1055",
     "original": "２０[0201,0000]ねん[0201,0002]がつ[0201,0003]にち　に\nハイリンクフェスの　ミッションに\\r\n\nちょうせん　してました！\\f\n",
-    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n像潜入连接的任务\\r\n\n发起了挑战！\\f\n",
+    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n像连入的任务\\r\n\n发起了挑战！\\f\n",
     "index": 1055
   },
   {
@@ -6368,7 +6368,7 @@
   {
     "key": "B2W2_messages_script_0609_1061",
     "original": "２０[0201,0000]ねん[0201,0002]がつ[0201,0003]にち　に\nすごいつりざおで　ポケモンを\\r\n\nつりあげました！\\f\n",
-    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n用超级钓竿\\r\n\n钓起了宝可梦！\\f\n",
+    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n用厉害钓竿\\r\n\n钓起了宝可梦！\\f\n",
     "index": 1061
   },
   {
@@ -6386,7 +6386,7 @@
   {
     "key": "B2W2_messages_script_0609_1064",
     "original": "２０[0201,0000]ねん[0201,0002]がつ[0201,0003]にち　に\nユニオンルームで\\r\n\nみんなと　つうしん　していました！\\f\n",
-    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n在联机房间\\r\n\n和大家通信！\\f\n",
+    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n在联盟交谊厅\\r\n\n和大家通信！\\f\n",
     "index": 1064
   },
   {
@@ -6404,7 +6404,7 @@
   {
     "key": "B2W2_messages_script_0609_1067",
     "original": "２０[0201,0000]ねん[0201,0002]がつ[0201,0003]にち　に\nみんなの　バトルビデオを\\r\n\nみていました！\\f\n",
-    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n观看了\\r\n\n大家的对战录像！\\f\n",
+    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n观看了\\r\n\n大家的对战视频！\\f\n",
     "index": 1067
   },
   {
@@ -6458,13 +6458,13 @@
   {
     "key": "B2W2_messages_script_0609_1076",
     "original": "２０[0201,0000]ねん[0201,0002]がつ[0201,0003]にち　に\nゲームシンクで\\r\n\nゆめのせかいへ　つなげてました！\\f\n",
-    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n通过游戏同步器\\r\n\n连接到了梦世界！\\f\n",
+    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n通过游戏同步\\r\n\n连接到了梦世界！\\f\n",
     "index": 1076
   },
   {
     "key": "B2W2_messages_script_0609_1077",
     "original": "２０[0201,0000]ねん[0201,0002]がつ[0201,0003]にち　に\nふしぎなおくりものを\\r\n\nはいたついんから　もらってました！\\f\n",
-    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n从配送员那里\\r\n\n接过了不可思议的礼物！\\f\n",
+    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n从配送员那里\\r\n\n接过了神秘礼物！\\f\n",
     "index": 1077
   },
   {
@@ -6506,13 +6506,13 @@
   {
     "key": "B2W2_messages_script_0609_1084",
     "original": "２０[0201,0000]ねん[0201,0002]がつ[0201,0003]にち　に\nポケウッドで　えいがを\\r\n\nさつえい　してきました！\\f\n",
-    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n在宝可坞拍摄了\\r\n\n电影！\\f\n",
+    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n在宝可梦好莱坞拍摄了\\r\n\n电影！\\f\n",
     "index": 1084
   },
   {
     "key": "B2W2_messages_script_0609_1085",
     "original": "２０[0201,0000]ねん[0201,0002]がつ[0201,0003]にち　に\nトライアルハウスで\\r\n\nバトルけんてい　してきました！\\f\n",
-    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n在试炼之屋\\r\n\n进行了对战鉴定！\\f\n",
+    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n在试炼屋\\r\n\n进行了对战鉴定！\\f\n",
     "index": 1085
   },
   {
@@ -6524,13 +6524,13 @@
   {
     "key": "B2W2_messages_script_0609_1087",
     "original": "２０[0201,0000]ねん[0201,0002]がつ[0201,0003]にち　に\nハイリンクで　あいての　せかいへ\\r\n\nしんにゅう　してきました！\\f\n",
-    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n入侵了别人的\\r\n\n潜入连接！\\f\n",
+    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n入侵了别人的\\r\n\n连入！\\f\n",
     "index": 1087
   },
   {
     "key": "B2W2_messages_script_0609_1088",
     "original": "２０[0201,0000]ねん[0201,0002]がつ[0201,0003]にち　に\nハイリンクフェスの　ミッションに\\r\n\nちょうせん　してました！\\f\n",
-    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n像潜入连接的任务\\r\n\n发起了挑战！\\f\n",
+    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n像连入的任务\\r\n\n发起了挑战！\\f\n",
     "index": 1088
   },
   {
@@ -6566,7 +6566,7 @@
   {
     "key": "B2W2_messages_script_0609_1094",
     "original": "２０[0201,0000]ねん[0201,0002]がつ[0201,0003]にち　に\nすごいつりざおで　ポケモンを\\r\n\nつりあげました！\\f\n",
-    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n用超级钓竿\\r\n\n钓起了宝可梦！\\f\n",
+    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n用厉害钓竿\\r\n\n钓起了宝可梦！\\f\n",
     "index": 1094
   },
   {
@@ -6584,7 +6584,7 @@
   {
     "key": "B2W2_messages_script_0609_1097",
     "original": "２０[0201,0000]ねん[0201,0002]がつ[0201,0003]にち　に\nユニオンルームで\\r\n\nみんなと　つうしん　していました！\\f\n",
-    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n在联机房间\\r\n\n和大家通信！\\f\n",
+    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n在联盟交谊厅\\r\n\n和大家通信！\\f\n",
     "index": 1097
   },
   {
@@ -6602,7 +6602,7 @@
   {
     "key": "B2W2_messages_script_0609_1100",
     "original": "２０[0201,0000]ねん[0201,0002]がつ[0201,0003]にち　に\nみんなの　バトルビデオを\\r\n\nみていました！\\f\n",
-    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n观看了\\r\n\n大家的对战录像！\\f\n",
+    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n观看了\\r\n\n大家的对战视频！\\f\n",
     "index": 1100
   },
   {
@@ -6656,13 +6656,13 @@
   {
     "key": "B2W2_messages_script_0609_1109",
     "original": "２０[0201,0000]ねん[0201,0002]がつ[0201,0003]にち　に\nゲームシンクで\\r\n\nゆめのせかいへ　つなげてました！\\f\n",
-    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n通过游戏同步器\\r\n\n连接到了梦世界！\\f\n",
+    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n通过游戏同步\\r\n\n连接到了梦世界！\\f\n",
     "index": 1109
   },
   {
     "key": "B2W2_messages_script_0609_1110",
     "original": "２０[0201,0000]ねん[0201,0002]がつ[0201,0003]にち　に\nふしぎなおくりものを\\r\n\nはいたついんから　もらってました！\\f\n",
-    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n从配送员那里\\r\n\n接过了不可思议的礼物！\\f\n",
+    "translation": "２０[0201,0000]年[0201,0002]月[0201,0003]日\n从配送员那里\\r\n\n接过了神秘礼物！\\f\n",
     "index": 1110
   },
   {
@@ -6860,13 +6860,13 @@
   {
     "key": "B2W2_messages_script_0609_1143",
     "original": "きのみが　ほしいです\\f\n",
-    "translation": "好想要果实。\\f\n",
+    "translation": "好想要树果。\\f\n",
     "index": 1143
   },
   {
     "key": "B2W2_messages_script_0609_1144",
     "original": "きのみが　ほしいです\\f\n",
-    "translation": "好想要果实。\\f\n",
+    "translation": "好想要树果。\\f\n",
     "index": 1144
   },
   {
@@ -6956,13 +6956,13 @@
   {
     "key": "B2W2_messages_script_0609_1159",
     "original": "きのみが　ほしいです\\f\n",
-    "translation": "好想要果实。\\f\n",
+    "translation": "好想要树果。\\f\n",
     "index": 1159
   },
   {
     "key": "B2W2_messages_script_0609_1160",
     "original": "きのみが　ほしいです\\f\n",
-    "translation": "好想要果实。\\f\n",
+    "translation": "好想要树果。\\f\n",
     "index": 1160
   },
   {
@@ -7124,13 +7124,13 @@
   {
     "key": "B2W2_messages_script_0609_1187",
     "original": "レコードのことを　ききたい\\f\n\n『つうしんたいせんを　した　かず』が\nいちばんの　ひとに　あいたいな\\f\n",
-    "translation": "我想询问记录。\\f\n\n所以要见\n“通信对战次数最多”的人。\\f\n",
+    "translation": "我想询问记录。\\f\n\n所以要见\n“连接对战次数最多”的人。\\f\n",
     "index": 1187
   },
   {
     "key": "B2W2_messages_script_0609_1188",
     "original": "レコードのことを　ききたい\\f\n\n『つうしんたいせんを　した　かず』が\nいちばんの　ひとに　あいたいな\\f\n",
-    "translation": "我想询问记录。\\f\n\n所以要见\n“通信对战次数最多”的人。\\f\n",
+    "translation": "我想询问记录。\\f\n\n所以要见\n“连接对战次数最多”的人。\\f\n",
     "index": 1188
   },
   {
@@ -7172,13 +7172,13 @@
   {
     "key": "B2W2_messages_script_0609_1195",
     "original": "レコードしょうぶが　したい\\f\n\n『つうしんこうかんを　した　かず』が\n１０　いじょうの　ひと　いる？\\f\n",
-    "translation": "我想比试记录。\\f\n\n有“通信交换次数”\n在１０以上的人吗。\\f\n",
+    "translation": "我想比试记录。\\f\n\n有“连接交换次数”\n在１０以上的人吗。\\f\n",
     "index": 1195
   },
   {
     "key": "B2W2_messages_script_0609_1196",
     "original": "レコードしょうぶが　したい\\f\n\n『つうしんこうかんを　した　かず』が\n１０　いじょうの　ひと　いる？\\f\n",
-    "translation": "我想比试记录。\\f\n\n有“通信交换次数”\n在１０以上的人吗。\\f\n",
+    "translation": "我想比试记录。\\f\n\n有“连接交换次数”\n在１０以上的人吗。\\f\n",
     "index": 1196
   },
   {
@@ -7232,13 +7232,13 @@
   {
     "key": "B2W2_messages_script_0609_1205",
     "original": "レコードしょうぶが　したい\\f\n\n『つうしんたいせんを　した　かず』が\n１０　いじょうの　ひと　いる？\\f\n",
-    "translation": "我想比试记录。\\f\n\n有“通信对战次数”\n在１０以上的人吗。\\f\n",
+    "translation": "我想比试记录。\\f\n\n有“连接对战次数”\n在１０以上的人吗。\\f\n",
     "index": 1205
   },
   {
     "key": "B2W2_messages_script_0609_1206",
     "original": "レコードしょうぶが　したい\\f\n\n『つうしんたいせんを　した　かず』が\n１０　いじょうの　ひと　いる？\\f\n",
-    "translation": "我想比试记录。\\f\n\n有“通信对战次数”\n在１０以上的人吗。\\f\n",
+    "translation": "我想比试记录。\\f\n\n有“连接对战次数”\n在１０以上的人吗。\\f\n",
     "index": 1206
   },
   {
@@ -7280,13 +7280,13 @@
   {
     "key": "B2W2_messages_script_0609_1213",
     "original": "レコードしょうぶが　したい\\f\n\n『つうしんこうかんを　した　かず』が\n２５　いじょうの　ひと　いる？\\f\n",
-    "translation": "我想比试记录。\\f\n\n有“通信交换次数”\n在２５以上的人吗。\\f\n",
+    "translation": "我想比试记录。\\f\n\n有“连接交换次数”\n在２５以上的人吗。\\f\n",
     "index": 1213
   },
   {
     "key": "B2W2_messages_script_0609_1214",
     "original": "レコードしょうぶが　したい\\f\n\n『つうしんこうかんを　した　かず』が\n２５　いじょうの　ひと　いる？\\f\n",
-    "translation": "我想比试记录。\\f\n\n有“通信交换次数”\n在２５以上的人吗。\\f\n",
+    "translation": "我想比试记录。\\f\n\n有“连接交换次数”\n在２５以上的人吗。\\f\n",
     "index": 1214
   },
   {
@@ -7340,13 +7340,13 @@
   {
     "key": "B2W2_messages_script_0609_1223",
     "original": "レコードしょうぶが　したい\\f\n\n『つうしんたいせんを　した　かず』が\n２５　いじょうの　ひと　いる？\\f\n",
-    "translation": "我想比试记录。\\f\n\n有“通信对战次数”\n在２５以上的吗？\\f\n",
+    "translation": "我想比试记录。\\f\n\n有“连接对战次数”\n在２５以上的吗？\\f\n",
     "index": 1223
   },
   {
     "key": "B2W2_messages_script_0609_1224",
     "original": "レコードしょうぶが　したい\\f\n\n『つうしんたいせんを　した　かず』が\n２５　いじょうの　ひと　いる？\\f\n",
-    "translation": "我想比试记录。\\f\n\n有“通信对战次数”\n在２５以上的吗？\\f\n",
+    "translation": "我想比试记录。\\f\n\n有“连接对战次数”\n在２５以上的吗？\\f\n",
     "index": 1224
   },
   {
@@ -7388,13 +7388,13 @@
   {
     "key": "B2W2_messages_script_0609_1231",
     "original": "レコードしょうぶが　したい\\f\n\n『つうしんこうかんを　した　かず』が\n５０　いじょうの　ひと　いる？\\f\n",
-    "translation": "我想比试记录。\\f\n\n有“通信交换次数”\n在５０以上的吗？\\f\n",
+    "translation": "我想比试记录。\\f\n\n有“连接交换次数”\n在５０以上的吗？\\f\n",
     "index": 1231
   },
   {
     "key": "B2W2_messages_script_0609_1232",
     "original": "レコードしょうぶが　したい\\f\n\n『つうしんこうかんを　した　かず』が\n５０　いじょうの　ひと　いる？\\f\n",
-    "translation": "我想比试记录。\\f\n\n有“通信交换次数”\n在５０以上的吗？\\f\n",
+    "translation": "我想比试记录。\\f\n\n有“连接交换次数”\n在５０以上的吗？\\f\n",
     "index": 1232
   },
   {
@@ -7448,13 +7448,13 @@
   {
     "key": "B2W2_messages_script_0609_1241",
     "original": "レコードしょうぶが　したい\\f\n\n『つうしんたいせんを　した　かず』が\n５０　いじょうの　ひと　いる？\\f\n",
-    "translation": "我想比试记录。\\f\n\n有“通信对战次数”\n在５０以上的人吗。\\f\n",
+    "translation": "我想比试记录。\\f\n\n有“连接对战次数”\n在５０以上的人吗。\\f\n",
     "index": 1241
   },
   {
     "key": "B2W2_messages_script_0609_1242",
     "original": "レコードしょうぶが　したい\\f\n\n『つうしんたいせんを　した　かず』が\n５０　いじょうの　ひと　いる？\\f\n",
-    "translation": "我想比试记录。\\f\n\n有“通信对战次数”\n在５０以上的人吗。\\f\n",
+    "translation": "我想比试记录。\\f\n\n有“连接对战次数”\n在５０以上的人吗。\\f\n",
     "index": 1242
   },
   {
@@ -8936,13 +8936,13 @@
   {
     "key": "B2W2_messages_script_0609_1489",
     "original": "すれちがいつうしん",
-    "translation": "瞬缘通信",
+    "translation": "瞬缘连接",
     "index": 1489
   },
   {
     "key": "B2W2_messages_script_0609_1490",
     "original": "せきがいせんつうしん",
-    "translation": "红外线通信",
+    "translation": "红外线连接",
     "index": 1490
   },
   {
@@ -8954,19 +8954,19 @@
   {
     "key": "B2W2_messages_script_0609_1492",
     "original": "ランダムマッチ",
-    "translation": "随机比赛",
+    "translation": "随机匹配",
     "index": 1492
   },
   {
     "key": "B2W2_messages_script_0609_1493",
     "original": "ＧＴＳネゴシエーション",
-    "translation": "ＧＴＳ交易",
+    "translation": "ＧＴＳ协商",
     "index": 1493
   },
   {
     "key": "B2W2_messages_script_0609_1494",
     "original": "ハイリンク",
-    "translation": "潜入连接",
+    "translation": "连入",
     "index": 1494
   },
   {
@@ -9086,7 +9086,7 @@
   {
     "key": "B2W2_messages_script_0609_1514",
     "original": "いる",
-    "translation": "有",
+    "translation": "在",
     "index": 1514
   },
   {
@@ -9170,13 +9170,13 @@
   {
     "key": "B2W2_messages_script_0609_1528",
     "original": "いちばんうえ",
-    "translation": "老大",
+    "translation": "排行老大",
     "index": 1528
   },
   {
     "key": "B2W2_messages_script_0609_1529",
     "original": "まんなか",
-    "translation": "中间",
+    "translation": "排行中间",
     "index": 1529
   },
   {
@@ -9188,19 +9188,19 @@
   {
     "key": "B2W2_messages_script_0609_1531",
     "original": "ひとりっこ",
-    "translation": "独生子",
+    "translation": "独生子女",
     "index": 1531
   },
   {
     "key": "B2W2_messages_script_0609_1532",
     "original": "おとこのこ",
-    "translation": "男孩子",
+    "translation": "男孩",
     "index": 1532
   },
   {
     "key": "B2W2_messages_script_0609_1533",
     "original": "おんなのこ",
-    "translation": "女孩子",
+    "translation": "女孩",
     "index": 1533
   },
   {
@@ -9218,13 +9218,13 @@
   {
     "key": "B2W2_messages_script_0609_1536",
     "original": "おじさん",
-    "translation": "大叔",
+    "translation": "叔叔",
     "index": 1536
   },
   {
     "key": "B2W2_messages_script_0609_1537",
     "original": "おばさん",
-    "translation": "大婶",
+    "translation": "阿姨",
     "index": 1537
   },
   {
@@ -9236,7 +9236,7 @@
   {
     "key": "B2W2_messages_script_0609_1539",
     "original": "おばあちゃん",
-    "translation": "老婆婆",
+    "translation": "老奶奶",
     "index": 1539
   },
   {
@@ -9296,13 +9296,13 @@
   {
     "key": "B2W2_messages_script_0609_1549",
     "original": "ポケウッド",
-    "translation": "宝可坞",
+    "translation": "宝可梦好莱坞",
     "index": 1549
   },
   {
     "key": "B2W2_messages_script_0609_1550",
     "original": "ハイリンクフェス",
-    "translation": "潜入连接",
+    "translation": "连入",
     "index": 1550
   },
   {
@@ -9314,13 +9314,13 @@
   {
     "key": "B2W2_messages_script_0609_1552",
     "original": "ジョインアベニュー",
-    "translation": "加盟大道",
+    "translation": "汇合大道",
     "index": 1552
   },
   {
     "key": "B2W2_messages_script_0609_1553",
     "original": "ブラックシティ",
-    "translation": "黑城市",
+    "translation": "黑色市",
     "index": 1553
   },
   {
@@ -9344,7 +9344,7 @@
   {
     "key": "B2W2_messages_script_0609_1557",
     "original": "かくしあな",
-    "translation": "隐藏洞",
+    "translation": "隐藏洞穴",
     "index": 1557
   },
   {
@@ -9398,13 +9398,13 @@
   {
     "key": "B2W2_messages_script_0609_1566",
     "original": "おおざっぱ",
-    "translation": "大大咧咧",
+    "translation": "粗心",
     "index": 1566
   },
   {
     "key": "B2W2_messages_script_0609_1567",
     "original": "せっかち",
-    "translation": "性急",
+    "translation": "急躁",
     "index": 1567
   },
   {
@@ -9434,7 +9434,7 @@
   {
     "key": "B2W2_messages_script_0609_1572",
     "original": "いっちゃう",
-    "translation": "会说",
+    "translation": "会说出去",
     "index": 1572
   },
   {
@@ -9650,13 +9650,13 @@
   {
     "key": "B2W2_messages_script_0609_1608",
     "original": "[0100,0000]さんの\nいま　もっとも　あついものは\\r\n\nポケウッド　だって！\\f\n",
-    "translation": "[0100,0000]说\n现在最热的就是\\r\n\n宝可坞！\\f\n",
+    "translation": "[0100,0000]说\n现在最热的就是\\r\n\n宝可梦好莱坞！\\f\n",
     "index": 1608
   },
   {
     "key": "B2W2_messages_script_0609_1609",
     "original": "[0100,0000]さんの\nいま　もっとも　あついものは\\r\n\nハイリンクフェス　だって！\\f\n",
-    "translation": "[0100,0000]说\n现在最热的就是\\r\n\n潜入连接！\\f\n",
+    "translation": "[0100,0000]说\n现在最热的就是\\r\n\n连入！\\f\n",
     "index": 1609
   },
   {
@@ -9668,13 +9668,13 @@
   {
     "key": "B2W2_messages_script_0609_1611",
     "original": "[0100,0000]さんの\nいま　もっとも　あついものは\\r\n\nジョインアベニュー　だって！\\f\n",
-    "translation": "[0100,0000]说\n现在最热的就是\\r\n\n加盟大道！\\f\n",
+    "translation": "[0100,0000]说\n现在最热的就是\\r\n\n汇合大道！\\f\n",
     "index": 1611
   },
   {
     "key": "B2W2_messages_script_0609_1612",
     "original": "[0100,0000]さんの\nいま　もっとも　あついものは\\r\n\nブラックシティ　だって！\\f\n",
-    "translation": "[0100,0000]说\n现在最热的就是\\r\n\n黑城市！\\f\n",
+    "translation": "[0100,0000]说\n现在最热的就是\\r\n\n黑色市！\\f\n",
     "index": 1612
   },
   {
@@ -9992,7 +9992,7 @@
   {
     "key": "B2W2_messages_script_0609_1665",
     "original": "そうなんだ！",
-    "translation": "是吗！",
+    "translation": "这样啊！",
     "index": 1665
   },
   {
@@ -10316,7 +10316,7 @@
   {
     "key": "B2W2_messages_script_0609_1719",
     "original": "はなしを　きく",
-    "translation": "问话",
+    "translation": "询问事由",
     "index": 1719
   },
   {
@@ -10328,7 +10328,7 @@
   {
     "key": "B2W2_messages_script_0609_1721",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 1721
   },
   {
@@ -10454,19 +10454,19 @@
   {
     "key": "B2W2_messages_script_0609_1742",
     "original": "[0100,0000]の　つくった\nジョインアベニューは……\\r\n\nランクが　[0201,0001]　らしいです\\f\n",
-    "translation": "[0100,0000]的\n加盟大道……\\r\n\n等级好像是[0201,0001]。\\f\n",
+    "translation": "[0100,0000]的\n汇合大道……\\r\n\n等级好像是[0201,0001]。\\f\n",
     "index": 1742
   },
   {
     "key": "B2W2_messages_script_0609_1743",
     "original": "[0100,0000]の　つくった\nジョインアベニューは……\\r\n\nどれだけ　はってん　しているのか\\r\n\nいまは　わかりません……\\f\n",
-    "translation": "[0100,0000]的\n加盟大道……\\r\n\n不知道现在发展成\\r\n\n什么样了……\\f\n",
+    "translation": "[0100,0000]的\n汇合大道……\\r\n\n不知道现在发展成\\r\n\n什么样了……\\f\n",
     "index": 1743
   },
   {
     "key": "B2W2_messages_script_0609_1744",
     "original": "[0100,0000]の\nジョインアベニューには……\\f\n",
-    "translation": "[0100,0000]的\n加盟大道……\\f\n",
+    "translation": "[0100,0000]的\n汇合大道……\\f\n",
     "index": 1744
   },
   {
@@ -10508,7 +10508,7 @@
   {
     "key": "B2W2_messages_script_0609_1751",
     "original": "またね",
-    "translation": "还没",
+    "translation": "再见啦～",
     "index": 1751
   },
   {
@@ -10610,7 +10610,7 @@
   {
     "key": "B2W2_messages_script_0609_1768",
     "original": "せかいいちのアベニュー",
-    "translation": "伟大的大道",
+    "translation": "世界第一大道",
     "index": 1768
   },
   {
@@ -10628,7 +10628,7 @@
   {
     "key": "B2W2_messages_script_0609_1771",
     "original": "なんだってー！",
-    "translation": "你说什么！",
+    "translation": "什么——！",
     "index": 1771
   },
   {
@@ -10652,7 +10652,7 @@
   {
     "key": "B2W2_messages_script_0609_1775",
     "original": "チャオ！",
-    "translation": "啊哦！",
+    "translation": "恰奥！",
     "index": 1775
   },
   {
@@ -10832,7 +10832,7 @@
   {
     "key": "B2W2_messages_script_0609_1805",
     "original": "クスクス",
-    "translation": "嘻嘻。",
+    "translation": "嘻",
     "index": 1805
   },
   {
@@ -10940,7 +10940,7 @@
   {
     "key": "B2W2_messages_script_0609_1823",
     "original": "ポケモンすき？",
-    "translation": "喜欢宝可梦吗？",
+    "translation": "你喜欢宝可梦？",
     "index": 1823
   },
   {
@@ -11012,7 +11012,7 @@
   {
     "key": "B2W2_messages_script_0609_1835",
     "original": "わくわく！",
-    "translation": "兴奋！",
+    "translation": "好激动！",
     "index": 1835
   },
   {
@@ -11060,7 +11060,7 @@
   {
     "key": "B2W2_messages_script_0609_1843",
     "original": "ヤッホー！",
-    "translation": "呀哈！",
+    "translation": "呀～吼～！",
     "index": 1843
   },
   {
@@ -11168,7 +11168,7 @@
   {
     "key": "B2W2_messages_script_0609_1861",
     "original": "あらまー",
-    "translation": "啊。",
+    "translation": "啊呀呀——",
     "index": 1861
   },
   {
@@ -11252,7 +11252,7 @@
   {
     "key": "B2W2_messages_script_0609_1875",
     "original": "ゲラゲラ",
-    "translation": "哈哈哈！",
+    "translation": "嘎哈哈哈！",
     "index": 1875
   },
   {
@@ -11402,7 +11402,7 @@
   {
     "key": "B2W2_messages_script_0609_1900",
     "original": "イェーイ！",
-    "translation": "耶！",
+    "translation": "耶～！",
     "index": 1900
   },
   {
@@ -11468,49 +11468,49 @@
   {
     "key": "B2W2_messages_script_0609_1911",
     "original": "ハロー",
-    "translation": "哈喽！",
+    "translation": "哈罗！",
     "index": 1911
   },
   {
     "key": "B2W2_messages_script_0609_1912",
     "original": "ボンジュール",
-    "translation": "你好！",
+    "translation": "甭主！",
     "index": 1912
   },
   {
     "key": "B2W2_messages_script_0609_1913",
     "original": "グーテンターク",
-    "translation": "你好！",
+    "translation": "古坦塔克！",
     "index": 1913
   },
   {
     "key": "B2W2_messages_script_0609_1914",
     "original": "ボンジョルノ",
-    "translation": "你好！",
+    "translation": "甭主鲁诺！",
     "index": 1914
   },
   {
     "key": "B2W2_messages_script_0609_1915",
     "original": "ブエナスタルデス",
-    "translation": "你好！",
+    "translation": "布埃纳斯塔尔德斯！",
     "index": 1915
   },
   {
     "key": "B2W2_messages_script_0609_1916",
     "original": "ニーハオ",
-    "translation": "你好！",
+    "translation": "空尼奇瓦！",
     "index": 1916
   },
   {
     "key": "B2W2_messages_script_0609_1917",
     "original": "アニョハセヨ",
-    "translation": "你好！",
+    "translation": "阿尼哈塞哟！",
     "index": 1917
   },
   {
     "key": "B2W2_messages_script_0609_1918",
     "original": "アロハ",
-    "translation": "你好！",
+    "translation": "阿罗哈！",
     "index": 1918
   },
   {
@@ -11522,7 +11522,7 @@
   {
     "key": "B2W2_messages_script_0609_1920",
     "original": "やっほー！",
-    "translation": "呀哈！",
+    "translation": "呀嚯～！",
     "index": 1920
   },
   {
@@ -11660,7 +11660,7 @@
   {
     "key": "B2W2_messages_script_0609_1943",
     "original": "グッドナイト",
-    "translation": "晚安。",
+    "translation": "古德奈特！",
     "index": 1943
   },
   {
@@ -11696,7 +11696,7 @@
   {
     "key": "B2W2_messages_script_0609_1949",
     "original": "よろしくー",
-    "translation": "多多关照！",
+    "translation": "请多关照——",
     "index": 1949
   },
   {
@@ -11834,7 +11834,7 @@
   {
     "key": "B2W2_messages_script_0609_1972",
     "original": "がんばってー",
-    "translation": "加油！",
+    "translation": "努力哦——！",
     "index": 1972
   },
   {
@@ -11852,19 +11852,19 @@
   {
     "key": "B2W2_messages_script_0609_1975",
     "original": "いらっしゃいませ",
-    "translation": "欢迎光临！",
+    "translation": "欢迎光临。",
     "index": 1975
   },
   {
     "key": "B2W2_messages_script_0609_1976",
     "original": "よろしくー",
-    "translation": "多多关照！",
+    "translation": "请多关照——",
     "index": 1976
   },
   {
     "key": "B2W2_messages_script_0609_1977",
     "original": "ありがとう",
-    "translation": "谢谢。",
+    "translation": "谢谢",
     "index": 1977
   },
   {
@@ -11882,7 +11882,7 @@
   {
     "key": "B2W2_messages_script_0609_1980",
     "original": "ハジメ",
-    "translation": "始",
+    "translation": "阿始",
     "index": 1980
   },
   {
@@ -11900,7 +11900,7 @@
   {
     "key": "B2W2_messages_script_0609_1983",
     "original": "ミライ",
-    "translation": "未来",
+    "translation": "蜜雪儿",
     "index": 1983
   },
   {
@@ -11936,7 +11936,7 @@
   {
     "key": "B2W2_messages_script_0609_1989",
     "original": "アントニナ",
-    "translation": "安特尼娜",
+    "translation": "安东妮娜",
     "index": 1989
   },
   {
@@ -12008,7 +12008,7 @@
   {
     "key": "B2W2_messages_script_0609_2001",
     "original": "アーム",
-    "translation": "阿姆",
+    "translation": "亚姆",
     "index": 2001
   },
   {
@@ -12056,7 +12056,7 @@
   {
     "key": "B2W2_messages_script_0609_2009",
     "original": "アガタ",
-    "translation": "阿加塔",
+    "translation": "田埔",
     "index": 2009
   },
   {
@@ -12074,13 +12074,13 @@
   {
     "key": "B2W2_messages_script_0609_2012",
     "original": "ジェローム",
-    "translation": "杰罗姆",
+    "translation": "杰路姆",
     "index": 2012
   },
   {
     "key": "B2W2_messages_script_0609_2013",
     "original": "ジョゼ",
-    "translation": "乔泽",
+    "translation": "乔瑟",
     "index": 2013
   },
   {
@@ -12104,7 +12104,7 @@
   {
     "key": "B2W2_messages_script_0609_2017",
     "original": "ジュリー",
-    "translation": "玖利",
+    "translation": "朱利",
     "index": 2017
   },
   {
@@ -12116,7 +12116,7 @@
   {
     "key": "B2W2_messages_script_0609_2019",
     "original": "ジェーン",
-    "translation": "洁安",
+    "translation": "珍妮",
     "index": 2019
   },
   {
@@ -12128,7 +12128,7 @@
   {
     "key": "B2W2_messages_script_0609_2021",
     "original": "ジャニス",
-    "translation": "加尼斯",
+    "translation": "贾妮斯",
     "index": 2021
   },
   {
@@ -12158,7 +12158,7 @@
   {
     "key": "B2W2_messages_script_0609_2026",
     "original": "ジャン",
-    "translation": "基安",
+    "translation": "匠恩",
     "index": 2026
   },
   {
@@ -12170,7 +12170,7 @@
   {
     "key": "B2W2_messages_script_0609_2028",
     "original": "ジョエル",
-    "translation": "乔埃尔",
+    "translation": "乔艾尔",
     "index": 2028
   },
   {
@@ -12416,7 +12416,7 @@
   {
     "key": "B2W2_messages_script_0609_2069",
     "original": "はーい！\\f\n",
-    "translation": "是！\\f\n",
+    "translation": "好～！\\f\n",
     "index": 2069
   },
   {
@@ -12560,7 +12560,7 @@
   {
     "key": "B2W2_messages_script_0609_2093",
     "original": "トウコ『すごい　いい　おみせ　ね！\\f\n",
-    "translation": "斗也：这是家很好的店！\\f\n",
+    "translation": "斗子：这是家很好的店！\\f\n",
     "index": 2093
   },
   {
@@ -12812,7 +12812,7 @@
   {
     "key": "B2W2_messages_script_0609_2135",
     "original": "この　ポケモン１　いいね！\nすっごい　ポケモンに　そだてるよ！\\f\n",
-    "translation": "这个宝可梦１真不错！\n我会好好培养的！\\f\n",
+    "translation": "这只宝可梦１真不错！\n我会好好培养的！\\f\n",
     "index": 2135
   },
   {
@@ -12914,19 +12914,19 @@
   {
     "key": "B2W2_messages_script_0609_2152",
     "original": "あれ？\nちがう　ポケモンみたい　だね\\f\n",
-    "translation": "哎？\n好像不是这个宝可梦啊。\\f\n",
+    "translation": "哎？\n好像不是这只宝可梦啊。\\f\n",
     "index": 2152
   },
   {
     "key": "B2W2_messages_script_0609_2153",
     "original": "あれ？\nちがう　ポケモンみたい　だよ\\f\n",
-    "translation": "哎？\n好像不是这个宝可梦啊。\\f\n",
+    "translation": "哎？\n好像不是这只宝可梦啊。\\f\n",
     "index": 2153
   },
   {
     "key": "B2W2_messages_script_0609_2154",
     "original": "あれ？\nちがう　ポケモンみたい　だよ\\f\n",
-    "translation": "哎？\n好像不是这个宝可梦啊。\\f\n",
+    "translation": "哎？\n好像不是这只宝可梦啊。\\f\n",
     "index": 2154
   },
   {
@@ -12938,7 +12938,7 @@
   {
     "key": "B2W2_messages_script_0609_2156",
     "original": "あばよ！",
-    "translation": "再见！",
+    "translation": "再会喽！",
     "index": 2156
   },
   {
@@ -12980,13 +12980,13 @@
   {
     "key": "B2W2_messages_script_0609_2163",
     "original": "またね",
-    "translation": "还没",
+    "translation": "再见啦～",
     "index": 2163
   },
   {
     "key": "B2W2_messages_script_0609_2164",
     "original": "またね",
-    "translation": "还没",
+    "translation": "再见啦～",
     "index": 2164
   },
   {
@@ -13106,7 +13106,7 @@
   {
     "key": "B2W2_messages_script_0609_2184",
     "original": "：",
-    "translation": "\n“",
+    "translation": "：",
     "index": 2184
   },
   {

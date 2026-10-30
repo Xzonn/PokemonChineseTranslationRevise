@@ -26,7 +26,7 @@
   {
     "key": "BW_messages_script_0162_0004",
     "original": "ためしのいわが　ある……\\f\n\n[0102,0000]に\nこわさせて　みますか？",
-    "translation": "有一块试炼之岩……\\f\n\n想让[0102,0000]\n破坏它吗？",
+    "translation": "有块试炼之岩……\\f\n\n要让[0102,0000]\n击碎吗？",
     "index": 4
   },
   {
@@ -38,13 +38,13 @@
   {
     "key": "BW_messages_script_0162_0006",
     "original": "ためしのいわが　ある……",
-    "translation": "有一块试炼之岩……",
+    "translation": "有块试炼之岩……",
     "index": 6
   },
   {
     "key": "BW_messages_script_0162_0007",
     "original": "このさき　ヤグルマのもり\n……どくけしは　おもちですか？",
-    "translation": "前面是矢车森林……\n你带着解毒药吗？",
+    "translation": "前方是矢车森林……\n你有解毒药吗？",
     "index": 7
   }
 ]

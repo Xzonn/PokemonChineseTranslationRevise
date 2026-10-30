@@ -20,7 +20,7 @@
   {
     "key": "B2W2_messages_common_0304_0003",
     "original": "[BD02]『　ゴーストイレイザー　ほうこくしょ\n\n[BD02]ファイル　Ｎｏ．００３\n\n[BD02]　コードネーム：[0102,0000]　』",
-    "translation": "[BD02]『　ｇｈｏｓｔ　ｅｒａｓｅｒ报告书\n\n[BD02]Ｎｏ．００３\n\n[BD02]　代号：[0102,0000]　』",
+    "translation": "[BD02]“　ｇｈｏｓｔ　ｅｒａｓｅｒ报告书\n\n[BD02]Ｎｏ．００３\n\n[BD02]　代号：[0102,0000]　”",
     "index": 3
   },
   {
@@ -50,13 +50,13 @@
   {
     "key": "B2W2_messages_common_0304_0008",
     "original": "なし",
-    "translation": "なし",
+    "translation": "无",
     "index": 8
   },
   {
     "key": "B2W2_messages_common_0304_0009",
     "original": "なし",
-    "translation": "なし",
+    "translation": "无",
     "index": 9
   },
   {
@@ -80,7 +80,7 @@
   {
     "key": "B2W2_messages_common_0304_0013",
     "original": "[BD02]『　ゴーストイレイザー　ほうこくしょ\n\n[BD02]ファイル　Ｎｏ．００３\n\n[BD02]　コードネーム：[0102,0000]　』",
-    "translation": "[BD02]『　ｇｈｏｓｔ　ｅｒａｓｅｒ报告书\n\n[BD02]Ｎｏ．００３\n\n[BD02]　代号：[0102,0000]　』",
+    "translation": "[BD02]“　ｇｈｏｓｔ　ｅｒａｓｅｒ报告书\n\n[BD02]Ｎｏ．００３\n\n[BD02]　代号：[0102,0000]　”",
     "index": 13
   },
   {
@@ -110,19 +110,19 @@
   {
     "key": "B2W2_messages_common_0304_0018",
     "original": "なし",
-    "translation": "なし",
+    "translation": "无",
     "index": 18
   },
   {
     "key": "B2W2_messages_common_0304_0019",
     "original": "なし",
-    "translation": "なし",
+    "translation": "无",
     "index": 19
   },
   {
     "key": "B2W2_messages_common_0304_0020",
     "original": "なし",
-    "translation": "なし",
+    "translation": "无",
     "index": 20
   }
 ]

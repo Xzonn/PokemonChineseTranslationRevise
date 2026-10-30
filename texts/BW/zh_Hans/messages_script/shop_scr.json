@@ -2,19 +2,19 @@
   {
     "key": "BW_messages_script_0424_0000",
     "original": "ようこそ！\nおかいもの　ですね？",
-    "translation": "您好！\n您要买东西吗？",
+    "translation": "欢迎光临！\n请问您有什么需要？",
     "index": 0
   },
   {
     "key": "BW_messages_script_0424_0001",
     "original": "わざマシン　うりばへ　ようこそ！\nおかいもの　ですね？",
-    "translation": "欢迎来到招式学习器卖场！\n您要买东西吗？",
+    "translation": "欢迎光临招式学习器卖场！\n请问您需要什么？",
     "index": 1
   },
   {
     "key": "BW_messages_script_0424_0002",
     "original": "その　ほかに　わたしどもで\nなにか　おちからに　なれることは？",
-    "translation": "还有什么\n我们能为您效劳的吗？",
+    "translation": "其他还有什么\n可以帮到您的吗？",
     "index": 2
   },
   {
@@ -44,19 +44,19 @@
   {
     "key": "BW_messages_script_0424_0007",
     "original": "なんでもないです",
-    "translation": "什么也不做",
+    "translation": "没什么",
     "index": 7
   },
   {
     "key": "BW_messages_script_0424_0008",
     "original": "ようこそ！\nポイント　ひきかえ　コーナーへ！\\f\n\nＢＰと　けいひんを\nこうかん　しますか？",
-    "translation": "您好！\n这里是点数兑换柜台！\\f\n\n要用ＢＰ兑换\n奖品吗？",
+    "translation": "欢迎光临！\n这里是点数兑换处！\\f\n要用ＢＰ换奖品吗？",
     "index": 8
   },
   {
     "key": "BW_messages_script_0424_0009",
     "original": "ＢＰを　ためて\nまた　おこしくださいね！",
-    "translation": "请下次攒够ＢＰ后\n再来哦！",
+    "translation": "储存好ＢＰ再来吧！",
     "index": 9
   }
 ]

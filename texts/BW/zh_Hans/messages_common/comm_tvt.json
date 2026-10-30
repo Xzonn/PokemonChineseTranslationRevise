@@ -20,13 +20,13 @@
   {
     "key": "BW_messages_common_0027_0003",
     "original": "らくがきツールを　つかう",
-    "translation": "使用涂鸦工具",
+    "translation": "使用涂鸦功能",
     "index": 3
   },
   {
     "key": "BW_messages_common_0027_0004",
     "original": "がぞうを　とめる",
-    "translation": "停止画面",
+    "translation": "停止画像",
     "index": 4
   },
   {
@@ -38,25 +38,25 @@
   {
     "key": "BW_messages_common_0027_0006",
     "original": "ペンサイズを　へんこう",
-    "translation": "更改笔的大小",
+    "translation": "改变画笔大小",
     "index": 6
   },
   {
     "key": "BW_messages_common_0027_0007",
     "original": "いろを　スポイト",
-    "translation": "提取颜色",
+    "translation": "取色",
     "index": 7
   },
   {
     "key": "BW_messages_common_0027_0008",
     "original": "けしゴムに　へんこう",
-    "translation": "使用橡皮擦",
+    "translation": "切换至橡皮",
     "index": 8
   },
   {
     "key": "BW_messages_common_0027_0009",
     "original": "らくがきツールを　とじる",
-    "translation": "关闭涂鸦工具",
+    "translation": "关闭涂鸦功能",
     "index": 9
   },
   {
@@ -104,13 +104,13 @@
   {
     "key": "BW_messages_common_0027_0017",
     "original": "ともだちを　えらんでください",
-    "translation": "请选择好友",
+    "translation": "请选择朋友",
     "index": 17
   },
   {
     "key": "BW_messages_common_0027_0018",
     "original": "ともだちを　よびだす",
-    "translation": "邀请好友",
+    "translation": "呼叫朋友",
     "index": 18
   },
   {
@@ -122,85 +122,85 @@
   {
     "key": "BW_messages_common_0027_0020",
     "original": "ともだちを　よびだしちゅう！",
-    "translation": "正在邀请好友！",
+    "translation": "正在呼叫朋友！",
     "index": 20
   },
   {
     "key": "BW_messages_common_0027_0021",
     "original": "ともだちを　よびだしちゅう・",
-    "translation": "正在邀请好友・",
+    "translation": "正在呼叫朋友・",
     "index": 21
   },
   {
     "key": "BW_messages_common_0027_0022",
     "original": "ともだちを　よびだしちゅう・・",
-    "translation": "正在邀请好友・・",
+    "translation": "正在呼叫朋友・・",
     "index": 22
   },
   {
     "key": "BW_messages_common_0027_0023",
     "original": "ともだちを　よびだしちゅう・・・",
-    "translation": "正在邀请好友・・・",
+    "translation": "正在呼叫朋友・・・",
     "index": 23
   },
   {
     "key": "BW_messages_common_0027_0024",
     "original": "せつぞくちゅう！",
-    "translation": "正在连接！",
+    "translation": "连接中！",
     "index": 24
   },
   {
     "key": "BW_messages_common_0027_0025",
     "original": "せつぞくちゅう・",
-    "translation": "正在连接・",
+    "translation": "连接中・",
     "index": 25
   },
   {
     "key": "BW_messages_common_0027_0026",
     "original": "せつぞくちゅう・・",
-    "translation": "正在连接・・",
+    "translation": "连接中・・",
     "index": 26
   },
   {
     "key": "BW_messages_common_0027_0027",
     "original": "せつぞくちゅう・・・",
-    "translation": "正在连接・・・",
+    "translation": "连接中・・・",
     "index": 27
   },
   {
     "key": "BW_messages_common_0027_0028",
     "original": "ともだちを　さがしています！",
-    "translation": "正在搜索好友！",
+    "translation": "正在寻找朋友！",
     "index": 28
   },
   {
     "key": "BW_messages_common_0027_0029",
     "original": "ともだちを　さがしています・",
-    "translation": "正在搜索好友・",
+    "translation": "正在寻找朋友・",
     "index": 29
   },
   {
     "key": "BW_messages_common_0027_0030",
     "original": "ともだちを　さがしています・・",
-    "translation": "正在搜索好友・・",
+    "translation": "正在寻找朋友・・",
     "index": 30
   },
   {
     "key": "BW_messages_common_0027_0031",
     "original": "ともだちを　さがしています・・・",
-    "translation": "正在搜索好友・・・",
+    "translation": "正在寻找朋友・・・",
     "index": 31
   },
   {
     "key": "BW_messages_common_0027_0032",
     "original": "ライブキャスターを\nしゅうりょう　しますか？",
-    "translation": "要关闭即时通讯器吗？",
+    "translation": "要关闭\n即时通讯器吗？",
     "index": 32
   },
   {
     "key": "BW_messages_common_0027_0033",
     "original": "リーダーが　やめると　かいさんに\nなりますが　よろしいですか？",
-    "translation": "放弃担任队长的话，队伍将会解散。\n确定吗？",
+    "translation": "组长如果退出，群组将会解散。\n确定要退出吗？",
     "index": 33
   },
   {
@@ -218,31 +218,31 @@
   {
     "key": "BW_messages_common_0027_0036",
     "original": "リーダーが　しゅうりょうしたので　\nかいさんします",
-    "translation": "因放弃了担任队长职位，\n队伍解散了。",
+    "translation": "由于队长离开，\n队伍已解散。",
     "index": 36
   },
   {
     "key": "BW_messages_common_0027_0037",
     "original": "あいてが　しゅうりょうしたので　\nかいさんします",
-    "translation": "由于对方中断的缘故，\n队伍解散了。",
+    "translation": "由于对手离开，\n队伍已解散。",
     "index": 37
   },
   {
     "key": "BW_messages_common_0027_0038",
     "original": "メンバーが　いなくなったので\nしゅうりょうします",
-    "translation": "没有募集到成员，\n队伍解散了。",
+    "translation": "由于队员已离开，\n就此结束。",
     "index": 38
   },
   {
     "key": "BW_messages_common_0027_0039",
     "original": "よびだしに　しっぱいしました",
-    "translation": "邀请失败了。",
+    "translation": "呼唤失败。",
     "index": 39
   },
   {
     "key": "BW_messages_common_0027_0040",
     "original": "せつぞくに　しっぱいしました",
-    "translation": "连接失败了。",
+    "translation": "连接失败。",
     "index": 40
   },
   {
@@ -254,7 +254,7 @@
   {
     "key": "BW_messages_common_0027_0042",
     "original": "あいての　しゅうりょうを　まっています",
-    "translation": "正在等待对方结束。",
+    "translation": "正在等待对方结束……",
     "index": 42
   }
 ]

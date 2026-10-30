@@ -2,7 +2,7 @@
   {
     "key": "B2W2_messages_common_0046_0000",
     "original": "そのまま　おまちください",
-    "translation": "请稍等片刻。",
+    "translation": "请稍等。",
     "index": 0
   },
   {
@@ -20,7 +20,7 @@
   {
     "key": "B2W2_messages_common_0046_0003",
     "original": "おまけエリアに　とまったので\n[0109,0000]を　もらった！",
-    "translation": "在附加区域驻留得到了\n[0109,0000]！",
+    "translation": "停在了奖励区域，获得了\n[0109,0000]！",
     "index": 3
   },
   {
@@ -32,49 +32,49 @@
   {
     "key": "B2W2_messages_common_0046_0005",
     "original": "つうしん　たいきちゅう　です\nしばらく　おまちください",
-    "translation": "通信待机中，\n请稍等。",
+    "translation": "正在等待连接……\n请稍等片刻。",
     "index": 5
   },
   {
     "key": "B2W2_messages_common_0046_0006",
     "original": "つごうのつかない　メンバーがいたので\nぐるぐるこうかんを　ちゅうし　します",
-    "translation": "有无法到来的成员，\n团团转交换中止了。",
+    "translation": "有成员无法参加，\n转圈圈交换中止。",
     "index": 6
   },
   {
     "key": "B2W2_messages_common_0046_0007",
     "original": "リーダーの　つごうが　つかないので\nぐるぐるこうかんを　ちゅうし　します",
-    "translation": "队长有急事，\n团团转交换中止了。",
+    "translation": "队长目前无法参加，\n转圈圈交换中止。",
     "index": 7
   },
   {
     "key": "B2W2_messages_common_0046_0008",
     "original": "つうしんエラーが　はっせい　しました\nぐるぐるこうかんを　ちゅうし　します",
-    "translation": "发生了通信故障，\n团团转交换中止了。",
+    "translation": "发生连接错误，\n转圈圈交换中止。",
     "index": 8
   },
   {
     "key": "B2W2_messages_common_0046_0009",
     "original": "じかんぎれのため　しめきられました\nぐるぐるこうかんを　ちゅうし　します",
-    "translation": "时间超时，\n团团转交换中止了。",
+    "translation": "由于超时，转圈圈交换\n中止。",
     "index": 9
   },
   {
     "key": "B2W2_messages_common_0046_0010",
     "original": "つうしん　たいきちゅう　です\nしばらく　おまちください",
-    "translation": "通信待机中，\n请稍等。",
+    "translation": "正在等待连接……\n请稍等片刻。",
     "index": 10
   },
   {
     "key": "B2W2_messages_common_0046_0011",
     "original": "ポケモンレポートに　かきこんでいます\nでんげんを　きらないでください",
-    "translation": "正在写入到宝可梦记录，\n请不要切断电源。",
+    "translation": "正在写入宝可梦记录……\n请勿切断电源。",
     "index": 11
   },
   {
     "key": "B2W2_messages_common_0046_0012",
     "original": "こうかんできない　タマゴが　あるので\nぐるぐるこうかんを　ちゅうし　します",
-    "translation": "有无法交换的蛋，\n团团转交换中止了。",
+    "translation": "存在无法交换的蛋，\n转圈圈交换中止。",
     "index": 12
   }
 ]

@@ -20,7 +20,7 @@
   {
     "key": "BW_messages_common_0010_0003",
     "original": "プレイじかん",
-    "translation": "游玩时间",
+    "translation": "游戏时间",
     "index": 3
   },
   {
@@ -80,49 +80,49 @@
   {
     "key": "BW_messages_common_0010_0013",
     "original": "すれちがったじかん　ＡＭ[0201,0000]：[0201,0001]",
-    "translation": "瞬缘连接的时间ＡＭ[0201,0000]:[0201,0001]",
+    "translation": "瞬缘连接时间　ＡＭ[0201,0000]:[0201,0001]",
     "index": 13
   },
   {
     "key": "BW_messages_common_0010_0014",
     "original": "すれちがったじかん　ＰＭ[0201,0000]：[0201,0001]",
-    "translation": "瞬缘连接的时间ＰＭ[0201,0000]:[0201,0001]",
+    "translation": "瞬缘连接时间　ＰＭ[0201,0000]:[0201,0001]",
     "index": 14
   },
   {
     "key": "BW_messages_common_0010_0015",
     "original": "やせいの　[0101,0000]と\nせんとうちゅう　です",
-    "translation": "正在和野生的[0101,0000]对战中。",
+    "translation": "正在和野生的[0101,0000]\n进行对战。",
     "index": 15
   },
   {
     "key": "BW_messages_common_0010_0016",
     "original": "とくべつな　ポケモンと\nせんとうちゅう　です",
-    "translation": "正在和特殊的宝可梦对战中。",
+    "translation": "正在和特殊的宝可梦\n进行对战。",
     "index": 16
   },
   {
     "key": "BW_messages_common_0010_0017",
     "original": "[010E,0000]の　[0100,0001]と\nたいせんちゅう　です",
-    "translation": "正在和[010E,0000]的[0100,0001]对战中。",
+    "translation": "正在和[010E,0000][0100,0001]\n进行对战。",
     "index": 17
   },
   {
     "key": "BW_messages_common_0010_0018",
     "original": "ジムリーダーと\nたいせんちゅう　です",
-    "translation": "正在和道馆馆主对战中。",
+    "translation": "正在和道馆馆主\n进行对战。",
     "index": 18
   },
   {
     "key": "BW_messages_common_0010_0019",
     "original": "とくべつな　トレーナーと\nたいせんちゅう　です",
-    "translation": "正在和特别的训练家对战中。",
+    "translation": "正在和特别的训练家\n进行对战。",
     "index": 19
   },
   {
     "key": "BW_messages_common_0010_0020",
     "original": "[0105,0000]を\nいどうちゅう　です",
-    "translation": "正在前往[0105,0000]。",
+    "translation": "正在前往\n[0105,0000]。",
     "index": 20
   }
 ]

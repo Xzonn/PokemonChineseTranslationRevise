@@ -116,7 +116,7 @@
   {
     "key": "BW_messages_common_0164_0019",
     "original": "ポケモンに　ついて　みんなのかんそうを\nくわしく　ちょうさします",
-    "translation": "详细调查大家\n对宝可梦的感想是怎么样的",
+    "translation": "详细调查大家关于宝可梦的感想",
     "index": 19
   },
   {
@@ -128,37 +128,37 @@
   {
     "key": "BW_messages_common_0164_0021",
     "original": "・おとこと　おんな　どっち？",
-    "translation": "・是男孩子还是女孩子？",
+    "translation": "・是男还是女？",
     "index": 21
   },
   {
     "key": "BW_messages_common_0164_0022",
     "original": "・たいせんとこうかん　どっちがすき？",
-    "translation": "・喜欢对战还是交换呢？",
+    "translation": "・喜欢对战还是交换？",
     "index": 22
   },
   {
     "key": "BW_messages_common_0164_0023",
     "original": "・とかいと　いなか　すむなら？",
-    "translation": "・喜欢住在城市还是乡村？",
+    "translation": "・喜欢住在都市还是乡村？",
     "index": 23
   },
   {
     "key": "BW_messages_common_0164_0024",
     "original": "・あいてを　えらぶなら　どっち？",
-    "translation": "・选择对手的话会选哪种？",
+    "translation": "・希望选择哪边作为对手？",
     "index": 24
   },
   {
     "key": "BW_messages_common_0164_0025",
     "original": "・ほしいものは　どっち？",
-    "translation": "・想要的是哪一个？",
+    "translation": "・想要的是哪边？",
     "index": 25
   },
   {
     "key": "BW_messages_common_0164_0026",
     "original": "・あいてに　もとめるものは？",
-    "translation": "・想从对手身上得到的是？",
+    "translation": "・希望对方拥有的是？",
     "index": 26
   },
   {
@@ -170,7 +170,7 @@
   {
     "key": "BW_messages_common_0164_0028",
     "original": "・さいしょにえらんだ　ポケモンは？",
-    "translation": "・最开始选择的宝可梦是哪一只？",
+    "translation": "・最开始选择的宝可梦是？",
     "index": 28
   },
   {
@@ -188,7 +188,7 @@
   {
     "key": "BW_messages_common_0164_0031",
     "original": "・じぶんにとって　だいじなのは？",
-    "translation": "・对自己来说重要的是什么呢？",
+    "translation": "・对自己来说重要的是什么？",
     "index": 31
   },
   {
@@ -212,7 +212,7 @@
   {
     "key": "BW_messages_common_0164_0035",
     "original": "・ポケモンの　おもしろいところは？",
-    "translation": "・宝可梦有趣的地方是？",
+    "translation": "・宝可梦的哪方面最有趣？",
     "index": 35
   },
   {
@@ -236,7 +236,7 @@
   {
     "key": "BW_messages_common_0164_0039",
     "original": "・きゅうじつは　なにをしてる？",
-    "translation": "・节假日都在做些什么呢？",
+    "translation": "・假期都在做什么？",
     "index": 39
   },
   {
@@ -272,25 +272,25 @@
   {
     "key": "BW_messages_common_0164_0045",
     "original": "・どんな　しゅみを　もってる？",
-    "translation": "・你的兴趣爱好是？",
+    "translation": "・有什么样的兴趣？",
     "index": 45
   },
   {
     "key": "BW_messages_common_0164_0046",
     "original": "・どんな　しごとを　してる？",
-    "translation": "・目前在做什么样的工作呢？",
+    "translation": "・在做什么工作？",
     "index": 46
   },
   {
     "key": "BW_messages_common_0164_0047",
     "original": "・どのジムリーダーが　すき？",
-    "translation": "・喜欢哪一位道馆馆主？",
+    "translation": "・喜欢哪个道馆馆主？",
     "index": 47
   },
   {
     "key": "BW_messages_common_0164_0048",
     "original": "・すきな　ポケモンの　タイプは？",
-    "translation": "・喜欢哪种属性的宝可梦？",
+    "translation": "・喜欢什么属性的宝可梦？",
     "index": 48
   },
   {
@@ -308,49 +308,49 @@
   {
     "key": "BW_messages_common_0164_0051",
     "original": "おとこと　おんな　どっちが　おおい？\nをあつめた　アンケート",
-    "translation": "“男性和女性\n哪边更多”的调查",
+    "translation": "关于“男性和女性哪边更多”\n的调查",
     "index": 51
   },
   {
     "key": "BW_messages_common_0164_0052",
     "original": "ポケモンで　たいせんと　こうかんの\nどちらがすき？　をあつめた　アンケート",
-    "translation": "“你喜欢宝可梦对战\n还是交换”的调查",
+    "translation": "关于“你喜欢宝可梦对战\n还是交换”的调查",
     "index": 52
   },
   {
     "key": "BW_messages_common_0164_0053",
     "original": "とかいの　くらしと　いなかの　くらし\nどちらがすき？　をあつめた　アンケート",
-    "translation": "“你喜欢城市生活\n还是乡村生活？”的调查",
+    "translation": "关于“喜欢在城市里生活还是\n在乡村里生活”的调查",
     "index": 53
   },
   {
     "key": "BW_messages_common_0164_0054",
     "original": "あたまがいいひとと　うんどうができるひと\nえらぶなら　どちらをえらぶ？　のアンケート",
-    "translation": "“你会选头脑聪明的人\n还是擅长运动的人”的调查",
+    "translation": "关于“你会选择头脑明晰的人还是\n擅长运动的人”的调查",
     "index": 54
   },
   {
     "key": "BW_messages_common_0164_0055",
     "original": "じかんと　おかね　すきなだけ　もらえるなら\nどちらをえらぶ？　のアンケート",
-    "translation": "“如果时间和金钱要多少有多少\n你会选哪个呢”的调查",
+    "translation": "关于“如果是无限的话，你会选择时间\n还是金钱”的调查",
     "index": 55
   },
   {
     "key": "BW_messages_common_0164_0056",
     "original": "がいけんのよいひとと　こころがきれいなひと\nえらぶなら　どちらをえらぶ？　のアンケート",
-    "translation": "“你会选外表漂亮的人\n还是内心善良的人呢”的调查",
+    "translation": "关于“你会选择外表漂亮的人还是\n内心善良的人”的调查",
     "index": 56
   },
   {
     "key": "BW_messages_common_0164_0057",
     "original": "みんなは　どんなポケモンが　すき？\nをあつめた　アンケート",
-    "translation": "“大家喜欢\n什么样的宝可梦”的调查",
+    "translation": "关于“大家喜欢什么样的宝可梦”\n的调查",
     "index": 57
   },
   {
     "key": "BW_messages_common_0164_0058",
     "original": "たびのはじめに　えらんだ　ポケモンは　\nどのポケモン？　のアンケート",
-    "translation": "“大家最开始选择的是\n哪一只宝可梦”的调查",
+    "translation": "关于“大家最开始选择的是\n哪一只宝可梦”的调查",
     "index": 58
   },
   {
@@ -368,7 +368,7 @@
   {
     "key": "BW_messages_common_0164_0061",
     "original": "じぶんにとって　たいせつなのは　かぞく？\nともだち？　それとも　じぶん？　のアンケート",
-    "translation": "“对自己来说最重要的是\n家人、朋友还是自己呢”的调查",
+    "translation": "关于“对于自己来说最重要的是家人？\n朋友？还是自己？”的调查",
     "index": 61
   },
   {
@@ -386,13 +386,13 @@
   {
     "key": "BW_messages_common_0164_0064",
     "original": "みんなの　すきなひとは\nどんな　タイプのひと？　のアンケート",
-    "translation": "“大家喜欢\n什么类型的人”的调查",
+    "translation": "关于“大家喜欢什么类型的人”\n的调查",
     "index": 64
   },
   {
     "key": "BW_messages_common_0164_0065",
     "original": "ポケットモンスターの　どんなぶぶんが\nおもしろい？　をあつめた　アンケート",
-    "translation": "“大家觉得宝可梦\n有趣在什么地方”的调查",
+    "translation": "关于“大家觉得宝可梦\n有趣在哪里”的调查",
     "index": 65
   },
   {
@@ -416,25 +416,25 @@
   {
     "key": "BW_messages_common_0164_0069",
     "original": "きゅうじつは　どんなことをしている？\nをあつめた　アンケート",
-    "translation": "“大家节假日\n都在些做什么呢”的调查",
+    "translation": "关于“在假期里都在\n做些什么？”的调查",
     "index": 69
   },
   {
     "key": "BW_messages_common_0164_0070",
     "original": "みんなの　すきな　おんがくは\nどんな　おんがく？　をあつめた　アンケート",
-    "translation": "“大家喜欢\n什么样的音乐”的调查",
+    "translation": "关于“大家喜欢的音乐是\n什么样的音乐”的调查",
     "index": 70
   },
   {
     "key": "BW_messages_common_0164_0071",
     "original": "みんなの　すきな　ＴＶばんぐみは\nどんな　ばんぐみ？　をあつめた　アンケート",
-    "translation": "“大家喜欢\n什么样的电视节目”的调查",
+    "translation": "关于“大家都喜欢看什么电视节目”\n的调查",
     "index": 71
   },
   {
     "key": "BW_messages_common_0164_0072",
     "original": "みんなの　すきな　えいがは\nどんな　えいが？　をあつめた　アンケート",
-    "translation": "“大家喜欢\n什么样的电影”的调查",
+    "translation": "关于“大家喜欢看什么样的电影”\n的调查",
     "index": 72
   },
   {
@@ -452,13 +452,13 @@
   {
     "key": "BW_messages_common_0164_0075",
     "original": "みんなは　どんなことを　しゅみにしている？\nをあつめた　アンケート",
-    "translation": "“大家有什么样的\n兴趣爱好呢？”的调查",
+    "translation": "关于“大家对什么事情感兴趣”\n的调查",
     "index": 75
   },
   {
     "key": "BW_messages_common_0164_0076",
     "original": "みんなは　どんなことを　しごとにしている？\nをあつめた　アンケート",
-    "translation": "“大家在做\n什么样的工作呢？”的调查",
+    "translation": "关于“大家都是从事什么工作的”\n调查",
     "index": 76
   },
   {
@@ -470,7 +470,7 @@
   {
     "key": "BW_messages_common_0164_0078",
     "original": "ポケモンの　どのタイプが　すき？\nをあつめた　アンケート",
-    "translation": "“大家喜欢\n什么属性的宝可梦呢？”的调查",
+    "translation": "关于“大家喜欢什么属性的宝可梦”\n的调查",
     "index": 78
   },
   {

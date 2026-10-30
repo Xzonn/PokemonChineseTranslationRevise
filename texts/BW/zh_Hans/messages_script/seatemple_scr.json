@@ -2,13 +2,13 @@
   {
     "key": "BW_messages_script_0422_0000",
     "original": "カチッ！\\f\nスイッチのような　おとが　ひびいた",
-    "translation": "咔嚓！\\f\n响起了打开开关那样的声音。",
+    "translation": "咔嚓！\\f\n开关一样的声音响起。",
     "index": 0
   },
   {
     "key": "BW_messages_script_0422_0001",
     "original": "とおくで　にぶい　おとが　した",
-    "translation": "远处响起了微弱的声音。",
+    "translation": "远远传来沉闷的声音。",
     "index": 1
   },
   {
@@ -20,19 +20,19 @@
   {
     "key": "BW_messages_script_0422_0003",
     "original": "にぶい　おとが　ちかい！",
-    "translation": "微弱的声音靠近了！",
+    "translation": "身边有闷声！",
     "index": 3
   },
   {
     "key": "BW_messages_script_0422_0004",
     "original": "すいりゅう　だ！",
-    "translation": "是水流！",
+    "translation": "是水！",
     "index": 4
   },
   {
     "key": "BW_messages_script_0422_0005",
     "original": "かべが　うごき\nさきに　すすめるように　なった！",
-    "translation": "墙壁移动了，\n可以继续前进了！",
+    "translation": "墙壁动了，\n可以前进了！",
     "index": 5
   }
 ]

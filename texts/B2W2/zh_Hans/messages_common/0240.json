@@ -2,7 +2,7 @@
   {
     "key": "B2W2_messages_common_0240_0000",
     "original": "スーツアクトレス",
-    "translation": "特摄演员",
+    "translation": "特摄女演员",
     "index": 0
   },
   {
@@ -20,7 +20,7 @@
   {
     "key": "B2W2_messages_common_0240_0003",
     "original": "あかいきり『ゴポポ……　ゴポッ！",
-    "translation": "红雾：咕噜噜……咕噜！",
+    "translation": "红色的雾：咕噜噜……咕噜！",
     "index": 3
   },
   {
@@ -38,7 +38,7 @@
   {
     "key": "B2W2_messages_common_0240_0006",
     "original": "あかいきり『ゴポポッ！　ゴプポッツ！",
-    "translation": "红雾：咕噜噜！咕噜！",
+    "translation": "红色的雾：咕噜噜！咕噜！",
     "index": 6
   },
   {
@@ -50,13 +50,13 @@
   {
     "key": "B2W2_messages_common_0240_0008",
     "original": "あかいきり『ゴポプッ……",
-    "translation": "红雾：咕噜……",
+    "translation": "红色的雾：咕噜……",
     "index": 8
   },
   {
     "key": "B2W2_messages_common_0240_0009",
     "original": "あかいきり『ゴポッ！　ゴポッ！！",
-    "translation": "红雾：咕噜！咕噜！！",
+    "translation": "红色的雾：咕噜！咕噜！！",
     "index": 9
   },
   {
@@ -68,7 +68,7 @@
   {
     "key": "B2W2_messages_common_0240_0011",
     "original": "あかいきり『ゴポポ……",
-    "translation": "红雾：咕噜噜……",
+    "translation": "红色的雾：咕噜噜……",
     "index": 11
   },
   {
@@ -80,7 +80,7 @@
   {
     "key": "B2W2_messages_common_0240_0013",
     "original": "あかいきり『ゴポプッ……",
-    "translation": "红雾：咕噜……",
+    "translation": "红色的雾：咕噜……",
     "index": 13
   },
   {
@@ -92,13 +92,13 @@
   {
     "key": "B2W2_messages_common_0240_0015",
     "original": "あかいきり『ゴポポポポポ……",
-    "translation": "红雾：咕噜噜噜噜噜……",
+    "translation": "红色的雾：咕噜噜噜噜噜……",
     "index": 15
   },
   {
     "key": "B2W2_messages_common_0240_0016",
     "original": "[0100,0001]『あ……う……",
-    "translation": "[0100,0001]：啊……唔……",
+    "translation": "[0100,0001]：啊……呜……",
     "index": 16
   },
   {
@@ -188,7 +188,7 @@
   {
     "key": "B2W2_messages_common_0240_0031",
     "original": "ひとがた『グオオ！　ギャーッス！",
-    "translation": "人型：嘎喔喔！嘎嘶！",
+    "translation": "人型：咕喔！嘎嘶！",
     "index": 31
   },
   {
@@ -302,7 +302,7 @@
   {
     "key": "B2W2_messages_common_0240_0050",
     "original": "ひとがたを　げきたいし\nぶじ　ひとだすけに　せいこうした\\r\n\n[0100,0001]\\f\n\nぜつぼうてきな　じょうきょうで\nわずかな　きぼうを　みいだした\\r\n\nかれを　まつ　ものとは……？\\f\n\nいまだ　きりは　はれないが\nよあけは　ちかい……",
-    "translation": "[0100,0001]击退了人型怪物，\n成功地救出了一个人。\\r\n\n在绝望中\n看到了一丝希望，\\r\n\n她在等待着什么……？\\f\n\n虽然雾还没有散去，\n但黎明将至……",
+    "translation": "[0100,0001]击退了人型怪物，\n成功地救出了一个人。\\r\n\n在绝望中\\r\n\n看到了一丝希望，\\r\n\n她在等待着什么……？\\f\n\n虽然雾还没有散去，\n但黎明将至……",
     "index": 50
   },
   {

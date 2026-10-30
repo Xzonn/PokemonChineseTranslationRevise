@@ -8,7 +8,7 @@
   {
     "key": "B2W2_messages_script_0430_0001",
     "original": "るなーん",
-    "translation": "噜吶！",
+    "translation": "露娜～嗯！",
     "index": 1
   },
   {
@@ -38,25 +38,25 @@
   {
     "key": "B2W2_messages_script_0430_0006",
     "original": "[BE09,0002]ありが……\\f\n\nえっ？\nそっか……\\f\n\nおいしいみずが　ないと……\nこれいじょう　はしを　はしれない[BE09,0000]",
-    "translation": "[BE09,0002]谢谢……\\f\n\n哎？\n是吗……\\f\n\n没有美味之水……\n就没办法再跑了。[BE09,0000]",
+    "translation": "[BE09,0002]谢谢……\\f\n\n哎？\n是吗……\\f\n\n没有美味之水……\n那就没办法再跑了。[BE09,0000]",
     "index": 6
   },
   {
     "key": "B2W2_messages_script_0430_0007",
     "original": "おじさん『ぼっちゃん！\nあ・な・た・だけに…！\\r\n\nいい　おはなしが　ありまして\\f\n\nひみつの　ポケモン　コイキングが\nなんと　たったの　５００円！\\r\n\nどうだい　かうかね？",
-    "translation": "大叔：这位小少爷！\n就・告・诉・你一人…！\\r\n\n一个很好的买卖。\\f\n\n神秘宝可梦鲤鱼王\n只需要５００元！\\r\n\n怎么样，要买吗？",
+    "translation": "大叔：这位小少爷！\n就・告・诉・你一人…！\\r\n\n一个很好的买卖。\\f\n\n神秘宝可梦鲤鱼王\n只需要$５００！\\r\n\n怎么样，要买吗？",
     "index": 7
   },
   {
     "key": "B2W2_messages_script_0430_0008",
     "original": "おじさん『じょうちゃん！\nあ・な・た・だけに…！\\r\n\nいい　おはなしが　ありまして\\f\n\nひみつの　ポケモン　コイキングが\nなんと　たったの　５００円！\\r\n\nどうだい　かうかね？",
-    "translation": "大叔：这位大小姐！\n就・告・诉・你一人…！\\r\n\n一个很好的买卖。\\f\n\n神秘宝可梦鲤鱼王\n只需要５００元！\\r\n\n怎么样，要买吗？",
+    "translation": "大叔：这位大小姐！\n就・告・诉・你一人…！\\r\n\n一个很好的买卖。\\f\n\n神秘宝可梦鲤鱼王\n只需要$５００！\\r\n\n怎么样，要买吗？",
     "index": 8
   },
   {
     "key": "B2W2_messages_script_0430_0009",
     "original": "[0100,0000]は　コイキングを\n５００円も　だして　かった！",
-    "translation": "[0100,0000]拿出了５００元，\n买到了鲤鱼王！",
+    "translation": "[0100,0000]为买鲤鱼王\n居然掏出了$５００！",
     "index": 9
   },
   {
@@ -68,25 +68,25 @@
   {
     "key": "B2W2_messages_script_0430_0011",
     "original": "おかね　たりない　みたいだねえ",
-    "translation": "你的钱好像不够啊。",
+    "translation": "你的钱好像不够啊！",
     "index": 11
   },
   {
     "key": "B2W2_messages_script_0430_0012",
     "original": "ポケモン　いっぱいで　もてないな",
-    "translation": "你的宝可梦好像满了啊。",
+    "translation": "你的宝可梦好像满了，拿不下了。",
     "index": 12
   },
   {
     "key": "B2W2_messages_script_0430_0013",
     "original": "そお　ざんねんだねえ…",
-    "translation": "是吗，真是遗憾…",
+    "translation": "是吗，真是遗憾……",
     "index": 13
   },
   {
     "key": "B2W2_messages_script_0430_0014",
     "original": "おじさん『そうそう　ポケモンの\nへんぴんは　おことわり　だからな",
-    "translation": "大叔：啊对了，宝可梦一旦售出\n概不退货。",
+    "translation": "大叔：对了对了！\n宝可梦是不能退货的喔！",
     "index": 14
   },
   {

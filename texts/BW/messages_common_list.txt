@@ -90,7 +90,6 @@
 90	BW	messages_common/place_name_out.txt
 91	BW	messages_common/place_name_per.txt
 92	BW	messages_common/place_name_spe.txt
-137	BW	messages_common/pms_abc44.txt
 138	BW	messages_common/pms_category.txt
 139	BW	messages_common/pms_input.txt
 140	HGSS	pms_input_button.txt
@@ -129,7 +128,6 @@
 173	BW	messages_common/shortcut_menu.txt
 175	BW	messages_common/snd_test_str.txt
 176	BW	messages_common/sptr_name.txt
-177	BW	messages_common/staff_list_eng.txt
 178	BW	messages_common/staff_list_jp.txt
 179	BW	messages_common/startmenu.txt
 180	BW	messages_common/status.txt
@@ -189,11 +187,6 @@
 234	BW	messages_common/zkn.txt
 235	BW	messages_common/zkn_comment_00.txt
 236	BW	messages_common/zkn_comment_01.txt
-237	BW	messages_common/zkn_comment_e.txt
-238	BW	messages_common/zkn_comment_fra.txt
-240	BW	messages_common/zkn_comment_ita.txt
-241	BW	messages_common/zkn_comment_kor.txt
-242	BW	messages_common/zkn_comment_spa.txt
 243	BW	messages_common/zkn_form.txt
 244	BW	messages_common/zkn_height.txt
 257	BW	messages_common/zkn_type.txt

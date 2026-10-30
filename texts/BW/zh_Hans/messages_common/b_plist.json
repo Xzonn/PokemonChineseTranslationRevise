@@ -56,7 +56,7 @@
   {
     "key": "BW_messages_common_0002_0009",
     "original": "どの　ポケモンで　たたかう？",
-    "translation": "要用哪只宝可梦对战？",
+    "translation": "要用哪只宝可梦战斗？",
     "index": 9
   },
   {
@@ -158,19 +158,19 @@
   {
     "key": "BW_messages_common_0002_0026",
     "original": "たたかえない",
-    "translation": "无法对战",
+    "translation": "无法战斗",
     "index": 26
   },
   {
     "key": "BW_messages_common_0002_0027",
     "original": "せんとうちゅう",
-    "translation": "对战中",
+    "translation": "战斗中",
     "index": 27
   },
   {
     "key": "BW_messages_common_0002_0028",
     "original": "たいきちゅう",
-    "translation": "正在等待。",
+    "translation": "正在等待……",
     "index": 28
   },
   {
@@ -200,7 +200,7 @@
   {
     "key": "BW_messages_common_0002_0033",
     "original": "Ｌｖ．",
-    "translation": "Lv．",
+    "translation": "Ｌｖ．",
     "index": 33
   },
   {
@@ -404,7 +404,7 @@
   {
     "key": "BW_messages_common_0002_0067",
     "original": "アピールポイント",
-    "translation": "表演得分",
+    "translation": "魅力点数",
     "index": 67
   },
   {
@@ -416,7 +416,7 @@
   {
     "key": "BW_messages_common_0002_0069",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 69
   },
   {
@@ -518,13 +518,13 @@
   {
     "key": "BW_messages_common_0002_0086",
     "original": "[0102,0000]は\nすでに　せんとうに　でています",
-    "translation": "[0102,0000]\n已经在对战了。",
+    "translation": "[0102,0000]已经在战斗了。",
     "index": 86
   },
   {
     "key": "BW_messages_common_0002_0087",
     "original": "[0102,0000]は　たたかうための\nげんきが　のこっていません！",
-    "translation": "[0102,0000]已没有\n精力再战了！",
+    "translation": "[0102,0000]没有力气战斗了！",
     "index": 87
   },
   {
@@ -536,7 +536,7 @@
   {
     "key": "BW_messages_common_0002_0089",
     "original": "タマゴを\nせんとうに　だすことは　できません",
-    "translation": "无法让蛋出场对战。",
+    "translation": "无法让蛋出场战斗。",
     "index": 89
   },
   {
@@ -554,7 +554,7 @@
   {
     "key": "BW_messages_common_0002_0092",
     "original": "[0102,0000]の　たいりょくが\n[0202,0001]　かいふくした！",
-    "translation": "[0102,0000]的体力\n回复了[0202,0001]！",
+    "translation": "[0102,0000]的体力回复了[0202,0001]！",
     "index": 92
   },
   {
@@ -578,7 +578,7 @@
   {
     "key": "BW_messages_common_0002_0096",
     "original": "[0102,0000]の\nからだの　こおりが　とけた！",
-    "translation": "[0102,0000]\n身体的冰融化了！",
+    "translation": "[0102,0000]身体的冰融化了！",
     "index": 96
   },
   {
@@ -596,7 +596,7 @@
   {
     "key": "BW_messages_common_0002_0099",
     "original": "[0102,0000]は\nけんこうに　なった！",
-    "translation": "[0102,0000]\n变得健康了！",
+    "translation": "[0102,0000]变得健康了！",
     "index": 99
   },
   {
@@ -608,13 +608,13 @@
   {
     "key": "BW_messages_common_0002_0101",
     "original": "[0102,0000]の\nメロメロが　とけた！",
-    "translation": "[0102,0000]的\n着迷状态治愈了！",
+    "translation": "[0102,0000]的着迷状态解除了！",
     "index": 101
   },
   {
     "key": "BW_messages_common_0002_0102",
     "original": "[0102,0000]は\nめを　さました！",
-    "translation": "[0102,0000]\n醒过来了！",
+    "translation": "[0102,0000]醒过来了！",
     "index": 102
   },
   {

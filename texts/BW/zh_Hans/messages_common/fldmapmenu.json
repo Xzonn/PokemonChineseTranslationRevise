@@ -68,7 +68,7 @@
   {
     "key": "BW_messages_common_0035_0011",
     "original": "ポケモンステータスを　せんたくしました",
-    "translation": "选择了宝可梦的状态。",
+    "translation": "选择了宝可梦的能力值。",
     "index": 11
   },
   {
@@ -80,7 +80,7 @@
   {
     "key": "BW_messages_common_0035_0013",
     "original": "トレーナーカードを　せんたくしました",
-    "translation": "选择了训练家卡片。",
+    "translation": "选择了训练家卡。",
     "index": 13
   },
   {
@@ -98,7 +98,7 @@
   {
     "key": "BW_messages_common_0035_0016",
     "original": "ポケモンレポートに　かきこんでいます",
-    "translation": "正在写入记录。",
+    "translation": "正在写入到宝可梦记录中。",
     "index": 16
   },
   {

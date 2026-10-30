@@ -2,13 +2,13 @@
   {
     "key": "BW_messages_script_0314_0000",
     "original": "[0100,0000]は\nパソコンの　スイッチを　いれた！\\f\n",
-    "translation": "[0100,0000]\n打开了电脑开关！\\f\n",
+    "translation": "[0100,0000]\n按下了电脑的开关！\\f\n",
     "index": 0
   },
   {
     "key": "BW_messages_script_0314_0001",
     "original": "どこの　パソコンに　せつぞくして\nつうしん　しますか？",
-    "translation": "连接到哪里的电脑？",
+    "translation": "要连接哪台电脑？",
     "index": 1
   },
   {
@@ -50,7 +50,7 @@
   {
     "key": "BW_messages_script_0314_0008",
     "original": "スイッチをきる",
-    "translation": "关掉电源",
+    "translation": "关闭电源",
     "index": 8
   },
   {
@@ -62,25 +62,25 @@
   {
     "key": "BW_messages_script_0314_0010",
     "original": "でんどういりの\nデータが　こわれています\\f\n\nもういちど　でんどういり　すれば\nだいじょうぶ　です\\f\n",
-    "translation": "进入殿堂的资料已损坏。\\f\n\n再次进入殿堂即可。\\f\n",
+    "translation": "登入名人堂的\n数据损坏了。\\f\n如果再次登入名人堂，\n就没有问题了。\\f\n",
     "index": 10
   },
   {
     "key": "BW_messages_script_0314_0011",
     "original": "おめでとうございます！\\f\n\nはじめて　クリアした　きねんとして\nかべがみが　ついか　されました！\\f\n",
-    "translation": "祝贺！\\f\n\n作为第一次通关的纪念，\n追加了壁纸！\\f\n",
+    "translation": "恭喜！\\f\n\n作为第一次通关的纪念，\n追加壁纸！\\f\n",
     "index": 11
   },
   {
     "key": "BW_messages_script_0314_0012",
     "original": "おめでとうございます！\\f\n\nチャンピオンに　かった　きねんとして\nかべがみが　ついか　されました！\\f\n",
-    "translation": "祝贺！\\f\n\n作为战胜冠军的纪念，\n追加了壁纸！\\f\n",
+    "translation": "恭喜！\\f\n\n作为战胜冠军的纪念，\n追加了壁纸！\\f\n",
     "index": 12
   },
   {
     "key": "BW_messages_script_0314_0013",
     "original": "ポケモンの　あずかりシステムを\nよびだした！\\f\n",
-    "translation": "调出了宝可梦寄放系统！\\f\n",
+    "translation": "调出了宝可梦\n寄放系统！\\f\n",
     "index": 13
   },
   {
@@ -122,43 +122,43 @@
   {
     "key": "BW_messages_script_0314_0020",
     "original": "てもちの　ポケモンを\nボックスに　あずけることが　できます",
-    "translation": "可以将所带宝可梦\n寄放在盒子里。",
+    "translation": "把身上的宝可梦存放在盒子里",
     "index": 20
   },
   {
     "key": "BW_messages_script_0314_0021",
     "original": "ボックスに　あずけている　ポケモンを\nてもちに　くわえることが　できます",
-    "translation": "可以将盒子里存放的宝可梦带走。",
+    "translation": "把存放在盒子里的宝可梦带在身上",
     "index": 21
   },
   {
     "key": "BW_messages_script_0314_0022",
     "original": "ボックスに　あずけている　ポケモンや\nてもちのポケモンを　せいり　できます",
-    "translation": "可以整理盒子里存放的宝可梦\n或整理所带的宝可梦。",
+    "translation": "整理盒子或者身上的宝可梦",
     "index": 22
   },
   {
     "key": "BW_messages_script_0314_0023",
     "original": "ポケモンが　もっている\nどうぐを　せいり　できます",
-    "translation": "可以整理宝可梦\n持有的道具。",
+    "translation": "整理宝可梦带着的道具",
     "index": 23
   },
   {
     "key": "BW_messages_script_0314_0024",
     "original": "ポケモンあずかりシステム　への\nつうしんを　せつだん　します",
-    "translation": "切断与宝可梦寄放系统的连接。",
+    "translation": "切断连接寄存宝可梦的程序",
     "index": 24
   },
   {
     "key": "BW_messages_script_0314_0025",
     "original": "てもちとは　べつに　たいせんでつかう\nポケモンを　とうろく　できます",
-    "translation": "可以登录与所带宝可梦不同的\n在对战中使用的宝可梦。",
+    "translation": "可以登录与同行宝可梦不同的\n在战斗中使用的宝可梦。",
     "index": 25
   },
   {
     "key": "BW_messages_script_0314_0026",
     "original": "[0100,0000]の\nパソコンに　せつぞくした！\\f\n",
-    "translation": "连接到了[0100,0000]的\n电脑！\\f\n",
+    "translation": "连接上了[0100,0000]的\n电脑！\\f\n",
     "index": 26
   },
   {
@@ -170,19 +170,19 @@
   {
     "key": "BW_messages_script_0314_0028",
     "original": "せつぞくを　きる",
-    "translation": "断开连接",
+    "translation": "切断连接",
     "index": 28
   },
   {
     "key": "BW_messages_script_0314_0029",
     "original": "メールを　２０つう　まで\nほぞん　することが　できます",
-    "translation": "最多可以保存２０封邮件。",
+    "translation": "可以保存２０封邮件",
     "index": 29
   },
   {
     "key": "BW_messages_script_0314_0030",
     "original": "じぶんのパソコン　への\nつうしんを　せつだん　します",
-    "translation": "切断与自己电脑的连接。",
+    "translation": "切断与电脑的连接",
     "index": 30
   },
   {
@@ -200,7 +200,7 @@
   {
     "key": "BW_messages_script_0314_0033",
     "original": "せつぞくを　きる",
-    "translation": "断开连接",
+    "translation": "切断连接",
     "index": 33
   },
   {
@@ -218,13 +218,13 @@
   {
     "key": "BW_messages_script_0314_0036",
     "original": "でんどういり　したときの\nメンバーを　みることが　できます",
-    "translation": "可以查看进入殿堂的成员。",
+    "translation": "查看第一次进入殿堂时的\n成员。",
     "index": 36
   },
   {
     "key": "BW_messages_script_0314_0037",
     "original": "きろくシステム　への\nつうしんを　せつだん　します",
-    "translation": "切断与\n记录系统的连接。",
+    "translation": "切断和记录系统的\n连接。",
     "index": 37
   },
   {

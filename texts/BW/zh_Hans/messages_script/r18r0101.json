@@ -14,7 +14,7 @@
   {
     "key": "BW_messages_script_0420_0002",
     "original": "うむ……\\f\nって　きもちは　うれしいが\nポケモンが　いっぱいで\\r\nタマゴを　うけとれないようだね",
-    "translation": "唔……\\f\n虽然你有这份心意我很高兴，\n但你随身携带的宝可梦好像已经满了，\\r\n看来没办法接收这个蛋呢。",
+    "translation": "唔……\\f\n虽然你这份心意让我很高兴，\n但你的宝可梦已经满了，\\r\n好像收不下这个蛋啊。",
     "index": 2
   },
   {
@@ -38,25 +38,25 @@
   {
     "key": "BW_messages_script_0420_0006",
     "original": "[0100,0000]は\nタマゴを　もらった！",
-    "translation": "[0100,0000]得到了蛋！",
+    "translation": "[0100,0000]\n得到了蛋！",
     "index": 6
   },
   {
     "key": "BW_messages_script_0420_0007",
     "original": "てにいれた　[0101,0001]に\nニックネームを　つけますか？",
-    "translation": "要给得到的[0101,0001]\n取昵称吗？",
+    "translation": "要给得到的[0101,0001]\n起昵称吗？",
     "index": 7
   },
   {
     "key": "BW_messages_script_0420_0008",
     "original": "ちょっと　ちょっと！\\f\nあなたの　ポケモン\nちょっと　へたばってない？\\r\nほら！　えんりょせず　やすみなよ！\\f\n",
-    "translation": "等一下！等一下！\\f\n你的宝可梦\n是不是有些精疲力尽了？\\r\n好了！不要客气，好好休息吧！\\f\n",
+    "translation": "等一下！\\f\n你的宝可梦\n好像有点累了啊，\\r\n不要客气了，休息一下吧！\\f\n",
     "index": 8
   },
   {
     "key": "BW_messages_script_0420_0009",
     "original": "あなたの　ポケモン！\nエネルギッシュだね！！",
-    "translation": "你的宝可梦！\n真是精力充沛啊！！",
+    "translation": "你的宝可梦！\n充满了能量啊！！",
     "index": 9
   }
 ]

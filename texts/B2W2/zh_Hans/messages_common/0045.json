@@ -2,19 +2,19 @@
   {
     "key": "B2W2_messages_common_0045_0000",
     "original": "[BD02]だれでも　こうかん",
-    "translation": "[BD02]任意交换",
+    "translation": "[BD02]任何人都可交换",
     "index": 0
   },
   {
     "key": "B2W2_messages_common_0045_0001",
     "original": "[BD02]まちあわせ　こうかん",
-    "translation": "[BD02]会合交換",
+    "translation": "[BD02]会合交换",
     "index": 1
   },
   {
     "key": "B2W2_messages_common_0045_0002",
     "original": "こうかんきぼう",
-    "translation": "交换需求",
+    "translation": "想交换的宝可梦",
     "index": 2
   },
   {
@@ -26,7 +26,7 @@
   {
     "key": "B2W2_messages_common_0045_0004",
     "original": "Ｌｖ．１からＬｖ．４９",
-    "translation": "Ｌｖ．１至Ｌｖ．４９",
+    "translation": "Ｌｖ．１到Ｌｖ．４９",
     "index": 4
   },
   {
@@ -38,7 +38,7 @@
   {
     "key": "B2W2_messages_common_0045_0006",
     "original": "Ｌｖ．５１からＬｖ．１００",
-    "translation": "Ｌｖ．５１至Ｌｖ．１００",
+    "translation": "Ｌｖ．５１到Ｌｖ．１００",
     "index": 6
   },
   {
@@ -80,7 +80,7 @@
   {
     "key": "B2W2_messages_common_0045_0013",
     "original": "こうかんサーチ",
-    "translation": "寻求交换",
+    "translation": "搜索交换",
     "index": 13
   },
   {
@@ -98,19 +98,19 @@
   {
     "key": "B2W2_messages_common_0045_0016",
     "original": "あいてのじょうほうを　もらっています",
-    "translation": "正在取得对方的情报。",
+    "translation": "已取得对方的信息。",
     "index": 16
   },
   {
     "key": "B2W2_messages_common_0045_0017",
     "original": "こうかんあいてが　みつかりました！",
-    "translation": "找到交换对象了！",
+    "translation": "已找到交换对象！",
     "index": 17
   },
   {
     "key": "B2W2_messages_common_0045_0018",
     "original": "サーチ",
-    "translation": "寻找",
+    "translation": "搜索",
     "index": 18
   },
   {
@@ -122,7 +122,7 @@
   {
     "key": "B2W2_messages_common_0045_0020",
     "original": "こうかんきぼう　じょうけんをきめて\nサーチを　おしてください",
-    "translation": "请确定交换条件\n按下寻找键。",
+    "translation": "请确定交换条件后\n按下寻找键。",
     "index": 20
   },
   {
@@ -134,7 +134,7 @@
   {
     "key": "B2W2_messages_common_0045_0022",
     "original": "どちらの　こうかんを　するか\nえらんで　ください",
-    "translation": "请选择和\n哪一位交换。",
+    "translation": "请选择要和\n哪一位交换。",
     "index": 22
   },
   {
@@ -164,7 +164,7 @@
   {
     "key": "B2W2_messages_common_0045_0027",
     "original": "まちあわせ",
-    "translation": "正在等待",
+    "translation": "等待",
     "index": 27
   },
   {
@@ -176,13 +176,13 @@
   {
     "key": "B2W2_messages_common_0045_0029",
     "original": "まだ　まちあわせが\nできる　ひとは　いません",
-    "translation": "还没有会合对象。",
+    "translation": "没有能够会合的对象。",
     "index": 29
   },
   {
     "key": "B2W2_messages_common_0045_0030",
     "original": "まちあわせあいての　せんたく",
-    "translation": "选择会合对象。",
+    "translation": "选择会合对象",
     "index": 30
   },
   {
@@ -200,7 +200,7 @@
   {
     "key": "B2W2_messages_common_0045_0033",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 33
   },
   {
@@ -212,13 +212,13 @@
   {
     "key": "B2W2_messages_common_0045_0035",
     "original": "あいさつ",
-    "translation": "问候",
+    "translation": "打招呼",
     "index": 35
   },
   {
     "key": "B2W2_messages_common_0045_0036",
     "original": "[BD03,0001][0204,0000]かい",
-    "translation": "[BD03,0001][0204,0000]次",
+    "translation": "[BD03,0001][0204,0000]回",
     "index": 36
   },
   {
@@ -236,7 +236,7 @@
   {
     "key": "B2W2_messages_common_0045_0039",
     "original": "こうかんを　かいしします！",
-    "translation": "开始交换！",
+    "translation": "即将开始交换！",
     "index": 39
   },
   {
@@ -254,13 +254,13 @@
   {
     "key": "B2W2_messages_common_0045_0042",
     "original": "Ｗｉ－Ｆｉコネクション　から\nせつだん　しても　よろしいですか？",
-    "translation": "是否要断开\nＷｉ－Ｆｉ连接？",
+    "translation": "要断开Ｗｉ－Ｆｉ连接吗？",
     "index": 42
   },
   {
     "key": "B2W2_messages_common_0045_0043",
     "original": "こうかんには　てもちの　ポケモンが\n２ひき　いじょう　ひつようです",
-    "translation": "交换时身边至少要有\n２只以上的宝可梦。",
+    "translation": "交换时携带的宝可梦\n不能少于２只。",
     "index": 43
   },
   {
@@ -278,13 +278,13 @@
   {
     "key": "B2W2_messages_common_0045_0046",
     "original": "さくじょします",
-    "translation": "消除",
+    "translation": "删除",
     "index": 46
   },
   {
     "key": "B2W2_messages_common_0045_0047",
     "original": "９９ついかします",
-    "translation": "追加９９。",
+    "translation": "追加９９个。",
     "index": 47
   }
 ]

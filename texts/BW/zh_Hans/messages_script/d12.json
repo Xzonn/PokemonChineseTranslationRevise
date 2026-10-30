@@ -2,19 +2,19 @@
   {
     "key": "BW_messages_script_0243_0000",
     "original": "ヒウンシティに　もどりますか？",
-    "translation": "要返回飞云市吗？",
+    "translation": "要回飞云市吗？",
     "index": 0
   },
   {
     "key": "BW_messages_script_0243_0001",
     "original": "すぐに　しゅっこうしますので\nじょうせんして　おまちください\\f\n",
-    "translation": "本次的客船很快就要出航了，\n请各位乘客迅速登船。\\f\n",
+    "translation": "船马上就将起航，\n请上船等候吧。\\f\n",
     "index": 1
   },
   {
     "key": "BW_messages_script_0243_0002",
     "original": "ヒウンシティに　もどりたいときは\nいつでも　こえを　かけてください！",
-    "translation": "想返回飞云市的时候，\n尽管跟我说吧！",
+    "translation": "想回飞云市的话\n就来和我说吧！",
     "index": 2
   },
   {
@@ -74,7 +74,7 @@
   {
     "key": "BW_messages_script_0243_0012",
     "original": "しまの　ひみつを　もっと　はやく\nしっていれば　オレさまが…\\f\n\nいやいや　なんでも　ない！\nひとりごと　ひとりごと…！",
-    "translation": "要是再早些知道岛的秘密的话，\n老子就……\\f\n\n不，没什么！\n自言自语而已，自言自语！",
+    "translation": "要是再早些知道岛的秘密的话，\n老子就…\\f\n\n不，没什么！\n自言自语而已，自言自语！",
     "index": 12
   },
   {
@@ -116,13 +116,13 @@
   {
     "key": "BW_messages_script_0243_0019",
     "original": "だい２　さんばし\nかんこうせん　のりばは\\r\n\nだい１　さんばしに　なります",
-    "translation": "第２栈桥\n观光船码头\\r\n\n在第１栈桥",
+    "translation": "第２栈桥\n观光船码头在\\r\n\n第１栈桥。",
     "index": 19
   },
   {
     "key": "BW_messages_script_0243_0020",
     "original": "じゆうの　ひかりを　ともす　とうだい\\f\n\nかんけいしゃ　いがいの\nたちいりを　きんし　します",
-    "translation": "点燃自由之光的灯塔\\f\n\n闲杂人等\n禁止入内",
+    "translation": "点亮自由之光的灯塔。\\f\n\n无关者\n禁止入内。",
     "index": 20
   },
   {

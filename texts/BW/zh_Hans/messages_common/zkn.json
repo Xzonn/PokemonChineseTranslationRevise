@@ -2,13 +2,13 @@
   {
     "key": "BW_messages_common_0234_0000",
     "original": "みつけた　かず",
-    "translation": "发现数",
+    "translation": "发现的数量",
     "index": 0
   },
   {
     "key": "BW_messages_common_0234_0001",
     "original": "つかまえた　かず",
-    "translation": "捕获数",
+    "translation": "捉住的数量",
     "index": 1
   },
   {
@@ -20,7 +20,7 @@
   {
     "key": "BW_messages_common_0234_0003",
     "original": "Ｅ",
-    "translation": "Ｅ",
+    "translation": "ＥＮＧ",
     "index": 3
   },
   {
@@ -74,67 +74,67 @@
   {
     "key": "BW_messages_common_0234_0012",
     "original": "『けんさく　モード』",
-    "translation": "“搜寻模式”",
+    "translation": "“搜索模式”",
     "index": 12
   },
   {
     "key": "BW_messages_common_0234_0013",
     "original": "じょうけんを　いれて　ください",
-    "translation": "请输入条件",
+    "translation": "请输入条件。",
     "index": 13
   },
   {
     "key": "BW_messages_common_0234_0014",
     "original": "『けんさくの　けっか』",
-    "translation": "“搜寻结果”",
+    "translation": "“搜索结果”",
     "index": 14
   },
   {
     "key": "BW_messages_common_0234_0015",
     "original": "みつかったかず　[0202,0000]",
-    "translation": "发现数[0202,0000]",
+    "translation": "发现的数量[0202,0000]",
     "index": 15
   },
   {
     "key": "BW_messages_common_0234_0016",
     "original": "ずかんの　ならびを　してい　します",
-    "translation": "请指定图鉴的排序",
+    "translation": "请指定图鉴的排列顺序。",
     "index": 16
   },
   {
     "key": "BW_messages_common_0234_0017",
     "original": "なまえの　かしらもじを　してい　します",
-    "translation": "请指定名字的首字",
+    "translation": "请指定名称的首字。",
     "index": 17
   },
   {
     "key": "BW_messages_common_0234_0018",
     "original": "タイプを　してい　します",
-    "translation": "请指定属性",
+    "translation": "请指定属性。",
     "index": 18
   },
   {
     "key": "BW_messages_common_0234_0019",
     "original": "おもさの　はんいを　してい　します",
-    "translation": "请指定体重的范围",
+    "translation": "请指定重量范围。",
     "index": 19
   },
   {
     "key": "BW_messages_common_0234_0020",
     "original": "たかさの　はんいを　してい　します",
-    "translation": "请指定身高的范围",
+    "translation": "请指定高度范围。",
     "index": 20
   },
   {
     "key": "BW_messages_common_0234_0021",
     "original": "かたちを　してい　します",
-    "translation": "请指定外形",
+    "translation": "请指定外形。",
     "index": 21
   },
   {
     "key": "BW_messages_common_0234_0022",
     "original": "せいそく　ちいきを　してい　します",
-    "translation": "请指定栖息地",
+    "translation": "请指定栖息地。",
     "index": 22
   },
   {
@@ -152,7 +152,7 @@
   {
     "key": "BW_messages_common_0234_0025",
     "original": "けんさく　しています……",
-    "translation": "搜寻中……",
+    "translation": "正在搜索……",
     "index": 25
   },
   {
@@ -188,7 +188,7 @@
   {
     "key": "BW_messages_common_0234_0031",
     "original": "ちいき",
-    "translation": "栖息地",
+    "translation": "地区",
     "index": 31
   },
   {
@@ -224,7 +224,7 @@
   {
     "key": "BW_messages_common_0234_0037",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 37
   },
   {
@@ -242,7 +242,7 @@
   {
     "key": "BW_messages_common_0234_0040",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 40
   },
   {
@@ -254,7 +254,7 @@
   {
     "key": "BW_messages_common_0234_0042",
     "original": "ごじゅうおん",
-    "translation": "五十音",
+    "translation": "按拼音",
     "index": 42
   },
   {
@@ -278,7 +278,7 @@
   {
     "key": "BW_messages_common_0234_0046",
     "original": "ひくい",
-    "translation": "矮",
+    "translation": "低",
     "index": 46
   },
   {
@@ -416,139 +416,139 @@
   {
     "key": "BW_messages_common_0234_0069",
     "original": "ア",
-    "translation": "ア",
+    "translation": "A",
     "index": 69
   },
   {
     "key": "BW_messages_common_0234_0070",
     "original": "イ",
-    "translation": "イ",
+    "translation": "B",
     "index": 70
   },
   {
     "key": "BW_messages_common_0234_0071",
     "original": "ウ",
-    "translation": "ウ",
+    "translation": "C",
     "index": 71
   },
   {
     "key": "BW_messages_common_0234_0072",
     "original": "エ",
-    "translation": "エ",
+    "translation": "D",
     "index": 72
   },
   {
     "key": "BW_messages_common_0234_0073",
     "original": "オ",
-    "translation": "オ",
+    "translation": "E",
     "index": 73
   },
   {
     "key": "BW_messages_common_0234_0074",
     "original": "カ",
-    "translation": "カ",
+    "translation": "F",
     "index": 74
   },
   {
     "key": "BW_messages_common_0234_0075",
     "original": "キ",
-    "translation": "キ",
+    "translation": "G",
     "index": 75
   },
   {
     "key": "BW_messages_common_0234_0076",
     "original": "ク",
-    "translation": "ク",
+    "translation": "H",
     "index": 76
   },
   {
     "key": "BW_messages_common_0234_0077",
     "original": "ケ",
-    "translation": "ケ",
+    "translation": "J",
     "index": 77
   },
   {
     "key": "BW_messages_common_0234_0078",
     "original": "コ",
-    "translation": "コ",
+    "translation": "K",
     "index": 78
   },
   {
     "key": "BW_messages_common_0234_0079",
     "original": "サ",
-    "translation": "サ",
+    "translation": "L",
     "index": 79
   },
   {
     "key": "BW_messages_common_0234_0080",
     "original": "シ",
-    "translation": "シ",
+    "translation": "M",
     "index": 80
   },
   {
     "key": "BW_messages_common_0234_0081",
     "original": "ス",
-    "translation": "ス",
+    "translation": "N",
     "index": 81
   },
   {
     "key": "BW_messages_common_0234_0082",
     "original": "セ",
-    "translation": "セ",
+    "translation": "O",
     "index": 82
   },
   {
     "key": "BW_messages_common_0234_0083",
     "original": "ソ",
-    "translation": "ソ",
+    "translation": "P",
     "index": 83
   },
   {
     "key": "BW_messages_common_0234_0084",
     "original": "タ",
-    "translation": "タ",
+    "translation": "Q",
     "index": 84
   },
   {
     "key": "BW_messages_common_0234_0085",
     "original": "チ",
-    "translation": "チ",
+    "translation": "R",
     "index": 85
   },
   {
     "key": "BW_messages_common_0234_0086",
     "original": "ツ",
-    "translation": "ツ",
+    "translation": "S",
     "index": 86
   },
   {
     "key": "BW_messages_common_0234_0087",
     "original": "テ",
-    "translation": "テ",
+    "translation": "T",
     "index": 87
   },
   {
     "key": "BW_messages_common_0234_0088",
     "original": "ト",
-    "translation": "ト",
+    "translation": "W",
     "index": 88
   },
   {
     "key": "BW_messages_common_0234_0089",
     "original": "ナ",
-    "translation": "ナ",
+    "translation": "X",
     "index": 89
   },
   {
     "key": "BW_messages_common_0234_0090",
     "original": "ニ",
-    "translation": "ニ",
+    "translation": "Y",
     "index": 90
   },
   {
     "key": "BW_messages_common_0234_0091",
     "original": "ヌ",
-    "translation": "ヌ",
+    "translation": "Z",
     "index": 91
   },
   {
@@ -734,7 +734,7 @@
   {
     "key": "BW_messages_common_0234_0122",
     "original": "にほんごのずかん",
-    "translation": "中文图鉴",
+    "translation": "日语图鉴",
     "index": 122
   },
   {
@@ -824,7 +824,7 @@
   {
     "key": "BW_messages_common_0234_0137",
     "original": "おもさ　くらべ",
-    "translation": "比较重量",
+    "translation": "比体重",
     "index": 137
   },
   {
@@ -1010,13 +1010,13 @@
   {
     "key": "BW_messages_common_0234_0168",
     "original": "みくらべる",
-    "translation": "比较",
+    "translation": "比较查看",
     "index": 168
   },
   {
     "key": "BW_messages_common_0234_0169",
     "original": "[0101,0000]を　みくらべる",
-    "translation": "和[0101,0000]比较",
+    "translation": "比较查看[0101,0000]",
     "index": 169
   },
   {
@@ -1052,19 +1052,19 @@
   {
     "key": "BW_messages_common_0234_0175",
     "original": "つかまえた　[0101,0000]に\nニックネームを　つけますか？",
-    "translation": "要给捕获到的[0101,0000]\n起昵称吗？",
+    "translation": "要给抓到的[0101,0000]\n起个昵称吗？",
     "index": 175
   },
   {
     "key": "BW_messages_common_0234_0176",
     "original": "[0102,0000]は　だれかの　パソコンの\n[010B,0001]に　てんそうされた！",
-    "translation": "已将[0102,0000]传送到\n某人的电脑的[010B,0001]里！",
+    "translation": "[0102,0000]被传送到某人的电脑的\n[010B,0001]里了！",
     "index": 176
   },
   {
     "key": "BW_messages_common_0234_0177",
     "original": "[0102,0000]は　ショウロの　パソコンの\n[010B,0001]に　てんそうされた！",
-    "translation": "已将[0102,0000]传送到\n松露的电脑的[010B,0001]里！",
+    "translation": "[0102,0000]被传送到\n松露的电脑的[010B,0001]中！",
     "index": 177
   },
   {
@@ -1106,13 +1106,13 @@
   {
     "key": "BW_messages_common_0234_0184",
     "original": "みつけた　すがたの　かず",
-    "translation": "发现的形态的数量",
+    "translation": "发现形态数",
     "index": 184
   },
   {
     "key": "BW_messages_common_0234_0185",
     "original": "みつけた　いろちがいの　かず",
-    "translation": "发现的异色的数量",
+    "translation": "发现异色数",
     "index": 185
   },
   {

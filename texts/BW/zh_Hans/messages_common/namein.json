@@ -20,13 +20,13 @@
   {
     "key": "BW_messages_common_0081_0003",
     "original": "ライバルの　なまえは？",
-    "translation": "劲敌的名字是？",
+    "translation": "你对手的名字是？",
     "index": 3
   },
   {
     "key": "BW_messages_common_0081_0004",
     "original": "ともだちの　なまえは？",
-    "translation": "朋友的名字是？",
+    "translation": "你朋友的名字是？",
     "index": 4
   },
   {
@@ -38,13 +38,13 @@
   {
     "key": "BW_messages_common_0081_0006",
     "original": "すれちがった　あいてへの　おれいは？",
-    "translation": "给瞬缘连接的人的礼物是？",
+    "translation": "瞬缘连接时给对方的谢语是？",
     "index": 6
   },
   {
     "key": "BW_messages_common_0081_0007",
     "original": "すれちがった　あいてへ\nつたえたい　メッセージは？",
-    "translation": "想传达给瞬缘连接的人的\n信息是？",
+    "translation": "瞬缘连接时\n传递给对方的信息是？",
     "index": 7
   },
   {
@@ -56,7 +56,7 @@
   {
     "key": "BW_messages_common_0081_0009",
     "original": "にゅうりょく　できる　すうじは\n４もじ　まで　です",
-    "translation": "最多可以输入\n４个数字。",
+    "translation": "可以输入的字数，\n请控制在４个以内。",
     "index": 9
   },
   {
@@ -74,7 +74,7 @@
   {
     "key": "BW_messages_common_0081_0012",
     "original": "よろしく！",
-    "translation": "请多关照！",
+    "translation": "请多指教！",
     "index": 12
   },
   {
@@ -92,7 +92,7 @@
   {
     "key": "BW_messages_common_0081_0015",
     "original": "ブラック．",
-    "translation": "黑．",
+    "translation": "布莱克．",
     "index": 15
   },
   {

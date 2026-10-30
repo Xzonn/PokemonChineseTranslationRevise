@@ -2,55 +2,55 @@
   {
     "key": "B2W2_messages_script_0515_0000",
     "original": "おはよう　ございます\n[0100,0000]さん　ですね\\f\n\nふしぎな　おくりものを\nおあずかり　しています\\f\n\nこちらを　どうぞ！\\f\n",
-    "translation": "早上好，\n[0100,0000]是吧？\\f\n\n有您的不可思议的礼物\n寄存在我处。\\f\n\n这边请！\\f\n",
+    "translation": "早上好，\n[0100,0000]是吧？\\f\n\n有您的神秘礼物\n寄存在我处。\\f\n\n这边请！\\f\n",
     "index": 0
   },
   {
     "key": "B2W2_messages_script_0515_0001",
     "original": "こんにちは\n[0100,0000]さん　ですね\\f\n\nふしぎな　おくりものを\nおあずかり　しています\\f\n\nこちらを　どうぞ！\\f\n",
-    "translation": "您好，\n[0100,0000]是吧？\\f\n\n有您的不可思议的礼物\n寄存在我处。\\f\n\n这边请！\\f\n",
+    "translation": "您好，\n[0100,0000]是吧？\\f\n\n有您的神秘礼物\n寄存在我处。\\f\n\n这边请！\\f\n",
     "index": 1
   },
   {
     "key": "B2W2_messages_script_0515_0002",
     "original": "こんばんは\n[0100,0000]さん　ですね\\f\n\nふしぎな　おくりものを\nおあずかり　しています\\f\n\nこちらを　どうぞ！\\f\n",
-    "translation": "晚上好，\n[0100,0000]是吧？\\f\n\n有您的不可思议的礼物\n寄存在我处。\\f\n\n这边请！\\f\n",
+    "translation": "晚上好，\n[0100,0000]是吧？\\f\n\n有您的神秘礼物\n寄存在我处。\\f\n\n这边请！\\f\n",
     "index": 2
   },
   {
     "key": "B2W2_messages_script_0515_0003",
     "original": "おあずかり　している\nおくりものは　もう　ありません\\f\n\nまたの　ごりようを\nおまちして　おります",
-    "translation": "寄存在我处的礼物\n已经没有了。\\f\n\n期待您的\n下次光临。",
+    "translation": "我这里已经没有您的神秘礼物了。\\f\n\n欢迎下次再来。",
     "index": 3
   },
   {
     "key": "B2W2_messages_script_0515_0004",
     "original": "またの　ごりようを\nおまちしております",
-    "translation": "期待您的\n下次光临。",
+    "translation": "期待您的再次光临。",
     "index": 4
   },
   {
     "key": "B2W2_messages_script_0515_0005",
     "original": "[0100,0000]は\n[0101,0001]を　うけとった！",
-    "translation": "[0100,0000]得到了\n[0101,0001]！",
+    "translation": "[0100,0000]接收了\n[0101,0001]！",
     "index": 5
   },
   {
     "key": "B2W2_messages_script_0515_0006",
     "original": "てもちポケモンが　いっぱいで\nわたすことが　できません",
-    "translation": "手上的宝可梦已经满了，\n无法收取。",
+    "translation": "同行宝可梦太多了，\n无法赠送。",
     "index": 6
   },
   {
     "key": "B2W2_messages_script_0515_0007",
     "original": "[0100,0000]は\n[FF00,0002][0109,0001][FF00,0000]を　てにいれた！",
-    "translation": "[0100,0000]得到了\n[FF00,0002][0109,0001][FF00,0000]！",
+    "translation": "[0100,0000]\n获得了[FF00,0002][0109,0001][FF00,0000]！",
     "index": 7
   },
   {
     "key": "B2W2_messages_script_0515_0008",
     "original": "[0109,0000]が　いっぱいで\nわたすことが　できません",
-    "translation": "[0109,0000]太多了，\n给不了。",
+    "translation": "[0109,0000]太多了，\n无法赠送。",
     "index": 8
   },
   {
@@ -68,7 +68,7 @@
   {
     "key": "B2W2_messages_script_0515_0011",
     "original": "[0100,0000]は\nポケモンのタマゴを　てにいれた！",
-    "translation": "[0100,0000]\n得到了宝可梦的蛋！",
+    "translation": "[0100,0000]\n获得了宝可梦蛋！",
     "index": 11
   },
   {

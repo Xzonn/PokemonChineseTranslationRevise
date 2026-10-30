@@ -8,13 +8,13 @@
   {
     "key": "BW_messages_script_0461_0001",
     "original": "ししょう！！　バトルけんていに　\nチャレンジ　しちゃう？",
-    "translation": "师父！！你要挑战，\n对战鉴定吗？",
+    "translation": "师父！要挑战\n对战鉴定吗？",
     "index": 1
   },
   {
     "key": "BW_messages_script_0461_0002",
     "original": "ごめんなさい……\\f\nあなたに　バトルけんていは\nまだ　はやい　かも\\f\nすべてのことを　おわらせて\nもっと　つよくなってから\\r\nまた　きてちょーだい",
-    "translation": "对不起……\\f\n对于你来说，对战鉴定，\n或许还早。\\f\n等你把所有事情解决后，\n变得比现在更强的话，\\r\n欢迎再来。",
+    "translation": "抱歉……\\f\n你要做对战鉴定\n好像太早了。\\f\n等你完成所有的事，\n变得更强之后\\r\n再来吧。",
     "index": 2
   },
   {
@@ -26,97 +26,97 @@
   {
     "key": "BW_messages_script_0461_0004",
     "original": "シングルと　ダブル\nどっちに　チャレンジしちゃう？",
-    "translation": "你要挑战的是\n单打对战还是双打对战？",
+    "translation": "你要挑战\n单打对战还是双打对战？",
     "index": 4
   },
   {
     "key": "BW_messages_script_0461_0005",
     "original": "じゃ　さっそく　はじめましょう\\f\n１ど　チャレンジすると　５せん\nれんぞくで　やすみなく　たたかうことに\\r\nなるので　きをつけて　くださいね\\f\nそれでは　さんかする　ポケモンを\nえらんで　ちょーだいな\\f\n",
-    "translation": "那么，就马上开始吧。\\f\n请注意，一旦开始挑战，\n就要连续进行５场对战，\\r\n不能休息。\\f\n那么，请选择要参加的\n宝可梦吧。\\f\n",
+    "translation": "那么马上开始吧。\\f\n一次挑战需要\n连续战斗５场，\\r\n一定要注意啊。\\f\n那么请选择要\n参加的宝可梦。\\f\n",
     "index": 5
   },
   {
     "key": "BW_messages_script_0461_0006",
     "original": "レポートに　かきこんでいます\nしばらく　おまちください",
-    "translation": "正在写入记录，\n请稍等片刻。",
+    "translation": "正在写入记录……\n请稍等片刻。",
     "index": 6
   },
   {
     "key": "BW_messages_script_0461_0007",
     "original": "では　バトルけんてい　はじめるよ！\nなかに　どうぞー！\\f\n",
-    "translation": "那么，现在开始对战鉴定！\n请到里面来！\\f\n",
+    "translation": "那么对战鉴定开始！\n请吧！\\f\n",
     "index": 7
   },
   {
     "key": "BW_messages_script_0461_0008",
     "original": "おつかれさま！\\f\nでは　さっそく　バトルけんていの\nけっかを　おつたえしますよ\\f\nあなたの　けんていけっかは……\\f\n",
-    "translation": "辛苦了！\\f\n很快就会告知，\n您的对战鉴定结果。\\f\n你的鉴定结果是……\\f\n",
+    "translation": "辛苦了！\\f\n那么马上公布\n对战鉴定结果。\\f\n您的鉴定结果是……\\f\n",
     "index": 8
   },
   {
     "key": "BW_messages_script_0461_0009",
     "original": "なんと　マスターランク！！！\nすばらしい！　でしに　してくださいな",
-    "translation": "竟然是大师级别！！！\n太棒了！请收我当弟子吧！",
+    "translation": "大师级！！\n太棒了！请收我为徒吧。",
     "index": 9
   },
   {
     "key": "BW_messages_script_0461_0010",
     "original": "けっかは　エリートランク！！\nともだちに　じまん　できるかも！",
-    "translation": "结果为精英级别！！\n或许能和朋友们炫耀一下！",
+    "translation": "精英级！！\n能跟朋友吹嘘去了！",
     "index": 10
   },
   {
     "key": "BW_messages_script_0461_0011",
     "original": "けっかは　ハイパーランク！\nいろいろ　けんきゅう　してますね？",
-    "translation": "结果为高级级别！\n您做了各种各样的研究对吧？",
+    "translation": "超高级！\n一定做了不少研究吧？",
     "index": 11
   },
   {
     "key": "BW_messages_script_0461_0012",
     "original": "けっかは　スーパーランクですよ\nなかなか　おつよい　ですね",
-    "translation": "结果为超级级别哦，\n您相当厉害呢。",
+    "translation": "超级级别，\n您相当厉害呢。",
     "index": 12
   },
   {
     "key": "BW_messages_script_0461_0013",
     "original": "けっかは　ノーマルランクですよ\nふつーの　つよさ　ですかね",
-    "translation": "结果为普通级别哦，\n强度一般般呢。",
+    "translation": "普通级别。\n一般般吧。",
     "index": 13
   },
   {
     "key": "BW_messages_script_0461_0014",
     "original": "けっかは　ノービスランクですよ\nもうすこし　がんばって　くださいな",
-    "translation": "结果为初学级别哦，\n请再努力一点哦。",
+    "translation": "结果为初学级别，\n请再努力一点哦。",
     "index": 14
   },
   {
     "key": "BW_messages_script_0461_0015",
     "original": "けっかは　ビギナーランクですよ\nまずは　きそから　おぼえては？",
-    "translation": "结果为入门级别哦，\n首先要从基础开始学习。",
+    "translation": "结果为入门级别，\n首先要从基础开始学习。",
     "index": 15
   },
   {
     "key": "BW_messages_script_0461_0016",
     "original": "まってましたよ！\\f\nダウンロードした　シングルバトルの\nけんていに　チャレンジ　しちゃう？",
-    "translation": "终于等到你了！\\f\n要挑战已下载的，\n单打对战的鉴定吗？",
+    "translation": "我等你很久了！\\f\n要挑战下载下来的\n单打对战鉴定吗？",
     "index": 16
   },
   {
     "key": "BW_messages_script_0461_0017",
     "original": "とくべつな　バトルけんていを\nダウンロード　しちゃう？",
-    "translation": "要下载特殊的，\n对战鉴定吗？",
+    "translation": "要下载特殊的\n对战鉴定吗？",
     "index": 17
   },
   {
     "key": "BW_messages_script_0461_0018",
     "original": "ダウンロードする　ものが\nみあたらない　ですね……\\f\nどうする？",
-    "translation": "未能找到已下载，的\n内容……\\f\n怎么办？",
+    "translation": "没有找到\n下载的资料……\\f\n怎么办？",
     "index": 18
   },
   {
     "key": "BW_messages_script_0461_0019",
     "original": "とくべつな　シングルバトルの\nバトルけんていを　ダウンロードしました！\\f\nチャレンジは　いちどきりなので\nでんげんを　とちゅうで　きらずに\\r\nさいごまで　たたかってくださいな\\f\n",
-    "translation": "已下载特殊的单打对战的，\n对战鉴定！\\f\n挑战必须一次完成，\n挑战过程中不要切断电源，\\r\n请一直奋战到结束。\\f\n",
+    "translation": "特殊的单打对战鉴定\n下载完成了！\\f\n挑战只有一次机会，\n途中请不要切断电源，\\r\n一直战斗到最后。\\f\n",
     "index": 19
   },
   {
@@ -152,13 +152,13 @@
   {
     "key": "BW_messages_script_0461_0025",
     "original": "まってましたよ！\\f\nダウンロードした　ダブルバトルの\nけんていに　チャレンジ　しちゃう？",
-    "translation": "终于等到你了！\\f\n要挑战已下载的，\n双打对战的鉴定吗？",
+    "translation": "等你好久了！\\f\n要来挑战下载的\n双打对战鉴定吗？",
     "index": 25
   },
   {
     "key": "BW_messages_script_0461_0026",
     "original": "げんざい　はいしんされている\nバトルけんていは　すでに\\r\nチャレンジ　されているようです\\f\nいかが　いたしましょう？",
-    "translation": "目前发布的\n对战鉴定全部挑战完毕。\\f\n您觉得怎么样？",
+    "translation": "现在配信的\n对战鉴定\\r\n已经都挑战了。\\f\n确定吗？",
     "index": 26
   },
   {
@@ -170,13 +170,13 @@
   {
     "key": "BW_messages_script_0461_0028",
     "original": "どちらの　けんていけっかを\nみますか？",
-    "translation": "要看哪一个\n鉴定结果呢？",
+    "translation": "要查看哪个\n鉴定结果？",
     "index": 28
   },
   {
     "key": "BW_messages_script_0461_0029",
     "original": "つうしんちゅうです　でんげんをきらずに\nおまちください…　Ｂボタンでキャンセル",
-    "translation": "正在连接，请不要切断电源，\n请稍等……按Ｂ取消",
+    "translation": "正在连接，请不要切断电源，\n请稍等……Ｂ键取消",
     "index": 29
   },
   {
@@ -188,25 +188,25 @@
   {
     "key": "BW_messages_script_0461_0031",
     "original": "せつめいをきく",
-    "translation": "听取说明",
+    "translation": "听说明",
     "index": 31
   },
   {
     "key": "BW_messages_script_0461_0032",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 32
   },
   {
     "key": "BW_messages_script_0461_0033",
     "original": "シングル",
-    "translation": "单打对战",
+    "translation": "单打",
     "index": 33
   },
   {
     "key": "BW_messages_script_0461_0034",
     "original": "ダブル",
-    "translation": "双打对战",
+    "translation": "双打",
     "index": 34
   },
   {
@@ -224,7 +224,7 @@
   {
     "key": "BW_messages_script_0461_0037",
     "original": "とくべつ",
-    "translation": "特殊",
+    "translation": "特别",
     "index": 37
   },
   {
@@ -248,7 +248,7 @@
   {
     "key": "BW_messages_script_0461_0041",
     "original": "ポイント",
-    "translation": "分",
+    "translation": "点数",
     "index": 41
   },
   {
@@ -272,7 +272,7 @@
   {
     "key": "BW_messages_script_0461_0045",
     "original": "ノーマルランク",
-    "translation": "普通级别",
+    "translation": "普通级",
     "index": 45
   },
   {
@@ -296,7 +296,7 @@
   {
     "key": "BW_messages_script_0461_0049",
     "original": "マスターランク",
-    "translation": "大师级别",
+    "translation": "大师级",
     "index": 49
   },
   {

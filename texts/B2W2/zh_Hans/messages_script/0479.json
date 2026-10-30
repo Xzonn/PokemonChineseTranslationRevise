@@ -8,7 +8,7 @@
   {
     "key": "B2W2_messages_script_0479_0001",
     "original": "どこの　パソコンに　せつぞくして\nつうしん　しますか？",
-    "translation": "要连接到\n哪台电脑呢？",
+    "translation": "要连接哪台电脑？",
     "index": 1
   },
   {
@@ -50,7 +50,7 @@
   {
     "key": "B2W2_messages_script_0479_0008",
     "original": "スイッチをきる",
-    "translation": "切断开关",
+    "translation": "关闭电源",
     "index": 8
   },
   {
@@ -62,7 +62,7 @@
   {
     "key": "B2W2_messages_script_0479_0010",
     "original": "でんどういりの\nデータが　こわれています\\f\n\nもういちど　でんどういり　すれば\nだいじょうぶ　です\\f\n",
-    "translation": "殿堂的\n记录损坏。\\f\n\n再进入一次殿堂\n就可以了。\\f\n",
+    "translation": "登入名人堂的\n数据损坏了。\\f\n如果再次登入名人堂，\n就没有问题了。\\f\n",
     "index": 10
   },
   {
@@ -86,19 +86,19 @@
   {
     "key": "B2W2_messages_script_0479_0014",
     "original": "ポケモンの　あずかりシステムを\nよびだした！\\f\n",
-    "translation": "呼出了宝可梦\n寄存系统！\\f\n",
+    "translation": "调出了宝可梦\n寄放系统！\\f\n",
     "index": 14
   },
   {
     "key": "B2W2_messages_script_0479_0015",
     "original": "ポケモンを　あずける",
-    "translation": "存放宝可梦",
+    "translation": "寄放宝可梦",
     "index": 15
   },
   {
     "key": "B2W2_messages_script_0479_0016",
     "original": "ポケモンを　つれていく",
-    "translation": "带走宝可梦",
+    "translation": "取出宝可梦",
     "index": 16
   },
   {
@@ -110,7 +110,7 @@
   {
     "key": "B2W2_messages_script_0479_0018",
     "original": "もちものを　せいりする",
-    "translation": "整理道具",
+    "translation": "整理携带物品",
     "index": 18
   },
   {
@@ -128,37 +128,37 @@
   {
     "key": "B2W2_messages_script_0479_0021",
     "original": "てもちの　ポケモンを\nボックスに　あずけることが　できます",
-    "translation": "可以寄存\n手上的宝可梦。",
+    "translation": "把身上的宝可梦存放在盒子里",
     "index": 21
   },
   {
     "key": "B2W2_messages_script_0479_0022",
     "original": "ボックスに　あずけている　ポケモンを\nてもちに　くわえることが　できます",
-    "translation": "可以带走寄存在\n盒子中的宝可梦。",
+    "translation": "把存放在盒子里的宝可梦带在身上",
     "index": 22
   },
   {
     "key": "B2W2_messages_script_0479_0023",
     "original": "ボックスに　あずけている　ポケモンや\nてもちのポケモンを　せいり　できます",
-    "translation": "可以整理盒子中的宝可梦和\n身上的宝可梦。",
+    "translation": "整理盒子或者身上的宝可梦",
     "index": 23
   },
   {
     "key": "B2W2_messages_script_0479_0024",
     "original": "ポケモンが　もっている\nどうぐを　せいり　できます",
-    "translation": "可以整理\n宝可梦所持的道具。",
+    "translation": "整理宝可梦带着的道具",
     "index": 24
   },
   {
     "key": "B2W2_messages_script_0479_0025",
     "original": "ポケモンあずかりシステム　への\nつうしんを　せつだん　します",
-    "translation": "切断和宝可梦寄存\n系统的连接。",
+    "translation": "切断连接寄存宝可梦的程序",
     "index": 25
   },
   {
     "key": "B2W2_messages_script_0479_0026",
     "original": "てもちとは　べつに　たいせんでつかう\nポケモンを　とうろく　できます",
-    "translation": "登录对战专用的\n宝可梦。",
+    "translation": "可以登录与同行宝可梦不同的\n在战斗中使用的宝可梦。",
     "index": 26
   },
   {
@@ -182,25 +182,25 @@
   {
     "key": "B2W2_messages_script_0479_0030",
     "original": "メールを　２０つう　まで\nほぞん　することが　できます",
-    "translation": "邮件可以保存\n２０封。",
+    "translation": "可以保存２０封邮件",
     "index": 30
   },
   {
     "key": "B2W2_messages_script_0479_0031",
     "original": "じぶんのパソコン　への\nつうしんを　せつだん　します",
-    "translation": "切断和自己电脑的\n连接。",
+    "translation": "切断与电脑的连接",
     "index": 31
   },
   {
     "key": "B2W2_messages_script_0479_0032",
     "original": "はじめてのクリア",
-    "translation": "第一次通关",
+    "translation": "初次通关",
     "index": 32
   },
   {
     "key": "B2W2_messages_script_0479_0033",
     "original": "でんどういり",
-    "translation": "进入殿堂",
+    "translation": "登入名人堂",
     "index": 33
   },
   {

@@ -14,13 +14,13 @@
   {
     "key": "B2W2_messages_common_0077_0002",
     "original": "レポートに　かきこんでいます\nでんげんを　きらないでください",
-    "translation": "正在写入记录，\n请勿关断电源。",
+    "translation": "正在写入记录……\n请勿切断电源。",
     "index": 2
   },
   {
     "key": "B2W2_messages_common_0077_0003",
     "original": "レポートに　かきこみました[BE02,003C]",
-    "translation": "记录已成功写入。[BE02,003C]",
+    "translation": "记录保存完毕。[BE02,003C]",
     "index": 3
   },
   {
@@ -80,7 +80,7 @@
   {
     "key": "B2W2_messages_common_0077_0013",
     "original": "デバッグROM\nDP　Y\nPT　X\nGS　A",
-    "translation": "ＤＥＢＵＧ　ROM\nDP　Y\nPT　X\nGS　A",
+    "translation": "调试ROM\nDP　Y\nPT　X\nGS　A",
     "index": 13
   }
 ]

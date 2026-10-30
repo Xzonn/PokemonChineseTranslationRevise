@@ -2,7 +2,7 @@
   {
     "key": "BW_messages_common_0200_0000",
     "original": "あいさつ",
-    "translation": "问候",
+    "translation": "打招呼",
     "index": 0
   },
   {
@@ -26,7 +26,7 @@
   {
     "key": "BW_messages_common_0200_0004",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 4
   },
   {
@@ -50,7 +50,7 @@
   {
     "key": "BW_messages_common_0200_0008",
     "original": "かいわが　きれました",
-    "translation": "对话被切断了。",
+    "translation": "对话中断了。",
     "index": 8
   },
   {
@@ -62,55 +62,55 @@
   {
     "key": "BW_messages_common_0200_0010",
     "original": "かいわを　やめました",
-    "translation": "对话结束了。",
+    "translation": "对话已取消。",
     "index": 10
   },
   {
     "key": "BW_messages_common_0200_0011",
     "original": "[0100,0000]が　トレーナーカードを\nみせて　きました\\f\n\nこちらも　トレーナーカードを\nみせますか？",
-    "translation": "[0100,0000]展示了\n训练家卡片。\\f\n\n这边也要展示\n训练家卡片吗？",
+    "translation": "[0100,0000]\n亮出了训练家卡。\\f\n\n要向对方亮出自己的训练家卡吗？",
     "index": 11
   },
   {
     "key": "BW_messages_common_0200_0012",
     "original": "[0124,0003]\n[0125,0004]\\f\n\nに　すんでいる　[0100,0000]の\nトレーナーカードを　みせてもらった[BE02,003C]",
-    "translation": "看到了住在[0124,0003]\n[0125,0004]\\f\n\n[0100,0000]的\n训练家卡片。[BE02,003C]",
+    "translation": "看到了住在[0124,0003]\n[0125,0004]\\f\n\n[0100,0000]的\n训练家卡。[BE02,003C]",
     "index": 12
   },
   {
     "key": "BW_messages_common_0200_0013",
     "original": "[0124,0003]\nに　すんでいる　[0100,0000]の\\r\n\nトレーナーカードを　みせてもらった[BE02,003C]",
-    "translation": "看到了住在[0124,0003]的\n[0100,0000]的\\r\n\n训练家卡片。[BE02,003C]",
+    "translation": "看到了住在[0124,0003]的\n[0100,0000]的\\r\n\n训练家卡。[BE02,003C]",
     "index": 13
   },
   {
     "key": "BW_messages_common_0200_0014",
     "original": "[0125,0004]\nに　すんでいる　[0100,0000]の\\r\n\nトレーナーカードを　みせてもらった[BE02,003C]",
-    "translation": "看到了住在[0125,0004]的\n[0100,0000]的\\r\n\n训练家卡片。[BE02,003C]",
+    "translation": "看到了住在[0125,0004]的\n[0100,0000]的\\r\n\n训练家卡。[BE02,003C]",
     "index": 14
   },
   {
     "key": "BW_messages_common_0200_0015",
     "original": "[0100,0000]の\nトレーナーカードを　みせてもらった[BE02,003C]",
-    "translation": "看到了[0100,0000]的\n训练家卡片。[BE02,003C]",
+    "translation": "看到了[0100,0000]的\n训练家卡。[BE02,003C]",
     "index": 15
   },
   {
     "key": "BW_messages_common_0200_0016",
     "original": "あいての　しゅうりょうを　まっています",
-    "translation": "正在等待对方结束。",
+    "translation": "正在等待对方结束……",
     "index": 16
   },
   {
     "key": "BW_messages_common_0200_0017",
     "original": "おさそいを　ことわりました",
-    "translation": "拒绝了邀请。",
+    "translation": "拒绝了对方的邀请。",
     "index": 17
   },
   {
     "key": "BW_messages_common_0200_0018",
     "original": "[0100,0000]が　おえかき　に\nさそってきました\\f\n\nいっしょに　おえかき　しますか？",
-    "translation": "[0100,0000]\n发送了画画申请。\\f\n\n要一起画画吗？",
+    "translation": "[0100,0000]邀请你\n参加绘画。\\f\n要一起进行绘画吗？",
     "index": 18
   },
   {
@@ -122,7 +122,7 @@
   {
     "key": "BW_messages_common_0200_0020",
     "original": "おさそいを　ことわりました",
-    "translation": "拒绝了邀请。",
+    "translation": "拒绝了对方的邀请。",
     "index": 20
   },
   {
@@ -182,19 +182,19 @@
   {
     "key": "BW_messages_common_0200_0030",
     "original": "[0100,0000]が　たいせんを\nもうしこんで　きました\\f\n\nローテーションバトルの\nレベル５０ルールで\\r\n\nたいせん　しますか？",
-    "translation": "[0100,0000]发来了对战申请。\\f\n\n使用轮盘对战\n５０级规则，\\r\n\n要对战吗？",
+    "translation": "[0100,0000]发来了对战申请。\\f\n\n使用转盘对战\n５０级规则，\\r\n\n要对战吗？",
     "index": 30
   },
   {
     "key": "BW_messages_common_0200_0031",
     "original": "[0100,0000]が　たいせんを\nもうしこんで　きました\\f\n\nローテーションバトルの\nせいげんなしで\\r\n\nたいせん　しますか？\\f\n",
-    "translation": "[0100,0000]发来了对战申请。\\f\n\n使用轮盘对战无限制规则，\n\n要对战吗？\\f\n",
+    "translation": "[0100,0000]发来了对战申请。\\f\n\n使用转盘对战无限制规则，\n\n要对战吗？\\f\n",
     "index": 31
   },
   {
     "key": "BW_messages_common_0200_0032",
     "original": "[0100,0000]が　たいせんを\nもうしこんで　きました\\f\n\nローテーションバトルの\nフラットルールで\\r\n\nたいせん　しますか？\\f\n",
-    "translation": "[0100,0000]发来了对战申请。\\f\n\n使用轮盘对战受限规则，\n要对战吗？\\f\n",
+    "translation": "[0100,0000]发来了对战申请。\\f\n\n使用转盘对战受限规则，\\r\n\n要对战吗？\\f\n",
     "index": 32
   },
   {
@@ -218,13 +218,13 @@
   {
     "key": "BW_messages_common_0200_0036",
     "original": "おさそいを\nことわり　ました",
-    "translation": "拒绝了邀请。",
+    "translation": "拒绝了对方的邀请。",
     "index": 36
   },
   {
     "key": "BW_messages_common_0200_0037",
     "original": "[0100,0000]が　こうかんを\nもうしこんで　きました\\f\n\nこうかん　しますか？",
-    "translation": "[0100,0000]发来了\n交换申请。\\f\n\n要交换吗？",
+    "translation": "[0100,0000]\n想要和您交换宝可梦。\\f\n\n要同意交换吗？",
     "index": 37
   },
   {
@@ -236,7 +236,7 @@
   {
     "key": "BW_messages_common_0200_0039",
     "original": "おさそいを\nことわり　ました",
-    "translation": "拒绝了邀请。",
+    "translation": "拒绝了对方的邀请。",
     "index": 39
   },
   {
@@ -248,25 +248,25 @@
   {
     "key": "BW_messages_common_0200_0041",
     "original": "[0100,0000]が　レコードつうしんに\nさそって　きました\\f\n\nいっしょに　レコードつうしんを\nしますか？",
-    "translation": "[0100,0000]邀请你来记录连接。\\f\n\n要一起记录连接吗？",
+    "translation": "[0100,0000]\n来邀请您进行记录混合。\\f\n\n要一起混合记录吗？",
     "index": 41
   },
   {
     "key": "BW_messages_common_0200_0042",
     "original": "レコードつうしんを\nかいし　します！",
-    "translation": "开始记录连接！",
+    "translation": "即将开始混合记录！",
     "index": 42
   },
   {
     "key": "BW_messages_common_0200_0043",
     "original": "おさそいを\nことわり　ました",
-    "translation": "拒绝了邀请。",
+    "translation": "拒绝了对方的邀请。",
     "index": 43
   },
   {
     "key": "BW_messages_common_0200_0044",
     "original": "[0100,0000]が　ぐるぐるこうかん　に\nさそって　きました\\f\n\nいっしょに　ぐるぐるこうかん　を\nしますか？",
-    "translation": "[0100,0000]邀请你来\n转圈圈交换。\\f\n\n要一起转圈圈交换吗？",
+    "translation": "[0100,0000]邀请你\n进行转圈圈交换。\\f\n要一起转圈圈交换吗？",
     "index": 44
   },
   {
@@ -278,13 +278,13 @@
   {
     "key": "BW_messages_common_0200_0046",
     "original": "おさそいを\nことわり　ました",
-    "translation": "拒绝了邀请。",
+    "translation": "拒绝了对方的邀请。",
     "index": 46
   },
   {
     "key": "BW_messages_common_0200_0047",
     "original": "タマゴを　もっていないので\nおさそいを　ことわり　ました",
-    "translation": "由于没有带着蛋，\n因此拒绝了邀请。",
+    "translation": "没有蛋，\n拒绝了邀请。",
     "index": 47
   },
   {
@@ -302,109 +302,109 @@
   {
     "key": "BW_messages_common_0200_0050",
     "original": "あ！　ごめん\nほかに　ようじが　あるから\\r\n\nまた　こんどね",
-    "translation": "啊！抱歉！\n因为我还有其他事情，\\r\n\n下次再来吧。",
+    "translation": "啊，对不起！\n我还有其他事情要做，\\r\n\n下次再说吧。",
     "index": 50
   },
   {
     "key": "BW_messages_common_0200_0051",
     "original": "あ！　ごめん\nほかにも　ようじが　あるから\\r\n\nまた　こんどね",
-    "translation": "啊！抱歉！\n因为我还有其他事情，\\r\n\n下次再来吧。",
+    "translation": "啊，对不起！\n我还有其他事情要做，\\r\n\n下次再说吧。",
     "index": 51
   },
   {
     "key": "BW_messages_common_0200_0052",
     "original": "なにを　する？",
-    "translation": "要怎么办？",
+    "translation": "要做什么？",
     "index": 52
   },
   {
     "key": "BW_messages_common_0200_0053",
     "original": "なにを　する？",
-    "translation": "要怎么办？",
+    "translation": "要做什么？",
     "index": 53
   },
   {
     "key": "BW_messages_common_0200_0054",
     "original": "……\nいまは　とりこみちゅうの　ようだ",
-    "translation": "……\n现在好像很忙的样子。",
+    "translation": "……\n好像正在忙。",
     "index": 54
   },
   {
     "key": "BW_messages_common_0200_0055",
     "original": "……\nいまは　とりこみちゅうの　ようだ",
-    "translation": "……\n现在好像很忙的样子。",
+    "translation": "……\n好像正在忙。",
     "index": 55
   },
   {
     "key": "BW_messages_common_0200_0056",
     "original": "[0100,0000]から\nへんじが　きませんでした……",
-    "translation": "没有从[0100,0000]那里\n收到回复……",
+    "translation": "没有收到来自\n[0100,0000]的回复……",
     "index": 56
   },
   {
     "key": "BW_messages_common_0200_0057",
     "original": "[0100,0000]から\nへんじが　きませんでした……",
-    "translation": "没有从[0100,0000]那里\n收到回复……",
+    "translation": "没有收到来自\n[0100,0000]的回复……",
     "index": 57
   },
   {
     "key": "BW_messages_common_0200_0058",
     "original": "わかった！　じゃあ　あいさつがわりに\nトレーナーカードを　みせてあげるよ",
-    "translation": "明白了！那么作为打招呼的替代\n给你看看训练家卡片吧。",
+    "translation": "明白！就给你看看\n训练家卡以示友好吧。",
     "index": 58
   },
   {
     "key": "BW_messages_common_0200_0059",
     "original": "じゃあ　あいさつの　かわりに\nトレーナーカード　みせてあげるね",
-    "translation": "那么作为打招呼的替代，\n给你看看训练家卡片吧。",
+    "translation": "那作为见面问候，\n就给你看一下我的训练家卡吧。",
     "index": 59
   },
   {
     "key": "BW_messages_common_0200_0060",
     "original": "あれ！？　トレーナーカードが\nみあたらない　なあ\\f\n\nごめん！　またこんどね",
-    "translation": "奇怪！？我找不到\n训练家卡片了！\\f\n\n抱歉！下次吧。",
+    "translation": "奇怪！？我怎么找不到\n自己的训练家卡了。\\f\n\n对不起！下次再看吧。",
     "index": 60
   },
   {
     "key": "BW_messages_common_0200_0061",
     "original": "あれ！？　トレーナーカード\nどこ　いったかな？……\\f\n\nごめん！　またこんどね",
-    "translation": "奇怪！？我找不到\n训练家卡片了！\\f\n\n抱歉！下次吧。",
+    "translation": "奇怪！？我到底把\n训练家卡放到哪里去了？\\f\n\n对不起！下次再看吧。",
     "index": 61
   },
   {
     "key": "BW_messages_common_0200_0062",
     "original": "いま　あいさつがわりに\nトレーナーカードを　みせてるんだ",
-    "translation": "现在，作为打招呼的替代，\n给你看看我的训练家卡片吧。",
+    "translation": "我正在给对方看训练家卡\n以示问候。",
     "index": 62
   },
   {
     "key": "BW_messages_common_0200_0063",
     "original": "いま　あいさつの　かわりに\nトレーナーカードを　みせあってるの",
-    "translation": "现在，作为打招呼的替代，\n互相看一下训练家卡片吧。",
+    "translation": "现在给你看一下\n训练家卡以示友好吧。",
     "index": 63
   },
   {
     "key": "BW_messages_common_0200_0064",
     "original": "これからも\nよろしく！",
-    "translation": "今后也\n请多指教了！",
+    "translation": "今后也麻烦你了！",
     "index": 64
   },
   {
     "key": "BW_messages_common_0200_0065",
     "original": "これからも\nよろしくね！",
-    "translation": "今后也\n请多指教了！",
+    "translation": "今后也请多指教！",
     "index": 65
   },
   {
     "key": "BW_messages_common_0200_0066",
     "original": "ぼくと　おえかき　するのかい？\nうん　ちょっと　まってて",
-    "translation": "和我一起画画吗？\n嗯稍等一下。",
+    "translation": "和我一起绘画吗？\n嗯，稍微等一下。",
     "index": 66
   },
   {
     "key": "BW_messages_common_0200_0067",
     "original": "おえかき　ね！\nうん　ちょっと　まってて",
-    "translation": "画画对吧！\n嗯稍等一下。",
+    "translation": "画画啊！\n嗯，稍微等一下。",
     "index": 67
   },
   {
@@ -422,37 +422,37 @@
   {
     "key": "BW_messages_common_0200_0070",
     "original": "あっ　ごめん！\nおえかきは　またこんど　しよう",
-    "translation": "啊，抱歉！\n下次再画画吧。",
+    "translation": "啊，对不起！\n下次再一起绘画！",
     "index": 70
   },
   {
     "key": "BW_messages_common_0200_0071",
     "original": "あっ　ごめんなさい！\nおえかきは　またこんど　しようね",
-    "translation": "啊，对不起！\n下次再画画吧。",
+    "translation": "啊，对不起！\n还是下次再画吧。",
     "index": 71
   },
   {
     "key": "BW_messages_common_0200_0072",
     "original": "[0100,0000]『いま　ぼくたち\nおえかき　してたんだ！\\f\n\nそうだ！　[0100,0001]も　いっしょに\nおえかき　するかい？",
-    "translation": "[0100,0000]：现在，我们在画画！\\f\n\n对了！[0100,0001]也要一起\n画画吗？",
+    "translation": "[0100,0000]：我们现在在画画！\\f\n对了！[0100,0001]也一起来画吧？",
     "index": 72
   },
   {
     "key": "BW_messages_common_0200_0073",
     "original": "[0100,0000]『いまね　わたしたち\nおえかき　してたんだ\\f\n\nそうだ！　[0100,0001]も　いっしょに\nおえかき　しない？",
-    "translation": "[0100,0000]：现在呢，我们\n正在画画哦！\\f\n\n对了！[0100,0001]也要一起\n画画吗？",
+    "translation": "[0100,0000]：我们现在正在\n画画呢。\\f\n对了！[0100,0001]也一起\n来吧？",
     "index": 73
   },
   {
     "key": "BW_messages_common_0200_0074",
     "original": "そうか\nまた　いつでも　おいでよ！",
-    "translation": "这样啊，\n随时都可以再来！",
+    "translation": "好吧，但随时欢迎你来！",
     "index": 74
   },
   {
     "key": "BW_messages_common_0200_0075",
     "original": "そう……\nまた　いつでも　きてね！",
-    "translation": "这样啊……\n随时都可以再来的哦！",
+    "translation": "好吧……\n但随时欢迎你来！",
     "index": 75
   },
   {
@@ -482,49 +482,49 @@
   {
     "key": "BW_messages_common_0200_0080",
     "original": "あっ　ごめん！\nやっぱり　いま　つごうがわるいんだ\\r\n\nまた　こんど　おえかき　しような",
-    "translation": "啊，抱歉！\n果然现在不方便啊，\\r\n\n下次再来画画吧。",
+    "translation": "啊，对不起！\n现在还是有点不方便啊，\\r\n还是下次再一起绘画吧！",
     "index": 80
   },
   {
     "key": "BW_messages_common_0200_0081",
     "original": "ごめん！\nやっぱり　いま　つごうがわるいの\\r\n\nまた　こんど　おえかき　しようね",
-    "translation": "抱歉！\n果然现在不方便啊，\\r\n\n下次再来画画吧。",
+    "translation": "对不起！\n现在我不太方便。\\r\n还是下次再说吧。",
     "index": 81
   },
   {
     "key": "BW_messages_common_0200_0082",
     "original": "なるほど！\nおえかきで　しりとりか！",
-    "translation": "原来如此！\n用绘画来接龙吧！",
+    "translation": "原来如此！\n画画接龙吧！",
     "index": 82
   },
   {
     "key": "BW_messages_common_0200_0083",
     "original": "うわー\nすごい　じょうずね！",
-    "translation": "哇ーー\n好厉害你很擅长画画呢！",
+    "translation": "啊\n好会画啊！",
     "index": 83
   },
   {
     "key": "BW_messages_common_0200_0084",
     "original": "また　へんなかお　かいて\nあんまり　わらわせるなよ！",
-    "translation": "又画了一张奇怪的脸呢，\n别让我笑死哦！",
+    "translation": "又画了张奇怪的脸，\n别再逗我笑啦！",
     "index": 84
   },
   {
     "key": "BW_messages_common_0200_0085",
     "original": "あはは！\nなに　それ！",
-    "translation": "啊哈哈！\n这是什么啊！",
+    "translation": "啊！\n那个是什么！",
     "index": 85
   },
   {
     "key": "BW_messages_common_0200_0086",
     "original": "わー　うまいね！\nまねして　かいてみる！",
-    "translation": "哇！好厉害！\n画得好像啊！",
+    "translation": "哇～好厉害啊！\n模仿着画画看看！",
     "index": 86
   },
   {
     "key": "BW_messages_common_0200_0087",
     "original": "おえかき　たのしい！\nどんどん　かくわよ！",
-    "translation": "画画真开心！\n要再多画点哦！",
+    "translation": "画画真开心！\n还要继续画哦！",
     "index": 87
   },
   {
@@ -536,19 +536,19 @@
   {
     "key": "BW_messages_common_0200_0089",
     "original": "あっ！\nはみだしちゃった！",
-    "translation": "啊！\n画过头了！",
+    "translation": "啊！\n突出来了！",
     "index": 89
   },
   {
     "key": "BW_messages_common_0200_0090",
     "original": "たいせん　だね！\nよーし　ちょっと　まってて！",
-    "translation": "是对战吧！\n好，稍等一下！",
+    "translation": "你想对战啊！\n没问题，稍等一下啊！",
     "index": 90
   },
   {
     "key": "BW_messages_common_0200_0091",
     "original": "たいせん　ね！\nよーし　ちょっと　まってて！",
-    "translation": "对战是吧！\n好，稍等一下！",
+    "translation": "你想对战啊！\n没问题，请稍等一下！",
     "index": 91
   },
   {
@@ -566,13 +566,13 @@
   {
     "key": "BW_messages_common_0200_0094",
     "original": "ごめん！　ちょっと　ポケモンの\nちょうしが　わるい　みたいなんだ\\r\n\nまた　こんど　たいせん　しよう",
-    "translation": "抱歉！宝可梦的\n状况好像有点不大好，\\r\n\n下次再来对战吧！",
+    "translation": "对不起！我的宝可梦\n好像有点不在状态。\\r\n\n我们下次再对战吧。",
     "index": 94
   },
   {
     "key": "BW_messages_common_0200_0095",
     "original": "ごめんなさい！\nちょっと　ポケモンの　ちょうしが\\r\n\nわるい　みたいなの……\\f\n\nまた　こんど\nたいせん　しようね！",
-    "translation": "对不起！宝可梦的\n状况好像有点不大好……\\r\n\n下次再来对战吧。",
+    "translation": "对不起！我的宝可梦\\r\n好像状态不是很好。我们\\f\n下次再对战吧！",
     "index": 95
   },
   {
@@ -590,13 +590,13 @@
   {
     "key": "BW_messages_common_0200_0098",
     "original": "そうか\nまた　いつでも　おいでよ！",
-    "translation": "这样啊，\n随时都可以再来！",
+    "translation": "好吧，但随时欢迎你来！",
     "index": 98
   },
   {
     "key": "BW_messages_common_0200_0099",
     "original": "そう……\nまた　いつでも　きてね！",
-    "translation": "这样啊……\n随时都可以再来的哦！",
+    "translation": "好吧……\n但随时欢迎你来！",
     "index": 99
   },
   {
@@ -626,85 +626,85 @@
   {
     "key": "BW_messages_common_0200_0104",
     "original": "あっ　ごめん！\nやっぱり　いま　つごうが　わるいんだ\\r\n\nまた　こんど　よろしくね！",
-    "translation": "啊，抱歉！\n果然现在不方便呢，\\r\n\n下次再请多指教哦！",
+    "translation": "对不起！\n我现在有点不太方便。\\r\n\n我们下次再说吧！",
     "index": 104
   },
   {
     "key": "BW_messages_common_0200_0105",
     "original": "あっ　ごめんなさい！\nまたこんど　しようね",
-    "translation": "啊，对不起！\n下次再来吧。",
+    "translation": "对不起！\n我们下次再说吧！",
     "index": 105
   },
   {
     "key": "BW_messages_common_0200_0106",
     "original": "おさそいを\nことわり　ました",
-    "translation": "拒绝了邀请。",
+    "translation": "拒绝了对方的邀请。",
     "index": 106
   },
   {
     "key": "BW_messages_common_0200_0107",
     "original": "おさそいを\nことわり　ました",
-    "translation": "拒绝了邀请。",
+    "translation": "拒绝了对方的邀请。",
     "index": 107
   },
   {
     "key": "BW_messages_common_0200_0108",
     "original": "おー！\nなかなか　てごわいな！",
-    "translation": "哦！\n还挺不好对付的呢！",
+    "translation": "哦！\n水平不错嘛！",
     "index": 108
   },
   {
     "key": "BW_messages_common_0200_0109",
     "original": "その　ポケモン\nすごくよく　そだてられてるね！",
-    "translation": "那只宝可梦\n被培育得相当好呢！",
+    "translation": "这只宝可梦被你\n培育得实在是太好了！",
     "index": 109
   },
   {
     "key": "BW_messages_common_0200_0110",
     "original": "ここで　そんな　わざを\nだして　くるなんて　やるな！",
-    "translation": "不要在这里\n使出这样的招式啊！",
+    "translation": "居然使出了这招？\n看来你很懂嘛！",
     "index": 110
   },
   {
     "key": "BW_messages_common_0200_0111",
     "original": "そうよ！\nそこで　このわざよ！！",
-    "translation": "对哦！\n这里就要用这个招式！！",
+    "translation": "这就对了！\n这里就该出这招嘛！！",
     "index": 111
   },
   {
     "key": "BW_messages_common_0200_0112",
     "original": "さすがだ！\nそんな　たたかいかたも　あるのか！",
-    "translation": "不愧是你！\n还有这样的对战方式！",
+    "translation": "真厉害！\n原来还有这种战法啊！",
     "index": 112
   },
   {
     "key": "BW_messages_common_0200_0113",
     "original": "すごい！\nそんな　たたかいかたも　あるのね！",
-    "translation": "好厉害！\n还有这样的对战方式！",
+    "translation": "好厉害！\n原来还有这种战法啊！",
     "index": 113
   },
   {
     "key": "BW_messages_common_0200_0114",
     "original": "この　ポケモンを\nこんな　ばめんで　だしてくるとは！",
-    "translation": "没想到在这个情况下\n派出这只宝可梦！",
+    "translation": "真没想到你会在\n这种情况下派出这只宝可梦！",
     "index": 114
   },
   {
     "key": "BW_messages_common_0200_0115",
     "original": "ポケモン　いれかえの\nタイミングが　ぜつみょうね！",
-    "translation": "交换宝可梦的时机\n真是绝妙啊！",
+    "translation": "替换宝可梦的时机\n可谓绝妙啊！",
     "index": 115
   },
   {
     "key": "BW_messages_common_0200_0116",
     "original": "こうかん　だね！\nよーし　ちょっと　まってて！",
-    "translation": "交换对吧！\n好，稍等一下！",
+    "translation": "你想交换啊！\n没问题，稍等一下啊！",
     "index": 116
   },
   {
     "key": "BW_messages_common_0200_0117",
     "original": "こうかん　ね！\nよーし　ちょっと　まってて！",
-    "translation": "交换吧！\n好，稍等一下！",
+    "translation": "你想交换啊！\n没问题，请稍等一下！",
     "index": 117
   },
   {
@@ -722,169 +722,169 @@
   {
     "key": "BW_messages_common_0200_0120",
     "original": "ごめん！\nこうかん　できる　ポケモンが\\r\n\nいま　いないんだ\\f\n\nまた　こんど　こうかん　しよう",
-    "translation": "抱歉！\n现在没有能够\\r\n\n交换的宝可梦。\\f\n\n下次再来交换吧。",
+    "translation": "对不起！\n我现在没有可以\\r\n\n交换的宝可梦。\\f\n\n我们下次再交换吧。",
     "index": 120
   },
   {
     "key": "BW_messages_common_0200_0121",
     "original": "ごめんなさい！\nこうかん　できる　ポケモンを\\r\n\nもって　いないの……\\f\n\nまた　こんど\nこうかん　しようね！",
-    "translation": "对不起！\n现在没有能够\\r\n\n交换的宝可梦……\\f\n\n下次再来交换吧。",
+    "translation": "对不起！\n我没有可以\\r\n\n交换的宝可梦……\\f\n\n我们下次再交换吧！",
     "index": 121
   },
   {
     "key": "BW_messages_common_0200_0122",
     "original": "やった！\nこのポケモン　ほしかったんだ！",
-    "translation": "太好了！\n我之前一直想要这只宝可梦的啊！",
+    "translation": "太棒了！\n我正想要这只宝可梦！",
     "index": 122
   },
   {
     "key": "BW_messages_common_0200_0123",
     "original": "いまね　ポケモンの\nこうかんを　してるの！",
-    "translation": "现在呢，\n来宝可梦交换吧！",
+    "translation": "我现在正在交换宝可梦呢！",
     "index": 123
   },
   {
     "key": "BW_messages_common_0200_0124",
     "original": "さがしてた　ポケモンを\nやっと　こうかんして　もらったよ",
-    "translation": "一直在寻找的宝可梦，\n终于交换到了啊！",
+    "translation": "这只宝可梦我找了好久了，\n终于换到了。",
     "index": 124
   },
   {
     "key": "BW_messages_common_0200_0125",
     "original": "ほしい　ポケモンが\nやっと　こうかんして　もらえたわ！",
-    "translation": "想要的宝可梦，\n终于交换到了啊！",
+    "translation": "终于换到我想要的宝可梦了！",
     "index": 125
   },
   {
     "key": "BW_messages_common_0200_0126",
     "original": "てもちが　１ひき　だと\nこうかんは　できないなぁ\\f\n",
-    "translation": "只有１只同行宝可梦，\n是不能交换的啊！\\f\n",
+    "translation": "只有１只同行宝可梦的话，\n没法交换啊。\\f\n",
     "index": 126
   },
   {
     "key": "BW_messages_common_0200_0127",
     "original": "てもちが　１ひき　だと\nこうかんは　できないよ\\f\n",
-    "translation": "只有１只同行宝可梦，\n是不能交换的哦。\\f\n",
+    "translation": "只有１只同行宝可梦的话，\n没法交换啊。\\f\n",
     "index": 127
   },
   {
     "key": "BW_messages_common_0200_0128",
     "original": "なにか　したくなったら\nまた　こえを　かけてくれよ",
-    "translation": "如果想要做什么的话，\n再来找我哦。",
+    "translation": "如果还想到什么事，\n就尽管找我。",
     "index": 128
   },
   {
     "key": "BW_messages_common_0200_0129",
     "original": "なにか　したくなったら\nまた　こえを　かけてね！",
-    "translation": "如果想要做什么的话，\n再来找我哦。",
+    "translation": "如果还有什么事的话，\n就再来找我吧！",
     "index": 129
   },
   {
     "key": "BW_messages_common_0200_0130",
     "original": "レコードつうしん　だね！\nよーし　ちょっと　まってて！",
-    "translation": "记录连接对吧！\n好，稍等一下！",
+    "translation": "你想进行记录混合啊！\n没问题，稍等一下啊！",
     "index": 130
   },
   {
     "key": "BW_messages_common_0200_0131",
     "original": "レコードつうしん　ね！\nうん　ちょっと　まってて！",
-    "translation": "记录连接啊！\n好，稍等一下！",
+    "translation": "你想进行记录混合啊！\n没问题，请稍等一下！",
     "index": 131
   },
   {
     "key": "BW_messages_common_0200_0132",
     "original": "またせたね！\nレコードつうしん　しようか！",
-    "translation": "久等了！\n来记录连接吧！",
+    "translation": "让你久等了！\n我们开始混合记录吧！",
     "index": 132
   },
   {
     "key": "BW_messages_common_0200_0133",
     "original": "あっ　おまたせ！\nそれじゃあ　はじめましょう！",
-    "translation": "啊，久等了！\n那么就开始吧！",
+    "translation": "让你久等了！\n我们开始混合记录吧！",
     "index": 133
   },
   {
     "key": "BW_messages_common_0200_0134",
     "original": "あっ　ごめん！\nやっぱり　いま　つごうが　わるいんだ\\r\n\nまた　こんど　よろしくね！",
-    "translation": "啊，抱歉！\n果然现在不方便呢，\\r\n\n下次再请多指教哦！",
+    "translation": "对不起！\n我现在有点不太方便。\\r\n\n我们下次再说吧！",
     "index": 134
   },
   {
     "key": "BW_messages_common_0200_0135",
     "original": "あっ　ごめんなさい！\nまたこんど　しようね",
-    "translation": "啊，对不起！\n下次再来吧。",
+    "translation": "对不起！\n我们下次再说吧！",
     "index": 135
   },
   {
     "key": "BW_messages_common_0200_0136",
     "original": "[0100,0000]『これから　ぼくたち\nレコードつうしん　するんだ\\f\n\nそうだ！　[0100,0001]も　いっしょに\nレコードつうしん　するかい？",
-    "translation": "[0100,0000]：之后我们\n就要记录连接了。\\f\n\n对了！[0100,0001]也一起来\n记录连接吗？",
+    "translation": "[0100,0000]：我们要开始混合记录了。\\f\n对了！不如[0100,0001]你\n也加入我们吧？",
     "index": 136
   },
   {
     "key": "BW_messages_common_0200_0137",
     "original": "[0100,0000]『いまね　わたしたち\nレコードつうしん　してたんだ\\f\n\nそうだ！　[0100,0001]も　いっしょに\nレコードつうしん　しない？",
-    "translation": "[0100,0000]：之后我们\n就要记录连接了。\\f\n\n对了！[0100,0001]不一起来\n记录连接吗？",
+    "translation": "[0100,0000]：我们正在进行记录混合。\\f\n对了！不如[0100,0001]你\n也加入我们吧？",
     "index": 137
   },
   {
     "key": "BW_messages_common_0200_0138",
     "original": "そうか\nまた　いつでも　おいでよ！",
-    "translation": "这样啊，\n随时都可以再来！",
+    "translation": "好吧，但随时欢迎你来！",
     "index": 138
   },
   {
     "key": "BW_messages_common_0200_0139",
     "original": "そう……\nまた　いつでも　きてね！",
-    "translation": "这样啊……\n随时都可以再来的哦！",
+    "translation": "好吧……\n但随时欢迎你来！",
     "index": 139
   },
   {
     "key": "BW_messages_common_0200_0140",
     "original": "よし！　じゃあ　いっしょに\nレコードつうしん　しようぜ！",
-    "translation": "好！那么一起\n来记录连接吧！",
+    "translation": "太好了！\n那就一起来混合记录吧！",
     "index": 140
   },
   {
     "key": "BW_messages_common_0200_0141",
     "original": "おまたせ！　じゃあ　いっしょに\nレコードつうしん　しましょう！",
-    "translation": "久等了！那么就一起\n来记录连接吧！",
+    "translation": "久等了！\n那就一起来混合记录吧！",
     "index": 141
   },
   {
     "key": "BW_messages_common_0200_0142",
     "original": "あっ　ごめん！\nやっぱり　いま　つごうが　わるいんだ\\r\n\nまた　こんど　よろしくね！",
-    "translation": "啊，抱歉！\n果然现在不方便呢，\\r\n\n下次再请多指教哦！",
+    "translation": "对不起！\n我现在有点不太方便。\\r\n\n我们下次再说吧！",
     "index": 142
   },
   {
     "key": "BW_messages_common_0200_0143",
     "original": "あっ　ごめんなさい！\nまたこんど　しようね",
-    "translation": "啊，对不起！\n下次再来吧。",
+    "translation": "对不起！\n我们下次再说吧！",
     "index": 143
   },
   {
     "key": "BW_messages_common_0200_0144",
     "original": "レコードまぜるの　たのしいな！",
-    "translation": "记录混合真开心啊！",
+    "translation": "混合记录真开心啊！",
     "index": 144
   },
   {
     "key": "BW_messages_common_0200_0145",
     "original": "レコードまぜるの　たのしいわ！",
-    "translation": "记录混合真开心哇！",
+    "translation": "混合记录真开心啊！",
     "index": 145
   },
   {
     "key": "BW_messages_common_0200_0146",
     "original": "どんどん　まぜるぞ！",
-    "translation": "不断地混合吧！",
+    "translation": "不停混合吧！",
     "index": 146
   },
   {
     "key": "BW_messages_common_0200_0147",
     "original": "どんどん　まぜるわよ！",
-    "translation": "不断地混合哦！",
+    "translation": "不停混合吧！",
     "index": 147
   },
   {
@@ -908,19 +908,19 @@
   {
     "key": "BW_messages_common_0200_0151",
     "original": "どんな　ことが　おきるのかしら！",
-    "translation": "到底会发生什么呢！",
+    "translation": "混合好后会变成什么样呢？",
     "index": 151
   },
   {
     "key": "BW_messages_common_0200_0152",
     "original": "ぐるぐるこうかん　だね！\nよーし　ちょっと　まってて！",
-    "translation": "转圈圈交换对吧！\n好！稍等一下！",
+    "translation": "转圈圈交换啊！\n好的稍微等待一下！",
     "index": 152
   },
   {
     "key": "BW_messages_common_0200_0153",
     "original": "ぐるぐるこうかん　ね！\nうん　ちょっと　まってて！",
-    "translation": "转圈圈交换吧！\n嗯，等等哦。",
+    "translation": "转圈圈交换啊！\n嗯稍微等待一下！",
     "index": 153
   },
   {
@@ -938,25 +938,25 @@
   {
     "key": "BW_messages_common_0200_0156",
     "original": "あっ　ごめん！\nやっぱり　いま　つごうが　わるいんだ\\r\n\nまた　こんど　よろしくね！",
-    "translation": "啊，抱歉！\n果然现在不方便呢，\\r\n\n下次再请多指教哦！",
+    "translation": "对不起！\n我现在有点不太方便。\\r\n\n我们下次再说吧！",
     "index": 156
   },
   {
     "key": "BW_messages_common_0200_0157",
     "original": "あっ　ごめんなさい！\nまたこんど　しようね",
-    "translation": "啊，对不起！\n下次再来吧。",
+    "translation": "对不起！\n我们下次再说吧！",
     "index": 157
   },
   {
     "key": "BW_messages_common_0200_0158",
     "original": "ぐるぐるこうかん　するには\nタマゴが　ひつよう　だよ\\f\n",
-    "translation": "如果要进行转圈圈交换的话，\n蛋是必需的。\\f\n",
+    "translation": "要转圈圈交换的话，\n就一定要有蛋。\\f\n",
     "index": 158
   },
   {
     "key": "BW_messages_common_0200_0159",
     "original": "ぐるぐるこうかん　するには\nタマゴが　ひつよう　だよ\\f\n",
-    "translation": "如果要进行转圈圈交换的话，\n蛋是必需的。\\f\n",
+    "translation": "要转圈圈交换的话，\n就一定要有蛋。\\f\n",
     "index": 159
   },
   {
@@ -968,19 +968,19 @@
   {
     "key": "BW_messages_common_0200_0161",
     "original": "[0100,0000]『いまね　わたしたち\nぐるぐるこうかん　してたんだ\\f\n\nそうだ！　[0100,0001]も　いっしょに\nぐるぐるこうかん　しない？",
-    "translation": "[0100,0000]：现在呢我们\n现在进行转圈圈交换。\\f\n\n对了！[0100,0001]不一起来\n转圈圈交换吗？",
+    "translation": "[0100,0000]：我们现在正在进行\n转圈圈交换。\\f\n对了！[0100,0001]也一起来吧？",
     "index": 161
   },
   {
     "key": "BW_messages_common_0200_0162",
     "original": "そうか\nまた　いつでも　おいでよ！",
-    "translation": "这样啊，\n随时都可以再来！",
+    "translation": "好吧，但随时欢迎你来！",
     "index": 162
   },
   {
     "key": "BW_messages_common_0200_0163",
     "original": "そう……\nまた　いつでも　きてね！",
-    "translation": "这样啊……\n随时都可以再来的哦！",
+    "translation": "好吧……\n但随时欢迎你来！",
     "index": 163
   },
   {
@@ -1010,49 +1010,49 @@
   {
     "key": "BW_messages_common_0200_0168",
     "original": "あれ？\nタマゴを　もってない　みたいだね\\f\n\nタマゴを　もってきたら\nまた　おいでよ！",
-    "translation": "奇怪？\n好像没有带着蛋啊。\\f\n\n如果带着蛋的话，\n下次再来哦！",
+    "translation": "咦？\n你好像没有带着蛋。\\f\n带着蛋\n再来吧！",
     "index": 168
   },
   {
     "key": "BW_messages_common_0200_0169",
     "original": "あれ？\nタマゴを　もってないの？\\f\n\nタマゴを　もってきたら\nまた　いっしょに　やりましょう！",
-    "translation": "奇怪？\n没有带着蛋啊？\\f\n\n如果带着蛋的话，\n再来一起玩吧！",
+    "translation": "什么？\n没有蛋吗？\\f\n拿了蛋再一起来吧！",
     "index": 169
   },
   {
     "key": "BW_messages_common_0200_0170",
     "original": "あっ　ごめん！\nやっぱり　いま　つごうが　わるいんだ\\r\n\nまた　こんど　よろしくね！",
-    "translation": "啊，抱歉！\n果然现在不方便呢，\\r\n\n下次再请多指教哦！",
+    "translation": "对不起！\n我现在有点不太方便。\\r\n\n我们下次再说吧！",
     "index": 170
   },
   {
     "key": "BW_messages_common_0200_0171",
     "original": "あっ　ごめんなさい！\nまたこんど　しようね",
-    "translation": "啊，对不起！\n下次再来吧。",
+    "translation": "对不起！\n我们下次再说吧！",
     "index": 171
   },
   {
     "key": "BW_messages_common_0200_0172",
     "original": "てもちに　こうかん　できない\nタマゴが　あります",
-    "translation": "同行里有\n不能交换的蛋。\\f\n",
+    "translation": "手上持有不能交换的蛋。",
     "index": 172
   },
   {
     "key": "BW_messages_common_0200_0173",
     "original": "てもちに　こうかん　できない\nタマゴが　あります",
-    "translation": "同行里有\n不能交换的蛋。\\f\n",
+    "translation": "手上持有不能交换的蛋。",
     "index": 173
   },
   {
     "key": "BW_messages_common_0200_0174",
     "original": "てもちに　こうかん　できない\nタマゴが　あります\\f\n",
-    "translation": "同行里有\n不能交换的蛋。\\f\n",
+    "translation": "手上持有不能交换的蛋。\\f\n",
     "index": 174
   },
   {
     "key": "BW_messages_common_0200_0175",
     "original": "てもちに　こうかん　できない\nタマゴが　あります\\f\n",
-    "translation": "同行里有\n不能交换的蛋。\\f\n",
+    "translation": "手上持有不能交换的蛋。\\f\n",
     "index": 175
   },
   {
@@ -1064,25 +1064,25 @@
   {
     "key": "BW_messages_common_0200_0177",
     "original": "ぐるぐるこうかん　してるのよ！",
-    "translation": "转圈圈交换真开心哦！",
+    "translation": "我正在进行转圈圈交换呢！",
     "index": 177
   },
   {
     "key": "BW_messages_common_0200_0178",
     "original": "それっ！　そこで　とまれー",
-    "translation": "那个！在这里停下来！",
+    "translation": "那个！在那里停下来！",
     "index": 178
   },
   {
     "key": "BW_messages_common_0200_0179",
     "original": "わっ！　また　うごいちゃった！",
-    "translation": "哇！又动了！",
+    "translation": "啊！又动了！",
     "index": 179
   },
   {
     "key": "BW_messages_common_0200_0180",
     "original": "ぼくの　タマゴは　すごいよ！",
-    "translation": "我的蛋很厉害哦！",
+    "translation": "我的蛋很厉害的！",
     "index": 180
   },
   {
@@ -1094,43 +1094,43 @@
   {
     "key": "BW_messages_common_0200_0182",
     "original": "やったぁ！\nほしい　タマゴを　もらえたぞ！",
-    "translation": "太好了！\n得到了想要的蛋！",
+    "translation": "成功了！得到了\n想要的蛋！",
     "index": 182
   },
   {
     "key": "BW_messages_common_0200_0183",
     "original": "あそこで　とまれば\nきのみを　もらえるのにー",
-    "translation": "如果停在了那里\n就能拿到树果了！",
+    "translation": "停在那儿的话就能\n得到树果了啊～",
     "index": 183
   },
   {
     "key": "BW_messages_common_0200_0184",
     "original": "ユニオンルームへ　ようこそ\\f\n\nなにか　わからないことが　ありましたら\nおもうしつけ　くださいませ！\\f\n",
-    "translation": "欢迎来到联合房间！\\f\n\n如果有不清楚的地方，\n请向我询问！\\f\n",
+    "translation": "欢迎来到联盟交谊厅。\\f\n\n有什么不明白的话\n可以问我！\\f\n",
     "index": 184
   },
   {
     "key": "BW_messages_common_0200_0185",
     "original": "なにか　ごようけんは\nありますでしょうか？",
-    "translation": "有什么\n事情吗？",
+    "translation": "我能为您做些什么？",
     "index": 185
   },
   {
     "key": "BW_messages_common_0200_0186",
     "original": "なにに　ついて\nききたい　ですか？",
-    "translation": "想询问关于什么的\n事情吗？",
+    "translation": "您想听关于什么的说明呢？",
     "index": 186
   },
   {
     "key": "BW_messages_common_0200_0187",
     "original": "たいせんには　５しゅるいの\nモードがあります\\f\n\nシングルバトルは　たたかいの　ばに\nポケモンを　１ひき　だして\\r\n\nふたりで　たいせん　します\\f\n\nダブルバトルは　たたかいの　ばに\nポケモンを　２ひきずつ　だして\\r\n\nふたりで　たいせん　します\\f\n\nトリプルバトルは　たたかいの　ばに\nポケモンを　３ひきずつ　だして\\r\n\nふたりで　たいせん　します\\f\n\nローテーションバトルは\nポケモンを　まえに　１ひき\nうしろに　２ひき　だしながら\\r\n\nふたりで　たいせん　します\\f\n\nマルチバトルは　たたかいの　ばに\n４にんで　ポケモンを\\r\n\n１ひきずつ　だして\\r\n\n２たい２で　たいせん　します\\f\n",
-    "translation": "对战有５种\n模式：\\f\n\n单打对战，是在对战的场地上\n派出１只宝可梦，\\r\n\n２个人进行对战的模式；\\f\n\n双打对战，是在对战的场地上\n派出２只宝可梦，\\r\n\n２个人进行对战的模式；\\f\n\n三打对战，是在对战的场地上\n派出３只宝可梦，\\r\n\n２个人进行对战的模式；\\f\n\n轮盘对战，\n是在前面派出１只宝可梦，\n同时后面派出２两只宝可梦，\\r\n\n２个人进行对战的模式。\\f\n\n多人对战，是在对战的场地上，\n４人各派出\\r\n\n１只宝可梦，\\r\n\n进行２ｖｓ２对战的模式。\\f\n",
+    "translation": "对战有５种\n模式：\\f\n\n单打对战，是在战斗的场地上\n派出１只宝可梦，\\r\n\n２个人进行对战的模式；\\f\n\n双打对战，是在战斗的场地上\n派出２只宝可梦，\\r\n\n２个人进行对战的模式；\\f\n\n三打对战，是在战斗的场地上\n派出３只宝可梦，\\r\n\n２个人进行对战的模式；\\f\n\n转盘对战，\n是在前面派出１只宝可梦，\n同时后面派出２两只宝可梦，\\r\n\n２个人进行对战的模式。\\f\n\n多人对战，是在战斗的场地上，\n４人各派出\\r\n\n１只宝可梦，\\r\n\n进行２ｖｓ２对战的模式。\\f\n",
     "index": 187
   },
   {
     "key": "BW_messages_common_0200_0188",
     "original": "おたがいの　ポケモンを\nこうかんすることが　できます\\f\n\nあたらしい　ひととの　であいが\nめずらしい　ポケモンとの\\r\n\nであいになるかも　しれませんね！\\f\n",
-    "translation": "彼此的宝可梦\n能够交换。\\f\n\n和不同的人相遇，\n说不定就能遇到\\r\n\n珍稀的宝可梦哦！\\f\n",
+    "translation": "在这里可以交换各自的\n宝可梦。\\f\n\n当您遇到一个新朋友的时候，\n说不定就意味着会遇到\\r\n\n珍稀的宝可梦！\\f\n",
     "index": 188
   },
   {
@@ -1142,25 +1142,25 @@
   {
     "key": "BW_messages_common_0200_0190",
     "original": "ぐるぐるこうかん　は　もっている\nタマゴを　みんなで　もちよって\\r\n\nこうかん　することが　できます\\f\n\nいったい　どのタマゴがくるか？\nどんな　ポケモンの　タマゴなのか？\\r\n\nわくわく　ドキドキ　ですね！\\f\n\n５にんまで　さんか　できるので\nともだちと　やってみてくださいね！\\f\n",
-    "translation": "转圈圈交换是将自己携带的蛋\n和大家带来的蛋\\r\n\n进行交换的交换。\\f\n\n究竟会换来什么蛋呢？\n是哪种宝可梦的蛋呢？\\r\n\n很兴奋、紧张对吧！\\f\n\n能够和５人为止的玩家\n进行转圈圈交换，\\r\n请和朋友们试试看吧！\\f\n",
+    "translation": "转圈圈交换必须在大家\n都拥有蛋的基础上\\r\n才可以进行。\\f\n究竟会来什么样的蛋呢？\n是哪种类型的宝可梦的蛋啊？\\r\n现在心肯定在扑通扑通的跳吧！\\f\n最多可以有５人一起参加，\n请和朋友一起来吧！\\f\n",
     "index": 190
   },
   {
     "key": "BW_messages_common_0200_0191",
     "original": "みんなで　おえかきを\nすることが　できます\\f\n\n１まいの　かみの　うえに\nすきに　えを　かいてみてください！\\f\n\nみんなで　かいた　えは　きっと\nすばらしい　えに　なるはずですよ！\\f\n\n５にんまで　さんか　できるので\nともだちと　やってみて　くださいね！\\f\n",
-    "translation": "大家都能画画。\\f\n\n请试试在１张纸上\n画自己喜欢的画吧！\\f\n\n大家能在一起画画的话，\n一定能画出很棒的画吧！\\f\n\n能够和５人为止的玩家进行画画，\n请和朋友们试试看吧！\\f\n",
+    "translation": "大家可以一起\n进行绘画。\\f\n请在１张纸上\n画上自己喜欢的画吧！\\f\n大家画的话一定\n会是一幅很精彩的画啊！\\f\n最多可以有５人一起参加，\n请和朋友一起来吧！\\f\n",
     "index": 191
   },
   {
     "key": "BW_messages_common_0200_0192",
     "original": "チャットで　ことばを　えらべば\nユニオンルーム　にいる\\r\n\nみんなに　じぶんのことを\\r\n\nアピール　することが　できます！\\f\n\nじぶんが　どんなひとか？\nなにが　したいのか？\\f\n\nどんどん\nアピールしちゃってください！\\f\n",
-    "translation": "在聊天中，如果选择自己要说什么，\n就能在联合房间里\\r\n\n向大家大家展示\\r\n\n不为人知的自己了！\\f\n\n自己是怎样的？\n想要做什么？\\f\n\n请多多\n展示自己吧！\\f\n",
+    "translation": "在聊天中，如果选择自己要说什么，\n就能在联盟交谊厅里\\r\n\n向大家大家展示\\r\n\n不为人知的自己了！\\f\n\n自己是怎样的？\n想要做什么？\\f\n\n请多多\n展示自己吧！\\f\n",
     "index": 192
   },
   {
     "key": "BW_messages_common_0200_0193",
     "original": "あ！\nだれか　きてますよ！\\f\n\nほらほら　わたし　じゃなくて　あのひとと\nおはなししては　どうですか？\\f\n",
-    "translation": "啊！\n有人来了哦！\\f\n\n去看看嘛，不用管我了，\n去和那个人说说话怎么样？\\f\n",
+    "translation": "啊！\n有人进来了哦！\\f\n\n你就不要和我聊了，\n去和那个人说说话吧？\\f\n",
     "index": 193
   },
   {
@@ -1172,19 +1172,19 @@
   {
     "key": "BW_messages_common_0200_0195",
     "original": "あなたって　[010E,0000]に\nみまちがえられた ことないですか？\\f\n\nなんとなく　そんな\nふんいきが　するんですよねー\\f\n",
-    "translation": "你有被错认成[010E,0000]过吗？\\f\n\n总感觉你有那样的\n气氛呢！\\f\n",
+    "translation": "你有没有被人误认为是[010E,0000]\n过？总觉得你身上有种那样的\\f\n\n气质呢。\\f\n",
     "index": 195
   },
   {
     "key": "BW_messages_common_0200_0196",
     "original": "こんにちは！\\f\n\nそうです！\nあいさつが　じゅうようなんです！\\f\n\nだれかが　きたら\nもっと　アピール　アピール！\\f\n",
-    "translation": "你好！\\f\n\n是啊！\n寒暄很重要！\\f\n\n如果有人来了，\n要更卖力地宣传！宣传！\\f\n",
+    "translation": "你好！\\f\n对了！\n问候也很重要啊！\\f\n要有人来的话\n就要不断地展示自己！\\f\n",
     "index": 196
   },
   {
     "key": "BW_messages_common_0200_0197",
     "original": "はじめまして！\\f\n\n[011C,0000]　は\nいいですよねー\\r\n\nわたしも　だいすき　なんです！\\f\n\nはじめて　あったひとには\nきちんと　じこしょうかいを　するのが\\r\n\nマナーですよ！\\f\n\nじぶんを　しょうかい　することで\nあいてのことも　わかって　くるんです！\\f\n",
-    "translation": "初次见面！\\f\n\n[011C,0000]\n很好对吧！\\r\n\n我也最喜欢了！\\f\n\n对于初次见面的人\n要正经地自我介绍，\\r\n\n这是一种礼节哦！\\f\n\n通过介绍自己\n也能知道对方的事情哦！\\f\n",
+    "translation": "您好，初次见面！\\f\n[011C,0000]\n真是好啊\\r\n我也非常喜欢！\\f\n和初次见面的人\n一定要好好做个自我介绍\\r\n这是礼貌！\\f\n做了自我介绍\n对方的事就会知道了！\\f\n",
     "index": 197
   },
   {
@@ -1202,19 +1202,19 @@
   {
     "key": "BW_messages_common_0200_0200",
     "original": "[011C,0000]が　ほしいのは\nわかりますが\\f\n\nこうかんを　するときは\nむりを　いっちゃ　だめですよ！\\f\n\nあいての　ほしいポケモンの　ことも\nかんがえなきゃね！\\f\n",
-    "translation": "虽然我能理解你想要[011C,0000]\n这件事。\\f\n\n但是进行交换的时候，\n是不能勉强对方的哦！\\f\n\n也要考虑到对方想要什么宝可梦\n呢！\\f\n",
+    "translation": "我知道想要[011C,0000]，\\f\n但交换的时候\n不能勉强进行！\\f\n也要考虑对手\n想要的宝可梦啊！\\f\n",
     "index": 200
   },
   {
     "key": "BW_messages_common_0200_0201",
     "original": "ユニオンルームへ　ようこそ！\\f\n\nいまは　わたししか　いませんが\nともだちと　いっしょに　はいって\\r\n\nいろいろと　あそんで　みてくださいね！\\f\n\nあと　ひまだったら　わたしにも\nはなしかけて　ください！\\f\n\nわたしも　ひまなので……\\f\n",
-    "translation": "欢迎来到联合房间！\\f\n\n现在除了我以外没有其他人，\n请和朋友一起进来\\r\n\n尝试游玩各种各样的东西吧！\\f\n\n之后如果有空了，\n就请跟我搭话吧！\\f\n\n毕竟我也很闲……\\f\n",
+    "translation": "欢迎来到联盟交谊厅！\\f\n\n现在这里只有我一个人，\n请和朋友们一起来\\r\n\n试着进行各种游戏吧！\\f\n\n然后，如果很闲的话，\n就请和我聊聊天吧！\\f\n\n因为我也很闲……\\f\n",
     "index": 201
   },
   {
     "key": "BW_messages_common_0200_0202",
     "original": "わたし　おえかきは\nうまいんですよ！\\f\n\n[011C,0000]　だったら\nまかせて　ください！\\r\n\nだれにも　まけませんよ！\\f\n",
-    "translation": "我画画\n很厉害哦！\\f\n\n如果要画[011C,0000]，\n就请包在我身上吧！\\r\n\n我的画不会输给任何人哦！\\f\n",
+    "translation": "我很擅长画画！\\f\n要是[011C,0000]\n请交给我吧！\\r\n我是不会输给任何人的！\\f\n",
     "index": 202
   },
   {
@@ -1226,13 +1226,13 @@
   {
     "key": "BW_messages_common_0200_0204",
     "original": "どうしたんですか？\nなにか　いやなこと　あったんですか？\\f\n\nそういう　ときは\nひとりで　いるよりも\\r\n\nともだちと　いっぱい\\r\n\nあそんだほうが　いいですよ！\\f\n",
-    "translation": "怎么了吗？\n发生了什么不好的事了吗？\\f\n\n这种时候，\n比起一个人，\\r\n\n和一帮朋友去玩，\\r\n\n会好一些哦！\\f\n",
+    "translation": "怎么了啊？\n有什么不喜欢的东西吗？\\f\n那时候\n比起一个人来\\r\n还是和许多朋友\\r\n一起玩有趣啊！\\f\n",
     "index": 204
   },
   {
     "key": "BW_messages_common_0200_0205",
     "original": "はーい！\n[011C,0000]　したいです！\\f\n\n……したい　ですけど\nここを　うごけないので\\r\n\nやっぱり　できません\\f\n\nはぁ\n[011C,0000]　したいなぁ\\f\n",
-    "translation": "嗨！\n想要[011C,0000]！\\f\n\n……虽然我也想，\n但这里是不能动的。\\r\n\n果然不能啊。\\f\n\n哈啊啊啊啊啊啊！\n想要[011C,0000]啊！\\f\n",
+    "translation": "你好！\n我想玩[011C,0000]……\\f\n\n虽然想玩，\n但是我不能离开这里，\\r\n\n果然不行啊。\\f\n\n唉，\n好想玩[011C,0000]啊。\\f\n",
     "index": 205
   },
   {
@@ -1244,55 +1244,55 @@
   {
     "key": "BW_messages_common_0200_0207",
     "original": "[011C,0000]を\nさそわれて　しまった！\\f\n\n……　あ！\nでも　わたしは　ここで　せつめいを\\r\n\nしないと　いけないので\\f\n\nすみませんが　おさそいは\nおことわりします　ごめんなさい！\\f\n",
-    "translation": "邀请[011C,0000]\n了！\\f\n\n……啊！\n但是因为我有一件\\r\n\n不得不说的事。\\f\n\n不好意思，\n拒绝了你的邀请对不起！\\f\n",
+    "translation": "邀请了\n[011C,0000]！\\f\n\n……啊！\n我必须在这里\\r\n\n为大家进行说明。\\f\n\n对不起了，我无法应邀。\n真是不好意思了！！\\f\n",
     "index": 207
   },
   {
     "key": "BW_messages_common_0200_0208",
     "original": "そうです！\\f\n\nときには　つよきで　ともだちを\nさそうのも　いいですよ！\\f\n\nでも　[011C,0000]が　したくて\nわがままに　ならないようにね！\\f\n",
-    "translation": "没错！\\f\n\n有时主动邀请朋友\n也是可以的哦！\\f\n\n但是不能任性地[011C,0000]\n呢！\\f\n",
+    "translation": "对！\\f\n这时候最好\n拿出积极的姿态邀请朋友！\\f\n但是不要为想[011C,0000]而\n太任性啊！\\f\n",
     "index": 208
   },
   {
     "key": "BW_messages_common_0200_0209",
     "original": "はい！\nオーケー　なのです！\\f\n\nだめな　ことなんて　ありません！\\f\n\nまえむきに　かんがえて\nいきましょう！\\f\n",
-    "translation": "对！\nＯＫ的！\\f\n\n没有什么不可以的事情！\\f\n\n朝着前方思考\n前进吧！\\f\n",
+    "translation": "好的！\nＯＫ！\\f\n没有什么不可以的！\\f\n积极乐观地\n想一想吧！\\f\n",
     "index": 209
   },
   {
     "key": "BW_messages_common_0200_0210",
     "original": "だれにでも　にがてな　ことは\nひとつは　ありますよ\\f\n\nあなたも　あいての　いやがることを\nむりに　さそっては　ダメですよ\\f\n\nちなみに　わたしは\n[011C,0000]は　してみたいですけど！\\f\n",
-    "translation": "谁都会有\n不擅长的事情哦！\\f\n\n你要是做他们讨厌的事情的话，\n是不行的哦！\\f\n\n顺带一提，\n我虽然想尝试[011C,0000]！\\f\n",
+    "translation": "无论谁都有\n不擅长的地方，\\f\n如果对方不喜欢\n你也不要勉强邀请。\\f\n顺便一提，我倒是很想\n[011C,0000]！\\f\n",
     "index": 210
   },
   {
     "key": "BW_messages_common_0200_0211",
     "original": "いってらっしゃいませ！\\f\n\nユニオンルームでは　できない\nほんかくてきな　たいせんを\\r\n\nたのしんできて　くださいね！\\f\n",
-    "translation": "路上小心！\\f\n\n请好好享受\n在联合房间享受不到的\\r\n\n真正的对战吧！\\f\n",
+    "translation": "您慢走！\\f\n敬请期待联盟交谊厅\n无法进行的\\r\n真正对战吧！\\f\n",
     "index": 211
   },
   {
     "key": "BW_messages_common_0200_0212",
     "original": "はなしかけて！\\f\n\nって　いいながら　なんで　わたしに\nはなしかけて　いるんですか！？\\f\n\nもっと　じぶんから\nせっきょくてきに　はなしかけなくちゃ\\r\n\nともだちは　できませんよ！\\f\n",
-    "translation": "搭话！\\f\n\n我说够了啊，为什么一直向我\n搭话啊！？\\f\n\n自己再不\n积极地去搭话的话，\\r\n\n就不能交到朋友了哦！\\f\n",
+    "translation": "请对话！\\f\n为什么总是和我对话呢！？\\f\n你一定要更加\n主动积极地与别人对话，\\r\n不然就交不到朋友了！\\f\n",
     "index": 212
   },
   {
     "key": "BW_messages_common_0200_0213",
     "original": "どこに\nいるかって……\\r\n\nめのまえに　いますね\\f\n\nあ！\nもしかして　にせもの！？\\f\n\nほんものは\nべつに　いるとか？\\f\n\n……　って\nへんなこと　いわないで　くださいよ！\\r\n\nもうっ！\\f\n",
-    "translation": "你问\n在哪里……\\r\n\n不是就在你的眼前吗！\\f\n\n啊！\n说不定是冒牌货！？\\f\n\n真货在\n别的地方吗？\\f\n\n……什么的，\n别说什么奇怪的话啊！\\r\n\n真是的！\\f\n",
+    "translation": "在哪里……\\r\n\n不就在眼前吗！\\f\n\n啊！\n难道说是冒牌货！？\\f\n\n难道真货\n在别处？\\f\n\n……喂，\n不要说这样奇怪的话啊！\\r\n\n真是的！\\f\n",
     "index": 213
   },
   {
     "key": "BW_messages_common_0200_0214",
     "original": "[011C,0000]こうかん\nしたいですよ　ねえ！\\r\n\nわたしも　したいですもん\\f\n\nでも　わたしに　はなしかけても\nこうかんは　できませんけどね\\f\n",
-    "translation": "[011C,0000]你想要交换，\n对吧！\\r\n\n我也想要交换。\\f\n\n不过即使和我搭话，\n也不能交换呢。\\f\n",
+    "translation": "[011C,0000]\n交换啊！\\r\n我也想试试啊\\f\n不过即使和我说话\n也不能交换\\f\n",
     "index": 214
   },
   {
     "key": "BW_messages_common_0200_0215",
     "original": "[011C,0000]たいせんを\nするんだったら\\f\n\nじぶんから　はなしかけるぐらい\nつよきで　いかないと！\\f\n\n[011C,0000]　たいせんを\nするまえに　まけちゃい　ますよ！\\f\n",
-    "translation": "[011C,0000]如果想要\n对战的话。\\f\n\n没有到自己主动地去搭话\n这种程度的话！\\f\n\n[011C,0000]在对战之前\n就已经输掉了！\\f\n",
+    "translation": "[011C,0000]如果要\n对战的话，\\f\n一定要有自己主动与\n别人对话的勇气！\\f\n[011C,0000]对战开始\n之前不要就输了啊！\\f\n",
     "index": 215
   },
   {
@@ -1310,7 +1310,7 @@
   {
     "key": "BW_messages_common_0200_0218",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 218
   },
   {
@@ -1346,7 +1346,7 @@
   {
     "key": "BW_messages_common_0200_0224",
     "original": "チャット",
-    "translation": "闲聊",
+    "translation": "闲谈",
     "index": 224
   },
   {
@@ -1358,13 +1358,13 @@
   {
     "key": "BW_messages_common_0200_0226",
     "original": "[0100,0000]に　はなしかけています",
-    "translation": "向[0100,0000]搭话。",
+    "translation": "正在向[0100,0000]搭话……",
     "index": 226
   },
   {
     "key": "BW_messages_common_0200_0227",
     "original": "あ！　ごめん\nほかに　ようじが　あるから\\r\n\nまた　こんどね",
-    "translation": "啊！抱歉！\n因为我还有其他事情，\\r\n\n下次再来吧。",
+    "translation": "啊，对不起！\n我还有其他事情要做，\\r\n\n下次再说吧。",
     "index": 227
   },
   {
@@ -1424,7 +1424,7 @@
   {
     "key": "BW_messages_common_0200_0237",
     "original": "コンニチハ！",
-    "translation": "ni hao！",
+    "translation": "你好！",
     "index": 237
   },
   {
@@ -1436,7 +1436,7 @@
   {
     "key": "BW_messages_common_0200_0239",
     "original": "ふたりで　たいせん",
-    "translation": "２人对战",
+    "translation": "双人对战",
     "index": 239
   },
   {
@@ -1448,7 +1448,7 @@
   {
     "key": "BW_messages_common_0200_0241",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 241
   },
   {
@@ -1472,7 +1472,7 @@
   {
     "key": "BW_messages_common_0200_0245",
     "original": "ローテーションバトル",
-    "translation": "轮盘对战",
+    "translation": "转盘对战",
     "index": 245
   },
   {
@@ -1484,7 +1484,7 @@
   {
     "key": "BW_messages_common_0200_0247",
     "original": "ルールを　みる",
-    "translation": "查看规则",
+    "translation": "确认规则",
     "index": 247
   },
   {
@@ -1514,13 +1514,13 @@
   {
     "key": "BW_messages_common_0200_0252",
     "original": "ミラクルシューター　あり",
-    "translation": "有奇迹发射器",
+    "translation": "奇迹发射器　有",
     "index": 252
   },
   {
     "key": "BW_messages_common_0200_0253",
     "original": "ミラクルシューター　なし",
-    "translation": "无奇迹发射器",
+    "translation": "奇迹发射器　无",
     "index": 253
   },
   {
@@ -1550,7 +1550,7 @@
   {
     "key": "BW_messages_common_0200_0258",
     "original": "たいせんけいしき[BD05,0073]：[FF00,0002]ローテーションバトル[FF00,0000]",
-    "translation": "对战形式[BD05,0073]：[FF00,0002]轮盘对战[FF00,0000]",
+    "translation": "对战形式[BD05,0073]：[FF00,0002]转盘对战[FF00,0000]",
     "index": 258
   },
   {
@@ -1628,13 +1628,13 @@
   {
     "key": "BW_messages_common_0200_0271",
     "original": "ミラクルシューター　あり",
-    "translation": "有奇迹发射器",
+    "translation": "奇迹发射器　有",
     "index": 271
   },
   {
     "key": "BW_messages_common_0200_0272",
     "original": "ミラクルシューター　なし",
-    "translation": "无奇迹发射器",
+    "translation": "奇迹发射器　无",
     "index": 272
   },
   {
@@ -1658,7 +1658,7 @@
   {
     "key": "BW_messages_common_0200_0276",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 276
   },
   {
@@ -1706,7 +1706,7 @@
   {
     "key": "BW_messages_common_0200_0284",
     "original": "しばらく　おまちください",
-    "translation": "请稍候。",
+    "translation": "请稍等。",
     "index": 284
   },
   {
@@ -1730,7 +1730,7 @@
   {
     "key": "BW_messages_common_0200_0288",
     "original": "トレーナーカードをみせて！",
-    "translation": "让我看看训练家卡片吧！",
+    "translation": "让我看看训练家卡吧！",
     "index": 288
   },
   {
@@ -1874,7 +1874,7 @@
   {
     "key": "BW_messages_common_0200_0312",
     "original": "はい　どうぞ！",
-    "translation": "当然可以！",
+    "translation": "拿好了！",
     "index": 312
   },
   {
@@ -1898,7 +1898,7 @@
   {
     "key": "BW_messages_common_0200_0316",
     "original": "あいての　せんたくを　まっています",
-    "translation": "正在等待对方的选择。",
+    "translation": "等待对方的选择。",
     "index": 316
   },
   {
@@ -1922,7 +1922,7 @@
   {
     "key": "BW_messages_common_0200_0320",
     "original": "しばらく　おまちください",
-    "translation": "请稍候。",
+    "translation": "请稍等。",
     "index": 320
   },
   {
@@ -1934,7 +1934,7 @@
   {
     "key": "BW_messages_common_0200_0322",
     "original": "ふむふむ　トレーナーカードを\nみるのって　たのしい！",
-    "translation": "嗯嗯！看训练家卡片\n什么的，真开心！",
+    "translation": "嗯嗯！看训练家卡\n什么的，真开心！",
     "index": 322
   },
   {
@@ -2024,7 +2024,7 @@
   {
     "key": "BW_messages_common_0200_0337",
     "original": "……\nいまは　とりこみちゅうの　ようだ",
-    "translation": "……\n现在好像很忙的样子。",
+    "translation": "……\n好像正在忙。",
     "index": 337
   },
   {
@@ -2054,49 +2054,49 @@
   {
     "key": "BW_messages_common_0200_0342",
     "original": "[0100,0000]の　トレーナーカードを\nみせてもらった！\\f\n\n……ノーマルカードだ！",
-    "translation": "看了[0100,0000]的训练家卡片\n！\\f\n\n……是普通卡！",
+    "translation": "看了[0100,0000]的训练家卡\n！\\f\n\n……是普通卡！",
     "index": 342
   },
   {
     "key": "BW_messages_common_0200_0343",
     "original": "[0100,0000]の　トレーナーカードを\nみせてもらった！\\f\n\n……ブロンズカードだ！",
-    "translation": "看了[0100,0000]的训练家卡片\n！\\f\n\n……是古铜卡！",
+    "translation": "看了[0100,0000]的训练家卡\n！\\f\n\n……是古铜卡！",
     "index": 343
   },
   {
     "key": "BW_messages_common_0200_0344",
     "original": "[0100,0000]の　トレーナーカードを\nみせてもらった！\\f\n\n……カッパーカードだ！",
-    "translation": "看了[0100,0000]的训练家卡片\n！\\f\n\n……是红铜卡！",
+    "translation": "看了[0100,0000]的训练家卡\n！\\f\n\n……是红铜卡！",
     "index": 344
   },
   {
     "key": "BW_messages_common_0200_0345",
     "original": "[0100,0000]の　トレーナーカードを\nみせてもらった！\\f\n\n……シルバーカードだ！",
-    "translation": "看了[0100,0000]的训练家卡片\n！\\f\n\n……是白银卡！",
+    "translation": "看了[0100,0000]的训练家卡\n！\\f\n\n……是白银卡！",
     "index": 345
   },
   {
     "key": "BW_messages_common_0200_0346",
     "original": "[0100,0000]の　トレーナーカードを\nみせてもらった！\\f\n\n……ゴールドカードだ！",
-    "translation": "看了[0100,0000]的训练家卡片\n！\\f\n\n……是黄金卡！",
+    "translation": "看了[0100,0000]的训练家卡\n！\\f\n\n……是黄金卡！",
     "index": 346
   },
   {
     "key": "BW_messages_common_0200_0347",
     "original": "[0100,0000]の　トレーナーカードを\nみせてもらった！\\f\n\n……ホワイトカードだ！",
-    "translation": "看了[0100,0000]的训练家卡片\n！\\f\n\n……是白色卡！",
+    "translation": "看了[0100,0000]的训练家卡\n！\\f\n\n……是白色卡！",
     "index": 347
   },
   {
     "key": "BW_messages_common_0200_0348",
     "original": "[0100,0000]の　トレーナーカードを\nみせてもらった！\\f\n\n……ブラックカードだ！",
-    "translation": "看了[0100,0000]的训练家卡片\n！\\f\n\n……是黑色卡！",
+    "translation": "看了[0100,0000]的训练家卡\n！\\f\n\n……是黑色卡！",
     "index": 348
   },
   {
     "key": "BW_messages_common_0200_0349",
     "original": "[0100,0000]の　トレーナーカードを\nみせてもらった！\\f\n\n……みたこともない　カードだ！",
-    "translation": "看了[0100,0000]的训练家卡片\n！\\f\n\n……是没见过的卡！",
+    "translation": "看了[0100,0000]的训练家卡\n！\\f\n\n……是没见过的卡！",
     "index": 349
   }
 ]

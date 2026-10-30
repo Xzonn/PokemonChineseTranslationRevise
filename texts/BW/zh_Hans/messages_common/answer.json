@@ -20,13 +20,13 @@
   {
     "key": "BW_messages_common_0000_0003",
     "original": "おとこ",
-    "translation": "男孩子",
+    "translation": "男",
     "index": 3
   },
   {
     "key": "BW_messages_common_0000_0004",
     "original": "おんな",
-    "translation": "女孩子",
+    "translation": "女",
     "index": 4
   },
   {
@@ -44,7 +44,7 @@
   {
     "key": "BW_messages_common_0000_0007",
     "original": "とかい",
-    "translation": "城市",
+    "translation": "都市",
     "index": 7
   },
   {
@@ -56,7 +56,7 @@
   {
     "key": "BW_messages_common_0000_0009",
     "original": "あたまがいい",
-    "translation": "头脑聪明",
+    "translation": "聪明",
     "index": 9
   },
   {
@@ -104,7 +104,7 @@
   {
     "key": "BW_messages_common_0000_0017",
     "original": "へんな",
-    "translation": "独特",
+    "translation": "奇怪",
     "index": 17
   },
   {
@@ -140,13 +140,13 @@
   {
     "key": "BW_messages_common_0000_0023",
     "original": "やま",
-    "translation": "山林",
+    "translation": "高山",
     "index": 23
   },
   {
     "key": "BW_messages_common_0000_0024",
     "original": "じゅぎょう",
-    "translation": "上课时间",
+    "translation": "课程",
     "index": 24
   },
   {
@@ -182,13 +182,13 @@
   {
     "key": "BW_messages_common_0000_0030",
     "original": "はる",
-    "translation": "春天",
+    "translation": "春",
     "index": 30
   },
   {
     "key": "BW_messages_common_0000_0031",
     "original": "なつ",
-    "translation": "夏天",
+    "translation": "夏",
     "index": 31
   },
   {
@@ -200,37 +200,37 @@
   {
     "key": "BW_messages_common_0000_0033",
     "original": "ふゆ",
-    "translation": "冬天",
+    "translation": "冬",
     "index": 33
   },
   {
     "key": "BW_messages_common_0000_0034",
     "original": "あまい",
-    "translation": "甜",
+    "translation": "甜味",
     "index": 34
   },
   {
     "key": "BW_messages_common_0000_0035",
     "original": "からい",
-    "translation": "辣",
+    "translation": "辣味",
     "index": 35
   },
   {
     "key": "BW_messages_common_0000_0036",
     "original": "すっぱい",
-    "translation": "酸",
+    "translation": "酸味",
     "index": 36
   },
   {
     "key": "BW_messages_common_0000_0037",
     "original": "にがい",
-    "translation": "苦",
+    "translation": "苦味",
     "index": 37
   },
   {
     "key": "BW_messages_common_0000_0038",
     "original": "おもしろい",
-    "translation": "有趣",
+    "translation": "很有趣",
     "index": 38
   },
   {
@@ -254,7 +254,7 @@
   {
     "key": "BW_messages_common_0000_0042",
     "original": "たたかい",
-    "translation": "对战",
+    "translation": "战斗",
     "index": 42
   },
   {
@@ -266,7 +266,7 @@
   {
     "key": "BW_messages_common_0000_0044",
     "original": "おはなし",
-    "translation": "交谈",
+    "translation": "聊天",
     "index": 44
   },
   {
@@ -290,13 +290,13 @@
   {
     "key": "BW_messages_common_0000_0048",
     "original": "りか",
-    "translation": "理化",
+    "translation": "理科",
     "index": 48
   },
   {
     "key": "BW_messages_common_0000_0049",
     "original": "しゃかい",
-    "translation": "政治",
+    "translation": "社会",
     "index": 49
   },
   {
@@ -314,13 +314,13 @@
   {
     "key": "BW_messages_common_0000_0052",
     "original": "りか",
-    "translation": "理化",
+    "translation": "理科",
     "index": 52
   },
   {
     "key": "BW_messages_common_0000_0053",
     "original": "しゃかい",
-    "translation": "政治",
+    "translation": "社会",
     "index": 53
   },
   {
@@ -362,13 +362,13 @@
   {
     "key": "BW_messages_common_0000_0060",
     "original": "どくしょ",
-    "translation": "读书",
+    "translation": "看书",
     "index": 60
   },
   {
     "key": "BW_messages_common_0000_0061",
     "original": "ゲーム",
-    "translation": "游戏",
+    "translation": "玩游戏",
     "index": 61
   },
   {
@@ -380,7 +380,7 @@
   {
     "key": "BW_messages_common_0000_0063",
     "original": "ポップス",
-    "translation": "流行",
+    "translation": "流行音乐",
     "index": 63
   },
   {
@@ -530,7 +530,7 @@
   {
     "key": "BW_messages_common_0000_0088",
     "original": "きいろ",
-    "translation": "黄",
+    "translation": "黄色",
     "index": 88
   },
   {
@@ -554,7 +554,7 @@
   {
     "key": "BW_messages_common_0000_0092",
     "original": "どくしょ",
-    "translation": "读书",
+    "translation": "看书",
     "index": 92
   },
   {
@@ -566,7 +566,7 @@
   {
     "key": "BW_messages_common_0000_0094",
     "original": "えいが",
-    "translation": "电影",
+    "translation": "看电影",
     "index": 94
   },
   {
@@ -578,7 +578,7 @@
   {
     "key": "BW_messages_common_0000_0096",
     "original": "りょうり",
-    "translation": "做菜",
+    "translation": "料理",
     "index": 96
   },
   {
@@ -590,7 +590,7 @@
   {
     "key": "BW_messages_common_0000_0098",
     "original": "ゲーム",
-    "translation": "游戏",
+    "translation": "玩游戏",
     "index": 98
   },
   {
@@ -608,7 +608,7 @@
   {
     "key": "BW_messages_common_0000_0101",
     "original": "クリエーター",
-    "translation": "设计师",
+    "translation": "创作家",
     "index": 101
   },
   {
@@ -638,7 +638,7 @@
   {
     "key": "BW_messages_common_0000_0106",
     "original": "フリーター",
-    "translation": "自由职业",
+    "translation": "自由职业者",
     "index": 106
   },
   {

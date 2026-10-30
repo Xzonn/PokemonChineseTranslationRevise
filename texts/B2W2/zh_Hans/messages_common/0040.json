@@ -38,13 +38,13 @@
   {
     "key": "B2W2_messages_common_0040_0006",
     "original": "[0100,0000]さんが　はつどうした\n[0110,0001]を\nつかいますか？",
-    "translation": "是否要使用[0100,0000]发动的\n[0110,0001]？",
+    "translation": "要使用[0100,0000]发动的\n[0110,0001]吗？",
     "index": 6
   },
   {
     "key": "B2W2_messages_common_0040_0007",
     "original": "『[011C,0000]』と\nはつげんしました！",
-    "translation": "说了『[011C,0000]』！",
+    "translation": "说了\n“[011C,0000]”！",
     "index": 7
   },
   {
@@ -116,13 +116,13 @@
   {
     "key": "B2W2_messages_common_0040_0019",
     "original": "[0101,0000]を　たおした！",
-    "translation": "打到了[0101,0000]！",
+    "translation": "打倒了[0101,0000]！",
     "index": 19
   },
   {
     "key": "B2W2_messages_common_0040_0020",
     "original": "[0101,0000]を　つかまえた！",
-    "translation": "抓到了[0101,0000]！",
+    "translation": "捉到了[0101,0000]！",
     "index": 20
   },
   {
@@ -176,7 +176,7 @@
   {
     "key": "B2W2_messages_common_0040_0029",
     "original": "デルパワーを　つかった！",
-    "translation": "使用了传递之力！",
+    "translation": "使用了释出之力！",
     "index": 29
   },
   {
@@ -206,7 +206,7 @@
   {
     "key": "B2W2_messages_common_0040_0034",
     "original": "[0101,0000]を　つかまえた！",
-    "translation": "抓到了[0101,0000]！",
+    "translation": "捉到了[0101,0000]！",
     "index": 34
   },
   {
@@ -218,7 +218,7 @@
   {
     "key": "B2W2_messages_common_0040_0036",
     "original": "[0101,0000]を　つかまえた！",
-    "translation": "抓到了[0101,0000]！",
+    "translation": "捉到了[0101,0000]！",
     "index": 36
   },
   {
@@ -308,7 +308,7 @@
   {
     "key": "B2W2_messages_common_0040_0051",
     "original": "[0109,0000]を　もらった！",
-    "translation": "得到了[0109,0000]！",
+    "translation": "获得了[0109,0000]！",
     "index": 51
   },
   {
@@ -320,7 +320,7 @@
   {
     "key": "B2W2_messages_common_0040_0053",
     "original": "おかねが　たりない！",
-    "translation": "金钱不足！",
+    "translation": "钱不够！",
     "index": 53
   },
   {
@@ -338,7 +338,7 @@
   {
     "key": "B2W2_messages_common_0040_0056",
     "original": "[0101,0000]が　ひんしです",
-    "translation": "[0101,0000]处于濒死状态",
+    "translation": "[0101,0000]处于昏厥状态",
     "index": 56
   },
   {
@@ -362,7 +362,7 @@
   {
     "key": "B2W2_messages_common_0040_0060",
     "original": "[0100,0000]の\n[0110,0001]を\nつかいますか？",
-    "translation": "是否使用\n[0100,0000]的\n[0110,0001]？",
+    "translation": "是否使用[0100,0000]的\n[0110,0001]？",
     "index": 60
   },
   {

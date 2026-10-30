@@ -2,25 +2,25 @@
   {
     "key": "B2W2_messages_common_0441_0000",
     "original": "みつけた　かず",
-    "translation": "发现数",
+    "translation": "发现的数量",
     "index": 0
   },
   {
     "key": "B2W2_messages_common_0441_0001",
     "original": "つかまえた　かず",
-    "translation": "收服数",
+    "translation": "捉住的数量",
     "index": 1
   },
   {
     "key": "B2W2_messages_common_0441_0002",
     "original": "ＪＰＮ",
-    "translation": "ＣＨＮ",
+    "translation": "ＣＨＳ",
     "index": 2
   },
   {
     "key": "B2W2_messages_common_0441_0003",
     "original": "Ｅ",
-    "translation": "Ｅ",
+    "translation": "ＥＮＧ",
     "index": 3
   },
   {
@@ -74,91 +74,91 @@
   {
     "key": "B2W2_messages_common_0441_0012",
     "original": "『けんさく　モード』",
-    "translation": "“检索模式”",
+    "translation": "“搜索模式”",
     "index": 12
   },
   {
     "key": "B2W2_messages_common_0441_0013",
     "original": "じょうけんを　いれて　ください",
-    "translation": "请输入条件",
+    "translation": "请输入条件。",
     "index": 13
   },
   {
     "key": "B2W2_messages_common_0441_0014",
     "original": "『けんさくの　けっか』",
-    "translation": "“检索结果”",
+    "translation": "“搜索结果”",
     "index": 14
   },
   {
     "key": "B2W2_messages_common_0441_0015",
     "original": "みつかったかず　[0202,0000]",
-    "translation": "发现数　[0202,0000]",
+    "translation": "发现的数量[0202,0000]",
     "index": 15
   },
   {
     "key": "B2W2_messages_common_0441_0016",
     "original": "ずかんの　ならびを　してい　します",
-    "translation": "指定图鉴的排列方式",
+    "translation": "请指定图鉴的排列顺序。",
     "index": 16
   },
   {
     "key": "B2W2_messages_common_0441_0017",
     "original": "なまえの　かしらもじを　してい　します",
-    "translation": "指定名字的第一个文字",
+    "translation": "请指定名称的首字。",
     "index": 17
   },
   {
     "key": "B2W2_messages_common_0441_0018",
     "original": "タイプを　してい　します",
-    "translation": "指定属性",
+    "translation": "请指定属性。",
     "index": 18
   },
   {
     "key": "B2W2_messages_common_0441_0019",
     "original": "おもさの　はんいを　してい　します",
-    "translation": "指定体重的范围",
+    "translation": "请指定重量范围。",
     "index": 19
   },
   {
     "key": "B2W2_messages_common_0441_0020",
     "original": "たかさの　はんいを　してい　します",
-    "translation": "指定身高的范围",
+    "translation": "请指定高度范围。",
     "index": 20
   },
   {
     "key": "B2W2_messages_common_0441_0021",
     "original": "かたちを　してい　します",
-    "translation": "指定外形",
+    "translation": "请指定外形。",
     "index": 21
   },
   {
     "key": "B2W2_messages_common_0441_0022",
     "original": "せいそく　ちいきを　してい　します",
-    "translation": "指定栖息地带",
+    "translation": "请指定栖息地。",
     "index": 22
   },
   {
     "key": "B2W2_messages_common_0441_0023",
     "original": "じょうけんを　みたす　ポケモンが",
-    "translation": "满足条件的宝可梦",
+    "translation": "符合条件的宝可梦",
     "index": 23
   },
   {
     "key": "B2W2_messages_common_0441_0024",
     "original": "みつかりませんでした……",
-    "translation": "没能发现……",
+    "translation": "没有发现……",
     "index": 24
   },
   {
     "key": "B2W2_messages_common_0441_0025",
     "original": "けんさく　しています……",
-    "translation": "正在进行检索……",
+    "translation": "正在搜索……",
     "index": 25
   },
   {
     "key": "B2W2_messages_common_0441_0026",
     "original": "ならびじゅん",
-    "translation": "排序",
+    "translation": "排列顺序",
     "index": 26
   },
   {
@@ -212,7 +212,7 @@
   {
     "key": "B2W2_messages_common_0441_0035",
     "original": "リセット",
-    "translation": "复位",
+    "translation": "重置",
     "index": 35
   },
   {
@@ -224,7 +224,7 @@
   {
     "key": "B2W2_messages_common_0441_0037",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 37
   },
   {
@@ -236,13 +236,13 @@
   {
     "key": "B2W2_messages_common_0441_0039",
     "original": "けってい",
-    "translation": "决定",
+    "translation": "确定",
     "index": 39
   },
   {
     "key": "B2W2_messages_common_0441_0040",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 40
   },
   {
@@ -254,7 +254,7 @@
   {
     "key": "B2W2_messages_common_0441_0042",
     "original": "ごじゅうおん",
-    "translation": "拼音",
+    "translation": "按拼音",
     "index": 42
   },
   {
@@ -278,7 +278,7 @@
   {
     "key": "B2W2_messages_common_0441_0046",
     "original": "ひくい",
-    "translation": "矮",
+    "translation": "低",
     "index": 46
   },
   {
@@ -368,7 +368,7 @@
   {
     "key": "B2W2_messages_common_0441_0061",
     "original": "ほのお",
-    "translation": "炎",
+    "translation": "火",
     "index": 61
   },
   {
@@ -416,139 +416,139 @@
   {
     "key": "B2W2_messages_common_0441_0069",
     "original": "ア",
-    "translation": "ア",
+    "translation": "A",
     "index": 69
   },
   {
     "key": "B2W2_messages_common_0441_0070",
     "original": "イ",
-    "translation": "イ",
+    "translation": "B",
     "index": 70
   },
   {
     "key": "B2W2_messages_common_0441_0071",
     "original": "ウ",
-    "translation": "ウ",
+    "translation": "C",
     "index": 71
   },
   {
     "key": "B2W2_messages_common_0441_0072",
     "original": "エ",
-    "translation": "エ",
+    "translation": "D",
     "index": 72
   },
   {
     "key": "B2W2_messages_common_0441_0073",
     "original": "オ",
-    "translation": "オ",
+    "translation": "E",
     "index": 73
   },
   {
     "key": "B2W2_messages_common_0441_0074",
     "original": "カ",
-    "translation": "カ",
+    "translation": "F",
     "index": 74
   },
   {
     "key": "B2W2_messages_common_0441_0075",
     "original": "キ",
-    "translation": "キ",
+    "translation": "G",
     "index": 75
   },
   {
     "key": "B2W2_messages_common_0441_0076",
     "original": "ク",
-    "translation": "ク",
+    "translation": "H",
     "index": 76
   },
   {
     "key": "B2W2_messages_common_0441_0077",
     "original": "ケ",
-    "translation": "ケ",
+    "translation": "J",
     "index": 77
   },
   {
     "key": "B2W2_messages_common_0441_0078",
     "original": "コ",
-    "translation": "コ",
+    "translation": "K",
     "index": 78
   },
   {
     "key": "B2W2_messages_common_0441_0079",
     "original": "サ",
-    "translation": "サ",
+    "translation": "L",
     "index": 79
   },
   {
     "key": "B2W2_messages_common_0441_0080",
     "original": "シ",
-    "translation": "シ",
+    "translation": "M",
     "index": 80
   },
   {
     "key": "B2W2_messages_common_0441_0081",
     "original": "ス",
-    "translation": "ス",
+    "translation": "N",
     "index": 81
   },
   {
     "key": "B2W2_messages_common_0441_0082",
     "original": "セ",
-    "translation": "セ",
+    "translation": "O",
     "index": 82
   },
   {
     "key": "B2W2_messages_common_0441_0083",
     "original": "ソ",
-    "translation": "ソ",
+    "translation": "P",
     "index": 83
   },
   {
     "key": "B2W2_messages_common_0441_0084",
     "original": "タ",
-    "translation": "タ",
+    "translation": "Q",
     "index": 84
   },
   {
     "key": "B2W2_messages_common_0441_0085",
     "original": "チ",
-    "translation": "チ",
+    "translation": "R",
     "index": 85
   },
   {
     "key": "B2W2_messages_common_0441_0086",
     "original": "ツ",
-    "translation": "ツ",
+    "translation": "S",
     "index": 86
   },
   {
     "key": "B2W2_messages_common_0441_0087",
     "original": "テ",
-    "translation": "テ",
+    "translation": "T",
     "index": 87
   },
   {
     "key": "B2W2_messages_common_0441_0088",
     "original": "ト",
-    "translation": "ト",
+    "translation": "W",
     "index": 88
   },
   {
     "key": "B2W2_messages_common_0441_0089",
     "original": "ナ",
-    "translation": "ナ",
+    "translation": "X",
     "index": 89
   },
   {
     "key": "B2W2_messages_common_0441_0090",
     "original": "ニ",
-    "translation": "ニ",
+    "translation": "Y",
     "index": 90
   },
   {
     "key": "B2W2_messages_common_0441_0091",
     "original": "ヌ",
-    "translation": "ヌ",
+    "translation": "Z",
     "index": 91
   },
   {
@@ -686,25 +686,25 @@
   {
     "key": "B2W2_messages_common_0441_0114",
     "original": "オスのすがた",
-    "translation": "雄性的形态",
+    "translation": "雄性的样子",
     "index": 114
   },
   {
     "key": "B2W2_messages_common_0441_0115",
     "original": "メスのすがた",
-    "translation": "雌性的形态",
+    "translation": "雌性的样子",
     "index": 115
   },
   {
     "key": "B2W2_messages_common_0441_0116",
     "original": "にしのうみ",
-    "translation": "西海形态",
+    "translation": "西海",
     "index": 116
   },
   {
     "key": "B2W2_messages_common_0441_0117",
     "original": "ひがしのうみ",
-    "translation": "东海形态",
+    "translation": "东海",
     "index": 117
   },
   {
@@ -728,43 +728,43 @@
   {
     "key": "B2W2_messages_common_0441_0121",
     "original": "あるすがた",
-    "translation": "某种形态",
+    "translation": "某种样子",
     "index": 121
   },
   {
     "key": "B2W2_messages_common_0441_0122",
     "original": "にほんごのずかん",
-    "translation": "汉语的图鉴",
+    "translation": "日语图鉴",
     "index": 122
   },
   {
     "key": "B2W2_messages_common_0441_0123",
     "original": "えいごのずかん",
-    "translation": "英语的图鉴",
+    "translation": "英语图鉴",
     "index": 123
   },
   {
     "key": "B2W2_messages_common_0441_0124",
     "original": "フランスごのずかん",
-    "translation": "法语的图鉴",
+    "translation": "法语图鉴",
     "index": 124
   },
   {
     "key": "B2W2_messages_common_0441_0125",
     "original": "ドイツごのずかん",
-    "translation": "德语的图鉴",
+    "translation": "德语图鉴",
     "index": 125
   },
   {
     "key": "B2W2_messages_common_0441_0126",
     "original": "イタリアごのずかん",
-    "translation": "意大利语的图鉴",
+    "translation": "意大利语图鉴",
     "index": 126
   },
   {
     "key": "B2W2_messages_common_0441_0127",
     "original": "スペインごのずかん",
-    "translation": "西班牙语的图鉴",
+    "translation": "西班牙语图鉴",
     "index": 127
   },
   {
@@ -776,19 +776,19 @@
   {
     "key": "B2W2_messages_common_0441_0129",
     "original": "あさ",
-    "translation": "早",
+    "translation": "早上",
     "index": 129
   },
   {
     "key": "B2W2_messages_common_0441_0130",
     "original": "ひる",
-    "translation": "午",
+    "translation": "白天",
     "index": 130
   },
   {
     "key": "B2W2_messages_common_0441_0131",
     "original": "よる",
-    "translation": "晚",
+    "translation": "晚上",
     "index": 131
   },
   {
@@ -806,13 +806,13 @@
   {
     "key": "B2W2_messages_common_0441_0134",
     "original": "すべて　ひょうじ",
-    "translation": "全部显示",
+    "translation": "显示全部",
     "index": 134
   },
   {
     "key": "B2W2_messages_common_0441_0135",
     "original": "すべて　ひょうじ",
-    "translation": "全部显示",
+    "translation": "显示全部",
     "index": 135
   },
   {
@@ -824,7 +824,7 @@
   {
     "key": "B2W2_messages_common_0441_0137",
     "original": "おもさ　くらべ",
-    "translation": "比较重量",
+    "translation": "比体重",
     "index": 137
   },
   {
@@ -866,13 +866,13 @@
   {
     "key": "B2W2_messages_common_0441_0144",
     "original": "ポケモンずかん　とうろく　かんりょう！",
-    "translation": "宝可梦图鉴登录完成！",
+    "translation": "宝可梦图鉴添加完毕！",
     "index": 144
   },
   {
     "key": "B2W2_messages_common_0441_0145",
     "original": "ノーマルフォルム",
-    "translation": "一般形态",
+    "translation": "普通形态",
     "index": 145
   },
   {
@@ -896,7 +896,7 @@
   {
     "key": "B2W2_messages_common_0441_0149",
     "original": "ランドフォルム",
-    "translation": "陆地形态",
+    "translation": "陆上形态",
     "index": 149
   },
   {
@@ -920,7 +920,7 @@
   {
     "key": "B2W2_messages_common_0441_0153",
     "original": "ロトムのすがた",
-    "translation": "洛托姆的形态",
+    "translation": "洛托姆的样子",
     "index": 153
   },
   {
@@ -956,31 +956,31 @@
   {
     "key": "B2W2_messages_common_0441_0159",
     "original": "[0101,0000]のすがた",
-    "translation": "[0101,0000]的形态",
+    "translation": "[0101,0000]的样子",
     "index": 159
   },
   {
     "key": "B2W2_messages_common_0441_0160",
     "original": "ポワルンのすがた",
-    "translation": "漂浮泡泡的形态",
+    "translation": "飘浮泡泡的样子",
     "index": 160
   },
   {
     "key": "B2W2_messages_common_0441_0161",
     "original": "たいようのすがた",
-    "translation": "太阳形态",
+    "translation": "太阳的样子",
     "index": 161
   },
   {
     "key": "B2W2_messages_common_0441_0162",
     "original": "あまみずのすがた",
-    "translation": "雨水形态",
+    "translation": "雨水的样子",
     "index": 162
   },
   {
     "key": "B2W2_messages_common_0441_0163",
     "original": "ゆきぐものすがた",
-    "translation": "雪云形态",
+    "translation": "雪云的样子",
     "index": 163
   },
   {
@@ -1010,19 +1010,19 @@
   {
     "key": "B2W2_messages_common_0441_0168",
     "original": "みくらべる",
-    "translation": "进行比较",
+    "translation": "比较查看",
     "index": 168
   },
   {
     "key": "B2W2_messages_common_0441_0169",
     "original": "[0101,0000]を　みくらべる",
-    "translation": "与[0101,0000]进行比较",
+    "translation": "比较查看[0101,0000]",
     "index": 169
   },
   {
     "key": "B2W2_messages_common_0441_0170",
     "original": "すがた",
-    "translation": "形态",
+    "translation": "样子",
     "index": 170
   },
   {
@@ -1046,13 +1046,13 @@
   {
     "key": "B2W2_messages_common_0441_0174",
     "original": "リストに　もどります",
-    "translation": "返回列表",
+    "translation": "返回目录",
     "index": 174
   },
   {
     "key": "B2W2_messages_common_0441_0175",
     "original": "つかまえた　[0101,0000]に\nニックネームを　つけますか？",
-    "translation": "要为收服到的[0101,0000]\n取名字吗？",
+    "translation": "要给抓到的[0101,0000]\n起个昵称吗？",
     "index": 175
   },
   {
@@ -1064,7 +1064,7 @@
   {
     "key": "B2W2_messages_common_0441_0177",
     "original": "[0102,0000]は　だれかの　パソコンの\n[010B,0001]に　てんそうされた！",
-    "translation": "[0102,0000]被传送到\n某人的电脑的[010B,0001]中！",
+    "translation": "[0102,0000]被传送到某人的电脑的\n[010B,0001]里了！",
     "index": 177
   },
   {

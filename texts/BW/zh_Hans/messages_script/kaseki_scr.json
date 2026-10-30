@@ -8,61 +8,61 @@
   {
     "key": "BW_messages_script_0285_0001",
     "original": "あなた　カセキ　もっていますね\nポケモンに　もどしますか？",
-    "translation": "你带着化石啊，\n要把化石复原成宝可梦吗？",
+    "translation": "你有化石啊，\n要还原成宝可梦吗？",
     "index": 1
   },
   {
     "key": "BW_messages_script_0285_0002",
     "original": "どの　カセキを\nポケモンに　ふくげん　しますか？",
-    "translation": "要让哪个化石\n复原成宝可梦呢？",
+    "translation": "要让哪个化石\n还原成宝可梦呢？",
     "index": 2
   },
   {
     "key": "BW_messages_script_0285_0003",
     "original": "わかりました！\\f\n\nその　[0109,0000]を\nポケモンに　もどしますね！\\f\n",
-    "translation": "我明白了！\\f\n\n把[0109,0000]\n复原成宝可梦对吧！\\f\n",
+    "translation": "明白了！\\f\n\n让[0109,0000]还原成\n宝可梦是吧！\\f\n",
     "index": 3
   },
   {
     "key": "BW_messages_script_0285_0004",
     "original": "カセキを　ふくげん　しないのですね\nわかりました！",
-    "translation": "不要复原化石啊，\n我明白了！",
+    "translation": "不还原化石是吧，\n明白了！",
     "index": 4
   },
   {
     "key": "BW_messages_script_0285_0005",
     "original": "いま　カセキを\nポケモンに　ふくげん　しています！",
-    "translation": "现在正在把化石\n复原成宝可梦！",
+    "translation": "现在化石正在\n还原成宝可梦！",
     "index": 5
   },
   {
     "key": "BW_messages_script_0285_0006",
     "original": "あなたから　おあずかりした　カセキは\nポケモンに　もどりました！！\\f\nこれが　[0101,0000]ですよ！\nだいじに　してあげて　ください\\f\n",
-    "translation": "你寄放在这里的化石\n复原成宝可梦了！！\\f\n这是[0101,0000]哦！\n请好好爱护它。\\f\n",
+    "translation": "你的化石\n还原成宝可梦了！！\\f\n这是[0101,0000]！\n一定要好好照顾啊啊。\\f\n",
     "index": 6
   },
   {
     "key": "BW_messages_script_0285_0007",
     "original": "[0100,0000]は\n[0101,0001]を　てにいれた！",
-    "translation": "[0100,0000]得到了\n[0101,0001]！",
+    "translation": "[0100,0000]\n获得了[0101,0001]！",
     "index": 7
   },
   {
     "key": "BW_messages_script_0285_0008",
     "original": "てにいれた　[0101,0000]に\nニックネームを　つけますか？",
-    "translation": "要给得到的[0101,0000]\n取昵称吗？",
+    "translation": "要给得到的[0101,0000]\n起昵称吗？",
     "index": 8
   },
   {
     "key": "BW_messages_script_0285_0009",
     "original": "と　おもいましたが\nポケモンが　いっぱい　ですね\\f\nたいせつに　あずかっておくので\nまた　とりに　きてくださいね！",
-    "translation": "虽然我想给你，\n但你的宝可梦已经满了。\\f\n我会好好帮你保管的，\n请下次再来取哦！",
+    "translation": "不过你的\n宝可梦已经满了啊。\\f\n我会好好保管的，\n你下次再来取吧！",
     "index": 9
   },
   {
     "key": "BW_messages_script_0285_0010",
     "original": "カセキを　もっていたら\nここに　きてくださいね！",
-    "translation": "如果有化石的话，\n请到这里来！",
+    "translation": "如果你有化石的话\n就请来这里吧！",
     "index": 10
   },
   {
@@ -122,13 +122,13 @@
   {
     "key": "BW_messages_script_0285_0020",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 20
   },
   {
     "key": "BW_messages_script_0285_0021",
     "original": "カ……　カセキの\nふくげんは　おまちください……",
-    "translation": "化……化石正在复原，\n请耐心等待……",
+    "translation": "请……请等待\n化石的还原……",
     "index": 21
   }
 ]

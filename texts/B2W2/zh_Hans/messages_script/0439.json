@@ -2,7 +2,7 @@
   {
     "key": "B2W2_messages_script_0439_0000",
     "original": "わたし　ここで　ポケモンの\nカセキの　けんきゅうを　しています\\f\n",
-    "translation": "我在这里研究\n化石。\\f\n",
+    "translation": "我在这里研究\n宝可梦的化石。\\f\n",
     "index": 0
   },
   {
@@ -44,13 +44,13 @@
   {
     "key": "B2W2_messages_script_0439_0007",
     "original": "[0100,0000]は\n[0101,0001]を　てにいれた！",
-    "translation": "[0100,0000]得到了\n[0101,0001]！",
+    "translation": "[0100,0000]\n获得了[0101,0001]！",
     "index": 7
   },
   {
     "key": "B2W2_messages_script_0439_0008",
     "original": "てにいれた　[0101,0000]に\nニックネームを　つけますか？",
-    "translation": "要给得到的[0101,0000]\n起名字吗？",
+    "translation": "要给得到的[0101,0000]\n起昵称吗？",
     "index": 8
   },
   {
@@ -122,7 +122,7 @@
   {
     "key": "B2W2_messages_script_0439_0020",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 20
   },
   {

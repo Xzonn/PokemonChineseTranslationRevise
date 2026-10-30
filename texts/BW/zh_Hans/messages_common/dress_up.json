@@ -2,7 +2,7 @@
   {
     "key": "BW_messages_common_0033_0000",
     "original": "[0102,0000]を　グッズで\nドレスアップ　しましょう！",
-    "translation": "用物品来\n装饰[0102,0000]吧！",
+    "translation": "用饰品为[0102,0000]\n打扮吧！",
     "index": 0
   },
   {
@@ -26,13 +26,13 @@
   {
     "key": "BW_messages_common_0033_0004",
     "original": "[0131,0000]に　にあう　グッズを\nせんとうに　ならびかえました",
-    "translation": "把和[0131,0000]搭配的物品\n排序到了前面。",
+    "translation": "按适合[0131,0000]的程度，\n将装饰重新排序。",
     "index": 4
   },
   {
     "key": "BW_messages_common_0033_0005",
     "original": "グッズの　ならびの　じゅんばんを\nもとに　もどしました",
-    "translation": "物品的排列顺序\n回到了最初的状态。",
+    "translation": "将饰品的排序\n恢复到最初状态。",
     "index": 5
   },
   {

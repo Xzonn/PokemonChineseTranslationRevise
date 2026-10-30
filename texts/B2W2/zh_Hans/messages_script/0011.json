@@ -2,25 +2,25 @@
   {
     "key": "B2W2_messages_script_0011_0000",
     "original": "てもちか　バトルボックスの\nどちらを　つかうか　えらんでください",
-    "translation": "请选择是用手上的\n还是对战盒子中的。",
+    "translation": "请选择使用同行的\n还是对战盒子中的宝可梦。",
     "index": 0
   },
   {
     "key": "B2W2_messages_script_0011_0001",
     "original": "てもち",
-    "translation": "手上的",
+    "translation": "同行",
     "index": 1
   },
   {
     "key": "B2W2_messages_script_0011_0002",
     "original": "バトルボックス",
-    "translation": "对战盒子的",
+    "translation": "对战盒子",
     "index": 2
   },
   {
     "key": "B2W2_messages_script_0011_0003",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 3
   },
   {
@@ -44,7 +44,7 @@
   {
     "key": "B2W2_messages_script_0011_0007",
     "original": "さんかできる　じょうけんを\nみたして　いません！\\f\n\nさんかするには　しゅるいの　ちがう\nポケモンを　６ひき　よういし\\f\n\nもたせる　どうぐも　すべて\nちがう　どうぐに　してください\\f\n",
-    "translation": "您不满足\n参加的条件！\\f\n\n想参加的话需要\n准备六只不同的宝可梦。\\f\n\n所携带的道具\n也必须全都是不一样的。\\f\n",
+    "translation": "您不满足\n参加的条件！\\f\n\n想参加的话需要\n准备６只不同的宝可梦。\\f\n\n所携带的道具\n也必须全都是不一样的。\\f\n",
     "index": 7
   },
   {
@@ -56,7 +56,7 @@
   {
     "key": "B2W2_messages_script_0011_0009",
     "original": "さんかできる　じょうけんを\nみたして　いません！\\f\n\nさんかするには　しゅるいの　ちがう\nポケモンを　６ひき　よういし\\f\n\nもたせる　どうぐも　すべて\nちがう　どうぐに　してください\\f\n",
-    "translation": "您不满足\n参加的条件！\\f\n\n想参加的话需要\n准备六只不同的宝可梦。\\f\n\n所携带的道具\n也必须全都是不一样的。\\f\n",
+    "translation": "您不满足\n参加的条件！\\f\n\n想参加的话需要\n准备６只不同的宝可梦。\\f\n\n所携带的道具\n也必须全都是不一样的。\\f\n",
     "index": 9
   },
   {

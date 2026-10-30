@@ -2,7 +2,7 @@
   {
     "key": "B2W2_messages_common_0196_0000",
     "original": "スーツアクター",
-    "translation": "乔装演员",
+    "translation": "特摄演员",
     "index": 0
   },
   {
@@ -56,7 +56,7 @@
   {
     "key": "B2W2_messages_common_0196_0009",
     "original": "つうしん『おい！　きこえるか！？\nおうとうせよ！　[0100,0001]！\\r\n\nじょうきょうを　ほうこくしろ！",
-    "translation": "通信：喂！听得到吗？！\n[0100,0001]！！请回答！\\r\n\n立即报告现在的状况！",
+    "translation": "通信：喂！听得到吗？！\n请回答！[0100,0001]！\\r\n\n立即报告现在的状况！",
     "index": 9
   },
   {
@@ -98,7 +98,7 @@
   {
     "key": "B2W2_messages_common_0196_0016",
     "original": "[0100,0001]『なんだって……",
-    "translation": "[0100,0001]：什么……？",
+    "translation": "[0100,0001]：你说什么……？",
     "index": 16
   },
   {
@@ -140,7 +140,7 @@
   {
     "key": "B2W2_messages_common_0196_0023",
     "original": "ＵＦＯ『……　……",
-    "translation": "ＵＦＯ：……",
+    "translation": "ＵＦＯ：…………",
     "index": 23
   },
   {
@@ -152,7 +152,7 @@
   {
     "key": "B2W2_messages_common_0196_0025",
     "original": "[0100,0001]『くっ　どうする……\nいま　ここを　はなれると\\r\n\nこのひとに　きけんが……",
-    "translation": "[0100,0001]：糟了……\n若我独自逃离此处，\\r\n\n这位老人的处境……",
+    "translation": "[0100,0001]：糟了……\n如果我独自逃离此处，\\r\n\n这位老人的处境……",
     "index": 25
   },
   {
@@ -164,7 +164,7 @@
   {
     "key": "B2W2_messages_common_0196_0027",
     "original": "ＵＦＯ『……　……",
-    "translation": "ＵＦＯ：……",
+    "translation": "ＵＦＯ：…………",
     "index": 27
   },
   {
@@ -176,7 +176,7 @@
   {
     "key": "B2W2_messages_common_0196_0029",
     "original": "ＵＦＯ『……　……",
-    "translation": "ＵＦＯ：……",
+    "translation": "ＵＦＯ：…………",
     "index": 29
   },
   {
@@ -188,7 +188,7 @@
   {
     "key": "B2W2_messages_common_0196_0031",
     "original": "ＵＦＯ『……　……",
-    "translation": "ＵＦＯ：……",
+    "translation": "ＵＦＯ：…………",
     "index": 31
   },
   {
@@ -200,7 +200,7 @@
   {
     "key": "B2W2_messages_common_0196_0033",
     "original": "ＵＦＯ『……　……",
-    "translation": "ＵＦＯ：……",
+    "translation": "ＵＦＯ：…………",
     "index": 33
   },
   {
@@ -218,7 +218,7 @@
   {
     "key": "B2W2_messages_common_0196_0036",
     "original": "ＵＦＯ『……　……",
-    "translation": "ＵＦＯ：……",
+    "translation": "ＵＦＯ：…………",
     "index": 36
   },
   {
@@ -230,7 +230,7 @@
   {
     "key": "B2W2_messages_common_0196_0038",
     "original": "ＵＦＯ『……　……",
-    "translation": "ＵＦＯ：……",
+    "translation": "ＵＦＯ：…………",
     "index": 38
   },
   {
@@ -248,7 +248,7 @@
   {
     "key": "B2W2_messages_common_0196_0041",
     "original": "ＵＦＯ『……　……",
-    "translation": "ＵＦＯ：……",
+    "translation": "ＵＦＯ：…………",
     "index": 41
   },
   {
@@ -320,7 +320,7 @@
   {
     "key": "B2W2_messages_common_0196_0053",
     "original": "[0100,0001]『……　……\nこうなったら……",
-    "translation": "[0100,0001]：可恶……\n只好出此下策了……",
+    "translation": "[0100,0001]：可恶……\n没办法……",
     "index": 53
   },
   {
@@ -350,7 +350,7 @@
   {
     "key": "B2W2_messages_common_0196_0058",
     "original": "……じんるいを　おそう　ＵＦＯ\\f\n\nその　きょうふの　まえに\n[0100,0001]は　にんげんを\\r\n\nうらぎって　しまった……\\f\n\nそのご　ＵＦＯのてさき　として\nあらわれた　[0100,0001]……\\f\n\nそのすがたは　にんげんとは　まるで\nことなる　おそろしいもの　だった……",
-    "translation": "……亲眼目睹ＵＦＯ\\f\n\n惨绝人寰的杀戮和袭击之后，\n[0100,0001]屈服于毁灭性的暴力，\\r\n\n无耻地背叛了人类……\\f\n\n此后，[0100,0001]便以\nＵＦＯ爪牙的姿态重现于世。\\f\n\n现在的他早已失去人形，\n变成了恐怖的杀戮兵器……",
+    "translation": "……亲眼目睹ＵＦＯ\\f\n\n惨绝人寰的杀戮和袭击之后，\n[0100,0001]屈服于毁灭性的暴力，\\r\n\n无耻地背叛了人类……\\f\n\n此后，[0100,0001]便以\nＵＦＯ爪牙的姿态重现于世。\\f\n\n现在早已失去人形，\n变成了恐怖的杀戮兵器……",
     "index": 58
   },
   {

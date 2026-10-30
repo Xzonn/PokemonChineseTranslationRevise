@@ -2,13 +2,13 @@
   {
     "key": "BW_messages_common_0206_0000",
     "original": "トレインナンバーを\nいれてください（０１ー[0202,0000]）\\f\n",
-    "translation": "请输入列车号\n（０１ー[0202,0000]）。\\f\n",
+    "translation": "请输入列车号\n（０１ー[0202,0000]）\\f\n",
     "index": 0
   },
   {
     "key": "BW_messages_common_0206_0001",
     "original": "ランク[0201,0001]　トレインナンバー[0202,0000]の\nデータを　うけとっています……",
-    "translation": "正在接收等级[0201,0001]\n列车序号[0202,0000]的数据……",
+    "translation": "正在接收[0201,0001]级别、\n列车号[0202,0000]的数据……",
     "index": 1
   },
   {
@@ -20,25 +20,25 @@
   {
     "key": "BW_messages_common_0206_0003",
     "original": "データを　うけとりました！\\f\n",
-    "translation": "资料接收完成！\\f\n",
+    "translation": "得到了数据！\\f\n",
     "index": 3
   },
   {
     "key": "BW_messages_common_0206_0004",
     "original": "ちょうせんを　ちゅうし　しますか？",
-    "translation": "要中止挑战吗？",
+    "translation": "要结束挑战吗？",
     "index": 4
   },
   {
     "key": "BW_messages_common_0206_0005",
     "original": "トレインの　ランクを\nいれてください（０１ー１０）\\f\n",
-    "translation": "请输入\n列车的等级（０１ー１０）。\\f\n",
+    "translation": "请输入\n列车的级别（０１ー１０）\\f\n",
     "index": 5
   },
   {
     "key": "BW_messages_common_0206_0006",
     "original": "トレインナンバーを\nいれてください（０１ー[0202,0000]）\\f\n",
-    "translation": "请输入列车号\n（０１ー[0202,0000]）。\\f\n",
+    "translation": "请输入列车号\n（０１ー[0202,0000]）\\f\n",
     "index": 6
   },
   {
@@ -50,7 +50,7 @@
   {
     "key": "BW_messages_common_0206_0008",
     "original": "データを　おくりました\\f\n",
-    "translation": "数据发送完成。\\f\n",
+    "translation": "数据传送完毕。\\f\n",
     "index": 8
   },
   {
@@ -62,79 +62,79 @@
   {
     "key": "BW_messages_common_0206_0010",
     "original": "トレインナンバーを\nいれてください（００１ー[0202,0000]）",
-    "translation": "请输入\n列车号（００１ー[0202,0000]）。",
+    "translation": "请输入\n列车号（００１ー[0202,0000]）",
     "index": 10
   },
   {
     "key": "BW_messages_common_0206_0011",
     "original": "トレインナンバーを\nいれてください（００１ー[0202,0000]）",
-    "translation": "请输入\n列车号（００１ー[0202,0000]）。",
+    "translation": "请输入\n列车号（００１ー[0202,0000]）",
     "index": 11
   },
   {
     "key": "BW_messages_common_0206_0012",
     "original": "Ｗｉ－Ｆｉコネクションに　せつぞく",
-    "translation": "连接到Ｗｉ－Ｆｉ。",
+    "translation": "连接到Ｗｉ－Ｆｉ",
     "index": 12
   },
   {
     "key": "BW_messages_common_0206_0013",
     "original": "Ｗｉ－Ｆｉトレインは\nげんざい　メンテナンスちゅう　です\\f\n\nしばらく　おまちいただいたのち　\nごりようください\\f\n\n（エラーコード：１３２８１）\\f\n",
-    "translation": "Ｗｉ－Ｆｉ列车\n现在正在维护。\\f\n\n请稍后\n再次尝试连接。\\f\n\n（错误代码：１３２８１）\\f\n",
+    "translation": "Ｗｉ－Ｆｉ列车\n正在维护中。\\f\n\n请过一段时间后\n再进行尝试\\f\n\n（错误代码：１３２８１）\\f\n",
     "index": 13
   },
   {
     "key": "BW_messages_common_0206_0014",
     "original": "Ｗｉ－Ｆｉトレインは\nげんざい　こみあって　おります\\f\n\nしばらく　おまちいただいたのち\nごりようください\\f\n\n（エラーコード：１３２８２）\\f\n",
-    "translation": "Ｗｉ－Ｆｉ列车\n现在已经满员了。\\f\n\n请稍后\n再次尝试连接。\\f\n\n（错误代码：１３２８２）\\f\n",
+    "translation": "Ｗｉ－Ｆｉ列车\n现在已经满员了。\\f\n\n请过一段时间后\n再进行尝试\\f\n\n（错误代码：１３２８２）\\f\n",
     "index": 14
   },
   {
     "key": "BW_messages_common_0206_0015",
     "original": "Ｗｉ－Ｆｉトレインは\nげんざい　こみあって　おります\\f\n\nしばらく　おまちいただいたのち\nごりようください\\f\n\n（エラーコード：１３２６１）\\f\n",
-    "translation": "Ｗｉ－Ｆｉ列车\n现在已经满员了。\\f\n\n请稍后\n再次尝试连接。\\f\n\n（错误代码：１３２６１）\\f\n",
+    "translation": "Ｗｉ－Ｆｉ列车\n现在已经满员了。\\f\n\n请过一段时间后\n再进行尝试\\f\n\n（错误代码：１３２６１）\\f\n",
     "index": 15
   },
   {
     "key": "BW_messages_common_0206_0016",
     "original": "Ｗｉ－Ｆｉトレインに\nせつぞく　できませんでした\\f\n\nうけつけに　もどります\n（エラーコード：１３２６２）\\f\n",
-    "translation": "无法连接至\nＷｉ－Ｆｉ列车。\\f\n\n请返回接待处。\n（错误代码：１３２６２）\\f\n",
+    "translation": "无法连接至\nＷｉ－Ｆｉ列车\\f\n\n将返回接待处\n（错误代码：１３２６２）\\f\n",
     "index": 16
   },
   {
     "key": "BW_messages_common_0206_0017",
     "original": "Ｗｉ－Ｆｉトレインに\nせつぞく　できませんでした\\f\n\nうけつけに　もどります\n（エラーコード：１３２６６）\\f\n",
-    "translation": "无法连接至\nＷｉ－Ｆｉ列车。\\f\n\n请返回接待处。\n（错误代码：１３２６６）\\f\n",
+    "translation": "无法连接至\nＷｉ－Ｆｉ列车\\f\n\n将返回接待处\n（错误代码：１３２６６）\\f\n",
     "index": 17
   },
   {
     "key": "BW_messages_common_0206_0018",
     "original": "Ｗｉ－Ｆｉトレインとの　\nつうしんが　せつだん　されました\\f\n\nうけつけに　もどります\n（エラーコード：１３２６４）\\f\n",
-    "translation": "与Ｗｉ－Ｆｉ列车的\n连接被切断了。\\f\n\n请返回接待处。\n（错误代码：１３２６４）\\f\n",
+    "translation": "和Ｗｉ－Ｆｉ列车的\n连接被切断了。\\f\n\n将返回接待处\n（错误代码：１３２６４）\\f\n",
     "index": 18
   },
   {
     "key": "BW_messages_common_0206_0019",
     "original": "Ｗｉ－Ｆｉトレインとの　\nつうしんが　せつだん　されました\\f\n\nうけつけに　もどります\n（エラーコード：１３２６７）\\f\n",
-    "translation": "与Ｗｉ－Ｆｉ列车的\n连接被切断了。\\f\n\n请返回接待处。\n（错误代码：１３２６７）\\f\n",
+    "translation": "和Ｗｉ－Ｆｉ列车的\n连接被切断了。\\f\n\n将返回接待处\n（错误代码：１３２６７）\\f\n",
     "index": 19
   },
   {
     "key": "BW_messages_common_0206_0020",
     "original": "Ｗｉ－Ｆｉトレインに\nしてい　できない　すうじです\\f\n\n（エラーコード：１３２６３）\\f\n",
-    "translation": "是Ｗｉ－Ｆｉ列车\n无法制定的数字。\\f\n\n（错误代码：１３２６３）\\f\n",
+    "translation": "是Ｗｉ－Ｆｉ列车\n无法指定的数字\\f\n\n（错误代码：１３２６３）\\f\n",
     "index": 20
   },
   {
     "key": "BW_messages_common_0206_0021",
     "original": "つうしんエラーが\nはっせい　しました\\f\n",
-    "translation": "发生了\n连接错误。\\f\n",
+    "translation": "发生连接错误。\\f\n",
     "index": 21
   },
   {
     "key": "BW_messages_common_0206_0022",
     "original": "つうしんエラーが\nはっせいしました\\f\n\n（エラーコード：１３２６７）\\f\n",
-    "translation": "发生了\n连接错误。\\f\n\n（错误代码：１３２６７）\\f\n",
+    "translation": "发生了\n连接错误\\f\n\n（错误代码：１３２６７）\\f\n",
     "index": 22
   },
   {
@@ -146,13 +146,13 @@
   {
     "key": "BW_messages_common_0206_0024",
     "original": "Ｗｉ－Ｆｉコネクション　から\nせつだん　しています",
-    "translation": "正在断开Ｗｉ－Ｆｉ连接。",
+    "translation": "正在切断\n和Ｗｉ－Ｆｉ的连接。",
     "index": 24
   },
   {
     "key": "BW_messages_common_0206_0025",
     "original": "Ｗｉ－Ｆｉコネクション　から\nせつだん　しました",
-    "translation": "已经断开Ｗｉ－Ｆｉ连接。",
+    "translation": "已经切断了\n和Ｗｉ－Ｆｉ的连接。",
     "index": 25
   },
   {

@@ -2,7 +2,7 @@
   {
     "key": "B2W2_messages_common_0199_0000",
     "original": "スーツアクター",
-    "translation": "乔装演员",
+    "translation": "特摄演员",
     "index": 0
   },
   {
@@ -98,7 +98,7 @@
   {
     "key": "B2W2_messages_common_0199_0016",
     "original": "つうしん『おい！　きこえるか！？\nおうとうせよ！　[0100,0001]！\\r\n\nじょうきょうを　ほうこく　しろ！",
-    "translation": "通信：喂！听得到吗？！\n[0100,0001]！！请回答！\\r\n\n立即报告现在的状况！",
+    "translation": "通信：喂？！听得到吗？！\n[0100,0001]！请回答！\\r\n\n立即报告现在的状况！",
     "index": 16
   },
   {
@@ -248,7 +248,7 @@
   {
     "key": "B2W2_messages_common_0199_0041",
     "original": "ＵＦＯ『……　……",
-    "translation": "ＵＦＯ：……",
+    "translation": "ＵＦＯ：…………",
     "index": 41
   },
   {
@@ -344,7 +344,7 @@
   {
     "key": "B2W2_messages_common_0199_0057",
     "original": "[0100,0001]『そんな……",
-    "translation": "[0100,0001]：不……",
+    "translation": "[0100,0001]：怎么会……",
     "index": 57
   },
   {
@@ -362,7 +362,7 @@
   {
     "key": "B2W2_messages_common_0199_0060",
     "original": "つうしん『[0100,0001]……\nわたしだ……　Ｅだ……",
-    "translation": "通信：[0100,0001]……\n是我……Ｅ……",
+    "translation": "通信：[0100,0001]……\n是我，Ｅ……",
     "index": 60
   },
   {

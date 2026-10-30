@@ -2,7 +2,7 @@
   {
     "key": "BW_messages_common_0088_0000",
     "original": "いま　おぼえている　ことばを\nわすれますが　よいですか？",
-    "translation": "这会忘记已经学会的话，\n仍然继续吗？",
+    "translation": "确定要忘记现在记住的语言吗？",
     "index": 0
   },
   {
@@ -14,25 +14,25 @@
   {
     "key": "BW_messages_common_0088_0002",
     "original": "[0102,0000]が　ことばを　おぼえた！\\f\n",
-    "translation": "[0102,0000]学会了说话！\\f\n",
+    "translation": "[0102,0000]记住了现在的这句语言！\\f\n",
     "index": 2
   },
   {
     "key": "BW_messages_common_0088_0003",
     "original": "[0102,0000]は　ことばを\nおぼえられなかった　みたいだ！\\f\n",
-    "translation": "[0102,0000]好像没能\n学会说话！\\f\n",
+    "translation": "[0102,0000]似乎无法记住这句话！\\f\n",
     "index": 3
   },
   {
     "key": "BW_messages_common_0088_0004",
     "original": "やりなおしますか？",
-    "translation": "要再来一次吗？",
+    "translation": "要重新尝试吗？",
     "index": 4
   },
   {
     "key": "BW_messages_common_0088_0005",
     "original": "まわりの　ようすが　きになって\nしゅうちゅうできない　みたいだ…",
-    "translation": "它似乎正在关心周围的情况，\n无法集中精神……",
+    "translation": "它似乎正在关心周围的情况，\n无法集中精神…",
     "index": 5
   },
   {

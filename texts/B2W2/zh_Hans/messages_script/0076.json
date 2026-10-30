@@ -2,49 +2,49 @@
   {
     "key": "B2W2_messages_script_0076_0000",
     "original": "こちら　ギアステーションから\nバトルサブウェイに　のれますよ！",
-    "translation": "这ＧＥＡＲ通信站能\n乘坐对战地下铁！",
+    "translation": "这齿轮站能\n乘坐对战地铁！",
     "index": 0
   },
   {
     "key": "B2W2_messages_script_0076_0001",
     "original": "バトルサブウェイとは　トレーナーが\nつよさを　きそう　ちかてつ　です！",
-    "translation": "对战地下铁就是比试\n训练家力量的地下铁！",
+    "translation": "对战地铁就是比试\n训练家力量的地铁！",
     "index": 1
   },
   {
     "key": "B2W2_messages_script_0076_0002",
     "original": "バトルサブウェイは\nぜんぶで　７ろせん！\\f\n\nだが　さいしょから　のれるのは\nシングル　ダブル　マルチ　とよばれる\\r\n\nトレインだけ　らしいぞ！",
-    "translation": "对战地下铁总共有七条路线！\\f\n\n但是最一开始能乘坐的\n就只有单人、双人、多人\\r\n\n这几个列车！",
+    "translation": "对战地铁总共有七条路线！\\f\n\n但是最一开始能乘坐的\n就只有单人、双人、多人\\r\n\n这几个列车！",
     "index": 2
   },
   {
     "key": "B2W2_messages_script_0076_0003",
     "original": "バトルサブウェイは\nぜんぶで　７ろせん！\\f\n\nスーパーがつく　トレインに\nのれるようなら　なかなかの\\r\n\nトレーナー　ということだ！",
-    "translation": "对战地下铁总共有七条路线！\\f\n\n能乘上带有超级两个字的\n列车就说明\\r\n\n你是一个了不起的训练家！",
+    "translation": "对战地铁总共有七条路线！\\f\n\n能乘上带有超级两个字的\n列车就说明\\r\n\n你是一个了不起的训练家！",
     "index": 3
   },
   {
     "key": "B2W2_messages_script_0076_0004",
     "original": "ねえねえ！\\f\n\nしょうぶの　まえの　じこしょうかい\nとか　かったり　まけたり　したときの\\r\n\nきもちを　おしえて　くれない？",
-    "translation": "我说！\\f\n\n对战前要不要自我介绍一下，\n或者是发表一下胜利或失败时的\\r\n\n感言什么的？",
+    "translation": "嗨！\\f\n你不想告诉我些像对战之前的自我介绍，胜败时的心情\\r\n之类的话吗？",
     "index": 4
   },
   {
     "key": "B2W2_messages_script_0076_0005",
     "original": "じゃあ　しょうぶの　まえの\nじこしょうかいを　ひとつ　ヨロシク！\\f\n",
-    "translation": "那就来一个\n对战前的自我介绍吧！\\f\n",
+    "translation": "那就拜托对战前\n自我介绍一下吧！\\f\n",
     "index": 5
   },
   {
     "key": "B2W2_messages_script_0076_0006",
     "original": "じゃあ　しょうぶに　まけたときの\nきもちを　ひとつ　ヨロシク！\\f\n",
-    "translation": "那就来一个\n对战输掉时候的感言吧！\\f\n",
+    "translation": "那就拜托说一下\n对战输了后的心情吧！\\f\n",
     "index": 6
   },
   {
     "key": "B2W2_messages_script_0076_0007",
     "original": "じゃあ　しょうぶに　かったときの\nきもちを　ひとつ　ヨロシク！\\f\n",
-    "translation": "那就来一个\n对战胜利时候的感言吧！\\f\n",
+    "translation": "那就拜托说一下\n对战赢了后的心情吧！\\f\n",
     "index": 7
   },
   {
@@ -68,7 +68,7 @@
   {
     "key": "B2W2_messages_script_0076_0011",
     "original": "ありがとう！\nほかにも　おしえてくれる？",
-    "translation": "谢谢！\n其他的能告诉我吗？",
+    "translation": "谢谢！\n其他也能告诉我吗？",
     "index": 11
   },
   {
@@ -86,13 +86,13 @@
   {
     "key": "B2W2_messages_script_0076_0014",
     "original": "かったとき",
-    "translation": "胜利时",
+    "translation": "取胜时",
     "index": 14
   },
   {
     "key": "B2W2_messages_script_0076_0015",
     "original": "まけたとき",
-    "translation": "输掉时",
+    "translation": "失败时",
     "index": 15
   },
   {
@@ -104,19 +104,19 @@
   {
     "key": "B2W2_messages_script_0076_0017",
     "original": "おしえない",
-    "translation": "不",
+    "translation": "不告诉",
     "index": 17
   },
   {
     "key": "B2W2_messages_script_0076_0018",
     "original": "シングルトレイン　のりば",
-    "translation": "单人列车　站台",
+    "translation": "单打列车　站台",
     "index": 18
   },
   {
     "key": "B2W2_messages_script_0076_0019",
     "original": "ダブルトレイン　のりば",
-    "translation": "双人列车　站台",
+    "translation": "双打列车　站台",
     "index": 19
   },
   {
@@ -134,13 +134,13 @@
   {
     "key": "B2W2_messages_script_0076_0022",
     "original": "スーパーシングルトレイン　のりば",
-    "translation": "超级单人列车　站台",
+    "translation": "超级单打列车　站台",
     "index": 22
   },
   {
     "key": "B2W2_messages_script_0076_0023",
     "original": "スーパーダブルトレイン　のりば",
-    "translation": "超级双人列车　站台",
+    "translation": "超级双打列车　站台",
     "index": 23
   },
   {
@@ -158,7 +158,7 @@
   {
     "key": "B2W2_messages_script_0076_0026",
     "original": "ただいま　ちょうせいちゅう　です",
-    "translation": "目前正在调整中",
+    "translation": "目前正在调整中。",
     "index": 26
   },
   {

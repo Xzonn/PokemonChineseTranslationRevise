@@ -8,7 +8,7 @@
   {
     "key": "BW_messages_common_0211_0001",
     "original": "ともだちリストを　みる",
-    "translation": "查看好友列表",
+    "translation": "查看朋友列表",
     "index": 1
   },
   {
@@ -32,7 +32,7 @@
   {
     "key": "BW_messages_common_0211_0005",
     "original": "ともだちリスト",
-    "translation": "好友列表",
+    "translation": "朋友列表",
     "index": 5
   },
   {
@@ -50,13 +50,13 @@
   {
     "key": "BW_messages_common_0211_0008",
     "original": "くわしく　みる",
-    "translation": "详细信息",
+    "translation": "查看详情",
     "index": 8
   },
   {
     "key": "BW_messages_common_0211_0009",
     "original": "なまえを　かきかえる",
-    "translation": "改变名字",
+    "translation": "修改名字",
     "index": 9
   },
   {
@@ -68,13 +68,13 @@
   {
     "key": "BW_messages_common_0211_0011",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 11
   },
   {
     "key": "BW_messages_common_0211_0012",
     "original": "[0100,0000]の　データを\nどうしますか？",
-    "translation": "要如何处理[0100,0000]的\n数据？",
+    "translation": "要拿[0100,0000]的\n数据怎么办？",
     "index": 12
   },
   {
@@ -86,13 +86,13 @@
   {
     "key": "BW_messages_common_0211_0014",
     "original": "[BD02]Ａ：まえの　がめんに　もどります",
-    "translation": "[BD02]Ａ：返回前面的画面",
+    "translation": "[BD02]Ａ：返回上一个画面",
     "index": 14
   },
   {
     "key": "BW_messages_common_0211_0015",
     "original": "グループ",
-    "translation": "分组",
+    "translation": "群组",
     "index": 15
   },
   {
@@ -122,7 +122,7 @@
   {
     "key": "BW_messages_common_0211_0020",
     "original": "かち",
-    "translation": "胜利",
+    "translation": "获胜",
     "index": 20
   },
   {
@@ -206,13 +206,13 @@
   {
     "key": "BW_messages_common_0211_0034",
     "original": "ぜんかい",
-    "translation": "上回",
+    "translation": "上次",
     "index": 34
   },
   {
     "key": "BW_messages_common_0211_0035",
     "original": "げんざい",
-    "translation": "现在",
+    "translation": "当前",
     "index": 35
   },
   {
@@ -230,7 +230,7 @@
   {
     "key": "BW_messages_common_0211_0038",
     "original": "レベル５０",
-    "translation": "５０级",
+    "translation": "等级５０",
     "index": 38
   },
   {
@@ -260,7 +260,7 @@
   {
     "key": "BW_messages_common_0211_0043",
     "original": "[BD03][0203,0000]かい",
-    "translation": "[BD03][0203,0000]次",
+    "translation": "[BD03][0203,0000]回",
     "index": 43
   },
   {
@@ -278,19 +278,19 @@
   {
     "key": "BW_messages_common_0211_0046",
     "original": "[0203,0000]ゲーム　クリア",
-    "translation": "[0203,0000]清除游戏",
+    "translation": "[0203,0000]游戏通关",
     "index": 46
   },
   {
     "key": "BW_messages_common_0211_0047",
     "original": "ひろばゲームのかいすう",
-    "translation": "广场游戏的次数",
+    "translation": "广场游戏的回数",
     "index": 47
   },
   {
     "key": "BW_messages_common_0211_0048",
     "original": "ひろばミニゲーム",
-    "translation": "广场迷你游戏",
+    "translation": "广场小游戏",
     "index": 48
   },
   {
@@ -314,55 +314,55 @@
   {
     "key": "BW_messages_common_0211_0052",
     "original": "[BD02][0203,0001]　[0203,0002]　[0203,0003]",
-    "translation": "[BD02][0203,0001][0203,0002][0203,0003]",
+    "translation": "[BD02][0203,0001]　[0203,0002]　[0203,0003]",
     "index": 52
   },
   {
     "key": "BW_messages_common_0211_0053",
     "original": "ともだちコードを　おしえあうと\nＷｉ－Ｆｉコネクションを　つかって\nとおくのともだちと\nたいせんやこうかんが　たのしめます",
-    "translation": "交换过好友编号后，\n就可以通过Ｗｉ－Ｆｉ\n和远方的朋友\n进行对战与交换了。",
+    "translation": "交换过好友编号后，\n就可以通过Ｗｉ－Ｆｉ\n和远方的朋友进行\n对战与交换了。",
     "index": 53
   },
   {
     "key": "BW_messages_common_0211_0054",
     "original": "ともだちコードを　もらうには\nいちど　Ｗｉ－Ｆｉコネクションに\nせつぞく　してください",
-    "translation": "要得到好友编号，\n先要连接上一次Ｗｉ－Ｆｉ。",
+    "translation": "要取得好友编号\n先要连接一次Ｗｉ－Ｆｉ。",
     "index": 54
   },
   {
     "key": "BW_messages_common_0211_0055",
     "original": "[0203,0001]　[0203,0002]　[0203,0003]\n[0100,0000]を　とうろくします",
-    "translation": "[0203,0001][0203,0002][0203,0003]\n[0100,0000]将会进行登录。",
+    "translation": "[0203,0001]　[0203,0002]　[0203,0003]\n将会登录[0100,0000]。",
     "index": 55
   },
   {
     "key": "BW_messages_common_0211_0056",
     "original": "ともだちコードが　まちがっています\n[0203,0001]　[0203,0002]　[0203,0003]",
-    "translation": "好友编号错误\n[0203,0001][0203,0002][0203,0003]。",
+    "translation": "好友编号错误。\n[0203,0001][0203,0002][0203,0003]",
     "index": 56
   },
   {
     "key": "BW_messages_common_0211_0057",
     "original": "[0100,0000]を　けします\nほんとうに　よろしいですか？",
-    "translation": "将会删除[0100,0000]，\n请问您确定吗？",
+    "translation": "将要删除[0100,0000]。\n确认要这样做吗？",
     "index": 57
   },
   {
     "key": "BW_messages_common_0211_0058",
     "original": "ともだちリストが　いっぱい　です！",
-    "translation": "好友列表满了！",
+    "translation": "朋友列表已经满了！",
     "index": 58
   },
   {
     "key": "BW_messages_common_0211_0059",
     "original": "おなじ　ともだちコードが\nとうろく　されていました",
-    "translation": "相同的好友编号\n已经被登录了。",
+    "translation": "已经登录过了相同的好友编号。",
     "index": 59
   },
   {
     "key": "BW_messages_common_0211_0060",
     "original": "[0100,0000]の　ともだちコード\n[0203,0001]　[0203,0002]　[0203,0003]",
-    "translation": "[0100,0000]的好友编号\n[0203,0001][0203,0002][0203,0003]。",
+    "translation": "[0100,0000]的好友编号\n[0203,0001]　[0203,0002]　[0203,0003]",
     "index": 60
   },
   {
@@ -374,13 +374,13 @@
   {
     "key": "BW_messages_common_0211_0062",
     "original": "[0100,0000]さんを　ともだちてちょう　に\nとうろく　しますか？",
-    "translation": "要将[0100,0000]添加进朋友手册吗？",
+    "translation": "要将[0100,0000]登录进朋友手册吗？",
     "index": 62
   },
   {
     "key": "BW_messages_common_0211_0063",
     "original": "ともだちリストが　いっぱい　です！\nだれか　さくじょ　しますか？",
-    "translation": "好友列表已经满了！\n要删除谁吗？",
+    "translation": "朋友列表已经满了！\n要删除谁吗？",
     "index": 63
   },
   {
@@ -410,7 +410,7 @@
   {
     "key": "BW_messages_common_0211_0068",
     "original": "[0100,0000]さんと　いっしょに\nＷｉ－Ｆｉクラブへ　いってください",
-    "translation": "请和[0100,0000]一起去\nＷｉ－Ｆｉ俱乐部。",
+    "translation": "请与[0100,0000]一起前往\nＷｉ－Ｆｉ俱乐部。",
     "index": 68
   }
 ]

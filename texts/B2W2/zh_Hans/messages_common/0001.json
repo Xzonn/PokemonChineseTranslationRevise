@@ -38,7 +38,7 @@
   {
     "key": "B2W2_messages_common_0001_0006",
     "original": "せんとうよう",
-    "translation": "战斗用",
+    "translation": "战斗道具",
     "index": 6
   },
   {
@@ -164,7 +164,7 @@
   {
     "key": "B2W2_messages_common_0001_0027",
     "original": "せんとうよう",
-    "translation": "战斗用",
+    "translation": "战斗道具",
     "index": 27
   },
   {
@@ -206,55 +206,55 @@
   {
     "key": "B2W2_messages_common_0001_0034",
     "original": "つかっても　こうかが　ないよ",
-    "translation": "使用也没有效果。",
+    "translation": "即便使用也无效果哦。",
     "index": 34
   },
   {
     "key": "B2W2_messages_common_0001_0035",
     "original": "しろいきりに　つつまれた！\n",
-    "translation": "笼罩在白雾里了！\n",
+    "translation": "被白雾包围了！\n",
     "index": 35
   },
   {
     "key": "B2W2_messages_common_0001_0036",
     "original": "[0102,0000]は\nはりきっている",
-    "translation": "[0102,0000]\n鼓足了干劲。",
+    "translation": "[0102,0000]\n现在干劲十足！",
     "index": 36
   },
   {
     "key": "B2W2_messages_common_0001_0037",
     "original": "[0102,0000]の\nこうげきが　あがった！",
-    "translation": "[0102,0000]的\n攻击提升了！",
+    "translation": "[0102,0000]的\n攻击提高了！",
     "index": 37
   },
   {
     "key": "B2W2_messages_common_0001_0038",
     "original": "[0102,0000]の\nとくこうが　あがった！",
-    "translation": "[0102,0000]的\n特攻提升了！",
+    "translation": "[0102,0000]的\n特攻提高了！",
     "index": 38
   },
   {
     "key": "B2W2_messages_common_0001_0039",
     "original": "[0102,0000]の\nすばやさが　あがった！",
-    "translation": "[0102,0000]的\n速度提升了！",
+    "translation": "[0102,0000]的\n速度提高了！",
     "index": 39
   },
   {
     "key": "B2W2_messages_common_0001_0040",
     "original": "[0102,0000]の\nとくぼうが　あがった！",
-    "translation": "[0102,0000]的\n特防提升了！",
+    "translation": "[0102,0000]的\n特防提高了！",
     "index": 40
   },
   {
     "key": "B2W2_messages_common_0001_0041",
     "original": "[0102,0000]の\nぼうぎょが　あがった！",
-    "translation": "[0102,0000]的\n防御提升了！",
+    "translation": "[0102,0000]的\n防御提高了！",
     "index": 41
   },
   {
     "key": "B2W2_messages_common_0001_0042",
     "original": "[0102,0000]の\nめいちゅうりつが　あがった！",
-    "translation": "[0102,0000]的\n命中率提升了！",
+    "translation": "[0102,0000]的\n命中率提高了！",
     "index": 42
   },
   {
@@ -266,7 +266,7 @@
   {
     "key": "B2W2_messages_common_0001_0044",
     "original": "だめだ！　２ひきいて\nねらいが　さだまらない……！",
-    "translation": "不行啊！有２只，\n无法锁定目标……！",
+    "translation": "不行！因为有２只，\n无法瞄准目标……！",
     "index": 44
   },
   {
@@ -278,19 +278,19 @@
   {
     "key": "B2W2_messages_common_0001_0046",
     "original": "[0107,0001]の　こうかで\n[0102,0000]には　つかえません！",
-    "translation": "因为[0107,0001]的效果，\n无法对[0102,0000]使用！",
+    "translation": "因[0107,0001]的效果，\n无法对[0102,0000]使用！",
     "index": 46
   },
   {
     "key": "B2W2_messages_common_0001_0047",
     "original": "だめだ！　ポケモンが　みえなくて\nねらいが　さだまらない……！",
-    "translation": "不行啊！看不到宝可梦，\n无法锁定目标……！",
+    "translation": "不行！看不见宝可梦，\n无法瞄准……！",
     "index": 47
   },
   {
     "key": "B2W2_messages_common_0001_0048",
     "original": "だめだ！　ポケモンが　みえなくて\nねらいが　さだまらない……！",
-    "translation": "不行啊！看不到宝可梦，\n无法锁定目标……！",
+    "translation": "不行！看不见宝可梦，\n无法瞄准……！",
     "index": 48
   },
   {
@@ -308,7 +308,7 @@
   {
     "key": "B2W2_messages_common_0001_0051",
     "original": "しゅうちゅう　しないと\nボールは　じょうずに　なげられない！",
-    "translation": "不集中精力的话，\n就不能很好地掷出精灵球！",
+    "translation": "不集中精神的话，\n就无法很好地投球！",
     "index": 51
   },
   {

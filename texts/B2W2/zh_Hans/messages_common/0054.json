@@ -2,31 +2,31 @@
   {
     "key": "B2W2_messages_common_0054_0000",
     "original": "ゲームで　つかう　もじは\nひらがな・カタカナに　しますか？\\r\n\nそれとも　漢字に　しますか？\\f\n",
-    "translation": "游戏中使用\n简体字还是\\r\n\n繁体字？\\f\n",
+    "translation": "Ｘｚｏｎｎ汉化测试版\n当前版本：${VERSION}\\f\n\n游戏中的宝可梦名字要使用\n中文还是日文？\\f\n",
     "index": 0
   },
   {
     "key": "B2W2_messages_common_0054_0001",
     "original": "かな",
-    "translation": "简体",
+    "translation": "中文",
     "index": 1
   },
   {
     "key": "B2W2_messages_common_0054_0002",
     "original": "漢字",
-    "translation": "繁體",
+    "translation": "日文",
     "index": 2
   },
   {
     "key": "B2W2_messages_common_0054_0003",
     "original": "それでは　ゲームで　つかう　もじは\nひらがな・カタカナに　します\\f\n",
-    "translation": "在游戏中使用\n简体中文显示了。\\f\n",
+    "translation": "在游戏中将使用\n中文宝可梦名字。\\f\n",
     "index": 3
   },
   {
     "key": "B2W2_messages_common_0054_0004",
     "original": "それでは　ゲームでは\n漢字も　使います\\f\n",
-    "translation": "在遊戲中使用\n繁體中文顯示了。\\f\n",
+    "translation": "在游戏中将使用\n日文宝可梦名字。\\f\n",
     "index": 4
   },
   {
@@ -38,25 +38,25 @@
   {
     "key": "B2W2_messages_common_0054_0006",
     "original": "ハーイ！\\f\n\nポケットモンスターの　せかいへ\nようこそ！\\f\n",
-    "translation": "嗨！\\f\n\n欢迎来到\n精灵宝可梦的世界！\\f\n",
+    "translation": "Ｈｉ！\\f\n\n欢迎来到\n宝可梦的世界！\\f\n",
     "index": 6
   },
   {
     "key": "B2W2_messages_common_0054_0007",
     "original": "わたしの　なまえは\nアララギと　いいます\\f\n\nみんなからは\nポケモンはかせ　と　よばれているわ\\f\n",
-    "translation": "我是红豆杉，\\f\n\n大家都称呼我为\n宝可梦博士。\\f\n",
+    "translation": "我的名字是\n红豆杉。\\f\n\n大家都称呼我为\n宝可梦博士。\\f\n",
     "index": 7
   },
   {
     "key": "B2W2_messages_common_0054_0008",
     "original": "そう！　この　せかいには\nポケットモンスター\\f\n\nちぢめて「ポケモン」とよばれる\nふしぎな　いきものが\\r\n\nいたる　ところに　いるの！\\f\n",
-    "translation": "没错！这里有名为\n精灵宝可梦，\\f\n\n简称“宝可梦”的\n不可思议的生物\\r\n\n生活在世界各地！\\f\n",
+    "translation": "没错！这个世界上到处都\n生活着名为宝可梦的\\r\n\n不可思议的生物，\\r\n\n它们生活在世界各地！\\f\n",
     "index": 8
   },
   {
     "key": "B2W2_messages_common_0054_0009",
     "original": "ふしぎな　ちからを　ひめている\nポケモンは　すがたかたちも\\r\n\nくらしている　ばしょも　さまざま\\f\n\nそんな　ポケモンたちと\nわたしたち　にんげんは\\r\n\nなかよく　くらしているの！\\f\n\nいっしょに　いることで\nおたがい　みたされたり\\f\n\nちからを　あわせ　たすけあい　\nたいへんな　しごとを　こなしたり\\f\n\nなかでも　にんき　なのは\nポケモンどうしを　たたかわせて\\r\n\nきずなを　ふかめる　ことね\\f\n\nで　わたしは　ポケモンたちを\nけんきゅう　している　ってわけ\\f\n",
-    "translation": "拥有不可思议能力的\n宝可梦，其外形和\\r\n\n栖息地都各色各样。\\f\n\n我们人类\n和宝可梦\\r\n\n相亲相爱，共同生活！\\f\n\n在这样的生活里，\n慰藉彼此的心灵。\\f\n\n互相帮助，　\n完成艰难的任务。\\f\n\n而其中非常著名的\n就是宝可梦对战了。\\r\n\n通过对战，可以增进彼此的了解，\\f\n\n加深彼此的关系。\n我的研究对象就是宝可梦。\\f\n",
+    "translation": "拥有不可思议能力的\n宝可梦，其外形和\\r\n\n栖息地都各色各样。\\f\n\n我们人类\n和宝可梦\\r\n\n相亲相爱，共同生活！\\f\n\n在这样的生活里，\n慰藉彼此的心灵。\\f\n\n互相帮助，\n完成艰难的任务。\\f\n\n而其中非常著名的\n就是宝可梦对战了。\\r\n\n通过对战，可以增进彼此的了解，\\f\n\n加深彼此的关系。\n我的研究对象就是宝可梦。\\f\n",
     "index": 9
   },
   {
@@ -104,13 +104,13 @@
   {
     "key": "B2W2_messages_common_0054_0017",
     "original": "[0100,0000]くん　でいい？\\f\n",
-    "translation": "[0100,0000]是吗？\\f\n",
+    "translation": "[0100,0000]，是吗？\\f\n",
     "index": 17
   },
   {
     "key": "B2W2_messages_common_0054_0018",
     "original": "[0100,0000]さん　であってる？\\f\n",
-    "translation": "[0100,0000]是吗？\\f\n",
+    "translation": "[0100,0000]，是吗？\\f\n",
     "index": 18
   },
   {
@@ -170,7 +170,7 @@
   {
     "key": "B2W2_messages_common_0054_0028",
     "original": "じぶんできめる",
-    "translation": "自己决定",
+    "translation": "自行决定",
     "index": 28
   },
   {

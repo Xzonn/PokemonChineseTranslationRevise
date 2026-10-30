@@ -20,37 +20,37 @@
   {
     "key": "B2W2_messages_common_0101_0003",
     "original": "ライバルの　なまえは？",
-    "translation": "劲敌的名字是？",
+    "translation": "你对手的名字是？",
     "index": 3
   },
   {
     "key": "B2W2_messages_common_0101_0004",
     "original": "ともだちの　なまえは？",
-    "translation": "朋友的名字是？",
+    "translation": "你朋友的名字是？",
     "index": 4
   },
   {
     "key": "B2W2_messages_common_0101_0005",
     "original": "すれちがった　あいてへの　あいさつは？",
-    "translation": "瞬缘通信时给对方的寒暄语是？",
+    "translation": "对瞬缘连接的人的问候是？",
     "index": 5
   },
   {
     "key": "B2W2_messages_common_0101_0006",
     "original": "すれちがった　あいてへの　おれいは？",
-    "translation": "瞬缘通信时给对方的谢语是？",
+    "translation": "瞬缘连接时给对方的谢语是？",
     "index": 6
   },
   {
     "key": "B2W2_messages_common_0101_0007",
     "original": "すれちがった　あいてへ\nつたえたい　メッセージは？",
-    "translation": "瞬缘通信时\n传递给对方的信息是？",
+    "translation": "瞬缘连接时\n传递给对方的信息是？",
     "index": 7
   },
   {
     "key": "B2W2_messages_common_0101_0008",
     "original": "この　まちの　なまえは？\n（トレーナーカードに　のります）",
-    "translation": "这条大道的名字是？\n（将会写入训练师名片）",
+    "translation": "这条大道的名字是？\n（将会写入训练家卡）",
     "index": 8
   },
   {
@@ -74,7 +74,7 @@
   {
     "key": "B2W2_messages_common_0101_0012",
     "original": "ゲームシンクＩＤコードを\nにゅうりょく　してください",
-    "translation": "请输入游戏同步器ＩＤ号码。",
+    "translation": "请输入游戏同步ＩＤ号码。",
     "index": 12
   },
   {
@@ -86,13 +86,13 @@
   {
     "key": "B2W2_messages_common_0101_0014",
     "original": "さんかしている　トレーナーへ\nつたえたい　メッセージは？",
-    "translation": "向参加的训练师\n要传达什么信息呢？",
+    "translation": "向参加的训练家\n要传达什么信息呢？",
     "index": 14
   },
   {
     "key": "B2W2_messages_common_0101_0015",
     "original": "すれちがった　あいてへの\nよろこびの　メッセージは？",
-    "translation": "瞬缘通信时，\n向对方传递的喜悦信息是？",
+    "translation": "瞬缘连接时，\n向对方传递的喜悦信息是？",
     "index": 15
   },
   {
@@ -116,7 +116,7 @@
   {
     "key": "B2W2_messages_common_0101_0019",
     "original": "ゲームシンクＩＤコードが\nまちがっています",
-    "translation": "游戏同步器ＩＤ号码不正确。",
+    "translation": "游戏同步ＩＤ号码不正确。",
     "index": 19
   },
   {
@@ -134,13 +134,13 @@
   {
     "key": "B2W2_messages_common_0101_0022",
     "original": "よろしく！",
-    "translation": "请多关照！",
+    "translation": "请多指教！",
     "index": 22
   },
   {
     "key": "B2W2_messages_common_0101_0023",
     "original": "ありがとう！",
-    "translation": "非常感谢！",
+    "translation": "谢谢！",
     "index": 23
   },
   {
@@ -152,7 +152,7 @@
   {
     "key": "B2W2_messages_common_0101_0025",
     "original": "ブラック．",
-    "translation": "黑．",
+    "translation": "布莱克．",
     "index": 25
   },
   {

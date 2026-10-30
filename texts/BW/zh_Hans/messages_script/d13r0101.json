@@ -2,25 +2,25 @@
   {
     "key": "BW_messages_script_0247_0000",
     "original": "なんだ　こどもか……\\f\n",
-    "translation": "什么啊，是个孩子啊……\\f\n",
+    "translation": "什么啊，小孩子吗……\\f\n",
     "index": 0
   },
   {
     "key": "BW_messages_script_0247_0001",
     "original": "まさか　おまえ……\\f\n\nここに　きたと　いうことは\nゲノセクトの　ひみつを\\r\n\nさぐりにきた　という　ことか！\\f\n",
-    "translation": "难道说你……\\f\n\n来这里是为了\n寻找盖诺赛克特的秘密吗！\\f\n",
+    "translation": "你不会……\\f\n\n是来这里\n探寻盖诺赛克特的\\r\n\n秘密的吧！\\f\n",
     "index": 1
   },
   {
     "key": "BW_messages_script_0247_0002",
     "original": "ゲノセクトは　わが　プラズマだんが\nかせきから　ふっかつさせて\\r\n\nかがくの　ちからに　よって\\r\n\nパワーアップさせた　ポケモン！\\f\n",
-    "translation": "盖诺赛克特是我们等离子队\n从化石中复活出来，\\r\n\n并凭借科学的力量\\r\n\n增强了其能力的宝可梦！\\f\n",
+    "translation": "盖诺赛克特是我们等离子队\n从化石中复活，\\r\n\n又用科学的力量\\r\n\n进行强化的宝可梦！\\f\n",
     "index": 2
   },
   {
     "key": "BW_messages_script_0247_0003",
     "original": "しじょうさいきょうの\nポケモンなのだ！！\\f\n",
-    "translation": "它就是\n史上最强的宝可梦！！\\f\n",
+    "translation": "史上最强的\n宝可梦！！\\f\n",
     "index": 3
   },
   {
@@ -32,7 +32,7 @@
   {
     "key": "BW_messages_script_0247_0005",
     "original": "ポケモンという　かんぜんな　そんざいを\nかがくによって　キズつけた！\\f\n",
-    "translation": "宝可梦这一完全的存在，\n因为科学而产生了伤痕！\\f\n",
+    "translation": "宝可梦这种完美的存在\n却因科学而有了瑕疵！\\f\n",
     "index": 5
   },
   {
@@ -50,13 +50,13 @@
   {
     "key": "BW_messages_script_0247_0008",
     "original": "けんきゅういんと　たたかいますか？",
-    "translation": "要与研究员对战吗？",
+    "translation": "要和研究员战斗吗？",
     "index": 8
   },
   {
     "key": "BW_messages_script_0247_0009",
     "original": "なにもかも　うしなってしまった…\\f\n\nせかいを　しあわせにする　という\nかがくしゃの　ほんぶんを　わすれ\\f\n\nポケモンを　たたかいの　どうぐに\nしようとした　むくいか……\\f\n",
-    "translation": "我失去了一切……\\f\n\n这就是我忘了让世界变得幸福\n这一科学家的本分，\\r\n\n而将宝可梦作为对战用的道具的\\r\n\n报应吗……\\f\n",
+    "translation": "我失去了一切……\\f\n\n这就是我忘了让世界变得幸福\n这一科学家的本分，\\r\n\n而将宝可梦作为战斗用的道具的\\r\n\n报应吗……\\f\n",
     "index": 9
   },
   {
@@ -80,13 +80,13 @@
   {
     "key": "BW_messages_script_0247_0013",
     "original": "とんだ　こしぬけ　トレーナーが\nいたものだ！",
-    "translation": "还真是个\n胆小的训练家啊！",
+    "translation": "你这训练家也太\n胆小了吧！",
     "index": 13
   },
   {
     "key": "BW_messages_script_0247_0014",
     "original": "わたしと　たたかおうと　いうのか！？",
-    "translation": "你是要跟我对战吗！？",
+    "translation": "要和我战斗吗！？",
     "index": 14
   },
   {

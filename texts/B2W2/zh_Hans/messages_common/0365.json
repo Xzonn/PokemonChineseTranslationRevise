@@ -56,7 +56,7 @@
   {
     "key": "B2W2_messages_common_0365_0009",
     "original": "ポケモンじょうほう[FF00,0001]＞[FF00,0000]ステータス",
-    "translation": "宝可梦情报[FF00,0001]＞[FF00,0000]纪念缎带",
+    "translation": "宝可梦情报[FF00,0001]＞[FF00,0000]能力",
     "index": 9
   },
   {
@@ -68,7 +68,7 @@
   {
     "key": "B2W2_messages_common_0365_0011",
     "original": "ポケモンじょうほう[FF00,0001]＞[FF00,0000]きねんリボン",
-    "translation": "宝可梦情报[FF00,0001]＞[FF00,0000]纪念缎带",
+    "translation": "宝可梦情报[FF00,0001]＞[FF00,0000]纪念奖章",
     "index": 11
   },
   {
@@ -116,7 +116,7 @@
   {
     "key": "B2W2_messages_common_0365_0019",
     "original": "ずかん[FF00,0001]＞[FF00,0000]けんさく",
-    "translation": "图鉴[FF00,0001]＞[FF00,0000]检索",
+    "translation": "图鉴[FF00,0001]＞[FF00,0000]搜寻",
     "index": 19
   },
   {
@@ -140,31 +140,31 @@
   {
     "key": "B2W2_messages_common_0365_0023",
     "original": "ずかん[FF00,0001]＞[FF00,0000]すがた",
-    "translation": "图鉴[FF00,0001]＞[FF00,0000]身形",
+    "translation": "图鉴[FF00,0001]＞[FF00,0000]样子",
     "index": 23
   },
   {
     "key": "B2W2_messages_common_0365_0024",
     "original": "トレーナーカード[FF00,0001]＞[FF00,0000]ぜんめん",
-    "translation": "训练家卡片[FF00,0001]＞[FF00,0000]正面",
+    "translation": "训练家卡[FF00,0001]＞[FF00,0000]正面",
     "index": 24
   },
   {
     "key": "B2W2_messages_common_0365_0025",
     "original": "トレーナーカード[FF00,0001]＞[FF00,0000]うらめん",
-    "translation": "训练家卡片[FF00,0001]＞[FF00,0000]背面",
+    "translation": "训练家卡[FF00,0001]＞[FF00,0000]背面",
     "index": 25
   },
   {
     "key": "B2W2_messages_common_0365_0026",
     "original": "トレーナーカード[FF00,0001]＞[FF00,0000]ジムバッジ",
-    "translation": "训练家卡片[FF00,0001]＞[FF00,0000]道馆徽章",
+    "translation": "训练家卡[FF00,0001]＞[FF00,0000]道馆徽章",
     "index": 26
   },
   {
     "key": "B2W2_messages_common_0365_0027",
     "original": "せってい",
-    "translation": "设定",
+    "translation": "设置",
     "index": 27
   },
   {
@@ -176,7 +176,7 @@
   {
     "key": "B2W2_messages_common_0365_0029",
     "original": "[FF00,0002]メダルボックス[FF00,0000]",
-    "translation": "[FF00,0002]奖牌盒子[FF00,0000]",
+    "translation": "[FF00,0002]奖牌盒[FF00,0000]",
     "index": 29
   },
   {

@@ -2,13 +2,13 @@
   {
     "key": "B2W2_messages_common_0089_0000",
     "original": "ハイルツリー",
-    "translation": "入口之树",
+    "translation": "连入之树",
     "index": 0
   },
   {
     "key": "B2W2_messages_common_0089_0001",
     "original": "デルパワーを　うけとる",
-    "translation": "接收传递之力",
+    "translation": "接收释出之力",
     "index": 1
   },
   {
@@ -38,13 +38,13 @@
   {
     "key": "B2W2_messages_common_0089_0006",
     "original": "デルパワーを\nうけとって　ください！",
-    "translation": "请接收传递之力！",
+    "translation": "请接收释出之力！",
     "index": 6
   },
   {
     "key": "B2W2_messages_common_0089_0007",
     "original": "ハイルツリーのごうけいＬｖ：　[0202,0000]",
-    "translation": "入口之树总等级Ｌｖ：[0202,0000]",
+    "translation": "连入之树合计Ｌｖ：[0202,0000]",
     "index": 7
   },
   {
@@ -62,7 +62,7 @@
   {
     "key": "B2W2_messages_common_0089_0010",
     "original": "つかえるデルパワー　　「[0203,0000]こ」",
-    "translation": "可使用的传递之力　“[0203,0000]个”",
+    "translation": "可使用释出之力“[0203,0000]个”",
     "index": 10
   },
   {
@@ -92,7 +92,7 @@
   {
     "key": "B2W2_messages_common_0089_0015",
     "original": "トップスコア",
-    "translation": "最高得分",
+    "translation": "最高分",
     "index": 15
   },
   {
@@ -128,13 +128,13 @@
   {
     "key": "B2W2_messages_common_0089_0021",
     "original": "ミッションを　かいしする",
-    "translation": "开始任务",
+    "translation": "任务开始。",
     "index": 21
   },
   {
     "key": "B2W2_messages_common_0089_0022",
     "original": "ミッションを　じっしちゅう",
-    "translation": "任务进行中",
+    "translation": "任务进行中。",
     "index": 22
   },
   {
@@ -158,7 +158,7 @@
   {
     "key": "B2W2_messages_common_0089_0026",
     "original": "ミッションを　えらんでください",
-    "translation": "请选择任务",
+    "translation": "请选择任务。",
     "index": 26
   },
   {
@@ -170,7 +170,7 @@
   {
     "key": "B2W2_messages_common_0089_0028",
     "original": "ぼうけんしゃが　ハイリンクにいるので\nミッションを　うけることが　できません",
-    "translation": "冒险者正位于潜入连接的世界，\n无法接受任务。",
+    "translation": "冒险者正位于连入，\n无法接受任务。",
     "index": 28
   },
   {
@@ -206,19 +206,19 @@
   {
     "key": "B2W2_messages_common_0089_0034",
     "original": "このデルパワー　を\nハイルツリーから　うけとりますか？",
-    "translation": "要从入口之树\n取得这个传递之力吗？",
+    "translation": "要从连入之树\n取得这个释出之力吗？",
     "index": 34
   },
   {
     "key": "B2W2_messages_common_0089_0035",
     "original": "うけとれる　デルパワー",
-    "translation": "可取得的传递之力",
+    "translation": "可取得的释出之力",
     "index": 35
   },
   {
     "key": "B2W2_messages_common_0089_0036",
     "original": "『[011C,0000]』　を\nハイルツリーから　うけとった！\\f\n\nうけとった『[011C,0000]』を\nＣギアに　とうろくした！",
-    "translation": "从入口之树\n取得了“[011C,0000]”！\\f\n\n将取得的“[011C,0000]”\n登录到Ｃ－ＧＥＡＲ了！",
+    "translation": "从连入之树\n取得了“[011C,0000]”！\\f\n\n将取得的“[011C,0000]”\n登录到Ｃ装置了！",
     "index": 36
   },
   {
@@ -230,25 +230,25 @@
   {
     "key": "B2W2_messages_common_0089_0038",
     "original": "ハイルツリーから　うけとる\nデルパワーを　えらんでください",
-    "translation": "请选择要从入口之树\n取得的传递之力",
+    "translation": "请选择要从连入之树处\n取得的释出之力。",
     "index": 38
   },
   {
     "key": "B2W2_messages_common_0089_0039",
     "original": "いま　うけとっている　デルパワー",
-    "translation": "现在取得的传递之力",
+    "translation": "现在取得的释出之力",
     "index": 39
   },
   {
     "key": "B2W2_messages_common_0089_0040",
     "original": "デルパワーは　まだ　うけとっていません",
-    "translation": "还未取得传递之力",
+    "translation": "还未取得释出之力",
     "index": 40
   },
   {
     "key": "B2W2_messages_common_0089_0041",
     "original": "１かい／デルダマ[0203,0000]こ",
-    "translation": "１次／传递宝珠[0203,0000]个",
+    "translation": "１次／释出之玉[0203,0000]个",
     "index": 41
   },
   {
@@ -296,7 +296,7 @@
   {
     "key": "B2W2_messages_common_0089_0049",
     "original": "はつどうちゅうの　デルパワー",
-    "translation": "使用中的传递之力",
+    "translation": "使用中的释出之力",
     "index": 49
   },
   {
@@ -308,13 +308,13 @@
   {
     "key": "B2W2_messages_common_0089_0051",
     "original": "ハイリンク",
-    "translation": "潜入连接",
+    "translation": "连入",
     "index": 51
   },
   {
     "key": "B2W2_messages_common_0089_0052",
     "original": "[0201,0000]：[0201,0001]",
-    "translation": "[0201,0000]：[0201,0001]",
+    "translation": "[0201,0000]:[0201,0001]",
     "index": 52
   },
   {
@@ -326,7 +326,7 @@
   {
     "key": "B2W2_messages_common_0089_0054",
     "original": "デルダマが　たりません\n\nひつよう[0203,0000]こ／もってる[0203,0001]こ",
-    "translation": "传递宝珠不足\n\n需要[0203,0000]个／拥有[0203,0001]个",
+    "translation": "释出之玉不足\n\n需要[0203,0000]个／拥有[0203,0001]个",
     "index": 54
   },
   {
@@ -338,7 +338,7 @@
   {
     "key": "B2W2_messages_common_0089_0056",
     "original": "せいげんじかん",
-    "translation": "限制时间",
+    "translation": "时间限制",
     "index": 56
   },
   {
@@ -374,7 +374,7 @@
   {
     "key": "B2W2_messages_common_0089_0062",
     "original": "[0109,0000][0202,0001]こ",
-    "translation": "[0109,0000][0202,0001]个",
+    "translation": "[0109,0000]：[0202,0001]个",
     "index": 62
   },
   {
@@ -386,7 +386,7 @@
   {
     "key": "B2W2_messages_common_0089_0064",
     "original": "[0201,0000]ふん",
-    "translation": "[0201,0000]分",
+    "translation": "[0201,0000]分钟",
     "index": 64
   },
   {
@@ -434,19 +434,19 @@
   {
     "key": "B2W2_messages_common_0089_0072",
     "original": "デルパワーは　３つまでしか\nうけとれません！\\f\n\nあたらしく　デルパワーを\nうけとる　ために\\r\n\nハイルツリーに　かえす\\r\n\nデルパワーを　えらんでください",
-    "translation": "最多只能取得\n３个传递之力！\\f\n\n为了取得\n新的传递之力，\\r\n\n请选择要还给\\r\n\n入口之树的传递之力。",
+    "translation": "最多只能取得\n３个释出之力！\\f\n\n为了取得\n新的释出之力，\\r\n\n请选择要还给\\r\n\n连入之树的释出之力。",
     "index": 72
   },
   {
     "key": "B2W2_messages_common_0089_0073",
     "original": "『[011C,0000]』　を\nハイルツリーに　かえし\\f\n\n『[011C,0001]』を\nハイルツリーから　うけとった！\\f\n\nうけとった『[011C,0001]』を\nＣギアに　とうろくした！",
-    "translation": "将“[011C,0000]”\n还给了入口之树，\\f\n\n并从入口之树\n取得了“[011C,0000]”！\\f\n\n将取得的“[011C,0000]”\n登录到Ｃ－ＧＥＡＲ了！",
+    "translation": "将“[011C,0000]”\n还给了连入之树，\\f\n\n并从连入之树\n取得了“[011C,0001]”！\\f\n\n将取得的“[011C,0001]”\n登录到Ｃ装置了！",
     "index": 73
   },
   {
     "key": "B2W2_messages_common_0089_0074",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 74
   }
 ]

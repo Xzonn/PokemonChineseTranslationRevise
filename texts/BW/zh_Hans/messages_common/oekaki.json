@@ -2,7 +2,7 @@
   {
     "key": "BW_messages_common_0083_0000",
     "original": "[0100,0000]さんが　はいってきました",
-    "translation": "[0100,0000]进入了队伍。",
+    "translation": "[0100,0000]加入进来了。",
     "index": 0
   },
   {
@@ -14,7 +14,7 @@
   {
     "key": "BW_messages_common_0083_0002",
     "original": "[0100,0000]さんが　かえりました",
-    "translation": "[0100,0000]返回了。",
+    "translation": "[0100,0000]离开了。",
     "index": 2
   },
   {
@@ -26,7 +26,7 @@
   {
     "key": "BW_messages_common_0083_0004",
     "original": "リーダーが　やめると　かいさんに\nなりますが　よろしいですか？",
-    "translation": "放弃担任队长的话，队伍将会解散。\n确定吗？",
+    "translation": "组长如果退出，群组将会解散。\n确定要退出吗？",
     "index": 4
   },
   {
@@ -38,13 +38,13 @@
   {
     "key": "BW_messages_common_0083_0006",
     "original": "おえかきを　やめました",
-    "translation": "你退出了画画。",
+    "translation": "放弃了画画。",
     "index": 6
   },
   {
     "key": "BW_messages_common_0083_0007",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 7
   },
   {
@@ -56,19 +56,19 @@
   {
     "key": "BW_messages_common_0083_0009",
     "original": "トレーナーサインを　かこう！",
-    "translation": "来练习训练家签名吧！",
+    "translation": "来画训练家签名吧！",
     "index": 9
   },
   {
     "key": "BW_messages_common_0083_0010",
     "original": "これで　よろしい　ですか？",
-    "translation": "这样可以吗？",
+    "translation": "确定要继续吗？",
     "index": 10
   },
   {
     "key": "BW_messages_common_0083_0011",
     "original": "あたらしく　サインを\nかきなおしますか？",
-    "translation": "要写新的签名吗？",
+    "translation": "要画新的签名吗？",
     "index": 11
   },
   {

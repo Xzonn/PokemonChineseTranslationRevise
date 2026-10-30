@@ -20,13 +20,13 @@
   {
     "key": "B2W2_messages_script_0661_0003",
     "original": "じゃ　またこんど",
-    "translation": "好了，再见。",
+    "translation": "那么，请下次再来。",
     "index": 3
   },
   {
     "key": "B2W2_messages_script_0661_0004",
     "original": "シングルと　ダブル\nどっちに　チャレンジしちゃう？",
-    "translation": "单人和双人，\n要挑战哪个？",
+    "translation": "你要挑战\n单打对战还是双打对战？",
     "index": 4
   },
   {
@@ -38,7 +38,7 @@
   {
     "key": "B2W2_messages_script_0661_0006",
     "original": "レポートに　かきこんでいます\nでんげんを　きらないでください",
-    "translation": "记录保存中，\n请不要切断电源。",
+    "translation": "正在写入记录……\n请勿切断电源。",
     "index": 6
   },
   {
@@ -74,31 +74,31 @@
   {
     "key": "B2W2_messages_script_0661_0012",
     "original": "けっかは　スーパーランクですよ\nなかなか　おつよい　ですね",
-    "translation": "高级！\n还挺强的啊。",
+    "translation": "超级级别，\n您相当厉害呢。",
     "index": 12
   },
   {
     "key": "B2W2_messages_script_0661_0013",
     "original": "けっかは　ノーマルランクですよ\nふつーの　つよさ　ですかね",
-    "translation": "普通级。\n一般般吧。",
+    "translation": "普通级别。\n一般般吧。",
     "index": 13
   },
   {
     "key": "B2W2_messages_script_0661_0014",
     "original": "けっかは　ノービスランクですよ\nもうすこし　がんばって　くださいな",
-    "translation": "见习级。\n还要再加把劲啊。",
+    "translation": "结果为初学级别，\n请再努力一点哦。",
     "index": 14
   },
   {
     "key": "B2W2_messages_script_0661_0015",
     "original": "けっかは　ビギナーランクですよ\nまずは　きそから　おぼえては？",
-    "translation": "初学级。\n首先从基础开始掌握吧。",
+    "translation": "结果为入门级别，\n首先要从基础开始学习。",
     "index": 15
   },
   {
     "key": "B2W2_messages_script_0661_0016",
     "original": "まってましたよ！\\f\n\nダウンロードした　シングルバトルの\nけんていに　チャレンジ　しちゃう？",
-    "translation": "我等你很久了！\\f\n\n要挑战下载下来的\n单人对战鉴定吗？",
+    "translation": "我等你很久了！\\f\n\n要挑战下载下来的\n单打对战鉴定吗？",
     "index": 16
   },
   {
@@ -116,25 +116,25 @@
   {
     "key": "B2W2_messages_script_0661_0019",
     "original": "とくべつな　シングルバトルの\nバトルけんていを　ダウンロードしました！\\f\n\nチャレンジは　いちどきりなので\nでんげんを　とちゅうで　きらずに\\r\n\nさいごまで　たたかってくださいな\\f\n",
-    "translation": "特殊的单人对战鉴定\n下载完成了！\\f\n\n挑战只有一次机会，\n途中请不要切断电源，\\r\n\n一直战斗到最后。\\f\n",
+    "translation": "特殊的单打对战鉴定\n下载完成了！\\f\n\n挑战只有一次机会，\n途中请不要切断电源，\\r\n\n一直战斗到最后。\\f\n",
     "index": 19
   },
   {
     "key": "B2W2_messages_script_0661_0020",
     "original": "とくべつな　ダブルバトルの\nバトルけんていを　ダウンロードしました！\\f\n\nチャレンジは　いちどきり　なので\nでんげんを　とちゅうで　きらずに\\r\n\nさいごまで　たたかってくださいな\\f\n",
-    "translation": "特殊的双人对战鉴定\n下载完成了！\\f\n\n挑战只有一次机会，\n途中请不要切断电源，\\r\n\n一直战斗到最后。\\f\n",
+    "translation": "特殊的双打对战鉴定\n下载完成了！\\f\n\n挑战只有一次机会，\n途中请不要切断电源，\\r\n\n一直战斗到最后。\\f\n",
     "index": 20
   },
   {
     "key": "B2W2_messages_script_0661_0021",
     "original": "すぐに　チャレンジする？",
-    "translation": "要马上挑战吗？",
+    "translation": "要马上开始挑战吗？",
     "index": 21
   },
   {
     "key": "B2W2_messages_script_0661_0022",
     "original": "じゃ　また　あとで\nまってますよ！",
-    "translation": "那么就再\n等一会儿吧！",
+    "translation": "那么，下次再来挑战，\n我等着你哦！",
     "index": 22
   },
   {
@@ -146,13 +146,13 @@
   {
     "key": "B2W2_messages_script_0661_0024",
     "original": "つぎは　[0200,0000]にんめ　ですよ\nがんばってください！\\f\n",
-    "translation": "接下来是第[0200,0000]个，\n加油吧！\\f\n",
+    "translation": "接下来是第[0200,0000]个人哦，\n请加油！\\f\n",
     "index": 24
   },
   {
     "key": "B2W2_messages_script_0661_0025",
     "original": "まってましたよ！\\f\n\nダウンロードした　ダブルバトルの\nけんていに　チャレンジ　しちゃう？",
-    "translation": "等你好久了！\\f\n\n要来挑战下载的\n双人对战鉴定吗？",
+    "translation": "等你好久了！\\f\n\n要来挑战下载的\n双打对战鉴定吗？",
     "index": 25
   },
   {
@@ -164,7 +164,7 @@
   {
     "key": "B2W2_messages_script_0661_0027",
     "original": "げんざい　ひょうじする　\nけんていけっかが　ありません",
-    "translation": "没有现在显示的\n鉴定结果。",
+    "translation": "目前没有\n能显示的鉴定结果。",
     "index": 27
   },
   {
@@ -176,7 +176,7 @@
   {
     "key": "B2W2_messages_script_0661_0029",
     "original": "つうしんちゅうです　でんげんをきらずに\nおまちください…　Ｂボタンでキャンセル",
-    "translation": "通信中，请不要切断电源，\n耐心等待……按Ｂ键取消",
+    "translation": "正在连接，请不要切断电源，\n请稍等……Ｂ键取消",
     "index": 29
   },
   {
@@ -188,25 +188,25 @@
   {
     "key": "B2W2_messages_script_0661_0031",
     "original": "せつめいをきく",
-    "translation": "听取说明",
+    "translation": "听说明",
     "index": 31
   },
   {
     "key": "B2W2_messages_script_0661_0032",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 32
   },
   {
     "key": "B2W2_messages_script_0661_0033",
     "original": "シングル",
-    "translation": "单人",
+    "translation": "单打",
     "index": 33
   },
   {
     "key": "B2W2_messages_script_0661_0034",
     "original": "ダブル",
-    "translation": "双人",
+    "translation": "双打",
     "index": 34
   },
   {
@@ -218,25 +218,25 @@
   {
     "key": "B2W2_messages_script_0661_0036",
     "original": "つうじょう",
-    "translation": "通常",
+    "translation": "一般",
     "index": 36
   },
   {
     "key": "B2W2_messages_script_0661_0037",
     "original": "とくべつ",
-    "translation": "特殊",
+    "translation": "特别",
     "index": 37
   },
   {
     "key": "B2W2_messages_script_0661_0038",
     "original": "シングルバトル",
-    "translation": "单人对战",
+    "translation": "单打对战",
     "index": 38
   },
   {
     "key": "B2W2_messages_script_0661_0039",
     "original": "ダブルバトル",
-    "translation": "双人对战",
+    "translation": "双打对战",
     "index": 39
   },
   {
@@ -260,13 +260,13 @@
   {
     "key": "B2W2_messages_script_0661_0043",
     "original": "ビギナーランク",
-    "translation": "初学级",
+    "translation": "入门级别",
     "index": 43
   },
   {
     "key": "B2W2_messages_script_0661_0044",
     "original": "ノービスランク",
-    "translation": "见习级",
+    "translation": "初学级别",
     "index": 44
   },
   {
@@ -278,19 +278,19 @@
   {
     "key": "B2W2_messages_script_0661_0046",
     "original": "スーパーランク",
-    "translation": "高级",
+    "translation": "超级级别",
     "index": 46
   },
   {
     "key": "B2W2_messages_script_0661_0047",
     "original": "ハイパーランク",
-    "translation": "超高级",
+    "translation": "高级级别",
     "index": 47
   },
   {
     "key": "B2W2_messages_script_0661_0048",
     "original": "エリートランク",
-    "translation": "精英级",
+    "translation": "精英级别",
     "index": 48
   },
   {
@@ -302,7 +302,7 @@
   {
     "key": "B2W2_messages_script_0661_0050",
     "original": "ダウンロードを　キャンセルしました！",
-    "translation": "下载取消了！",
+    "translation": "已取消下载！",
     "index": 50
   }
 ]

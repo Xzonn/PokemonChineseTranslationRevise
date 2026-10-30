@@ -20,7 +20,7 @@
   {
     "key": "BW_messages_common_0059_0003",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 3
   },
   {
@@ -32,13 +32,13 @@
   {
     "key": "BW_messages_common_0059_0005",
     "original": "メールを　よむ",
-    "translation": "读邮件",
+    "translation": "阅读邮件",
     "index": 5
   },
   {
     "key": "BW_messages_common_0059_0006",
     "original": "メールを　けす",
-    "translation": "删除邮件",
+    "translation": "清除邮件",
     "index": 6
   },
   {
@@ -50,37 +50,37 @@
   {
     "key": "BW_messages_common_0059_0008",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 8
   },
   {
     "key": "BW_messages_common_0059_0009",
     "original": "[0100,0000]の\nメールを　どうしますか？",
-    "translation": "[0100,0000]的\n邮件怎么办？",
+    "translation": "要怎么处理\n[0100,0000]的邮件？",
     "index": 9
   },
   {
     "key": "BW_messages_common_0059_0010",
     "original": "ないようは　きえて　しまいますが\nよろしいですか？",
-    "translation": "删除内容\n确定吗？",
+    "translation": "要清除内容\n确定吗？",
     "index": 10
   },
   {
     "key": "BW_messages_common_0059_0011",
     "original": "ないようを　けしました",
-    "translation": "内容删除了。",
+    "translation": "内容已清除。",
     "index": 11
   },
   {
     "key": "BW_messages_common_0059_0012",
     "original": "ポケモンに　もたせますか？",
-    "translation": "让宝可梦携带吗？",
+    "translation": "要给宝可梦携带吗？",
     "index": 12
   },
   {
     "key": "BW_messages_common_0059_0013",
     "original": "ないようを　けした　メールを\nバッグに　しまいました",
-    "translation": "删除内容的邮件\n已放入包包内。",
+    "translation": "清除内容的邮件\n已放入包包内。",
     "index": 13
   },
   {

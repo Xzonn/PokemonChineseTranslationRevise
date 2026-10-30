@@ -2,43 +2,43 @@
   {
     "key": "BW_messages_script_0263_0000",
     "original": "スプレーの　こうかが　きれた",
-    "translation": "喷雾的效果消失了！",
+    "translation": "喷雾的效果消失了。",
     "index": 0
   },
   {
     "key": "BW_messages_script_0263_0001",
     "original": "ここには\nなにも　いないようだ……",
-    "translation": "这里好像\n什么都没有……",
+    "translation": "这里似乎什么都没有……",
     "index": 1
   },
   {
     "key": "BW_messages_script_0263_0002",
     "original": "なぜだか\nあまいかおりは　きえてしまった……",
-    "translation": "不知为何\n甜甜香气消失了……",
+    "translation": "不知为何，\n甜甜香气消散了……",
     "index": 2
   },
   {
     "key": "BW_messages_script_0263_0003",
     "original": "ポケモンを　つりあげた！\\f\n",
-    "translation": "钓到了宝可梦！\\f\n",
+    "translation": "钓到宝可梦了！\\f\n",
     "index": 3
   },
   {
     "key": "BW_messages_script_0263_0004",
     "original": "つれないなあ……\\f\n",
-    "translation": "什么都钓不到……\\f\n",
+    "translation": "没有钓到……\\f\n",
     "index": 4
   },
   {
     "key": "BW_messages_script_0263_0005",
     "original": "つりざおを　あげるのが　はやすぎた！\\f\n",
-    "translation": "收竿的时间太早了！\\f\n",
+    "translation": "收杆太早了！\\f\n",
     "index": 5
   },
   {
     "key": "BW_messages_script_0263_0006",
     "original": "つりざおを　あげるのが　おそすぎた！\\f\n",
-    "translation": "收竿的时间太迟了！\\f\n",
+    "translation": "收杆太迟了！\\f\n",
     "index": 6
   },
   {
@@ -50,7 +50,7 @@
   {
     "key": "BW_messages_script_0263_0008",
     "original": "ここでは　ハイリンクに\nワープできない！",
-    "translation": "这里无法\n传送到连入！",
+    "translation": "这里不能传送到\n连入！",
     "index": 8
   },
   {
@@ -62,7 +62,7 @@
   {
     "key": "BW_messages_script_0263_0010",
     "original": "だれかと　コネクトちゅう　なので\nハイリンクに　ワープできません",
-    "translation": "正在和别人连接中，\n无法传送至连入。",
+    "translation": "正在和别人连接，\n无法传送至连入。",
     "index": 10
   },
   {
@@ -74,7 +74,7 @@
   {
     "key": "BW_messages_script_0263_0012",
     "original": "つうしんが　きれました",
-    "translation": "连接已经断开。",
+    "translation": "连接已断开。",
     "index": 12
   }
 ]

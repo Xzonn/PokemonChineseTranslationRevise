@@ -2,19 +2,19 @@
   {
     "key": "BW_messages_script_0464_0000",
     "original": "じどう　はんばいき　がある！\nほしい　のみもの　は……",
-    "translation": "有自动售货机！\n想要买什么饮料呢……",
+    "translation": "是自动贩卖机！\n想要的饮料是……",
     "index": 0
   },
   {
     "key": "BW_messages_script_0464_0001",
     "original": "[0109,0000]が　でてきた！\\f\n",
-    "translation": "[0109,0000]出来了！\\f\n",
+    "translation": "[0109,0000]掉出来了！\\f\n",
     "index": 1
   },
   {
     "key": "BW_messages_script_0464_0002",
     "original": "あたりだ！　もういっぽん\n[0109,0000]が　でてきた！\\f\n",
-    "translation": "中奖了！再来一瓶！\n[0109,0000]！\\f\n",
+    "translation": "中奖了！又掉出来一瓶\n[0109,0000]！\\f\n",
     "index": 2
   },
   {
@@ -32,7 +32,7 @@
   {
     "key": "BW_messages_script_0464_0005",
     "original": "もういっぽん　かう？",
-    "translation": "再买一瓶吗？",
+    "translation": "要再买一瓶吗？",
     "index": 5
   },
   {
@@ -56,7 +56,7 @@
   {
     "key": "BW_messages_script_0464_0009",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 9
   }
 ]

@@ -14,13 +14,13 @@
   {
     "key": "B2W2_messages_common_0418_0002",
     "original": "ともだちコードを　とうろく",
-    "translation": "登录朋友号码",
+    "translation": "登录好友编号",
     "index": 2
   },
   {
     "key": "B2W2_messages_common_0418_0003",
     "original": "[0100,0000]の　ともだちコード",
-    "translation": "[0100,0000]的朋友号码",
+    "translation": "[0100,0000]的好友编号",
     "index": 3
   },
   {
@@ -50,13 +50,13 @@
   {
     "key": "B2W2_messages_common_0418_0008",
     "original": "くわしく　みる",
-    "translation": "详细查看",
+    "translation": "查看详情",
     "index": 8
   },
   {
     "key": "B2W2_messages_common_0418_0009",
     "original": "なまえを　かきかえる",
-    "translation": "更改名字",
+    "translation": "修改名字",
     "index": 9
   },
   {
@@ -68,13 +68,13 @@
   {
     "key": "B2W2_messages_common_0418_0011",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 11
   },
   {
     "key": "B2W2_messages_common_0418_0012",
     "original": "[0100,0000]の　データを\nどうしますか？",
-    "translation": "要如何处理[0100,0000]\n的数据？",
+    "translation": "要拿[0100,0000]的\n数据怎么办？",
     "index": 12
   },
   {
@@ -86,13 +86,13 @@
   {
     "key": "B2W2_messages_common_0418_0014",
     "original": "[BD02]Ａ：まえの　がめんに　もどります",
-    "translation": "[BD02]Ａ：返回之前的画面",
+    "translation": "[BD02]Ａ：返回上一个画面",
     "index": 14
   },
   {
     "key": "B2W2_messages_common_0418_0015",
     "original": "グループ",
-    "translation": "分组",
+    "translation": "群组",
     "index": 15
   },
   {
@@ -122,13 +122,13 @@
   {
     "key": "B2W2_messages_common_0418_0020",
     "original": "かち",
-    "translation": "胜",
+    "translation": "获胜",
     "index": 20
   },
   {
     "key": "B2W2_messages_common_0418_0021",
     "original": "まけ",
-    "translation": "负",
+    "translation": "失败",
     "index": 21
   },
   {
@@ -164,7 +164,7 @@
   {
     "key": "B2W2_messages_common_0418_0027",
     "original": "さいごにあそんだひづけ",
-    "translation": "最后玩时的日期",
+    "translation": "最后游玩日期",
     "index": 27
   },
   {
@@ -206,19 +206,19 @@
   {
     "key": "B2W2_messages_common_0418_0034",
     "original": "ぜんかい",
-    "translation": "上回",
+    "translation": "上次",
     "index": 34
   },
   {
     "key": "B2W2_messages_common_0418_0035",
     "original": "げんざい",
-    "translation": "现在",
+    "translation": "当前",
     "index": 35
   },
   {
     "key": "B2W2_messages_common_0418_0036",
     "original": "さいこう",
-    "translation": "最高",
+    "translation": "最棒",
     "index": 36
   },
   {
@@ -230,13 +230,13 @@
   {
     "key": "B2W2_messages_common_0418_0038",
     "original": "レベル５０",
-    "translation": "５０级",
+    "translation": "等级５０",
     "index": 38
   },
   {
     "key": "B2W2_messages_common_0418_0039",
     "original": "オープンレベル",
-    "translation": "开放等级",
+    "translation": "无限制",
     "index": 39
   },
   {
@@ -260,7 +260,7 @@
   {
     "key": "B2W2_messages_common_0418_0043",
     "original": "[BD03,0000][0203,0000]かい",
-    "translation": "[BD03,0000][0203,0000]次",
+    "translation": "[BD03,0000][0203,0000]回",
     "index": 43
   },
   {
@@ -278,13 +278,13 @@
   {
     "key": "B2W2_messages_common_0418_0046",
     "original": "[0203,0000]ゲーム　クリア",
-    "translation": "[0203,0000]过关游戏",
+    "translation": "[0203,0000]游戏通关",
     "index": 46
   },
   {
     "key": "B2W2_messages_common_0418_0047",
     "original": "ひろばゲームのかいすう",
-    "translation": "广场游戏的次数",
+    "translation": "广场游戏的回数",
     "index": 47
   },
   {
@@ -302,7 +302,7 @@
   {
     "key": "B2W2_messages_common_0418_0050",
     "original": "[0100,0000]の　ともだちコード",
-    "translation": "[0100,0000]的朋友号码",
+    "translation": "[0100,0000]的好友编号",
     "index": 50
   },
   {
@@ -320,31 +320,31 @@
   {
     "key": "B2W2_messages_common_0418_0053",
     "original": "ともだちコードを　おしえあうと\nＷｉ－Ｆｉコネクションを　つかって\nとおくのともだちと\nたいせんやこうかんが　たのしめます",
-    "translation": "交换过朋友号码后，\n就可以通过Ｗｉ－Ｆｉ\n和远方的朋友进行\n对战与交换了。",
+    "translation": "交换过好友编号后，\n就可以通过Ｗｉ－Ｆｉ\n和远方的朋友进行\n对战与交换了。",
     "index": 53
   },
   {
     "key": "B2W2_messages_common_0418_0054",
     "original": "ともだちコードを　もらうには\nいちど　Ｗｉ－Ｆｉコネクションに\nせつぞく　してください",
-    "translation": "要取得朋友号码\n先要连接一次Ｗｉ－Ｆｉ。",
+    "translation": "要取得好友编号\n先要连接一次Ｗｉ－Ｆｉ。",
     "index": 54
   },
   {
     "key": "B2W2_messages_common_0418_0055",
     "original": "[0203,0001]　[0203,0002]　[0203,0003]\n[0100,0000]を　とうろくします",
-    "translation": "[0203,0001]　[0203,0002]　[0203,0003]\n[0100,0000]将会进行登录",
+    "translation": "[0203,0001]　[0203,0002]　[0203,0003]\n将会登录[0100,0000]。",
     "index": 55
   },
   {
     "key": "B2W2_messages_common_0418_0056",
     "original": "ともだちコードが　まちがっています\n[0203,0001]　[0203,0002]　[0203,0003]",
-    "translation": "朋友号码存在问题\n[0203,0001]　[0203,0002]　[0203,0003]",
+    "translation": "好友编号错误。\n[0203,0001][0203,0002][0203,0003]",
     "index": 56
   },
   {
     "key": "B2W2_messages_common_0418_0057",
     "original": "[0100,0000]を　けします\nほんとうに　よろしいですか？",
-    "translation": "将删除[0100,0000]，\n请问您确定吗？",
+    "translation": "将要删除[0100,0000]。\n确认要这样做吗？",
     "index": 57
   },
   {
@@ -356,19 +356,19 @@
   {
     "key": "B2W2_messages_common_0418_0059",
     "original": "おなじ　ともだちコードが\nとうろく　されていました",
-    "translation": "相同的朋友号码\n已经登录过了。",
+    "translation": "已经登录过了相同的好友编号。",
     "index": 59
   },
   {
     "key": "B2W2_messages_common_0418_0060",
     "original": "[0100,0000]の　ともだちコード\n[0203,0001]　[0203,0002]　[0203,0003]",
-    "translation": "[0100,0000]的朋友号码\n[0203,0001]　[0203,0002]　[0203,0003]",
+    "translation": "[0100,0000]的好友编号\n[0203,0001]　[0203,0002]　[0203,0003]",
     "index": 60
   },
   {
     "key": "B2W2_messages_common_0418_0061",
     "original": "ともだちコードをみる",
-    "translation": "查看朋友号码",
+    "translation": "查看好友编号",
     "index": 61
   },
   {
@@ -380,7 +380,7 @@
   {
     "key": "B2W2_messages_common_0418_0063",
     "original": "ともだちリストが　いっぱい　です！\nだれか　さくじょ　しますか？",
-    "translation": "朋友列表已经满了！\n是否删除？",
+    "translation": "朋友列表已经满了！\n要删除谁吗？",
     "index": 63
   },
   {
@@ -392,7 +392,7 @@
   {
     "key": "B2W2_messages_common_0418_0065",
     "original": "[0100,0000]の　データを\nさくじょ　しますか？",
-    "translation": "要删除[0100,0000]\n的数据吗？",
+    "translation": "要删除\n[0100,0000]的数据吗？",
     "index": 65
   },
   {

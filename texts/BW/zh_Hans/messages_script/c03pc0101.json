@@ -2,37 +2,37 @@
   {
     "key": "BW_messages_script_0046_0000",
     "original": "あなたの　おきにいりって\n[0101,0000]でしょ？",
-    "translation": "你喜欢的是\n[0101,0000]对吧？",
+    "translation": "你的宝贝是[0101,0000]吧？",
     "index": 0
   },
   {
     "key": "BW_messages_script_0046_0001",
     "original": "あなたの　おきにいりって\nタマゴ　なんでしょ？",
-    "translation": "你喜欢的是\n蛋对吧？",
+    "translation": "你的宝贝是蛋吧？",
     "index": 1
   },
   {
     "key": "BW_messages_script_0046_0002",
     "original": "でしょ！　でしょ！\nやっぱり　そうだと　おもったんだ！",
-    "translation": "对吧！对吧！\n我就知道！",
+    "translation": "对吧！对吧！\n我之前就觉得应该是这样！",
     "index": 2
   },
   {
     "key": "BW_messages_script_0046_0003",
     "original": "えー　あなたの　おきにいりって\n[0101,0000]じゃ　ないのー！？",
-    "translation": "哎ーー你喜欢的\n不是[0101,0000]吗！？",
+    "translation": "哎！你喜欢的不是\n[0101,0000]吗！？",
     "index": 3
   },
   {
     "key": "BW_messages_script_0046_0004",
     "original": "えー　あなたの　おきにいりって\nタマゴじゃ　ないのー！？",
-    "translation": "哎ーー你喜欢的\n不是蛋吗！？",
+    "translation": "哎！你喜欢的不是蛋吗！？",
     "index": 4
   },
   {
     "key": "BW_messages_script_0046_0005",
     "original": "みんなの　おきにいりの\nポケモンが　しりたいの！",
-    "translation": "我想知道大家喜欢的\n宝可梦嘛！",
+    "translation": "我想知道大家\n喜欢的宝可梦！",
     "index": 5
   },
   {
@@ -44,13 +44,13 @@
   {
     "key": "BW_messages_script_0046_0007",
     "original": "ポケモンの　かいふく？\nオー　ごめんなさーい！\\f\n",
-    "translation": "宝可梦的治疗？\n哦ーー对不起啊！\\f\n",
+    "translation": "回复宝可梦？\n哦哦，对不起！\\f\n",
     "index": 7
   },
   {
     "key": "BW_messages_script_0046_0008",
     "original": "アナタ　ジオネット　しってる？",
-    "translation": "你知道地球互联网吗？",
+    "translation": "你知道地球网络吗？",
     "index": 8
   },
   {
@@ -62,13 +62,13 @@
   {
     "key": "BW_messages_script_0046_0010",
     "original": "オー！　ジオネット　しってる！\nアナタ　すごーい！\\f\nだけど　アナタ　もっともっと\nすごくなる　ほうほう　おしえるヨ！\\f\nジオネットを　しらべたラ\nじぶんの　すんでいる　ところを\\r\nばっちり　とうろく　できるヨ！",
-    "translation": "哇！你在使用地球互联网啊！\n你真厉害！\\f\n我来教你\n变得更厉害的方法吧！\\f\n调查一下地球互联网，\n就能准确地找到\\r\n自己住的地方哦！",
+    "translation": "哦！你知道！\n你好厉害！\\f\n但是我告诉你一个\n能变得更厉害的方法！\\f\n只要调查地球网络，\n就能很快登录\\r\n自己住的地方！",
     "index": 10
   },
   {
     "key": "BW_messages_script_0046_0011",
     "original": "この　ポケモンセンターの\n２かいに　ちきゅうぎ　あるでしょ\\f\nあれ　ジオネット　って　なまえ\\f\nあの　ジオネットを　しらべたラ\nじぶんの　すんでいる　ところ\\r\nばっちり　とうろく　できるヨ！",
-    "translation": "在这个宝可梦中心２层，\n有一个地球仪对吧？\\f\n那就是地球互联网。\\f\n调查一下那个地球互联网的话，\n就能准确地找到\\r\n自己住的地方哦！",
+    "translation": "这个宝可梦中心的二楼\n有一个地球仪对吧？\\f\n那叫地球网络。\\f\n只要调查地球网络\n就能马上登录\\r\n自己住的地方！",
     "index": 11
   }
 ]

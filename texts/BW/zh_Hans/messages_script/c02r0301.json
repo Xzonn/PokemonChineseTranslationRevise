@@ -26,13 +26,13 @@
   {
     "key": "BW_messages_script_0028_0004",
     "original": "だめなら　しかたないな……\\f\nでも　きが　かわったら\nポケモン　こうかん　しようね！",
-    "translation": "不行的话那就没办法啦……\\f\n不过，你改变主意的话，\n就来交换宝可梦吧！",
+    "translation": "你不愿意就算啦……\\f\n\n要是你改主意了，\n随时来找我交换哦！",
     "index": 4
   },
   {
     "key": "BW_messages_script_0028_0005",
     "original": "ポケモンの　おかげで\nあたしと　あなた\\r\nおともだちに　なれたよね！",
-    "translation": "多亏了宝可梦，\n让我们两个\\r\n成为朋友了呢！",
+    "translation": "多亏了宝可梦，\n我们才能\\r\n成为朋友啊！",
     "index": 5
   },
   {
@@ -56,13 +56,13 @@
   {
     "key": "BW_messages_script_0028_0009",
     "original": "すっごく　たのしかった！\\f\nあなたと　ポケモンこうかん　して\nそのうえ　しょうぶまで　できるなんて\\r\nポケモンが　いてくれて　よかったよ！",
-    "translation": "真是太开心了！\\f\n不仅能和你交换宝可梦，\n还能和它们一起对战，\\r\n真的是太棒了！",
+    "translation": "真是太开心了！\\f\n不仅能和你交换宝可梦，\n还能和它们一起战斗，\\r\n真的是太棒了！",
     "index": 9
   },
   {
     "key": "BW_messages_script_0028_0010",
     "original": "まあ　すてきな　トレーナーさん\nどんな　ポケモンと　いっしょなの？\\f\nあら　あなたの　[0101,0000]……\\f\n",
-    "translation": "诶，你好像是很不错的训练家啊，\n你和什么样的宝可梦在一起呢？\\f\n啊，你的[0101,0000]……\\f\n",
+    "translation": "哎呀，出色的训练家。\n你都带着什么宝可梦呢？\\f\n哎呀，你的[0101,0000]……\\f\n",
     "index": 10
   },
   {
@@ -74,25 +74,25 @@
   {
     "key": "BW_messages_script_0028_0012",
     "original": "ちょっぴり　なついている……\nそんな　かんじかしら",
-    "translation": "和你稍微有点亲近……\n就是那样的感觉。",
+    "translation": "有一点亲密……\n我是这么感觉的。",
     "index": 12
   },
   {
     "key": "BW_messages_script_0028_0013",
     "original": "うーん……\nまだまだ　これからって　かんじね",
-    "translation": "唔……\n感觉还有很长的路要走呢……",
+    "translation": "嗯……\n感觉还是刚开始相处的阶段。",
     "index": 13
   },
   {
     "key": "BW_messages_script_0028_0014",
     "original": "きゅっきゅ！",
-    "translation": "亲亲！",
+    "translation": "啾啾！",
     "index": 14
   },
   {
     "key": "BW_messages_script_0028_0015",
     "original": "ぽふぉー",
-    "translation": "啵！",
+    "translation": "砰呼哦！",
     "index": 15
   },
   {

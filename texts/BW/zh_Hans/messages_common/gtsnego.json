@@ -8,7 +8,7 @@
   {
     "key": "BW_messages_common_0040_0001",
     "original": "[BD02]まちあわせ　こうかん",
-    "translation": "[BD02]联机交换",
+    "translation": "[BD02]会合交换",
     "index": 1
   },
   {
@@ -26,25 +26,25 @@
   {
     "key": "BW_messages_common_0040_0004",
     "original": "Ｌｖ．１からＬｖ．４９",
-    "translation": "Lv．１到Lv．４９",
+    "translation": "Ｌｖ．１到Ｌｖ．４９",
     "index": 4
   },
   {
     "key": "BW_messages_common_0040_0005",
     "original": "Ｌｖ．５０",
-    "translation": "Lv．５０",
+    "translation": "Ｌｖ．５０",
     "index": 5
   },
   {
     "key": "BW_messages_common_0040_0006",
     "original": "Ｌｖ．５１からＬｖ．１００",
-    "translation": "Lv．５１到Lv．１００",
+    "translation": "Ｌｖ．５１到Ｌｖ．１００",
     "index": 6
   },
   {
     "key": "BW_messages_common_0040_0007",
     "original": "なんでも",
-    "translation": "什么都行",
+    "translation": "无条件",
     "index": 7
   },
   {
@@ -68,25 +68,25 @@
   {
     "key": "BW_messages_common_0040_0011",
     "original": "へんな",
-    "translation": "古怪",
+    "translation": "奇怪",
     "index": 11
   },
   {
     "key": "BW_messages_common_0040_0012",
     "original": "なんでも",
-    "translation": "什么都行",
+    "translation": "无条件",
     "index": 12
   },
   {
     "key": "BW_messages_common_0040_0013",
     "original": "こうかんサーチ",
-    "translation": "交换搜索",
+    "translation": "搜索交换",
     "index": 13
   },
   {
     "key": "BW_messages_common_0040_0014",
     "original": "きぼうにそった　こうかんあいてを\nさがしています……",
-    "translation": "正在寻找符合交换请求的对象\n……",
+    "translation": "正在按您的需求\n寻找交换对象……",
     "index": 14
   },
   {
@@ -98,13 +98,13 @@
   {
     "key": "BW_messages_common_0040_0016",
     "original": "あいてのじょうほうを　もらっています",
-    "translation": "获得对手的信息了",
+    "translation": "已取得对方的信息。",
     "index": 16
   },
   {
     "key": "BW_messages_common_0040_0017",
     "original": "こうかんあいてが　みつかりました！",
-    "translation": "找到交换对象了！",
+    "translation": "已找到交换对象！",
     "index": 17
   },
   {
@@ -116,13 +116,13 @@
   {
     "key": "BW_messages_common_0040_0019",
     "original": "こうかんする　あいてを\nえらんで　ください",
-    "translation": "选择交换的\n对象",
+    "translation": "请选择\n交换的对象。",
     "index": 19
   },
   {
     "key": "BW_messages_common_0040_0020",
     "original": "こうかんきぼう　じょうけんをきめて\nサーチを　おしてください",
-    "translation": "决定交换的条件后\n按下搜索",
+    "translation": "请确定交换条件后\n按下寻找键。",
     "index": 20
   },
   {
@@ -134,7 +134,7 @@
   {
     "key": "BW_messages_common_0040_0022",
     "original": "どちらの　こうかんを　するか\nえらんで　ください",
-    "translation": "请选择要交换哪个",
+    "translation": "请选择要和\n哪一位交换。",
     "index": 22
   },
   {
@@ -146,7 +146,7 @@
   {
     "key": "BW_messages_common_0040_0024",
     "original": "あげるポケモン",
-    "translation": "要给的宝可梦",
+    "translation": "换出的宝可梦",
     "index": 24
   },
   {
@@ -164,7 +164,7 @@
   {
     "key": "BW_messages_common_0040_0027",
     "original": "まちあわせ",
-    "translation": "联机",
+    "translation": "等待",
     "index": 27
   },
   {
@@ -176,31 +176,31 @@
   {
     "key": "BW_messages_common_0040_0029",
     "original": "まだ　まちあわせが\nできる　ひとは　いません",
-    "translation": "还要联机吗？\n没有联机的人了",
+    "translation": "没有能够会合的对象。",
     "index": 29
   },
   {
     "key": "BW_messages_common_0040_0030",
     "original": "まちあわせあいての　せんたく",
-    "translation": "选择组队对象",
+    "translation": "选择会合对象",
     "index": 30
   },
   {
     "key": "BW_messages_common_0040_0031",
     "original": "このひとと　まちあわせしますか？",
-    "translation": "要和这个人联机吗？",
+    "translation": "要和这个人会合吗？",
     "index": 31
   },
   {
     "key": "BW_messages_common_0040_0032",
     "original": "こうかんあいての　えらびかたを\nきめてください",
-    "translation": "决定交换的对象",
+    "translation": "请选择\n交换对象。",
     "index": 32
   },
   {
     "key": "BW_messages_common_0040_0033",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 33
   },
   {
@@ -212,7 +212,7 @@
   {
     "key": "BW_messages_common_0040_0035",
     "original": "あいさつ",
-    "translation": "问候",
+    "translation": "打招呼",
     "index": 35
   },
   {
@@ -236,7 +236,7 @@
   {
     "key": "BW_messages_common_0040_0039",
     "original": "こうかんを　かいしします！",
-    "translation": "开始交换！",
+    "translation": "即将开始交换！",
     "index": 39
   },
   {
@@ -248,7 +248,7 @@
   {
     "key": "BW_messages_common_0040_0041",
     "original": "すんでいるばしょ",
-    "translation": "居住区域",
+    "translation": "住所",
     "index": 41
   },
   {
@@ -260,7 +260,7 @@
   {
     "key": "BW_messages_common_0040_0043",
     "original": "こうかんには　てもちの　ポケモンが\n２ひき　いじょう　ひつようです",
-    "translation": "交换时，\n需要携带两只以上的宝可梦。",
+    "translation": "交换时携带的宝可梦\n不能少于２只。",
     "index": 43
   },
   {
@@ -272,7 +272,7 @@
   {
     "key": "BW_messages_common_0040_0045",
     "original": "いぜん　ポケモンを　こうかん\nしたひとと　まちあわせますか？",
-    "translation": "要和曾经交换过的人再次联机吗？",
+    "translation": "要和以前交换过\n宝可梦的人会合吗？",
     "index": 45
   },
   {
@@ -284,7 +284,7 @@
   {
     "key": "BW_messages_common_0040_0047",
     "original": "９９ついかします",
-    "translation": "追加９９个",
+    "translation": "追加９９个。",
     "index": 47
   }
 ]

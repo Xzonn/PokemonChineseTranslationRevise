@@ -206,7 +206,7 @@
   {
     "key": "B2W2_messages_common_0013_0034",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 34
   },
   {
@@ -236,13 +236,13 @@
   {
     "key": "B2W2_messages_common_0013_0039",
     "original": "だいすき１",
-    "translation": "最喜爱１",
+    "translation": "最爱１",
     "index": 39
   },
   {
     "key": "B2W2_messages_common_0013_0040",
     "original": "だいすき２",
-    "translation": "最喜爱２",
+    "translation": "最爱２",
     "index": 40
   },
   {
@@ -254,7 +254,7 @@
   {
     "key": "B2W2_messages_common_0013_0042",
     "original": "シティ",
-    "translation": "城市",
+    "translation": "都市",
     "index": 42
   },
   {
@@ -296,7 +296,7 @@
   {
     "key": "B2W2_messages_common_0013_0049",
     "original": "うみべ",
-    "translation": "海岸",
+    "translation": "海边",
     "index": 49
   },
   {
@@ -308,7 +308,7 @@
   {
     "key": "B2W2_messages_common_0013_0051",
     "original": "かわ",
-    "translation": "河流",
+    "translation": "河川",
     "index": 51
   },
   {
@@ -338,7 +338,7 @@
   {
     "key": "B2W2_messages_common_0013_0056",
     "original": "シンプル",
-    "translation": "朴素",
+    "translation": "简洁",
     "index": 56
   },
   {
@@ -404,19 +404,19 @@
   {
     "key": "B2W2_messages_common_0013_0067",
     "original": "まえへ",
-    "translation": "后退",
+    "translation": "上一页",
     "index": 67
   },
   {
     "key": "B2W2_messages_common_0013_0068",
     "original": "つぎへ",
-    "translation": "前进",
+    "translation": "继续",
     "index": 68
   },
   {
     "key": "B2W2_messages_common_0013_0069",
     "original": "てもちポケモン",
-    "translation": "携带的宝可梦",
+    "translation": "同行宝可梦",
     "index": 69
   },
   {
@@ -446,7 +446,7 @@
   {
     "key": "B2W2_messages_common_0013_0074",
     "original": "ようすをみる",
-    "translation": "查看强度",
+    "translation": "查看信息",
     "index": 74
   },
   {
@@ -482,7 +482,7 @@
   {
     "key": "B2W2_messages_common_0013_0080",
     "original": "やめる",
-    "translation": "放弃",
+    "translation": "退出",
     "index": 80
   },
   {
@@ -506,31 +506,31 @@
   {
     "key": "B2W2_messages_common_0013_0084",
     "original": "けってい",
-    "translation": "决定",
+    "translation": "确定",
     "index": 84
   },
   {
     "key": "B2W2_messages_common_0013_0085",
     "original": "やめる",
-    "translation": "放弃",
+    "translation": "退出",
     "index": 85
   },
   {
     "key": "B2W2_messages_common_0013_0086",
     "original": "いれかえ",
-    "translation": "交换",
+    "translation": "替换",
     "index": 86
   },
   {
     "key": "B2W2_messages_common_0013_0087",
     "original": "やめる",
-    "translation": "放弃",
+    "translation": "退出",
     "index": 87
   },
   {
     "key": "B2W2_messages_common_0013_0088",
     "original": "やめる",
-    "translation": "放弃",
+    "translation": "退出",
     "index": 88
   },
   {
@@ -554,13 +554,13 @@
   {
     "key": "B2W2_messages_common_0013_0092",
     "original": "バッグへ",
-    "translation": "放入包包",
+    "translation": "放回包包",
     "index": 92
   },
   {
     "key": "B2W2_messages_common_0013_0093",
     "original": "もたせる",
-    "translation": "使其持有",
+    "translation": "携带",
     "index": 93
   },
   {
@@ -656,7 +656,7 @@
   {
     "key": "B2W2_messages_common_0013_0109",
     "original": "もっているわざ",
-    "translation": "拥有的技能",
+    "translation": "已学习的招式",
     "index": 109
   },
   {
@@ -716,13 +716,13 @@
   {
     "key": "B2W2_messages_common_0013_0119",
     "original": "ポケモンの　せいかくを　えらんでください。\n\nせいかく：　　[FF00,0002]がんばりや[FF00,0001]\n[FF00,0000]バランスよく　せいちょう　しやすい。",
-    "translation": "请选择宝可梦的性格。\n\n性格：　[FF00,0002]勤奋\n[FF00,0000]均衡发展，成长迅速。",
+    "translation": "请选择宝可梦的性格。\n\n性格：　[FF00,0002]勤奋[FF00,0001]\n[FF00,0000]各项能力均衡成长。",
     "index": 119
   },
   {
     "key": "B2W2_messages_common_0013_0120",
     "original": "ポケモンの　せいかくを　えらんでください。\n\nせいかく：　[FF00,0002]さみしがり\n[FF00,0000]こうげきが　せいちょう　しやすい。\nぼうぎょが　せいちょう　しにくい。",
-    "translation": "请选择宝可梦的性格。\n\n性格：[FF00,0002]怕寂寞[FF00,0001]\n[FF00,0000]攻击成长迅速。\n防御成长缓慢。",
+    "translation": "请选择宝可梦的性格。\n\n性格：[FF00,0002]怕寂寞\n[FF00,0000]攻击成长迅速。\n防御成长缓慢。",
     "index": 120
   },
   {
@@ -746,13 +746,13 @@
   {
     "key": "B2W2_messages_common_0013_0124",
     "original": "ポケモンの　せいかくを　えらんでください。\n\nせいかく：　[FF00,0002]ずぶとい[FF00,0001]\n[FF00,0000]ぼうぎょが　せいちょう　しやすい。\nこうげきが　せいちょう　しにくい。",
-    "translation": "请选择宝可梦的性格。\n\n性格：[FF00,0002]大胆[FF00,0001]\n[FF00,0000]防御成长迅速。\n攻撃成长缓慢。",
+    "translation": "请选择宝可梦的性格。\n\n性格：[FF00,0002]大胆[FF00,0001]\n[FF00,0000]防御成长迅速。\n攻击成长缓慢。",
     "index": 124
   },
   {
     "key": "B2W2_messages_common_0013_0125",
     "original": "ポケモンの　せいかくを　えらんでください。\n\nせいかく：　[FF00,0002]すなお[FF00,0001]\n[FF00,0000]バランスよく　せいちょう　しやすい。",
-    "translation": "请选择宝可梦的性格。\n\n性格：[FF00,0002]坦率\n[FF00,0000]均衡发展，成长迅速。",
+    "translation": "请选择宝可梦的性格。\n\n性格：[FF00,0002]坦率[FF00,0001]\n[FF00,0000]各项能力均衡成长。",
     "index": 125
   },
   {
@@ -776,7 +776,7 @@
   {
     "key": "B2W2_messages_common_0013_0129",
     "original": "ポケモンの　せいかくを　えらんでください。\n\nせいかく：　[FF00,0002]おくびょう[FF00,0001]\n[FF00,0000]すばやさが　せいちょう　しやすい。\nこうげきが　せいちょう　しにくい。",
-    "translation": "请选择宝可梦的性格。\n\n性格：[FF00,0002]胆小[FF00,0001]\n[FF00,0000]速度成长迅速。\n攻撃成长缓慢。",
+    "translation": "请选择宝可梦的性格。\n\n性格：[FF00,0002]胆小[FF00,0001]\n[FF00,0000]速度成长迅速。\n攻击成长缓慢。",
     "index": 129
   },
   {
@@ -788,13 +788,13 @@
   {
     "key": "B2W2_messages_common_0013_0131",
     "original": "ポケモンの　せいかくを　えらんでください。\n\nせいかく：　[FF00,0002]まじめ[FF00,0001]\n[FF00,0000]バランスよく　せいちょう　しやすい。",
-    "translation": "请选择宝可梦的性格。\n\n性格：[FF00,0002]认真[FF00,0001]\n[FF00,0000]均衡发展，成长迅速。",
+    "translation": "请选择宝可梦的性格。\n\n性格：[FF00,0002]认真[FF00,0001]\n[FF00,0000]各项能力均衡成长。",
     "index": 131
   },
   {
     "key": "B2W2_messages_common_0013_0132",
     "original": "ポケモンの　せいかくを　えらんでください。\n\nせいかく：　[FF00,0002]ようき[FF00,0001]\n[FF00,0000]すばやさが　せいちょう　しやすい。\nとくこうが　せいちょう　しにくい。",
-    "translation": "请选择宝可梦的性格。\n\n性格：[FF00,0002]爽朗\n[FF00,0000]速度成长迅速。\n特攻成长缓慢。",
+    "translation": "请选择宝可梦的性格。\n\n性格：[FF00,0002]爽朗[FF00,0001]\n[FF00,0000]速度成长迅速。\n特攻成长缓慢。",
     "index": 132
   },
   {
@@ -824,7 +824,7 @@
   {
     "key": "B2W2_messages_common_0013_0137",
     "original": "ポケモンの　せいかくを　えらんでください。\n\nせいかく：　[FF00,0002]てれや\n[FF00,0000]バランスよく　せいちょう　しやすい。",
-    "translation": "请选择宝可梦的性格。\n\n性格：[FF00,0002]害羞\n[FF00,0000]均衡发展，成长迅速。",
+    "translation": "请选择宝可梦的性格。\n\n性格：[FF00,0002]害羞\n[FF00,0000]各项能力均衡成长。",
     "index": 137
   },
   {
@@ -836,13 +836,13 @@
   {
     "key": "B2W2_messages_common_0013_0139",
     "original": "ポケモンの　せいかくを　えらんでください。\n\nせいかく：　[FF00,0002]おだやか[FF00,0001]\n[FF00,0000]とくぼうが　せいちょう　しやすい。\nこうげきが　せいちょう　しにくい。",
-    "translation": "请选择宝可梦的性格。\n\n性格：[FF00,0002]温和\n[FF00,0000]特防成长迅速。\n攻撃成长缓慢。",
+    "translation": "请选择宝可梦的性格。\n\n性格：[FF00,0002]温和[FF00,0001]\n[FF00,0000]特防成长迅速。\n攻击成长缓慢。",
     "index": 139
   },
   {
     "key": "B2W2_messages_common_0013_0140",
     "original": "ポケモンの　せいかくを　えらんでください。\n\nせいかく：　[FF00,0002]おとなしい[FF00,0001]\n[FF00,0000]とくぼうが　せいちょう　しやすい。\nぼうぎょが　せいちょう　しにくい。",
-    "translation": "请选择宝可梦的性格。\n\n性格：[FF00,0002]温顺\n[FF00,0000]特防成长迅速。\n防御成长缓慢。",
+    "translation": "请选择宝可梦的性格。\n\n性格：[FF00,0002]温顺[FF00,0001]\n[FF00,0000]特防成长迅速。\n防御成长缓慢。",
     "index": 140
   },
   {
@@ -860,7 +860,7 @@
   {
     "key": "B2W2_messages_common_0013_0143",
     "original": "ポケモンの　せいかくを　えらんでください。\n\nせいかく：　[FF00,0002]きまぐれ[FF00,0001]\n[FF00,0000]バランスよく　せいちょう　しやすい。",
-    "translation": "请选择宝可梦的性格。\n\n性格：[FF00,0002]浮躁[FF00,0001]\n[FF00,0000]均衡发展，成长迅速。",
+    "translation": "请选择宝可梦的性格。\n\n性格：[FF00,0002]浮躁[FF00,0001]\n[FF00,0000]各项能力均衡成长。",
     "index": 143
   },
   {
@@ -932,49 +932,49 @@
   {
     "key": "B2W2_messages_common_0013_0155",
     "original": "ア",
-    "translation": "Ａ",
+    "translation": "A",
     "index": 155
   },
   {
     "key": "B2W2_messages_common_0013_0156",
     "original": "イ",
-    "translation": "Ｂ",
+    "translation": "B",
     "index": 156
   },
   {
     "key": "B2W2_messages_common_0013_0157",
     "original": "ウ",
-    "translation": "Ｃ",
+    "translation": "C",
     "index": 157
   },
   {
     "key": "B2W2_messages_common_0013_0158",
     "original": "エ",
-    "translation": "Ｄ",
+    "translation": "D",
     "index": 158
   },
   {
     "key": "B2W2_messages_common_0013_0159",
     "original": "オ",
-    "translation": "Ｅ",
+    "translation": "E",
     "index": 159
   },
   {
     "key": "B2W2_messages_common_0013_0160",
     "original": "カ",
-    "translation": "Ｆ",
+    "translation": "F",
     "index": 160
   },
   {
     "key": "B2W2_messages_common_0013_0161",
     "original": "キ",
-    "translation": "Ｇ",
+    "translation": "G",
     "index": 161
   },
   {
     "key": "B2W2_messages_common_0013_0162",
     "original": "ク",
-    "translation": "Ｈ",
+    "translation": "H",
     "index": 162
   },
   {
@@ -1214,19 +1214,19 @@
   {
     "key": "B2W2_messages_common_0013_0202",
     "original": "せいべつなし",
-    "translation": "无性别",
+    "translation": "性别无",
     "index": 202
   },
   {
     "key": "B2W2_messages_common_0013_0203",
     "original": "もっている",
-    "translation": "已持有",
+    "translation": "携带",
     "index": 203
   },
   {
     "key": "B2W2_messages_common_0013_0204",
     "original": "もっていない",
-    "translation": "未持有",
+    "translation": "不携带",
     "index": 204
   }
 ]

@@ -20,13 +20,13 @@
   {
     "key": "BW_messages_common_0183_0003",
     "original": "ちょっとずつ\nすばやく　なっていく。",
-    "translation": "每一回合\n速度会变快。",
+    "translation": "速度会越来越快。",
     "index": 3
   },
   {
     "key": "BW_messages_common_0183_0004",
     "original": "あいての　こうげきが\nきゅうしょに　あたらない。",
-    "translation": "被坚硬的甲壳守护着，\n不会被击中要害。",
+    "translation": "不会被对手的攻击\n击中要害。",
     "index": 4
   },
   {
@@ -44,7 +44,7 @@
   {
     "key": "BW_messages_common_0183_0007",
     "original": "まひ　じょうたいに\nならない。",
-    "translation": "因为身体柔软，\n不会变为麻痹状态。",
+    "translation": "不会变为麻痹状态。",
     "index": 7
   },
   {
@@ -56,73 +56,73 @@
   {
     "key": "BW_messages_common_0183_0009",
     "original": "さわった　あいてを\nまひさせる　ことがある。",
-    "translation": "身上带有静电，\n让接触到的对手麻痹。",
+    "translation": "有时会让\n接触到的对手麻痹。",
     "index": 9
   },
   {
     "key": "BW_messages_common_0183_0010",
     "original": "でんきを　うけると\nかいふくする。",
-    "translation": "受到电属性攻击时，\n自身会回复。",
+    "translation": "受到电属性的招式攻击\n会回复ＨＰ。",
     "index": 10
   },
   {
     "key": "BW_messages_common_0183_0011",
     "original": "みずを　うけると\nかいふくする。",
-    "translation": "受到水属性攻击时，\n自身会回复。",
+    "translation": "受到水属性的招式攻击\n会回复ＨＰ。",
     "index": 11
   },
   {
     "key": "BW_messages_common_0183_0012",
     "original": "メロメロ　じょうたいに\nならない。",
-    "translation": "因为感觉迟钝，\n不会着迷和被挑衅。",
+    "translation": "不会变为着迷状态。",
     "index": 12
   },
   {
     "key": "BW_messages_common_0183_0013",
     "original": "てんきの　えいきょうが\nなくなる。",
-    "translation": "任何天气的影响\n都会消失。",
+    "translation": "任何天气的影响都会消失。",
     "index": 13
   },
   {
     "key": "BW_messages_common_0183_0014",
     "original": "わざの　めいちゅうりつが\nあがる。",
-    "translation": "因为拥有复眼，\n招式的命中率会提高。",
+    "translation": "招式命中率会提高。",
     "index": 14
   },
   {
     "key": "BW_messages_common_0183_0015",
     "original": "ねむり　じょうたいに\nならない。",
-    "translation": "因为不会睡觉的体质，\n不会变为睡眠状态。",
+    "translation": "不会变为睡眠状态。",
     "index": 15
   },
   {
     "key": "BW_messages_common_0183_0016",
     "original": "うけた　わざの　タイプに\nへんかする。",
-    "translation": "自己的属性会变为\n对手攻击的属性。",
+    "translation": "自己的属性变成\n所受招式的属性。",
     "index": 16
   },
   {
     "key": "BW_messages_common_0183_0017",
     "original": "どく　じょうたいに\nならない。",
-    "translation": "拥有免疫能力，\n不会变为中毒状态。",
+    "translation": "不会变为中毒状态。",
     "index": 17
   },
   {
     "key": "BW_messages_common_0183_0018",
     "original": "ほのおを　うけると\nほのおわざが　つよくなる。",
-    "translation": "受到火属性攻击时，\n自己的火属性招式变强。",
+    "translation": "受到火属性的招式攻击时，\n自己的火属性招式会变强。",
     "index": 18
   },
   {
     "key": "BW_messages_common_0183_0019",
     "original": "わざの　ついかこうかを\nうけない。",
-    "translation": "被鳞粉守护着，不会被\n招式的追加效果影响。",
+    "translation": "不会受到招式的\n追加效果影响。",
     "index": 19
   },
   {
     "key": "BW_messages_common_0183_0020",
     "original": "こんらん　じょうたいに\nならない。",
-    "translation": "因为我行我素，\n不会变为混乱状态。",
+    "translation": "不会变为混乱状态。",
     "index": 20
   },
   {
@@ -134,19 +134,19 @@
   {
     "key": "BW_messages_common_0183_0022",
     "original": "あいての　こうげきを\nさげる。",
-    "translation": "出场时威吓对手，\n降低对手的攻击。",
+    "translation": "出场时让对手攻击下降。",
     "index": 22
   },
   {
     "key": "BW_messages_common_0183_0023",
     "original": "あいての　かげをふみ\nにげられなくする。",
-    "translation": "踩住对手的影子\n使其无法逃走或替换。",
+    "translation": "踩住对手的影子，\n使之无法逃走。",
     "index": 23
   },
   {
     "key": "BW_messages_common_0183_0024",
     "original": "ふれた　あいてを\nキズつける。",
-    "translation": "受到攻击时，\n弄伤接触到自己的对手。",
+    "translation": "使接触到自己的对手受伤。",
     "index": 24
   },
   {
@@ -158,25 +158,25 @@
   {
     "key": "BW_messages_common_0183_0026",
     "original": "じめんタイプの　わざを\nうけない。",
-    "translation": "从地面浮起，\n不会被地面属性招式攻击。",
+    "translation": "不会受到地面属性\n招式攻击。",
     "index": 26
   },
   {
     "key": "BW_messages_common_0183_0027",
     "original": "ふれると　どく　まひ\nねむりに　することがある。",
-    "translation": "受到攻击时，有机会\n让对手中毒、麻痹、催眠。",
+    "translation": "有时让接触到自己的对手\n陷入中毒、麻痹或睡眠。",
     "index": 27
   },
   {
     "key": "BW_messages_common_0183_0028",
     "original": "どく　まひ　やけどを\nあいてに　うつす。",
-    "translation": "将自己的中毒、麻痹\n或灼伤状态传染给对手。",
+    "translation": "将自己的中毒、麻痹或\n灼伤状态传染给对手。",
     "index": 28
   },
   {
     "key": "BW_messages_common_0183_0029",
     "original": "あいてに　のうりょくを\nさげられない。",
-    "translation": "不会因为对手的影响\n而被降低能力。",
+    "translation": "不会被对手降低能力。",
     "index": 29
   },
   {
@@ -194,7 +194,7 @@
   {
     "key": "BW_messages_common_0183_0032",
     "original": "わざの　ついかこうかが\nでやすい。",
-    "translation": "托天恩的福，招式的\n追加效果容易出现。",
+    "translation": "招式的追加效果\n容易出现。",
     "index": 32
   },
   {
@@ -212,19 +212,19 @@
   {
     "key": "BW_messages_common_0183_0035",
     "original": "やせいの　ポケモンに\nそうぐう　しやすくなる。",
-    "translation": "通过让周围变亮，\n容易遇到野生宝可梦。",
+    "translation": "变得容易遇到\n野生的宝可梦。",
     "index": 35
   },
   {
     "key": "BW_messages_common_0183_0036",
     "original": "あいてと　おなじ\nとくせいに　なる。",
-    "translation": "出场时，变为与对手\n相同的特性。",
+    "translation": "变成和对手一样的特性。",
     "index": 36
   },
   {
     "key": "BW_messages_common_0183_0037",
     "original": "ぶつり　こうげきの\nいりょくが　あがる。",
-    "translation": "物理攻击的威力\n会变为２倍。",
+    "translation": "物理攻击的威力\n会变强。",
     "index": 37
   },
   {
@@ -236,19 +236,19 @@
   {
     "key": "BW_messages_common_0183_0039",
     "original": "ひるまない。\n",
-    "translation": "不会陷入畏缩状态。",
+    "translation": "不会因对手的攻击而畏缩。",
     "index": 39
   },
   {
     "key": "BW_messages_common_0183_0040",
     "original": "こおり　じょうたいに\nならない。",
-    "translation": "将炽热的熔岩覆盖，\n不会变为冰冻状态。",
+    "translation": "不会变为冰冻状态。",
     "index": 40
   },
   {
     "key": "BW_messages_common_0183_0041",
     "original": "やけど　じょうたいに\nならない。",
-    "translation": "将水幕裹在身上，\n不会变为灼伤状态。",
+    "translation": "不会变为灼伤状态。",
     "index": 41
   },
   {
@@ -260,7 +260,7 @@
   {
     "key": "BW_messages_common_0183_0043",
     "original": "おとの　わざを\nうけない。",
-    "translation": "通过屏蔽声音，\n不受声音招式的攻击。",
+    "translation": "不受到声音的招式的攻击。",
     "index": 43
   },
   {
@@ -278,13 +278,13 @@
   {
     "key": "BW_messages_common_0183_0046",
     "original": "あいての　つかう　わざの\nＰＰを　おおく　へらす。",
-    "translation": "给予对手压迫感，\n大量减少其招式的ＰＰ。",
+    "translation": "给予对手压迫感，\n大量减少其使用招式的ＰＰ。",
     "index": 46
   },
   {
     "key": "BW_messages_common_0183_0047",
     "original": "ほのおと　こおりタイプの\nわざに　つよい。",
-    "translation": "被厚厚的脂肪保护着，\n火、冰属性的伤害减半。",
+    "translation": "火属性和冰属性的招式\n伤害减半。",
     "index": 47
   },
   {
@@ -296,7 +296,7 @@
   {
     "key": "BW_messages_common_0183_0049",
     "original": "ふれた　あいてを　やけど\nさせることがある。",
-    "translation": "会让接触到自己的对手\n变为灼伤状态。",
+    "translation": "有时会让接触到自己的\n对手变为灼伤状态。",
     "index": 49
   },
   {
@@ -314,13 +314,13 @@
   {
     "key": "BW_messages_common_0183_0052",
     "original": "あいてに　こうげきを\nさげられない。",
-    "translation": "拥有以力量自豪的钳子，\n不会被对手降低攻击。",
+    "translation": "不会被对手降低攻击。",
     "index": 52
   },
   {
     "key": "BW_messages_common_0183_0053",
     "original": "どうぐを　ひろってくる\nことが　ある。",
-    "translation": "会捡来对手用过的道具，\n冒险过程中也会捡到。",
+    "translation": "有时会捡来道具。",
     "index": 53
   },
   {
@@ -338,7 +338,7 @@
   {
     "key": "BW_messages_common_0183_0056",
     "original": "ふれると　メロメロに\nすることがある。",
-    "translation": "有时会让接触\n到自己的对手着迷。",
+    "translation": "有时会让\n接触到自己的对手着迷。",
     "index": 56
   },
   {
@@ -356,7 +356,7 @@
   {
     "key": "BW_messages_common_0183_0059",
     "original": "てんきで　ポワルンが\nへんかする。",
-    "translation": "受天气的影响，会变为\n水、火、冰属性中的某一个。",
+    "translation": "随天气变换形态。",
     "index": 59
   },
   {
@@ -368,7 +368,7 @@
   {
     "key": "BW_messages_common_0183_0061",
     "original": "じょうたい　いじょうを\nなおす　ことがある。",
-    "translation": "通过蜕去身上的皮，\n有时会治愈异常状态。",
+    "translation": "有时会治愈异常状态。",
     "index": 61
   },
   {
@@ -392,31 +392,31 @@
   {
     "key": "BW_messages_common_0183_0065",
     "original": "ピンチのとき　くさの\nいりょくが　あがる。",
-    "translation": "ＨＰ减少的时候，\n草属性的招式威力提高。",
+    "translation": "陷入危机时，\n草属性的招式威力会提高。",
     "index": 65
   },
   {
     "key": "BW_messages_common_0183_0066",
     "original": "ピンチのとき　ほのおの\nいりょくが　あがる。",
-    "translation": "ＨＰ减少的时候，\n火属性的招式威力提高。",
+    "translation": "陷入危机时，\n火属性的招式威力会提高。",
     "index": 66
   },
   {
     "key": "BW_messages_common_0183_0067",
     "original": "ピンチのとき　みずの\nいりょくが　あがる。",
-    "translation": "ＨＰ减少的时候，\n水属性的招式威力提高。",
+    "translation": "陷入危机时，\n水属性的招式威力会提高。",
     "index": 67
   },
   {
     "key": "BW_messages_common_0183_0068",
     "original": "ピンチのとき　むしの\nいりょくが　あがる。",
-    "translation": "ＨＰ减少的时候，\n虫属性的招式威力提高。",
+    "translation": "陷入危机时，\n虫属性的招式威力会提高。",
     "index": 68
   },
   {
     "key": "BW_messages_common_0183_0069",
     "original": "ぶつかっても\nはんどうを　うけない。",
-    "translation": "使出有反作用力的招式时，\nＨＰ也不会减少。",
+    "translation": "不会受到反作用伤害。",
     "index": 69
   },
   {
@@ -428,37 +428,37 @@
   {
     "key": "BW_messages_common_0183_0071",
     "original": "せんとうで　あいてを\nにげられなくする。",
-    "translation": "在对战中\n让对手无法逃走。",
+    "translation": "在战斗中让对手无法逃走。",
     "index": 71
   },
   {
     "key": "BW_messages_common_0183_0072",
     "original": "ねむり　じょうたいに\nならない。",
-    "translation": "通过激发出干劲，\n不会变为睡眠状态。",
+    "translation": "不会变为睡眠状态。",
     "index": 72
   },
   {
     "key": "BW_messages_common_0183_0073",
     "original": "あいてに　のうりょくを\nさげられない。",
-    "translation": "被白色烟雾保护着，\n不会被对手降低能力。",
+    "translation": "不会被对手降低能力。",
     "index": 73
   },
   {
     "key": "BW_messages_common_0183_0074",
     "original": "ぶつり　こうげきの\nいりょくが　あがる。",
-    "translation": "因瑜伽的力量，\n物理攻击威力会变为２倍。",
+    "translation": "物理攻击的威力\n会变强。",
     "index": 74
   },
   {
     "key": "BW_messages_common_0183_0075",
     "original": "あいての　こうげきが\nきゅうしょに　あたらない。",
-    "translation": "被坚硬的壳保护着，\n对手的攻击不会击中要害。",
+    "translation": "不会被对手的攻击\n击中要害。",
     "index": 75
   },
   {
     "key": "BW_messages_common_0183_0076",
     "original": "てんきの　えいきょうが\nなくなる。",
-    "translation": "所有天气的影响\n都会消失。",
+    "translation": "任何天气的影响都会消失。",
     "index": 76
   },
   {
@@ -470,7 +470,7 @@
   {
     "key": "BW_messages_common_0183_0078",
     "original": "でんきを　うけると\nすばやさが　あがる。",
-    "translation": "受到电属性攻击时，\n速度会提高。",
+    "translation": "受到电属性的招式攻击时，\n速度会提高。",
     "index": 78
   },
   {
@@ -482,7 +482,7 @@
   {
     "key": "BW_messages_common_0183_0080",
     "original": "ひるむ　たびに\nすばやさが　あがる。",
-    "translation": "每次畏缩时，\n速度就会提高。",
+    "translation": "畏缩时速度提高。",
     "index": 80
   },
   {
@@ -494,13 +494,13 @@
   {
     "key": "BW_messages_common_0183_0082",
     "original": "きのみを　いつもより\nはやく　つかう。",
-    "translation": "在ＨＰ还有一半时，\n就会把树果吃掉。",
+    "translation": "在ＨＰ还有一半时\n就会把它吃掉。",
     "index": 82
   },
   {
     "key": "BW_messages_common_0183_0083",
     "original": "きゅうしょに　うけると\nこうげきが　あがる。",
-    "translation": "被击中要害时，\n攻击力变为最大。",
+    "translation": "要害被击中时，\n攻击力变为最大。",
     "index": 83
   },
   {
@@ -512,37 +512,37 @@
   {
     "key": "BW_messages_common_0183_0085",
     "original": "ほのお　わざの\nいりょくを　よわめる。",
-    "translation": "耐热的体质会让\n火属性招式威力减半。",
+    "translation": "火属性的招式威力减弱。",
     "index": 85
   },
   {
     "key": "BW_messages_common_0183_0086",
     "original": "のうりょく　へんかが\nいつもより　はげしい。",
-    "translation": "能力变化会变为\n平时的２倍。",
+    "translation": "能力变化会变强。",
     "index": 86
   },
   {
     "key": "BW_messages_common_0183_0087",
     "original": "あついと　ＨＰが　へる。\nみずで　ＨＰを　かいふく。",
-    "translation": "炎热的时候ＨＰ会减少，\n水环境中ＨＰ会回复。",
+    "translation": "炎热时ＨＰ会减少，\n潮湿时ＨＰ会回复。",
     "index": 87
   },
   {
     "key": "BW_messages_common_0183_0088",
     "original": "あいての　のうりょくを\nみて　つよさを　かえる。",
-    "translation": "根据对手的能力\n提高自己的攻击或特攻。",
+    "translation": "根据对手的弱点\n提高能力。",
     "index": 88
   },
   {
     "key": "BW_messages_common_0183_0089",
     "original": "パンチを　つかう　わざの\nいりょくが　あがる。",
-    "translation": "使用拳类招式的\n威力会提高。",
+    "translation": "使用拳类招式的威力会提高。",
     "index": 89
   },
   {
     "key": "BW_messages_common_0183_0090",
     "original": "どくじょうたいに　なると\nＨＰを　かいふくする。",
-    "translation": "变为中毒状态时，\nＨＰ会增加。",
+    "translation": "变为中毒状态时，\n可以恢复ＨＰ。",
     "index": 90
   },
   {
@@ -554,7 +554,7 @@
   {
     "key": "BW_messages_common_0183_0092",
     "original": "れんぞく　わざを\nたくさん　だせる。",
-    "translation": "如果使用连续招式，\n总是能使出最高次数。",
+    "translation": "连续招式总是能\n使出最高次数。",
     "index": 92
   },
   {
@@ -566,7 +566,7 @@
   {
     "key": "BW_messages_common_0183_0094",
     "original": "はれると　ＨＰが　へるが\nとくこうが　あがる。",
-    "translation": "晴朗天气时，\n特攻会提高，ＨＰ会减少。",
+    "translation": "晴朗天气时，ＨＰ会减少，\n特攻会提高。",
     "index": 94
   },
   {
@@ -578,7 +578,7 @@
   {
     "key": "BW_messages_common_0183_0096",
     "original": "だしたわざが　すべて\nノーマルタイプに　なる。",
-    "translation": "无论是什么属性的招式，\n全部会变为一般属性。",
+    "translation": "使出的招式\n全部会变为一般属性。",
     "index": 96
   },
   {
@@ -590,13 +590,13 @@
   {
     "key": "BW_messages_common_0183_0098",
     "original": "こうげき　いがいでは\nダメージを　うけない。",
-    "translation": "不会受到\n攻击以外的伤害。",
+    "translation": "不会受到攻击以外的伤害。",
     "index": 98
   },
   {
     "key": "BW_messages_common_0183_0099",
     "original": "おたがいの　わざが\nかならず　あたる。",
-    "translation": "由于无防守战术，\n双方的招式都必定命中。",
+    "translation": "双方使出的招式\n都必定会击中。",
     "index": 99
   },
   {
@@ -608,7 +608,7 @@
   {
     "key": "BW_messages_common_0183_0101",
     "original": "よわい　わざの\nいりょくが　あがる。",
-    "translation": "攻击时可以将\n低威力招式的威力提高。",
+    "translation": "低威力招式的威力提高。",
     "index": 101
   },
   {
@@ -620,25 +620,25 @@
   {
     "key": "BW_messages_common_0183_0103",
     "original": "もっている　どうぐを\nつかうことが　できない。",
-    "translation": "无法使用\n持有的道具。",
+    "translation": "无法使用持有的道具。",
     "index": 103
   },
   {
     "key": "BW_messages_common_0183_0104",
     "original": "とくせいに　かんけいなく\nあいてに　わざを　だせる。",
-    "translation": "可以不受对手\n特性的干扰。",
+    "translation": "可以不受对手特性的干扰，\n向对手使出招式。",
     "index": 104
   },
   {
     "key": "BW_messages_common_0183_0105",
     "original": "あいての　きゅうしょに\nこうげきが　あたりやすい。",
-    "translation": "因为超幸运，\n攻击容易击中对手的要害。",
+    "translation": "攻击容易击中对手的要害。",
     "index": 105
   },
   {
     "key": "BW_messages_common_0183_0106",
     "original": "ひんしの　ときに　ふれた\nあいてに　ダメージ。",
-    "translation": "变为濒死时，会对接触\n自己的对手造成伤害。",
+    "translation": "变为昏厥时，会对接触到\n自己的对手造成伤害。",
     "index": 106
   },
   {
@@ -650,13 +650,13 @@
   {
     "key": "BW_messages_common_0183_0108",
     "original": "あいての　もつ　わざを\nよみとることが　できる。",
-    "translation": "出场时，只读取\n１个对手拥有的招式。",
+    "translation": "出场时，读取对手\n拥有的招式。",
     "index": 108
   },
   {
     "key": "BW_messages_common_0183_0109",
     "original": "あいての　のうりょくの\nへんかを　むしする。",
-    "translation": "可以无视对手\n能力的变化，进行攻击。",
+    "translation": "无视对手能力的变化。",
     "index": 109
   },
   {
@@ -674,7 +674,7 @@
   {
     "key": "BW_messages_common_0183_0112",
     "original": "こうげきと　すばやさが\nしばらく　はんぶんになる。",
-    "translation": "在５回合内，\n攻击和速度减半。",
+    "translation": "攻击力速度\n暂时降低。",
     "index": 112
   },
   {
@@ -704,43 +704,43 @@
   {
     "key": "BW_messages_common_0183_0117",
     "original": "せんとうに　でると\nあられを　ふらす。",
-    "translation": "出场时，会将\n天气变为冰雹。",
+    "translation": "出场时，\n会将天气变为冰雹。",
     "index": 117
   },
   {
     "key": "BW_messages_common_0183_0118",
     "original": "あまいミツを　あつめて\nくることが　ある。",
-    "translation": "对战结束时，\n有时候会捡来甜甜蜜。",
+    "translation": "有时候会捡来甜甜蜜。",
     "index": 118
   },
   {
     "key": "BW_messages_common_0183_0119",
     "original": "あいての　もちものを\nしることが　できる。",
-    "translation": "出场时，可以察觉\n对手的持有物。",
+    "translation": "可以察觉对手的持有物。",
     "index": 119
   },
   {
     "key": "BW_messages_common_0183_0120",
     "original": "はんどうで　ダメージを\nうけるわざが　つよくなる。",
-    "translation": "自己会因反作用力\n受伤的招式，威力会提高。",
+    "translation": "自己会因反作用力\n受伤的招式威力会提高。",
     "index": 120
   },
   {
     "key": "BW_messages_common_0183_0121",
     "original": "もっている　プレートで\nタイプが　かわる。",
-    "translation": "自己的属性会根据\n持有的石板属性而改变。",
+    "translation": "属性会根据持有的石板而改变。",
     "index": 121
   },
   {
     "key": "BW_messages_common_0183_0122",
     "original": "はれのとき　じぶんと\nみかたが　つよくなる。",
-    "translation": "晴天时，我方的\n攻击和特防会提高。",
+    "translation": "晴朗天气时，\n自己与同伴的能力会提高。",
     "index": 122
   },
   {
     "key": "BW_messages_common_0183_0123",
     "original": "ねむっている　あいての\nＨＰを　へらす。",
-    "translation": "给予睡眠状态的\n对手伤害。",
+    "translation": "给予睡眠状态的对手伤害。",
     "index": 123
   },
   {
@@ -794,7 +794,7 @@
   {
     "key": "BW_messages_common_0183_0132",
     "original": "みかたの　ダメージを\nへらすことができる。",
-    "translation": "可以减少\n我方的伤害。",
+    "translation": "可以减少我方的伤害。",
     "index": 132
   },
   {
@@ -806,13 +806,13 @@
   {
     "key": "BW_messages_common_0183_0134",
     "original": "じぶんの　おもさが\n２ばいに　なる。",
-    "translation": "自身的重量\n会变为２倍。",
+    "translation": "自身的重量会变为２倍。",
     "index": 134
   },
   {
     "key": "BW_messages_common_0183_0135",
     "original": "じぶんの　おもさが\nはんぶんに　なる。",
-    "translation": "自身的重量\n会减半。",
+    "translation": "自身的重量会减半。",
     "index": 135
   },
   {
@@ -884,7 +884,7 @@
   {
     "key": "BW_messages_common_0183_0147",
     "original": "へんかわざを　うけにくい\nからだに　なっている。",
-    "translation": "成为不易受到\n变化招式攻击的身体。",
+    "translation": "成为不易受到变化招式\n攻击的身体。",
     "index": 147
   },
   {
@@ -896,13 +896,13 @@
   {
     "key": "BW_messages_common_0183_0149",
     "original": "うしろの　ポケモンに\nなりきって　でてくる。",
-    "translation": "假扮成同行队伍中的\n最后一个宝可梦出场。",
+    "translation": "假扮成同行队伍中的\n最后一只宝可梦出场。",
     "index": 149
   },
   {
     "key": "BW_messages_common_0183_0150",
     "original": "めのまえの　ポケモンに\nへんしん　してしまう。",
-    "translation": "变身为当前\n面对的宝可梦。",
+    "translation": "变身为当前面对的宝可梦。",
     "index": 150
   },
   {
@@ -950,7 +950,7 @@
   {
     "key": "BW_messages_common_0183_0158",
     "original": "へんかわざを　せんせいで\nだすことが　できる。",
-    "translation": "可以率先使出\n变化招式。",
+    "translation": "可以率先使出变化招式。",
     "index": 158
   },
   {
@@ -962,7 +962,7 @@
   {
     "key": "BW_messages_common_0183_0160",
     "original": "ふれた　あいてを\nキズつける。",
-    "translation": "用铁刺给予\n接触到自己的对手伤害。",
+    "translation": "使接触到自己的对手受伤。",
     "index": 160
   },
   {
@@ -980,13 +980,13 @@
   {
     "key": "BW_messages_common_0183_0163",
     "original": "とくせいに　かんけいなく\nあいてに　わざを　だせる。",
-    "translation": "可以不受对手特性影响，\n向对手使出招式。",
+    "translation": "可以不受对手特性的干扰，\n向对手使出招式。",
     "index": 163
   },
   {
     "key": "BW_messages_common_0183_0164",
     "original": "とくせいに　かんけいなく\nあいてに　わざを　だせる。",
-    "translation": "可以不受对手特性影响，\n向对手使出招式。",
+    "translation": "可以不受对手特性的干扰，\n向对手使出招式。",
     "index": 164
   }
 ]

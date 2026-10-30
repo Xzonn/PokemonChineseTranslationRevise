@@ -8,7 +8,7 @@
   {
     "key": "BW_messages_common_0050_0001",
     "original": "けっかはっぴょう",
-    "translation": "结果发表",
+    "translation": "公布结果",
     "index": 1
   },
   {
@@ -20,79 +20,79 @@
   {
     "key": "BW_messages_common_0050_0003",
     "original": "ふたりの　フィーリングは　ランクＩ！\nかるい　あいさつを　かわす　かんけい",
-    "translation": "两人的默契是等级Ｉ！\n简单寒暄的关系！",
+    "translation": "两人的默契是等级Ｉ！\n简单寒暄的关系。",
     "index": 3
   },
   {
     "key": "BW_messages_common_0050_0004",
     "original": "ふたりの　フィーリングは　ランクＨ！\nおたがい　きになる　かんけい",
-    "translation": "两人的默契是等级Ｈ！\n相互在意的关系！",
+    "translation": "两人的默契是等级Ｈ！\n你们会相互关心对方。",
     "index": 4
   },
   {
     "key": "BW_messages_common_0050_0005",
     "original": "ふたりの　フィーリングは　ランクＧ！\nいっしょに　さんぽに　いける　くらい",
-    "translation": "两人的默契是等级Ｇ！\n去一起散步吧！",
+    "translation": "两人的默契是等级Ｇ！\n你们会一起散步。",
     "index": 5
   },
   {
     "key": "BW_messages_common_0050_0006",
     "original": "ふたりの　フィーリングは　ランクＦ！\nニックネームで　よびあう　かんけい",
-    "translation": "两人的默契是等级Ｆ！\n相互用昵称称呼对方的关系！",
+    "translation": "两人的默契是等级Ｆ！\n你们会直呼对方的外号。",
     "index": 6
   },
   {
     "key": "BW_messages_common_0050_0007",
     "original": "ふたりの　フィーリングは　ランクＥ！\nしんゆうに　なれる　くらい",
-    "translation": "两人的默契是等级Ｅ！\n不考虑成为挚友吗？",
+    "translation": "两人的默契是等级Ｅ！\n可以成为挚友。",
     "index": 7
   },
   {
     "key": "BW_messages_common_0050_0008",
     "original": "ふたりの　フィーリングは　ランクＤ！\nおやすみの　でんわを　する　くらい",
-    "translation": "两人的默契是等级Ｄ！\n晚上有打电话互道晚安吧？",
+    "translation": "两人的默契是等级Ｄ！\n会在睡前打电话道声晚安。",
     "index": 8
   },
   {
     "key": "BW_messages_common_0050_0009",
     "original": "ふたりの　フィーリングは　ランクＣ！\nいっしょに　たびに　いける　くらい",
-    "translation": "两人的默契是等级Ｃ！\n一起去旅行吧！",
+    "translation": "两人的默契是等级Ｃ！\n你们会一起去旅行。",
     "index": 9
   },
   {
     "key": "BW_messages_common_0050_0010",
     "original": "ふたりの　フィーリングは　ランクＢ！\nまわりが　うらやましがる　かんけい",
-    "translation": "两人的默契是等级Ｂ！\n周围人都很羡慕你们哦！",
+    "translation": "两人的默契是等级Ｂ！\n你们的关系被周围的人羡慕。",
     "index": 10
   },
   {
     "key": "BW_messages_common_0050_0011",
     "original": "ふたりの　フィーリングは　ランクＡ！\nこころで　つうじあえる　かんけい！",
-    "translation": "两人的默契是等级Ａ！\n已经心灵相通了！",
+    "translation": "两人的默契是等级Ａ！\n你们是心有灵犀的关系！",
     "index": 11
   },
   {
     "key": "BW_messages_common_0050_0012",
     "original": "ふたりの　フィーリングは　ランクＳ！\nカンペキな　うんめいの　パートナー！",
-    "translation": "两人的默契是等级Ｓ！\n你们就是完美的灵魂伴侣吧！",
+    "translation": "两人的默契是等级Ｓ！\n你们是命中注定的完美拍档！",
     "index": 12
   },
   {
     "key": "BW_messages_common_0050_0013",
     "original": "[0100,0000]は　[0109,0001]を\n[0200,0002]コ　[FF00,0002]かいふく[FF00,0000]ポケットに　しまった",
-    "translation": "[0100,0000]把[0200,0002]个[0109,0001]\n放进了[FF00,0002]回复[FF00,0000]口袋！",
+    "translation": "[0100,0000]把[0200,0002]个[0109,0001]\n放进了[FF00,0002]回复[FF00,0000]口袋。",
     "index": 13
   },
   {
     "key": "BW_messages_common_0050_0014",
     "original": "[0100,0000]は　[0109,0001]を\n[0200,0002]コ　[FF00,0002]かいふく[FF00,0000]ポケットに　しまった",
-    "translation": "[0100,0000]把[0200,0002]个[0109,0001]\n放进了[FF00,0002]回复[FF00,0000]口袋！",
+    "translation": "[0100,0000]把[0200,0002]个[0109,0001]\n放进了[FF00,0002]回复[FF00,0000]口袋。",
     "index": 14
   },
   {
     "key": "BW_messages_common_0050_0015",
     "original": "ざんねん！\nバッグが　いっぱい　だ！",
-    "translation": "可惜！\n包包已经满了！",
+    "translation": "真遗憾！\n包包已满！",
     "index": 15
   }
 ]

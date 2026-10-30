@@ -44,7 +44,7 @@
   {
     "key": "BW_messages_script_0279_0007",
     "original": "われら　ダークトリニティは\nいままでも　いまも　これからも\\r\nゲーチスさまの　ちゅうじつな　ぶか\\f\nそして　ゲーチスさまの\nやぼうは　けっして　とどまらない！\\f\n",
-    "translation": "我们黑暗三人组\n是魁奇思大人忠实的部下，\\r\n过去是，现在是，将来也是。\\f\n而且魁奇思大人的野心\n是永无止境的！\\f\n",
+    "translation": "我们黑暗铁三角\n是魁奇思大人忠实的部下，\\r\n过去是，现在是，将来也是。\\f\n而且魁奇思大人的野心\n是永无止境的！\\f\n",
     "index": 7
   },
   {
@@ -56,13 +56,13 @@
   {
     "key": "BW_messages_script_0279_0009",
     "original": "ワンダーブリッジ　めいぶつ\nミネズミショー　みていかない？",
-    "translation": "奇幻桥有名的探探鼠表演秀\n你不来看看嘛？",
+    "translation": "奇幻桥有名的探探鼠表演秀\n你不去看看嘛？",
     "index": 9
   },
   {
     "key": "BW_messages_script_0279_0010",
     "original": "オッケー　おねえさん\nはりきっちゃうわよー！\\f\n",
-    "translation": "ＯＫ！姐姐我\n要加油了！\\f\n",
+    "translation": "好！大姐姐\n可是精神满满哦！\\f\n",
     "index": 10
   },
   {
@@ -122,13 +122,13 @@
   {
     "key": "BW_messages_script_0279_0020",
     "original": "こたえは……！！\n……\\r\n…………\\r\n………………\\r\n……………………\\r\nおおあたりー！\\f\nけいひんの　[0109,0000]は\nミネズミちゃんから　もらえまーす！\\f\n",
-    "translation": "答案是……\n……\\r\n………\\r\n………\\r\n……………\\r\n完全正确！\\f\n请从探探鼠那里\n领取奖品[0109,0000]！\\f\n",
+    "translation": "答案是……\n……\\r\n…………\\r\n………………\\r\n……………………\\r\n完全正确！\\f\n请从探探鼠那里\n领取奖品[0109,0000]！\\f\n",
     "index": 20
   },
   {
     "key": "BW_messages_script_0279_0021",
     "original": "こたえは……！！\n……\\r\n…………\\r\n………………\\r\nざんねん！　はずれです……\\f\n",
-    "translation": "答案是……\n……\\r\n………\\r\n………\\r\n真遗憾！猜错了……\\f\n",
+    "translation": "答案是……\n……\\r\n…………\\r\n………………\\r\n真遗憾！猜错了……\\f\n",
     "index": 21
   },
   {
@@ -152,61 +152,61 @@
   {
     "key": "BW_messages_script_0279_0025",
     "original": "おじさん『ぼっちゃん！\nあ・な・た・だけに…！\\r\nいい　おはなしが　ありまして\\f\nひみつの　ポケモン　コイキングが\nなんと　たったの　５００円！\\r\nどうだい　かうかね？",
-    "translation": "大叔：小哥！\n只对你、一、个、人说件好事……\\f\n神秘的宝可梦鲤鱼王\n只要$５００！\\r\n怎么样，买吗？",
+    "translation": "大叔：这位小少爷！\n就・告・诉・你一人…！\\r\n一个很好的买卖。\\f\n神秘宝可梦鲤鱼王\n只需要$５００！\\r\n怎么样，要买吗？",
     "index": 25
   },
   {
     "key": "BW_messages_script_0279_0026",
     "original": "おじさん『じょうちゃん！\nあ・な・た・だけに…！\\r\nいい　おはなしが　ありまして\\f\nひみつの　ポケモン　コイキングが\nなんと　たったの　５００円！\\r\nどうだい　かうかね？",
-    "translation": "大叔：小姐！\n只对你、一、个、人说件好事……\\f\n神秘的宝可梦鲤鱼王\n只要$５００！\\r\n怎么样，买吗？",
+    "translation": "大叔：这位大小姐！\n就・告・诉・你一人…！\\r\n一个很好的买卖。\\f\n神秘宝可梦鲤鱼王\n只需要$５００！\\r\n怎么样，要买吗？",
     "index": 26
   },
   {
     "key": "BW_messages_script_0279_0027",
     "original": "[0100,0000]は　コイキングを\n５００円も　だして　かった！",
-    "translation": "[0100,0000]用$５００\n买下了鲤鱼王！",
+    "translation": "[0100,0000]为买鲤鱼王\n居然掏出了$５００！",
     "index": 27
   },
   {
     "key": "BW_messages_script_0279_0028",
     "original": "てにいれた　コイキングに\nニックネームを　つけますか？",
-    "translation": "要为得到的鲤鱼王\n取昵称吗？",
+    "translation": "要给得到的鲤鱼王\n起名字吗？",
     "index": 28
   },
   {
     "key": "BW_messages_script_0279_0029",
     "original": "おかね　たりない　みたいだねえ",
-    "translation": "你的钱好像不够啊。",
+    "translation": "你的钱好像不够啊！",
     "index": 29
   },
   {
     "key": "BW_messages_script_0279_0030",
     "original": "ポケモン　いっぱいで　もてないな",
-    "translation": "你的宝可梦带满了，拿不下了啊。",
+    "translation": "你的宝可梦好像满了，拿不下了。",
     "index": 30
   },
   {
     "key": "BW_messages_script_0279_0031",
     "original": "そお　ざんねんだねえ…",
-    "translation": "是吗，真遗憾啊……",
+    "translation": "是吗，真是遗憾……",
     "index": 31
   },
   {
     "key": "BW_messages_script_0279_0032",
     "original": "おじさん『そうそう　ポケモンの\nへんぴんは　おことわり　だからな",
-    "translation": "大叔：对了，\n宝可梦是不可以退货的。",
+    "translation": "大叔：对了对了！\n宝可梦是不能退货的喔！",
     "index": 32
   },
   {
     "key": "BW_messages_script_0279_0033",
     "original": "はあ……\nぜっけい　だすなあ……",
-    "translation": "哇……\n真是绝妙的景色……",
+    "translation": "哈……\n真是太美了……",
     "index": 33
   },
   {
     "key": "BW_messages_script_0279_0034",
     "original": "はわわ……　はわ……\nいま……　きえ　きえなかったすか？",
-    "translation": "哇……啊……\n刚才……消、消失了？",
+    "translation": "哇哇……哇……\n刚才……刚才是消失了吗？",
     "index": 34
   }
 ]

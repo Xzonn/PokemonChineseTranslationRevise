@@ -14,31 +14,31 @@
   {
     "key": "B2W2_messages_common_0404_0002",
     "original": "バトルルール：",
-    "translation": "战斗规则：",
+    "translation": "对战规则：",
     "index": 2
   },
   {
     "key": "B2W2_messages_common_0404_0003",
     "original": "シングルバトル",
-    "translation": "一对一对战",
+    "translation": "单打对战",
     "index": 3
   },
   {
     "key": "B2W2_messages_common_0404_0004",
     "original": "ダブルバトル",
-    "translation": "二对二对战",
+    "translation": "双打对战",
     "index": 4
   },
   {
     "key": "B2W2_messages_common_0404_0005",
     "original": "トリプルバトル",
-    "translation": "三对三对战",
+    "translation": "三打对战",
     "index": 5
   },
   {
     "key": "B2W2_messages_common_0404_0006",
     "original": "ローテーションバトル",
-    "translation": "轮盘对战",
+    "translation": "转盘对战",
     "index": 6
   },
   {
@@ -218,37 +218,37 @@
   {
     "key": "B2W2_messages_common_0404_0036",
     "original": "データが　みつかりませんでした\\f\n",
-    "translation": "没有找到数据\\f\n",
+    "translation": "没有找到数据。\\f\n",
     "index": 36
   },
   {
     "key": "B2W2_messages_common_0404_0037",
     "original": "データが　みつかりませんでした\\f\n",
-    "translation": "没有找到数据\\f\n",
+    "translation": "没有找到数据。\\f\n",
     "index": 37
   },
   {
     "key": "B2W2_messages_common_0404_0038",
     "original": "データが　みつかりませんでした\\f\n",
-    "translation": "没有找到数据\\f\n",
+    "translation": "没有找到数据。\\f\n",
     "index": 38
   },
   {
     "key": "B2W2_messages_common_0404_0039",
     "original": "[013B,0000]　を\nどうしますか？",
-    "translation": "要对[013B,0000]\n进行什么操作？",
+    "translation": "要拿[013B,0000]\n做什么？",
     "index": 39
   },
   {
     "key": "B2W2_messages_common_0404_0040",
     "original": "くわしく　みる",
-    "translation": "查看详细",
+    "translation": "查看详情",
     "index": 40
   },
   {
     "key": "B2W2_messages_common_0404_0041",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 41
   },
   {
@@ -272,13 +272,13 @@
   {
     "key": "B2W2_messages_common_0404_0045",
     "original": "くわしく　みる",
-    "translation": "查看详细",
+    "translation": "查看详情",
     "index": 45
   },
   {
     "key": "B2W2_messages_common_0404_0046",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 46
   },
   {

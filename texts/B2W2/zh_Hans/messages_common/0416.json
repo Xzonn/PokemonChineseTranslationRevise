@@ -14,43 +14,43 @@
   {
     "key": "B2W2_messages_common_0416_0002",
     "original": "[0100,0000]さんは　たいせんあいてを\nぼしゅうちゅう　です",
-    "translation": "[0100,0000]\n正在招募对战对手",
+    "translation": "[0100,0000]正在召集对战对手。",
     "index": 2
   },
   {
     "key": "B2W2_messages_common_0416_0003",
     "original": "[0100,0000]さんは　こうかんあいてを\nぼしゅうちゅう　です",
-    "translation": "[0100,0000]\n正在招募交换对象",
+    "translation": "[0100,0000]正在召集交换对象。",
     "index": 3
   },
   {
     "key": "B2W2_messages_common_0416_0004",
     "original": "[0100,0000]さんは\nたいきちゅう　です",
-    "translation": "[0100,0000]\n正在待机",
+    "translation": "[0100,0000]正在等待连接。",
     "index": 4
   },
   {
     "key": "B2W2_messages_common_0416_0005",
     "original": "どの　あいてを　ぼしゅう　しますか？",
-    "translation": "要招募哪一个对象？",
+    "translation": "需要召集什么项目的人员？",
     "index": 5
   },
   {
     "key": "B2W2_messages_common_0416_0006",
     "original": "あいてを　ぼしゅうちゅう　です！",
-    "translation": "正在招募对象！",
+    "translation": "正在召集人员！",
     "index": 6
   },
   {
     "key": "B2W2_messages_common_0416_0007",
     "original": "ぼしゅうを　ちゅうだん　しますか？",
-    "translation": "要中断招募吗？",
+    "translation": "要中断召集吗？",
     "index": 7
   },
   {
     "key": "B2W2_messages_common_0416_0008",
     "original": "つうしん　たいきちゅう　です\nしばらく　おまちください……",
-    "translation": "通信待机中，\n请稍等片刻……",
+    "translation": "正在等待连接……\n请稍等片刻。",
     "index": 8
   },
   {
@@ -62,13 +62,13 @@
   {
     "key": "B2W2_messages_common_0416_0010",
     "original": "レポートを　かいています\nでんげんを　きらないでください",
-    "translation": "正在保存记录，\n请不要切断电源。",
+    "translation": "正在写入记录……\n请勿切断电源。",
     "index": 10
   },
   {
     "key": "B2W2_messages_common_0416_0011",
     "original": "[0100,0000]さんが　ボイスチャットを\nもうしこんで　きました！",
-    "translation": "[0100,0000]提出了\n进行语音聊天的请求！",
+    "translation": "[0100,0000]请求开始语音聊天！",
     "index": 11
   },
   {
@@ -80,7 +80,7 @@
   {
     "key": "B2W2_messages_common_0416_0013",
     "original": "[0100,0000]さんとは\nせつぞくすることが　できません",
-    "translation": "没能和[0100,0000]\n连接上",
+    "translation": "无法和[0100,0000]建立连接。",
     "index": 13
   },
   {
@@ -98,19 +98,19 @@
   {
     "key": "B2W2_messages_common_0416_0016",
     "original": "[0100,0000]さんが　ボイスチャットを\nしゅうりょう　しました",
-    "translation": "[0100,0000]结束了语音聊天",
+    "translation": "[0100,0000]结束了语音聊天。",
     "index": 16
   },
   {
     "key": "B2W2_messages_common_0416_0017",
     "original": "ボイスチャットを\nしゅうりょう　しますか？",
-    "translation": "要结束\n语音聊天吗？",
+    "translation": "要结束语音聊天吗？",
     "index": 17
   },
   {
     "key": "B2W2_messages_common_0416_0018",
     "original": "Ｗｉ－Ｆｉコネクションに　せつぞく",
-    "translation": "连接至Ｗｉ－Ｆｉ",
+    "translation": "连接到Ｗｉ－Ｆｉ",
     "index": 18
   },
   {
@@ -170,7 +170,7 @@
   {
     "key": "B2W2_messages_common_0416_0028",
     "original": "あいてを　ぼしゅうする",
-    "translation": "招募人员",
+    "translation": "召集对手",
     "index": 28
   },
   {
@@ -182,7 +182,7 @@
   {
     "key": "B2W2_messages_common_0416_0030",
     "original": "もうしこむ",
-    "translation": "请求",
+    "translation": "申请",
     "index": 30
   },
   {
@@ -194,7 +194,7 @@
   {
     "key": "B2W2_messages_common_0416_0032",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 32
   },
   {
@@ -206,7 +206,7 @@
   {
     "key": "B2W2_messages_common_0416_0034",
     "original": "グループ　[0100,0000]",
-    "translation": "分组　[0100,0000]",
+    "translation": "群组[0100,0000]",
     "index": 34
   },
   {
@@ -230,7 +230,7 @@
   {
     "key": "B2W2_messages_common_0416_0038",
     "original": "ポケモンこうかん",
-    "translation": "交换宝可梦",
+    "translation": "宝可梦交换",
     "index": 38
   },
   {
@@ -254,7 +254,7 @@
   {
     "key": "B2W2_messages_common_0416_0042",
     "original": "さいごにあそんだひづけ",
-    "translation": "最后玩时的日期",
+    "translation": "最后游玩日期",
     "index": 42
   },
   {
@@ -284,43 +284,43 @@
   {
     "key": "B2W2_messages_common_0416_0047",
     "original": "[0100,0000]さんと　もういちど\nたいせんを　しますか？",
-    "translation": "要与[0100,0000]\n再次对战吗？",
+    "translation": "和[0100,0000]再一次对战吗？",
     "index": 47
   },
   {
     "key": "B2W2_messages_common_0416_0048",
     "original": "[0100,0000]さんと　もういちど\nこうかんを　しますか？",
-    "translation": "要和[0100,0000]\n再次交换吗？",
+    "translation": "和[0100,0000]再一次交换吗？",
     "index": 48
   },
   {
     "key": "B2W2_messages_common_0416_0049",
     "original": "たいきちゅう",
-    "translation": "待机中",
+    "translation": "正在等待……",
     "index": 49
   },
   {
     "key": "B2W2_messages_common_0416_0050",
     "original": "せつだん　する",
-    "translation": "切断",
+    "translation": "断开",
     "index": 50
   },
   {
     "key": "B2W2_messages_common_0416_0051",
     "original": "[0100,0000]さんは　たいせんちゅう　です",
-    "translation": "[0100,0000]正在对战中",
+    "translation": "[0100,0000]正在对战。",
     "index": 51
   },
   {
     "key": "B2W2_messages_common_0416_0052",
     "original": "[0100,0000]さんは　こうかんちゅう　です",
-    "translation": "[0100,0000]正在交换中",
+    "translation": "[0100,0000]正在交换。",
     "index": 52
   },
   {
     "key": "B2W2_messages_common_0416_0053",
     "original": "[0100,0000]さんは\nボイスチャットちゅう　です",
-    "translation": "[0100,0000]\n正在进行语音聊天",
+    "translation": "[0100,0000]正在语音聊天。",
     "index": 53
   },
   {
@@ -338,19 +338,19 @@
   {
     "key": "B2W2_messages_common_0416_0056",
     "original": "こうかんには　てもちの　ポケモンが\n２ひき　いじょう　ひつようです",
-    "translation": "进行交换需要随身携带有\n两只以上的宝可梦",
+    "translation": "交换时携带的宝可梦\n不能少于２只。",
     "index": 56
   },
   {
     "key": "B2W2_messages_common_0416_0057",
     "original": "ボイスチャットを　オンにしました",
-    "translation": "语音聊天已经开启",
+    "translation": "语音聊天已开启。",
     "index": 57
   },
   {
     "key": "B2W2_messages_common_0416_0058",
     "original": "ボイスチャットを　オフにしました",
-    "translation": "语音聊天已经关闭",
+    "translation": "语音聊天已关闭。",
     "index": 58
   },
   {
@@ -362,19 +362,19 @@
   {
     "key": "B2W2_messages_common_0416_0060",
     "original": "シングルバトル",
-    "translation": "一对一对战",
+    "translation": "单打对战",
     "index": 60
   },
   {
     "key": "B2W2_messages_common_0416_0061",
     "original": "ダブルバトル",
-    "translation": "二对二对战",
+    "translation": "双打对战",
     "index": 61
   },
   {
     "key": "B2W2_messages_common_0416_0062",
     "original": "トリプルバトル",
-    "translation": "三对三对战",
+    "translation": "三打对战",
     "index": 62
   },
   {
@@ -392,7 +392,7 @@
   {
     "key": "B2W2_messages_common_0416_0065",
     "original": "フラットルール",
-    "translation": "平等规则",
+    "translation": "受限规则",
     "index": 65
   },
   {
@@ -410,19 +410,19 @@
   {
     "key": "B2W2_messages_common_0416_0068",
     "original": "あいてが　つうしんたいせんを\nしゅうりょう　しました",
-    "translation": "对方结束了通信对战",
+    "translation": "对方终止了连接对战。",
     "index": 68
   },
   {
     "key": "B2W2_messages_common_0416_0069",
     "original": "つうしん　たいきちゅう　です\nしばらく　おまちください……",
-    "translation": "通信待机中，\n请稍等片刻……",
+    "translation": "正在等待连接……\n请稍等片刻。",
     "index": 69
   },
   {
     "key": "B2W2_messages_common_0416_0070",
     "original": "てもちポケモンが　１ひき　なので\nダブルバトルを　あそべません！",
-    "translation": "携带的宝可梦只有１只，\n无法进行双人战斗！",
+    "translation": "身上只有一只宝可梦\n无法进行双打对战！",
     "index": 70
   },
   {
@@ -446,7 +446,7 @@
   {
     "key": "B2W2_messages_common_0416_0074",
     "original": "もうしこみを\nちゅうだん　しました",
-    "translation": "中断了申请",
+    "translation": "中断申请。",
     "index": 74
   },
   {
@@ -458,13 +458,13 @@
   {
     "key": "B2W2_messages_common_0416_0076",
     "original": "あいての　せんたくを　まっています\nしばらく　おまちください",
-    "translation": "正在等待对方的选择，\n请稍等片刻……",
+    "translation": "正在等待对方的选择，\n请稍候。",
     "index": 76
   },
   {
     "key": "B2W2_messages_common_0416_0077",
     "original": "みちぼしゅうちゅう",
-    "translation": "招募中",
+    "translation": "正在召集",
     "index": 77
   },
   {
@@ -476,25 +476,25 @@
   {
     "key": "B2W2_messages_common_0416_0079",
     "original": "つうしんエラーが　はっせいしました\n[0204,0000]",
-    "translation": "通信错误出现了\n[0204,0000]",
+    "translation": "发生连接错误\n[0204,0000]",
     "index": 79
   },
   {
     "key": "B2W2_messages_common_0416_0080",
     "original": "ちえんONになります\\f\n",
-    "translation": "设定ON\\f\n",
+    "translation": "延迟ON\\f\n",
     "index": 80
   },
   {
     "key": "B2W2_messages_common_0416_0081",
     "original": "ちえんOFF＝つうじょうになります\\f\n",
-    "translation": "设定OFF＝设定的默认状态\\f\n",
+    "translation": "延迟OFF＝变成通常情况\\f\n",
     "index": 81
   },
   {
     "key": "B2W2_messages_common_0416_0082",
     "original": "あるきまわり",
-    "translation": "四处转转",
+    "translation": "四处走走",
     "index": 82
   },
   {
@@ -524,7 +524,7 @@
   {
     "key": "B2W2_messages_common_0416_0087",
     "original": "バケット",
-    "translation": "桶",
+    "translation": "ＢＵＣＫＥＴ",
     "index": 87
   },
   {
@@ -536,25 +536,25 @@
   {
     "key": "B2W2_messages_common_0416_0089",
     "original": "[0100,0000]さんは\nいそがしい　みたいです",
-    "translation": "[0100,0000]\n好像非常忙碌",
+    "translation": "[0100,0000]\n好像正在忙。",
     "index": 89
   },
   {
     "key": "B2W2_messages_common_0416_0090",
     "original": "[0100,0000]さんは\nボイスチャットを　したいようです",
-    "translation": "[0100,0000]\n想要语音聊天",
+    "translation": "[0100,0000]\n想要语音聊天。",
     "index": 90
   },
   {
     "key": "B2W2_messages_common_0416_0091",
     "original": "[0100,0000]さんは\nライブキャスターちゅう　です",
-    "translation": "[0100,0000]正在用\n即时通讯器通话",
+    "translation": "[0100,0000]正在用\n即时通讯器通话。",
     "index": 91
   },
   {
     "key": "B2W2_messages_common_0416_0092",
     "original": "[0100,0000]さんは　ライブキャスターの\nあいてを　ぼしゅうちゅう　です",
-    "translation": "[0100,0000]正在招募用即时通讯器\n进行通话的对象",
+    "translation": "[0100,0000]正在召集用即时通讯器\n进行通话的人员。",
     "index": 92
   },
   {
@@ -602,19 +602,19 @@
   {
     "key": "B2W2_messages_common_0416_0100",
     "original": "けってい",
-    "translation": "决定",
+    "translation": "确定",
     "index": 100
   },
   {
     "key": "B2W2_messages_common_0416_0101",
     "original": "ルールをみる",
-    "translation": "查看规则",
+    "translation": "确认规则",
     "index": 101
   },
   {
     "key": "B2W2_messages_common_0416_0102",
     "original": "てもち",
-    "translation": "携带",
+    "translation": "同行",
     "index": 102
   },
   {
@@ -632,19 +632,19 @@
   {
     "key": "B2W2_messages_common_0416_0105",
     "original": "シングルバトルの\nせいげんなしを　しますか？",
-    "translation": "要进行无限制的\n一对一对战吗？",
+    "translation": "要进行无限制的\n单打对战吗？",
     "index": 105
   },
   {
     "key": "B2W2_messages_common_0416_0106",
     "original": "ダブルバトルの\nせいげんなしを　しますか？",
-    "translation": "要进行无限制的\n二对二对战吗？",
+    "translation": "要进行无限制的\n双打对战吗？",
     "index": 106
   },
   {
     "key": "B2W2_messages_common_0416_0107",
     "original": "トリプルバトルの\nせいげんなしを　しますか？",
-    "translation": "要进行无限制的\n三对三对战吗？",
+    "translation": "要进行无限制的\n三打对战吗？",
     "index": 107
   },
   {
@@ -656,19 +656,19 @@
   {
     "key": "B2W2_messages_common_0416_0109",
     "original": "シングルバトルの\nフラットルールを　しますか？",
-    "translation": "要进行平等规则的\n一对一对战吗？",
+    "translation": "要进行平等规则的\n单打对战吗？",
     "index": 109
   },
   {
     "key": "B2W2_messages_common_0416_0110",
     "original": "ダブルバトルの\nフラットルールを　しますか？",
-    "translation": "要进行平等规则的\n二对二对战吗？",
+    "translation": "要进行平等规则的\n双打对战吗？",
     "index": 110
   },
   {
     "key": "B2W2_messages_common_0416_0111",
     "original": "トリプルバトルの\nフラットルールを　しますか？",
-    "translation": "要进行平等规则的\n三对三对战吗？",
+    "translation": "要进行平等规则的\n三打对战吗？",
     "index": 111
   },
   {
@@ -680,13 +680,13 @@
   {
     "key": "B2W2_messages_common_0416_0113",
     "original": "てもちか　バトルボックスの\nどちらを　つかうか　えらんでください",
-    "translation": "请选择是使用随身携带的\n还是对战盒子中的。",
+    "translation": "请选择使用同行的\n还是对战盒子中的宝可梦。",
     "index": 113
   },
   {
     "key": "B2W2_messages_common_0416_0114",
     "original": "おさそいを　ことわりました",
-    "translation": "拒绝了邀请",
+    "translation": "拒绝了对方的邀请。",
     "index": 114
   },
   {
@@ -722,31 +722,31 @@
   {
     "key": "B2W2_messages_common_0416_0120",
     "original": "ペアレンタルコントローラーの\nせっていにより　しゃしんデータの\\r\n\nそうじゅしんが　せいげんされます\\f\n\nカメラを　つかえるように　するには\nほんたいせっていに　もどり\\r\n\nせいげんを　かいじょ　してください",
-    "translation": "由于安全控制的设定，\n收发照片的功能\\r\n\n受到了限制\\f\n\n要使用照相机的话，\n就要返回主机设定\\r\n\n解除限制",
+    "translation": "由于安全控制的设定，\n收发照片的功能\\r\n\n受到了限制\\f\n\n要使用照相机的话，\n就要返回主机设置\\r\n\n解除限制",
     "index": 120
   },
   {
     "key": "B2W2_messages_common_0416_0121",
     "original": "こうかんには　てもちの　ポケモンが\n２ひき　いじょう　ひつようです",
-    "translation": "交换时需要携带着\n两只以上的宝可梦",
+    "translation": "交换时携带的宝可梦\n不能少于２只。",
     "index": 121
   },
   {
     "key": "B2W2_messages_common_0416_0122",
     "original": "かいわちゅう",
-    "translation": "对话中",
+    "translation": "正在通话",
     "index": 122
   },
   {
     "key": "B2W2_messages_common_0416_0123",
     "original": "Ｂボタンで　ボイスチャットを\nしゅうりょう　できます",
-    "translation": "按Ｂ键可以结束语音聊天",
+    "translation": "按Ｂ键可以结束语音聊天。",
     "index": 123
   },
   {
     "key": "B2W2_messages_common_0416_0124",
     "original": "かいわを　しゅうりょう　しました",
-    "translation": "对话结束了",
+    "translation": "通话结束了。",
     "index": 124
   },
   {
@@ -764,13 +764,13 @@
   {
     "key": "B2W2_messages_common_0416_0127",
     "original": "たいきちゅう",
-    "translation": "待机中",
+    "translation": "正在等待……",
     "index": 127
   },
   {
     "key": "B2W2_messages_common_0416_0128",
     "original": "ボイスチャットちゅう",
-    "translation": "语音聊天中",
+    "translation": "正在语音聊天",
     "index": 128
   },
   {
@@ -782,25 +782,25 @@
   {
     "key": "B2W2_messages_common_0416_0130",
     "original": "ライブキャスターちゅう",
-    "translation": "即时通讯器中",
+    "translation": "正在即时通讯器",
     "index": 130
   },
   {
     "key": "B2W2_messages_common_0416_0131",
     "original": "たいせんけいしき[BD05,0078]：[FF00,0002]シングルバトル[FF00,0000]",
-    "translation": "对战形式[BD05,0078]：[FF00,0002]一对一对战[FF00,0000]",
+    "translation": "对战形式[BD05,0078]：[FF00,0002]单打对战[FF00,0000]",
     "index": 131
   },
   {
     "key": "B2W2_messages_common_0416_0132",
     "original": "たいせんけいしき[BD05,0078]：[FF00,0002]ダブルバトル[FF00,0000]",
-    "translation": "对战形式[BD05,0078]：[FF00,0002]二对二对战[FF00,0000]",
+    "translation": "对战形式[BD05,0078]：[FF00,0002]双打对战[FF00,0000]",
     "index": 132
   },
   {
     "key": "B2W2_messages_common_0416_0133",
     "original": "たいせんけいしき[BD05,0078]：[FF00,0002]トリプルバトル[FF00,0000]",
-    "translation": "对战形式[BD05,0078]：[FF00,0002]三对三对战[FF00,0000]",
+    "translation": "对战形式[BD05,0078]：[FF00,0002]三打对战[FF00,0000]",
     "index": 133
   },
   {
@@ -818,7 +818,7 @@
   {
     "key": "B2W2_messages_common_0416_0136",
     "original": "たいせんルール[BD05,0078]：[FF00,0002]フラットルール[FF00,0000]",
-    "translation": "对战规则[BD05,0078]：[FF00,0002]平等规则[FF00,0000]",
+    "translation": "对战规则[BD05,0078]：[FF00,0002]受限规则[FF00,0000]",
     "index": 136
   },
   {
@@ -836,7 +836,7 @@
   {
     "key": "B2W2_messages_common_0416_0139",
     "original": "[0100,0000]さんが\nたいせんを　もうしこんできました",
-    "translation": "[0100,0000]\n提出了对战的请求",
+    "translation": "[0100,0000]\n提出了对战请求。",
     "index": 139
   },
   {
@@ -872,25 +872,25 @@
   {
     "key": "B2W2_messages_common_0416_0145",
     "original": "それでは　さんかする\nポケモンを　えらんでください",
-    "translation": "那么请选择\n要参加的宝可梦",
+    "translation": "请选择参加的宝可梦。",
     "index": 145
   },
   {
     "key": "B2W2_messages_common_0416_0146",
     "original": "それでは　さんかする　ポケモンを\n３ひき　えらんでください",
-    "translation": "那么请选择\n３只要参加的宝可梦",
+    "translation": "那么，请选择３只\n参赛的宝可梦。",
     "index": 146
   },
   {
     "key": "B2W2_messages_common_0416_0147",
     "original": "それでは　さんかする　ポケモンを\n４ひき　えらんでください",
-    "translation": "那么请选择\n４只要参加的宝可梦",
+    "translation": "那么，请选择要参加的４只宝可梦。",
     "index": 147
   },
   {
     "key": "B2W2_messages_common_0416_0148",
     "original": "それでは　さんかする　ポケモンを\n６ひき　えらんでください",
-    "translation": "那么请选择\n６只要参加的宝可梦",
+    "translation": "那么，请选择要参加的６只宝可梦。",
     "index": 148
   },
   {

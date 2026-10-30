@@ -2,37 +2,37 @@
   {
     "key": "B2W2_messages_common_0414_0000",
     "original": "ハイテク　ちきゅうぎ\nジオネット　へ　ようこそ！\\f\n",
-    "translation": "欢迎来到高科技地球仪\n地球网络！\\f\n",
+    "translation": "欢迎来到高科技地球仪——\n地理网！\\f\n",
     "index": 0
   },
   {
     "key": "B2W2_messages_common_0414_0001",
     "original": "なにを　しますか？",
-    "translation": "想要做什么？",
+    "translation": "您要做什么？",
     "index": 1
   },
   {
     "key": "B2W2_messages_common_0414_0002",
     "original": "ここでは　あなたが　じっさいに\nすんでいる　ばしょを\\r\n\nとうろく　することが　できます\\f\n\nあなたが　とうろく　した　ばしょは\nＤＳワイヤレスつうしん　や\\r\n\nＷｉ－Ｆｉコネクション　で\\r\n\nともだちや　しらない　だれかに\\r\n\nおくられる　ことが　あります\\f\n\nあなたが　すんでいる　ばしょを\nとうろく　しますか？",
-    "translation": "在这里可以登录\n你在现实中\\r\n\n居住的地方。\\f\n\n你登录过的地方可以通过\nＤＳ无线通信或\\r\n\nＷｉ－Ｆｉ\\r\n\n传送给朋友或者\\r\n\n素不相识的人。\\f\n\n要登录你居住的地方吗？",
+    "translation": "在这里可以登录\n你在现实中\\r\n\n居住的地方。\\f\n\n你登录过的地方可以通过\nＤＳ无线连接或\\r\n\nＷｉ－Ｆｉ\\r\n\n传送给朋友或者\\r\n\n素不相识的人。\\f\n\n要登录你居住的地方吗？",
     "index": 2
   },
   {
     "key": "B2W2_messages_common_0414_0003",
     "original": "あなたが　すんでいる\nばしょを　えらんでください",
-    "translation": "请选择你居住的地方",
+    "translation": "请选择\n你居住的地方。",
     "index": 3
   },
   {
     "key": "B2W2_messages_common_0414_0004",
     "original": "あなたが　すんでいる\nちいきを　えらんでください",
-    "translation": "请选择你居住的地域",
+    "translation": "请选择\n你居住的区域。",
     "index": 4
   },
   {
     "key": "B2W2_messages_common_0414_0005",
     "original": "すんでいる　ばしょを\nいちど　とうろく　すると\\r\n\nへんこう　することは　できません\\f\n\nほんとうに　この　ばしょを\nとうろく　しますか？",
-    "translation": "居住的地方\n一经登录，\\r\n\n将无法再次变更。\\f\n\n请问你确定\n是这个地方吗？",
+    "translation": "居住地\n一旦登录就\\r\n不能更改了。\\f\n真的要登录\n这个地方吗？",
     "index": 5
   },
   {
@@ -62,19 +62,19 @@
   {
     "key": "B2W2_messages_common_0414_0010",
     "original": "いちらんを　みる",
-    "translation": "查看一览表",
+    "translation": "查看一览",
     "index": 10
   },
   {
     "key": "B2W2_messages_common_0414_0011",
     "original": "とうろくを　する",
-    "translation": "进行登录",
+    "translation": "登录",
     "index": 11
   },
   {
     "key": "B2W2_messages_common_0414_0012",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 12
   },
   {
@@ -86,19 +86,19 @@
   {
     "key": "B2W2_messages_common_0414_0014",
     "original": "あなたが　とうろくした　ばしょ\n[0124,0000]\n[0125,0001]",
-    "translation": "你登录的所在地\n[0124,0000]\n[0125,0001]",
+    "translation": "您登录的地方\n[0124,0000]\n[0125,0001]。",
     "index": 14
   },
   {
     "key": "B2W2_messages_common_0414_0015",
     "original": "ポイントのうえで　Ｘボタンを　おすと\nちめいを　ひょうじ　します",
-    "translation": "在地点上面按Ｘ键\n就会显示地名",
+    "translation": "在点上按下Ｘ键就能\n显示地名。",
     "index": 15
   },
   {
     "key": "B2W2_messages_common_0414_0016",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 16
   }
 ]

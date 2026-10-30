@@ -2,7 +2,7 @@
   {
     "key": "B2W2_messages_script_0414_0000",
     "original": "[0100,0000]は　デルパワー\n「[011C,0002]」をつかった！\\f\n",
-    "translation": "[0100,0000]使用了传递之力\n“[011C,0002]”！\\f\n",
+    "translation": "[0100,0000]使用了释出之力\n“[011C,0002]”！\\f\n",
     "index": 0
   },
   {
@@ -20,19 +20,19 @@
   {
     "key": "B2W2_messages_script_0414_0003",
     "original": "デルパワーの　じょうたいを\nかくにん　します\\f\n",
-    "translation": "确认传递之力的状态。\\f\n",
+    "translation": "确认释出之力的状态。\\f\n",
     "index": 3
   },
   {
     "key": "B2W2_messages_script_0414_0004",
     "original": "[FF00,0002]せっていしているデルパワー[FF00,0000]",
-    "translation": "[FF00,0002]设定的传递之力[FF00,0000]",
+    "translation": "[FF00,0002]设定的释出之力[FF00,0000]",
     "index": 4
   },
   {
     "key": "B2W2_messages_script_0414_0005",
     "original": "[FF00,0002][BD02]はつどうちゅうのデルパワー[FF00,0000]",
-    "translation": "[FF00,0002][BD02]发动中的传递之力[FF00,0000]",
+    "translation": "[FF00,0002][BD02]发动中的释出之力[FF00,0000]",
     "index": 5
   },
   {
@@ -50,13 +50,13 @@
   {
     "key": "B2W2_messages_script_0414_0008",
     "original": "[0100,0000]は　ポケモンに\nそうぐうしやすくなった！",
-    "translation": "[0100,0000]的遇敌率\n变高了！",
+    "translation": "[0100,0000]变得\n容易遇到宝可梦了！",
     "index": 8
   },
   {
     "key": "B2W2_messages_script_0414_0009",
     "original": "[0100,0000]は　ポケモンに\nそうぐうしづらくなった！",
-    "translation": "[0100,0000]的遇敌率\n变低了！",
+    "translation": "[0100,0000]变得\n难以遇到宝可梦了！",
     "index": 9
   },
   {
@@ -104,7 +104,7 @@
   {
     "key": "B2W2_messages_script_0414_0017",
     "original": "[0100,0000]は　おこづかいを\nもらいやすくなった！",
-    "translation": "[0100,0000]的零用钱\n能得到更多了！",
+    "translation": "[0100,0000]的零花钱\n能得到更多了！",
     "index": 17
   },
   {

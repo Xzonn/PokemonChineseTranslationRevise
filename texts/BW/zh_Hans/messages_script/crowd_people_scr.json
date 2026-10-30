@@ -74,7 +74,7 @@
   {
     "key": "BW_messages_script_0159_0012",
     "original": "わたしは　しごと　という\nしょうぶを　しているのだ！\\f\nこいつは　なかなか　てごわくて\nだからこそ　たのしいんだぜ！",
-    "translation": "我在进行\n名为工作的对战！\\f\n虽然很棘手，\n但是这样才有意思！",
+    "translation": "我在进行\n名为工作的战斗！\\f\n虽然很棘手，\n但是这样才有意思！",
     "index": 12
   },
   {
@@ -86,7 +86,7 @@
   {
     "key": "BW_messages_script_0159_0014",
     "original": "ジムリーダーの　アーティさんと\nポケモンしょうぶ　したかい？\\f\nあのひと　つかみどころが　ないが\nポケモンのこと　だいすき　だよね",
-    "translation": "你和道馆馆主亚堤\n进行过宝可梦对战了吗？\\f\n虽然那个人让人捉摸不透，\n但看得出他是真的喜欢宝可梦。",
+    "translation": "你想和道馆馆主\n亚堤先生对战吗？\\f\n那个人虽然很难捉摸，\n但是很喜欢宝可梦。",
     "index": 14
   },
   {
@@ -116,13 +116,13 @@
   {
     "key": "BW_messages_script_0159_0019",
     "original": "ひとなみの　なかでも\nじぶんを　みうしなうなよ！",
-    "translation": "即使是在人潮之中\n也不要迷失自己！",
+    "translation": "不要在人潮中\n迷失了自己！",
     "index": 19
   },
   {
     "key": "BW_messages_script_0159_0020",
     "original": "おおどおり　いつもどおりの　ひとどおり",
-    "translation": "大街上，一如既往，人茫茫。",
+    "translation": "大道上永远都是人潮汹涌。",
     "index": 20
   },
   {
@@ -146,19 +146,19 @@
   {
     "key": "BW_messages_script_0159_0024",
     "original": "おいおい　チビ！\nあぶねーだろうがっ！",
-    "translation": "喂喂，小不点！\n这样很危险的啊！",
+    "translation": "喂喂，小鬼！\n很危险啊！",
     "index": 24
   },
   {
     "key": "BW_messages_script_0159_0025",
     "original": "オメーも　おおきくなったら\nバイクのりに　ならねえか？",
-    "translation": "等你小子长大了，\n也来当摩托车骑手吧？",
+    "translation": "你长大了要不要\n也骑车啊？",
     "index": 25
   },
   {
     "key": "BW_messages_script_0159_0026",
     "original": "よかぜが　やけに　みに　しみる……\nオレのバイクも　こごえてるぜ……",
-    "translation": "夜晚的凉风格外刺骨……\n我的摩托车也冻僵了……",
+    "translation": "晚风吹在身上……\n我的车也在颤抖啊……",
     "index": 26
   },
   {
@@ -170,19 +170,19 @@
   {
     "key": "BW_messages_script_0159_0028",
     "original": "うおー",
-    "translation": "噢ーー",
+    "translation": "哦～",
     "index": 28
   },
   {
     "key": "BW_messages_script_0159_0029",
     "original": "そうですか",
-    "translation": "是这样吗？",
+    "translation": "这样啊",
     "index": 29
   },
   {
     "key": "BW_messages_script_0159_0030",
     "original": "そうです",
-    "translation": "是的。",
+    "translation": "是的",
     "index": 30
   },
   {
@@ -194,13 +194,13 @@
   {
     "key": "BW_messages_script_0159_0032",
     "original": "たいへんだ",
-    "translation": "糟了。",
+    "translation": "糟糕！",
     "index": 32
   },
   {
     "key": "BW_messages_script_0159_0033",
     "original": "ここどこ？",
-    "translation": "这里是哪？",
+    "translation": "这是哪？",
     "index": 33
   },
   {
@@ -236,7 +236,7 @@
   {
     "key": "BW_messages_script_0159_0039",
     "original": "どう？",
-    "translation": "怎么样？",
+    "translation": "怎样？",
     "index": 39
   },
   {
@@ -254,13 +254,13 @@
   {
     "key": "BW_messages_script_0159_0042",
     "original": "アイタ……",
-    "translation": "好疼……",
+    "translation": "好痛……",
     "index": 42
   },
   {
     "key": "BW_messages_script_0159_0043",
     "original": "ハイ！",
-    "translation": "是！",
+    "translation": "好！",
     "index": 43
   },
   {
@@ -302,7 +302,7 @@
   {
     "key": "BW_messages_script_0159_0050",
     "original": "ヒャッホー！",
-    "translation": "呀吼！",
+    "translation": "呀呵～！",
     "index": 50
   },
   {
@@ -314,7 +314,7 @@
   {
     "key": "BW_messages_script_0159_0052",
     "original": "どけどけ！",
-    "translation": "让开让开！",
+    "translation": "闪开闪开！",
     "index": 52
   },
   {
@@ -332,19 +332,19 @@
   {
     "key": "BW_messages_script_0159_0055",
     "original": "ヒュー！",
-    "translation": "咻！",
+    "translation": "嗖！",
     "index": 55
   },
   {
     "key": "BW_messages_script_0159_0056",
     "original": "とばせー！",
-    "translation": "飞啊！",
+    "translation": "飞吧！",
     "index": 56
   },
   {
     "key": "BW_messages_script_0159_0057",
     "original": "ガハハッ！",
-    "translation": "啊哈哈！",
+    "translation": "哈哈！",
     "index": 57
   }
 ]

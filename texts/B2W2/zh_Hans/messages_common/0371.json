@@ -8,37 +8,37 @@
   {
     "key": "B2W2_messages_common_0371_0001",
     "original": "さいしょから　はじめる",
-    "translation": "从最初开始",
+    "translation": "从头开始游戏",
     "index": 1
   },
   {
     "key": "B2W2_messages_common_0371_0002",
     "original": "ふしぎな　おくりもの",
-    "translation": "不可思议的礼物",
+    "translation": "神秘礼物",
     "index": 2
   },
   {
     "key": "B2W2_messages_common_0371_0003",
     "original": "Ｗｉ－Ｆｉせってい",
-    "translation": "Ｗｉ－Ｆｉ设定",
+    "translation": "Ｗｉ－Ｆｉ设置",
     "index": 3
   },
   {
     "key": "B2W2_messages_common_0371_0004",
     "original": "バトルたいかい",
-    "translation": "对战大会",
+    "translation": "对战大赛",
     "index": 4
   },
   {
     "key": "B2W2_messages_common_0371_0005",
     "original": "ゲームシンクせってい",
-    "translation": "游戏同步器设定",
+    "translation": "游戏同步设置",
     "index": 5
   },
   {
     "key": "B2W2_messages_common_0371_0006",
     "original": "てんそうマシンを　つかう",
-    "translation": "使用传送装置",
+    "translation": "使用传送机器",
     "index": 6
   },
   {
@@ -62,7 +62,7 @@
   {
     "key": "B2W2_messages_common_0371_0010",
     "original": "プレイじかん　[0202,0000]：[0201,0001]",
-    "translation": "游戏时间　[0202,0000]：[0201,0001]",
+    "translation": "游戏时间　[0202,0000]:[0201,0001]",
     "index": 10
   },
   {
@@ -122,7 +122,7 @@
   {
     "key": "B2W2_messages_common_0371_0020",
     "original": "アシストモード",
-    "translation": "协助模式",
+    "translation": "辅助模式",
     "index": 20
   },
   {
@@ -146,31 +146,31 @@
   {
     "key": "B2W2_messages_common_0371_0024",
     "original": "いわやまのま",
-    "translation": "岩山之间",
+    "translation": "岩山之室",
     "index": 24
   },
   {
     "key": "B2W2_messages_common_0371_0025",
     "original": "くろがねのま",
-    "translation": "黑金之间",
+    "translation": "黑金之室",
     "index": 25
   },
   {
     "key": "B2W2_messages_common_0371_0026",
     "original": "ひょうざんのま",
-    "translation": "冰山之间",
+    "translation": "冰山之室",
     "index": 26
   },
   {
     "key": "B2W2_messages_common_0371_0027",
     "original": "ほんたいの　せっていにより\nむせんつうしんが　つかえません\\f\n\nむせんつうしんを　つかうには\nほんたいせっていの　むせんつうしんを\\r\n\nオンにしてください　（５０６９９）",
-    "translation": "由于主机的设定\n而无法使用无线通信。\\f\n\n要使用无线通信的话，\n请在主机里将无线通信\\r\n\n设定为ＯＮ。（５０６９９）",
+    "translation": "由于主机的设定\n而无法使用无线连接。\\f\n\n要使用无线连接的话，\n请在主机里将无线连接\\r\n\n设定为ＯＮ。（５０６９９）",
     "index": 27
   },
   {
     "key": "B2W2_messages_common_0371_0028",
     "original": "ペアレンタルコントロールの\nつうしんせいげん",
-    "translation": "家长监控的\n通信限制",
+    "translation": "由于家长模式，\n连接受限。",
     "index": 28
   },
   {
@@ -188,7 +188,7 @@
   {
     "key": "B2W2_messages_common_0371_0031",
     "original": "つうしんを　はじめると\nこのゲームを　さいだいげん　たのしめます\nつねに　つうしんを　おこないますので\nひこうきや　びょういんなど\nむせんつうしんが　きんしの　ばしょでは\nつうしんを　せつだんしてください\nゲームちゅうの　Ｃギアがめんでも\nへんこう　することが　できます",
-    "translation": "进行通信能够享受到\n这个游戏最大的乐趣！\n因为通信是随时进行的，\n所以在飞机或者医院等等禁止\n无线通信的地方请自觉进行切断。\n在游戏中的Ｃ－ＧＥＡＲ画面里\n也能够进行更改。",
+    "translation": "进行通信能够享受到\n这个游戏最大的乐趣！\n因为通信是随时进行的，\n所以在飞机或者医院等等禁止\n无线连接的地方请自觉进行切断。\n在游戏中的Ｃ装置画面里\n也能够进行更改。",
     "index": 31
   },
   {
@@ -218,31 +218,31 @@
   {
     "key": "B2W2_messages_common_0371_0036",
     "original": "つうしんを　はじめますか？",
-    "translation": "要开始通信吗？",
+    "translation": "开始连接吗？",
     "index": 36
   },
   {
     "key": "B2W2_messages_common_0371_0037",
     "original": "Ｃギアの　きのうが\nせいげんされますが　よろしいですか？",
-    "translation": "Ｃ－ＧＥＡＲ的功能会被限制，\n请问您确定吗？",
+    "translation": "Ｃ装置的功能会被限制，\n可以吗？",
     "index": 37
   },
   {
     "key": "B2W2_messages_common_0371_0038",
     "original": "レポートの　ないようが\nきえてしまった！",
-    "translation": "记录里的内容\n被消除了！",
+    "translation": "记录的内容消失不见了！",
     "index": 38
   },
   {
     "key": "B2W2_messages_common_0371_0039",
     "original": "きえて　しまった　バトルビデオの\nきろくが　あります！",
-    "translation": "发现一度消失的\n对战录像的记录！",
+    "translation": "残留着已清除的对战视频的记录！",
     "index": 39
   },
   {
     "key": "B2W2_messages_common_0371_0040",
     "original": "Ｃギアの　スキンデータが\nきえてしまった！",
-    "translation": "Ｃ－ＧＥＡＲ的\n皮肤数据消失了！",
+    "translation": "Ｃ装置的\n皮肤数据消失了！",
     "index": 40
   },
   {

@@ -32,7 +32,7 @@
   {
     "key": "B2W2_messages_common_0379_0005",
     "original": "ＩＤＮｏ．",
-    "translation": "ＩＤＮｏ．",
+    "translation": "ID No.",
     "index": 5
   },
   {
@@ -44,85 +44,85 @@
   {
     "key": "B2W2_messages_common_0379_0007",
     "original": "ぼうけんを　はじめたとき",
-    "translation": "开始冒险的时间",
+    "translation": "开始冒险的日期",
     "index": 7
   },
   {
     "key": "B2W2_messages_common_0379_0008",
     "original": "はじめての　でんどういり",
-    "translation": "第一次进入殿堂",
+    "translation": "初次登入名人堂",
     "index": 8
   },
   {
     "key": "B2W2_messages_common_0379_0009",
     "original": "つうしん　かいすう",
-    "translation": "通信次数",
+    "translation": "连接次数",
     "index": 9
   },
   {
     "key": "B2W2_messages_common_0379_0010",
     "original": "つうしん　たいせん",
-    "translation": "通信对战",
+    "translation": "连接对战",
     "index": 10
   },
   {
     "key": "B2W2_messages_common_0379_0011",
     "original": "つうしん　たいせん　かち",
-    "translation": "通信对战　胜利",
+    "translation": "连接对战　胜利",
     "index": 11
   },
   {
     "key": "B2W2_messages_common_0379_0012",
     "original": "つうしん　たいせん　まけ",
-    "translation": "通信对战　败北",
+    "translation": "连接对战　败北",
     "index": 12
   },
   {
     "key": "B2W2_messages_common_0379_0013",
     "original": "つうしん　こうかん",
-    "translation": "通信交换",
+    "translation": "连接交换",
     "index": 13
   },
   {
     "key": "B2W2_messages_common_0379_0014",
     "original": "とびだしてきた　ポケモンの　かず",
-    "translation": "邂逅的野生宝可梦的数量",
+    "translation": "草丛中出现的宝可梦数",
     "index": 14
   },
   {
     "key": "B2W2_messages_common_0379_0015",
     "original": "トレーナーと　めが　あった　かいすう",
-    "translation": "和训练家对战过的次数",
+    "translation": "和训练家四目相对的次数",
     "index": 15
   },
   {
     "key": "B2W2_messages_common_0379_0016",
     "original": "すれちがった　にんずう",
-    "translation": "瞬缘通信过的人数",
+    "translation": "瞬缘连接过的人数",
     "index": 16
   },
   {
     "key": "B2W2_messages_common_0379_0017",
     "original": "フィーリングチェック",
-    "translation": "相性测试",
+    "translation": "默契测试",
     "index": 17
   },
   {
     "key": "B2W2_messages_common_0379_0018",
     "original": "つかえる　デルパワー",
-    "translation": "使用的传递之力",
+    "translation": "使用的释出之力",
     "index": 18
   },
   {
     "key": "B2W2_messages_common_0379_0019",
     "original": "ミュージカル　さんか　かいすう",
-    "translation": "音乐剧　参加次数",
+    "translation": "参加音乐剧的次数",
     "index": 19
   },
   {
     "key": "B2W2_messages_common_0379_0020",
     "original": "ポケシフター　ハイスコア",
-    "translation": "宝可梦传送装置　最高分数",
+    "translation": "宝可梦传送　最高分数",
     "index": 20
   },
   {
@@ -188,25 +188,25 @@
   {
     "key": "B2W2_messages_common_0379_0031",
     "original": "タッチで　めくる",
-    "translation": "点击进行翻页",
+    "translation": "点击翻页",
     "index": 31
   },
   {
     "key": "B2W2_messages_common_0379_0032",
     "original": "サインを　かく",
-    "translation": "写下个人签名",
+    "translation": "签名",
     "index": 32
   },
   {
     "key": "B2W2_messages_common_0379_0033",
     "original": "トレーナーカードに\nサインを　かきますか？",
-    "translation": "要在训练家卡片上\n写下个人签名吗？",
+    "translation": "要在训练家卡上签名吗？",
     "index": 33
   },
   {
     "key": "B2W2_messages_common_0379_0034",
     "original": "いま　かかれている　サインは\nきえますが　よろしいですか？",
-    "translation": "现在已经写好的签名会消失，\n请问您确定吗？",
+    "translation": "原先的签名将被替换，\n可以吗？",
     "index": 34
   },
   {
@@ -368,7 +368,7 @@
   {
     "key": "B2W2_messages_common_0379_0061",
     "original": "[0206,0000]円",
-    "translation": "[0206,0000]元",
+    "translation": "$[0206,0000]",
     "index": 61
   },
   {
@@ -398,7 +398,7 @@
   {
     "key": "B2W2_messages_common_0379_0066",
     "original": "しんりを　もとめる　もの",
-    "translation": "寻求真理的人",
+    "translation": "寻求真理之人",
     "index": 66
   },
   {
@@ -416,7 +416,7 @@
   {
     "key": "B2W2_messages_common_0379_0069",
     "original": "ポイズンライフ　ポイズンライブ！",
-    "translation": "带毒的ｌｉｆｅ，带毒的ｌｉｖｅ！",
+    "translation": "毒奏吾命，毒奏舞台！",
     "index": 69
   },
   {
@@ -428,31 +428,31 @@
   {
     "key": "B2W2_messages_common_0379_0071",
     "original": "ヒウンシティ　ジムリーダー\nアーティ",
-    "translation": "飞云市　道馆馆主\n亚堤",
+    "translation": "飞云市道馆馆主\n亚堤",
     "index": 71
   },
   {
     "key": "B2W2_messages_common_0379_0072",
     "original": "モスト　インセクト　アーティスト",
-    "translation": "伟大的昆虫艺术家",
+    "translation": "最强昆虫艺术家",
     "index": 72
   },
   {
     "key": "B2W2_messages_common_0379_0073",
     "original": "あー　そーだねー　キミ\nむしポケモン　つかいなよ",
-    "translation": "啊……对了，\n你也来用虫系宝可梦吧。",
+    "translation": "啊……对了，\n你也来用虫属性宝可梦吧。",
     "index": 73
   },
   {
     "key": "B2W2_messages_common_0379_0074",
     "original": "ライモンシティ　ジムリーダー\nカミツレ",
-    "translation": "雷文市　道馆馆主\n小菊儿",
+    "translation": "雷文市道馆馆主\n小菊儿",
     "index": 74
   },
   {
     "key": "B2W2_messages_common_0379_0075",
     "original": "シャイニング　ビューティ",
-    "translation": "闪耀的美人",
+    "translation": "闪亮美人",
     "index": 75
   },
   {
@@ -464,13 +464,13 @@
   {
     "key": "B2W2_messages_common_0379_0077",
     "original": "ホドモエシティ　ジムリーダー\nヤーコン",
-    "translation": "帆巴市　道馆馆主\n菊老大",
+    "translation": "帆巴市道馆馆主\n菊老大",
     "index": 77
   },
   {
     "key": "B2W2_messages_common_0379_0078",
     "original": "アンダーグラウンド　ボス",
-    "translation": "地下的老大",
+    "translation": "地下老大",
     "index": 78
   },
   {
@@ -482,13 +482,13 @@
   {
     "key": "B2W2_messages_common_0379_0080",
     "original": "フキヨセシティ　ジムリーダー\nフウロ",
-    "translation": "吹寄市　道馆馆主\n风露",
+    "translation": "吹寄市道馆馆主\n风露",
     "index": 80
   },
   {
     "key": "B2W2_messages_common_0379_0081",
     "original": "おおぞらの　ぶっとびガール",
-    "translation": "天空飞翔之女孩",
+    "translation": "翱翔天际的女孩",
     "index": 81
   },
   {
@@ -500,13 +500,13 @@
   {
     "key": "B2W2_messages_common_0379_0083",
     "original": "ソウリュウシティ　ジムリーダー\nシャガ",
-    "translation": "双龙市　道馆馆主\n夏卡",
+    "translation": "双龙市道馆馆主\n夏卡",
     "index": 83
   },
   {
     "key": "B2W2_messages_common_0379_0084",
     "original": "スパルタン　メイヤー",
-    "translation": "斯巴达市长",
+    "translation": "朴实刚强的市长",
     "index": 84
   },
   {
@@ -524,7 +524,7 @@
   {
     "key": "B2W2_messages_common_0379_0087",
     "original": "うみよりも　うみな　おとこ！",
-    "translation": "比大海还大海的男人！",
+    "translation": "比大海还要大海的男人！",
     "index": 87
   },
   {
@@ -542,7 +542,7 @@
   {
     "key": "B2W2_messages_common_0379_0090",
     "original": "ひとからもらった　レベル２０までの\nポケモンが　いうことをきいてくれる",
-    "translation": "能够让从别人那里得到的２０级以下\n的宝可梦听从自己的指挥",
+    "translation": "能够让从别人那里得到的２０级以下的\n宝可梦听从自己的指挥。",
     "index": 90
   },
   {
@@ -560,7 +560,7 @@
   {
     "key": "B2W2_messages_common_0379_0093",
     "original": "ひとからもらった　レベル３０までの\nポケモンが　いうことをきいてくれる",
-    "translation": "能够让从别人那里得到的３０级以下\n的宝可梦听从自己的指挥",
+    "translation": "能够让从别人那里得到的３０级以下的\n宝可梦听从自己的指挥。",
     "index": 93
   },
   {
@@ -578,7 +578,7 @@
   {
     "key": "B2W2_messages_common_0379_0096",
     "original": "ひとからもらった　レベル４０までの\nポケモンが　いうことをきいてくれる",
-    "translation": "能够让从别人那里得到的４０级以下\n的宝可梦听从自己的指挥",
+    "translation": "能够让从别人那里得到的４０级以下的\n宝可梦听从自己的指挥。",
     "index": 96
   },
   {
@@ -596,7 +596,7 @@
   {
     "key": "B2W2_messages_common_0379_0099",
     "original": "ひとからもらった　レベル５０までの\nポケモンが　いうことをきいてくれる",
-    "translation": "能够让从别人那里得到的５０级以下\n的宝可梦听从自己的指挥",
+    "translation": "能够让从别人那里得到的５０级以下的\n宝可梦听从自己的指挥。",
     "index": 99
   },
   {
@@ -614,7 +614,7 @@
   {
     "key": "B2W2_messages_common_0379_0102",
     "original": "ひとからもらった　レベル６０までの\nポケモンが　いうことをきいてくれる",
-    "translation": "能够让从别人那里得到的６０级以下\n的宝可梦听从自己的指挥",
+    "translation": "能够让从别人那里得到的６０级以下的\n宝可梦听从自己的指挥。",
     "index": 102
   },
   {
@@ -632,7 +632,7 @@
   {
     "key": "B2W2_messages_common_0379_0105",
     "original": "ひとからもらった　レベル７０までの\nポケモンが　いうことをきいてくれる",
-    "translation": "能够让从别人那里得到的７０级以下\n的宝可梦听从自己的指挥",
+    "translation": "能够让从别人那里得到的７０级以下的\n宝可梦听从自己的指挥。",
     "index": 105
   },
   {
@@ -650,7 +650,7 @@
   {
     "key": "B2W2_messages_common_0379_0108",
     "original": "ひとからもらった　レベル８０までの\nポケモンが　いうことをきいてくれる",
-    "translation": "能够让从别人那里得到的８０级以下\n的宝可梦听从自己的指挥",
+    "translation": "能够让从别人那里得到的８０级以下的\n宝可梦听从自己的指挥。",
     "index": 108
   },
   {
@@ -668,7 +668,7 @@
   {
     "key": "B2W2_messages_common_0379_0111",
     "original": "ひとからもらった　すべての\nポケモンが　いうことをきいてくれる",
-    "translation": "能够让从别人那里得到的任意等级\n的宝可梦听从自己的指挥",
+    "translation": "能够让从别人那里得到的任意等级的\n宝可梦听从自己的指挥。",
     "index": 111
   },
   {

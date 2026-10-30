@@ -2,37 +2,37 @@
   {
     "key": "BW_messages_script_0122_0000",
     "original": "ナンデヤ『はぁーい\nこちらへ　どうぞ～！\\f\n",
-    "translation": "甚玛：嗨！\n请往这边～！\\f\n",
+    "translation": "甚玛：你好！\n这边请！\\f\n",
     "index": 0
   },
   {
     "key": "BW_messages_script_0122_0001",
     "original": "ナンデヤ『わくわく　ドキドキ！\nクイズで　ハップン！\\f\nきょうの　チャレンジャーは\nこの　かた　でーす！\\f\n",
-    "translation": "甚玛：兴奋不已，心跳不止！\n激情智力问答！\\f\n今天的挑战者是\n这ー位！\\f\n",
+    "translation": "甚玛：好激动好激动！\n激动问答！\n今天的挑战者是\n这位！\\f\n",
     "index": 1
   },
   {
     "key": "BW_messages_script_0122_0002",
     "original": "ワカルデ『はーい　ようこそ！\\f\nクイズで　ハップン！　の\nはじまり　だよ！\\f\nどんどん　あてて\nはっぷん　しちゃおう！\\f\nさっそく　もんだいだ！\\f\n",
-    "translation": "芝稻：嗨ーー欢迎来到！\\f\n激情智力问答！\n开始了哦！\\f\n让我们激情地\n全力答题吧！\\f\n事不宜迟，开始提问！\\f\n",
+    "translation": "芝稻：欢迎！\\f\n激动问答！\n开始！\\f\n不断地答对问题，\n兴奋起来吧！\\f\n那么，提问！\\f\n",
     "index": 2
   },
   {
     "key": "BW_messages_script_0122_0003",
     "original": "セヤナ『がんばってーっ！\\f\n",
-    "translation": "兑押：加油哦ーー！\\f\n",
+    "translation": "兑押：加油！\\f\n",
     "index": 3
   },
   {
     "key": "BW_messages_script_0122_0004",
     "original": "ワカルデ『もんだい！\\f\n",
-    "translation": "芝稻：请问！\\f\n",
+    "translation": "芝稻：提问！\\f\n",
     "index": 4
   },
   {
     "key": "BW_messages_script_0122_0005",
     "original": "ナンデヤ『まあっ！\nすごく　むずかしい　じゃない！\\r\nこんなの　とけるのかしら？\\f\n",
-    "translation": "甚玛：哎呀！\n这个问题很困难吧！\\r\n你能解开这个难题吗？\\f\n",
+    "translation": "甚玛：啊！\n这也太难了吧！\\r\n这能答得上来吗？\\f\n",
     "index": 5
   },
   {
@@ -44,307 +44,307 @@
   {
     "key": "BW_messages_script_0122_0007",
     "original": "ワカルデ『おおっと　きゃくせきから\nヒントの　さいそくだあ！\\f\n",
-    "translation": "芝稻：嚯哦，是来自观众席的\n提示！\\f\n",
+    "translation": "芝稻：哦哦，观众席\n有人催促提示！\\f\n",
     "index": 7
   },
   {
     "key": "BW_messages_script_0122_0008",
     "original": "ナンデヤ『オーケー\nじゃあ　ヒント　いうわよ！\\f\n",
-    "translation": "甚玛：ＯＫ！\n那么我要给出提示了哦！\\f\n",
+    "translation": "甚玛：ＯＫ，\n那么给出提示！\\f\n",
     "index": 8
   },
   {
     "key": "BW_messages_script_0122_0009",
     "original": "ワカルデ『あー　これは\nいい　ヒント　だねえ\\f\nでは　チャレンジャー　こたえて！\\f\n",
-    "translation": "芝稻：啊ーー这是个\n不错的提示呢。\\f\n那么挑战者，请给出答案！\\f\n",
+    "translation": "芝稻：啊，这可真是\n好提示啊。\\f\n那么，挑战者，回答！\\f\n",
     "index": 9
   },
   {
     "key": "BW_messages_script_0122_0010",
     "original": "ワカルデ『わあーぉっ！\nだい・せい・かーい！\\f\n",
-    "translation": "芝稻：哇哦！\n完ーー全ーー正ーー确！\\f\n",
+    "translation": "芝稻：哇！\n回・答・正・确！\\f\n",
     "index": 10
   },
   {
     "key": "BW_messages_script_0122_0011",
     "original": "ナンデヤ『グレイト！　すごいわ！\\f\n",
-    "translation": "甚玛：Ｇｒｅａｔ！真厉害呀！\\f\n",
+    "translation": "甚玛：棒！好厉害啊！\\f\n",
     "index": 11
   },
   {
     "key": "BW_messages_script_0122_0012",
     "original": "セヤナ『ヒュー　ヒュー！\nナイス　ガンバ！\\f\n",
-    "translation": "兑押：咻咻！\n加油加油！\\f\n",
+    "translation": "兑押：咻咻！\n不错不错！\\f\n",
     "index": 12
   },
   {
     "key": "BW_messages_script_0122_0013",
     "original": "ワカルデ『おめでとう！\\f\nさあー　しょうひんの\nどくけし　です！\\f\n",
-    "translation": "芝稻：恭喜！\\f\n这是奖品\n解毒药！\\f\n",
+    "translation": "芝稻：恭喜！\\f\n那么，给你奖品\n解毒药！\\f\n",
     "index": 13
   },
   {
     "key": "BW_messages_script_0122_0014",
     "original": "ワカルデ『ああーっと\nざんねん！　ふせいかい　だあっ！\\f\n",
-    "translation": "芝稻：啊ーー\n真遗憾！回答错误！\\f\n",
+    "translation": "芝稻：啊啊，\n很遗憾！回答错误！\\f\n",
     "index": 14
   },
   {
     "key": "BW_messages_script_0122_0015",
     "original": "ナンデヤ『オーゥ……　なんてこと！\\f\n",
-    "translation": "甚玛：哦……这真是……！\\f\n",
+    "translation": "甚玛：哦……怎么会这样！\\f\n",
     "index": 15
   },
   {
     "key": "BW_messages_script_0122_0016",
     "original": "セヤナ『ナイス　ガンバ！\nナイガン！　ナイガン！\\f\n",
-    "translation": "兑押：加油！加油！\n加油！加油！\\f\n",
+    "translation": "兑押：不错！\n非常非常不错！！\\f\n",
     "index": 16
   },
   {
     "key": "BW_messages_script_0122_0017",
     "original": "ワカルデ『そうだね　ナイガンだ！\\f\nさあ……　きねんひんの\nまひなおし　です！\\f\n",
-    "translation": "芝稻：嗯，你已经很努力了！\\f\n那么……这是纪念品\n解麻药！\\f\n",
+    "translation": "芝稻：对了！\\f\n那么……纪念品\n解麻药给你！\\f\n",
     "index": 17
   },
   {
     "key": "BW_messages_script_0122_0018",
     "original": "ナンデヤ『わくわく　ドキドキ！\nクイズで　ハップン！\\r\nまた　あした　おあいしましょうー！",
-    "translation": "甚玛：兴奋不已，心跳不止！\n激情智力问答！\\r\n明天再见吧！",
+    "translation": "甚玛：好激动好激动！\n激动问答！\\r\n我们明天再见吧！",
     "index": 18
   },
   {
     "key": "BW_messages_script_0122_0019",
     "original": "ワカルデ『クイズばんぐみ　すきかい？",
-    "translation": "芝稻：喜欢智力问答节目吗？",
+    "translation": "芝稻：你喜欢问答节目吗？",
     "index": 19
   },
   {
     "key": "BW_messages_script_0122_0020",
     "original": "ナンデヤ『はやく　テレビに　でたいわ！",
-    "translation": "甚玛：真希望能早日上电视啊！",
+    "translation": "年底呀：我想快点上电视！",
     "index": 20
   },
   {
     "key": "BW_messages_script_0122_0021",
     "original": "セヤナ『ナイガーン！",
-    "translation": "兑押：加油！",
+    "translation": "兑押：回答正确！",
     "index": 21
   },
   {
     "key": "BW_messages_script_0122_0022",
     "original": "ポケットモンスターは\nちぢめて　なんと　いうかな？\\f\n",
-    "translation": "精灵宝可梦的简称\n是什么呢？\\f\n",
+    "translation": "ＰＯＫＥＭＯＮ的\n中文叫什么？\\f\n",
     "index": 22
   },
   {
     "key": "BW_messages_script_0122_0023",
     "original": "おいわい　する　ときに\nいう　ことばと　いえば？\\f\n",
-    "translation": "祝贺的时候，\n应该说什么呢？\\f\n",
+    "translation": "庆祝的时候说的话\n叫什么？\\f\n",
     "index": 23
   },
   {
     "key": "BW_messages_script_0122_0024",
     "original": "アナログの　はんたいは\nなにかな？\\f\n",
-    "translation": "指针的反义词是什么呢？\\f\n",
+    "translation": "模拟的反义词是什么？\\f\n",
     "index": 24
   },
   {
     "key": "BW_messages_script_0122_0025",
     "original": "かいものを　するとき\nなにを　はらうの　かな？\\f\n",
-    "translation": "买东西的时候，\n要付什么？\\f\n",
+    "translation": "买东西的时候\n要付什么？\\f\n",
     "index": 25
   },
   {
     "key": "BW_messages_script_0122_0026",
     "original": "ブラブラ　を\nさかさに　いうと？\\f\n",
-    "translation": "我我卿卿\n反过来怎么说？\\f\n",
+    "translation": "爱恋倒过来\n是什么？\\f\n",
     "index": 26
   },
   {
     "key": "BW_messages_script_0122_0027",
     "original": "おとうさんの　おとうとを\nなんと　よぶかな？\\f\n",
-    "translation": "怎么称呼\n爸爸的弟弟呢？\\f\n",
+    "translation": "父亲的弟弟\n应该称呼什么？\\f\n",
     "index": 27
   },
   {
     "key": "BW_messages_script_0122_0028",
     "original": "がっこうで　べんきょうを\nおしえてくれる　ひとは　だれかな？\\f\n",
-    "translation": "在学校\n教大家学习的人是谁？\\f\n",
+    "translation": "在学校里\n教书的人是谁？\\f\n",
     "index": 28
   },
   {
     "key": "BW_messages_script_0122_0029",
     "original": "ポケモンに　もたせられるのは\nメールと　カメール\\r\nどちら？\\f\n",
-    "translation": "宝可梦可以携带的东西\n是邮件\\r\n还是照相机呢？\\f\n",
+    "translation": "宝可梦能带在身上的是\n邮件还是\\r\n邮箱呢？\\f\n",
     "index": 29
   },
   {
     "key": "BW_messages_script_0122_0030",
     "original": "ペダルを　こいで\nすすむ　のりものは　なにかな？\\f\n",
-    "translation": "踏着踏板\n前进的交通工具是什么？\\f\n",
+    "translation": "踩着踏板前进的\n交通工具是什么？\\f\n",
     "index": 30
   },
   {
     "key": "BW_messages_script_0122_0031",
     "original": "ポケモン　２たい２で　たたかうのは\nなんと　いうかな？\\f\n",
-    "translation": "宝可梦二对二的对战\n称为什么呢？\\f\n",
+    "translation": "宝可梦二对二战斗\n叫什么？\\f\n",
     "index": 31
   },
   {
     "key": "BW_messages_script_0122_0032",
     "original": "しゃしんを　とる　ときに\nつかう　どうぐは？\\f\n",
-    "translation": "拍照片的时候，\n使用的物品是？\\f\n",
+    "translation": "拍照的时候用到\n什么道具？\\f\n",
     "index": 32
   },
   {
     "key": "BW_messages_script_0122_0033",
     "original": "からだを　あらうために\nはいる　ところは　どこ？\\f\n",
-    "translation": "为了清洁身体\n而进入的地方是哪里？\\f\n",
+    "translation": "洗身体的时候\n要进什么地方？\\f\n",
     "index": 33
   },
   {
     "key": "BW_messages_script_0122_0034",
     "original": "ポケモンを　かいふく　して\nくれる　しせつは　どこかな？\\f\n",
-    "translation": "可以给宝可梦治疗的\n设施是哪里呢？\\f\n",
+    "translation": "回复宝可梦的设施\n在哪里？\\f\n",
     "index": 34
   },
   {
     "key": "BW_messages_script_0122_0035",
     "original": "タウリンを　つかうと\nどの　のうりょくが　あがるかな？\\f\n",
-    "translation": "使用攻击增强剂的话，\n哪项能力会上升呢？\\f\n",
+    "translation": "使用攻击增强剂\n什么能力会提升？\\f\n",
     "index": 35
   },
   {
     "key": "BW_messages_script_0122_0036",
     "original": "きせつに　よって　すがたがかわる\nしんかまえの　ポケモンは　なに？\\f\n",
-    "translation": "进化前，根据季节会改变成\n不同形态的宝可梦是？\\f\n",
+    "translation": "随着季节变化，样子也会变化的\n进化前的宝可梦是什么？\\f\n",
     "index": 36
   },
   {
     "key": "BW_messages_script_0122_0037",
     "original": "たてがみから　でんきを　だす\nたいでんポケモンは　なにかな？\\f\n",
-    "translation": "从鬃毛放出电气的\n放电宝可梦是什么？\\f\n",
+    "translation": "从鬃毛那儿放电的\n带电宝可梦是什么？\\f\n",
     "index": 37
   },
   {
     "key": "BW_messages_script_0122_0038",
     "original": "はぐるまが　ふたつの\nポケモンは　なにかな？\\f\n",
-    "translation": "有两个齿轮的\n宝可梦是哪只？\\f\n",
+    "translation": "两个齿轮的\n宝可梦是什么？\\f\n",
     "index": 38
   },
   {
     "key": "BW_messages_script_0122_0039",
     "original": "おおきな　みみの\nモモンガポケモンって　なにかな？\\f\n",
-    "translation": "有大耳朵的\n飞鼠宝可梦是哪只？\\f\n",
+    "translation": "有大耳朵的\n飞鼠宝可梦是什么？\\f\n",
     "index": 39
   },
   {
     "key": "BW_messages_script_0122_0040",
     "original": "くっつきポケモンって\nなんの　ことかな？\\f\n",
-    "translation": "附着宝可梦\n是什么呢？\\f\n",
+    "translation": "黏着宝可梦\n是什么？\\f\n",
     "index": 40
   },
   {
     "key": "BW_messages_script_0122_0041",
     "original": "のばとポケモン　と\nいえば　なにかな？\\f\n",
-    "translation": "野鸽宝可梦\n指的是谁呢？\\f\n",
+    "translation": "说起野鸽宝可梦\n会是什么呢？\\f\n",
     "index": 41
   },
   {
     "key": "BW_messages_script_0122_0042",
     "original": "あたまに　はっぱが　はえた\nくさざるポケモンと　いえば？\\f\n",
-    "translation": "头上长着叶子的\n草猴宝可梦是？\\f\n",
+    "translation": "头上有一片树叶的\n草猴宝可梦是什么？\\f\n",
     "index": 42
   },
   {
     "key": "BW_messages_script_0122_0043",
     "original": "みみが　よく　きこえる\nヒヤリングポケモンと　いえば？\\f\n",
-    "translation": "耳朵很好的\n听力宝可梦是？\\f\n",
+    "translation": "耳朵很好的\n听力宝可梦是什么？\\f\n",
     "index": 43
   },
   {
     "key": "BW_messages_script_0122_0044",
     "original": "かんおけポケモンって\nどの　ポケモンの　ことかな？\\f\n",
-    "translation": "棺材宝可梦\n指的是宝可梦呢？\\f\n",
+    "translation": "棺木宝可梦\n是哪一只？\\f\n",
     "index": 44
   },
   {
     "key": "BW_messages_script_0122_0045",
     "original": "コロモリは　しんかすると\nなにに　なるかな？\\f\n",
-    "translation": "滚滚蝙蝠进化\n会变成什么呢？\\f\n",
+    "translation": "滚滚蝙蝠进化后\n变成什么？\\f\n",
     "index": 45
   },
   {
     "key": "BW_messages_script_0122_0046",
     "original": "ダルマッカは　しんかすると\nなにに　なるかな？\\f\n",
-    "translation": "火红不倒翁进化\n会变成什么呢？\\f\n",
+    "translation": "火红不倒翁进化后\n变成什么？\\f\n",
     "index": 46
   },
   {
     "key": "BW_messages_script_0122_0047",
     "original": "よわっている　ポケモンを\nひれで　つつんでくれる\\r\nかいほうポケモンって　なにかな？\\f\n",
-    "translation": "能把虚弱的宝可梦\n用鳍包起来的看护宝可梦是什么呢？\\f\n",
+    "translation": "用鳍包住\n虚弱宝可梦的\\r\n看护宝可梦是什么？\\f\n",
     "index": 47
   },
   {
     "key": "BW_messages_script_0122_0048",
     "original": "ゆめうつつポケモン　と\nいえば　なにかな？\\f\n",
-    "translation": "半梦半醒的宝可梦\n是谁呢？\\f\n",
+    "translation": "梦境宝可梦\n是什么？\\f\n",
     "index": 48
   },
   {
     "key": "BW_messages_script_0122_0049",
     "original": "しろい　つばさが　うつくしい\nしらとりポケモンは　なにかな？\\f\n",
-    "translation": "拥有漂亮而洁白的翅膀的\n白鸟宝可梦是什么呢？\\f\n",
+    "translation": "拥有白色翅膀的\n美丽白鸟宝可梦是什么？\\f\n",
     "index": 49
   },
   {
     "key": "BW_messages_script_0122_0050",
     "original": "どろの　なかに　かくれている\nトラップポケモンって　なにかな？\\f\n",
-    "translation": "隐藏在泥中陷阱里的\n宝可梦是什么呢？\\f\n",
+    "translation": "藏在泥土中的\n宝可梦是什么？\\f\n",
     "index": 50
   },
   {
     "key": "BW_messages_script_0122_0051",
     "original": "ポケモンに　のって　みずの　うえを\nすすむ　わざは　なにかな？\\f\n",
-    "translation": "乘坐宝可梦在水中前进的招式\n是什么呢？\\f\n",
+    "translation": "坐着宝可梦在水上\n前进的招式是什么？\\f\n",
     "index": 51
   },
   {
     "key": "BW_messages_script_0122_0052",
     "original": "きょうは　なんのひ　かな？\\f\n",
-    "translation": "今天是什么日子呢？\\f\n",
+    "translation": "今天是什么日子？\\f\n",
     "index": 52
   },
   {
     "key": "BW_messages_script_0122_0053",
     "original": "ヒント！\nケモンス　では　ありません！\\f\n",
-    "translation": "提示！\n不是精宝可！\\f\n",
+    "translation": "提示！\n不是数码宝贝！\\f\n",
     "index": 53
   },
   {
     "key": "BW_messages_script_0122_0054",
     "original": "ヒント！\nめでたいです！\\f\n",
-    "translation": "提示！\n可喜可贺！\\f\n",
+    "translation": "提示！\n可喜可贺什么的！\\f\n",
     "index": 54
   },
   {
     "key": "BW_messages_script_0122_0055",
     "original": "ヒント！\nグロナア　とか　じゃ　ない！\\f\n",
-    "translation": "提示！\n不是针指！\\f\n",
+    "translation": "提示！\n不是拟模！\\f\n",
     "index": 55
   },
   {
     "key": "BW_messages_script_0122_0056",
     "original": "ヒント！\nおさいふに　はいっています！\\f\n",
-    "translation": "提示！\n放在钱包里！\\f\n",
+    "translation": "提示！\n钱包里的！\\f\n",
     "index": 56
   },
   {
     "key": "BW_messages_script_0122_0057",
     "original": "ヒント！\nラ　から　はじまります！\\f\n",
-    "translation": "提示！\n是卿字开头！\\f\n",
+    "translation": "提示！\n恋打头的！\\f\n",
     "index": 57
   },
   {
@@ -356,49 +356,49 @@
   {
     "key": "BW_messages_script_0122_0059",
     "original": "ヒント！\nおとなの　ひとです！\\f\n",
-    "translation": "提示！\n是个大人！\\f\n",
+    "translation": "提示！\n是大人！\\f\n",
     "index": 59
   },
   {
     "key": "BW_messages_script_0122_0060",
     "original": "ヒント！\nカメールでは　ありません！\\f\n",
-    "translation": "提示！\n不是照相机！\\f\n",
+    "translation": "提示！\n不是邮箱！\\f\n",
     "index": 60
   },
   {
     "key": "BW_messages_script_0122_0061",
     "original": "ヒント！\nタイヤは　２つ！\\f\n",
-    "translation": "提示！\n有两个轮胎！\\f\n",
+    "translation": "提示！\n有两个轮子！\\f\n",
     "index": 61
   },
   {
     "key": "BW_messages_script_0122_0062",
     "original": "ヒント！\n１たい１　なら　シングルです！\\f\n",
-    "translation": "提示！\n１对１称作单打对战！\\f\n",
+    "translation": "提示！\n一对一的话是单人！\\f\n",
     "index": 62
   },
   {
     "key": "BW_messages_script_0122_0063",
     "original": "ヒント！\nはい　チーズ！　みたいな！\\f\n",
-    "translation": "提示！\n嗨ーー茄子！\\f\n",
+    "translation": "提示！\n茄子！什么的。\\f\n",
     "index": 63
   },
   {
     "key": "BW_messages_script_0122_0064",
     "original": "ヒント！\nだいどころ　だと　すこし　せまい！\\f\n",
-    "translation": "提示！\n在厨房会有点窄！\\f\n",
+    "translation": "提示！\n厨房就有点太小了！\\f\n",
     "index": 64
   },
   {
     "key": "BW_messages_script_0122_0065",
     "original": "ヒント！\nコンビニ　では　ありません！\\f\n",
-    "translation": "提示！\n不是便利店！\\f\n",
+    "translation": "提示！\n不是商店！\\f\n",
     "index": 65
   },
   {
     "key": "BW_messages_script_0122_0066",
     "original": "ヒント！\nうつくしさ　では　ありません！\\f\n",
-    "translation": "提示！\n不是美丽度！\\f\n",
+    "translation": "提示！\n不是美丽！\\f\n",
     "index": 66
   },
   {
@@ -416,37 +416,37 @@
   {
     "key": "BW_messages_script_0122_0069",
     "original": "ヒント！\nでんきいしのほらあなに　います！\\f\n",
-    "translation": "提示！\n在电石洞穴！\\f\n",
+    "translation": "提示！\n在电气石洞穴！\\f\n",
     "index": 69
   },
   {
     "key": "BW_messages_script_0122_0070",
     "original": "ヒント！\nタイプの　ひとつは\\r\nひこうタイプ　です！\\f\n",
-    "translation": "提示！\n有一个属性是\\r\n飞行属性！\\f\n",
+    "translation": "提示！\n其中一种属性是\\r\n飞行属性！\\f\n",
     "index": 70
   },
   {
     "key": "BW_messages_script_0122_0071",
     "original": "ヒント！\nすごく　ちいさい　ポケモンです！\\f\n",
-    "translation": "提示！\n是很小的宝可梦！\\f\n",
+    "translation": "提示！\n是非常小的宝可梦！\\f\n",
     "index": 71
   },
   {
     "key": "BW_messages_script_0122_0072",
     "original": "ヒント！\nおもさは　１５キロ　くらい！\\f\n",
-    "translation": "提示！\n体重大概１５千克！\\f\n",
+    "translation": "提示！\n重量有十五千克！\\f\n",
     "index": 72
   },
   {
     "key": "BW_messages_script_0122_0073",
     "original": "ヒント！\nタネとか　カメとかでは　ありません！\\f\n",
-    "translation": "提示！\n不是种子，乌龟之类的！\\f\n",
+    "translation": "提示！\n不是种子也不是龟！\\f\n",
     "index": 73
   },
   {
     "key": "BW_messages_script_0122_0074",
     "original": "ヒント！\nあなたは　せいかい　しますよ！\\r\nたぶんね！\\f\n",
-    "translation": "提示！\n你的答案是正确的哦\\r\n差不多吧！\\f\n",
+    "translation": "提示！\n你回答正确了！\\r\n大概！\\f\n",
     "index": 74
   },
   {
@@ -458,7 +458,7 @@
   {
     "key": "BW_messages_script_0122_0076",
     "original": "ヒント！\nハートが　チャームポイント！\\f\n",
-    "translation": "提示！\n心是它的魅力点！\\f\n",
+    "translation": "提示！\n心是最有魅力的地方！\\f\n",
     "index": 76
   },
   {
@@ -476,13 +476,13 @@
   {
     "key": "BW_messages_script_0122_0079",
     "original": "ヒント！\nゆめくいポケモン　が\\r\nしんか　した　ポケモンです！\\f\n",
-    "translation": "提示！\n它是食梦宝可梦\\r\n进化后的宝可梦！\\f\n",
+    "translation": "提示！\n是食梦宝可梦的\\r\n进化！\\f\n",
     "index": 79
   },
   {
     "key": "BW_messages_script_0122_0080",
     "original": "ヒント！\nその　いすに　すわんな！\\f\n",
-    "translation": "提示！\n我只能给你五天额度！\\f\n",
+    "translation": "提示！\n别坐那椅子上！\\f\n",
     "index": 80
   },
   {
@@ -494,7 +494,7 @@
   {
     "key": "BW_messages_script_0122_0082",
     "original": "ヒント！\nそらは　とびません！\\f\n",
-    "translation": "提示！\n不会飞！\\f\n",
+    "translation": "提示！\n不是飞的！\\f\n",
     "index": 82
   },
   {

@@ -2,7 +2,7 @@
   {
     "key": "BW_messages_script_0080_0000",
     "original": "ただいま　[0203,0000]れんしょう！\\f\n\nつぎは　[0200,0001]りょうめと　なります\nたいせんを　つづけますか？",
-    "translation": "现在是[0203,0000]连胜！\\f\n\n接下来是第[0200,0001]辆，\n继续对战吗？",
+    "translation": "目前是[0203,0000]连胜！\\f\n\n接下来是第[0200,0001]车厢，\n要继续对战吗？",
     "index": 0
   },
   {
@@ -26,31 +26,31 @@
   {
     "key": "BW_messages_script_0080_0004",
     "original": "リタイア",
-    "translation": "放弃",
+    "translation": "退出",
     "index": 4
   },
   {
     "key": "BW_messages_script_0080_0005",
     "original": "ちょうせんを　ちゅうし　しますか？",
-    "translation": "要中止挑战吗？",
+    "translation": "要结束挑战吗？",
     "index": 5
   },
   {
     "key": "BW_messages_script_0080_0006",
     "original": "レポートを　かいて\nちゅうだん　しますか？",
-    "translation": "要中断以保存记录吗？",
+    "translation": "要写入记录\n并且暂停吗？",
     "index": 6
   },
   {
     "key": "BW_messages_script_0080_0007",
     "original": "レポートに　かきこんでいます\nでんげんを　きらないでください",
-    "translation": "正在写入记录，\n请不要关闭电源。",
+    "translation": "正在写入记录……\n请勿切断电源。",
     "index": 7
   },
   {
     "key": "BW_messages_script_0080_0008",
     "original": "すでにある　バトルビデオを　けして\nいまの　しょうぶを　きろくしますか？",
-    "translation": "要删除已有的对战录像\n记录现在的对战情况吗？",
+    "translation": "要删除已有的对战视频\n记录现在的战斗情况吗？",
     "index": 8
   },
   {
@@ -62,37 +62,37 @@
   {
     "key": "BW_messages_script_0080_0010",
     "original": "ごあんないする　まえに\nレポートを　かきます",
-    "translation": "为您带路之前，\n请先保存记录。",
+    "translation": "在带您过去之前\n先保存进度。",
     "index": 10
   },
   {
     "key": "BW_messages_script_0080_0011",
     "original": "リタイアが　えらばれたので\nちょうせんを　ちゅうし　します",
-    "translation": "因选择“放弃”\n而中止挑战。",
+    "translation": "因为已经选择“退出”\n中止挑战。",
     "index": 11
   },
   {
     "key": "BW_messages_script_0080_0012",
     "original": "バトルビデオを　きろくちゅうです\nでんげんを　きらないで　ください！",
-    "translation": "正在录制对战录像，\n请不要关闭电源！",
+    "translation": "对战视频保存中，\n请不要切断电源！",
     "index": 12
   },
   {
     "key": "BW_messages_script_0080_0013",
     "original": "[0100,0000]の　たたかいが\nきろく　されました",
-    "translation": "[0100,0000]的对战\n记录完毕。",
+    "translation": "[0100,0000]的战斗情况\n已经被记录下来了。",
     "index": 13
   },
   {
     "key": "BW_messages_script_0080_0014",
     "original": "こんかいの　たたかいを\nバトルビデオに　きろくしますか？",
-    "translation": "是否录制\n本次对战？",
+    "translation": "要保存这次\n战斗的对战视频吗？",
     "index": 14
   },
   {
     "key": "BW_messages_script_0080_0015",
     "original": "つうしん　たいきちゅう",
-    "translation": "正在等待连接。",
+    "translation": "正在等待连接……",
     "index": 15
   },
   {

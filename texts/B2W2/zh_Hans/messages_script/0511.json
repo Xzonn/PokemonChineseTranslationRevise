@@ -2,91 +2,91 @@
   {
     "key": "B2W2_messages_script_0511_0000",
     "original": "えーと……\nわしは　だれ　じゃったっけっか？\\f\n\n……　……　……\n……　……　……\\f\n\nおお　そうじゃ！\nわしは　わすれジイさん　じゃ！\\f\n",
-    "translation": "那个……\n我是谁来着？\\f\n\n………………\n………………\\f\n\n哦哦，对了！\n我是遗忘爷爷！\\f\n",
+    "translation": "那个……\n俺是谁来着？\\f\n\n………………\n………………\\f\n\n哦哦，对了！\n俺是遗忘爷爷哩！\\f\n",
     "index": 0
   },
   {
     "key": "B2W2_messages_script_0511_0001",
     "original": "おぬし　ポケモンの　わざを\nわすれさせに　きたのじゃな？",
-    "translation": "你的宝可梦有什么\n招式要遗忘的吗？",
+    "translation": "你是来让宝可梦忘记招式的呐？",
     "index": 1
   },
   {
     "key": "B2W2_messages_script_0511_0002",
     "original": "どの　ポケモンに　するのじゃ？\\f\n",
-    "translation": "哪个宝可梦呢？\\f\n",
+    "translation": "要选哪只宝可梦哩？\\f\n",
     "index": 2
   },
   {
     "key": "B2W2_messages_script_0511_0003",
     "original": "わざを　わすれさせたく　なったら\nわしのことを　おもいだすのじゃぞ！",
-    "translation": "想忘记招式的话\n就想起我来吧！",
+    "translation": "想要忘记招式，就想起俺来吧！",
     "index": 3
   },
   {
     "key": "B2W2_messages_script_0511_0004",
     "original": "なぬ？　そのポケモンは　ひとつしか\nわざを　おぼえておらんよ？\\f\n",
-    "translation": "什么？你的宝可梦就只有\n这一个招式啊。\\f\n",
+    "translation": "啥？这只宝可梦仅学习了\n一个招式哟？\\f\n",
     "index": 4
   },
   {
     "key": "B2W2_messages_script_0511_0005",
     "original": "なぬ？　それは　タマゴ　じゃからな\nなにも　わざを　おぼえておらんよ……\\f\n",
-    "translation": "什么？这是蛋啊，\n本来也没有招式……\\f\n",
+    "translation": "啥？那是蛋呐。什么\n招式都学不会哟……\\f\n",
     "index": 5
   },
   {
     "key": "B2W2_messages_script_0511_0006",
     "original": "ふむ……　そして\nどの　わざを　わすれさせるのじゃ？\\f\n",
-    "translation": "唔……那你要\n忘记哪个招式呢？\\f\n",
+    "translation": "呼唔……那个，想要\n忘掉哪个招式哩？\\f\n",
     "index": 6
   },
   {
     "key": "B2W2_messages_script_0511_0007",
     "original": "[0107,0000]を\nわすれさせて　よいのじゃな？",
-    "translation": "要忘记\n[0107,0000]吗？",
+    "translation": "是要忘记\n“[0107,0000]”呐？",
     "index": 7
   },
   {
     "key": "B2W2_messages_script_0511_0008",
     "original": "だいせいこう　じゃ！\\f\n\nおぬしの　ポケモンは\n[0107,0000]を　わすれおったぞ！",
-    "translation": "非常成功！\\f\n\n你的宝可梦忘记了\n[0107,0000]！",
+    "translation": "大功告成哩！\\f\n\n你的宝可梦忘记了\n[0107,0000]！",
     "index": 8
   },
   {
     "key": "B2W2_messages_script_0511_0009",
     "original": "[0102,0000]に\nどの　わざを　おぼえさせる？",
-    "translation": "让[0102,0000]\n学会什么招式？",
+    "translation": "让[0102,0000]学习\n哪个招式？",
     "index": 9
   },
   {
     "key": "B2W2_messages_script_0511_0010",
     "original": "[0107,0001]　を\nおぼえさせますか？",
-    "translation": "学[0107,0001]吗？",
+    "translation": "学习[0107,0001]\n这个招式吗？",
     "index": 10
   },
   {
     "key": "B2W2_messages_script_0511_0011",
     "original": "[0102,0000]に　わざを\nおぼえさせるのを　あきらめますか？",
-    "translation": "放弃让[0102,0000]\n学习招式吗？",
+    "translation": "要放弃让[0102,0000]学习招式吗？",
     "index": 11
   },
   {
     "key": "B2W2_messages_script_0511_0012",
     "original": "[0102,0000]は　あたらしく\n[0107,0001]を　おぼえた！",
-    "translation": "[0102,0000]学会了\n[0107,0001]！",
+    "translation": "[0102,0000]\n学会了[0107,0001]！",
     "index": 12
   },
   {
     "key": "B2W2_messages_script_0511_0013",
     "original": "[0102,0000]は　あたらしく\n[0107,0001]を　おぼえたい……\\f\n\nしかし　[0102,0000]は　わざを　４つ\nおぼえるので　せいいっぱいだ！\\f\n\n[0107,0001]の　かわりに\nほかの　わざを　わすれさせますか？",
-    "translation": "[0102,0000]想学\n[0107,0001]……\\f\n\n但是[0102,0000]已经学满了\n４个招式！\\f\n\n为了学[0107,0001]，\n要忘记其他招式吗？",
+    "translation": "[0102,0000]想要学习\n[0107,0001]……\\f\n\n可是，[0102,0000]\n已经学会了４个招式！\\f\n\n为了学习[0107,0001]，\n要忘记其他的招式吗？",
     "index": 13
   },
   {
     "key": "B2W2_messages_script_0511_0014",
     "original": "１[BE02,0014]　２の[BE02,0014]…[BE02,0014]…[BE02,0014]　ポカン！[BE05,0003][BE05,0005]\\f\n\n[0102,0000]は　[0107,0001]の\nつかいかたを　きれいにわすれた！\\f\n\nそして……！\\f\n",
-    "translation": "１[BE02,0014]、２[BE02,0014]…[BE02,0014]…[BE02,0014]完成！[BE05,0003][BE05,0005]\\f\n\n[0102,0000]忘记了[0107,0001]的\n用法！\\f\n\n并且……！\\f\n",
+    "translation": "１[BE02,0014]、２[BE02,0014]…[BE02,0014]…[BE02,0014]空！[BE05,0003][BE05,0005]\\f\n\n[0102,0000]把[0107,0001]的\n使用方法忘得干干净净了！\\f\n\n于是……！\\f\n",
     "index": 14
   },
   {
@@ -98,13 +98,13 @@
   {
     "key": "B2W2_messages_script_0511_0016",
     "original": "それでは……　[0107,0001]を\nおぼえるのを　あきらめますか？",
-    "translation": "那么……放弃让宝可梦\n学[0107,0001]吗？",
+    "translation": "那么……要放弃学习\n[0107,0001]吗？",
     "index": 16
   },
   {
     "key": "B2W2_messages_script_0511_0017",
     "original": "[0102,0000]は　[0107,0001]を\nおぼえずに　おわった！\\f\n",
-    "translation": "[0102,0000]没有学\n[0107,0001]！\\f\n",
+    "translation": "[0102,0000]没有学习\n[0107,0001]就结束了！\\f\n",
     "index": 17
   },
   {
@@ -122,55 +122,55 @@
   {
     "key": "B2W2_messages_script_0511_0020",
     "original": "[0102,0000]に\nどの　わざを　おもいださせる？\\f\n",
-    "translation": "让[0102,0000]\n回忆起哪个招式？？\\f\n",
+    "translation": "让[0102,0000]回忆\n起哪个招式？\\f\n",
     "index": 20
   },
   {
     "key": "B2W2_messages_script_0511_0021",
     "original": "[0107,0001]　を\nおもいだしますか？",
-    "translation": "回忆起\n[0107,0001]吗？",
+    "translation": "要回忆起\n[0107,0001]吗？",
     "index": 21
   },
   {
     "key": "B2W2_messages_script_0511_0022",
     "original": "[0102,0000]に　わざを\nおもいださせるのを　あきらめますか？",
-    "translation": "放弃让[0102,0000]\n回忆起招式吗？",
+    "translation": "要放弃让[0102,0000]\n回忆起招式吗？",
     "index": 22
   },
   {
     "key": "B2W2_messages_script_0511_0023",
     "original": "[0102,0000]は　わすれていた\n[0107,0001]を　おもいだした！\\f\n",
-    "translation": "[0102,0000]想起了忘记的\n[0107,0001]！\\f\n",
+    "translation": "[0102,0000]将已经遗忘的招式\n[0107,0001]回忆起来了！\\f\n",
     "index": 23
   },
   {
     "key": "B2W2_messages_script_0511_0024",
     "original": "[0102,0000]は\n[0107,0001]を　おもいだしたい…\\f\n\nしかし　[0102,0000]は　わざを　４つ\nおぼえるので　せいいっぱいだ！\\f\n\n[0107,0001]の　かわりに\nほかの　わざを　わすれさせますか？",
-    "translation": "[0102,0000]想回忆起\n[0107,0001]…\\f\n\n但是[0102,0000]以及学满了\n４个招式！\\f\n\n为了学[0107,0001]，\n要忘记其他招式吗？",
+    "translation": "[0102,0000]想要回忆起\n[0107,0001]……\\f\n\n可是，[0102,0000]\n已经学会了４个招式！\\f\n\n为了学习[0107,0001]，\n要忘记其他的招式吗？",
     "index": 24
   },
   {
     "key": "B2W2_messages_script_0511_0025",
     "original": "１[BE02,0014]　２の[BE02,0014]…[BE02,0014]…[BE02,0014]　ポカン！[BE05,0003][BE05,0005]\\f\n\n[0102,0000]は　[0107,0001]の\nつかいかたを　きれいにわすれた！\\f\n\nそして……！\\f\n",
-    "translation": "１[BE02,0014]、２[BE02,0014]…[BE02,0014]…[BE02,0014]完成！[BE05,0003][BE05,0005]\\f\n\n[0102,0000]忘记了[0107,0001]的\n用法！\\f\n\n并且……！\\f\n",
+    "translation": "１[BE02,0014]、２[BE02,0014]…[BE02,0014]…[BE02,0014]空！[BE05,0003][BE05,0005]\\f\n\n[0102,0000]把[0107,0001]的\n使用方法忘得干干净净了！\\f\n\n于是……！\\f\n",
     "index": 25
   },
   {
     "key": "B2W2_messages_script_0511_0026",
     "original": "[0102,0000]は　わすれていた\n[0107,0001]を　おもいだした！\\f\n",
-    "translation": "[0102,0000]想起了忘记的\n[0107,0001]！\\f\n",
+    "translation": "[0102,0000]将已经遗忘的招式\n[0107,0001]回忆起来了！\\f\n",
     "index": 26
   },
   {
     "key": "B2W2_messages_script_0511_0027",
     "original": "それでは……　[0107,0001]を\nおもいだすのを　あきらめますか？",
-    "translation": "放弃让[0102,0000]\n回忆起招式吗？",
+    "translation": "那么……要放弃\n回忆[0107,0001]吗？",
     "index": 27
   },
   {
     "key": "B2W2_messages_script_0511_0028",
     "original": "[0102,0000]は　[0107,0001]を\nおもいださずに　おわった！\\f\n",
-    "translation": "[0102,0000]没有回忆起\n[0107,0001]！\\f\n",
+    "translation": "[0102,0000]没有\n回忆[0107,0001]！\\f\n",
     "index": 28
   },
   {
@@ -194,13 +194,13 @@
   {
     "key": "B2W2_messages_script_0511_0032",
     "original": "わざを　おもいださせますか？",
-    "translation": "要回忆招式吗？",
+    "translation": "要让宝可梦回忆起招式吗？",
     "index": 32
   },
   {
     "key": "B2W2_messages_script_0511_0033",
     "original": "どの　ポケモンにしますか？\\f\n",
-    "translation": "哪个宝可梦呢？\\f\n",
+    "translation": "要选择哪只宝可梦？\\f\n",
     "index": 33
   },
   {
@@ -212,7 +212,7 @@
   {
     "key": "B2W2_messages_script_0511_0035",
     "original": "タマゴですよ",
-    "translation": "这是蛋。",
+    "translation": "这是蛋呀。",
     "index": 35
   },
   {
@@ -224,7 +224,7 @@
   {
     "key": "B2W2_messages_script_0511_0037",
     "original": "ぶんるい",
-    "translation": "种类",
+    "translation": "分类",
     "index": 37
   },
   {
@@ -284,7 +284,7 @@
   {
     "key": "B2W2_messages_script_0511_0047",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 47
   },
   {
@@ -302,7 +302,7 @@
   {
     "key": "B2W2_messages_script_0511_0050",
     "original": "おぼえる",
-    "translation": "能学",
+    "translation": "学会",
     "index": 50
   },
   {
@@ -326,7 +326,7 @@
   {
     "key": "B2W2_messages_script_0511_0054",
     "original": "おぼえている　わざ",
-    "translation": "可学的招式",
+    "translation": "学会的招式",
     "index": 54
   }
 ]

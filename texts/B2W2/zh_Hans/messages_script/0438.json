@@ -14,13 +14,13 @@
   {
     "key": "B2W2_messages_script_0438_0002",
     "original": "……そうですか\nボクの　ジャッジは　いらないですか",
-    "translation": "……是吗？\n不需要我的判断吗。",
+    "translation": "这样啊……\n不需要我来评定啊。",
     "index": 2
   },
   {
     "key": "B2W2_messages_script_0438_0003",
     "original": "タマゴの　ジャッジですか！？\nそれは　さすがに　むずかしいですね",
-    "translation": "判断蛋！？\n这个有点困难啊。",
+    "translation": "判定蛋吗！？\n那可就难了！",
     "index": 3
   },
   {
@@ -50,37 +50,37 @@
   {
     "key": "B2W2_messages_script_0438_0008",
     "original": "ちなみに　いちばん　いい　かんじなのは\nＨＰ　でしょうか\\f\n",
-    "translation": "另外感觉最好的\n好像是ＨＰ。\\f\n",
+    "translation": "而且令人最满意的是它的ＨＰ吧！\\f\n",
     "index": 8
   },
   {
     "key": "B2W2_messages_script_0438_0009",
     "original": "ちなみに　いちばん　いい　かんじなのは\nこうげき　でしょうか\\f\n",
-    "translation": "另外感觉最好的\n好像是攻击。\\f\n",
+    "translation": "而且令人最满意的是它的攻击吧！\\f\n",
     "index": 9
   },
   {
     "key": "B2W2_messages_script_0438_0010",
     "original": "ちなみに　いちばん　いい　かんじなのは\nぼうぎょ　でしょうか\\f\n",
-    "translation": "另外感觉最好的\n好像是防御。\\f\n",
+    "translation": "而且令人最满意的是它的防御吧！\\f\n",
     "index": 10
   },
   {
     "key": "B2W2_messages_script_0438_0011",
     "original": "ちなみに　いちばん　いい　かんじなのは\nとくこう　でしょうか\\f\n",
-    "translation": "另外感觉最好的\n好像是特攻。\\f\n",
+    "translation": "而且令人最满意的是它的特攻吧！\\f\n",
     "index": 11
   },
   {
     "key": "B2W2_messages_script_0438_0012",
     "original": "ちなみに　いちばん　いい　かんじなのは\nとくぼう　でしょうか\\f\n",
-    "translation": "另外感觉最好的\n好像是特防。\\f\n",
+    "translation": "而且令人最满意的是它的特防吧！\\f\n",
     "index": 12
   },
   {
     "key": "B2W2_messages_script_0438_0013",
     "original": "ちなみに　いちばん　いい　かんじなのは\nすばやさ　でしょうか\\f\n",
-    "translation": "另外感觉最好的\n好像是速度。\\f\n",
+    "translation": "而且令人最满意的是它的速度吧！\\f\n",
     "index": 13
   },
   {
@@ -116,25 +116,25 @@
   {
     "key": "B2W2_messages_script_0438_0019",
     "original": "まあまあの　ちからを　もっている\nそんなふうに　ジャッジできました！",
-    "translation": "感觉能力似乎\n不怎么样！",
+    "translation": "我判定这只宝可梦\n有一般般的力量！",
     "index": 19
   },
   {
     "key": "B2W2_messages_script_0438_0020",
     "original": "かなりの　ちからを　もっている\nそんなふうに　ジャッジできました！",
-    "translation": "感觉能力\n非常不错！",
+    "translation": "我判定这只宝可梦\n有还可以的力量！",
     "index": 20
   },
   {
     "key": "B2W2_messages_script_0438_0021",
     "original": "すばらしい　ちからを　もっている\nそんなふうに　ジャッジできました！",
-    "translation": "感觉能力\n非常强！",
+    "translation": "我判定这只宝可梦\n有很不错的力量！",
     "index": 21
   },
   {
     "key": "B2W2_messages_script_0438_0022",
     "original": "さいこうの　ちからを　もっている\nそんなふうに　ジャッジできました！",
-    "translation": "感觉能力\n是最强的了！",
+    "translation": "我判定这只宝可梦\n有最强的力量！",
     "index": 22
   }
 ]

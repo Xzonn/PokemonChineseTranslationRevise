@@ -2,7 +2,7 @@
   {
     "key": "BW_messages_common_0009_0000",
     "original": "しょていの　いちに　ついて\nたいせんを　はじめてください",
-    "translation": "请前往规定的位置\n并开始对战吧。",
+    "translation": "请移动到指定地点，\n然后开始宝可梦对战。",
     "index": 0
   },
   {
@@ -14,19 +14,19 @@
   {
     "key": "BW_messages_common_0009_0002",
     "original": "それでは　さんかする　ポケモンを\n３ひき　えらんで　ください\\f\n",
-    "translation": "那么，请选择\n要参加对战的３只宝可梦吧。\\f\n",
+    "translation": "那么，请选择３只\n参赛的宝可梦。\\f\n",
     "index": 2
   },
   {
     "key": "BW_messages_common_0009_0003",
     "original": "それでは　さんかする　ポケモンを\n４ひき　えらんで　ください\\f\n",
-    "translation": "那么，请选择\n要参加对战的４只宝可梦吧。\\f\n",
+    "translation": "那么，请选择\n要参加战斗的４只宝可梦吧。\\f\n",
     "index": 3
   },
   {
     "key": "BW_messages_common_0009_0004",
     "original": "それでは　さんかする　ポケモンを\n６ひき　えらんで　ください\\f\n",
-    "translation": "那么，请选择\n要参加对战的６只宝可梦吧。\\f\n",
+    "translation": "那么，请选择\n要参加战斗的６只宝可梦吧。\\f\n",
     "index": 4
   },
   {

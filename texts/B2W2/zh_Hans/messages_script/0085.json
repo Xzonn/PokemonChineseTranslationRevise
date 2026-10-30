@@ -26,31 +26,31 @@
   {
     "key": "B2W2_messages_script_0085_0004",
     "original": "リタイア",
-    "translation": "重来",
+    "translation": "退出",
     "index": 4
   },
   {
     "key": "B2W2_messages_script_0085_0005",
     "original": "ちょうせんを　ちゅうし　しますか？",
-    "translation": "要中止挑战吗？",
+    "translation": "要结束挑战吗？",
     "index": 5
   },
   {
     "key": "B2W2_messages_script_0085_0006",
     "original": "レポートを　かいて\nちゅうだん　しますか？",
-    "translation": "要保存后\n中断吗？",
+    "translation": "要写入记录\n并且暂停吗？",
     "index": 6
   },
   {
     "key": "B2W2_messages_script_0085_0007",
     "original": "レポートに　かきこんでいます\nでんげんを　きらないでください",
-    "translation": "记录保存中，\n请不要切断电源。",
+    "translation": "正在写入记录……\n请勿切断电源。",
     "index": 7
   },
   {
     "key": "B2W2_messages_script_0085_0008",
     "original": "すでにある　バトルビデオを　けして\nいまの　しょうぶを　きろくしますか？",
-    "translation": "要删掉已有的对战录像，\n保存现在的对战吗？",
+    "translation": "要删除已有的对战视频\n记录现在的战斗情况吗？",
     "index": 8
   },
   {
@@ -68,31 +68,31 @@
   {
     "key": "B2W2_messages_script_0085_0011",
     "original": "リタイアが　えらばれたので\nちょうせんを　ちゅうし　します",
-    "translation": "选择了重来，\n挑战中止。",
+    "translation": "因为已经选择“退出”\n中止挑战。",
     "index": 11
   },
   {
     "key": "B2W2_messages_script_0085_0012",
     "original": "バトルビデオを　きろくちゅうです\nでんげんを　きらないで　ください！",
-    "translation": "对战录像保存中，\n请不要切断电源！",
+    "translation": "对战视频保存中，\n请不要切断电源！",
     "index": 12
   },
   {
     "key": "B2W2_messages_script_0085_0013",
     "original": "[0100,0000]の　たたかいが\nきろく　されました",
-    "translation": "[0100,0000]的战斗\n记录下来了。",
+    "translation": "[0100,0000]的战斗情况\n已经被记录下来了。",
     "index": 13
   },
   {
     "key": "B2W2_messages_script_0085_0014",
     "original": "こんかいの　たたかいを\nバトルビデオに　きろくしますか？",
-    "translation": "要保存这次\n战斗的对战录像吗？",
+    "translation": "要保存这次\n战斗的对战视频吗？",
     "index": 14
   },
   {
     "key": "B2W2_messages_script_0085_0015",
     "original": "つうしん　たいきちゅう",
-    "translation": "通信　待机中",
+    "translation": "正在等待连接……",
     "index": 15
   },
   {

@@ -14,31 +14,31 @@
   {
     "key": "BW_messages_script_0030_0002",
     "original": "きみの　もってる　ソレって\nポケモンずかん　でしょ！\\f\nへえ！　すっごいじゃん！\nポケモンを　あつめてるんだ！\\f\nわかった！\nあたしも　てつだうね\\f\nねーねー　さいしょに　えらんだ\nポケモンは　なーにー？",
-    "translation": "你拿的是\n宝可梦图鉴吧！\\f\n嘿！挺不错的嘛！\n你在收集宝可梦呀！\\f\n好啊！\n我也来帮忙吧！\\f\n喂喂，你最初选择的伙伴\n是什么？",
+    "translation": "你拿着的那个\n是宝可梦图鉴吧！\\f\n呵！很厉害啊！\n你在收集宝可梦啊！\\f\n明白了！\n我也来帮忙吧。\\f\n那个，你最一开始\n选择的宝可梦是什么？",
     "index": 2
   },
   {
     "key": "BW_messages_script_0030_0003",
     "original": "ツタージャね！\nじゃあ　これを　あげる！\\f\nポケモンに　もたせると　くさタイプの\nわざの　いりょくが　あがるんだ！\\f\n",
-    "translation": "是藤藤蛇啊！\n那这个给你！\\f\n让宝可梦携带的话，\n草属性招式的威力就会提升！\\f\n",
+    "translation": "藤藤蛇啊！\n那就给你这个吧！\\f\n让宝可梦带上这个，\n草属性招式的威力就能提升！\\f\n",
     "index": 3
   },
   {
     "key": "BW_messages_script_0030_0004",
     "original": "ミジュマルね！\nじゃあ　これを　あげる！\\f\nポケモンに　もたせると　みずタイプの\nわざの　いりょくが　あがるんだ！\\f\n",
-    "translation": "是水水獭啊！\n那这个给你！\\f\n让宝可梦携带的话，\n水属性招式的威力就会提升！\\f\n",
+    "translation": "水水獭啊！\n那就给你这个吧！\\f\n让宝可梦带上这个，\n水属性招式的威力就能提升！\\f\n",
     "index": 4
   },
   {
     "key": "BW_messages_script_0030_0005",
     "original": "ポカブね！\nじゃあ　これを　あげる！\\f\nポケモンに　もたせると　ほのおタイプの\nわざの　いりょくが　あがるんだ！\\f\n",
-    "translation": "是暖暖猪啊！\n那这个给你！\\f\n让宝可梦携带的话，\n火属性招式的威力就会提升！\\f\n",
+    "translation": "暖暖猪啊！\n吗就给你这个吧！\\f\n让宝可梦带上这个，\n火属性招式的威力就能提升！\\f\n",
     "index": 5
   },
   {
     "key": "BW_messages_script_0030_0006",
     "original": "ポケモンに　もたせることで\nこうかを　はっきする　どうぐって\\r\nたっくさん　あるから　さがしてみて！\\f\nじゃあ　がんばって　ポケモンずかんの\nページを　うめていってね！",
-    "translation": "有很多让宝可梦携带\n就能发挥效果的道具。试着找找看吧！\\f\n那么，努力去填满\n图鉴的每一页吧！",
+    "translation": "让宝可梦带上\n就能发挥效果的道具\\r\n还有很多，去找找吧！\\f\n那么，加油填充\n宝可梦图鉴吧！",
     "index": 6
   },
   {
@@ -62,37 +62,37 @@
   {
     "key": "BW_messages_script_0030_0010",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 10
   },
   {
     "key": "BW_messages_script_0030_0011",
     "original": "ツタージャなの？",
-    "translation": "是藤藤蛇吗？",
+    "translation": "藤藤蛇？",
     "index": 11
   },
   {
     "key": "BW_messages_script_0030_0012",
     "original": "ミジュマルなの？",
-    "translation": "是水水獭吗？",
+    "translation": "水水獭？",
     "index": 12
   },
   {
     "key": "BW_messages_script_0030_0013",
     "original": "ポカブなの？",
-    "translation": "是暖暖猪吗？",
+    "translation": "暖暖猪？",
     "index": 13
   },
   {
     "key": "BW_messages_script_0030_0014",
     "original": "じゃあ　さいしょに　えらんだ\nポケモンは　なーにー？",
-    "translation": "那么，你最初选择的伙伴\n是什么呢？",
+    "translation": "那你最一开始选择的\n宝可梦是哪一只？",
     "index": 14
   },
   {
     "key": "BW_messages_script_0030_0015",
     "original": "おしえてくれる　きになったら\nまた　はなしかけてね！",
-    "translation": "要是想告诉我的话，\n就再来找我聊聊吧！",
+    "translation": "想告诉我了的话\n就再来找我吧！",
     "index": 15
   }
 ]

@@ -2,7 +2,7 @@
   {
     "key": "BW_messages_common_0039_0000",
     "original": "ゲームシンク",
-    "translation": "ＧＡＭＥ　ＳＹＮＣ",
+    "translation": "游戏同步",
     "index": 0
   },
   {
@@ -20,7 +20,7 @@
   {
     "key": "BW_messages_common_0039_0003",
     "original": "ここまでの　かつやくを\nポケモンレポートに　かきこみますか？",
-    "translation": "要将目前为止的冒险\n写入记录吗？",
+    "translation": "要将目前为止的冒险\n保存到记录吗？",
     "index": 3
   },
   {
@@ -38,7 +38,7 @@
   {
     "key": "BW_messages_common_0039_0006",
     "original": "ポケモンレポートに　かきこんでいます\nでんげんを　きらないでください",
-    "translation": "正在写入记录，\n请不要关闭电源。",
+    "translation": "正在写入宝可梦记录……\n请勿切断电源。",
     "index": 6
   },
   {
@@ -62,7 +62,7 @@
   {
     "key": "BW_messages_common_0039_0010",
     "original": "ポケモンを\nおこして　よろしいですか？",
-    "translation": "是否唤醒宝可梦？",
+    "translation": "要唤醒宝可梦吗？",
     "index": 10
   },
   {
@@ -74,25 +74,25 @@
   {
     "key": "BW_messages_common_0039_0012",
     "original": "[0102,0000]が　めをさました！",
-    "translation": "[0102,0000]醒来了！",
+    "translation": "[0102,0000]醒过来了！",
     "index": 12
   },
   {
     "key": "BW_messages_common_0039_0013",
     "original": "しばらく　おまちください",
-    "translation": "请稍候。",
+    "translation": "请稍等。",
     "index": 13
   },
   {
     "key": "BW_messages_common_0039_0014",
     "original": "[0102,0000]は\nスヤスヤ　ねむりはじめた！",
-    "translation": "[0102,0000]渐渐陷入沉睡！",
+    "translation": "[0102,0000]\n睡着了！",
     "index": 14
   },
   {
     "key": "BW_messages_common_0039_0015",
     "original": "[0102,0000]が　めをさました！",
-    "translation": "[0102,0000]醒来了！",
+    "translation": "[0102,0000]醒过来了！",
     "index": 15
   },
   {
@@ -104,19 +104,19 @@
   {
     "key": "BW_messages_common_0039_0017",
     "original": "まだ　ゆめを　みていないみたい",
-    "translation": "还未进入梦境。",
+    "translation": "还没进入梦境。",
     "index": 17
   },
   {
     "key": "BW_messages_common_0039_0018",
     "original": "ポケモンを　おこしますか？",
-    "translation": "是否唤醒宝可梦？",
+    "translation": "要唤醒宝可梦吗？",
     "index": 18
   },
   {
     "key": "BW_messages_common_0039_0019",
     "original": "ボックスに　ねむらせる\nポケモンが　いません",
-    "translation": "盒子中\n没有沉睡的宝可梦。",
+    "translation": "盒子中没有\n睡着的宝可梦。",
     "index": 19
   },
   {
@@ -134,49 +134,49 @@
   {
     "key": "BW_messages_common_0039_0022",
     "original": "[0102,0000]は\nレベルが[0201,0001]アップしました",
-    "translation": "[0102,0000]的\n等级[0201,0001]上升了",
+    "translation": "[0102,0000]的\n等级提升了[0201,0001]级。",
     "index": 22
   },
   {
     "key": "BW_messages_common_0039_0023",
     "original": "Ｃギアのスキンがかわりました\nミュージカルのえんもくがかわりました\nずかんのスキンがかわりました",
-    "translation": "Ｃ装置的皮肤变更了。\n音乐剧的演出节目变更了。\n图鉴的皮肤变更了。",
+    "translation": "Ｃ装置的皮肤改变了。\n音乐剧的演出节目改变了。\n图鉴的皮肤改变了。",
     "index": 23
   },
   {
     "key": "BW_messages_common_0039_0024",
     "original": "Ｃギアのスキンがかわりました",
-    "translation": "Ｃ装置的皮肤变更了。",
+    "translation": "Ｃ装置的皮肤改变了。",
     "index": 24
   },
   {
     "key": "BW_messages_common_0039_0025",
     "original": "ミュージカルのえんもくがかわりました",
-    "translation": "音乐剧的演出节目变更了。",
+    "translation": "音乐剧的演出节目改变了。",
     "index": 25
   },
   {
     "key": "BW_messages_common_0039_0026",
     "original": "ずかんのスキンがかわりました",
-    "translation": "图鉴的皮肤变更了。",
+    "translation": "图鉴的皮肤改变了。",
     "index": 26
   },
   {
     "key": "BW_messages_common_0039_0027",
     "original": "Ｃギアのスキンがかわりました\nミュージカルのえんもくがかわりました",
-    "translation": "Ｃ装置的皮肤变更了。\n音乐剧的演出节目变更了。",
+    "translation": "Ｃ装置的皮肤改变了。\n音乐剧的演出节目改变了。",
     "index": 27
   },
   {
     "key": "BW_messages_common_0039_0028",
     "original": "ミュージカルのえんもくがかわりました\nずかんのスキンがかわりました",
-    "translation": "音乐剧的演出节目变更了。\n图鉴的皮肤变更了。",
+    "translation": "音乐剧的演出节目改变了。\n图鉴的皮肤改变了。",
     "index": 28
   },
   {
     "key": "BW_messages_common_0039_0029",
     "original": "Ｃギアのスキンがかわりました\nずかんのスキンがかわりました",
-    "translation": "Ｃ装置的皮肤变更了。\n图鉴的皮肤变更了。",
+    "translation": "Ｃ装置的皮肤改变了。\n图鉴的皮肤改变了。",
     "index": 29
   },
   {
@@ -248,13 +248,13 @@
   {
     "key": "BW_messages_common_0039_0041",
     "original": "サーバーは　げんざい\nメンテナンスちゅうです\nメンテナンスの　しょうさいは\nポケモングローバルリンクの\nウェブサイトをごらんください\nhttp://www.pokemon-gl.com/\n（エラーコード：１３２１２）",
-    "translation": "服务器正在维护。\n关于维护详情，请登录\n宝可梦全球连接网站\n进行查询。\nhttp://www.pokemon-gl.com/\n（错误代码：１３２１２）",
+    "translation": "服务器正在维护中。\n关于维护的详细信息，\n请查阅宝可梦全球连接的网站：\nhttp://www.pokemon-gl.com/\n（错误代码：１３２１２）",
     "index": 41
   },
   {
     "key": "BW_messages_common_0039_0042",
     "original": "ねかしつけた　ポケモンのゆめを\nインターネットで\nあそぶことが　できます！",
-    "translation": "可以通过互联网进入宝可梦的\n梦境中进行游戏！",
+    "translation": "可以通过网络进入睡着的宝可梦的\n梦境之中进行游戏！",
     "index": 42
   },
   {
@@ -272,13 +272,13 @@
   {
     "key": "BW_messages_common_0039_0045",
     "original": "[0102,0000]が　めをさました！",
-    "translation": "[0102,0000]醒来了！",
+    "translation": "[0102,0000]醒过来了！",
     "index": 45
   },
   {
     "key": "BW_messages_common_0039_0046",
     "original": "すでに　べつの　ポケモンレポートが\nかかれていますので\\r\nレポートが　かけません！\\f\nくわしくは\nとりあつかいせつめいしょを\\r\nごらんください",
-    "translation": "由于已经存在其他记录，\n无法保存当前记录！\\f\n详情请阅读说明书。",
+    "translation": "已经存在其它的\n宝可梦记录，\\r\n无法进行记录！\\f\n详细情况\n请阅读说明书。",
     "index": 46
   },
   {
@@ -290,13 +290,13 @@
   {
     "key": "BW_messages_common_0039_0048",
     "original": "ポケモングローバルリンクの\nホームページで　せっていを\nおこなうと　よりゲームシンクを\nおたのしみいただくことが　できます\nhttp://www.pokemon-gl.com/\nくわしくは　とりあつかい\nせつめいしょを　ごらんください",
-    "translation": "在宝可梦全球排行榜的\n主页中进行设置，\n可以进一步享受\n游戏同步的乐趣。\n详细请在http://www.pokemon-gl.com/\n参见说明书。",
+    "translation": "在宝可梦全球连接的\n主页设置后，\n可以进一步享受\n游戏同步的乐趣。\nhttp://www.pokemon-gl.com/\n详细情况\n请阅读说明书。",
     "index": 48
   },
   {
     "key": "BW_messages_common_0039_0049",
     "original": "ボックスのなかが　いっぱいです！\\f\nボックスの　ポケモンを　１ぴき\nへらさないと　おこすことができません",
-    "translation": "盒子已经满了！\\f\n若不在盒子中减少一只宝可梦\n便无法唤醒。",
+    "translation": "盒子已经装满了！\\f\n不减少盒子中宝可梦的数量的话，\n就无法唤醒。",
     "index": 49
   }
 ]

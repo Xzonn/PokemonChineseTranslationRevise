@@ -26,7 +26,7 @@
   {
     "key": "B2W2_messages_common_0039_0004",
     "original": "とくしゅデルパワー　はつどう！！\n[013C,0001]を\nつかいますか？",
-    "translation": "特殊传递之力发动！！\n是否使用[013C,0001]？",
+    "translation": "特殊释出之力发动！！\n是否使用[013C,0001]？",
     "index": 4
   },
   {
@@ -38,7 +38,7 @@
   {
     "key": "B2W2_messages_common_0039_0006",
     "original": "デルパワーを　つかうには\nデルダマが　たりません\nひつよう　[0202,0002]こ／もってる[0202,0003]こ",
-    "translation": "传递宝珠不足，\n无法使用传递之力\n需要[0202,0002]个／拥有[0202,0003]个",
+    "translation": "释出之玉不足，\n无法使用释出之力。\n需要[0202,0002]个／拥有[0202,0003]个",
     "index": 6
   },
   {
@@ -56,7 +56,7 @@
   {
     "key": "B2W2_messages_common_0039_0009",
     "original": "『[011C,0000]』と\nはつげんしました！",
-    "translation": "说了“[011C,0000]”！",
+    "translation": "说了\n“[011C,0000]”！",
     "index": 9
   },
   {
@@ -68,7 +68,7 @@
   {
     "key": "B2W2_messages_common_0039_0011",
     "original": "ほうしゅう　[BD03,0008][0109,0003][0203,0004]こ",
-    "translation": "报酬[BD03,0000][0109,0003][0203,0004]个",
+    "translation": "报酬　[BD03,0008][0109,0003][0203,0004]个",
     "index": 11
   },
   {
@@ -80,7 +80,7 @@
   {
     "key": "B2W2_messages_common_0039_0013",
     "original": "ごうけい",
-    "translation": "合计",
+    "translation": "总计",
     "index": 13
   },
   {
@@ -134,7 +134,7 @@
   {
     "key": "B2W2_messages_common_0039_0022",
     "original": "げんき？",
-    "translation": "还好吗？",
+    "translation": "你最近好吗？",
     "index": 22
   },
   {
@@ -170,7 +170,7 @@
   {
     "key": "B2W2_messages_common_0039_0028",
     "original": "[0101,0000]を　つかまえた！",
-    "translation": "抓到了[0101,0000]！",
+    "translation": "捉到了[0101,0000]！",
     "index": 28
   },
   {
@@ -224,7 +224,7 @@
   {
     "key": "B2W2_messages_common_0039_0037",
     "original": "デルパワーを　つかった！",
-    "translation": "使用了传递之力！",
+    "translation": "使用了释出之力！",
     "index": 37
   },
   {
@@ -254,7 +254,7 @@
   {
     "key": "B2W2_messages_common_0039_0042",
     "original": "[0101,0000]を　つかまえた！",
-    "translation": "抓到了[0101,0000]！",
+    "translation": "捉到了[0101,0000]！",
     "index": 42
   },
   {
@@ -278,7 +278,7 @@
   {
     "key": "B2W2_messages_common_0039_0046",
     "original": "[0101,0000]を　つかまえた！",
-    "translation": "抓到了[0101,0000]！",
+    "translation": "捉到了[0101,0000]！",
     "index": 46
   },
   {
@@ -356,13 +356,13 @@
   {
     "key": "B2W2_messages_common_0039_0059",
     "original": "[0109,0000]を　もらった！",
-    "translation": "得到了[0109,0000]！",
+    "translation": "获得了[0109,0000]！",
     "index": 59
   },
   {
     "key": "B2W2_messages_common_0039_0060",
     "original": "おかねが　たりない！",
-    "translation": "金钱不足！",
+    "translation": "钱不够！",
     "index": 60
   },
   {
@@ -374,7 +374,7 @@
   {
     "key": "B2W2_messages_common_0039_0062",
     "original": "[0102,0000]が　ひんしです",
-    "translation": "[0102,0000]处于濒死状态",
+    "translation": "[0102,0000]处于昏厥状态",
     "index": 62
   },
   {
@@ -464,13 +464,13 @@
   {
     "key": "B2W2_messages_common_0039_0077",
     "original": "マイスコア",
-    "translation": "自己的得分",
+    "translation": "我的得分",
     "index": 77
   },
   {
     "key": "B2W2_messages_common_0039_0078",
     "original": "じゅんい",
-    "translation": "排名",
+    "translation": "名次",
     "index": 78
   },
   {
@@ -482,7 +482,7 @@
   {
     "key": "B2W2_messages_common_0039_0080",
     "original": "ハイスコア",
-    "translation": "高分",
+    "translation": "最高分",
     "index": 80
   },
   {
@@ -518,7 +518,7 @@
   {
     "key": "B2W2_messages_common_0039_0086",
     "original": "[0109,0000][0201,0001]こ",
-    "translation": "[0109,0000][0201,0001]个",
+    "translation": "[0109,0000]：[0201,0001]个",
     "index": 86
   },
   {
@@ -584,7 +584,7 @@
   {
     "key": "B2W2_messages_common_0039_0097",
     "original": "[0201,0000]ふん",
-    "translation": "[0201,0000]分",
+    "translation": "[0201,0000]分钟",
     "index": 97
   },
   {
@@ -632,13 +632,13 @@
   {
     "key": "B2W2_messages_common_0039_0105",
     "original": "[0100,0000]は　[0109,0001]を\n[0201,0002]こ　てにいれた！",
-    "translation": "[0100,0000]得到了\n[0201,0002]个[0109,0001]！",
+    "translation": "[0100,0000]获得了\n[0201,0002]个[0109,0001]！",
     "index": 105
   },
   {
     "key": "B2W2_messages_common_0039_0106",
     "original": "ざんねん！　[0109,0000]は\nこれいじょう　もてない！",
-    "translation": "很遗憾！已经不能再得到\n[0109,0000]了！",
+    "translation": "真遗憾！已经不能再持有更多的\n[0109,0000]了！",
     "index": 106
   },
   {
@@ -650,13 +650,13 @@
   {
     "key": "B2W2_messages_common_0039_0108",
     "original": "[0100,0000]の　おもいが\nハイルツリーと　きょうめいした！\\f\n\nハイリンクの\n[0143,0001]ＬＶが　[0201,0002]あがった！",
-    "translation": "[0100,0000]的心意与\n入口之树形成共鸣！\\f\n\n潜入连接的\n[0143,0001]ＬＶ提高了[0201,0002]！",
+    "translation": "[0100,0000]的心意与\n连入之树形成共鸣！\\f\n\n连入的\n[0143,0001]ＬＶ提高了[0201,0002]！",
     "index": 108
   },
   {
     "key": "B2W2_messages_common_0039_0109",
     "original": "みんなの　おもいが\nハイルツリーと　きょうめいした！\\f\n\nハイリンクの\n[0143,0000]ＬＶが　[0201,0001]あがった！",
-    "translation": "大家的心意与\n入口之树形成共鸣！\\f\n\n潜入连接的\n[0143,0000]ＬＶ提高了[0201,0001]！",
+    "translation": "大家的心意与\n连入之树形成共鸣！\\f\n\n连入的\n[0143,0000]ＬＶ提高了[0201,0001]！",
     "index": 109
   },
   {
@@ -674,7 +674,7 @@
   {
     "key": "B2W2_messages_common_0039_0112",
     "original": "クリアもくひょう",
-    "translation": "目标完成",
+    "translation": "完成目标",
     "index": 112
   }
 ]

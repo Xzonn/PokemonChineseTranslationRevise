@@ -2,13 +2,13 @@
   {
     "key": "BW_messages_script_0064_0000",
     "original": "イッシュちほうで　もらえる\nかずかずの　ジムバッジ！\\r\nせつめいを　ききたいかい？",
-    "translation": "你想听取合众地区\n可以获得的每个道馆徽章的说明吗？",
+    "translation": "合众地区的\n许多道馆徽章！\\r\n你想听听说明吗？",
     "index": 0
   },
   {
     "key": "BW_messages_script_0064_0001",
     "original": "ほいほい\nしりたくなったら　またきなさい",
-    "translation": "行吧行吧，\n想知道的时候再来吧。",
+    "translation": "呵呵，\n想知道的话就再来吧。",
     "index": 1
   },
   {
@@ -26,25 +26,25 @@
   {
     "key": "BW_messages_script_0064_0004",
     "original": "ビートルバッジを　もっていると\nレベル４０までの　ポケモンが\\r\nすなおに　めいれいを　きいてくれるよ\\f\n",
-    "translation": "持有甲虫徽章的话，\n到等级４０为止的宝可梦\\r\n都会听从你的命令。\\f\n",
+    "translation": "带上甲虫徽章，\n４０级以内的宝可梦\\r\n都会听你的命令。\\f\n",
     "index": 4
   },
   {
     "key": "BW_messages_script_0064_0005",
     "original": "ボルトバッジを　もっていると\nレベル５０までの　ポケモンが\\r\nすなおに　めいれいを　きいてくれるよ\\f\n",
-    "translation": "持有伏特徽章的话，\n到等级５０为止的宝可梦\\r\n都会听从你的命令。\\f\n",
+    "translation": "带上伏特徽章，\n５０级以内的宝可梦\\r\n都会听你的命令。\\f\n",
     "index": 5
   },
   {
     "key": "BW_messages_script_0064_0006",
     "original": "クエイクバッジを　もっていると\nレベル６０までの　ポケモンが\\r\nすなおに　めいれいを　きいてくれるよ\\f\n",
-    "translation": "持有震动徽章的话，\n到等级６０为止的宝可梦\\r\n都会听从你的命令。\\f\n",
+    "translation": "带上震动徽章，\n６０级以内的宝可梦\\r\n都会听你的命令。\\f\n",
     "index": 6
   },
   {
     "key": "BW_messages_script_0064_0007",
     "original": "ジェットバッジを　もっていると\nレベル７０までの　ポケモンが\\r\nすなおに　めいれいを　きいてくれるよ\\f\n",
-    "translation": "持有喷射徽章的话，\n到等级７０为止的宝可梦\\r\n都会听从你的命令。\\f\n",
+    "translation": "带上喷射徽章，\n７０级以内的宝可梦\\r\n都会听你的命令。\\f\n",
     "index": 7
   },
   {
@@ -62,7 +62,7 @@
   {
     "key": "BW_messages_script_0064_0010",
     "original": "どの　バッジの\nせつめいを　ききたい？",
-    "translation": "想听取哪枚徽章的说明？",
+    "translation": "想知道哪个\n徽章的说明？",
     "index": 10
   },
   {
@@ -116,7 +116,7 @@
   {
     "key": "BW_messages_script_0064_0019",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 19
   },
   {

@@ -2,37 +2,37 @@
   {
     "key": "BW_messages_common_0209_0000",
     "original": "Ｗｉ－Ｆｉせつぞくを　かいしします",
-    "translation": "开始Ｗｉ－Ｆｉ连接。",
+    "translation": "开始Ｗｉ－Ｆｉ连接",
     "index": 0
   },
   {
     "key": "BW_messages_common_0209_0001",
     "original": "Ｗｉ－Ｆｉコネクションに　せつぞくして\nいます。　しばらく　おまちください",
-    "translation": "正在连接至Ｗｉ－Ｆｉ，\n请稍等。",
+    "translation": "正在连接至Ｗｉ－Ｆｉ，\n请稍等片刻",
     "index": 1
   },
   {
     "key": "BW_messages_common_0209_0002",
     "original": "[0100,0000]さんは　たいせんあいてを\nぼしゅうちゅう　です",
-    "translation": "[0100,0000]\n正在召集对战对手。",
+    "translation": "[0100,0000]正在召集对战对手。",
     "index": 2
   },
   {
     "key": "BW_messages_common_0209_0003",
     "original": "[0100,0000]さんは　こうかんあいてを\nぼしゅうちゅう　です",
-    "translation": "[0100,0000]\n正在召集交换对象。",
+    "translation": "[0100,0000]正在召集交换对象。",
     "index": 3
   },
   {
     "key": "BW_messages_common_0209_0004",
     "original": "[0100,0000]さんは\nたいきちゅう　です",
-    "translation": "[0100,0000]\n正在待机。",
+    "translation": "[0100,0000]正在等待连接。",
     "index": 4
   },
   {
     "key": "BW_messages_common_0209_0005",
     "original": "どの　あいてを　ぼしゅう　しますか？",
-    "translation": "要召集哪一种人员？",
+    "translation": "需要召集什么项目的人员？",
     "index": 5
   },
   {
@@ -62,25 +62,25 @@
   {
     "key": "BW_messages_common_0209_0010",
     "original": "レポートを　かいています\nでんげんを　きらないでください",
-    "translation": "正在写入记录，\n请不要关闭电源。",
+    "translation": "正在写入记录……\n请勿切断电源。",
     "index": 10
   },
   {
     "key": "BW_messages_common_0209_0011",
     "original": "[0100,0000]さんが　ボイスチャットを\nもうしこんで　きました！",
-    "translation": "[0100,0000]提出了\n语音聊天的请求！",
+    "translation": "[0100,0000]请求开始语音聊天！",
     "index": 11
   },
   {
     "key": "BW_messages_common_0209_0012",
     "original": "[0100,0000]さんは\nとりこみちゅうの　ようです……",
-    "translation": "[0100,0000]\n好像正忙……",
+    "translation": "[0100,0000]\n现在很忙……",
     "index": 12
   },
   {
     "key": "BW_messages_common_0209_0013",
     "original": "[0100,0000]さんとは\nせつぞくすることが　できません",
-    "translation": "没能和[0100,0000]\n连接上。",
+    "translation": "无法和[0100,0000]建立连接。",
     "index": 13
   },
   {
@@ -92,7 +92,7 @@
   {
     "key": "BW_messages_common_0209_0015",
     "original": "[0100,0000]さんの\nはんのうが　ありませんでした……",
-    "translation": "[0100,0000]\n没有回应……",
+    "translation": "[0100,0000]\n没有反应……",
     "index": 15
   },
   {
@@ -110,13 +110,13 @@
   {
     "key": "BW_messages_common_0209_0018",
     "original": "Ｗｉ－Ｆｉコネクションに　せつぞく",
-    "translation": "连接到Ｗｉ－Ｆｉ。",
+    "translation": "连接到Ｗｉ－Ｆｉ",
     "index": 18
   },
   {
     "key": "BW_messages_common_0209_0019",
     "original": "せつぞくちゅうの　ともだち",
-    "translation": "正在连接的朋友。",
+    "translation": "连接中的朋友",
     "index": 19
   },
   {
@@ -146,7 +146,7 @@
   {
     "key": "BW_messages_common_0209_0024",
     "original": "たいせんちゅう",
-    "translation": "正在对战",
+    "translation": "对战中",
     "index": 24
   },
   {
@@ -158,7 +158,7 @@
   {
     "key": "BW_messages_common_0209_0026",
     "original": "こうかんちゅう",
-    "translation": "正在交换",
+    "translation": "交换中",
     "index": 26
   },
   {
@@ -170,7 +170,7 @@
   {
     "key": "BW_messages_common_0209_0028",
     "original": "あいてを　ぼしゅうする",
-    "translation": "召集人员",
+    "translation": "召集对手",
     "index": 28
   },
   {
@@ -194,7 +194,7 @@
   {
     "key": "BW_messages_common_0209_0032",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 32
   },
   {
@@ -206,7 +206,7 @@
   {
     "key": "BW_messages_common_0209_0034",
     "original": "グループ　[0100,0000]",
-    "translation": "分组[0100,0000]",
+    "translation": "群组[0100,0000]",
     "index": 34
   },
   {
@@ -218,13 +218,13 @@
   {
     "key": "BW_messages_common_0209_0036",
     "original": "かち[BD03,0001][0203,0000]",
-    "translation": "战胜[BD03,0001][0203,0000]",
+    "translation": "胜[BD03,0001][0203,0000]",
     "index": 36
   },
   {
     "key": "BW_messages_common_0209_0037",
     "original": "まけ[BD03,0001][0203,0000]",
-    "translation": "战败[BD03,0001][0203,0000]",
+    "translation": "负[BD03,0001][0203,0000]",
     "index": 37
   },
   {
@@ -284,49 +284,49 @@
   {
     "key": "BW_messages_common_0209_0047",
     "original": "[0100,0000]さんと　もういちど\nたいせんを　しますか？",
-    "translation": "要和[0100,0000]\n再次对战吗？",
+    "translation": "和[0100,0000]再一次对战吗？",
     "index": 47
   },
   {
     "key": "BW_messages_common_0209_0048",
     "original": "[0100,0000]さんと　もういちど\nこうかんを　しますか？",
-    "translation": "要和[0100,0000]\n再次交换吗？",
+    "translation": "和[0100,0000]再一次交换吗？",
     "index": 48
   },
   {
     "key": "BW_messages_common_0209_0049",
     "original": "たいきちゅう",
-    "translation": "正在等待。",
+    "translation": "正在等待……",
     "index": 49
   },
   {
     "key": "BW_messages_common_0209_0050",
     "original": "せつだん　する",
-    "translation": "切断",
+    "translation": "断开",
     "index": 50
   },
   {
     "key": "BW_messages_common_0209_0051",
     "original": "[0100,0000]さんは　たいせんちゅう　です",
-    "translation": "[0100,0000]正在对战",
+    "translation": "[0100,0000]正在对战。",
     "index": 51
   },
   {
     "key": "BW_messages_common_0209_0052",
     "original": "[0100,0000]さんは　こうかんちゅう　です",
-    "translation": "[0100,0000]正在交换",
+    "translation": "[0100,0000]正在交换。",
     "index": 52
   },
   {
     "key": "BW_messages_common_0209_0053",
     "original": "[0100,0000]さんは\nボイスチャットちゅう　です",
-    "translation": "[0100,0000]\n正在进行语音聊天。",
+    "translation": "[0100,0000]正在语音聊天。",
     "index": 53
   },
   {
     "key": "BW_messages_common_0209_0054",
     "original": "でんげんを　きって\nＷｉ－Ｆｉせっていを　しますか？",
-    "translation": "要关闭电源，\n进行Ｗｉ－Ｆｉ设置吗？",
+    "translation": "要关闭电源，\n进行Ｗｉ－Ｆｉ设定吗？",
     "index": 54
   },
   {
@@ -338,7 +338,7 @@
   {
     "key": "BW_messages_common_0209_0056",
     "original": "こうかんには　てもちの　ポケモンが\n２ひき　いじょう　ひつようです",
-    "translation": "交换时，\n需要携带两只以上的宝可梦。",
+    "translation": "交换时携带的宝可梦\n不能少于２只。",
     "index": 56
   },
   {
@@ -380,7 +380,7 @@
   {
     "key": "BW_messages_common_0209_0063",
     "original": "ローテーションバトル",
-    "translation": "轮盘对战",
+    "translation": "转盘对战",
     "index": 63
   },
   {
@@ -398,13 +398,13 @@
   {
     "key": "BW_messages_common_0209_0066",
     "original": "ミラクルシューター　あり",
-    "translation": "有奇迹发射器",
+    "translation": "奇迹发射器　有",
     "index": 66
   },
   {
     "key": "BW_messages_common_0209_0067",
     "original": "ミラクルシューター　なし",
-    "translation": "无奇迹发射器",
+    "translation": "奇迹发射器　无",
     "index": 67
   },
   {
@@ -422,7 +422,7 @@
   {
     "key": "BW_messages_common_0209_0070",
     "original": "てもちポケモンが　１ひき　なので\nダブルバトルを　あそべません！",
-    "translation": "携带的宝可梦只有一只，\n无法进行双打对战！",
+    "translation": "身上只有一只宝可梦\n无法进行双打对战！",
     "index": 70
   },
   {
@@ -446,19 +446,19 @@
   {
     "key": "BW_messages_common_0209_0074",
     "original": "もうしこみを\nちゅうだん　しました",
-    "translation": "申请中断了",
+    "translation": "中断申请。",
     "index": 74
   },
   {
     "key": "BW_messages_common_0209_0075",
     "original": "この　ともだちと\nあそぶことが　できません！",
-    "translation": "无法和这个好友玩！",
+    "translation": "没法和这个好友玩！",
     "index": 75
   },
   {
     "key": "BW_messages_common_0209_0076",
     "original": "あいての　せんたくを　まっています\nしばらく　おまちください",
-    "translation": "正在等待对方的选择，\n请稍等……",
+    "translation": "正在等待对方的选择，\n请稍候。",
     "index": 76
   },
   {
@@ -476,19 +476,19 @@
   {
     "key": "BW_messages_common_0209_0079",
     "original": "つうしんエラーが　はっせいしました\n[0204,0000]",
-    "translation": "发生了连接错误\n[0204,0000]。",
+    "translation": "发生连接错误\n[0204,0000]",
     "index": 79
   },
   {
     "key": "BW_messages_common_0209_0080",
     "original": "ちえんONになります\\f\n",
-    "translation": "切换为ＯＮ。\\f\n",
+    "translation": "延迟ON\\f\n",
     "index": 80
   },
   {
     "key": "BW_messages_common_0209_0081",
     "original": "ちえんOFF＝つうじょうになります\\f\n",
-    "translation": "切换为ＯＦＦ＝切换为平常的状态。\\f\n",
+    "translation": "延迟OFF＝变成通常情况\\f\n",
     "index": 81
   },
   {
@@ -590,13 +590,13 @@
   {
     "key": "BW_messages_common_0209_0098",
     "original": "[0100,0000]さんと\nライブキャスターを　しますか？",
-    "translation": "要和[0100,0000]\n进行即时通讯器通话吗？",
+    "translation": "要和[0100,0000]\n玩即时通讯器吗？",
     "index": 98
   },
   {
     "key": "BW_messages_common_0209_0099",
     "original": "[0100,0000]さんと\nこうかんを　しますか？",
-    "translation": "要和[0100,0000]\n交换吗？",
+    "translation": "要和[0100,0000]\n进行交换吗？",
     "index": 99
   },
   {
@@ -608,7 +608,7 @@
   {
     "key": "BW_messages_common_0209_0101",
     "original": "ルールをみる",
-    "translation": "查看规则",
+    "translation": "确认规则",
     "index": 101
   },
   {
@@ -626,7 +626,7 @@
   {
     "key": "BW_messages_common_0209_0104",
     "original": "じょうけんを　みたして　いないので\nたいせん　できません",
-    "translation": "因为不满足条件，\n无法进行对战",
+    "translation": "因为不满足条件，\n所以无法进行对战",
     "index": 104
   },
   {
@@ -650,31 +650,31 @@
   {
     "key": "BW_messages_common_0209_0108",
     "original": "ローテーションバトルの\nせいげんなしを　しますか？",
-    "translation": "要进行无限制的\n轮盘对战吗？",
+    "translation": "要进行无限制的\n转盘对战吗？",
     "index": 108
   },
   {
     "key": "BW_messages_common_0209_0109",
     "original": "シングルバトルの\nフラットルールを　しますか？",
-    "translation": "要进行受限规则的\n单打对战吗？",
+    "translation": "要进行平等规则的\n单打对战吗？",
     "index": 109
   },
   {
     "key": "BW_messages_common_0209_0110",
     "original": "ダブルバトルの\nフラットルールを　しますか？",
-    "translation": "要进行受限规则的\n双打对战吗？",
+    "translation": "要进行平等规则的\n双打对战吗？",
     "index": 110
   },
   {
     "key": "BW_messages_common_0209_0111",
     "original": "トリプルバトルの\nフラットルールを　しますか？",
-    "translation": "要进行受限规则的\n三打对战吗？",
+    "translation": "要进行平等规则的\n三打对战吗？",
     "index": 111
   },
   {
     "key": "BW_messages_common_0209_0112",
     "original": "ローテーションバトルの\nフラットルールを　しますか？",
-    "translation": "要进行受限规则的\n轮盘对战吗？",
+    "translation": "要进行平等规则的\n转盘对战吗？",
     "index": 112
   },
   {
@@ -686,13 +686,13 @@
   {
     "key": "BW_messages_common_0209_0114",
     "original": "おさそいを　ことわりました",
-    "translation": "拒绝了邀请。",
+    "translation": "拒绝了对方的邀请。",
     "index": 114
   },
   {
     "key": "BW_messages_common_0209_0115",
     "original": "ともだちの　つごうが\nわるい　ようです",
-    "translation": "好友现在\n好像不方便。",
+    "translation": "朋友现在好像\n没有时间呢。",
     "index": 115
   },
   {
@@ -722,13 +722,13 @@
   {
     "key": "BW_messages_common_0209_0120",
     "original": "ペアレンタルコントローラーの\nせっていにより　しゃしんデータの\\r\n\nそうじゅしんが　せいげんされます\\f\n\nカメラを　つかえるように　するには\nほんたいせっていに　もどり\\r\n\nせいげんを　かいじょ　してください",
-    "translation": "由于安全控制的设置，\n收发照片的功能\\r\n\n受到了限制。\\f\n\n要使用照相机的话，\n请返回主机设置，\\r\n\n解除限制。",
+    "translation": "由于安全控制的设定，\n收发照片的功能\\r\n\n受到了限制\\f\n\n要使用照相机的话，\n就要返回主机设置\\r\n\n解除限制",
     "index": 120
   },
   {
     "key": "BW_messages_common_0209_0121",
     "original": "こうかんには　てもちの　ポケモンが\n２ひき　いじょう　ひつようです",
-    "translation": "交换时，\n需要携带两只以上的宝可梦。",
+    "translation": "交换时携带的宝可梦\n不能少于２只。",
     "index": 121
   },
   {
@@ -746,25 +746,25 @@
   {
     "key": "BW_messages_common_0209_0124",
     "original": "かいわを　しゅうりょう　しました",
-    "translation": "通话结束了",
+    "translation": "通话结束了。",
     "index": 124
   },
   {
     "key": "BW_messages_common_0209_0125",
     "original": "ともだちは　いそがしい　ようです\nつうしんを　しゅうりょう　します",
-    "translation": "好友现在很忙，\n连接将会结束。",
+    "translation": "朋友现在很忙，\n通信将会结束",
     "index": 125
   },
   {
     "key": "BW_messages_common_0209_0126",
     "original": "[0100,0000]さんの\nへんじを　まっています……",
-    "translation": "正在等待[0100,0000]的\n回应……",
+    "translation": "正在等待[0100,0000]\n的回应……",
     "index": 126
   },
   {
     "key": "BW_messages_common_0209_0127",
     "original": "たいきちゅう",
-    "translation": "正在等待。",
+    "translation": "正在等待……",
     "index": 127
   },
   {
@@ -782,7 +782,7 @@
   {
     "key": "BW_messages_common_0209_0130",
     "original": "ライブキャスターちゅう",
-    "translation": "正在即时通讯",
+    "translation": "正在即时通讯器",
     "index": 130
   },
   {
@@ -806,7 +806,7 @@
   {
     "key": "BW_messages_common_0209_0134",
     "original": "たいせんけいしき[BD05,0078]：[FF00,0002]ローテーションバトル[FF00,0000]",
-    "translation": "对战形式[BD05,0078]：[FF00,0002]轮盘对战[FF00,0000]",
+    "translation": "对战形式[BD05,0078]：[FF00,0002]转盘对战[FF00,0000]",
     "index": 134
   },
   {
@@ -848,37 +848,37 @@
   {
     "key": "BW_messages_common_0209_0141",
     "original": "シングル",
-    "translation": "单打对战",
+    "translation": "单打",
     "index": 141
   },
   {
     "key": "BW_messages_common_0209_0142",
     "original": "ダブル",
-    "translation": "双打对战",
+    "translation": "双打",
     "index": 142
   },
   {
     "key": "BW_messages_common_0209_0143",
     "original": "トリプル",
-    "translation": "三打对战",
+    "translation": "三打",
     "index": 143
   },
   {
     "key": "BW_messages_common_0209_0144",
     "original": "ローテーション",
-    "translation": "轮盘",
+    "translation": "转盘",
     "index": 144
   },
   {
     "key": "BW_messages_common_0209_0145",
     "original": "それでは　さんかする\nポケモンを　えらんでください",
-    "translation": "那么，请选择要参加的宝可梦。",
+    "translation": "请选择参加的宝可梦。",
     "index": 145
   },
   {
     "key": "BW_messages_common_0209_0146",
     "original": "それでは　さんかする　ポケモンを\n３ひき　えらんでください",
-    "translation": "那么，请选择要参加的３只宝可梦。",
+    "translation": "那么，请选择３只\n参赛的宝可梦。",
     "index": 146
   },
   {
@@ -896,7 +896,7 @@
   {
     "key": "BW_messages_common_0209_0149",
     "original": "カメラきのうを　つかって　ともだちに\nがぞうデータを　おくります\\r\n\nよろしいですか？",
-    "translation": "将要使用照相机，\n把图片传送给好友。\\f\n\n请问您确定吗？",
+    "translation": "将使用照相机功能，\n把图片传送给好友。\\r\n\n确定吗？",
     "index": 149
   }
 ]

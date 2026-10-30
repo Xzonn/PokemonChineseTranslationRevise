@@ -38,13 +38,13 @@
   {
     "key": "BW_messages_script_0353_0006",
     "original": "チェレン『[0100,0000]　ストップ！\\f\nトライバッジを　もつもの　どうし\nどちらが　つよいか　たしかめるよ\\f\n",
-    "translation": "黑连：[0100,0000]，等一下！\\f\n既然同样持有三曜徽章，\n我们就来分个高下吧！\\f\n",
+    "translation": "黑连：[0100,0000]，等一下！\\f\n既然同样持有三元徽章，\n我们就来分个高下吧！\\f\n",
     "index": 6
   },
   {
     "key": "BW_messages_script_0353_0007",
     "original": "チェレン『……なるほど\nそういう　たたかいかた　ね\\f\n",
-    "translation": "黑连：原来如此……\n你是这种对战方式啊。\\f\n",
+    "translation": "黑连：原来如此……\n你是这种战斗方式啊。\\f\n",
     "index": 7
   },
   {
@@ -218,13 +218,13 @@
   {
     "key": "BW_messages_script_0353_0036",
     "original": "おーい　[0100,0000]くん！\nちょっと　きてくれ！\\f\n",
-    "translation": "喂，[0100,0000]！\n到这儿来一下！\\f\n",
+    "translation": "喂！[0100,0000]！\n来一下！\\f\n",
     "index": 36
   },
   {
     "key": "BW_messages_script_0353_0037",
     "original": "おーい　[0100,0000]ちゃん！\nちょっと　きてくれ！\\f\n",
-    "translation": "喂，[0100,0000]！\n到这儿来一下！\\f\n",
+    "translation": "喂！[0100,0000]！\n来一下！\\f\n",
     "index": 37
   },
   {
@@ -272,7 +272,7 @@
   {
     "key": "BW_messages_script_0353_0045",
     "original": "ポケモン　そだてや\nたいせつな　ポケモン　あずかります",
-    "translation": "宝可梦培育屋\n照料您重要的宝可梦",
+    "translation": "宝可梦培育屋\n寄存重要的宝可梦。",
     "index": 45
   },
   {

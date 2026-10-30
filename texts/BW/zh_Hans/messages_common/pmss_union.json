@@ -8,13 +8,13 @@
   {
     "key": "BW_messages_common_0155_0001",
     "original": "はじめまして！\n[011C,0000]　だいすき　です！",
-    "translation": "初次见面！\n我最喜欢[011C,0000]了！",
+    "translation": "初次见面！\n最喜欢[011C,0000]了！",
     "index": 1
   },
   {
     "key": "BW_messages_common_0155_0002",
     "original": "[011C,0000]　は\nすき　ですか？",
-    "translation": "你喜欢[011C,0000]吗？",
+    "translation": "喜欢[011C,0000]吗？",
     "index": 2
   },
   {
@@ -26,13 +26,13 @@
   {
     "key": "BW_messages_common_0155_0004",
     "original": "たいせん　しようよ！\n[011C,0000]　で　たたかうよ！",
-    "translation": "来对战吧！\n我们用[011C,0000]来对战吧！",
+    "translation": "来对战吧！\n我们用[011C,0000]来战斗吧！",
     "index": 4
   },
   {
     "key": "BW_messages_common_0155_0005",
     "original": "[011C,0000]　トレーナー　です\nたいせん　してください！",
-    "translation": "我是[011C,0000]训练家。\n请和我对战吧！",
+    "translation": "是[011C,0000]训练家\n请和我对战！",
     "index": 5
   },
   {
@@ -50,7 +50,7 @@
   {
     "key": "BW_messages_common_0155_0008",
     "original": "こうかん　してください！\n[011C,0000]　を　あげます！",
-    "translation": "请和我交换吧！\n我可以用[011C,0000]来交换哦！",
+    "translation": "请和我交换！\n给你[011C,0000]！",
     "index": 8
   },
   {
@@ -68,7 +68,7 @@
   {
     "key": "BW_messages_common_0155_0011",
     "original": "[011C,0000]　を　\nしたい　ひと　いる？",
-    "translation": "有想要[011C,0000]的人吗？",
+    "translation": "有想[011C,0000]的人吗？",
     "index": 11
   },
   {
@@ -86,7 +86,7 @@
   {
     "key": "BW_messages_common_0155_0014",
     "original": "オーケー　です！",
-    "translation": "ＯＫ！",
+    "translation": "Ｏ——Ｋ——！",
     "index": 14
   },
   {

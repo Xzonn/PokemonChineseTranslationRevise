@@ -8,13 +8,13 @@
   {
     "key": "B2W2_messages_script_0442_0001",
     "original": "それでは　こちらへ　どうぞ！\\f\n",
-    "translation": "那么这边请！\\f\n",
+    "translation": "请往这边走！\\f\n",
     "index": 1
   },
   {
     "key": "B2W2_messages_script_0442_0002",
     "original": "それでは　また　おこしください",
-    "translation": "那么请下次再来吧。",
+    "translation": "欢迎您下次再来。",
     "index": 2
   },
   {
@@ -26,7 +26,7 @@
   {
     "key": "B2W2_messages_script_0442_0004",
     "original": "それでは　さんかする\nポケモンを　えらんでください\\f\n",
-    "translation": "那么请选择\n要参加的宝可梦。\\f\n",
+    "translation": "请选择\n参加的宝可梦。\\f\n",
     "index": 4
   },
   {
@@ -152,25 +152,25 @@
   {
     "key": "B2W2_messages_script_0442_0025",
     "original": "ほんとうはこのキャラはいません。",
-    "translation": "ほんとうはこのキャラはいません。",
+    "translation": "真的没有这个角色。",
     "index": 25
   },
   {
     "key": "B2W2_messages_script_0442_0026",
     "original": "[FF00,0002][010A,0001][FF00,0000]を　もらった！",
-    "translation": "[FF00,0002][010A,0001][FF00,0000]入手！",
+    "translation": "获得了[FF00,0002][010A,0001][FF00,0000]！",
     "index": 26
   },
   {
     "key": "B2W2_messages_script_0442_0027",
     "original": "[0100,0000]は\n[010A,0001]を\\r\n\n[FF00,0002]グッズケース[FF00,0000]の　なかに　しまった！",
-    "translation": "[0100,0000]将\n[010A,0001]放进\\r\n\n[FF00,0002]饰品盒[FF00,0000]中！",
+    "translation": "[0100,0000]将\n[010A,0001]放进\\r\n\n[FF00,0002]物品箱[FF00,0000]中！",
     "index": 27
   },
   {
     "key": "B2W2_messages_script_0442_0028",
     "original": "[0100,0000]は\n[010A,0001]を\\r\n\n[FF00,0002]グッズケース[FF00,0000]の　なかに　しまった！\\f\n",
-    "translation": "[0100,0000]将\n[010A,0001]放入\\r\n\n[FF00,0002]饰品盒[FF00,0000]中！\\f\n",
+    "translation": "[0100,0000]将\n[010A,0001]放入\\r\n\n[FF00,0002]物品箱[FF00,0000]中！\\f\n",
     "index": 28
   },
   {
@@ -188,7 +188,7 @@
   {
     "key": "B2W2_messages_script_0442_0031",
     "original": "イブニングパーティ",
-    "translation": "晚会",
+    "translation": "黄昏派对",
     "index": 31
   },
   {
@@ -206,7 +206,7 @@
   {
     "key": "B2W2_messages_script_0442_0034",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 34
   },
   {
@@ -224,25 +224,25 @@
   {
     "key": "B2W2_messages_script_0442_0037",
     "original": "せつめいをきく",
-    "translation": "听取说明",
+    "translation": "听说明",
     "index": 37
   },
   {
     "key": "B2W2_messages_script_0442_0038",
     "original": "リーダーになる",
-    "translation": "成为领队",
+    "translation": "成为组长",
     "index": 38
   },
   {
     "key": "B2W2_messages_script_0442_0039",
     "original": "グループにはいる",
-    "translation": "加入队伍",
+    "translation": "加入群组",
     "index": 39
   },
   {
     "key": "B2W2_messages_script_0442_0040",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 40
   },
   {
@@ -272,25 +272,25 @@
   {
     "key": "B2W2_messages_script_0442_0045",
     "original": "それでは　さんかする　ポケモンを\nえらんでください",
-    "translation": "那么请选择要参加的\n宝可梦。",
+    "translation": "请选择参加的宝可梦。",
     "index": 45
   },
   {
     "key": "B2W2_messages_script_0442_0046",
     "original": "せきがいせんつうしんと\nＤＳワイヤレスつうしん\\f\n\nどちらに　されますか？",
-    "translation": "红外线通信与\nＤＳ无线通信\\f\n\n选择哪一个？",
+    "translation": "红外线连接与\nＤＳ无线连接\\f\n\n选择哪一个？",
     "index": 46
   },
   {
     "key": "B2W2_messages_script_0442_0047",
     "original": "せきがいせんつうしん",
-    "translation": "红外线通信",
+    "translation": "红外线连接",
     "index": 47
   },
   {
     "key": "B2W2_messages_script_0442_0048",
     "original": "ＤＳワイヤレスつうしん",
-    "translation": "ＤＳ无线通信",
+    "translation": "ＤＳ无线连接",
     "index": 48
   },
   {
@@ -302,7 +302,7 @@
   {
     "key": "B2W2_messages_script_0442_0050",
     "original": "せきがいせんつうしん　および\nＤＳワイヤレスつうしんを\\r\n\nかいし　しますか？",
-    "translation": "要开始红外线通信\n以及ＤＳ无线通信吗？",
+    "translation": "要开始红外线连接\n以及ＤＳ无线连接吗？",
     "index": 50
   },
   {
@@ -314,7 +314,7 @@
   {
     "key": "B2W2_messages_script_0442_0052",
     "original": "ＤＳワイヤレスつうしんを\nかいし　しますか？",
-    "translation": "要开始ＤＳ\n无线通信吗？",
+    "translation": "要开始ＤＳ\n无线连接吗？",
     "index": 52
   },
   {
@@ -344,7 +344,7 @@
   {
     "key": "B2W2_messages_script_0442_0057",
     "original": "それでは　こちらへ　どうぞ！\\f\n",
-    "translation": "那么这边请！\\f\n",
+    "translation": "请往这边走！\\f\n",
     "index": 57
   },
   {
@@ -356,7 +356,7 @@
   {
     "key": "B2W2_messages_script_0442_0059",
     "original": "どの　せつめいを　ききますか？",
-    "translation": "要听取哪项说明？",
+    "translation": "您想听哪部分的说明呢？",
     "index": 59
   },
   {
@@ -386,7 +386,7 @@
   {
     "key": "B2W2_messages_script_0442_0064",
     "original": "さんかポケモン",
-    "translation": "参加宝可梦",
+    "translation": "要参加的宝可梦",
     "index": 64
   },
   {
@@ -404,7 +404,7 @@
   {
     "key": "B2W2_messages_script_0442_0067",
     "original": "ドレスアップ　とは\nミュージカルに\\r\n\nさんかする　ポケモンを\\f\n\nあつめた　グッズで\nきかざって　あげる　ことです\\f\n\nグッズは　ポケモンごとに\nきかざれる　ぶぶんが　ちがいます\\f\n\nさんかする　えんもくの　イメージに\nあわせて　ポケモンを　きかざると\\f\n\nぶたいに　あがった　ときに\nおきゃくさんの　ちゅうもくを\\r\n\nあつめることが　できますよ\\f\n\nまた　あえて　イメージに\nあわない　グッズも　きかざることで\\f\n\nそれが　ワンポイントと　なって\nきになることも　あるようです\\f\n\nほかの　ひとの　ドレスアップも\nみながら　いろいろと\\r\n\nためしてみては　いかがでしょうか\\f\n",
-    "translation": "装扮就是让\n要参加音乐剧的\\r\n\n宝可梦\\f\n\n带上收集到的\n饰品。\\f\n\n每个宝可梦能装的\n饰品都不一样。\\f\n\n配合表演的曲目\n选择饰品的话\\f\n\n在登上舞台的时候\n就能得到客人们的\\r\n\n关注。\\f\n\n另外如果使用了\n不搭的饰品，\\f\n\n有时也会作为意外点\n而得到关注。\\f\n\n多多关注其他人的\n装扮，\\r\n\n尝试一下吧。\\f\n",
+    "translation": "装扮就是让\n要参加音乐剧的\\r\n\n宝可梦\\f\n\n带上收集到的\n饰品。\\f\n\n每只宝可梦能装的\n饰品都不一样。\\f\n\n配合表演的曲目\n选择饰品的话\\f\n\n在登上舞台的时候\n就能得到客人们的\\r\n\n关注。\\f\n\n另外如果使用了\n不搭的饰品，\\f\n\n有时也会作为意外点\n而得到关注。\\f\n\n多多关注其他人的\n装扮，\\r\n\n尝试一下吧。\\f\n",
     "index": 67
   },
   {

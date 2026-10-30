@@ -2,7 +2,7 @@
   {
     "key": "B2W2_messages_common_0238_0000",
     "original": "スーツアクトレス",
-    "translation": "特摄演员",
+    "translation": "特摄女演员",
     "index": 0
   },
   {
@@ -14,7 +14,7 @@
   {
     "key": "B2W2_messages_common_0238_0002",
     "original": "あかいきり『ゴポッ！　ゴボボボォ！",
-    "translation": "红雾：咕噜！咕噜噜噜！",
+    "translation": "红色的雾：咕噜！咕噜噜噜！",
     "index": 2
   },
   {
@@ -26,19 +26,19 @@
   {
     "key": "B2W2_messages_common_0238_0004",
     "original": "あかいきり『ゴポォ……　ゴポポッツ！",
-    "translation": "红雾：咕噜……咕噜噜噜！",
+    "translation": "红色的雾：咕噜……咕噜噜噜！",
     "index": 4
   },
   {
     "key": "B2W2_messages_common_0238_0005",
     "original": "[0100,0001]『ハァ　ハァ……",
-    "translation": "[0100,0001]：呼，呼……",
+    "translation": "[0100,0001]：呼、呼……",
     "index": 5
   },
   {
     "key": "B2W2_messages_common_0238_0006",
     "original": "あかいきり『ゴポッ！　ゴプポッツ！",
-    "translation": "红雾：咕噜！咕噜噜！",
+    "translation": "红色的雾：咕噜！咕噜噜！",
     "index": 6
   },
   {
@@ -50,7 +50,7 @@
   {
     "key": "B2W2_messages_common_0238_0008",
     "original": "あかいきり『………ゴポポポッ",
-    "translation": "红雾：………咕噜噜噜",
+    "translation": "红色的雾：………咕噜噜噜",
     "index": 8
   },
   {
@@ -62,7 +62,7 @@
   {
     "key": "B2W2_messages_common_0238_0010",
     "original": "あかいきり『………ゴポッ",
-    "translation": "红雾：………咕噜",
+    "translation": "红色的雾：………咕噜",
     "index": 10
   },
   {
@@ -122,7 +122,7 @@
   {
     "key": "B2W2_messages_common_0238_0020",
     "original": "[0100,0001]（しかし……\nポケモンの　わざが\\r\n\nつうよう　するのか……？",
-    "translation": "[0100,0001]（但是……\n宝可梦的技能\\r\n\n对它有效吗……？",
+    "translation": "[0100,0001]（但是……\n宝可梦的招式\\r\n\n对它有效吗……？",
     "index": 20
   },
   {
@@ -170,7 +170,7 @@
   {
     "key": "B2W2_messages_common_0238_0028",
     "original": "ひとがた『ギギッ……　ギ？",
-    "translation": "人型：嘎嘎……嘎？",
+    "translation": "人型：唧唧……唧？",
     "index": 28
   },
   {
@@ -326,7 +326,7 @@
   {
     "key": "B2W2_messages_common_0238_0054",
     "original": "[0100,0001]『あ……\nあれ……？\\f\n\nなんだか　あたマが……\nふラフら……シテ……\\r\n\nき……\\f\n\nキキ……\nギ……\\f\n\nグギャア……",
-    "translation": "[0100,0001]：奇……\n奇怪……？\\f\n\n总感觉头有点……\n晕晕……的……\\r\n\n唧唧……\n嘎……\\f\n\n咕嘎……",
+    "translation": "[0100,0001]：奇……\n奇怪……？\\f\n\n总感觉头有点……\n晕晕……的……\\r\n\n唧唧……\\r\n\n嘎……\\f\n\n咕嘎……",
     "index": 54
   },
   {

@@ -26,7 +26,7 @@
   {
     "key": "BW_messages_script_0264_0004",
     "original": "[FF00,0002]せっていしているデルパワー[FF00,0000]",
-    "translation": "[FF00,0002]设置完成的光辉能量[FF00,0000]",
+    "translation": "[FF00,0002]设定的释出之力[FF00,0000]",
     "index": 4
   },
   {
@@ -62,61 +62,61 @@
   {
     "key": "BW_messages_script_0264_0010",
     "original": "ポケモンが　タマゴから\nかえりやすくなった！",
-    "translation": "宝可梦变得容易\n从蛋中孵化出来了！",
+    "translation": "宝可梦的孵化率\n变高了！",
     "index": 10
   },
   {
     "key": "BW_messages_script_0264_0011",
     "original": "[0100,0000]の　ポケモンは\nなつきやすくなった！",
-    "translation": "[0100,0000]的宝可梦\n变得容易与人亲密了！",
+    "translation": "[0100,0000]的宝可梦\n亲密度更容易提升了！",
     "index": 11
   },
   {
     "key": "BW_messages_script_0264_0012",
     "original": "フレンドリィショップで\nやすうりが　はじまった！",
-    "translation": "友好商店的\n大甩卖开始了！",
+    "translation": "友好商店开始\n大特卖了！",
     "index": 12
   },
   {
     "key": "BW_messages_script_0264_0013",
     "original": "[0100,0000]の　[0102,0001]は\nたいりょくが　かいふくした！",
-    "translation": "[0100,0000]的[0102,0001]\n体力回复了！",
+    "translation": "[0100,0000]的[0102,0001]\n回复了体力！",
     "index": 13
   },
   {
     "key": "BW_messages_script_0264_0014",
     "original": "[0100,0000]の　[0102,0001]は\nＰＰが　かいふくした！",
-    "translation": "[0100,0000]的[0102,0001]\nPP回复了！",
+    "translation": "[0100,0000]的[0102,0001]\n回复了ＰＰ！",
     "index": 14
   },
   {
     "key": "BW_messages_script_0264_0015",
     "original": "[0100,0000]の　ポケモンは\nけいけんちを　もらいやすくなった！",
-    "translation": "[0100,0000]的宝可梦\n变得容易获得经验值了！",
+    "translation": "[0100,0000]的宝可梦\n经验值能获取更多了！",
     "index": 15
   },
   {
     "key": "BW_messages_script_0264_0016",
     "original": "[0100,0000]の　ポケモンは\nけいけんちを　もらいづらくなった！",
-    "translation": "[0100,0000]的宝可梦\n变得难以获得经验值了！",
+    "translation": "[0100,0000]的宝可梦\n经验值获取变少了！",
     "index": 16
   },
   {
     "key": "BW_messages_script_0264_0017",
     "original": "[0100,0000]は　おこづかいを\nもらいやすくなった！",
-    "translation": "[0100,0000]\n变得容易获得零花钱了！",
+    "translation": "[0100,0000]的零花钱\n能得到更多了！",
     "index": 17
   },
   {
     "key": "BW_messages_script_0264_0018",
     "original": "[0100,0000]は　ポケモンを\nつかまえやすくなった！",
-    "translation": "[0100,0000]变得\n容易捕获宝可梦了！",
+    "translation": "[0100,0000]的宝可梦收服率\n提升了！",
     "index": 18
   },
   {
     "key": "BW_messages_script_0264_0019",
     "original": "[0100,0000]の　ポケモンは\nみんな　げんきに　なった！",
-    "translation": "[0100,0000]的宝可梦\n都恢复了精神！",
+    "translation": "[0100,0000]的宝可梦\n都恢复了活力！",
     "index": 19
   }
 ]

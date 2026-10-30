@@ -2,175 +2,175 @@
   {
     "key": "BW_messages_script_0426_0000",
     "original": "わしは　そだてや　じいさんじゃ\\f\nここで　みんなの　だいじな\nポケモンの　せわを　しておるよ\\f\nなにか　そだてて　ほしければ\nばあさんに　たのんで　おくれ",
-    "translation": "我是培育屋爷爷。\\f\n我在这里照看\n大家重要的宝可梦。\\f\n如果你想要培育哪只宝可梦，\n就去交给奶奶吧。",
+    "translation": "我是培育屋爷爷。\\f\n我在这里照顾大家\n宝贵的宝可梦。\\f\n有什么想培育的\n就找婆婆吧。",
     "index": 0
   },
   {
     "key": "BW_messages_script_0426_0001",
     "original": "よくきたな！\n[0102,0000]は　げんきじゃぞ！",
-    "translation": "你来得正好！\n[0102,0000]很有活力呢！",
+    "translation": "你来了啊！\n[0102,0000]很好！",
     "index": 1
   },
   {
     "key": "BW_messages_script_0426_0002",
     "original": "よくきたな！\\f\n[0102,0000]と\n[0102,0001]は　げんきじゃぞ！\\f\n２ひきの　なかは\nとっても　よいようじゃ！",
-    "translation": "你来得正好！\\f\n[0102,0000]\n和[0102,0001]都很有活力呢！\\f\n这２只\n好像关系很要好哦！",
+    "translation": "你来了啊！\\f\n[0102,0000]和\n[0102,0001]过得很好！\\f\n这两只感情\n也很好的样子！",
     "index": 2
   },
   {
     "key": "BW_messages_script_0426_0003",
     "original": "よくきたな！\\f\n[0102,0000]と\n[0102,0001]は　げんきじゃぞ！\\f\n２ひきの　なかは\nまずまずの　ようじゃ",
-    "translation": "你来得正好！\\f\n[0102,0000]\n和[0102,0001]都很有活力呢！\\f\n这２只\n好像关系还算不错吧。",
+    "translation": "你来了啊！\\f\n[0102,0000]和\n[0102,0001]过得很好！\\f\n这两只感情\n好像还过得去。",
     "index": 3
   },
   {
     "key": "BW_messages_script_0426_0004",
     "original": "よくきたな！\\f\n[0102,0000]と\n[0102,0001]は　げんきじゃぞ！\\f\n２ひきの　なかは\nそれほど　よくないがなあ",
-    "translation": "你来得正好！\\f\n[0102,0000]\n和[0102,0001]都很有活力呢！\\f\n不过这２只\n关系不怎么好……",
+    "translation": "你来了啊！\\f\n[0102,0000]和\n[0102,0001]过得很好！\\f\n这两只感情\n似乎不是很好。",
     "index": 4
   },
   {
     "key": "BW_messages_script_0426_0005",
     "original": "よくきたな！\\f\n[0102,0000]と\n[0102,0001]は　げんきじゃぞ！\\f\n２ひきは　おたがいに\nちがう　ポケモンたちと\\r\nあそんでおるがなあ……",
-    "translation": "你来得正好！\\f\n[0102,0000]\n和[0102,0001]都很有活力呢！\\f\n不过这２只\n各玩各的啊……\\r\n……",
+    "translation": "你来了啊！\\f\n[0102,0000]和\n[0102,0001]过得很好！\\f\n不过这两只\n都和其他的宝可梦们\\r\n在玩……",
     "index": 5
   },
   {
     "key": "BW_messages_script_0426_0006",
     "original": "おお！　あんたか\\f\nあずかっていた　ポケモンを\nそだてていたら……　なんと！\\f\nポケモンが　タマゴを\nもっておったんじゃ！\\f\nどこから　もってきたか　わからんが\nあんたの　ポケモンが　もっていた\\r\nタマゴ　なんじゃ\\f\nやっぱり　ほしいじゃろ？",
-    "translation": "哦！\\f\n你寄放在这里的宝可梦\n培育之后……\\f\n意想不到啊！\n宝可梦有蛋了！\\f\n虽然蛋从哪里来的还是个谜，\n但你还是想要\\r\n自己宝可梦手上的蛋吧？",
+    "translation": "哦哦！是你啊。\\f\n你交给我们\n培育的宝可梦……\\f\n居然拿着\n一个蛋！\\f\n不知道是从哪儿拿来的，\n不过你应该还是很想要\\r\n你的宝可梦拿着的\\f\n蛋吧？",
     "index": 6
   },
   {
     "key": "BW_messages_script_0426_0007",
     "original": "[0100,0000]は　そだてや　じいさんから\nタマゴを　もらった！",
-    "translation": "[0100,0000]从培育屋爷爷那里\n得到了蛋！",
+    "translation": "[0100,0000]从培育屋的爷爷\n那里得到了蛋！",
     "index": 7
   },
   {
     "key": "BW_messages_script_0426_0008",
     "original": "だいじに　そだてなさいよ！",
-    "translation": "要用心培育哦！",
+    "translation": "记得好好照顾它哦！",
     "index": 8
   },
   {
     "key": "BW_messages_script_0426_0009",
     "original": "てもちが　いっぱいの　ようじゃな……\\f\nてもちの　ポケモンを\nせいりしてから　またきなさい",
-    "translation": "同行的宝可梦已满啊……\\f\n整理下同行的宝可梦后再来吧。",
+    "translation": "你手头上好像已经满了……\\f\n整理一下\n再来吧。",
     "index": 9
   },
   {
     "key": "BW_messages_script_0426_0010",
     "original": "わしが　もらってしまうぞ\nほんとうは　ほしいんじゃろ？",
-    "translation": "我要收下了哦。\n其实你是想要的吧？",
+    "translation": "那我就拿走啦，\n其实你很想要吧？",
     "index": 10
   },
   {
     "key": "BW_messages_script_0426_0011",
     "original": "それじゃ　わしが　もらおう\nありがとよ",
-    "translation": "那么，我就收下了哦。\n谢谢。",
+    "translation": "那就送给我吧，\n谢谢啦。",
     "index": 11
   },
   {
     "key": "BW_messages_script_0426_0012",
     "original": "わしは　そだてや　ばあさんじゃ\\f\nおまえさんの　かわりに\nポケモンを　そだてて　あげるよ\\f\nなにか　そだてて　ほしいのかい？",
-    "translation": "我是培育屋奶奶。\\f\n我可以帮大家\n培育宝可梦。\\f\n想培育哪只呢？",
+    "translation": "我是培育屋奶奶。\\f\n可以帮你们培育\n你们的宝可梦的哦。\\f\n想培育哪个呢？",
     "index": 12
   },
   {
     "key": "BW_messages_script_0426_0013",
     "original": "わしは　そだてや　ばあさんじゃ\\f\nおまえさんの　かわりに　ポケモンを\nそだてて　あげるよ\\f\nきょうは　なにを　しにきたんだい？",
-    "translation": "我是培育屋奶奶。\\f\n我可以帮大家\n培育宝可梦。\\f\n今天你来干什么呢？",
+    "translation": "我是培育屋婆婆。\\f\n会代替你\n照顾培育宝可梦。\\f\n今天有什么事吗？",
     "index": 13
   },
   {
     "key": "BW_messages_script_0426_0014",
     "original": "それじゃ　また　きておくれ",
-    "translation": "那么，下次再来吧。",
+    "translation": "那么，下次再来哦。",
     "index": 14
   },
   {
     "key": "BW_messages_script_0426_0015",
     "original": "おお！　じいさんが\nあんたを　さがして　おったぞ",
-    "translation": "哦！\n爷爷在找你呢。",
+    "translation": "哦哦！\n老头子正在找你呢。",
     "index": 15
   },
   {
     "key": "BW_messages_script_0426_0016",
     "original": "その　ポケモンを　あずけると\nたたかえなく　なるぞ\\f\nまた　きなさいよ",
-    "translation": "如果寄放这只宝可梦，\n就不能对战了哦。\\f\n请下次再来吧。",
+    "translation": "寄存那只宝可梦的话，\n就会变得不能参战了哦。\\f\n要再来哦。",
     "index": 16
   },
   {
     "key": "BW_messages_script_0426_0017",
     "original": "どのこを　そだてて　みるかね？\\f\n",
-    "translation": "要培育哪只宝可梦？\\f\n",
+    "translation": "要培育哪个？\\f\n",
     "index": 17
   },
   {
     "key": "BW_messages_script_0426_0018",
     "original": "おやおや　おまえさん\nそれは　タマゴ　じゃぞ！",
-    "translation": "哎呀，我说你啊，\n这是蛋哦！",
+    "translation": "哎呀哎呀，我说你啊，\n那是蛋哦！",
     "index": 18
   },
   {
     "key": "BW_messages_script_0426_0019",
     "original": "それでは　[0100,0000]を\nしばらく　あずかるぞ\\f\n",
-    "translation": "那么，[0100,0000]\n暂且寄放在这里了哦。\\f\n",
+    "translation": "那么[0100,0000]就\n先寄存在我这儿了。\\f\n",
     "index": 19
   },
   {
     "key": "BW_messages_script_0426_0020",
     "original": "てきとうに　じかんが\nたったら　また　きなさい",
-    "translation": "请过段时间\n再来吧。",
+    "translation": "等过一段时间后\n再来吧。",
     "index": 20
   },
   {
     "key": "BW_messages_script_0426_0021",
     "original": "２ひき　までなら　あずかれるけど\nもう　１ぴき　そだててみるかい？",
-    "translation": "可以最多寄放２只，\n还要再寄放１只吗？",
+    "translation": "最多可以寄存２只，\n要再寄存１只吗？",
     "index": 21
   },
   {
     "key": "BW_messages_script_0426_0022",
     "original": "おまえさんの　ポケモンは　ゲンキじゃ\nどうする？　ひきとるかい？",
-    "translation": "你的宝可梦很有活力。\n怎么样？要领回去吗？",
+    "translation": "你的宝可梦很有精神，\n怎么样？要取走吗？",
     "index": 22
   },
   {
     "key": "BW_messages_script_0426_0023",
     "original": "[0101,0000]は　レベルで　いうと\n[0201,0001]くらい　そだって　おるぞ\\f\n",
-    "translation": "[0101,0000]在培育期间，\n大约成长了[0201,0001]级。\\f\n",
+    "translation": "[0101,0000]的等级，\n已经提升了[0201,0001]级了。\\f\n",
     "index": 23
   },
   {
     "key": "BW_messages_script_0426_0024",
     "original": "[0101,0000]を　ひきとるなら\nりょうきんは　[0204,0001]円　だよ\\r\nひきとるかい？",
-    "translation": "如果领回[0101,0000]，\n需要支付费用$[0204,0001]哦，\\r\n要领回吗？",
+    "translation": "要带走[0101,0000]的话\n需要费用$[0204,0001]，\\r\n确定要带走吗？",
     "index": 24
   },
   {
     "key": "BW_messages_script_0426_0025",
     "original": "おかねが　たりない　ようじゃのう……",
-    "translation": "钱好像不够啊……",
+    "translation": "你的钱好像没带够哦……",
     "index": 25
   },
   {
     "key": "BW_messages_script_0426_0026",
     "original": "[0100,0001]は　そだてや　ばあさんから\n[0101,0000]を　ひきとった！\\f\n",
-    "translation": "[0100,0001]从培育屋奶奶那里\n领回了[0101,0000]！\\f\n",
+    "translation": "[0100,0001]从培育屋的婆婆那里\n接过了[0101,0000]！\\f\n",
     "index": 26
   },
   {
     "key": "BW_messages_script_0426_0027",
     "original": "もう　１ぴきも　ひきとるかい？",
-    "translation": "还有１只也要领回去吗？",
+    "translation": "要不要领回剩下的１只宝可梦？",
     "index": 27
   },
   {
     "key": "BW_messages_script_0426_0028",
     "original": "おや？　おまえさん\nその　ポケモンを　あずけると\\f\nぜんぶで　ポケモンが　１ひき　だけに\nなってしまう　みたいじゃな\\f\nもっと　たくさん　つかまえてから\nきてみては　どうじゃ？",
-    "translation": "哎呀？\\f\n你如果寄放这只宝可梦，\n好像就只剩下\\r\n１只宝可梦了啊。\\f\n捉到更多的宝可梦后\n再来这里怎么样？",
+    "translation": "嗯？\n你再把那只宝可梦也寄存的话，\\f\n那么就只剩下１只宝可梦了。多捉几只再过来吧，\\f\n怎么样？",
     "index": 28
   },
   {
@@ -194,31 +194,31 @@
   {
     "key": "BW_messages_script_0426_0032",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 32
   },
   {
     "key": "BW_messages_script_0426_0033",
     "original": "ＬＶ[0202,0001]",
-    "translation": "Lv．[0202,0001]",
+    "translation": "ＬＶ[0202,0001]",
     "index": 33
   },
   {
     "key": "BW_messages_script_0426_0034",
     "original": "[0101,0000]♂　ＬＶ[0202,0001]",
-    "translation": "[0101,0000]♂　Lv．[0202,0001]",
+    "translation": "[0101,0000]♂ＬＶ[0202,0001]",
     "index": 34
   },
   {
     "key": "BW_messages_script_0426_0035",
     "original": "[0101,0000]♀　ＬＶ[0202,0001]",
-    "translation": "[0101,0000]♀　Lv．[0202,0001]",
+    "translation": "[0101,0000]♀ＬＶ[0202,0001]",
     "index": 35
   },
   {
     "key": "BW_messages_script_0426_0036",
     "original": "[0101,0000]　ＬＶ[0202,0001]",
-    "translation": "[0101,0000]　Lv．[0202,0001]",
+    "translation": "[0101,0000]ＬＶ[0202,0001]",
     "index": 36
   }
 ]

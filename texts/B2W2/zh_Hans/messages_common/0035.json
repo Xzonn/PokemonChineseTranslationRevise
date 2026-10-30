@@ -8,7 +8,7 @@
   {
     "key": "B2W2_messages_common_0035_0001",
     "original": "ドレスアップは\nこれで　よろしいですか？",
-    "translation": "打扮好了吗？",
+    "translation": "装饰成这个样子\n可以吗？",
     "index": 1
   },
   {
@@ -20,7 +20,7 @@
   {
     "key": "B2W2_messages_common_0035_0003",
     "original": "[010A,0000]\n[0131,0001]に　にあう　グッズです",
-    "translation": "[010A,0000]\n适合[0131,0001]的饰品。",
+    "translation": "[010A,0000]是\n和[0131,0001]很搭配的物品。",
     "index": 3
   },
   {
@@ -38,7 +38,7 @@
   {
     "key": "B2W2_messages_common_0035_0006",
     "original": "リストから　グッズを　ひきだして\nポケモンに　つけることが　できます",
-    "translation": "可从列表中选择饰品\n让宝可梦穿戴。",
+    "translation": "从列表里选择物品之后，\n就可以装饰在宝可梦身上了。",
     "index": 6
   }
 ]

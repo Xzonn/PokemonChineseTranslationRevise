@@ -2,37 +2,37 @@
   {
     "key": "B2W2_messages_script_0409_0000",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 0
   },
   {
     "key": "B2W2_messages_script_0409_0001",
     "original": "１かい",
-    "translation": "１层",
+    "translation": "１楼",
     "index": 1
   },
   {
     "key": "B2W2_messages_script_0409_0002",
     "original": "２かい",
-    "translation": "２层",
+    "translation": "２楼",
     "index": 2
   },
   {
     "key": "B2W2_messages_script_0409_0003",
     "original": "３かい",
-    "translation": "３层",
+    "translation": "３楼",
     "index": 3
   },
   {
     "key": "B2W2_messages_script_0409_0004",
     "original": "７かい",
-    "translation": "７层",
+    "translation": "7楼",
     "index": 4
   },
   {
     "key": "B2W2_messages_script_0409_0005",
     "original": "１１かい",
-    "translation": "１１层",
+    "translation": "11楼",
     "index": 5
   },
   {
@@ -86,7 +86,7 @@
   {
     "key": "B2W2_messages_script_0409_0014",
     "original": "なんかいに　いきますか？",
-    "translation": "想去几层？",
+    "translation": "要去几层？",
     "index": 14
   }
 ]

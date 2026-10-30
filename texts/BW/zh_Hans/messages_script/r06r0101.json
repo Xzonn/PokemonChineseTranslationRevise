@@ -2,13 +2,13 @@
   {
     "key": "BW_messages_script_0364_0000",
     "original": "こちら　きせつけんきゅうじょ　です\\f\n\nフキヨセのさき　ネジやま　では\nきせつによって　ゆきがつもりますよ",
-    "translation": "这里是季节研究所。\\f\n\n吹寄市旁边的罗斯山，\n在某些季节还会积雪呢。",
+    "translation": "这里是季节研究所。\\f\n\n吹寄市前面的罗斯山\n有些季节会积雪。",
     "index": 0
   },
   {
     "key": "BW_messages_script_0364_0001",
     "original": "きせつの　えいきょうで\nがいけんが　かわる　ポケモン……\\f\n\nこれも　しんかの　いっしゅと\nいえるのでしょうか？",
-    "translation": "受到季节的影响，\n外观发生变化的宝可梦……\\f\n\n这也可以说\n是一种进化吧？",
+    "translation": "因为季节的影响\n而变换外形的宝可梦……\\f\n\n这也是进化的\n一种吗？",
     "index": 1
   },
   {
@@ -80,61 +80,61 @@
   {
     "key": "BW_messages_script_0364_0013",
     "original": "もうしあげにくいのですが……\nその ポケモンは\\r\n[0101,0000]とは　ちがいますよ……",
-    "translation": "非常抱歉啊……\n这个宝可梦\\r\n并不是[0101,0000]啊……",
+    "translation": "非常抱歉啊……\n这只宝可梦\\r\n并不是[0101,0000]啊……",
     "index": 13
   },
   {
     "key": "BW_messages_script_0364_0014",
     "original": "きょん！",
-    "translation": "哟！",
+    "translation": "啾！",
     "index": 14
   },
   {
     "key": "BW_messages_script_0364_0015",
     "original": "きょん！　きょんきょん！",
-    "translation": "哟！哟哟！",
+    "translation": "啾！啾啾啾！",
     "index": 15
   },
   {
     "key": "BW_messages_script_0364_0016",
     "original": "きょーん！　きょーん！",
-    "translation": "哟ー！哟ー！",
+    "translation": "啾！啾！！",
     "index": 16
   },
   {
     "key": "BW_messages_script_0364_0017",
     "original": "きょん……",
-    "translation": "哟……",
+    "translation": "啾……",
     "index": 17
   },
   {
     "key": "BW_messages_script_0364_0018",
     "original": "となりの　ケースの　なかの\nおんどや　しつどを　きかいで\\r\nコントロールしてるの",
-    "translation": "旁边的盒内温度和湿度\n是用机器控制的。",
+    "translation": "旁边盒子内的温度和\n湿度是用机械控制的。",
     "index": 18
   },
   {
     "key": "BW_messages_script_0364_0019",
     "original": "ガラスに　さわると　ほんのりつめたい\\f\nケースの　なかでは　しょくぶつが\nかわいい　みを　つけてる！",
-    "translation": "摸了摸玻璃，\n有点冷。\\f\n盒子里的植物\n结了可爱的果实！",
+    "translation": "玻璃稍微有点冷。\\f\n盒子里的植物结出了\n可爱的果实！",
     "index": 19
   },
   {
     "key": "BW_messages_script_0364_0020",
     "original": "ガラスに　さわると　とても　つめたい\\f\nケースの　なかの　しょくぶつは\nはっぱが　ちって　かれている……",
-    "translation": "摸了摸玻璃，\n非常冷。\\f\n盒子里的植物的\n叶子枯掉了……",
+    "translation": "玻璃非常冷。\\f\n盒子里的植物叶子散落，\n枯萎了……",
     "index": 20
   },
   {
     "key": "BW_messages_script_0364_0021",
     "original": "ガラスに　さわると　すこしあたたかい\\f\nケースの　なかでは　しょくぶつの\nちいさな　めが　でてる！",
-    "translation": "摸了摸玻璃，\n有点暖和。\\f\n盒子里的植物\n发了小小的芽！",
+    "translation": "玻璃还挺暖和。\\f\n盒子里的植物\n长出了嫩芽！",
     "index": 21
   },
   {
     "key": "BW_messages_script_0364_0022",
     "original": "ガラスに　さわると　すこし　あつい\\f\nケースの　なかは　しょくぶつの\nおおきな　はっぱで　いっぱいだ！",
-    "translation": "摸了摸玻璃，\n有点热。\\f\n盒子里的植物\n长了满满的大叶子！",
+    "translation": "玻璃有点热。\\f\n盒子里的植物\n长满了大叶子！",
     "index": 22
   },
   {

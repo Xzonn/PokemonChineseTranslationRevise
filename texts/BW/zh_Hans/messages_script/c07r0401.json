@@ -8,7 +8,7 @@
   {
     "key": "BW_messages_script_0124_0001",
     "original": "きみも　トレーナーなら\nどれだけ　あいじょうを　もって\\f\nポケモンを　そだてているか\nわたくしに　みせてくれないかい？",
-    "translation": "既然你也是训练家，\n那你能否让我看看，\\r\n你到底是抱着多大的爱意\\r\n去培育宝可梦的呢？",
+    "translation": "你如果也是训练家的话，\n就给我看看\\f\n你是带着多少的热情\n去培育宝可梦的吧。",
     "index": 1
   },
   {
@@ -20,7 +20,7 @@
   {
     "key": "BW_messages_script_0124_0003",
     "original": "おお！\nどの　ポケモンだい？\\f\n",
-    "translation": "哦哦！\n要给我看哪个宝可梦呢？\\f\n",
+    "translation": "哦哦！\n哪只宝可梦呢？\\f\n",
     "index": 3
   },
   {
@@ -32,67 +32,67 @@
   {
     "key": "BW_messages_script_0124_0005",
     "original": "……うーむ\nちょっと　わからないねえ",
-    "translation": "……嗯，\n有点看不透呢。",
+    "translation": "……唔，\n不是很清楚啊。",
     "index": 5
   },
   {
     "key": "BW_messages_script_0124_0006",
     "original": "むむ？　タマゴの　そだちぐあいは\nちょっと　はんだんが　むずかしいね",
-    "translation": "唔？蛋的培育状况\n不太好判断呢。",
+    "translation": "唔唔？要判断蛋的\n培育情况不容易啊。",
     "index": 6
   },
   {
     "key": "BW_messages_script_0124_0007",
     "original": "おお！　この　[0101,0000]\nであったときは　レベル[0202,0001]　だったのに\\r\nいまでは　レベル[0202,0002]　なのかい！\\f\n",
-    "translation": "哦！这个[0101,0000]\n相遇时等级只有[0202,0001]，\\r\n现在等级已经有[0202,0002]啦！\\f\n",
+    "translation": "哦哦！这[0101,0000]\n刚遇见的时候才[0202,0001]级，\\r\n现在已经是[0202,0002]级了啊！\\f\n",
     "index": 7
   },
   {
     "key": "BW_messages_script_0124_0008",
     "original": "すごく　そだてたんだねえ\nあいじょう　たっぷりだねえ\\f\n",
-    "translation": "培育得很好呢！\n爱意满满哦。\\f\n",
+    "translation": "你培育得非常好，\n充满爱意啊。\\f\n",
     "index": 8
   },
   {
     "key": "BW_messages_script_0124_0009",
     "original": "かなり　そだてたんだねえ\nあいじょう　かんじるねえ\\f\n",
-    "translation": "培育得很不错呢，\n能感受到你的用心。\\f\n",
+    "translation": "你培育得很好，\n我感受到爱意了。\\f\n",
     "index": 9
   },
   {
     "key": "BW_messages_script_0124_0010",
     "original": "けっこう　そだてたんだねえ\nあいじょう　あるねえ\\f\n",
-    "translation": "培育得不错，\n确实抱着爱意啊！\\f\n",
+    "translation": "你培育得不错，\n有爱意啊。\\f\n",
     "index": 10
   },
   {
     "key": "BW_messages_script_0124_0011",
     "original": "なるほど！　わずかだが　たしかに\nきみの　あいじょうを　かんじられるね\\f\n",
-    "translation": "原来如此！虽然不多，\n但是能感受到你的用心。\\f\n",
+    "translation": "原来如此！虽然不多，但我确实\n感受到了你的爱意。\\f\n",
     "index": 11
   },
   {
     "key": "BW_messages_script_0124_0012",
     "original": "それは　すばらしい　あいじょうを\nみせてくれた　おれい　だよ！",
-    "translation": "你给我看到了如此美妙的感情，\n这是给你的谢礼！",
+    "translation": "这是感谢你让我看到了\n美妙爱意的谢礼！",
     "index": 12
   },
   {
     "key": "BW_messages_script_0124_0013",
     "original": "いやー　きみには\nいいものを　みせてもらった！\\f\nこれからも　あいじょう　こめて\nポケモンを　そだててほしいね！",
-    "translation": "哎呀ーー\n你真是让我一饱眼福啊！\\f\n在这之后也请\n饱含爱意地培育宝可梦吧！",
+    "translation": "哎呀，\n真是见识到了！\\f\n今后也要饱含着爱意\n培育宝可梦啊！",
     "index": 13
   },
   {
     "key": "BW_messages_script_0124_0014",
     "original": "って　ちっとも　そだってないねえ\\f\nだけど　もんだいないよ\nこれから　ともに　たびをすれば\\r\nどんどん　そだつに　きまってるよ！",
-    "translation": "啊，一点都没有培育啊。\\f\n不过没问题哦，\n只要今后一起旅行，\\r\n一定会不断成长的！",
+    "translation": "怎么完全没有培育啊。\\f\n但是没问题，\n只要今后一起冒险，\\r\n肯定能不断成长！",
     "index": 14
   },
   {
     "key": "BW_messages_script_0124_0015",
     "original": "だいすきクラブへ　ようこそ！\\f\nポケモンと　あなたが\nどれだけ　なかよしか　みましょうか？",
-    "translation": "欢迎来到发烧友俱乐部！\\f\n让我看看宝可梦和你之间\n到底有多亲密吧？",
+    "translation": "欢迎来到宝可梦发烧友俱乐部！\\f\n你和你的宝可梦\n有多亲密了呢？",
     "index": 15
   },
   {
@@ -104,7 +104,7 @@
   {
     "key": "BW_messages_script_0124_0017",
     "original": "タマゴと　なかよしか　どうかは\nあたしにも　ちょっと　わからないわ",
-    "translation": "我不太擅长看透\n你和蛋之间的感情哦。",
+    "translation": "和蛋的亲密度\n我不是很清楚。",
     "index": 17
   },
   {
@@ -116,55 +116,55 @@
   {
     "key": "BW_messages_script_0124_0019",
     "original": "とびっきり　なついているのね！\nみてる　あたしが　ジェラシーよ！",
-    "translation": "它与你非常友好，\n连我都嫉妒你们呢！",
+    "translation": "和你已经非常非常亲密了！\n我看着都有些妒忌了！",
     "index": 19
   },
   {
     "key": "BW_messages_script_0124_0020",
     "original": "かなり　なついているわね！\nあなた　やさしい　ひとなのね！",
-    "translation": "它对你十分友好，\n你真是个善良的人！",
+    "translation": "和你非常亲密啊！\n你真是个好人！",
     "index": 20
   },
   {
     "key": "BW_messages_script_0124_0021",
     "original": "なついてるわね\nあなたといるのが　うれしいのね",
-    "translation": "它看起来挺喜欢你的，\n很高兴在你身边。",
+    "translation": "和你很亲密啊，\n有你在身边它很开心。",
     "index": 21
   },
   {
     "key": "BW_messages_script_0124_0022",
     "original": "うん　すこし　なついてる……\nそんな　ふんいき　ね",
-    "translation": "嗯……我感觉你们之间\n稍微亲密了一点。",
+    "translation": "嗯，有点亲密了……",
     "index": 22
   },
   {
     "key": "BW_messages_script_0124_0023",
     "original": "よくも　わるくもなく……\nふつうの　かんけい　って　かんじ",
-    "translation": "跟你说不上好与坏……\n就是很普通的那种关系。",
+    "translation": "不好也不坏……\n比较一般的关系。",
     "index": 23
   },
   {
     "key": "BW_messages_script_0124_0024",
     "original": "うーん……\nあんまり　すかれていないかも",
-    "translation": "嗯……\n并不是很喜欢你呢。",
+    "translation": "唔……\n好像不是很喜欢你啊。",
     "index": 24
   },
   {
     "key": "BW_messages_script_0124_0025",
     "original": "ひょっとして　あなた……\\f\nとっても　きびしい　ひと？\nすごく　きらわれている　かんじ……",
-    "translation": "难道说你……\\f\n是个十分严厉的人？\n能感觉到它特别不喜欢你……",
+    "translation": "莫非你……\\f\n是个很严厉的人？\n感觉它好像很讨厌你啊……",
     "index": 25
   },
   {
     "key": "BW_messages_script_0124_0026",
     "original": "もう　てれやさん……！\nかくさずに　おねえさんに　みせてよ",
-    "translation": "哎呀，你还真害羞呢……！\n别藏着了，快给姐姐看看！",
+    "translation": "不要害羞啦……\n快给姐姐看看吧。",
     "index": 26
   },
   {
     "key": "BW_messages_script_0124_0027",
     "original": "むふぅ",
-    "translation": "姆呼",
+    "translation": "唔呼",
     "index": 27
   },
   {

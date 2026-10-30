@@ -2,37 +2,37 @@
   {
     "key": "B2W2_messages_common_0069_0000",
     "original": "ライブたいかいに　さんかするため\nデジタルせんしゅしょうを\\r\n\nこうしん　します\\f\n\nデジタルせんしゅしょうを\nうわがきしても　よろしいですか？",
-    "translation": "要参加实况大会\n需要更新数字选手证。\\f\n\n确定要覆盖\n数字选手证吗？",
+    "translation": "要参加现场大赛\n需要更新数字选手证。\\f\n\n确定要覆盖\n数字选手证吗？",
     "index": 0
   },
   {
     "key": "B2W2_messages_common_0069_0001",
     "original": "ライブたいかいに　さんかするため\nデジタルせんしゅしょうを\\r\n\nこうしん　します\\f\n\nぜんかいの　たいかいで　おこなった\nバトルボックスの　とうろくは\\r\n\nかいじょ　されます\\f\n\nデジタルせんしゅしょうを\nうわがきしても　よろしいですか？",
-    "translation": "要参加实况大会\n需要更新数字选手证。\\f\n\n上次大会进行的\n对战盒子登录\\r\n\n将会解除。\\f\n\n确定要覆盖\n数字选手证吗？",
+    "translation": "要参加现场大赛\n需要更新数字选手证。\\f\n\n将会解除上次大赛\n登录的对战盒子。\\f\n\n确定要覆盖\n数字选手证吗？",
     "index": 1
   },
   {
     "key": "B2W2_messages_common_0069_0002",
     "original": "せきがいせんつうしんで\nせんしゅしょうを　じゅしんします\\f\n\nじぶんと　あいての\nＤＳカードを　むきあわせて\\r\n\nＡボタンを　おしてください\\f\n",
-    "translation": "用红外线通信\n接收选手证。\\f\n\n请将自己的ＤＳ卡带\n面向对方的卡带\\r\n\n按下Ａ键。\\f\n",
+    "translation": "使用红外线连接\n接收选手证。\\f\n\n请将双方的\nＤＳ卡对准，\\r\n\n并按下Ａ键。\\f\n",
     "index": 2
   },
   {
     "key": "B2W2_messages_common_0069_0003",
     "original": "いちど　たいかいに　とうろくして\nかいじょ　しています\\f\n\nこんかいの　たいかいは\nとうろく　できません\\f\n",
-    "translation": "登录一次大会后\n解除。\\f\n\n本届大会\n无法登录。\\f\n",
+    "translation": "曾经注册过本次大赛，\n且取消了参赛。\\f\n\n因此无法再次\n参加本次大赛。\\f\n",
     "index": 3
   },
   {
     "key": "B2W2_messages_common_0069_0004",
     "original": "この　たいかいに　さんかして\nたいせんを　おえています\\f\n\nいちど　さんかした　たいかいは\nとうろく　できません\\f\n",
-    "translation": "参加大会\n结束对战。\\f\n\n参加过一次的大会\n无法登录。\\f\n",
+    "translation": "已参加过本次大赛，\n并已完成了对战。\\f\n\n无法注册\n已经参加过的大赛。\\f\n",
     "index": 4
   },
   {
     "key": "B2W2_messages_common_0069_0005",
     "original": "バトルボックスの　ポケモンを\nたいかいに　とうろくします\\f\n\nちゅうい！\nいちど　とうろくすると\\r\n\nさんかを　かいじょ　するまで\\r\n\nバトルボックスへ　ポケモンを\\r\n\nだしいれ　できなくなります\\f\n\nバトルボックスの　ポケモンを\nとうろく　しても　よろしいですか？",
-    "translation": "将对战盒子的宝可梦\n登录到大会中。\\f\n\n注意！\n一旦登录后\\r\n\n直到解除参加之前\\r\n\n都无法取出或放入\\r\n\n盒子中的宝可梦。\\f\n\n确定要登录对战盒子\n内的宝可梦吗？",
+    "translation": "将对战盒子的宝可梦\n登录到大赛中。\\f\n\n注意！\n一旦登录后\\r\n\n直到解除参加之前\\r\n\n都无法取出或放入\\r\n\n盒子中的宝可梦。\\f\n\n确定要登录对战盒子\n内的宝可梦吗？",
     "index": 5
   },
   {
@@ -56,25 +56,25 @@
   {
     "key": "B2W2_messages_common_0069_0009",
     "original": "たいかいの　じょうけんを\nみたしていません\\f\n\nたいかいの　ルールを　かくにんして\nバトルボックスに　ポケモンを\\r\n\nセット　してください\\f\n",
-    "translation": "未满足\n大会的条件。\\f\n\n请确认大会的规则，\n选定对战盒子的\\r\n\n宝可梦。\\f\n",
+    "translation": "未满足\n大赛的条件。\\f\n\n请确认大赛的规则，\n选定对战盒子的\\r\n\n宝可梦。\\f\n",
     "index": 9
   },
   {
     "key": "B2W2_messages_common_0069_0010",
     "original": "レポートに　かきこんでいます\nでんげんを　きらないでください",
-    "translation": "正在进行记录，\n请不要切断电源。",
+    "translation": "正在写入记录……\n请勿切断电源。",
     "index": 10
   },
   {
     "key": "B2W2_messages_common_0069_0011",
     "original": "バトルボックスの　ポケモンを\nとうろく　しました\\f\n\nたいかいの　さんかを\nかいじょするまで\\r\n\nバトルボックスの　ポケモンは\\r\n\nかえられなく　なります\\f\n",
-    "translation": "对战盒子的\n宝可梦登录完毕。\\f\n\n在大会参加\n解除之前\\r\n\n对战盒子内的宝可梦\\r\n\n都无法进行替换。\\f\n",
+    "translation": "对战盒子的\n宝可梦登录完毕。\\f\n\n在参加大赛\n解除之前，\\r\n\n对战盒子内的宝可梦\\r\n\n都无法进行替换。\\f\n",
     "index": 11
   },
   {
     "key": "B2W2_messages_common_0069_0012",
     "original": "ポケモンバトルたいかい！\nなにを　しますか？",
-    "translation": "欢迎来到宝可梦对战大会！\n有什么能帮到您的吗？",
+    "translation": "欢迎来到宝可梦对战大赛！\n有什么能帮到您的吗？",
     "index": 12
   },
   {
@@ -92,55 +92,55 @@
   {
     "key": "B2W2_messages_common_0069_0015",
     "original": "さんかを　かいじょする",
-    "translation": "解除参加",
+    "translation": "取消参赛",
     "index": 15
   },
   {
     "key": "B2W2_messages_common_0069_0016",
     "original": "さいごの　たいせんの　きろくを\nさいせい　します\\f\n",
-    "translation": "播放最后一次的\n对战记录\\f\n",
+    "translation": "播放最后一场\n比赛的记录。\\f\n",
     "index": 16
   },
   {
     "key": "B2W2_messages_common_0069_0017",
     "original": "さんかを　かいじょすると\nおなじ　たいかいに　さんかできません\\f\n\nかいじょしても　よろしいですか？",
-    "translation": "解除参加后\n无法参加同届的大会。\\f\n\n确定要解除吗？",
+    "translation": "如果取消参加的话，\n就不能再次参加相同的大赛。\\f\n\n要取消参加吗？",
     "index": 17
   },
   {
     "key": "B2W2_messages_common_0069_0018",
     "original": "たいかいの　さんかを　かいじょします\nほんとうに　よろしいですか？",
-    "translation": "确定要解除\n参加大会吗？",
+    "translation": "真的要取消参加\n大赛吗？",
     "index": 18
   },
   {
     "key": "B2W2_messages_common_0069_0019",
     "original": "バトルボックスの　とうろくを\nかいじょ　しました\\f\n",
-    "translation": "对战盒子的登录\n解除了。\\f\n",
+    "translation": "已解除登录\n对战盒子。\\f\n",
     "index": 19
   },
   {
     "key": "B2W2_messages_common_0069_0020",
     "original": "たいせんする　あいてと\nせきがいせんつうしん　します\\f\n\nじぶんと　あいての\nＤＳカードを　むきあわせて\\r\n\nＡボタンを　おしてください\\f\n",
-    "translation": "与对战的对手\n进行红外线通信。\\f\n\n请将自己的ＤＳ卡带\n面向对方的卡带\\r\n\n按下Ａ键。\\f\n",
+    "translation": "和对战对手\n进行红外线连线。\\f\n\n请将双方的\nＤＳ卡对准，\\r\n\n并按下Ａ键。\\f\n",
     "index": 20
   },
   {
     "key": "B2W2_messages_common_0069_0021",
     "original": "せきがいせんつうしんを\nやめますか？",
-    "translation": "要取消\n红外线通信吗？",
+    "translation": "要取消\n红外线连接吗？",
     "index": 21
   },
   {
     "key": "B2W2_messages_common_0069_0022",
     "original": "おたがいの　えらんでいる\nたいかいが　ちがいます\\f\n\nデジタルせんしゅしょうを\nかくにんして\\f\n\nかかりいんの　しじに\nしたがって　ください\\f\n",
-    "translation": "双方选择了\n不同的大会。\\f\n\n请确认数字选手证后\n听从工作人员的指示。\\f\n",
+    "translation": "双方选择了\n不同的大赛。\\f\n\n请确认数字选手证后\n听从工作人员的指示。\\f\n",
     "index": 22
   },
   {
     "key": "B2W2_messages_common_0069_0023",
     "original": "たいせん　あいてが\nみつかりました！",
-    "translation": "发现了\n对战对手！",
+    "translation": "已找到对战对手！",
     "index": 23
   },
   {
@@ -170,13 +170,13 @@
   {
     "key": "B2W2_messages_common_0069_0028",
     "original": "つうしんに　\nしっぱい　しました\\f\n",
-    "translation": "通信失败。\\f\n",
+    "translation": "连接失败。\\f\n",
     "index": 28
   },
   {
     "key": "B2W2_messages_common_0069_0029",
     "original": "ライブたいかいを　しゅうりょうします\\f\n",
-    "translation": "结束实况大会。\\f\n",
+    "translation": "现场大赛结束。\\f\n",
     "index": 29
   },
   {
@@ -188,19 +188,19 @@
   {
     "key": "B2W2_messages_common_0069_0031",
     "original": "たいかいを　しゅうりょうします\nおつかれさまでした\\f\n",
-    "translation": "结束大会，\n辛苦您了。\\f\n",
+    "translation": "大赛结束，\n辛苦了。\\f\n",
     "index": 31
   },
   {
     "key": "B2W2_messages_common_0069_0032",
     "original": "データを　うけとっています……\nしばらく　おまちください",
-    "translation": "资料受理中……\n请稍等。",
+    "translation": "正在接收数据……\n请稍等。",
     "index": 32
   },
   {
     "key": "B2W2_messages_common_0069_0033",
     "original": "たいせん　あいてを　さがしています……\nしばらく　おまちください",
-    "translation": "寻找对战对手中……\n请稍等。",
+    "translation": "正在寻找对战对手……\n请稍等。",
     "index": 33
   },
   {
@@ -224,13 +224,13 @@
   {
     "key": "B2W2_messages_common_0069_0037",
     "original": "バトルボックスに\nポケモンが　１ひきも　いません\\f\n\nたいかいの　ルールを　かくにんして\nバトルボックスに　ポケモンを\\r\n\nセット　してください\\f\n",
-    "translation": "对战盒子内\n一只宝可梦也没有。\\f\n\n请确认大会的规则，\n选定对战盒子的\\r\n\n宝可梦。\\f\n",
+    "translation": "对战盒子内\n一只宝可梦也没有。\\f\n\n请确认大赛的规则，\n选定对战盒子的\\r\n\n宝可梦。\\f\n",
     "index": 37
   },
   {
     "key": "B2W2_messages_common_0069_0038",
     "original": "ポケモンを\nえらんで　ください",
-    "translation": "请选择宝可梦",
+    "translation": "请选择宝可梦。",
     "index": 38
   },
   {
@@ -248,7 +248,7 @@
   {
     "key": "B2W2_messages_common_0069_0041",
     "original": "たいかいの　じょうけんを\nみたしていません\\f\n",
-    "translation": "没有满足\n大会的要求。\\f\n",
+    "translation": "没有满足\n大赛的要求。\\f\n",
     "index": 41
   },
   {
@@ -260,7 +260,7 @@
   {
     "key": "B2W2_messages_common_0069_0043",
     "original": "ポケモンの　レベルが\nじょうけんを　みたしていません\\f\n",
-    "translation": "宝可梦的等级\n不满足要求。\\f\n",
+    "translation": "宝可梦的等级未达到要求。\\f\n",
     "index": 43
   },
   {
@@ -272,7 +272,7 @@
   {
     "key": "B2W2_messages_common_0069_0045",
     "original": "おなじ　しゅるいの\nポケモンが　います\\f\n",
-    "translation": "有同样种类\n的宝可梦。\\f\n",
+    "translation": "队伍中有同一种宝可梦。\\f\n",
     "index": 45
   },
   {
@@ -308,7 +308,7 @@
   {
     "key": "B2W2_messages_common_0069_0051",
     "original": "たいかいの　ルールを　かくにんして\nバトルボックスに　ポケモンを\\r\n\nセット　してください\\f\n",
-    "translation": "请在确认大会\n的规则后设置\\r\n\n对战盒子里的宝可梦。\\f\n",
+    "translation": "请在确认大赛\n的规则后设置\\r\n\n对战盒子里的宝可梦。\\f\n",
     "index": 51
   },
   {

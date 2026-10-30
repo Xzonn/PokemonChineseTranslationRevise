@@ -8,19 +8,19 @@
   {
     "key": "BW_messages_common_0139_0001",
     "original": "たいせんまえの　ことばを　かんがえよう",
-    "translation": "请考虑对战前的台词。",
+    "translation": "请考虑开战前的话。",
     "index": 1
   },
   {
     "key": "BW_messages_common_0139_0002",
     "original": "かったときの　きめゼリフを　かんがえよう",
-    "translation": "请考虑胜利时的台词。",
+    "translation": "请选择胜利时说的话。",
     "index": 2
   },
   {
     "key": "BW_messages_common_0139_0003",
     "original": "まけたときの　いいわけを　かんがえよう",
-    "translation": "请考虑失败时的台词。",
+    "translation": "请选择失败时的理由。",
     "index": 3
   },
   {
@@ -32,7 +32,7 @@
   {
     "key": "BW_messages_common_0139_0005",
     "original": "ユニオンあいさつを　かんがえよう",
-    "translation": "请考虑在联机时的问候。",
+    "translation": "请考虑在联机时打招呼时说的话。",
     "index": 5
   },
   {
@@ -68,13 +68,13 @@
   {
     "key": "BW_messages_common_0139_0011",
     "original": "グループ\nモード",
-    "translation": "分组模式",
+    "translation": "分类模式",
     "index": 11
   },
   {
     "key": "BW_messages_common_0139_0012",
     "original": "あいうえお\nモード",
-    "translation": "注音模式",
+    "translation": "假名模式",
     "index": 12
   },
   {
@@ -92,7 +92,7 @@
   {
     "key": "BW_messages_common_0139_0015",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 15
   },
   {
@@ -122,7 +122,7 @@
   {
     "key": "BW_messages_common_0139_0020",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 20
   },
   {

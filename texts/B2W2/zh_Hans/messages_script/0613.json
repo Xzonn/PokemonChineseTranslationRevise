@@ -2,79 +2,79 @@
   {
     "key": "B2W2_messages_script_0613_0000",
     "original": "ようこそ！\nおかいもの　ですね？",
-    "translation": "欢迎！\n要买东西吗？",
+    "translation": "欢迎光临！\n请问您有什么需要？",
     "index": 0
   },
   {
     "key": "B2W2_messages_script_0613_0001",
     "original": "また　どうぞ！",
-    "translation": "下次再来吧！",
+    "translation": "欢迎再次光临！",
     "index": 1
   },
   {
     "key": "B2W2_messages_script_0613_0002",
     "original": "その　ほかに　わたしどもで\nなにか　おちからに　なれることは？",
-    "translation": "还有什么\n我能帮忙的吗？",
+    "translation": "其他还有什么\n可以帮到您的吗？",
     "index": 2
   },
   {
     "key": "B2W2_messages_script_0613_0003",
     "original": "おかねが　たりないですよ！\\f\n",
-    "translation": "您的钱不够！\\f\n",
+    "translation": "您的钱不够呢！\\f\n",
     "index": 3
   },
   {
     "key": "B2W2_messages_script_0613_0004",
     "original": "[0109,0000]を\nいくつ　おかいあげに　なりますか？",
-    "translation": "[0109,0000]\n要买几个呢？",
+    "translation": "您要买几个[0109,0000]？",
     "index": 4
   },
   {
     "key": "B2W2_messages_script_0613_0005",
     "original": "[0109,0000]　ですね\n[0201,0001]コで　[0206,0002]円に　なりますが？",
-    "translation": "[0109,0000]\n[0201,0001]个，需要[0206,0002]元……",
+    "translation": "\n[0201,0001]个[0109,0000]啊，一共是$[0206,0002]，要买吗？",
     "index": 5
   },
   {
     "key": "B2W2_messages_script_0613_0006",
     "original": "[0109,0000]　ですね\n[0203,0002]ＢＰに　なりますが？",
-    "translation": "[0109,0000]是吧，\n需要[0203,0002]ＢＰ……",
+    "translation": "[0109,0000]是吧，\n[0203,0002]ＢＰ，可以吗？",
     "index": 6
   },
   {
     "key": "B2W2_messages_script_0613_0007",
     "original": "ＮＯ．[0201,0000]「[0107,0001]」ですね\n[0204,0002]円に　なりますが？",
-    "translation": "ＮＯ．[0201,0000]“[0107,0001]”是吧，\n需要[0204,0002]元……",
+    "translation": "ＮＯ．[0201,0000]“[0107,0001]”是吧，\n$[0204,0002]，可以吗？",
     "index": 7
   },
   {
     "key": "B2W2_messages_script_0613_0008",
     "original": "ＮＯ．[0201,0000]「[0107,0001]」ですね\n[0203,0002]ＢＰに　なりますが？",
-    "translation": "ＮＯ．[0201,0000]“[0107,0001]”是吧，\n需要[0203,0002]ＢＰ……",
+    "translation": "ＮＯ．[0201,0000]“[0107,0001]”是吧，\n[0203,0002]ＢＰ，可以吗？",
     "index": 8
   },
   {
     "key": "B2W2_messages_script_0613_0009",
     "original": "はい　どうぞ\nまいど　ありがとう　ございます[BE05,0001]\\f\n\n[0109,0000]を\n[0112,0001]ポケットに　しまった\\f\n",
-    "translation": "那么请收好，\n非常感谢您的惠顾。[BE05,0001]\\f\n\n[0109,0000]收进了\n[0112,0001]包包。\\f\n",
+    "translation": "那么请收好，\n非常感谢您的惠顾。[BE05,0001]\\f\n\n[0109,0000]收进了\n[0112,0001]口袋。\\f\n",
     "index": 9
   },
   {
     "key": "B2W2_messages_script_0613_0010",
     "original": "それ　いじょう\nもちきれないですよ！\\f\n",
-    "translation": "这个超过了\n允许的持有数哟！\\f\n",
+    "translation": "您已经拿不下了\n呢！\\f\n",
     "index": 10
   },
   {
     "key": "B2W2_messages_script_0613_0011",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 11
   },
   {
     "key": "B2W2_messages_script_0613_0012",
     "original": "[0204,0001]円",
-    "translation": "[0204,0001]元",
+    "translation": "$[0204,0001]",
     "index": 12
   },
   {
@@ -92,13 +92,13 @@
   {
     "key": "B2W2_messages_script_0613_0015",
     "original": "プレミアボール　１コ\nおまけ　しておきますね！\\f\n",
-    "translation": "特别送给您\n１个纪念球！\\f\n",
+    "translation": "还要多送\n１个纪念球给您哦！\\f\n",
     "index": 15
   },
   {
     "key": "B2W2_messages_script_0613_0016",
     "original": "ＢＰが　たりないですよ！\\f\n",
-    "translation": "ＢＰ不够啊！\\f\n",
+    "translation": "您的ＢＰ不够呢！\\f\n",
     "index": 16
   },
   {
@@ -116,7 +116,7 @@
   {
     "key": "B2W2_messages_script_0613_0019",
     "original": "なんでも　ないです",
-    "translation": "没什么事",
+    "translation": "没什么",
     "index": 19
   },
   {
@@ -128,7 +128,7 @@
   {
     "key": "B2W2_messages_script_0613_0021",
     "original": "[0206,0000]円",
-    "translation": "[0206,0000]元",
+    "translation": "$[0206,0000]",
     "index": 21
   },
   {
@@ -140,7 +140,7 @@
   {
     "key": "B2W2_messages_script_0613_0023",
     "original": "もってるかず　[0202,0000]コ",
-    "translation": "持有数　[0202,0000]个",
+    "translation": "持有数量[0202,0000]个",
     "index": 23
   },
   {
@@ -152,7 +152,7 @@
   {
     "key": "B2W2_messages_script_0613_0025",
     "original": "[0206,0000]円",
-    "translation": "[0206,0000]元",
+    "translation": "$[0206,0000]",
     "index": 25
   },
   {

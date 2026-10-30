@@ -8,7 +8,7 @@
   {
     "key": "BW_messages_common_0179_0001",
     "original": "さいしょから　はじめる",
-    "translation": "从头开始",
+    "translation": "从头开始游戏",
     "index": 1
   },
   {
@@ -56,7 +56,7 @@
   {
     "key": "BW_messages_common_0179_0009",
     "original": "プレイじかん　[0202,0000]：[0201,0001]",
-    "translation": "游玩时间　[0202,0000]:[0201,0001]",
+    "translation": "游戏时间　[0202,0000]:[0201,0001]",
     "index": 9
   },
   {
@@ -80,7 +80,7 @@
   {
     "key": "BW_messages_common_0179_0013",
     "original": "[0202,0000]：[0201,0001]",
-    "translation": "[0202,0000]:[0201,0001]",
+    "translation": "[0202,0000]：[0201,0001]",
     "index": 13
   },
   {
@@ -104,7 +104,7 @@
   {
     "key": "BW_messages_common_0179_0017",
     "original": "ほんたいの　せっていにより\nむせんつうしんが　つかえません\\f\nむせんつうしんを　つかうには\nほんたいせっていの　むせんつうしんを\\r\nオンにしてください　（５０６９９）",
-    "translation": "由于本机的设置，\n无法使用无线连接。\\f\n要使用无线连接的话，\n请将本机设置中的无线连接按钮\\r\n调至ＯＮ（５０６９９）。",
+    "translation": "由于主机的设定\n而无法使用无线连接。\\f\n要使用无线连接的话，\n请在主机里将无线连接\\r\n设定为ＯＮ。（５０６９９）",
     "index": 17
   },
   {
@@ -128,7 +128,7 @@
   {
     "key": "BW_messages_common_0179_0021",
     "original": "つうしんを　はじめると\nこのゲームを　さいだいげん　たのしめます\nつねに　つうしんを　おこないますので\nひこうきや　びょういんなど\nむせんつうしんが　きんしの　ばしょでは\nつうしんを　せつだんしてください\nゲームちゅうの　Ｃギアがめんでも\nへんこう　することが　できます",
-    "translation": "开始连接，\n就可享受这款游戏的最大乐趣。\n由于一直保持着连接，\n请在飞机以及医院等\n禁止无线连接的地方关闭连接。\n也可以通过游戏中的Ｃ装置画面\n进行更改。",
+    "translation": "进行通信能够享受到\n这个游戏最大的乐趣！\n因为通信是随时进行的，\n所以在飞机或者医院等等禁止\n无线连接的地方请自觉进行切断。\n在游戏中的Ｃ装置画面里\n也能够进行更改。",
     "index": 21
   },
   {
@@ -140,19 +140,19 @@
   {
     "key": "BW_messages_common_0179_0023",
     "original": "べつの　レポートが　かかれています\nこれから　はじめる　ぼうけんは\nとちゅうで　レポートを\nかくことが　できません！\nそれでも　はじめますか？",
-    "translation": "还留有其它的记录，\n现在开始冒险的话，\n中途就不能\n写入记录！\n即使这样也要开始吗？",
+    "translation": "已经有其他记录了，\n现在开始的冒险，\n中途将无法保存记录，\n是否要继续？",
     "index": 23
   },
   {
     "key": "BW_messages_common_0179_0024",
     "original": "Ａボタン　ぼうけんを　はじめる",
-    "translation": "按Ａ键开始冒险",
+    "translation": "Ａ键　开始冒险",
     "index": 24
   },
   {
     "key": "BW_messages_common_0179_0025",
     "original": "Ｂボタン　やめる",
-    "translation": "按Ｂ键结束",
+    "translation": "Ｂ键　取消",
     "index": 25
   },
   {
@@ -164,37 +164,37 @@
   {
     "key": "BW_messages_common_0179_0027",
     "original": "Ｃギアの　きのうが\nせいげんされますが　よろしいですか？",
-    "translation": "Ｃ装置的功能将会受限，\n要继续吗？",
+    "translation": "Ｃ装置的功能会被限制，\n可以吗？",
     "index": 27
   },
   {
     "key": "BW_messages_common_0179_0028",
     "original": "レポートの　ないようが\nきえてしまった！",
-    "translation": "记录的内容\n消失了！",
+    "translation": "记录的内容消失不见了！",
     "index": 28
   },
   {
     "key": "BW_messages_common_0179_0029",
     "original": "きえて　しまった　バトルビデオの\nきろくが　あります！",
-    "translation": "还留有消失的\n对战视频记录。",
+    "translation": "残留着已清除的对战视频的记录！",
     "index": 29
   },
   {
     "key": "BW_messages_common_0179_0030",
     "original": "Ｃギアの　スキンデータが\nきえてしまった！",
-    "translation": "Ｃ装置的皮肤数据\n消失了！",
+    "translation": "Ｃ装置的\n皮肤数据消失了！",
     "index": 30
   },
   {
     "key": "BW_messages_common_0179_0031",
     "original": "とくべつな　バトルけんていの\nデータが　きえてしまった！",
-    "translation": "特别的对战鉴定\n数据消失了！",
+    "translation": "特别的对战鉴定的\n数据消失了！",
     "index": 31
   },
   {
     "key": "BW_messages_common_0179_0032",
     "original": "ミュージカルの　えんもくデータが\nきえてしまった！",
-    "translation": "音乐剧的节目数据\n消失了！",
+    "translation": "音乐剧的节目数据消失了！",
     "index": 32
   },
   {
@@ -206,13 +206,13 @@
   {
     "key": "BW_messages_common_0179_0034",
     "original": "でんどういりポケモンの\nきろくが　きえてしまった！",
-    "translation": "登入名人堂的宝可梦的\n记录消失了！",
+    "translation": "进入殿堂的宝可梦\n的记录消失了！",
     "index": 34
   },
   {
     "key": "BW_messages_common_0179_0035",
     "original": "ふしぎな　おくりものの\nきろくが　きえてしまった！",
-    "translation": "神秘礼物的\n记录消失了！",
+    "translation": "不可思议礼物\n的记录消失了！",
     "index": 35
   }
 ]

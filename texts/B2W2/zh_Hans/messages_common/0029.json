@@ -62,7 +62,7 @@
   {
     "key": "B2W2_messages_common_0029_0010",
     "original": "スタンプ",
-    "translation": "印章",
+    "translation": "图章",
     "index": 10
   },
   {
@@ -170,37 +170,37 @@
   {
     "key": "B2W2_messages_common_0029_0028",
     "original": "ともだちを　さがしています！",
-    "translation": "寻找朋友！",
+    "translation": "正在寻找朋友！",
     "index": 28
   },
   {
     "key": "B2W2_messages_common_0029_0029",
     "original": "ともだちを　さがしています・",
-    "translation": "寻找朋友・",
+    "translation": "正在寻找朋友・",
     "index": 29
   },
   {
     "key": "B2W2_messages_common_0029_0030",
     "original": "ともだちを　さがしています・・",
-    "translation": "寻找朋友・・",
+    "translation": "正在寻找朋友・・",
     "index": 30
   },
   {
     "key": "B2W2_messages_common_0029_0031",
     "original": "ともだちを　さがしています・・・",
-    "translation": "寻找朋友・・・",
+    "translation": "正在寻找朋友・・・",
     "index": 31
   },
   {
     "key": "B2W2_messages_common_0029_0032",
     "original": "ライブキャスターを\nしゅうりょう　しますか？",
-    "translation": "是否结束\n实况转播器？",
+    "translation": "要关闭\n即时通讯器吗？",
     "index": 32
   },
   {
     "key": "B2W2_messages_common_0029_0033",
     "original": "リーダーが　やめると　かいさんに\nなりますが　よろしいですか？",
-    "translation": "若队长离开，队伍就会解散，\n是否要离开？",
+    "translation": "组长如果退出，群组将会解散。\n确定要退出吗？",
     "index": 33
   },
   {
@@ -218,25 +218,25 @@
   {
     "key": "B2W2_messages_common_0029_0036",
     "original": "リーダーが　しゅうりょうしたので　\nかいさんします",
-    "translation": "由于队长离开，队伍解散。",
+    "translation": "由于队长离开，\n队伍已解散。",
     "index": 36
   },
   {
     "key": "B2W2_messages_common_0029_0037",
     "original": "あいてが　しゅうりょうしたので　\nかいさんします",
-    "translation": "由于对手离开，队伍解散。",
+    "translation": "由于对手离开，\n队伍已解散。",
     "index": 37
   },
   {
     "key": "B2W2_messages_common_0029_0038",
     "original": "メンバーが　いなくなったので\nしゅうりょうします",
-    "translation": "由于队员离开了，\n就此结束。",
+    "translation": "由于队员已离开，\n就此结束。",
     "index": 38
   },
   {
     "key": "B2W2_messages_common_0029_0039",
     "original": "よびだしに　しっぱいしました",
-    "translation": "呼叫失败。",
+    "translation": "呼唤失败。",
     "index": 39
   },
   {
@@ -248,13 +248,13 @@
   {
     "key": "B2W2_messages_common_0029_0041",
     "original": "ペアレンタルコントロールの\nせっていにより　しゃしんデータの\nそうじゅしんが\nせいげん　されています\nがぞうを　だしたいときは\nほんたいせっていで\nせいげんを　かいじょ　してください",
-    "translation": "照片数据的传送已被\n家长监控的\n设定限制。\n传送画像时，\n请在主机设定中\n解除限制。",
+    "translation": "照片数据的传送已被\n家长监控的\n设定限制。\n传送画像时，\n请在主机设置中\n解除限制。",
     "index": 41
   },
   {
     "key": "B2W2_messages_common_0029_0042",
     "original": "あいての　しゅうりょうを　まっています",
-    "translation": "正在等待对方结束。",
+    "translation": "正在等待对方结束……",
     "index": 42
   },
   {
@@ -398,25 +398,25 @@
   {
     "key": "B2W2_messages_common_0029_0066",
     "original": "あか",
-    "translation": "红",
+    "translation": "红色",
     "index": 66
   },
   {
     "key": "B2W2_messages_common_0029_0067",
     "original": "あお",
-    "translation": "蓝",
+    "translation": "蓝色",
     "index": 67
   },
   {
     "key": "B2W2_messages_common_0029_0068",
     "original": "き",
-    "translation": "黄",
+    "translation": "黄色",
     "index": 68
   },
   {
     "key": "B2W2_messages_common_0029_0069",
     "original": "みどり",
-    "translation": "绿",
+    "translation": "绿色",
     "index": 69
   }
 ]

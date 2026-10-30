@@ -2,7 +2,7 @@
   {
     "key": "BW_messages_common_0072_0000",
     "original": "もう１つのＤＳに　ポケットモンスターの\nダイヤモンド・パール・プラチナ・\nハートゴールド・ソウルシルバー\nいずれかの　ソフトを　セットして\nでんげんを　いれた　あとに\nうえがめんを　さんこうに　して\n『ＤＳダウンロードプレイ』から\n『ポケシフター　ＩＤ：[0204,0000]』を\nえらんでください",
-    "translation": "在另一台ＤＳ中插入宝可梦\n钻石／珍珠／白金／\n心金／魂银\n其中一款软件，\n打开电源之后，\n请参考上屏幕，\n从“ＤＳ下载游戏”中选择\n“宝可梦传送ＩＤ：[0204,0000]”。",
+    "translation": "在另一台ＤＳ中插入《宝可梦\n钻石／珍珠／白金／心金／魂银》\n其中某个软件，\n打开电源之后\n参考上面的画面，\n从“ＤＳ下载游戏”\n中选择\n“宝可梦传送　ＩＤ：[0204,0000]”。",
     "index": 0
   },
   {
@@ -20,61 +20,61 @@
   {
     "key": "BW_messages_common_0072_0003",
     "original": "ポケシフター　きどうちゅう",
-    "translation": "正在启动宝可梦传送。",
+    "translation": "宝可梦传送正在启动。",
     "index": 3
   },
   {
     "key": "BW_messages_common_0072_0004",
     "original": "ポケシフター　じっけんちゅう……",
-    "translation": "宝可梦传送还在测试中…… ",
+    "translation": "宝可梦传送实验中……",
     "index": 4
   },
   {
     "key": "BW_messages_common_0072_0005",
     "original": "じっけんデータを\nじゅしん　しています",
-    "translation": "正在接收\n测试数据。",
+    "translation": "正在接受\n实验数据。",
     "index": 5
   },
   {
     "key": "BW_messages_common_0072_0006",
     "original": "レポートに　かきこんでいます\nでんげんを　きらないでください",
-    "translation": "正在写入记录，\n请不要关闭电源。",
+    "translation": "正在写入记录……\n请勿切断电源。",
     "index": 6
   },
   {
     "key": "BW_messages_common_0072_0007",
     "original": "レポートに　かきこみました[BE02,003C]",
-    "translation": "已写入记录[BE02,003C]。",
+    "translation": "记录保存完毕。[BE02,003C]",
     "index": 7
   },
   {
     "key": "BW_messages_common_0072_0008",
     "original": "ポケシフターを\nしゅうりょうしています[BE02,003C]",
-    "translation": "宝可梦传送\n结束[BE02,003C]。",
+    "translation": "宝可梦传送\n结束。[BE02,003C]",
     "index": 8
   },
   {
     "key": "BW_messages_common_0072_0009",
     "original": "ポケシフターを　ちゅうししますか？",
-    "translation": "要终止宝可梦传送吗？",
+    "translation": "是否中止宝可梦传送？",
     "index": 9
   },
   {
     "key": "BW_messages_common_0072_0010",
     "original": "もう１つの　ＤＳの\nせつぞくに　しっぱい　しました\\f\n",
-    "translation": "与另一台ＤＳ的连接\n失败了。\\f\n",
+    "translation": "与另一台ＤＳ\n连接失败。\\f\n",
     "index": 10
   },
   {
     "key": "BW_messages_common_0072_0011",
     "original": "もう１つの　ＤＳの\nけっていを　まっています",
-    "translation": "正在等待另一台ＤＳ的\n确认。",
+    "translation": "正在等待另一台ＤＳ的\n决定。",
     "index": 11
   },
   {
     "key": "BW_messages_common_0072_0012",
     "original": "ポケシフター　ＩＤ：[0204,0000]",
-    "translation": "宝可梦传送ＩＤ：[0204,0000]。",
+    "translation": "宝可梦传送　ＩＤ：[0204,0000]",
     "index": 12
   },
   {
@@ -92,7 +92,7 @@
   {
     "key": "BW_messages_common_0072_0015",
     "original": "てんそうマシン　ＩＤ:[0204,0000]",
-    "translation": "传送机器ＩＤ：[0204,0000] ",
+    "translation": "传送机器　ＩＤ:[0204,0000]",
     "index": 15
   },
   {
@@ -122,127 +122,127 @@
   {
     "key": "BW_messages_common_0072_0020",
     "original": "もう１つのＤＳに　ポケットモンスターの\nダイヤモンド・パール・プラチナ・\nハートゴールド・ソウルシルバー\nいずれかの　ソフトを　セットして\nでんげんを　いれた　あとに\nしたがめんを　さんこうに　して\n『ＤＳダウンロードプレイ』から\n『てんそうマシン　ＩＤ：[0204,0000]』を\nえらんでください\nＢボタン：キャンセル",
-    "translation": "在另一台ＤＳ中插入宝可梦\n钻石／珍珠／白金／\n心金／魂银\n其中一款软件，\n打开电源之后，\n请参考下屏幕，\n从“ＤＳ下载游戏”中选择\n“宝可梦传送ＩＤ：[0204,0000]”。\nＢ键：取消",
+    "translation": "在另一台ＤＳ中插入《宝可梦\n钻石／珍珠／白金／心金／魂银》\n其中某个软件，\n打开电源之后\n参考上面的画面，\n从“ＤＳ下载游戏”\n中选择\n“传送机器　ＩＤ:[0204,0000]”。\nＢ键：取消",
     "index": 20
   },
   {
     "key": "BW_messages_common_0072_0021",
     "original": "てんそうマシン　きどうちゅう！\nしばらく　おまちください",
-    "translation": "传送机器启动中！\n请稍等。",
+    "translation": "传送机器正在启动！\n请稍等。",
     "index": 21
   },
   {
     "key": "BW_messages_common_0072_0022",
     "original": "えいがのポケモンが　[0202,0000]ひき　います\n[0202,0000]ひき　すべてを\\f\nポケットモンスターブラックに\nつれてきますが　よろしいですか？",
-    "translation": "有[0202,0000]只电影中的宝可梦。\\f\n要将这[0202,0000]只宝可梦\n全部带到宝可梦 黑吗？",
+    "translation": "有[0202,0000]只电影中\n的宝可梦。\\f\n是否将[0202,0000]只全部带回\n宝可梦黑？",
     "index": 22
   },
   {
     "key": "BW_messages_common_0072_0023",
     "original": "えいがのポケモンが　[0202,0000]ひき　います\n[0202,0000]ひき　すべてを\\f\nポケットモンスターホワイトに\nつれてきますが　よろしいですか？",
-    "translation": "有[0202,0000]只电影中的宝可梦。\\f\n要将这[0202,0000]只宝可梦\n全部带到宝可梦 白吗？",
+    "translation": "有[0202,0000]只电影中\n的宝可梦。\\f\n是否将[0202,0000]只全部带回\n宝可梦白？",
     "index": 23
   },
   {
     "key": "BW_messages_common_0072_0024",
     "original": "ボックスに　あきが　ありません！\nボックスを　せいりしてください！\\f\n",
-    "translation": "盒子已经没有空位了！\n请整理盒子！\\f\n",
+    "translation": "盒子里没有空位！\n请整理盒子！\\f\n",
     "index": 24
   },
   {
     "key": "BW_messages_common_0072_0025",
     "original": "てんそうマシンで\nポケモンを　てんそうちゅうです！\nしばらく　おまちください",
-    "translation": "正在用传送机器\n传送宝可梦！\n请稍等。",
+    "translation": "正在用传送机器\n传送宝可梦！\n请稍等片刻。",
     "index": 25
   },
   {
     "key": "BW_messages_common_0072_0026",
     "original": "もっている　どうぐは　バッグに\nもどりますが　よろしいですか？",
-    "translation": "要把道具放回包包里吗？",
+    "translation": "是否将道具\n放回包包？",
     "index": 26
   },
   {
     "key": "BW_messages_common_0072_0027",
     "original": "バッグに　いっぱいの　どうぐは\nきえてしまいますが　よろしいですか？",
-    "translation": "包包已满。\n新增道具将会消失，确定吗？",
+    "translation": "在包包中数量超过上限的\n道具将会消失，可以吗？",
     "index": 27
   },
   {
     "key": "BW_messages_common_0072_0028",
     "original": "てんそうマシンで　ポケモンを\nつれてくるのを　ちゅうし　しますか？",
-    "translation": "要中止带回\n传送机器中的宝可梦吗？",
+    "translation": "是否中止利用传送机器\n传送宝可梦？",
     "index": 28
   },
   {
     "key": "BW_messages_common_0072_0029",
     "original": "ポケモンの　てんそうを\nちゅうし　します！\\f\n",
-    "translation": "宝可梦传送\n中止！\\f\n",
+    "translation": "中止宝可梦的\n传送！\\f\n",
     "index": 29
   },
   {
     "key": "BW_messages_common_0072_0030",
     "original": "えいがの　ポケモンを　[0202,0000]ひき\nぶじに　てんそうできました！\\f\nてんそうした　ポケモンは\nボックスに　はいりました！\\f\n",
-    "translation": "电影中的宝可梦[0202,0000]只\n顺利的传送了！\\f\n传来的宝可梦\n被放进了盒子！\\f\n",
+    "translation": "电影中的宝可梦已有[0202,0000]只\n传送成功！\\f\n被传送的宝可梦已放入\n盒子！\\f\n",
     "index": 30
   },
   {
     "key": "BW_messages_common_0072_0031",
     "original": "ロックカプセルが　みつかりました。\nロックカプセルを　ひきとりますか？",
-    "translation": "找到了上锁的容器。\n要拿上吗？",
+    "translation": "找到了上锁的容器。\n要取得上锁的容器吗？",
     "index": 31
   },
   {
     "key": "BW_messages_common_0072_0032",
     "original": "てんそうマシンで\nロックカプセルを　てんそうちゅうです！\nしばらく　おまちください",
-    "translation": "正在用传送机器传送\n上锁的容器，\n请稍等。",
+    "translation": "正在用传送机器传送\n上锁的容器！\n请稍等。",
     "index": 32
   },
   {
     "key": "BW_messages_common_0072_0033",
     "original": "ロックカプセルを\nぶじに　てんそうできました！\\f\nてんそうした　ロックカプセルは\nバッグの　たいせつなものポケットに\nはいりました！\\f\n",
-    "translation": "上锁的容器\n顺利传送！\\f\n传来的上锁的容器\n放进了包包的\n重要物品一栏！\\f\n",
+    "translation": "上锁的容器已成功\n传送！\\f\n已传送的上锁的容器被\n放入包包的贵重品\n中了！\\f\n",
     "index": 33
   },
   {
     "key": "BW_messages_common_0072_0034",
     "original": "レポートに　かきこんでいます\nでんげんを　きらないでください",
-    "translation": "正在写入记录，\n请不要关闭电源。",
+    "translation": "正在写入记录……\n请勿切断电源。",
     "index": 34
   },
   {
     "key": "BW_messages_common_0072_0035",
     "original": "てんそうマシンの\nさぎょうが　おわりました\nもう１つの　ＤＳの\nでんげんを　きってください\\f\n",
-    "translation": "転送マシンの\n作業が終わりました\nもう１つのＤＳの\n電源を切ってください\\f\n",
+    "translation": "传送机器\n工作完成，\n请关闭另一台ＤＳ的\n电源。\\f\n",
     "index": 35
   },
   {
     "key": "BW_messages_common_0072_0036",
     "original": "ひでんわざを　おぼえている\nポケモンを　てんそうマシンで\nつれてくる　ことが　できません！\\f\nおぼえていない　ポケモンを\n[0202,0000]ひき　つれてきます！\\f\n",
-    "translation": "掌握秘传招式的宝可梦\n无法用传送机器传送！\\f\n把没有掌握秘传招式的宝可梦\n[0202,0000]带过来！\\f\n",
+    "translation": "掌握秘传招式的\n宝可梦无法用\n传送机器传送！\\f\n请准备[0202,0000]只\n没有秘传招式的宝可梦！\\f\n",
     "index": 36
   },
   {
     "key": "BW_messages_common_0072_0037",
     "original": "ロックカプセルは　すでに\nうけとっています\\f\n",
-    "translation": "上锁的容器\n已经领取完毕。\\f\n",
+    "translation": "上锁的容器已经\n领取完毕。\\f\n",
     "index": 37
   },
   {
     "key": "BW_messages_common_0072_0038",
     "original": "セーブに　しっぱいしました\nてんそうマシンを　しゅうりょうします\\f\n",
-    "translation": "保存失败，\n传送结束。\\f\n",
+    "translation": "保存记录失败，\n传送将要结束。\\f\n",
     "index": 38
   },
   {
     "key": "BW_messages_common_0072_0039",
     "original": "レポートに　かきこみました\\f\n",
-    "translation": "已经写入了记录。\\f\n",
+    "translation": "记录保存完毕。\\f\n",
     "index": 39
   },
   {
     "key": "BW_messages_common_0072_0040",
     "original": "てんそうできる　ものが　\nありませんでした\\f\n",
-    "translation": "没有可以传送的物品。\\f\n",
+    "translation": "没有可传送的\n物品。\\f\n",
     "index": 40
   },
   {
@@ -254,7 +254,7 @@
   {
     "key": "BW_messages_common_0072_0042",
     "original": "てんそうマシンを　ちゅうししますか？",
-    "translation": "要中止传送机器吗？",
+    "translation": "是否中止传送机器？",
     "index": 42
   },
   {
@@ -266,7 +266,7 @@
   {
     "key": "BW_messages_common_0072_0044",
     "original": "レポートを　よみこむことが\nできませんでした\nレポートが　かかれていないか\nこわれている　かのうせいがあります\\f\nてんそうマシンを　しゅうりょうします\\f\n",
-    "translation": "无法读取记录。\n可能是没有记录，\n也可能是数据已损坏。\\f\n传送中止。\\f\n",
+    "translation": "无法读取记录。\n可能是没有记录，\n也可能是数据已损坏。\\f\n传送将要结束。\\f\n",
     "index": 44
   }
 ]

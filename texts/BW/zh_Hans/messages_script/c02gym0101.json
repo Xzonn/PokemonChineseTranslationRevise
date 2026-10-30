@@ -2,7 +2,7 @@
   {
     "key": "BW_messages_script_0022_0000",
     "original": "ようこそ！\nシッポウはくぶつかん　へ",
-    "translation": "欢迎！\n这里是七宝博物馆。",
+    "translation": "欢迎来到\n七宝博物馆！",
     "index": 0
   },
   {
@@ -26,13 +26,13 @@
   {
     "key": "BW_messages_script_0022_0004",
     "original": "うーむ！　この　こっかくは\nいつみても……　ホレボレしますな\\f\n",
-    "translation": "嗯！这副骨骼，\n无论何时看……都是如此令人着迷。\\f\n",
+    "translation": "唔！这骨头不管\n怎么看……都让人着迷啊。\\f\n",
     "index": 4
   },
   {
     "key": "BW_messages_script_0022_0005",
     "original": "どうも　わたくし\nふくかんちょうの　キダチ　です\\f\nせっかく　いらしたのです　\nかんないを　あんない　しましょう！\\f\n",
-    "translation": "你好，\n我是副馆长木立。\\f\n难得来一趟，\n我来给你介绍一下馆内吧！\\f\n",
+    "translation": "你好，\n我是副馆长木立。\\f\n您远道而来。\n就让我带您在馆里转转吧！\\f\n",
     "index": 5
   },
   {
@@ -50,7 +50,7 @@
   {
     "key": "BW_messages_script_0022_0008",
     "original": "ああ　こちらは\nただの　ふるいいし　です\\f\nさばくあたりで　みつかったのですが\nふるいこと　いがいには　まったく\\r\nかちが　なさそうな　ものでして……\\f\nただ　とても　キレイですので\nてんじ　しております\\f\n",
-    "translation": "啊啊，这边的啊，\n就是一块普通的年代久远的石头。\\f\n是在沙漠附近找到的，\n不过它除了足够古老以外，\\r\n看起来没什么价值……\\f\n不过，因为非常好看，\n就拿来做展示了。\\f\n",
+    "translation": "啊啊，这边的啊，\n就是一块普通的年代久远石头。\\f\n是在沙漠附近找到的，\n不过它除了足够古老以外，\\r\n看起来没什么价值……\\f\n不过，因为非常好看，\n就拿来做展示了。\\f\n",
     "index": 8
   },
   {
@@ -140,19 +140,19 @@
   {
     "key": "BW_messages_script_0022_0023",
     "original": "ホネの　ひょうほん　って\nふしぎ　なんですよ……\\f\nきのうてきで　むだのない　デザインも\nがいけん　からは　みえない\\f\nなんだか　ほんしつ　って　ことばを\nあらわしているようで……　ホレボレです",
-    "translation": "骨骼标本，\n真不可思议呢……简洁实用的设计，\n单看外表却看不出来。\\f\n总觉得，用语言来形容它的话，\n那就是“本质”了吧……太迷人了。",
+    "translation": "骨头标本\n真是不可思议啊……\\f\n一般是看不到这种\n纯机能的设计感的。\\f\n用到本质这种词汇\n来形容……真让人着迷。",
     "index": 23
   },
   {
     "key": "BW_messages_script_0022_0024",
     "original": "せかいかっこくの　めずらしいモノ……\nはくぶつかんは　ロマンが　つまってる",
-    "translation": "世界各国的奇珍异宝……\n博物馆真是浪漫的集合体。",
+    "translation": "世界各国的稀有物件……\n博物馆真是浪漫的集合体啊。",
     "index": 24
   },
   {
     "key": "BW_messages_script_0022_0025",
     "original": "あわわわわ！",
-    "translation": "哇啊啊啊啊！",
+    "translation": "啊哇哇哇！\n",
     "index": 25
   },
   {
@@ -170,7 +170,7 @@
   {
     "key": "BW_messages_script_0022_0028",
     "original": "もしかすると　いんせきと　いっしょに\nうちゅうから　やってきた\\r\nポケモンも　いるかもしれんのう",
-    "translation": "说不定存在一个\n跟着陨石一起，\\r\n从宇宙来的宝可梦。",
+    "translation": "搞不好还有宝可梦\n是和陨石一同从\\r\n外太空来的啊。",
     "index": 28
   },
   {
@@ -182,7 +182,7 @@
   {
     "key": "BW_messages_script_0022_0030",
     "original": "せかいじゅうを　とびまわっていた\nポケモンの　ホネの　ひょうほん",
-    "translation": "曾在世界各地来回飞行的\n宝可梦的骨骼。",
+    "translation": "在全世界翱翔的\n宝可梦的骨骼标本。",
     "index": 30
   },
   {
@@ -194,37 +194,37 @@
   {
     "key": "BW_messages_script_0022_0032",
     "original": "とても　がんじょうな　こうらで\nまもっていた　ポケモンのカセキ",
-    "translation": "用非常坚硬的甲壳来防御的\n宝可梦的化石。",
+    "translation": "有非常坚硬的壳保护的\n宝可梦化石。",
     "index": 32
   },
   {
     "key": "BW_messages_script_0022_0033",
     "original": "うちゅうウイルスが\nふちゃくしていた　いんせき",
-    "translation": "曾附着着宇宙病毒的\n陨石。",
+    "translation": "附着宇宙病毒的\n陨石。",
     "index": 33
   },
   {
     "key": "BW_messages_script_0022_0034",
     "original": "さばくに　うもれていた\nこだいの　まるい　いし",
-    "translation": "被埋没在沙漠中的\n古代的圆形石头。",
+    "translation": "埋在沙漠中的\n古代圆石。",
     "index": 34
   },
   {
     "key": "BW_messages_script_0022_0035",
     "original": "まだ　かいどく　されていない\nもじが　きざまれた　せきばん",
-    "translation": "篆刻着仍未被解读的文字的\n石板。",
+    "translation": "刻着还未解读的\n文字的石板。",
     "index": 35
   },
   {
     "key": "BW_messages_script_0022_0036",
     "original": "むかしの　ひとびとが\nまつりのときに　つけた　かめん",
-    "translation": "古人举办祭典时戴的\n面具。",
+    "translation": "以前的人们\n祭祀时戴的面具。",
     "index": 36
   },
   {
     "key": "BW_messages_script_0022_0037",
     "original": "とある　ポケモンが\nぶきとして　もっていた　ホネ",
-    "translation": "某种宝可梦作为武器拿着的\n骨头。",
+    "translation": "某种宝可梦\n当作武器的骨头。",
     "index": 37
   }
 ]

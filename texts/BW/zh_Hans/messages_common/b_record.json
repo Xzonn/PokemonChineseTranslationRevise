@@ -2,7 +2,7 @@
   {
     "key": "BW_messages_common_0003_0000",
     "original": "いまの　しょうぶを\nバトルビデオに　きろく　しますか？",
-    "translation": "要将刚才的对战\n保存进对战视频中吗？",
+    "translation": "要把战斗结果记录到\n对战视频吗？",
     "index": 0
   },
   {
@@ -20,7 +20,7 @@
   {
     "key": "BW_messages_common_0003_0003",
     "original": "いまの　しょうぶの　きろくは\nのこりませんが　よろしいですか？",
-    "translation": "确定不保存刚才的\n对战记录吗？",
+    "translation": "这场对战记录将不会保留，\n可以吗？",
     "index": 3
   },
   {
@@ -38,7 +38,7 @@
   {
     "key": "BW_messages_common_0003_0006",
     "original": "ぜんかいの　バトルビデオを　けして\nうわがき　しても　よろしいですか？",
-    "translation": "要删除上次的对战视频，\n覆盖这次的吗？",
+    "translation": "是否要删除上次的\n对战视频并覆盖？",
     "index": 6
   },
   {
@@ -62,7 +62,7 @@
   {
     "key": "BW_messages_common_0003_0010",
     "original": "たたかいが　きろく　されました！",
-    "translation": "对战情况已经被记录下来了！",
+    "translation": "战斗情况已经被记录下来了！",
     "index": 10
   },
   {
@@ -74,25 +74,25 @@
   {
     "key": "BW_messages_common_0003_0012",
     "original": "あいてを　まっています\nしばらく　おまち　ください！",
-    "translation": "等待对手中，\n请稍候片刻！",
+    "translation": "正在等待对手，\n请稍等！",
     "index": 12
   },
   {
     "key": "BW_messages_common_0003_0013",
     "original": "この　あいてとは　ろくが　できません\nしばらく　おまち　ください！",
-    "translation": "该对手无法录像，\n请稍候片刻！",
+    "translation": "不能和这个对手进行录像，\n请稍等！",
     "index": 13
   },
   {
     "key": "BW_messages_common_0003_0014",
     "original": "この　あいてとは　ろくが　できません",
-    "translation": "与该对手的对战无法录像。",
+    "translation": "无法录制和此对手的对战。",
     "index": 14
   },
   {
     "key": "BW_messages_common_0003_0015",
     "original": "この　しょうぶは　ろくが　できません",
-    "translation": "这场对战无法录像。",
+    "translation": "这场战斗不能录像。",
     "index": 15
   },
   {
@@ -122,121 +122,121 @@
   {
     "key": "BW_messages_common_0003_0020",
     "original": "コロシアム　シングル\nせいげんなし",
-    "translation": "圆形竞技场单打\n无限制",
+    "translation": "圆形竞技场\n单打无限制",
     "index": 20
   },
   {
     "key": "BW_messages_common_0003_0021",
     "original": "コロシアム　シングル\nフラット",
-    "translation": "圆形竞技场单打\n受限",
+    "translation": "圆形竞技场　单打\n受限",
     "index": 21
   },
   {
     "key": "BW_messages_common_0003_0022",
     "original": "コロシアム　シングル\nせいげんなし シューターあり",
-    "translation": "圆形竞技场单打\n无限制 有发射器",
+    "translation": "圆形竞技场　单打\n无限制　有发射器",
     "index": 22
   },
   {
     "key": "BW_messages_common_0003_0023",
     "original": "コロシアム　シングル\nフラット　シューターあり",
-    "translation": "圆形竞技场单打\n受限 有奇迹发射器",
+    "translation": "圆形竞技场　单打\n受限　有发射器",
     "index": 23
   },
   {
     "key": "BW_messages_common_0003_0024",
     "original": "コロシアム　ダブル\nせいげんなし",
-    "translation": "圆形竞技场双打\n无限制",
+    "translation": "圆形竞技场\n双打无限制",
     "index": 24
   },
   {
     "key": "BW_messages_common_0003_0025",
     "original": "コロシアム　ダブル\nフラット",
-    "translation": "圆形竞技场双打\n受限",
+    "translation": "圆形竞技场　双打\n受限",
     "index": 25
   },
   {
     "key": "BW_messages_common_0003_0026",
     "original": "コロシアム　ダブル\nせいげんなし シューターあり",
-    "translation": "圆形竞技场双打\n无限制 有发射器",
+    "translation": "圆形竞技场　双打\n无限制　有发射器",
     "index": 26
   },
   {
     "key": "BW_messages_common_0003_0027",
     "original": "コロシアム　ダブル\nフラット　シューターあり",
-    "translation": "圆形竞技场双打\n受限 有奇迹发射器",
+    "translation": "圆形竞技场　双打\n受限　有发射器",
     "index": 27
   },
   {
     "key": "BW_messages_common_0003_0028",
     "original": "コロシアム　トリプル\nせいげんなし",
-    "translation": "圆形竞技场三打\n无限制",
+    "translation": "圆形竞技场　三打\n无限制",
     "index": 28
   },
   {
     "key": "BW_messages_common_0003_0029",
     "original": "コロシアム　トリプル\nフラット",
-    "translation": "圆形竞技场三打\n受限",
+    "translation": "圆形竞技场　三打\n受限",
     "index": 29
   },
   {
     "key": "BW_messages_common_0003_0030",
     "original": "コロシアム　トリプル\nせいげんなし シューターあり",
-    "translation": "圆形竞技场三打\n无限制 有发射器",
+    "translation": "圆形竞技场　三打\n无限制　有发射器",
     "index": 30
   },
   {
     "key": "BW_messages_common_0003_0031",
     "original": "コロシアム　トリプル\nフラット　シューターあり",
-    "translation": "圆形竞技场三打\n受限 有奇迹发射器",
+    "translation": "圆形竞技场　三打\n受限　有发射器",
     "index": 31
   },
   {
     "key": "BW_messages_common_0003_0032",
     "original": "コロシアム　ローテーション\nせいげんなし",
-    "translation": "圆形竞技场轮盘\n无限制",
+    "translation": "圆形竞技场　轮盘\n无限制",
     "index": 32
   },
   {
     "key": "BW_messages_common_0003_0033",
     "original": "コロシアム　ローテーション\nフラット",
-    "translation": "圆形竞技场轮盘\n受限",
+    "translation": "圆形竞技场　轮盘\n受限",
     "index": 33
   },
   {
     "key": "BW_messages_common_0003_0034",
     "original": "コロシアム　ローテーション\nせいげんなし シューターあり",
-    "translation": "圆形竞技场轮盘\n无限制 有发射器",
+    "translation": "圆形竞技场　轮盘\n无限制　有发射器",
     "index": 34
   },
   {
     "key": "BW_messages_common_0003_0035",
     "original": "コロシアム　ローテーション\nフラット　シューターあり",
-    "translation": "圆形竞技场轮盘\n受限 有奇迹发射器",
+    "translation": "圆形竞技场　轮盘\n受限　有发射器",
     "index": 35
   },
   {
     "key": "BW_messages_common_0003_0036",
     "original": "コロシアム　マルチ\nせいげんなし",
-    "translation": "圆形竞技场多人\n无限制",
+    "translation": "圆形竞技场　多人\n无限制",
     "index": 36
   },
   {
     "key": "BW_messages_common_0003_0037",
     "original": "コロシアム　マルチ\nフラット",
-    "translation": "圆形竞技场多人\n受限",
+    "translation": "圆形竞技场　多人\n受限",
     "index": 37
   },
   {
     "key": "BW_messages_common_0003_0038",
     "original": "コロシアム　マルチ\nせいげんなし シューターあり",
-    "translation": "圆形竞技场联机\n无限制 有发射器",
+    "translation": "圆形竞技场　多人\n无限制　有发射器",
     "index": 38
   },
   {
     "key": "BW_messages_common_0003_0039",
     "original": "コロシアム　マルチ\nフラット　シューターあり",
-    "translation": "圆形竞技场多人\n受限 有奇迹发射器",
+    "translation": "圆形竞技场　多人\n受限　有发射器",
     "index": 39
   },
   {
@@ -260,109 +260,109 @@
   {
     "key": "BW_messages_common_0003_0043",
     "original": "ランダムマッチ　フリー\nシングル",
-    "translation": "随机对战自由\n单打",
+    "translation": "随机匹配　自由\n单打",
     "index": 43
   },
   {
     "key": "BW_messages_common_0003_0044",
     "original": "ランダムマッチ　フリー\nダブル",
-    "translation": "随机对战自由\n双打",
+    "translation": "随机匹配　自由\n双打",
     "index": 44
   },
   {
     "key": "BW_messages_common_0003_0045",
     "original": "ランダムマッチ　フリー\nトリプル",
-    "translation": "随机对战自由\n三打",
+    "translation": "随机匹配　自由\n三打",
     "index": 45
   },
   {
     "key": "BW_messages_common_0003_0046",
     "original": "ランダムマッチ　フリー\nローテーション",
-    "translation": "随机对战自由\n轮盘",
+    "translation": "随机匹配　自由\n转盘",
     "index": 46
   },
   {
     "key": "BW_messages_common_0003_0047",
     "original": "ランダムマッチ　フリー\nシューターバトル",
-    "translation": "随机对战自由\n奇迹发射器对战",
+    "translation": "随机匹配　自由\n发射器对战",
     "index": 47
   },
   {
     "key": "BW_messages_common_0003_0048",
     "original": "ランダムマッチ　レーティング\nシングル",
-    "translation": "随机对战排名模式\n单打",
+    "translation": "随机匹配　排名\n单打",
     "index": 48
   },
   {
     "key": "BW_messages_common_0003_0049",
     "original": "ランダムマッチ　レーティング\nダブル",
-    "translation": "随机对战排名模式\n双打",
+    "translation": "随机匹配　排名\n双打",
     "index": 49
   },
   {
     "key": "BW_messages_common_0003_0050",
     "original": "ランダムマッチ　レーティング\nトリプル",
-    "translation": "随机对战排名模式\n三打",
+    "translation": "随机匹配　排名\n三打",
     "index": 50
   },
   {
     "key": "BW_messages_common_0003_0051",
     "original": "ランダムマッチ　レーティング\nローテーション",
-    "translation": "随机对战排名模式\n轮盘",
+    "translation": "随机匹配　排名\n转盘",
     "index": 51
   },
   {
     "key": "BW_messages_common_0003_0052",
     "original": "ランダムマッチ　レーティング\nシューターバトル",
-    "translation": "随机对战排名模式\n奇迹发射器对战",
+    "translation": "随机匹配　排名\n发射器对战",
     "index": 52
   },
   {
     "key": "BW_messages_common_0003_0053",
     "original": "たいかい　シングル\nシューターなし",
-    "translation": "大赛单打\n无奇迹发射器",
+    "translation": "大赛　单打\n无发射器",
     "index": 53
   },
   {
     "key": "BW_messages_common_0003_0054",
     "original": "たいかい　シングル\nシューターあり",
-    "translation": "大赛单打\n有奇迹发射器",
+    "translation": "大赛　单打\n有发射器",
     "index": 54
   },
   {
     "key": "BW_messages_common_0003_0055",
     "original": "たいかい　ダブル\nシューターなし",
-    "translation": "大赛双打\n无奇迹发射器",
+    "translation": "大赛　双打\n无发射器",
     "index": 55
   },
   {
     "key": "BW_messages_common_0003_0056",
     "original": "たいかい　ダブル\nシューターあり",
-    "translation": "大赛双打\n有奇迹发射器",
+    "translation": "大赛　双打\n有发射器",
     "index": 56
   },
   {
     "key": "BW_messages_common_0003_0057",
     "original": "たいかい　トリプル\nシューターなし",
-    "translation": "大赛三打\n无奇迹发射器",
+    "translation": "大赛　三打\n无发射器",
     "index": 57
   },
   {
     "key": "BW_messages_common_0003_0058",
     "original": "たいかい　トリプル\nシューターあり",
-    "translation": "大赛三打\n有奇迹发射器",
+    "translation": "大赛　三打\n有发射器",
     "index": 58
   },
   {
     "key": "BW_messages_common_0003_0059",
     "original": "たいかい　ローテーション\nシューターなし",
-    "translation": "大赛轮盘\n无奇迹发射器",
+    "translation": "大赛　转盘\n无发射器",
     "index": 59
   },
   {
     "key": "BW_messages_common_0003_0060",
     "original": "たいかい　ローテーション\nシューターあり",
-    "translation": "大赛轮盘\n有奇迹发射器",
+    "translation": "大赛　转盘\n有发射器",
     "index": 60
   }
 ]

@@ -32,7 +32,7 @@
   {
     "key": "B2W2_messages_script_0249_0005",
     "original": "およしなさい\\f\n",
-    "translation": "算了吧。\\f\n",
+    "translation": "请住手。\\f\n",
     "index": 5
   },
   {
@@ -170,13 +170,13 @@
   {
     "key": "B2W2_messages_script_0249_0028",
     "original": "この　ポケモンが\nめざめるパワーを　おぼえたら\\r\n\nタイプは　「[0103,0000]」！",
-    "translation": "这个宝可梦如果学会\n觉醒力量的话\\r\n\n属性是“[0103,0000]”！",
+    "translation": "这只宝可梦学会\n觉醒力量的话，\\r\n是“[0103,0000]”属性！",
     "index": 28
   },
   {
     "key": "B2W2_messages_script_0249_0029",
     "original": "この　ポケモンが\nつかう　めざめるパワーの\\r\n\nタイプは　「[0103,0000]」！",
-    "translation": "这个宝可梦的\n觉醒力量的\\r\n\n属性是“[0103,0000]”！",
+    "translation": "这只宝可梦的\n觉醒力量的\\r\n\n属性是“[0103,0000]”！",
     "index": 29
   },
   {
@@ -194,7 +194,7 @@
   {
     "key": "B2W2_messages_script_0249_0032",
     "original": "ざんねんですが　この　ポケモンは\nめざめるパワーを　おぼえられない！",
-    "translation": "很遗憾，这个宝可梦\n学不会觉醒力量！",
+    "translation": "很遗憾，这只宝可梦\n学不会觉醒力量！",
     "index": 32
   },
   {

@@ -8,13 +8,13 @@
   {
     "key": "BW_messages_common_0153_0001",
     "original": "いけ！　[011C,0000]　！",
-    "translation": "去吧！[011C,0000]！",
+    "translation": "上吧！[011C,0000]！",
     "index": 1
   },
   {
     "key": "BW_messages_common_0153_0002",
     "original": "[011C,0000]　で\nしょうぶ　です！",
-    "translation": "用[011C,0000]\n来对战！",
+    "translation": "用[011C,0000]来决胜负！",
     "index": 2
   },
   {
@@ -26,7 +26,7 @@
   {
     "key": "BW_messages_common_0153_0004",
     "original": "[011C,0000]\n[011C,0001]　で　いくよ！",
-    "translation": "[011C,0000]\n用[011C,0001]上吧！",
+    "translation": "[011C,0000]\n用[011C,0001]攻击！",
     "index": 4
   },
   {
@@ -56,7 +56,7 @@
   {
     "key": "BW_messages_common_0153_0009",
     "original": "[011C,0000]　で\nびっくり　させるよ！",
-    "translation": "用[011C,0000]\n让你大吃一惊！",
+    "translation": "[011C,0000]让你吓一跳！",
     "index": 9
   },
   {

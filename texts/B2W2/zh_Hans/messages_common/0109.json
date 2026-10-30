@@ -8,7 +8,7 @@
   {
     "key": "B2W2_messages_common_0109_0001",
     "original": "なぞのばしょ",
-    "translation": "谜之场所",
+    "translation": "神秘的地方",
     "index": 1
   },
   {
@@ -272,7 +272,7 @@
   {
     "key": "B2W2_messages_common_0109_0045",
     "original": "Ｎのしろ",
-    "translation": "Ｎ的城堡",
+    "translation": "N的城堡",
     "index": 45
   },
   {
@@ -350,7 +350,7 @@
   {
     "key": "B2W2_messages_common_0109_0058",
     "original": "ショッピングモール",
-    "translation": "Ｒ９购物商场",
+    "translation": "购物广场",
     "index": 58
   },
   {
@@ -380,7 +380,7 @@
   {
     "key": "B2W2_messages_common_0109_0063",
     "original": "Ｐ２ラボ",
-    "translation": "Ｐ２实验室",
+    "translation": "P2实验室",
     "index": 63
   },
   {
@@ -440,7 +440,7 @@
   {
     "key": "B2W2_messages_common_0109_0073",
     "original": "しれんのむろ",
-    "translation": "试炼之室",
+    "translation": "试练之室",
     "index": 73
   },
   {
@@ -638,61 +638,61 @@
   {
     "key": "B2W2_messages_common_0109_0106",
     "original": "カラクサゲート",
-    "translation": "唐草大门",
+    "translation": "唐草闸口",
     "index": 106
   },
   {
     "key": "B2W2_messages_common_0109_0107",
     "original": "サザナミゲート",
-    "translation": "小波大门",
+    "translation": "涟漪闸口",
     "index": 107
   },
   {
     "key": "B2W2_messages_common_0109_0108",
     "original": "シッポウゲート",
-    "translation": "七宝大门",
+    "translation": "七宝闸口",
     "index": 108
   },
   {
     "key": "B2W2_messages_common_0109_0109",
     "original": "ヒウンゲート",
-    "translation": "飞云大门",
+    "translation": "飞云闸口",
     "index": 109
   },
   {
     "key": "B2W2_messages_common_0109_0110",
     "original": "ライモンゲート",
-    "translation": "雷文大门",
+    "translation": "雷文闸口",
     "index": 110
   },
   {
     "key": "B2W2_messages_common_0109_0111",
     "original": "ソウリュウゲート",
-    "translation": "双龙大门",
+    "translation": "双龙闸口",
     "index": 111
   },
   {
     "key": "B2W2_messages_common_0109_0112",
     "original": "ブラックゲート",
-    "translation": "黑色大门",
+    "translation": "黑色闸口",
     "index": 112
   },
   {
     "key": "B2W2_messages_common_0109_0113",
     "original": "ホワイトゲート",
-    "translation": "白色大门",
+    "translation": "白色闸口",
     "index": 113
   },
   {
     "key": "B2W2_messages_common_0109_0114",
     "original": "ブリッジゲート",
-    "translation": "桥梁大门",
+    "translation": "桥梁闸口",
     "index": 114
   },
   {
     "key": "B2W2_messages_common_0109_0115",
     "original": "ロードゲート",
-    "translation": "道路大门",
+    "translation": "道路闸口",
     "index": 115
   },
   {
@@ -872,13 +872,13 @@
   {
     "key": "B2W2_messages_common_0109_0145",
     "original": "タチワキゲート",
-    "translation": "立涌大门",
+    "translation": "立涌闸口",
     "index": 145
   },
   {
     "key": "B2W2_messages_common_0109_0146",
     "original": "ヒオウギゲート",
-    "translation": "桧扇大门",
+    "translation": "桧扇闸口",
     "index": 146
   },
   {
@@ -902,19 +902,19 @@
   {
     "key": "B2W2_messages_common_0109_0150",
     "original": "いわやまのま",
-    "translation": "岩山之间",
+    "translation": "岩山之室",
     "index": 150
   },
   {
     "key": "B2W2_messages_common_0109_0151",
     "original": "ひょうざんのま",
-    "translation": "冰山之间",
+    "translation": "冰山之室",
     "index": 151
   },
   {
     "key": "B2W2_messages_common_0109_0152",
     "original": "くろがねのま",
-    "translation": "黑金之间",
+    "translation": "黑金之室",
     "index": 152
   },
   {

@@ -2,25 +2,25 @@
   {
     "key": "BW_messages_common_0272_0000",
     "original": "『けんさく　モード』",
-    "translation": "“搜寻模式”",
+    "translation": "“搜索模式”",
     "index": 0
   },
   {
     "key": "BW_messages_common_0272_0001",
     "original": "じょうけんを　いれて　ください",
-    "translation": "请输入条件",
+    "translation": "请输入条件。",
     "index": 1
   },
   {
     "key": "BW_messages_common_0272_0002",
     "original": "『けんさくの　けっか』",
-    "translation": "“搜寻结果”",
+    "translation": "“搜索结果”",
     "index": 2
   },
   {
     "key": "BW_messages_common_0272_0003",
     "original": "みつかったかず　[0202,0000]",
-    "translation": "发现数[0202,0000]",
+    "translation": "发现的数量[0202,0000]",
     "index": 3
   },
   {
@@ -68,7 +68,7 @@
   {
     "key": "BW_messages_common_0272_0011",
     "original": "けんさく　しています……",
-    "translation": "搜寻中……",
+    "translation": "正在搜索……",
     "index": 11
   },
   {
@@ -128,7 +128,7 @@
   {
     "key": "BW_messages_common_0272_0021",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 21
   },
   {
@@ -146,19 +146,19 @@
   {
     "key": "BW_messages_common_0272_0024",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 24
   },
   {
     "key": "BW_messages_common_0272_0025",
     "original": "ばんごうじゅん",
-    "translation": "按编号",
+    "translation": "编号排序",
     "index": 25
   },
   {
     "key": "BW_messages_common_0272_0026",
     "original": "ごじゅうおん",
-    "translation": "按五十音",
+    "translation": "按拼音",
     "index": 26
   },
   {
@@ -314,25 +314,25 @@
   {
     "key": "BW_messages_common_0272_0052",
     "original": "イ",
-    "translation": "イ",
+    "translation": "B",
     "index": 52
   },
   {
     "key": "BW_messages_common_0272_0053",
     "original": "ウ",
-    "translation": "ウ",
+    "translation": "C",
     "index": 53
   },
   {
     "key": "BW_messages_common_0272_0054",
     "original": "エ",
-    "translation": "エ",
+    "translation": "D",
     "index": 54
   },
   {
     "key": "BW_messages_common_0272_0055",
     "original": "オ",
-    "translation": "オ",
+    "translation": "E",
     "index": 55
   },
   {
@@ -344,13 +344,13 @@
   {
     "key": "BW_messages_common_0272_0057",
     "original": "キ",
-    "translation": "キ",
+    "translation": "G",
     "index": 57
   },
   {
     "key": "BW_messages_common_0272_0058",
     "original": "ク",
-    "translation": "ク",
+    "translation": "H",
     "index": 58
   },
   {

@@ -2,19 +2,19 @@
   {
     "key": "BW_messages_common_0058_0000",
     "original": "ライブたいかいに　さんかするため\nデジタルせんしゅしょうを\\r\n\nこうしん　します\\f\n\nデジタルせんしゅしょうを\nうわがきしても　よろしいですか？",
-    "translation": "为了参加现场大赛，\n须更新数字选手证。\\f\n\n将会覆盖选手证，\n可以吗？",
+    "translation": "要参加现场大赛\n需要更新数字选手证。\\f\n\n确定要覆盖\n数字选手证吗？",
     "index": 0
   },
   {
     "key": "BW_messages_common_0058_0001",
     "original": "ライブたいかいに　さんかするため\nデジタルせんしゅしょうを\\r\n\nこうしん　します\\f\n\nぜんかいの　たいかいで　おこなった\nバトルボックスの　とうろくは\\r\n\nかいじょ　されます\\f\n\nデジタルせんしゅしょうを\nうわがきしても　よろしいですか？",
-    "translation": "为了参加现场大赛，\n须更新数字选手证。\\f\n\n将解除在上一次大赛中\n注册的对战盒子。\\f\n\n将会覆盖选手证，\n可以吗？",
+    "translation": "要参加现场大赛\n需要更新数字选手证。\\f\n\n将会解除上次大赛\n登录的对战盒子。\\f\n\n确定要覆盖\n数字选手证吗？",
     "index": 1
   },
   {
     "key": "BW_messages_common_0058_0002",
     "original": "せきがいせんつうしんで\nせんしゅしょうを　じゅしんします\\f\n\nじぶんと　あいての\nＤＳカードを　むきあわせて\\r\n\nＡボタンを　おしてください\\f\n",
-    "translation": "使用红外线连线\n接收选手证。\\f\n\n请将双方的\nＤＳ卡对准，\\r\n\n并按下Ａ键。\\f\n",
+    "translation": "使用红外线连接\n接收选手证。\\f\n\n请将双方的\nＤＳ卡对准，\\r\n\n并按下Ａ键。\\f\n",
     "index": 2
   },
   {
@@ -32,7 +32,7 @@
   {
     "key": "BW_messages_common_0058_0005",
     "original": "バトルボックスの　ポケモンを\nたいかいに　とうろくします\\f\n\nちゅうい！\nいちど　とうろくすると\\r\n\nさんかを　かいじょ　するまで\\r\n\nバトルボックスへ　ポケモンを\\r\n\nだしいれ　できなくなります\\f\n\nバトルボックスの　ポケモンを\nとうろく　しても　よろしいですか？",
-    "translation": "使用对战盒子中的宝可梦\n注册大赛。\\f\n\n注意！\n一旦注册成功，\\r\n\n在取消参加之前，\\r\n\n将无法更换\\r\n\n对战盒子中的宝可梦。\\f\n\n使用对战盒子中的宝可梦\n注册大赛，可以吗？",
+    "translation": "将对战盒子的宝可梦\n登录到大赛中。\\f\n\n注意！\n一旦登录后\\r\n\n直到解除参加之前\\r\n\n都无法取出或放入\\r\n\n盒子中的宝可梦。\\f\n\n确定要登录对战盒子\n内的宝可梦吗？",
     "index": 5
   },
   {
@@ -50,37 +50,37 @@
   {
     "key": "BW_messages_common_0058_0008",
     "original": "さんか　ポケモンの\nとうろくを　やめますか？",
-    "translation": "要取消\n参加大赛的宝可梦的注册吗？",
+    "translation": "要取消参加\n宝可梦的登录吗？",
     "index": 8
   },
   {
     "key": "BW_messages_common_0058_0009",
     "original": "たいかいの　じょうけんを\nみたしていません\\f\n\nたいかいの　ルールを　かくにんして\nバトルボックスに　ポケモンを\\r\n\nセット　してください\\f\n",
-    "translation": "不满足\n参加大赛的条件。\\f\n\n请先确认大赛的规则，\n并在对战盒子中放入\\r\n\n符合规则的宝可梦。\\f\n",
+    "translation": "未满足\n大赛的条件。\\f\n\n请确认大赛的规则，\n选定对战盒子的\\r\n\n宝可梦。\\f\n",
     "index": 9
   },
   {
     "key": "BW_messages_common_0058_0010",
     "original": "レポートに　かきこんでいます\nでんげんを　きらないでください",
-    "translation": "正在写入记录，\n请不要关闭电源。",
+    "translation": "正在写入记录……\n请勿切断电源。",
     "index": 10
   },
   {
     "key": "BW_messages_common_0058_0011",
     "original": "バトルボックスの　ポケモンを\nとうろく　しました\\f\n\nたいかいの　さんかを\nかいじょするまで\\r\n\nバトルボックスの　ポケモンは\\r\n\nかえられなく　なります\\f\n",
-    "translation": "已注册使用\n对战盒子中的宝可梦。\\f\n\n在取消参加\n本次大赛之前，\\r\n\n将无法更换\\r\n\n对战盒子中的宝可梦。\\f\n",
+    "translation": "对战盒子的\n宝可梦登录完毕。\\f\n\n在参加大赛\n解除之前，\\r\n\n对战盒子内的宝可梦\\r\n\n都无法进行替换。\\f\n",
     "index": 11
   },
   {
     "key": "BW_messages_common_0058_0012",
     "original": "ポケモンバトルたいかい！\nなにを　しますか？",
-    "translation": "宝可梦大赛！\n接下来做什么？",
+    "translation": "欢迎来到宝可梦对战大赛！\n有什么能帮到您的吗？",
     "index": 12
   },
   {
     "key": "BW_messages_common_0058_0013",
     "original": "たいせんする",
-    "translation": "进行对战",
+    "translation": "对战",
     "index": 13
   },
   {
@@ -92,7 +92,7 @@
   {
     "key": "BW_messages_common_0058_0015",
     "original": "さんかを　かいじょする",
-    "translation": "取消参加",
+    "translation": "取消参赛",
     "index": 15
   },
   {
@@ -116,7 +116,7 @@
   {
     "key": "BW_messages_common_0058_0019",
     "original": "バトルボックスの　とうろくを\nかいじょ　しました\\f\n",
-    "translation": "已经取消\n对战盒子的登录。\\f\n",
+    "translation": "已解除登录\n对战盒子。\\f\n",
     "index": 19
   },
   {
@@ -134,43 +134,43 @@
   {
     "key": "BW_messages_common_0058_0022",
     "original": "おたがいの　えらんでいる\nたいかいが　ちがいます\\f\n\nデジタルせんしゅしょうを\nかくにんして\\f\n\nかかりいんの　しじに\nしたがって　ください\\f\n",
-    "translation": "双方选择的\n大赛不同。\\f\n\n请确认数字选手证，\n并遵从工作人员的指示。\\f\n",
+    "translation": "双方选择了\n不同的大赛。\\f\n\n请确认数字选手证后\n听从工作人员的指示。\\f\n",
     "index": 22
   },
   {
     "key": "BW_messages_common_0058_0023",
     "original": "たいせん　あいてが\nみつかりました！",
-    "translation": "找到比赛对手了！",
+    "translation": "已找到对战对手！",
     "index": 23
   },
   {
     "key": "BW_messages_common_0058_0024",
     "original": "かかりいんの　しじに　したがい\nAボタンを　おしてください\\f\n",
-    "translation": "请按照工作人员指示\n按下Ａ键。\\f\n",
+    "translation": "请听从工作人员的指示\n按下Ａ键。\\f\n",
     "index": 24
   },
   {
     "key": "BW_messages_common_0058_0025",
     "original": "たいせんが　おわりましたので\nバトルボックスの　とうろくを\\r\n\nかいじょ　しました\\f\n",
-    "translation": "因对战结束，\n对战盒子中的宝可梦的\\r\n\n注册已取消。\\f\n",
+    "translation": "对战结束，\n对战盒子内的宝可梦\\r\n\n解除了登录。\\f\n",
     "index": 25
   },
   {
     "key": "BW_messages_common_0058_0026",
     "original": "せんしゅしょうの　じゅしんに　\nしっぱい　しました\\f\n",
-    "translation": "选手证的接收\n失败了。\\f\n",
+    "translation": "选手证接收\n失败了。\\f\n",
     "index": 26
   },
   {
     "key": "BW_messages_common_0058_0027",
     "original": "せんしゅしょうの　じゅしんに　\nしっぱい　しました\\f\n",
-    "translation": "选手证的接收\n失败了。\\f\n",
+    "translation": "选手证接收\n失败了。\\f\n",
     "index": 27
   },
   {
     "key": "BW_messages_common_0058_0028",
     "original": "つうしんに　\nしっぱい　しました\\f\n",
-    "translation": "通信\n失败。\\f\n",
+    "translation": "连接失败。\\f\n",
     "index": 28
   },
   {
@@ -206,25 +206,25 @@
   {
     "key": "BW_messages_common_0058_0034",
     "original": "さいごの　たいせんの　きろくには\nもんだいが　あるため\\r\n\nさいせい　できませんでした\\f\n",
-    "translation": "因最后的对战记录\n发生故障，\\r\n\n不能播放。\\f\n",
+    "translation": "最后一次的对战记录\n有问题。\\r\n\n无法播放。\\f\n",
     "index": 34
   },
   {
     "key": "BW_messages_common_0058_0035",
     "original": "つうしん　たいきちゅう　です……\nしばらく　おまちください",
-    "translation": "正在等待通信……\n请稍等。",
+    "translation": "通信待机中……\n请稍等。",
     "index": 35
   },
   {
     "key": "BW_messages_common_0058_0036",
     "original": "つうしんした　あいてとは\nいちど　たいせん　しています\\f\n\nおなじ　あいてとは\nたいせん　できません\\f\n",
-    "translation": "和通信对手\n已对战过一次。\\f\n\n不能与同一对手\n再次进行对战。\\f\n",
+    "translation": "与通信过的对手\n对战一次。\\f\n\n相同的对手\n无法对战。\\f\n",
     "index": 36
   },
   {
     "key": "BW_messages_common_0058_0037",
     "original": "バトルボックスに\nポケモンが　１ひきも　いません\\f\n\nたいかいの　ルールを　かくにんして\nバトルボックスに　ポケモンを\\r\n\nセット　してください\\f\n",
-    "translation": "对战盒子中\n没有宝可梦。\\f\n\n请确认对战规则后，\n在对战盒子中\\r\n\n放入宝可梦。\\f\n",
+    "translation": "对战盒子内\n一只宝可梦也没有。\\f\n\n请确认大赛的规则，\n选定对战盒子的\\r\n\n宝可梦。\\f\n",
     "index": 37
   },
   {
@@ -236,7 +236,7 @@
   {
     "key": "BW_messages_common_0058_0039",
     "original": "エラーが　はっせいしたため\nたいせんを　しゅうりょうしました\\r\n\nかかりいんの　しじに　したがってください\\f\n",
-    "translation": "因发生错误，\n对战结束。\\r\n\n请按照工作人员指示操作。\\f\n",
+    "translation": "出现错误，\n对战结束。\\r\n\n请听从工作人员的指示。\\f\n",
     "index": 39
   }
 ]

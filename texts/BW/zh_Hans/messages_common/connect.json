@@ -14,7 +14,7 @@
   {
     "key": "BW_messages_common_0031_0002",
     "original": "あと[0200,0000]にん　ひつよう",
-    "translation": "至少还需要[0200,0000]人",
+    "translation": "还需[0200,0000]人参加",
     "index": 2
   },
   {
@@ -26,19 +26,19 @@
   {
     "key": "BW_messages_common_0031_0004",
     "original": "マルチバトル　ぼしゅうちゅう！",
-    "translation": "正在招募多人对战！",
+    "translation": "多人对战招募中！",
     "index": 4
   },
   {
     "key": "BW_messages_common_0031_0005",
     "original": "ミュージカル　ぼしゅうちゅう！",
-    "translation": "正在招募音乐剧！",
+    "translation": "音乐剧招募中！",
     "index": 5
   },
   {
     "key": "BW_messages_common_0031_0006",
     "original": "バトルサブウェイ　ぼしゅうちゅう！",
-    "translation": "正在招募对战地铁！",
+    "translation": "对战地铁招募中！",
     "index": 6
   },
   {
@@ -50,25 +50,25 @@
   {
     "key": "BW_messages_common_0031_0008",
     "original": "さんか　メンバーを　まっています\nＢボタン：やめる",
-    "translation": "正在等待加入的成员。\nＢ键：取消",
+    "translation": "正在等待参加者。\nＢ键：取消",
     "index": 8
   },
   {
     "key": "BW_messages_common_0031_0009",
     "original": "メンバーが　そろったら\nＡボタン：すすむ　Ｂボタン：やめる",
-    "translation": "队员到齐了的话，\nＡ键：继续　Ｂ键：取消",
+    "translation": "如果所有人都到了，\nＡ键：继续　Ｂ键：取消",
     "index": 9
   },
   {
     "key": "BW_messages_common_0031_0010",
     "original": "[0100,0000]から　れんらくあり！\nメンバーに　しますか？",
-    "translation": "收到了[0100,0000]发来的联络！\n允许加入吗？",
+    "translation": "收到了来自[0100,0000]的联络！\n要将其加为成员吗？",
     "index": 10
   },
   {
     "key": "BW_messages_common_0031_0011",
     "original": "このメンバーで　よろしいですか？",
-    "translation": "就这些成员参加可以吗？",
+    "translation": "确定以当前成员开始吗？",
     "index": 11
   },
   {
@@ -92,25 +92,25 @@
   {
     "key": "BW_messages_common_0031_0015",
     "original": "リーダーが　やめると　かいさんに\nなりますが　よろしいですか？",
-    "translation": "放弃担任队长的话，队伍将会解散。\n确定吗？",
+    "translation": "组长如果退出，群组将会解散。\n确定要退出吗？",
     "index": 15
   },
   {
     "key": "BW_messages_common_0031_0016",
     "original": "それでは　マルチバトルを\nちゅうし　します",
-    "translation": "那么，\n多人对战中止。",
+    "translation": "多人对战中止了。",
     "index": 16
   },
   {
     "key": "BW_messages_common_0031_0017",
     "original": "それでは　ミュージカルを\nちゅうし　します",
-    "translation": "那么，\n音乐剧中止。",
+    "translation": "音乐剧中止了。",
     "index": 17
   },
   {
     "key": "BW_messages_common_0031_0018",
     "original": "それでは　バトルサブウェイを\nちゅうし　します",
-    "translation": "那么，\n对战地铁中止。",
+    "translation": "对战地铁中止了。",
     "index": 18
   },
   {
@@ -122,13 +122,13 @@
   {
     "key": "BW_messages_common_0031_0020",
     "original": "メンバーが　いなくなりました\nマルチバトルを　ちゅうし　します",
-    "translation": "成员不足，\n多人对战中止。",
+    "translation": "由于成员已离开，\n多人对战中止。",
     "index": 20
   },
   {
     "key": "BW_messages_common_0031_0021",
     "original": "そのまま　おまちください\nＢボタン：やめる",
-    "translation": "请稍等。\nＢ键：取消",
+    "translation": "请稍等片刻。\nＢ键：取消",
     "index": 21
   },
   {
@@ -170,13 +170,13 @@
   {
     "key": "BW_messages_common_0031_0028",
     "original": "ミュージカルをする　ともだちを\nえらんでください",
-    "translation": "请选择要参加\n音乐剧的朋友。",
+    "translation": "请选择一起进行\n音乐剧的朋友。",
     "index": 28
   },
   {
     "key": "BW_messages_common_0031_0029",
     "original": "バトルサブウェイをする　ともだちを\nえらんでください",
-    "translation": "请选择要参加\n对战地铁的朋友。",
+    "translation": "请选择一起进行\n对战地铁的朋友。",
     "index": 29
   },
   {
@@ -188,7 +188,7 @@
   {
     "key": "BW_messages_common_0031_0031",
     "original": "[0100,0000]から　ＮＧとの\nへんじが　きてしまいました…[BE02,003C]",
-    "translation": "从[0100,0000]那里收到了\nＮＧ的回复……[BE02,003C]",
+    "translation": "从[0100,0000]那里收到了\nＮＧ的回复…[BE02,003C]",
     "index": 31
   },
   {
@@ -200,25 +200,25 @@
   {
     "key": "BW_messages_common_0031_0033",
     "original": "[0100,0000]から　ＯＫとの\nへんじが　きました[BE02,003C]",
-    "translation": "从[0100,0000]那里收到了\nＯＫ的回复[BE02,003C]",
+    "translation": "从[0100,0000]那里收到了\nＯＫ的回复。[BE02,003C]",
     "index": 33
   },
   {
     "key": "BW_messages_common_0031_0034",
     "original": "そのまま　おまちください\nＢボタン：やめる",
-    "translation": "请稍等。\nＢ键：取消",
+    "translation": "请稍等片刻。\nＢ键：取消",
     "index": 34
   },
   {
     "key": "BW_messages_common_0031_0035",
     "original": "メンバーから　ぬけますか？",
-    "translation": "离开队伍吗？",
+    "translation": "要离开队伍吗？",
     "index": 35
   },
   {
     "key": "BW_messages_common_0031_0036",
     "original": "つごうが　わるいみたい…[BE02,003C]",
-    "translation": "似乎有些不方便……[BE02,003C]",
+    "translation": "对方好像不方便……[BE02,003C]",
     "index": 36
   }
 ]

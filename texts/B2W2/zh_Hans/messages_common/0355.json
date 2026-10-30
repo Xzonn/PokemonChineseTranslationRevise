@@ -2,31 +2,31 @@
   {
     "key": "B2W2_messages_common_0355_0000",
     "original": "「どうあそんでるか　ちょうさ」",
-    "translation": "“调查是怎么玩的”",
+    "translation": "“大家的玩法的调查”",
     "index": 0
   },
   {
     "key": "B2W2_messages_common_0355_0001",
     "original": "「どんなひとが　いるかの　ちょうさ」",
-    "translation": "“调查的对象都有谁”",
+    "translation": "“有哪些人在的调查”",
     "index": 1
   },
   {
     "key": "B2W2_messages_common_0355_0002",
     "original": "「すきなポケモンの　ちょうさ」",
-    "translation": "“调查喜欢的宝可梦”",
+    "translation": "“喜欢的宝可梦的调查”",
     "index": 2
   },
   {
     "key": "B2W2_messages_common_0355_0003",
     "original": "「みんなの　りそうを　ちょうさ」",
-    "translation": "“调查大家的理想”",
+    "translation": "“大家的理想的调查”",
     "index": 3
   },
   {
     "key": "B2W2_messages_common_0355_0004",
     "original": "「すきなひとの　ちょうさ」",
-    "translation": "“调查喜欢的人”",
+    "translation": "“喜欢的人的调查”",
     "index": 4
   },
   {
@@ -38,7 +38,7 @@
   {
     "key": "B2W2_messages_common_0355_0006",
     "original": "「みんなの　しゅみを　ちょうさ」",
-    "translation": "“调查大家的兴趣”",
+    "translation": "“大家的兴趣的调查”",
     "index": 6
   },
   {
@@ -50,13 +50,13 @@
   {
     "key": "B2W2_messages_common_0355_0008",
     "original": "「どんな　あそびがすきか　ちょうさ」",
-    "translation": "“调查喜欢玩什么”",
+    "translation": "“大家喜欢玩什么的调查”",
     "index": 8
   },
   {
     "key": "B2W2_messages_common_0355_0009",
     "original": "「ポケモンのことをくわしくちょうさ」",
-    "translation": "“详细调查宝可梦的事情”",
+    "translation": "“关于宝可梦的详细调查”",
     "index": 9
   },
   {
@@ -68,25 +68,25 @@
   {
     "key": "B2W2_messages_common_0355_0011",
     "original": "じぶんの　まわりには　どんなひとが\nおおいのか　ちょうさします",
-    "translation": "调查自己身边什么样的人\n占比重大一点",
+    "translation": "调查你们身边\n什么样的人比较多？",
     "index": 11
   },
   {
     "key": "B2W2_messages_common_0355_0012",
     "original": "じぶんの　すきな　ポケモンで\nどんな　あそびをしてるのか　ちょうさします",
-    "translation": "调查大家都在用自己喜欢的\n宝可梦进行什么样的游戏",
+    "translation": "调查大家都在用自己喜欢的宝可梦\n玩什么样的游戏呢？",
     "index": 12
   },
   {
     "key": "B2W2_messages_common_0355_0013",
     "original": "じぶんの　りそうや　みんなの　たいせつに\nしているものを　ちょうさします",
-    "translation": "调查大家的理想和\n认为最珍贵的事物",
+    "translation": "调查自己的理想和\n大家最珍惜的东西",
     "index": 13
   },
   {
     "key": "B2W2_messages_common_0355_0014",
     "original": "どんな　ひとが　すきなのか\nその　けいこうを　ちょうさします",
-    "translation": "调查大家都\n喜欢什么样的人",
+    "translation": "调查大家\n都喜欢什么样的人",
     "index": 14
   },
   {
@@ -98,7 +98,7 @@
   {
     "key": "B2W2_messages_common_0355_0016",
     "original": "みんなが　どんな　しゅみを\nもっているのか　ちょうさします",
-    "translation": "调查大家都有\n什么样的兴趣爱好",
+    "translation": "调查大家都有些\n什么样的兴趣爱好",
     "index": 16
   },
   {
@@ -284,19 +284,19 @@
   {
     "key": "B2W2_messages_common_0355_0047",
     "original": "・どのジムリーダーが　すき？",
-    "translation": "・喜欢哪个道馆首领？",
+    "translation": "・喜欢哪个道馆馆主？",
     "index": 47
   },
   {
     "key": "B2W2_messages_common_0355_0048",
     "original": "・すきな　ポケモンの　タイプは？",
-    "translation": "・喜欢哪个系的宝可梦？",
+    "translation": "・喜欢什么属性的宝可梦？",
     "index": 48
   },
   {
     "key": "B2W2_messages_common_0355_0049",
     "original": "・ゲームプレイじかんは？",
-    "translation": "・一共玩了多长时间？",
+    "translation": "・游戏游玩时长是？",
     "index": 49
   },
   {
@@ -308,13 +308,13 @@
   {
     "key": "B2W2_messages_common_0355_0051",
     "original": "おとこと　おんな　どっちが　おおい？\nをあつめた　アンケート",
-    "translation": "关于“男和女玩家哪边更多”\n的调查",
+    "translation": "关于“男性和女性哪边更多”\n的调查",
     "index": 51
   },
   {
     "key": "B2W2_messages_common_0355_0052",
     "original": "ポケモンで　たいせんと　こうかんの\nどちらがすき？　をあつめた　アンケート",
-    "translation": "关于“喜欢宝可梦的对战还是交换”\n的调查",
+    "translation": "关于“你喜欢宝可梦对战\n还是交换”的调查",
     "index": 52
   },
   {
@@ -392,7 +392,7 @@
   {
     "key": "B2W2_messages_common_0355_0065",
     "original": "ポケットモンスターの　どんなぶぶんが\nおもしろい？　をあつめた　アンケート",
-    "translation": "关于“大家觉得精灵宝可梦\n有趣在哪里”的调查",
+    "translation": "关于“大家觉得宝可梦\n有趣在哪里”的调查",
     "index": 65
   },
   {
@@ -410,7 +410,7 @@
   {
     "key": "B2W2_messages_common_0355_0068",
     "original": "ポケモンシリーズを　どれくらい　ながく\nあそんでいる？　をあつめた　アンケート",
-    "translation": "关于“你玩精灵宝可梦系列多久了？”\n的调查",
+    "translation": "关于“你玩宝可梦系列多久了？”\n的调查",
     "index": 68
   },
   {
@@ -464,13 +464,13 @@
   {
     "key": "B2W2_messages_common_0355_0077",
     "original": "ブラック２・ホワイト２で\nどのジムリーダーがすき？　のアンケート",
-    "translation": "关于“喜欢黑２・白２中的\n哪个道馆首领”的调查",
+    "translation": "关于“喜欢黑２・白２中的\n哪个道馆馆主”的调查",
     "index": 77
   },
   {
     "key": "B2W2_messages_common_0355_0078",
     "original": "ポケモンの　どのタイプが　すき？\nをあつめた　アンケート",
-    "translation": "关于“大家喜欢什么系的宝可梦”\n的调查",
+    "translation": "关于“大家喜欢什么属性的宝可梦”\n的调查",
     "index": 78
   },
   {

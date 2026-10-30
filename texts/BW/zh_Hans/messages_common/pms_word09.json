@@ -2,7 +2,7 @@
   {
     "key": "BW_messages_common_0145_0000",
     "original": "アイドル",
-    "translation": "偶像",
+    "translation": "偶像明星",
     "index": 0
   },
   {
@@ -26,7 +26,7 @@
   {
     "key": "BW_messages_common_0145_0004",
     "original": "アニメ",
-    "translation": "动画片",
+    "translation": "动画",
     "index": 4
   },
   {
@@ -50,7 +50,7 @@
   {
     "key": "BW_messages_common_0145_0008",
     "original": "えいが",
-    "translation": "电影",
+    "translation": "看电影",
     "index": 8
   },
   {
@@ -80,7 +80,7 @@
   {
     "key": "BW_messages_common_0145_0013",
     "original": "おはなし",
-    "translation": "剧情",
+    "translation": "聊天",
     "index": 13
   },
   {
@@ -146,13 +146,13 @@
   {
     "key": "BW_messages_common_0145_0024",
     "original": "かんしょう",
-    "translation": "干涉",
+    "translation": "欣赏",
     "index": 24
   },
   {
     "key": "BW_messages_common_0145_0025",
     "original": "かんせん",
-    "translation": "完全",
+    "translation": "观战",
     "index": 25
   },
   {
@@ -182,13 +182,13 @@
   {
     "key": "BW_messages_common_0145_0030",
     "original": "グルメ",
-    "translation": "美食",
+    "translation": "美食家",
     "index": 30
   },
   {
     "key": "BW_messages_common_0145_0031",
     "original": "ゲーム",
-    "translation": "游戏",
+    "translation": "玩游戏",
     "index": 31
   },
   {
@@ -236,7 +236,7 @@
   {
     "key": "BW_messages_common_0145_0039",
     "original": "ジム",
-    "translation": "健身房",
+    "translation": "道馆",
     "index": 39
   },
   {
@@ -266,7 +266,7 @@
   {
     "key": "BW_messages_common_0145_0044",
     "original": "じょうほう",
-    "translation": "情报",
+    "translation": "信息",
     "index": 44
   },
   {
@@ -302,7 +302,7 @@
   {
     "key": "BW_messages_common_0145_0050",
     "original": "ソング",
-    "translation": "歌",
+    "translation": "歌曲",
     "index": 50
   },
   {
@@ -314,13 +314,13 @@
   {
     "key": "BW_messages_common_0145_0052",
     "original": "たいかい",
-    "translation": "大会",
+    "translation": "大赛",
     "index": 52
   },
   {
     "key": "BW_messages_common_0145_0053",
     "original": "たから",
-    "translation": "宝藏",
+    "translation": "宝物",
     "index": 53
   },
   {
@@ -368,7 +368,7 @@
   {
     "key": "BW_messages_common_0145_0061",
     "original": "できごと",
-    "translation": "日常事",
+    "translation": "事情",
     "index": 61
   },
   {
@@ -470,7 +470,7 @@
   {
     "key": "BW_messages_common_0145_0078",
     "original": "ひるね",
-    "translation": "午觉",
+    "translation": "午休",
     "index": 78
   },
   {
@@ -530,7 +530,7 @@
   {
     "key": "BW_messages_common_0145_0088",
     "original": "まつり",
-    "translation": "节日",
+    "translation": "祭典",
     "index": 88
   },
   {
@@ -542,7 +542,7 @@
   {
     "key": "BW_messages_common_0145_0090",
     "original": "ものがたり",
-    "translation": "故事",
+    "translation": "物语",
     "index": 90
   },
   {
@@ -608,7 +608,7 @@
   {
     "key": "BW_messages_common_0145_0101",
     "original": "ルック",
-    "translation": "装束",
+    "translation": "看",
     "index": 101
   },
   {

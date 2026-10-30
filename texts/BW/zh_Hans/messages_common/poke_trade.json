@@ -2,7 +2,7 @@
   {
     "key": "BW_messages_common_0157_0000",
     "original": "こうかんにだす",
-    "translation": "确认交换",
+    "translation": "拿去交换",
     "index": 0
   },
   {
@@ -14,7 +14,7 @@
   {
     "key": "BW_messages_common_0157_0002",
     "original": "あいてにみせる",
-    "translation": "让对方查看",
+    "translation": "给对方看",
     "index": 2
   },
   {
@@ -32,7 +32,7 @@
   {
     "key": "BW_messages_common_0157_0005",
     "original": "やめる",
-    "translation": "取消",
+    "translation": "退出",
     "index": 5
   },
   {
@@ -62,7 +62,7 @@
   {
     "key": "BW_messages_common_0157_0010",
     "original": "しばらく　おまちください",
-    "translation": "请稍候。",
+    "translation": "请稍等。",
     "index": 10
   },
   {
@@ -104,13 +104,13 @@
   {
     "key": "BW_messages_common_0157_0017",
     "original": "[0102,0000]と　[0102,0001]を\nこうかん　しますか？",
-    "translation": "要将[0102,0000]和[0102,0001]\n进行交换吗？",
+    "translation": "要用[0102,0000]\n交换[0102,0001]吗？",
     "index": 17
   },
   {
     "key": "BW_messages_common_0157_0018",
     "original": "Ｌｖ．[0202,0000]",
-    "translation": "Lv．[0202,0000]",
+    "translation": "Ｌｖ．[0202,0000]",
     "index": 18
   },
   {
@@ -122,25 +122,25 @@
   {
     "key": "BW_messages_common_0157_0020",
     "original": "こうかんしました",
-    "translation": "交换完成了",
+    "translation": "交换完成。",
     "index": 20
   },
   {
     "key": "BW_messages_common_0157_0021",
     "original": "しばらく　おまちください",
-    "translation": "请稍候。",
+    "translation": "请稍等。",
     "index": 21
   },
   {
     "key": "BW_messages_common_0157_0022",
     "original": "あそぶないようが　ちがったので\nさいしょに　もどります",
-    "translation": "由于游玩的内容发生了变化，\n将返回最初的画面。",
+    "translation": "由于游戏内容不同，\n将回到最初状态。",
     "index": 22
   },
   {
     "key": "BW_messages_common_0157_0023",
     "original": "ここまでの　かつやくを\nポケモンレポートに　かきこみますか？",
-    "translation": "要将目前为止的冒险\n写入记录吗？",
+    "translation": "要将目前为止的冒险\n保存到记录吗？",
     "index": 23
   },
   {
@@ -158,7 +158,7 @@
   {
     "key": "BW_messages_common_0157_0026",
     "original": "ポケモンレポートに　かきこんでいます\nでんげんを　きらないでください",
-    "translation": "正在写入记录，\n请不要关闭电源。",
+    "translation": "正在写入宝可梦记录……\n请勿切断电源。",
     "index": 26
   },
   {
@@ -296,13 +296,13 @@
   {
     "key": "BW_messages_common_0157_0049",
     "original": "[0102,0001]を\nかわいがって　あげてね！",
-    "translation": "要好好爱护[0102,0001]哦！",
+    "translation": "要好好爱护\n[0102,0001]哦！",
     "index": 49
   },
   {
     "key": "BW_messages_common_0157_0050",
     "original": "つうしん　しています\nしばらく　おまちください",
-    "translation": "正在连接，\n请稍等片刻。",
+    "translation": "正在连接……\n请稍等片刻。",
     "index": 50
   },
   {
@@ -584,13 +584,13 @@
   {
     "key": "BW_messages_common_0157_0097",
     "original": "こうかんは\nキャンセル　されました",
-    "translation": "交换被取消了。",
+    "translation": "交换已取消。",
     "index": 97
   },
   {
     "key": "BW_messages_common_0157_0098",
     "original": "そのポケモンを　こうかんすると\nぼうけん　できなくなっちゃうよ！",
-    "translation": "要是将此宝可梦交换的话，\n就无法进行冒险了哦！",
+    "translation": "如果交换那只宝可梦，\n就无法继续冒险了！",
     "index": 98
   },
   {
@@ -608,19 +608,19 @@
   {
     "key": "BW_messages_common_0157_0101",
     "original": "たいせつな　わざを　おぼえているので\nてもちから　はずせません",
-    "translation": "此宝可梦学习了重要招式，\n不能从同行中拿去交换。",
+    "translation": "此宝可梦学习了重要招式，\n不能从同行宝可梦中拿去交换。",
     "index": 101
   },
   {
     "key": "BW_messages_common_0157_0102",
     "original": "あいては　ポケモンこうかんを\nしたいようです",
-    "translation": "对方想要进行\n宝可梦交换。",
+    "translation": "对方想要交换\n宝可梦。",
     "index": 102
   },
   {
     "key": "BW_messages_common_0157_0103",
     "original": "こうかんを　やめますか？",
-    "translation": "要放弃交换吗？",
+    "translation": "要退出交换吗？",
     "index": 103
   },
   {
@@ -662,7 +662,7 @@
   {
     "key": "BW_messages_common_0157_0110",
     "original": "とった　メールを\nパソコンに　てんそう　しました",
-    "translation": "接收到的邮件\n传送到电脑了。",
+    "translation": "取下的邮件\n传送到电脑里去了。",
     "index": 110
   },
   {
@@ -680,7 +680,7 @@
   {
     "key": "BW_messages_common_0157_0113",
     "original": "さしだすポケモンを　えらんでください\nポケモンは　３ひきまで　えらべます",
-    "translation": "请选择要送出的\n最多３只宝可梦。",
+    "translation": "请选择要进行交换的宝可梦，\n最多可以选择３只。",
     "index": 113
   },
   {
@@ -704,13 +704,13 @@
   {
     "key": "BW_messages_common_0157_0117",
     "original": "[0100,0000]の\nほしいポケモン",
-    "translation": "[0100,0000]\n想要的宝可梦。",
+    "translation": "[0100,0000]\n想要的宝可梦",
     "index": 117
   },
   {
     "key": "BW_messages_common_0157_0118",
     "original": "すべてのポケモン",
-    "translation": "全部的宝可梦",
+    "translation": "所有宝可梦",
     "index": 118
   },
   {
@@ -740,25 +740,25 @@
   {
     "key": "BW_messages_common_0157_0123",
     "original": "なんでも",
-    "translation": "什么都行",
+    "translation": "无条件",
     "index": 123
   },
   {
     "key": "BW_messages_common_0157_0124",
     "original": "Ｌｖ．１からＬｖ．４９",
-    "translation": "Lv．１到Lv．４９",
+    "translation": "Ｌｖ．１到Ｌｖ．４９",
     "index": 124
   },
   {
     "key": "BW_messages_common_0157_0125",
     "original": "Ｌｖ．５０",
-    "translation": "Lv．５０",
+    "translation": "Ｌｖ．５０",
     "index": 125
   },
   {
     "key": "BW_messages_common_0157_0126",
     "original": "Ｌｖ．５１から１００",
-    "translation": "Lv．５１到１００",
+    "translation": "Ｌｖ．５１到１００",
     "index": 126
   },
   {
@@ -806,13 +806,13 @@
   {
     "key": "BW_messages_common_0157_0134",
     "original": "さしだす　ポケモンを　えらんでください\nポケモンは　３ひきまで　えらべます",
-    "translation": "请选择要送出的\n最多３只宝可梦。",
+    "translation": "请选择要进行交换的宝可梦，\n最多可以选择３只。",
     "index": 134
   },
   {
     "key": "BW_messages_common_0157_0135",
     "original": "あいてに　さしだす　ポケモンは\nこれで　いいですか？",
-    "translation": "想要送给对方的宝可梦\n就是以上这些吗？",
+    "translation": "将把选择的宝可梦交给对方，\n可以吗？",
     "index": 135
   },
   {
@@ -824,7 +824,7 @@
   {
     "key": "BW_messages_common_0157_0137",
     "original": "おたがい　さしだした　ポケモンから\n１ひき　えらびます　よろしいですか？",
-    "translation": "从双方想要送出的宝可梦中\n选择一只可以吗？",
+    "translation": "双方将从送出去的宝可梦中\n选择１只，可以吗？",
     "index": 137
   },
   {
@@ -878,7 +878,7 @@
   {
     "key": "BW_messages_common_0157_0146",
     "original": "「[0102,0000]」と　じぶんの「[0102,0001]」を\nこうかんします　よろしいですか？",
-    "translation": "将“[0102,0000]”和自己的“[0102,0001]”\n进行交换，可以吗？",
+    "translation": "要让“[0102,0000]”和自己的“[0102,0001]”\n进行交换吗？",
     "index": 146
   },
   {
@@ -914,7 +914,7 @@
   {
     "key": "BW_messages_common_0157_0152",
     "original": "[0102,0000]を　あずけます",
-    "translation": "寄放了[0102,0000]。",
+    "translation": "将[0102,0000]寄放了。",
     "index": 152
   },
   {
@@ -926,7 +926,7 @@
   {
     "key": "BW_messages_common_0157_0154",
     "original": "せつぞくを　きる",
-    "translation": "断开连接",
+    "translation": "切断连接",
     "index": 154
   },
   {
@@ -944,31 +944,31 @@
   {
     "key": "BW_messages_common_0157_0157",
     "original": "つうしんを　しっぱいしました",
-    "translation": "连接失败了",
+    "translation": "连接失败了。",
     "index": 157
   },
   {
     "key": "BW_messages_common_0157_0158",
     "original": "つうしんエラーが　はっせいしました\n（１３２８０）",
-    "translation": "发生连接错误。\n（１３２８０）",
+    "translation": "发生了连接错误。\n（１３２８０）",
     "index": 158
   },
   {
     "key": "BW_messages_common_0157_0159",
     "original": "つうしんエラーが　はっせいしました\n（１３２８１）",
-    "translation": "发生连接错误。\n（１３２８１）",
+    "translation": "发生了连接错误。\n（１３２８１）",
     "index": 159
   },
   {
     "key": "BW_messages_common_0157_0160",
     "original": "つうしんエラーが　はっせいしました\n（１３２８２）",
-    "translation": "发生连接错误。\n（１３２８２）",
+    "translation": "发生了连接错误。\n（１３２８２）",
     "index": 160
   },
   {
     "key": "BW_messages_common_0157_0161",
     "original": "つうしんエラーが　はっせいしました\n（１３２８３）",
-    "translation": "发生连接错误。\n（１３２８３）",
+    "translation": "发生了连接错误。\n（１３２８３）",
     "index": 161
   },
   {
