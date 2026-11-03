@@ -5,6 +5,7 @@ import shutil
 import subprocess
 import zipfile
 
+from construct import Array, Int16ul, PaddedString
 from gen5_common import (
   EMBEDDED_TEXTS,
   GROUPS,
@@ -21,6 +22,7 @@ from gen5_pinyin import build_pinyin
 from gen5_pokewood import import_text as import_pokewood_text
 from gen5_sort import build_sort
 from gen5_text import TextGen5
+from ndspy._common import crc16
 from ndspy.narc import NARC
 
 PATCH_VERSION = os.environ.get("XZ_PATCH_VERSION")
@@ -61,6 +63,15 @@ def create_metadata(group: str, game: str, output: str):
   metadata["version"] = PATCH_VERSION[:7]
   metadata["isBeta"] = re.fullmatch(r"\d+\.\d+\.\d+", PATCH_VERSION) is None
   write_bytes(f"{output}/metadata.json", json.dumps(metadata, ensure_ascii=False, indent=2).encode("utf8"))
+
+
+def create_banner(group: str, game: str, output: str):
+  banner = bytearray(read_bytes(original_path(group, game, "banner.bin")))
+  title = f"{read_json(f'{output}/metadata.json')['name']}\nNintendo"
+  banner[0x240:0x840] = Array(6, PaddedString(0x100, "utf-16-le")).build([title] * 6)
+  for offset, end in [(2, 0x840), (4, 0x940), (6, 0xA40)]:
+    banner[offset : offset + 2] = Int16ul.build(crc16(banner[0x20:end]))
+  write_bytes(f"{output}/banner.bin", bytes(banner))
 
 
 def build_game(group: str, game: str):
@@ -112,6 +123,7 @@ def build_game(group: str, game: str):
     write_bytes(f"{output}/data/{resource}", archive.save())
   write_bytes(f"{output}/md5.txt", read_bytes(original_path(group, game, "md5.txt")))
   create_metadata(group, game, output)
+  create_banner(group, game, output)
   write_bytes(f"{output}/overarm9.bin", read_bytes(original_path(group, game, "overarm9.bin")))
   build_sort(game)
   build_pinyin(game)
