@@ -410,7 +410,7 @@
   {
     "key": "B2W2_messages_common_0013_0068",
     "original": "つぎへ",
-    "translation": "继续",
+    "translation": "下一页",
     "index": 68
   },
   {
@@ -428,7 +428,7 @@
   {
     "key": "B2W2_messages_common_0013_0071",
     "original": "バトルボックス",
-    "translation": "对战盒子",
+    "translation": "对战盒",
     "index": 71
   },
   {
@@ -680,25 +680,25 @@
   {
     "key": "B2W2_messages_common_0013_0113",
     "original": "バトルボックス",
-    "translation": "对战盒子",
+    "translation": "对战盒",
     "index": 113
   },
   {
     "key": "B2W2_messages_common_0013_0114",
     "original": "ポケモンを　しぼりこむ",
-    "translation": "查找宝可梦",
+    "translation": "筛选宝可梦",
     "index": 114
   },
   {
     "key": "B2W2_messages_common_0013_0115",
     "original": "じょうけんを　えらび　ＯＮに　すると\nしぼりこみを　おこないます。",
-    "translation": "选择条件，并勾选ＯＮ，\n将进行查找。",
+    "translation": "选择条件并切换为ＯＮ，\n即可进行筛选。",
     "index": 115
   },
   {
     "key": "B2W2_messages_common_0013_0116",
     "original": "ポケモンの　なまえの\nかしらもじを　えらんでください。",
-    "translation": "请选择宝可梦名字\n的第一个字。",
+    "translation": "请选择宝可梦名字\n的拼音首字母。",
     "index": 116
   },
   {
@@ -866,7 +866,7 @@
   {
     "key": "B2W2_messages_common_0013_0144",
     "original": "とくせいの\nかしらもじを　えらんでください。",
-    "translation": "请选择\n特性的第一个字。",
+    "translation": "请选择特性的\n拼音首字母。",
     "index": 144
   },
   {

@@ -108,6 +108,83 @@ Font_LoadMappingHook:
     bx r0
 .pool
 
+.global Gauge_GetPriority
+.thumb_func
+Gauge_GetPriority:
+#if defined(B) || defined(W)
+    cmp r1, #2
+    blo 4f
+    cmp r1, #3
+    bhi 4f
+#endif
+    cmp r1, #3
+    bne 3f
+    cmp r0, #2
+    blo 3f
+    cmp r0, #6
+    bhs 3f
+    cmp r0, #4
+    bhs 1f
+    adds r0, #2
+    b 3f
+1:
+    subs r0, #2
+3:
+    movs r1, #7
+    subs r0, r1, r0
+    lsls r1, r0, #1
+    adds r0, r0, r1
+    adds r0, r0, r2
+    bx lr
+#if defined(B) || defined(W)
+4:
+    movs r0, r2
+    bx lr
+
+.global Gauge_BasePriorityHook
+.thumb_func
+Gauge_BasePriorityHook:
+    movs r1, #2
+    b Gauge_ComponentPriorityHook
+
+.global Gauge_HpPriorityHook
+.thumb_func
+Gauge_HpPriorityHook:
+    movs r1, #1
+Gauge_ComponentPriorityHook:
+    push {r2, r3, lr}
+    movs r2, r1
+    @ r5 = slot * 0x80.
+    lsrs r0, r5, #7
+    ldr r1, [sp, #24]
+    bl Gauge_GetPriority
+    movs r1, r0
+    add r0, sp, #96
+    pop {r2, r3, pc}
+
+.global Gauge_DamagePriorityHook
+.thumb_func
+Gauge_DamagePriorityHook:
+    push {r2, r3, lr}
+    movs r2, #0
+    lsrs r0, r5, #7
+    ldr r1, [sp, #24]
+    bl Gauge_GetPriority
+    add r1, sp, #96
+    pop {r2, r3, pc}
+#else
+.global Gauge_PriorityHook
+.thumb_func
+Gauge_PriorityHook:
+    push {r0, r2, r3, lr}
+    movs r0, r6
+    ldr r1, [sp, #28]
+    movs r2, #0
+    bl Gauge_GetPriority
+    movs r1, r0
+    pop {r0, r2, r3, pc}
+#endif
+
 .section .rodata
 .balign 4
 .global gPinyinTableBin

@@ -1,0 +1,986 @@
+[
+  {
+    "key": "B2W2_messages_common_0177_0000",
+    "original": "交換にだす",
+    "translation": "交換にだす",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0177_0001",
+    "original": "もどる",
+    "translation": "もどる",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0177_0002",
+    "original": "相手にみせる",
+    "translation": "相手にみせる",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0177_0003",
+    "original": "つよさをみる",
+    "translation": "つよさをみる",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0177_0004",
+    "original": "交換する",
+    "translation": "交換する",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0177_0005",
+    "original": "やめる",
+    "translation": "やめる",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0177_0006",
+    "original": "通信待機中！\nしばらく　お待ちください",
+    "translation": "通信待機中！\nしばらく　お待ちください",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0177_0007",
+    "original": "パートナーとなる　相手に\n赤外線を　向けてください",
+    "translation": "パートナーとなる　相手に\n赤外線を　向けてください",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0177_0008",
+    "original": "リーダーになりました！",
+    "translation": "リーダーになりました！",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0177_0009",
+    "original": "対戦相手の　リーダーに\n赤外線を　向けてください",
+    "translation": "対戦相手の　リーダーに\n赤外線を　向けてください",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0177_0010",
+    "original": "しばらく　お待ちください",
+    "translation": "しばらく　お待ちください",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0177_0011",
+    "original": "ともだちコード",
+    "translation": "ともだちコード",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0177_0012",
+    "original": "フィーリングチェック",
+    "translation": "フィーリングチェック",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0177_0013",
+    "original": "中断しますか？",
+    "translation": "中断しますか？",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0177_0014",
+    "original": "交換する　相手に\n赤外線を　向けてください",
+    "translation": "交換する　相手に\n赤外線を　向けてください",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0177_0015",
+    "original": "ポケモン交換",
+    "translation": "ポケモン交換",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0177_0016",
+    "original": "手持ち",
+    "translation": "手持ち",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0177_0017",
+    "original": "[0102,0000]と　[0102,0001]を\n交換しますか？",
+    "translation": "[0102,0000]と　[0102,0001]を\n交換しますか？",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0177_0018",
+    "original": "Ｌｖ．[0202,0000]",
+    "translation": "Ｌｖ．[0202,0000]",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0177_0019",
+    "original": "終了しますか？",
+    "translation": "終了しますか？",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0177_0020",
+    "original": "交換しました",
+    "translation": "交換しました",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0177_0021",
+    "original": "しばらく　お待ちください",
+    "translation": "しばらく　お待ちください",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0177_0022",
+    "original": "遊ぶ内容が　違ったので\n最初に　もどります",
+    "translation": "遊ぶ内容が　違ったので\n最初に　もどります",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0177_0023",
+    "original": "ここまでの　活躍を\nポケモンレポートに　書き込みますか？",
+    "translation": "ここまでの　活躍を\nポケモンレポートに　書き込みますか？",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0177_0024",
+    "original": "はい",
+    "translation": "はい",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0177_0025",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0177_0026",
+    "original": "ポケモンレポートに　書き込んでいます\n電源を　切らないでください",
+    "translation": "ポケモンレポートに　書き込んでいます\n電源を　切らないでください",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0177_0027",
+    "original": "No.[0202,0001]",
+    "translation": "No.[0202,0001]",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0177_0028",
+    "original": "[0101,0000]",
+    "translation": "[0101,0000]",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0177_0029",
+    "original": "[0102,0000]",
+    "translation": "[0102,0000]",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0177_0030",
+    "original": "ＨＰ",
+    "translation": "ＨＰ",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0177_0031",
+    "original": "こうげき",
+    "translation": "こうげき",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0177_0032",
+    "original": "ぼうぎょ",
+    "translation": "ぼうぎょ",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0177_0033",
+    "original": "とくこう",
+    "translation": "とくこう",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0177_0034",
+    "original": "とくぼう",
+    "translation": "とくぼう",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0177_0035",
+    "original": "すばやさ",
+    "translation": "すばやさ",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0177_0036",
+    "original": "せいかく",
+    "translation": "せいかく",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0177_0037",
+    "original": "とくせい",
+    "translation": "とくせい",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0177_0038",
+    "original": "もちもの",
+    "translation": "もちもの",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0177_0039",
+    "original": "[0202,0000]／[0202,0001]",
+    "translation": "[0202,0000]／[0202,0001]",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0177_0040",
+    "original": "[0202,0000]",
+    "translation": "[0202,0000]",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0177_0041",
+    "original": "[0108,0000]",
+    "translation": "[0108,0000]",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0177_0042",
+    "original": "[0106,0000]",
+    "translation": "[0106,0000]",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0177_0043",
+    "original": "[0109,0000]",
+    "translation": "[0109,0000]",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0177_0044",
+    "original": "もっているわざ",
+    "translation": "もっているわざ",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0177_0045",
+    "original": "[0107,0000]",
+    "translation": "[0107,0000]",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0177_0046",
+    "original": "♂",
+    "translation": "♂",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0177_0047",
+    "original": "♀",
+    "translation": "♀",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0177_0048",
+    "original": "[0100,0000]から\n[0102,0001]が　送られてきた",
+    "translation": "[0100,0000]から\n[0102,0001]が　送られてきた",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0177_0049",
+    "original": "[0102,0001]を\n可愛がって　あげてね！",
+    "translation": "[0102,0001]を\n可愛がって　あげてね！",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0177_0050",
+    "original": "通信しています\nしばらく　お待ちください",
+    "translation": "通信しています\nしばらく　お待ちください",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0177_0051",
+    "original": "みつけたい　ポケモンの\n頭文字を　選んでください",
+    "translation": "みつけたい　ポケモンの\n頭文字を　選んでください",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_common_0177_0052",
+    "original": "選んだ　頭文字のつく\nポケモンは　いません",
+    "translation": "選んだ　頭文字のつく\nポケモンは　いません",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_common_0177_0053",
+    "original": "[BD02]ア",
+    "translation": "[BD02]ア",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_common_0177_0054",
+    "original": "[BD02]イ",
+    "translation": "[BD02]イ",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_common_0177_0055",
+    "original": "[BD02]ウ",
+    "translation": "[BD02]ウ",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_common_0177_0056",
+    "original": "[BD02]エ",
+    "translation": "[BD02]エ",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_common_0177_0057",
+    "original": "[BD02]オ",
+    "translation": "[BD02]オ",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_common_0177_0058",
+    "original": "[BD02]カ",
+    "translation": "[BD02]カ",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_common_0177_0059",
+    "original": "[BD02]キ",
+    "translation": "[BD02]キ",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_common_0177_0060",
+    "original": "[BD02]ク",
+    "translation": "[BD02]ク",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_common_0177_0061",
+    "original": "[BD02]ケ",
+    "translation": "[BD02]ケ",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_common_0177_0062",
+    "original": "[BD02]コ",
+    "translation": "[BD02]コ",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_common_0177_0063",
+    "original": "[BD02]サ",
+    "translation": "[BD02]サ",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_common_0177_0064",
+    "original": "[BD02]シ",
+    "translation": "[BD02]シ",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_common_0177_0065",
+    "original": "[BD02]ス",
+    "translation": "[BD02]ス",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_common_0177_0066",
+    "original": "[BD02]セ",
+    "translation": "[BD02]セ",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_common_0177_0067",
+    "original": "[BD02]ソ",
+    "translation": "[BD02]ソ",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_common_0177_0068",
+    "original": "[BD02]タ",
+    "translation": "[BD02]タ",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_common_0177_0069",
+    "original": "[BD02]チ",
+    "translation": "[BD02]チ",
+    "index": 69
+  },
+  {
+    "key": "B2W2_messages_common_0177_0070",
+    "original": "[BD02]ツ",
+    "translation": "[BD02]ツ",
+    "index": 70
+  },
+  {
+    "key": "B2W2_messages_common_0177_0071",
+    "original": "[BD02]テ",
+    "translation": "[BD02]テ",
+    "index": 71
+  },
+  {
+    "key": "B2W2_messages_common_0177_0072",
+    "original": "[BD02]ト",
+    "translation": "[BD02]ト",
+    "index": 72
+  },
+  {
+    "key": "B2W2_messages_common_0177_0073",
+    "original": "[BD02]ナ",
+    "translation": "[BD02]ナ",
+    "index": 73
+  },
+  {
+    "key": "B2W2_messages_common_0177_0074",
+    "original": "[BD02]ニ",
+    "translation": "[BD02]ニ",
+    "index": 74
+  },
+  {
+    "key": "B2W2_messages_common_0177_0075",
+    "original": "[BD02]ヌ",
+    "translation": "[BD02]ヌ",
+    "index": 75
+  },
+  {
+    "key": "B2W2_messages_common_0177_0076",
+    "original": "[BD02]ネ",
+    "translation": "[BD02]ネ",
+    "index": 76
+  },
+  {
+    "key": "B2W2_messages_common_0177_0077",
+    "original": "[BD02]ノ",
+    "translation": "[BD02]ノ",
+    "index": 77
+  },
+  {
+    "key": "B2W2_messages_common_0177_0078",
+    "original": "[BD02]ハ",
+    "translation": "[BD02]ハ",
+    "index": 78
+  },
+  {
+    "key": "B2W2_messages_common_0177_0079",
+    "original": "[BD02]ヒ",
+    "translation": "[BD02]ヒ",
+    "index": 79
+  },
+  {
+    "key": "B2W2_messages_common_0177_0080",
+    "original": "[BD02]フ",
+    "translation": "[BD02]フ",
+    "index": 80
+  },
+  {
+    "key": "B2W2_messages_common_0177_0081",
+    "original": "[BD02]へ",
+    "translation": "[BD02]へ",
+    "index": 81
+  },
+  {
+    "key": "B2W2_messages_common_0177_0082",
+    "original": "[BD02]ホ",
+    "translation": "[BD02]ホ",
+    "index": 82
+  },
+  {
+    "key": "B2W2_messages_common_0177_0083",
+    "original": "[BD02]マ",
+    "translation": "[BD02]マ",
+    "index": 83
+  },
+  {
+    "key": "B2W2_messages_common_0177_0084",
+    "original": "[BD02]ミ",
+    "translation": "[BD02]ミ",
+    "index": 84
+  },
+  {
+    "key": "B2W2_messages_common_0177_0085",
+    "original": "[BD02]ム",
+    "translation": "[BD02]ム",
+    "index": 85
+  },
+  {
+    "key": "B2W2_messages_common_0177_0086",
+    "original": "[BD02]メ",
+    "translation": "[BD02]メ",
+    "index": 86
+  },
+  {
+    "key": "B2W2_messages_common_0177_0087",
+    "original": "[BD02]モ",
+    "translation": "[BD02]モ",
+    "index": 87
+  },
+  {
+    "key": "B2W2_messages_common_0177_0088",
+    "original": "[BD02]ヤ",
+    "translation": "[BD02]ヤ",
+    "index": 88
+  },
+  {
+    "key": "B2W2_messages_common_0177_0089",
+    "original": "[BD02]ユ",
+    "translation": "[BD02]ユ",
+    "index": 89
+  },
+  {
+    "key": "B2W2_messages_common_0177_0090",
+    "original": "[BD02]ヨ",
+    "translation": "[BD02]ヨ",
+    "index": 90
+  },
+  {
+    "key": "B2W2_messages_common_0177_0091",
+    "original": "[BD02]ラ",
+    "translation": "[BD02]ラ",
+    "index": 91
+  },
+  {
+    "key": "B2W2_messages_common_0177_0092",
+    "original": "[BD02]リ",
+    "translation": "[BD02]リ",
+    "index": 92
+  },
+  {
+    "key": "B2W2_messages_common_0177_0093",
+    "original": "[BD02]ル",
+    "translation": "[BD02]ル",
+    "index": 93
+  },
+  {
+    "key": "B2W2_messages_common_0177_0094",
+    "original": "[BD02]レ",
+    "translation": "[BD02]レ",
+    "index": 94
+  },
+  {
+    "key": "B2W2_messages_common_0177_0095",
+    "original": "[BD02]ロ",
+    "translation": "[BD02]ロ",
+    "index": 95
+  },
+  {
+    "key": "B2W2_messages_common_0177_0096",
+    "original": "[BD02]ワ",
+    "translation": "[BD02]ワ",
+    "index": 96
+  },
+  {
+    "key": "B2W2_messages_common_0177_0097",
+    "original": "交換は\nキャンセル　されました",
+    "translation": "交換は\nキャンセル　されました",
+    "index": 97
+  },
+  {
+    "key": "B2W2_messages_common_0177_0098",
+    "original": "そのポケモンを　交換すると\n冒険できなく　なっちゃうよ！",
+    "translation": "そのポケモンを　交換すると\n冒険できなく　なっちゃうよ！",
+    "index": 98
+  },
+  {
+    "key": "B2W2_messages_common_0177_0099",
+    "original": "相手が　交換できない\nポケモンを　だしています",
+    "translation": "相手が　交換できない\nポケモンを　だしています",
+    "index": 99
+  },
+  {
+    "key": "B2W2_messages_common_0177_0100",
+    "original": "自分が　交換できない\nポケモンを　だしています",
+    "translation": "自分が　交換できない\nポケモンを　だしています",
+    "index": 100
+  },
+  {
+    "key": "B2W2_messages_common_0177_0101",
+    "original": "大切な技を　おぼえているので\n手持ち　から　はずせません",
+    "translation": "大切な技を　おぼえているので\n手持ち　から　はずせません",
+    "index": 101
+  },
+  {
+    "key": "B2W2_messages_common_0177_0102",
+    "original": "その　ポケモンは\n交換できません",
+    "translation": "その　ポケモンは\n交換できません",
+    "index": 102
+  },
+  {
+    "key": "B2W2_messages_common_0177_0103",
+    "original": "相手は　ポケモン交換を\nしたいようです",
+    "translation": "相手は　ポケモン交換を\nしたいようです",
+    "index": 103
+  },
+  {
+    "key": "B2W2_messages_common_0177_0104",
+    "original": "交換を　やめますか？",
+    "translation": "交換を　やめますか？",
+    "index": 104
+  },
+  {
+    "key": "B2W2_messages_common_0177_0105",
+    "original": "相手の　終了を　待っています……",
+    "translation": "相手の　終了を　待っています……",
+    "index": 105
+  },
+  {
+    "key": "B2W2_messages_common_0177_0106",
+    "original": "タマゴ",
+    "translation": "タマゴ",
+    "index": 106
+  },
+  {
+    "key": "B2W2_messages_common_0177_0107",
+    "original": "ポケモンが　持っていた　メールを\nパソコンに　転送しました！",
+    "translation": "ポケモンが　持っていた　メールを\nパソコンに　転送しました！",
+    "index": 107
+  },
+  {
+    "key": "B2W2_messages_common_0177_0108",
+    "original": "メールを　捨てますが\nよろしいですか？",
+    "translation": "メールを　捨てますが\nよろしいですか？",
+    "index": 108
+  },
+  {
+    "key": "B2W2_messages_common_0177_0109",
+    "original": "メールボックスが　一杯です\n整理しますか？",
+    "translation": "メールボックスが　一杯です\n整理しますか？",
+    "index": 109
+  },
+  {
+    "key": "B2W2_messages_common_0177_0110",
+    "original": "メールを　捨てました",
+    "translation": "メールを　捨てました",
+    "index": 110
+  },
+  {
+    "key": "B2W2_messages_common_0177_0111",
+    "original": "取った　メールを\nパソコンに　転送しました",
+    "translation": "取った　メールを\nパソコンに　転送しました",
+    "index": 111
+  },
+  {
+    "key": "B2W2_messages_common_0177_0112",
+    "original": "相手は　メールを　受け取れません\n交換を　キャンセル　します",
+    "translation": "相手は　メールを　受け取れません\n交換を　キャンセル　します",
+    "index": 112
+  },
+  {
+    "key": "B2W2_messages_common_0177_0113",
+    "original": "[0101,0000]",
+    "translation": "[0101,0000]",
+    "index": 113
+  },
+  {
+    "key": "B2W2_messages_common_0177_0114",
+    "original": "差し出すポケモンを　選んでください\nポケモンは　３匹まで選べます",
+    "translation": "差し出すポケモンを　選んでください\nポケモンは　３匹まで選べます",
+    "index": 114
+  },
+  {
+    "key": "B2W2_messages_common_0177_0115",
+    "original": "[BD03,0000]選択中",
+    "translation": "[BD03,0000]選択中",
+    "index": 115
+  },
+  {
+    "key": "B2W2_messages_common_0177_0116",
+    "original": "[BD03,0000]決定済み",
+    "translation": "[BD03,0000]決定済み",
+    "index": 116
+  },
+  {
+    "key": "B2W2_messages_common_0177_0117",
+    "original": "[BD03,0000]終了待ち",
+    "translation": "[BD03,0000]終了待ち",
+    "index": 117
+  },
+  {
+    "key": "B2W2_messages_common_0177_0118",
+    "original": "[0100,0000]の\nほしいポケモン",
+    "translation": "[0100,0000]の\nほしいポケモン",
+    "index": 118
+  },
+  {
+    "key": "B2W2_messages_common_0177_0119",
+    "original": "すべてのポケモン",
+    "translation": "すべてのポケモン",
+    "index": 119
+  },
+  {
+    "key": "B2W2_messages_common_0177_0120",
+    "original": "かっこいいポケモン",
+    "translation": "かっこいいポケモン",
+    "index": 120
+  },
+  {
+    "key": "B2W2_messages_common_0177_0121",
+    "original": "かわいいポケモン",
+    "translation": "かわいいポケモン",
+    "index": 121
+  },
+  {
+    "key": "B2W2_messages_common_0177_0122",
+    "original": "こわいポケモン",
+    "translation": "こわいポケモン",
+    "index": 122
+  },
+  {
+    "key": "B2W2_messages_common_0177_0123",
+    "original": "へんなポケモン",
+    "translation": "へんなポケモン",
+    "index": 123
+  },
+  {
+    "key": "B2W2_messages_common_0177_0124",
+    "original": "なんでも",
+    "translation": "なんでも",
+    "index": 124
+  },
+  {
+    "key": "B2W2_messages_common_0177_0125",
+    "original": "Ｌｖ．１からＬｖ．４９",
+    "translation": "Ｌｖ．１からＬｖ．４９",
+    "index": 125
+  },
+  {
+    "key": "B2W2_messages_common_0177_0126",
+    "original": "Ｌｖ．５０",
+    "translation": "Ｌｖ．５０",
+    "index": 126
+  },
+  {
+    "key": "B2W2_messages_common_0177_0127",
+    "original": "Ｌｖ．５１から１００",
+    "translation": "Ｌｖ．５１から１００",
+    "index": 127
+  },
+  {
+    "key": "B2W2_messages_common_0177_0128",
+    "original": "決定",
+    "translation": "決定",
+    "index": 128
+  },
+  {
+    "key": "B2W2_messages_common_0177_0129",
+    "original": "[0100,0000]",
+    "translation": "[0100,0000]",
+    "index": 129
+  },
+  {
+    "key": "B2W2_messages_common_0177_0130",
+    "original": "[0102,0000]を　[0100,0001]へ　送ります！！\nバイバイ　[0102,0000]！",
+    "translation": "[0102,0000]を　[0100,0001]へ　送ります！！\nバイバイ　[0102,0000]！",
+    "index": 130
+  },
+  {
+    "key": "B2W2_messages_common_0177_0131",
+    "original": "[0102,0000]を　[0100,0001]に　返します！\nありがとう　[0102,0000]！",
+    "translation": "[0102,0000]を　[0100,0001]に　返します！\nありがとう　[0102,0000]！",
+    "index": 131
+  },
+  {
+    "key": "B2W2_messages_common_0177_0132",
+    "original": "[0100,0000]の　ところから\n[0102,0001]が　戻ってきた！",
+    "translation": "[0100,0000]の　ところから\n[0102,0001]が　戻ってきた！",
+    "index": 132
+  },
+  {
+    "key": "B2W2_messages_common_0177_0133",
+    "original": "おかえり　[0102,0001]！",
+    "translation": "おかえり　[0102,0001]！",
+    "index": 133
+  },
+  {
+    "key": "B2W2_messages_common_0177_0134",
+    "original": "交換希望",
+    "translation": "交換希望",
+    "index": 134
+  },
+  {
+    "key": "B2W2_messages_common_0177_0135",
+    "original": "差し出す　ポケモンを　選んでください\nポケモンは　３匹まで選べます",
+    "translation": "差し出す　ポケモンを　選んでください\nポケモンは　３匹まで選べます",
+    "index": 135
+  },
+  {
+    "key": "B2W2_messages_common_0177_0136",
+    "original": "相手に　差し出す　ポケモンは\nこれで　いいですか？",
+    "translation": "相手に　差し出す　ポケモンは\nこれで　いいですか？",
+    "index": 136
+  },
+  {
+    "key": "B2W2_messages_common_0177_0137",
+    "original": "相手の　選択を　待っています\nしばらく　お待ちください……",
+    "translation": "相手の　選択を　待っています\nしばらく　お待ちください……",
+    "index": 137
+  },
+  {
+    "key": "B2W2_messages_common_0177_0138",
+    "original": "お互い　差し出した　ポケモンから\n１匹　選びます　よろしいですか？",
+    "translation": "お互い　差し出した　ポケモンから\n１匹　選びます　よろしいですか？",
+    "index": 138
+  },
+  {
+    "key": "B2W2_messages_common_0177_0139",
+    "original": "相手が　交換を\nキャンセルしました",
+    "translation": "相手が　交換を\nキャンセルしました",
+    "index": 139
+  },
+  {
+    "key": "B2W2_messages_common_0177_0140",
+    "original": "相手は　交換したがっているようです",
+    "translation": "相手は　交換したがっているようです",
+    "index": 140
+  },
+  {
+    "key": "B2W2_messages_common_0177_0141",
+    "original": "交換を終了しますか？",
+    "translation": "交換を終了しますか？",
+    "index": 141
+  },
+  {
+    "key": "B2W2_messages_common_0177_0142",
+    "original": "交換を終了しました",
+    "translation": "交換を終了しました",
+    "index": 142
+  },
+  {
+    "key": "B2W2_messages_common_0177_0143",
+    "original": "そのポケモンを　相手に\n差し出すことは　できません",
+    "translation": "そのポケモンを　相手に\n差し出すことは　できません",
+    "index": 143
+  },
+  {
+    "key": "B2W2_messages_common_0177_0144",
+    "original": "自分に　交換できない　ポケモンがいます\nもう一度　選び直してください",
+    "translation": "自分に　交換できない　ポケモンがいます\nもう一度　選び直してください",
+    "index": 144
+  },
+  {
+    "key": "B2W2_messages_common_0177_0145",
+    "original": "相手に　交換できない　ポケモンがいます\nもう一度　選び直してください",
+    "translation": "相手に　交換できない　ポケモンがいます\nもう一度　選び直してください",
+    "index": 145
+  },
+  {
+    "key": "B2W2_messages_common_0177_0146",
+    "original": "欲しいポケモンを　相手の　差し出した\nポケモンから　１匹　選んでください",
+    "translation": "欲しいポケモンを　相手の　差し出した\nポケモンから　１匹　選んでください",
+    "index": 146
+  },
+  {
+    "key": "B2W2_messages_common_0177_0147",
+    "original": "「[0102,0000]」と　自分の「[0102,0001]」を\n交換します　よろしいですか？",
+    "translation": "「[0102,0000]」と　自分の「[0102,0001]」を\n交換します　よろしいですか？",
+    "index": 147
+  },
+  {
+    "key": "B2W2_messages_common_0177_0148",
+    "original": "相手が　交換を　キャンセルしました\nもう一度　選び直してください",
+    "translation": "相手が　交換を　キャンセルしました\nもう一度　選び直してください",
+    "index": 148
+  },
+  {
+    "key": "B2W2_messages_common_0177_0149",
+    "original": "相手に　差し出した\nポケモンを　変更しますか？",
+    "translation": "相手に　差し出した\nポケモンを　変更しますか？",
+    "index": 149
+  },
+  {
+    "key": "B2W2_messages_common_0177_0150",
+    "original": "交換を　キャンセルしました\nもう一度　選び直してください",
+    "translation": "交換を　キャンセルしました\nもう一度　選び直してください",
+    "index": 150
+  },
+  {
+    "key": "B2W2_messages_common_0177_0151",
+    "original": "交換を　キャンセルしました\nもう一度　１匹　選び直してください",
+    "translation": "交換を　キャンセルしました\nもう一度　１匹　選び直してください",
+    "index": 151
+  },
+  {
+    "key": "B2W2_messages_common_0177_0152",
+    "original": "相手が　交換を　キャンセルしました\nもう一度　１匹　選び直してください",
+    "translation": "相手が　交換を　キャンセルしました\nもう一度　１匹　選び直してください",
+    "index": 152
+  },
+  {
+    "key": "B2W2_messages_common_0177_0153",
+    "original": "[0102,0000]を　預けます",
+    "translation": "[0102,0000]を　預けます",
+    "index": 153
+  },
+  {
+    "key": "B2W2_messages_common_0177_0154",
+    "original": "[0102,0001]を　引き取った",
+    "translation": "[0102,0001]を　引き取った",
+    "index": 154
+  },
+  {
+    "key": "B2W2_messages_common_0177_0155",
+    "original": "接続を　きる",
+    "translation": "接続を　きる",
+    "index": 155
+  },
+  {
+    "key": "B2W2_messages_common_0177_0156",
+    "original": "[0102,0000]を　[0100,0001]へ\n送ります",
+    "translation": "[0102,0000]を　[0100,0001]へ\n送ります",
+    "index": 156
+  },
+  {
+    "key": "B2W2_messages_common_0177_0157",
+    "original": "[0100,0000]から　[0102,0001]が\n送られてきました",
+    "translation": "[0100,0000]から　[0102,0001]が\n送られてきました",
+    "index": 157
+  },
+  {
+    "key": "B2W2_messages_common_0177_0158",
+    "original": "通信を　失敗しました",
+    "translation": "通信を　失敗しました",
+    "index": 158
+  },
+  {
+    "key": "B2W2_messages_common_0177_0159",
+    "original": "通信エラーが発生しました。\n（１３２８０）",
+    "translation": "通信エラーが発生しました。\n（１３２８０）",
+    "index": 159
+  },
+  {
+    "key": "B2W2_messages_common_0177_0160",
+    "original": "通信エラーが発生しました。\n（１３２８１）",
+    "translation": "通信エラーが発生しました。\n（１３２８１）",
+    "index": 160
+  },
+  {
+    "key": "B2W2_messages_common_0177_0161",
+    "original": "通信エラーが発生しました。\n（１３２８２）",
+    "translation": "通信エラーが発生しました。\n（１３２８２）",
+    "index": 161
+  },
+  {
+    "key": "B2W2_messages_common_0177_0162",
+    "original": "通信エラーが発生しました。\n（１３２８３）",
+    "translation": "通信エラーが発生しました。\n（１３２８３）",
+    "index": 162
+  },
+  {
+    "key": "B2W2_messages_common_0177_0163",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 163
+  }
+]

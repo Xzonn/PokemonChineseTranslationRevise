@@ -2,7 +2,7 @@
   {
     "key": "BW_messages_common_0050_0000",
     "original": "あなたと　[0100,0000]さんの\nきになる　フィーリングポイントは……",
-    "translation": "您和[0100,0000]\n在意的默契点数是……",
+    "translation": "你和[0100,0000]的默契分数\n究竟是多少呢……",
     "index": 0
   },
   {
@@ -14,7 +14,7 @@
   {
     "key": "BW_messages_common_0050_0002",
     "original": "ふたりの　フィーリングは　ランクＪ！\nただの　しりあい　くらい……",
-    "translation": "两人的默契是等级Ｊ！\n只是普通的认识罢了……",
+    "translation": "两人的默契是等级Ｊ！\n只是普通的熟人……",
     "index": 2
   },
   {
@@ -26,13 +26,13 @@
   {
     "key": "BW_messages_common_0050_0004",
     "original": "ふたりの　フィーリングは　ランクＨ！\nおたがい　きになる　かんけい",
-    "translation": "两人的默契是等级Ｈ！\n你们会相互关心对方。",
+    "translation": "两人的默契是等级Ｈ！\n彼此有些在意对方。",
     "index": 4
   },
   {
     "key": "BW_messages_common_0050_0005",
     "original": "ふたりの　フィーリングは　ランクＧ！\nいっしょに　さんぽに　いける　くらい",
-    "translation": "两人的默契是等级Ｇ！\n你们会一起散步。",
+    "translation": "两人的默契是等级Ｇ！\n关系好到可以一起散步。",
     "index": 5
   },
   {
@@ -56,13 +56,13 @@
   {
     "key": "BW_messages_common_0050_0009",
     "original": "ふたりの　フィーリングは　ランクＣ！\nいっしょに　たびに　いける　くらい",
-    "translation": "两人的默契是等级Ｃ！\n你们会一起去旅行。",
+    "translation": "两人的默契是等级Ｃ！\n关系好到可以一起旅行。",
     "index": 9
   },
   {
     "key": "BW_messages_common_0050_0010",
     "original": "ふたりの　フィーリングは　ランクＢ！\nまわりが　うらやましがる　かんけい",
-    "translation": "两人的默契是等级Ｂ！\n你们的关系被周围的人羡慕。",
+    "translation": "两人的默契是等级Ｂ！\n你们的关系令周围的人羡慕。",
     "index": 10
   },
   {

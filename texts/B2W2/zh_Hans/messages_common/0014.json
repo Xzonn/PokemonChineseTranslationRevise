@@ -188,7 +188,7 @@
   {
     "key": "B2W2_messages_common_0014_0031",
     "original": "しんぱい　だったのかな……",
-    "translation": "好担心啊……",
+    "translation": "也许它放心不下吧……",
     "index": 31
   },
   {
@@ -254,7 +254,7 @@
   {
     "key": "B2W2_messages_common_0014_0042",
     "original": "バトルボックス",
-    "translation": "对战盒子",
+    "translation": "对战盒",
     "index": 42
   },
   {
@@ -314,7 +314,7 @@
   {
     "key": "B2W2_messages_common_0014_0052",
     "original": "このポケモンは\nいまは　ねむくないみたいです",
-    "translation": "这只宝可梦\n现在并不想入睡。",
+    "translation": "这只宝可梦\n现在好像还不困。",
     "index": 52
   },
   {
@@ -326,13 +326,13 @@
   {
     "key": "B2W2_messages_common_0014_0054",
     "original": "バトルボックスが　ロックされています\nポケモンは　いどう　できません",
-    "translation": "对战盒子已被锁定，\n无法移动宝可梦。",
+    "translation": "对战盒已被锁定，\n无法移动宝可梦。",
     "index": 54
   },
   {
     "key": "B2W2_messages_common_0014_0055",
     "original": "バトルボックスが　ロックされています\nもちものは　へんこう　できません",
-    "translation": "对战盒子已被锁定，\n无法变更持有物。",
+    "translation": "对战盒已被锁定，\n无法变更持有物。",
     "index": 55
   }
 ]

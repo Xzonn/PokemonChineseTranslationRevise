@@ -2,31 +2,31 @@
   {
     "key": "B2W2_messages_common_0355_0000",
     "original": "「どうあそんでるか　ちょうさ」",
-    "translation": "“大家的玩法的调查”",
+    "translation": "“大家的玩法调查”",
     "index": 0
   },
   {
     "key": "B2W2_messages_common_0355_0001",
     "original": "「どんなひとが　いるかの　ちょうさ」",
-    "translation": "“有哪些人在的调查”",
+    "translation": "“玩家情况调查”",
     "index": 1
   },
   {
     "key": "B2W2_messages_common_0355_0002",
     "original": "「すきなポケモンの　ちょうさ」",
-    "translation": "“喜欢的宝可梦的调查”",
+    "translation": "“喜爱的宝可梦调查”",
     "index": 2
   },
   {
     "key": "B2W2_messages_common_0355_0003",
     "original": "「みんなの　りそうを　ちょうさ」",
-    "translation": "“大家的理想的调查”",
+    "translation": "“大家的理想调查”",
     "index": 3
   },
   {
     "key": "B2W2_messages_common_0355_0004",
     "original": "「すきなひとの　ちょうさ」",
-    "translation": "“喜欢的人的调查”",
+    "translation": "“喜欢的人调查”",
     "index": 4
   },
   {
@@ -38,19 +38,19 @@
   {
     "key": "B2W2_messages_common_0355_0006",
     "original": "「みんなの　しゅみを　ちょうさ」",
-    "translation": "“大家的兴趣的调查”",
+    "translation": "“大家的兴趣调查”",
     "index": 6
   },
   {
     "key": "B2W2_messages_common_0355_0007",
     "original": "「もしも……だったら　を　ちょうさ」",
-    "translation": "“调查如果……这样的话”",
+    "translation": "“调查假设情境下的选择”",
     "index": 7
   },
   {
     "key": "B2W2_messages_common_0355_0008",
     "original": "「どんな　あそびがすきか　ちょうさ」",
-    "translation": "“大家喜欢玩什么的调查”",
+    "translation": "“游玩喜好调查”",
     "index": 8
   },
   {
@@ -104,13 +104,13 @@
   {
     "key": "B2W2_messages_common_0355_0017",
     "original": "もしも……だったら　どうする？\nみんなの　いけんを　ちょうさします",
-    "translation": "如果……这样的话,大家会如何?\n现在调查下大家的意见",
+    "translation": "如果……你会怎么办？\n调查大家的意见",
     "index": 17
   },
   {
     "key": "B2W2_messages_common_0355_0018",
     "original": "みんなが　どんな　あそびや　ゲームが\nすきなのか　ちょうさします",
-    "translation": "调查大家喜欢玩什么和\n进行何种运动",
+    "translation": "调查大家喜欢什么\n娱乐活动和游戏",
     "index": 18
   },
   {
@@ -146,7 +146,7 @@
   {
     "key": "B2W2_messages_common_0355_0024",
     "original": "・あいてを　えらぶなら　どっち？",
-    "translation": "・希望选择哪边作为对手？",
+    "translation": "・选择对象时，会选哪种人？",
     "index": 24
   },
   {
@@ -176,7 +176,7 @@
   {
     "key": "B2W2_messages_common_0355_0029",
     "original": "・ともだちと　どう　あそぶ？",
-    "translation": "・会和朋友一起玩吗？",
+    "translation": "・会和朋友一起怎么玩？",
     "index": 29
   },
   {
@@ -260,13 +260,13 @@
   {
     "key": "B2W2_messages_common_0355_0043",
     "original": "・すきな　ゲームは？",
-    "translation": "・喜欢的运动是？",
+    "translation": "・喜欢的游戏是？",
     "index": 43
   },
   {
     "key": "B2W2_messages_common_0355_0044",
     "original": "・がんばりたいことは？",
-    "translation": "・喜欢的颜色是？",
+    "translation": "・想在哪方面努力？",
     "index": 44
   },
   {
@@ -332,7 +332,7 @@
   {
     "key": "B2W2_messages_common_0355_0055",
     "original": "じかんと　おかね　すきなだけ　もらえるなら\nどちらをえらぶ？　のアンケート",
-    "translation": "关于“如果是无限的话，你会选择时间\n还是金钱”的调查",
+    "translation": "关于“如果能无限获得时间或金钱，\n你会选择哪一种？”的调查",
     "index": 55
   },
   {
@@ -356,7 +356,7 @@
   {
     "key": "B2W2_messages_common_0355_0059",
     "original": "ともだちと　いっしょに　あそぶときは\nどう　あそびたい？　のアンケート",
-    "translation": "关于“和朋友玩的时候一般\n都玩什么?”的调查",
+    "translation": "关于“和朋友一起玩时，\n你想怎么玩？”的调查",
     "index": 59
   },
   {
@@ -446,7 +446,7 @@
   {
     "key": "B2W2_messages_common_0355_0074",
     "original": "しょうらい　いちばん　ちからをいれて\nがんばりたいことは　なに？　のアンケート",
-    "translation": "关于“将来最能让你全力以赴\n去做的事情是什么?”的调查",
+    "translation": "关于“将来最想全力以赴\n去做的事情是什么？”的调查",
     "index": 74
   },
   {

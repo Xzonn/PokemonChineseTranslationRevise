@@ -1,0 +1,284 @@
+[
+  {
+    "key": "B2W2_messages_common_0062_0000",
+    "original": "Ｂａｔｔｌｅ",
+    "translation": "Ｂａｔｔｌｅ",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0062_0001",
+    "original": "Ｔｒａｄｅ",
+    "translation": "Ｔｒａｄｅ",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0062_0002",
+    "original": "もどる",
+    "translation": "もどる",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0062_0003",
+    "original": "２人で対戦",
+    "translation": "２人で対戦",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0062_0004",
+    "original": "４人で対戦",
+    "translation": "４人で対戦",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0062_0005",
+    "original": "シングルバトル",
+    "translation": "シングルバトル",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0062_0006",
+    "original": "ダブルバトル",
+    "translation": "ダブルバトル",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0062_0007",
+    "original": "トリプルバトル",
+    "translation": "トリプルバトル",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0062_0008",
+    "original": "対戦相手と\n赤外線通信を　してください",
+    "translation": "対戦相手と\n赤外線通信を　してください",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0062_0009",
+    "original": "パートナーとなる　相手と\n赤外線通信を　してください",
+    "translation": "パートナーとなる　相手と\n赤外線通信を　してください",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0062_0010",
+    "original": "リーダーに　なりました！",
+    "translation": "リーダーに　なりました！",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0062_0011",
+    "original": "対戦相手の　リーダーと\n赤外線通信を　してください",
+    "translation": "対戦相手の　リーダーと\n赤外線通信を　してください",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0062_0012",
+    "original": "しばらく　お待ちください",
+    "translation": "しばらく　お待ちください",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0062_0013",
+    "original": "Ｆｒｉｅｎｄ　Ｃｏｄｅ",
+    "translation": "Ｆｒｉｅｎｄ　Ｃｏｄｅ",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0062_0014",
+    "original": "Ｆｅｅｌｉｎｇ\nＣｈｅｃｋ",
+    "translation": "Ｆｅｅｌｉｎｇ\nＣｈｅｃｋ",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0062_0015",
+    "original": "中断しますか？",
+    "translation": "中断しますか？",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0062_0016",
+    "original": "交換する　相手と\n赤外線通信を　してください",
+    "translation": "交換する　相手と\n赤外線通信を　してください",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0062_0017",
+    "original": "ポケモン交換",
+    "translation": "ポケモン交換",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0062_0018",
+    "original": "手持ち",
+    "translation": "手持ち",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0062_0019",
+    "original": "交換しますか？",
+    "translation": "交換しますか？",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0062_0020",
+    "original": "Ｌｖ．[0202,0000]",
+    "translation": "Ｌｖ．[0202,0000]",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0062_0021",
+    "original": "終了しますか？",
+    "translation": "終了しますか？",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0062_0022",
+    "original": "交換しました",
+    "translation": "交換しました",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0062_0023",
+    "original": "しばらく　お待ちください",
+    "translation": "しばらく　お待ちください",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0062_0024",
+    "original": "遊ぶ内容が　違ったので\n最初に　戻ります",
+    "translation": "遊ぶ内容が　違ったので\n最初に　戻ります",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0062_0025",
+    "original": "ここまでの　活躍を\nポケモンレポートに　書き込みますか？",
+    "translation": "ここまでの　活躍を\nポケモンレポートに　書き込みますか？",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0062_0026",
+    "original": "はい",
+    "translation": "はい",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0062_0027",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0062_0028",
+    "original": "ポケモンレポートに　書き込んでいます\n電源を　切らないでください",
+    "translation": "ポケモンレポートに　書き込んでいます\n電源を　切らないでください",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0062_0029",
+    "original": "交換を　開始します\nしばらく　お待ちください",
+    "translation": "交換を　開始します\nしばらく　お待ちください",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0062_0030",
+    "original": "対戦を　開始します\nしばらく　お待ちください",
+    "translation": "対戦を　開始します\nしばらく　お待ちください",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0062_0031",
+    "original": "ローテーションバトル",
+    "translation": "ローテーションバトル",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0062_0032",
+    "original": "ともだちコードの　交換相手と\n赤外線通信を　してください",
+    "translation": "ともだちコードの　交換相手と\n赤外線通信を　してください",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0062_0033",
+    "original": "ともだちリストが　一杯です\n友達を　登録できません",
+    "translation": "ともだちリストが　一杯です\n友達を　登録できません",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0062_0034",
+    "original": "[BD02]登録人数\n[BD02][0201,0000]／３２",
+    "translation": "[BD02]登録人数\n[BD02][0201,0000]／３２",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0062_0035",
+    "original": "けってい",
+    "translation": "けってい",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0062_0036",
+    "original": "この　人数で　よろしいですか？",
+    "translation": "この　人数で　よろしいですか？",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0062_0037",
+    "original": "参加する　メンバー　全員と\n赤外線通信を　してください",
+    "translation": "参加する　メンバー　全員と\n赤外線通信を　してください",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0062_0038",
+    "original": "演目を　決めた　リーダーと\n赤外線通信を　してください",
+    "translation": "演目を　決めた　リーダーと\n赤外線通信を　してください",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0062_0039",
+    "original": "[0200,0000]人と　通信中\n　けっていで　進む",
+    "translation": "[0200,0000]人と　通信中\n　けっていで　進む",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0062_0040",
+    "original": "バトルボックスで　戦う",
+    "translation": "バトルボックスで　戦う",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0062_0041",
+    "original": "手持ちで　戦う",
+    "translation": "手持ちで　戦う",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0062_0042",
+    "original": "ともだちリストに　登録しました！",
+    "translation": "ともだちリストに　登録しました！",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0062_0043",
+    "original": "ともだちリストを　更新しました！",
+    "translation": "ともだちリストを　更新しました！",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0062_0044",
+    "original": "交換には　手持ちの　ポケモンが\n２匹　以上　必要です",
+    "translation": "交換には　手持ちの　ポケモンが\n２匹　以上　必要です",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0062_0045",
+    "original": "すでに　別の　ポケモンレポートが\n書かれていますので\\r\n\nレポートが　書けません！\\f\n\n詳しくは\n取扱説明書を\\r\n\nご覧ください",
+    "translation": "すでに　別の　ポケモンレポートが\n書かれていますので\\r\n\nレポートが　書けません！\\f\n\n詳しくは\n取扱説明書を\\r\n\nご覧ください",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0062_0046",
+    "original": "一緒に　遊ぶ　友達と\n赤外線通信を　してください",
+    "translation": "一緒に　遊ぶ　友達と\n赤外線通信を　してください",
+    "index": 46
+  }
+]

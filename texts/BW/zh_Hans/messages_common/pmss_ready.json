@@ -20,7 +20,7 @@
   {
     "key": "BW_messages_common_0153_0003",
     "original": "[011C,0000]\n[011C,0001]　です",
-    "translation": "是[011C,0000]\n[011C,0001]！",
+    "translation": "[011C,0000]\n是[011C,0001]！",
     "index": 3
   },
   {
@@ -32,7 +32,7 @@
   {
     "key": "BW_messages_common_0153_0005",
     "original": "[011C,0000]　が\nとびだして　きた！",
-    "translation": "[011C,0000]\n扑过来了！",
+    "translation": "[011C,0000]\n跳出来了！",
     "index": 5
   },
   {
@@ -50,7 +50,7 @@
   {
     "key": "BW_messages_common_0153_0008",
     "original": "[011C,0000]　さくせん　を\nみせて　あげるよ！",
-    "translation": "让你见识一下吧，[011C,0000]作战！",
+    "translation": "让你见识一下，\n[011C,0000]作战！",
     "index": 8
   },
   {
@@ -68,7 +68,7 @@
   {
     "key": "BW_messages_common_0153_0011",
     "original": "じゃじゃーん！\n[011C,0000]　です！",
-    "translation": "锵锵ーー！\n是[011C,0000]！",
+    "translation": "锵锵——！\n是[011C,0000]！",
     "index": 11
   },
   {
@@ -116,7 +116,7 @@
   {
     "key": "BW_messages_common_0153_0019",
     "original": "この　[011C,0000]　よ\n[011C,0001]　に　とどけ！",
-    "translation": "这个是[011C,0000]哦，\n交给[011C,0001]吧！",
+    "translation": "这份[011C,0000]啊，\n传达到[011C,0001]那里吧！",
     "index": 19
   }
 ]

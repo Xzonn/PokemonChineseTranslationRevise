@@ -1,0 +1,158 @@
+[
+  {
+    "key": "B2W2_messages_script_0611_0000",
+    "original": "中に　電化製品の　はいった\nダンボールが　たくさん　おかれている",
+    "translation": "中に　電化製品の　はいった\nダンボールが　たくさん　おかれている",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_script_0611_0001",
+    "original": "中に　電化製品の　はいった\nダンボールが　たくさん　おかれている\\f\n\nおや？　ロトムが　電化製品の\nモーターを　気にしている……\\f\n\nロトムを\n中に　いれてあげますか？",
+    "translation": "中に　電化製品の　はいった\nダンボールが　たくさん　おかれている\\f\n\nおや？　ロトムが　電化製品の\nモーターを　気にしている……\\f\n\nロトムを\n中に　いれてあげますか？",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_script_0611_0002",
+    "original": "ロトムは　モーターの　中に\nはいるのを　あきらめた……",
+    "translation": "ロトムは　モーターの　中に\nはいるのを　あきらめた……",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_script_0611_0003",
+    "original": "どの　ロトムを\nモーターに　いれてあげますか？\\f\n",
+    "translation": "どの　ロトムを\nモーターに　いれてあげますか？\\f\n",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_script_0611_0004",
+    "original": "そのポケモンでは　モーターの　中に\nはいることが　できません",
+    "translation": "そのポケモンでは　モーターの　中に\nはいることが　できません",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_script_0611_0005",
+    "original": "タマゴでは　モーターの　中に\nはいることが　できません",
+    "translation": "タマゴでは　モーターの　中に\nはいることが　できません",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_script_0611_0006",
+    "original": "どの　電化製品の　モーターに\n[0102,0000]を　いれてあげますか？",
+    "translation": "どの　電化製品の　モーターに\n[0102,0000]を　いれてあげますか？",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_script_0611_0007",
+    "original": "レンジ",
+    "translation": "レンジ",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_script_0611_0008",
+    "original": "せんたくき",
+    "translation": "せんたくき",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_script_0611_0009",
+    "original": "せんぷうき",
+    "translation": "せんぷうき",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_script_0611_0010",
+    "original": "れいぞうこ",
+    "translation": "れいぞうこ",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_script_0611_0011",
+    "original": "しばかりき",
+    "translation": "しばかりき",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_script_0611_0012",
+    "original": "もとにもどす",
+    "translation": "もとにもどす",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_script_0611_0013",
+    "original": "やめる",
+    "translation": "やめる",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_script_0611_0014",
+    "original": "[0102,0000]は\nモーターの　中に　はいりこんだ！",
+    "translation": "[0102,0000]は\nモーターの　中に　はいりこんだ！",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_script_0611_0015",
+    "original": "[0102,0000]は　新しく\n[0107,0001]を　覚えたい……！\\f\n\nしかし　[0102,0000]は\nすでに　技を　４つ　覚えている！\\f\n\n[0107,0001]の　かわりに\n他の　技を　忘れさせますか？",
+    "translation": "[0102,0000]は　新しく\n[0107,0001]を　覚えたい……！\\f\n\nしかし　[0102,0000]は\nすでに　技を　４つ　覚えている！\\f\n\n[0107,0001]の　かわりに\n他の　技を　忘れさせますか？",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_script_0611_0016",
+    "original": "それでは　[0107,0001]を\n覚えさせるのを　あきらめますか？",
+    "translation": "それでは　[0107,0001]を\n覚えさせるのを　あきらめますか？",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_script_0611_0017",
+    "original": "[0102,0000]は　[0107,0001]を\n覚えずに　終わった！\\f\n\n[0102,0000]は\nモーターの　中から　でてきた！",
+    "translation": "[0102,0000]は　[0107,0001]を\n覚えずに　終わった！\\f\n\n[0102,0000]は\nモーターの　中から　でてきた！",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_script_0611_0018",
+    "original": "[0107,0001]を\n忘れさせて　よろしいですね？",
+    "translation": "[0107,0001]を\n忘れさせて　よろしいですね？",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_script_0611_0019",
+    "original": "１[BE02,0014]　２の[BE02,0014]　…[BE02,0014]…[BE02,0014]　ポカン！[BE05,0003][BE05,0006]\\f\n\n[0101,0000]は　[0107,0001]の\n使い方を　きれいに　忘れた！\\f\n\nそして……！\\f\n\n",
+    "translation": "１[BE02,0014]　２の[BE02,0014]　…[BE02,0014]…[BE02,0014]　ポカン！[BE05,0003][BE05,0006]\\f\n\n[0101,0000]は　[0107,0001]の\n使い方を　きれいに　忘れた！\\f\n\nそして……！\\f\n\n",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_script_0611_0020",
+    "original": "[0102,0000]は　新しく\n[0107,0002]を　覚えた！",
+    "translation": "[0102,0000]は　新しく\n[0107,0002]を　覚えた！",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_script_0611_0021",
+    "original": "[0102,0000]は\n[0107,0002]を　忘れた……\\f\n",
+    "translation": "[0102,0000]は\n[0107,0002]を　忘れた……\\f\n",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_script_0611_0022",
+    "original": "選んだ　[0102,0000]は　すでに\nその　電化製品の\\r\n\nモーターに　はいっています！\\f\n",
+    "translation": "選んだ　[0102,0000]は　すでに\nその　電化製品の\\r\n\nモーターに　はいっています！\\f\n",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_script_0611_0023",
+    "original": "[0102,0000]は\nモーターから　でてきた！",
+    "translation": "[0102,0000]は\nモーターから　でてきた！",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_script_0611_0024",
+    "original": "[0102,0000]は\nモーターに　はいっていません！\\f\n",
+    "translation": "[0102,0000]は\nモーターに　はいっていません！\\f\n",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_script_0611_0025",
+    "original": "[0102,0000]は　モーターの　中に\nはいるのを　あきらめた……",
+    "translation": "[0102,0000]は　モーターの　中に\nはいるのを　あきらめた……",
+    "index": 25
+  }
+]

@@ -110,7 +110,7 @@
   {
     "key": "B2W2_messages_common_0371_0018",
     "original": "レポートじょうほう",
-    "translation": "报告情报",
+    "translation": "记录信息",
     "index": 18
   },
   {
@@ -122,7 +122,7 @@
   {
     "key": "B2W2_messages_common_0371_0020",
     "original": "アシストモード",
-    "translation": "辅助模式",
+    "translation": "助手模式",
     "index": 20
   },
   {
@@ -176,7 +176,7 @@
   {
     "key": "B2W2_messages_common_0371_0029",
     "original": "イッシュリンクの　キーシステム　で\nモードへんこうの　キーが\\r\n\nそうしん　できるように　なりました\\f\n",
-    "translation": "合众连接的钥匙系统\n模式变更的钥匙\\r\n\n已经传送出去了\\f\n",
+    "translation": "通过合众连接的钥匙系统，\n用于变更模式的钥匙\\r\n\n已经可以发送了。\\f\n",
     "index": 29
   },
   {
@@ -188,7 +188,7 @@
   {
     "key": "B2W2_messages_common_0371_0031",
     "original": "つうしんを　はじめると\nこのゲームを　さいだいげん　たのしめます\nつねに　つうしんを　おこないますので\nひこうきや　びょういんなど\nむせんつうしんが　きんしの　ばしょでは\nつうしんを　せつだんしてください\nゲームちゅうの　Ｃギアがめんでも\nへんこう　することが　できます",
-    "translation": "进行通信能够享受到\n这个游戏最大的乐趣！\n因为通信是随时进行的，\n所以在飞机或者医院等等禁止\n无线连接的地方请自觉进行切断。\n在游戏中的Ｃ装置画面里\n也能够进行更改。",
+    "translation": "开启连接功能，\n就能充分享受本游戏的乐趣。\n连接会始终保持，\n因此在飞机、医院等\n禁止使用无线连接的场所，\n请关闭连接功能。\n也可以在游戏中的Ｃ装置画面\n更改这项设置。",
     "index": 31
   },
   {
@@ -248,7 +248,7 @@
   {
     "key": "B2W2_messages_common_0371_0041",
     "original": "とくべつな　バトルけんていの\nデータが　きえてしまった！",
-    "translation": "特别的对战鉴定的\n数据消失了！",
+    "translation": "特别的对战测试的\n数据消失了！",
     "index": 41
   },
   {
@@ -266,31 +266,31 @@
   {
     "key": "B2W2_messages_common_0371_0044",
     "original": "でんどういりポケモンの\nきろくが　きえてしまった！",
-    "translation": "进入殿堂的宝可梦\n的记录消失了！",
+    "translation": "登入名人堂的宝可梦\n的记录消失了！",
     "index": 44
   },
   {
     "key": "B2W2_messages_common_0371_0045",
     "original": "ふしぎな　おくりものの\nきろくが　きえてしまった！",
-    "translation": "不可思议礼物\n的记录消失了！",
+    "translation": "神秘礼物的\n记录消失了！",
     "index": 45
   },
   {
     "key": "B2W2_messages_common_0371_0046",
     "original": "きえてしまった　ポケウッドの\nきろくが　あります！",
-    "translation": "宝可梦好莱坞的记录消失了！",
+    "translation": "宝可梦好莱坞的部分记录消失了！",
     "index": 46
   },
   {
     "key": "B2W2_messages_common_0371_0047",
     "original": "キーシステムと　おもいでリンクの\nきろくが　きえてしまった！",
-    "translation": "钥匙系统和回忆连接\n的记录消失了！",
+    "translation": "钥匙系统和记忆连接\n的记录消失了！",
     "index": 47
   },
   {
     "key": "B2W2_messages_common_0371_0048",
     "original": "きえて　しまった　ＰＷＴの\nきろくが　あります！",
-    "translation": "消除了ＰＷＴ的记录！",
+    "translation": "ＰＷＴ的部分记录消失了！",
     "index": 48
   }
 ]

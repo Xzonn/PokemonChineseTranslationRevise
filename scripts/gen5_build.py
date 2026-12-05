@@ -5,7 +5,7 @@ import shutil
 import subprocess
 import zipfile
 
-from construct import Array, Int16ul, PaddedString
+from construct import Array, Int16ul, Int32sl, PaddedString
 from gen5_common import (
   EMBEDDED_TEXTS,
   GROUPS,
@@ -74,6 +74,17 @@ def create_banner(group: str, game: str, output: str):
   write_bytes(f"{output}/banner.bin", bytes(banner))
 
 
+def fix_aspertia_mother(data: bytes) -> bytes:
+  script = bytearray(data)
+  message = data[0x1059:0x1065]
+  # 领取城镇地图会覆盖名称缓冲区 2，送别前重新写入初始宝可梦名称。
+  script[0x1059:0x1065] = Int16ul.build(4) + Int32sl.build(len(data) - 0x105F) + Array(3, Int16ul).build([0, 0, 0])
+  script.extend(data[0xE9A:0xEDB])
+  script.extend(message)
+  script.extend(Int16ul.build(5))
+  return bytes(script)
+
+
 def build_game(group: str, game: str):
   output = f"out/{game}"
   images = read_image_config(group, game)
@@ -116,6 +127,8 @@ def build_game(group: str, game: str):
       archive.files[index] = import_text(group, f"{resource}/{index:04}", bytes(archive.files[index]))
     elif group == "B2W2" and resource == "a/2/6/9":
       archive.files[41] = import_pokewood_text(original[41])
+    elif group == "B2W2" and resource == "a/0/5/6":
+      archive.files[854] = fix_aspertia_mother(original[854])
     elif resource == "a/0/2/3":
       characters = read_characters()
       for index in range(3):

@@ -1,0 +1,86 @@
+[
+  {
+    "key": "BW_messages_common_0064_0000",
+    "original": "ロード中……\nしばらく　お待ちください",
+    "translation": "ロード中……\nしばらく　お待ちください",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0064_0001",
+    "original": "正しい　ソフトが　ささっていません\n電源を切り　正しい　ソフトを\nさしてから　転送マシンを\n起動し直してください",
+    "translation": "正しい　ソフトが　ささっていません\n電源を切り　正しい　ソフトを\nさしてから　転送マシンを\n起動し直してください",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0064_0002",
+    "original": "レポートに　書き込んでいます\n電源を　切らないでください",
+    "translation": "レポートに　書き込んでいます\n電源を　切らないでください",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0064_0003",
+    "original": "レポートに　書き込みました",
+    "translation": "レポートに　書き込みました",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0064_0004",
+    "original": "転送マシンを　終了します\n電源を切って\n終了してください",
+    "translation": "転送マシンを　終了します\n電源を切って\n終了してください",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0064_0005",
+    "original": "データの読み込みに　失敗しました\n転送マシンを　終了します",
+    "translation": "データの読み込みに　失敗しました\n転送マシンを　終了します",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0064_0006",
+    "original": "もう１つの　ＤＳの\n接続に　失敗しました\\f\n",
+    "translation": "もう１つの　ＤＳの\n接続に　失敗しました\\f\n",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0064_0007",
+    "original": "データの書き込みに　失敗しました\n転送マシンを　終了します\\f\n",
+    "translation": "データの書き込みに　失敗しました\n転送マシンを　終了します\\f\n",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0064_0008",
+    "original": "転送マシンが　起動しています！\nポケモンを　探していますので\nこのまま　しばらく　お待ちください",
+    "translation": "転送マシンが　起動しています！\nポケモンを　探していますので\nこのまま　しばらく　お待ちください",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0064_0009",
+    "original": "レポートを　読み込むことが\nできませんでした\nレポートが　書かれていないか\n壊れている　可能性があります",
+    "translation": "レポートを　読み込むことが\nできませんでした\nレポートが　書かれていないか\n壊れている　可能性があります",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0064_0010",
+    "original": "正しい　ソフトが　ささっていません\n電源を切り　正しい　ソフトを\nさしてから　転送マシンを\n起動し直してください",
+    "translation": "正しい　ソフトが　ささっていません\n電源を切り　正しい　ソフトを\nさしてから　転送マシンを\n起動し直してください",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0064_0011",
+    "original": "はい",
+    "translation": "はい",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0064_0012",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0064_0013",
+    "original": "デバッグROM\nDP　Y\nPT　X\nGS　A",
+    "translation": "デバッグROM\nDP　Y\nPT　X\nGS　A",
+    "index": 13
+  }
+]

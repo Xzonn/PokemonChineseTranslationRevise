@@ -56,7 +56,7 @@
   {
     "key": "BW_messages_common_0002_0009",
     "original": "どの　ポケモンで　たたかう？",
-    "translation": "要用哪只宝可梦战斗？",
+    "translation": "要用哪只宝可梦对战？",
     "index": 9
   },
   {
@@ -164,7 +164,7 @@
   {
     "key": "BW_messages_common_0002_0027",
     "original": "せんとうちゅう",
-    "translation": "战斗中",
+    "translation": "对战中",
     "index": 27
   },
   {
@@ -518,25 +518,25 @@
   {
     "key": "BW_messages_common_0002_0086",
     "original": "[0102,0000]は\nすでに　せんとうに　でています",
-    "translation": "[0102,0000]已经在战斗了。",
+    "translation": "[0102,0000]\n已经在对战了。",
     "index": 86
   },
   {
     "key": "BW_messages_common_0002_0087",
     "original": "[0102,0000]は　たたかうための\nげんきが　のこっていません！",
-    "translation": "[0102,0000]没有力气战斗了！",
+    "translation": "[0102,0000]\n没有力气对战了！",
     "index": 87
   },
   {
     "key": "BW_messages_common_0002_0088",
     "original": "[0102,0000]を\nもどすことが　できない！",
-    "translation": "无法让[0102,0000]回来！",
+    "translation": "无法让[0102,0000]\n回来！",
     "index": 88
   },
   {
     "key": "BW_messages_common_0002_0089",
     "original": "タマゴを\nせんとうに　だすことは　できません",
-    "translation": "无法让蛋出场战斗。",
+    "translation": "无法让蛋\n出场对战。",
     "index": 89
   },
   {
@@ -644,7 +644,7 @@
   {
     "key": "BW_messages_common_0002_0107",
     "original": "[0102,0000]は\nすでに　もどっています",
-    "translation": "[0102,0000]\n已经回来了。",
+    "translation": "[0102,0000]\n已经被收回了。",
     "index": 107
   }
 ]

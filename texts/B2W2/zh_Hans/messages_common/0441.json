@@ -1058,7 +1058,7 @@
   {
     "key": "B2W2_messages_common_0441_0176",
     "original": "つかまえた　[0101,0000]には\nべつに　おやが　いるみたい？",
-    "translation": "被收服的[0101,0000]\n好像有其他主人？",
+    "translation": "收服的[0101,0000]\n好像另有初训家？",
     "index": 176
   },
   {
@@ -1250,7 +1250,7 @@
   {
     "key": "B2W2_messages_common_0441_0208",
     "original": "しょうさいをみる",
-    "translation": "查看详细",
+    "translation": "查看详情",
     "index": 208
   }
 ]

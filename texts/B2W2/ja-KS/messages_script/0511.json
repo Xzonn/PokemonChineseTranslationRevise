@@ -1,0 +1,332 @@
+[
+  {
+    "key": "B2W2_messages_script_0511_0000",
+    "original": "えーと……\nわしは　だれ　じゃったっけっか？\\f\n\n……　……　……\n……　……　……\\f\n\nおお　そうじゃ！\nわしは　わすれジイさん　じゃ！\\f\n",
+    "translation": "えーと……\nわしは　だれ　じゃったっけっか？\\f\n\n……　……　……\n……　……　……\\f\n\nおお　そうじゃ！\nわしは　わすれジイさん　じゃ！\\f\n",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_script_0511_0001",
+    "original": "おぬし　ポケモンの　技を\n忘れさせに　きたのじゃな？",
+    "translation": "おぬし　ポケモンの　技を\n忘れさせに　きたのじゃな？",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_script_0511_0002",
+    "original": "どの　ポケモンに　するのじゃ？\\f\n",
+    "translation": "どの　ポケモンに　するのじゃ？\\f\n",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_script_0511_0003",
+    "original": "技を　忘れさせたく　なったら\nわしのことを　思い出すのじゃぞ！",
+    "translation": "技を　忘れさせたく　なったら\nわしのことを　思い出すのじゃぞ！",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_script_0511_0004",
+    "original": "なぬ？　そのポケモンは　ひとつしか\n技を　覚えておらんよ？\\f\n",
+    "translation": "なぬ？　そのポケモンは　ひとつしか\n技を　覚えておらんよ？\\f\n",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_script_0511_0005",
+    "original": "なぬ？　それは　タマゴ　じゃからな\nなにも　技を　覚えておらんよ……\\f\n",
+    "translation": "なぬ？　それは　タマゴ　じゃからな\nなにも　技を　覚えておらんよ……\\f\n",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_script_0511_0006",
+    "original": "ふむ……　そして\nどの　技を　忘れさせるのじゃ？\\f\n",
+    "translation": "ふむ……　そして\nどの　技を　忘れさせるのじゃ？\\f\n",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_script_0511_0007",
+    "original": "[0107,0000]を\n忘れさせて　よいのじゃな？",
+    "translation": "[0107,0000]を\n忘れさせて　よいのじゃな？",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_script_0511_0008",
+    "original": "大成功　じゃ！\\f\n\nおぬしの　ポケモンは\n[0107,0000]を　忘れおったぞ！",
+    "translation": "大成功　じゃ！\\f\n\nおぬしの　ポケモンは\n[0107,0000]を　忘れおったぞ！",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_script_0511_0009",
+    "original": "[0102,0000]に\nどの　技を　覚えさせる？",
+    "translation": "[0102,0000]に\nどの　技を　覚えさせる？",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_script_0511_0010",
+    "original": "[0107,0001]　を\n覚えさせますか？",
+    "translation": "[0107,0001]　を\n覚えさせますか？",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_script_0511_0011",
+    "original": "[0102,0000]に　技を\n覚えさせるのを　あきらめますか？",
+    "translation": "[0102,0000]に　技を\n覚えさせるのを　あきらめますか？",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_script_0511_0012",
+    "original": "[0102,0000]は　新しく\n[0107,0001]を　覚えた！",
+    "translation": "[0102,0000]は　新しく\n[0107,0001]を　覚えた！",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_script_0511_0013",
+    "original": "[0102,0000]は　新しく\n[0107,0001]を　覚えたい……\\f\n\nしかし　[0102,0000]は　技を　４つ\n覚えるので　せいいっぱいだ！\\f\n\n[0107,0001]の　かわりに\n他の　技を　忘れさせますか？",
+    "translation": "[0102,0000]は　新しく\n[0107,0001]を　覚えたい……\\f\n\nしかし　[0102,0000]は　技を　４つ\n覚えるので　せいいっぱいだ！\\f\n\n[0107,0001]の　かわりに\n他の　技を　忘れさせますか？",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_script_0511_0014",
+    "original": "１[BE02,0014]　２の[BE02,0014]…[BE02,0014]…[BE02,0014]　ポカン！[BE05,0003][BE05,0005]\\f\n\n[0102,0000]は　[0107,0001]の\n使い方を　きれいに忘れた！\\f\n\nそして……！\\f\n",
+    "translation": "１[BE02,0014]　２の[BE02,0014]…[BE02,0014]…[BE02,0014]　ポカン！[BE05,0003][BE05,0005]\\f\n\n[0102,0000]は　[0107,0001]の\n使い方を　きれいに忘れた！\\f\n\nそして……！\\f\n",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_script_0511_0015",
+    "original": "[0102,0000]は　新しく\n[0107,0001]を　覚えた！\\f\n",
+    "translation": "[0102,0000]は　新しく\n[0107,0001]を　覚えた！\\f\n",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_script_0511_0016",
+    "original": "それでは……　[0107,0001]を\n覚えるのを　あきらめますか？",
+    "translation": "それでは……　[0107,0001]を\n覚えるのを　あきらめますか？",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_script_0511_0017",
+    "original": "[0102,0000]は　[0107,0001]を\n覚えずに　終わった！\\f\n",
+    "translation": "[0102,0000]は　[0107,0001]を\n覚えずに　終わった！\\f\n",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_script_0511_0018",
+    "original": "[0100,0002]は　お礼に\nハートのウロコを　１枚　あげた！\\f\n",
+    "translation": "[0100,0002]は　お礼に\nハートのウロコを　１枚　あげた！\\f\n",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_script_0511_0019",
+    "original": "[0107,0000]を\n忘れさせて　よろしいですね？",
+    "translation": "[0107,0000]を\n忘れさせて　よろしいですね？",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_script_0511_0020",
+    "original": "[0102,0000]に\nどの　技を　思い出させる？\\f\n",
+    "translation": "[0102,0000]に\nどの　技を　思い出させる？\\f\n",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_script_0511_0021",
+    "original": "[0107,0001]　を\n思い出しますか？",
+    "translation": "[0107,0001]　を\n思い出しますか？",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_script_0511_0022",
+    "original": "[0102,0000]に　技を\n思い出させるのを　あきらめますか？",
+    "translation": "[0102,0000]に　技を\n思い出させるのを　あきらめますか？",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_script_0511_0023",
+    "original": "[0102,0000]は　忘れていた\n[0107,0001]を　思い出した！\\f\n",
+    "translation": "[0102,0000]は　忘れていた\n[0107,0001]を　思い出した！\\f\n",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_script_0511_0024",
+    "original": "[0102,0000]は\n[0107,0001]を　思い出したい…\\f\n\nしかし　[0102,0000]は　技を　４つ\n覚えるので　せいいっぱいだ！\\f\n\n[0107,0001]の　かわりに\n他の　技を　忘れさせますか？",
+    "translation": "[0102,0000]は\n[0107,0001]を　思い出したい…\\f\n\nしかし　[0102,0000]は　技を　４つ\n覚えるので　せいいっぱいだ！\\f\n\n[0107,0001]の　かわりに\n他の　技を　忘れさせますか？",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_script_0511_0025",
+    "original": "１[BE02,0014]　２の[BE02,0014]…[BE02,0014]…[BE02,0014]　ポカン！[BE05,0003][BE05,0005]\\f\n\n[0102,0000]は　[0107,0001]の\n使い方を　きれいに忘れた！\\f\n\nそして……！\\f\n",
+    "translation": "１[BE02,0014]　２の[BE02,0014]…[BE02,0014]…[BE02,0014]　ポカン！[BE05,0003][BE05,0005]\\f\n\n[0102,0000]は　[0107,0001]の\n使い方を　きれいに忘れた！\\f\n\nそして……！\\f\n",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_script_0511_0026",
+    "original": "[0102,0000]は　忘れていた\n[0107,0001]を　思い出した！\\f\n",
+    "translation": "[0102,0000]は　忘れていた\n[0107,0001]を　思い出した！\\f\n",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_script_0511_0027",
+    "original": "[0102,0000]に　技を\n思い出させるのを　あきらめますか？",
+    "translation": "[0102,0000]に　技を\n思い出させるのを　あきらめますか？",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_script_0511_0028",
+    "original": "[0102,0000]は　[0107,0001]を\n思い出さずに　終わった！\\f\n",
+    "translation": "[0102,0000]は　[0107,0001]を\n思い出さずに　終わった！\\f\n",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_script_0511_0029",
+    "original": "[0100,0000]は　お礼に\nハートのウロコを　１まい　あげた！",
+    "translation": "[0100,0000]は　お礼に\nハートのウロコを　１まい　あげた！",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_script_0511_0030",
+    "original": "[0107,0000]を\n忘れさせて　よろしいですね？",
+    "translation": "[0107,0000]を\n忘れさせて　よろしいですね？",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_script_0511_0031",
+    "original": "みんな　あたしの　ことを　\nメモリアルガール　と　呼ぶの\\f\n\nポケモンが　成長して　覚える\n技を　すべて　知っていてね\\f\n\nその技を　ポケモンに\n思い出させることが　できるのよ！\\f\n\nハートのウロコと　いう\n道具を　くれたら　あなたの\\r\n\nポケモンに　技を　思い出させるわ\\f\n",
+    "translation": "みんな　あたしの　ことを　\nメモリアルガール　と　呼ぶの\\f\n\nポケモンが　成長して　覚える\n技を　すべて　知っていてね\\f\n\nその技を　ポケモンに\n思い出させることが　できるのよ！\\f\n\nハートのウロコと　いう\n道具を　くれたら　あなたの\\r\n\nポケモンに　技を　思い出させるわ\\f\n",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_script_0511_0032",
+    "original": "技を　思い出させますか？",
+    "translation": "技を　思い出させますか？",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_script_0511_0033",
+    "original": "どの　ポケモンにしますか？\\f\n",
+    "translation": "どの　ポケモンにしますか？\\f\n",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_script_0511_0034",
+    "original": "ポケモンに　思い出させたい\n技が　あったら\\r\n\nハートのウロコを　持って来てね！",
+    "translation": "ポケモンに　思い出させたい\n技が　あったら\\r\n\nハートのウロコを　持って来てね！",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_script_0511_0035",
+    "original": "タマゴですよ",
+    "translation": "タマゴですよ",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_script_0511_0036",
+    "original": "忘れている　技は　ありませんよ",
+    "translation": "忘れている　技は　ありませんよ",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_script_0511_0037",
+    "original": "ぶんるい",
+    "translation": "ぶんるい",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_script_0511_0038",
+    "original": "いりょく",
+    "translation": "いりょく",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_script_0511_0039",
+    "original": "めいちゅう",
+    "translation": "めいちゅう",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_script_0511_0040",
+    "original": "PP",
+    "translation": "PP",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_script_0511_0041",
+    "original": "たたかうわざ",
+    "translation": "たたかうわざ",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_script_0511_0042",
+    "original": "アピールポイント",
+    "translation": "アピールポイント",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_script_0511_0043",
+    "original": "コンテストわざ",
+    "translation": "コンテストわざ",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_script_0511_0044",
+    "original": "[0202,0000]",
+    "translation": "[0202,0000]",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_script_0511_0045",
+    "original": "[0202,0000]",
+    "translation": "[0202,0000]",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_script_0511_0046",
+    "original": "[0201,0000]/[0201,0001]",
+    "translation": "[0201,0000]/[0201,0001]",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_script_0511_0047",
+    "original": "やめる",
+    "translation": "やめる",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_script_0511_0048",
+    "original": "ーーー",
+    "translation": "ーーー",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_script_0511_0049",
+    "original": "もどる",
+    "translation": "もどる",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_script_0511_0050",
+    "original": "おぼえる",
+    "translation": "おぼえる",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_script_0511_0051",
+    "original": "どのわざを　おぼえさせる？",
+    "translation": "どのわざを　おぼえさせる？",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_script_0511_0052",
+    "original": "[0102,0000]",
+    "translation": "[0102,0000]",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_script_0511_0053",
+    "original": "Ｌｖ．[0202,0000]",
+    "translation": "Ｌｖ．[0202,0000]",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_script_0511_0054",
+    "original": "おぼえている　わざ",
+    "translation": "おぼえている　わざ",
+    "index": 54
+  }
+]

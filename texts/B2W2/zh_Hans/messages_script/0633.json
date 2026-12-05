@@ -14,7 +14,7 @@
   {
     "key": "B2W2_messages_script_0633_0002",
     "original": "ざんねーん！　そうなんだよね\nいがいと　おぼえて　いないのよね",
-    "translation": "很遗憾，什么啊，\n你居然不知道？",
+    "translation": "真遗憾！是呀，\n这些还真容易记不住呢。",
     "index": 2
   },
   {
@@ -50,7 +50,7 @@
   {
     "key": "B2W2_messages_script_0633_0008",
     "original": "ざんねーん！　そうなんだよね\nいがいと　きにして　いないのよね",
-    "translation": "遗憾！什么啊，\n你居然没留意啊。",
+    "translation": "真遗憾！是呀，\n这些平时还真不太会留意呢。",
     "index": 8
   },
   {
@@ -62,7 +62,7 @@
   {
     "key": "B2W2_messages_script_0633_0010",
     "original": "ざんねーん！　そうなんだよね\nいがいと　みおとしちゃってるのよね",
-    "translation": "遗憾！什么啊，\n居然会没注意。",
+    "translation": "真遗憾！是呀，\n这些还真容易忽略呢。",
     "index": 10
   },
   {
@@ -74,7 +74,7 @@
   {
     "key": "B2W2_messages_script_0633_0012",
     "original": "せいかーい！　さすがね！\nなんだか　うれしいから　これどうぞ！",
-    "translation": "正确！真是厉害啊！\n我还挺开心的，这个送个你！",
+    "translation": "正确！真是厉害啊！\n我还挺开心的，这个送给你！",
     "index": 12
   },
   {
@@ -122,19 +122,19 @@
   {
     "key": "B2W2_messages_script_0633_0020",
     "original": "あなたが　ほのおで\nあたしは　くさ……\\f\n\nくさタイプは\nほのおタイプに　よわい……\\r\n\nということで　あたしの　まけね",
-    "translation": "你是火，\n我是草……\\f\n\n草属性\n怕火属性……\\f\n\n也就是说我输了。",
+    "translation": "你是火，\n我是草……\\f\n\n草属性\n怕火属性……\\r\n\n也就是说我输了。",
     "index": 20
   },
   {
     "key": "B2W2_messages_script_0633_0021",
     "original": "あなたが　ほのおで\nあたしは　みず……\\f\n\nほのおタイプは\nみずタイプに　よわい！\\r\n\nということで　あたしの　かち！",
-    "translation": "你是火，\n我是水……\\f\n\n水属性\n怕火属性！\\r\n\n也就是说我赢了！",
+    "translation": "你是火，\n我是水……\\f\n\n火属性\n怕水属性！\\r\n\n也就是说我赢了！",
     "index": 21
   },
   {
     "key": "B2W2_messages_script_0633_0022",
     "original": "あなたが　みずで\nあたしは　ほのお……\\f\n\nほのおタイプは\nみずタイプに　よわい……\\r\n\nということで　あたしの　まけね",
-    "translation": "你是水，\n我是火……\n火属性\n怕水属性……\\r\n\n也就是说我输了。",
+    "translation": "你是水，\n我是火……\\f\n\n火属性\n怕水属性……\\r\n\n也就是说我输了。",
     "index": 22
   },
   {

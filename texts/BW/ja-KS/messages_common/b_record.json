@@ -1,0 +1,368 @@
+[
+  {
+    "key": "BW_messages_common_0003_0000",
+    "original": "今の　勝負を\nバトルビデオに　記録しますか？",
+    "translation": "今の　勝負を\nバトルビデオに　記録しますか？",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0003_0001",
+    "original": "はい",
+    "translation": "はい",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0003_0002",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0003_0003",
+    "original": "今の　勝負の記録は\n残りませんが　よろしいですか？",
+    "translation": "今の　勝負の記録は\n残りませんが　よろしいですか？",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0003_0004",
+    "original": "はい",
+    "translation": "はい",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0003_0005",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0003_0006",
+    "original": "前回の　バトルビデオを　消して\n上書きしても　よろしいですか？",
+    "translation": "前回の　バトルビデオを　消して\n上書きしても　よろしいですか？",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0003_0007",
+    "original": "はい",
+    "translation": "はい",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0003_0008",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0003_0009",
+    "original": "バトルビデオに　記録中です！\nしばらく　お待ちください！",
+    "translation": "バトルビデオに　記録中です！\nしばらく　お待ちください！",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0003_0010",
+    "original": "戦いが　記録されました！",
+    "translation": "戦いが　記録されました！",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0003_0011",
+    "original": "不具合により\n記録できませんでした",
+    "translation": "不具合により\n記録できませんでした",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0003_0012",
+    "original": "相手を　待っています\nしばらく　お待ちください！",
+    "translation": "相手を　待っています\nしばらく　お待ちください！",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0003_0013",
+    "original": "この相手とは　録画できません\nしばらく　お待ちください！",
+    "translation": "この相手とは　録画できません\nしばらく　お待ちください！",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0003_0014",
+    "original": "この相手とは　録画できません",
+    "translation": "この相手とは　録画できません",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0003_0015",
+    "original": "この勝負は　録画できません",
+    "translation": "この勝負は　録画できません",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0003_0016",
+    "original": "ＳＥＬＥＣＴ　ＴＩＭＥ",
+    "translation": "ＳＥＬＥＣＴ　ＴＩＭＥ",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0003_0017",
+    "original": "[0201,0000]:[0201,0001]",
+    "translation": "[0201,0000]:[0201,0001]",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0003_0018",
+    "original": "[0201,0001]",
+    "translation": "[0201,0001]",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0003_0019",
+    "original": "前回の記録",
+    "translation": "前回の記録",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0003_0020",
+    "original": "コロシアム　シングル\n制限なし",
+    "translation": "コロシアム　シングル\n制限なし",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0003_0021",
+    "original": "コロシアム　シングル\nフラット",
+    "translation": "コロシアム　シングル\nフラット",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0003_0022",
+    "original": "コロシアム　シングル\n制限なし シューターあり",
+    "translation": "コロシアム　シングル\n制限なし シューターあり",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0003_0023",
+    "original": "コロシアム　シングル\nフラット　シューターあり",
+    "translation": "コロシアム　シングル\nフラット　シューターあり",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0003_0024",
+    "original": "コロシアム　ダブル\n制限なし",
+    "translation": "コロシアム　ダブル\n制限なし",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_common_0003_0025",
+    "original": "コロシアム　ダブル\nフラット",
+    "translation": "コロシアム　ダブル\nフラット",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_common_0003_0026",
+    "original": "コロシアム　ダブル\n制限なし シューターあり",
+    "translation": "コロシアム　ダブル\n制限なし シューターあり",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_common_0003_0027",
+    "original": "コロシアム　ダブル\nフラット　シューターあり",
+    "translation": "コロシアム　ダブル\nフラット　シューターあり",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_common_0003_0028",
+    "original": "コロシアム　トリプル\n制限なし",
+    "translation": "コロシアム　トリプル\n制限なし",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_common_0003_0029",
+    "original": "コロシアム　トリプル\nフラット",
+    "translation": "コロシアム　トリプル\nフラット",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_common_0003_0030",
+    "original": "コロシアム　トリプル\n制限なし シューターあり",
+    "translation": "コロシアム　トリプル\n制限なし シューターあり",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_common_0003_0031",
+    "original": "コロシアム　トリプル\nフラット　シューターあり",
+    "translation": "コロシアム　トリプル\nフラット　シューターあり",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_common_0003_0032",
+    "original": "コロシアム　ローテーション\n制限なし",
+    "translation": "コロシアム　ローテーション\n制限なし",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_common_0003_0033",
+    "original": "コロシアム　ローテーション\nフラット",
+    "translation": "コロシアム　ローテーション\nフラット",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_common_0003_0034",
+    "original": "コロシアム　ローテーション\n制限なし シューターあり",
+    "translation": "コロシアム　ローテーション\n制限なし シューターあり",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_common_0003_0035",
+    "original": "コロシアム　ローテーション\nフラット　シューターあり",
+    "translation": "コロシアム　ローテーション\nフラット　シューターあり",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_common_0003_0036",
+    "original": "コロシアム　マルチ\n制限なし",
+    "translation": "コロシアム　マルチ\n制限なし",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_common_0003_0037",
+    "original": "コロシアム　マルチ\nフラット",
+    "translation": "コロシアム　マルチ\nフラット",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_common_0003_0038",
+    "original": "コロシアム　マルチ\n制限なし シューターあり",
+    "translation": "コロシアム　マルチ\n制限なし シューターあり",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_common_0003_0039",
+    "original": "コロシアム　マルチ\nフラット　シューターあり",
+    "translation": "コロシアム　マルチ\nフラット　シューターあり",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_common_0003_0040",
+    "original": "バトルサブウェイ\nシングル",
+    "translation": "バトルサブウェイ\nシングル",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_common_0003_0041",
+    "original": "バトルサブウェイ\nダブル",
+    "translation": "バトルサブウェイ\nダブル",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_common_0003_0042",
+    "original": "バトルサブウェイ\nマルチ",
+    "translation": "バトルサブウェイ\nマルチ",
+    "index": 42
+  },
+  {
+    "key": "BW_messages_common_0003_0043",
+    "original": "ランダムマッチ　フリー\nシングル",
+    "translation": "ランダムマッチ　フリー\nシングル",
+    "index": 43
+  },
+  {
+    "key": "BW_messages_common_0003_0044",
+    "original": "ランダムマッチ　フリー\nダブル",
+    "translation": "ランダムマッチ　フリー\nダブル",
+    "index": 44
+  },
+  {
+    "key": "BW_messages_common_0003_0045",
+    "original": "ランダムマッチ　フリー\nトリプル",
+    "translation": "ランダムマッチ　フリー\nトリプル",
+    "index": 45
+  },
+  {
+    "key": "BW_messages_common_0003_0046",
+    "original": "ランダムマッチ　フリー\nローテーション",
+    "translation": "ランダムマッチ　フリー\nローテーション",
+    "index": 46
+  },
+  {
+    "key": "BW_messages_common_0003_0047",
+    "original": "ランダムマッチ　フリー\nシューターバトル",
+    "translation": "ランダムマッチ　フリー\nシューターバトル",
+    "index": 47
+  },
+  {
+    "key": "BW_messages_common_0003_0048",
+    "original": "ランダムマッチ　レーティング\nシングル",
+    "translation": "ランダムマッチ　レーティング\nシングル",
+    "index": 48
+  },
+  {
+    "key": "BW_messages_common_0003_0049",
+    "original": "ランダムマッチ　レーティング\nダブル",
+    "translation": "ランダムマッチ　レーティング\nダブル",
+    "index": 49
+  },
+  {
+    "key": "BW_messages_common_0003_0050",
+    "original": "ランダムマッチ　レーティング\nトリプル",
+    "translation": "ランダムマッチ　レーティング\nトリプル",
+    "index": 50
+  },
+  {
+    "key": "BW_messages_common_0003_0051",
+    "original": "ランダムマッチ　レーティング\nローテーション",
+    "translation": "ランダムマッチ　レーティング\nローテーション",
+    "index": 51
+  },
+  {
+    "key": "BW_messages_common_0003_0052",
+    "original": "ランダムマッチ　レーティング\nシューターバトル",
+    "translation": "ランダムマッチ　レーティング\nシューターバトル",
+    "index": 52
+  },
+  {
+    "key": "BW_messages_common_0003_0053",
+    "original": "大会　シングル\nシューターなし",
+    "translation": "大会　シングル\nシューターなし",
+    "index": 53
+  },
+  {
+    "key": "BW_messages_common_0003_0054",
+    "original": "大会　シングル\nシューターあり",
+    "translation": "大会　シングル\nシューターあり",
+    "index": 54
+  },
+  {
+    "key": "BW_messages_common_0003_0055",
+    "original": "大会　ダブル\nシューターなし",
+    "translation": "大会　ダブル\nシューターなし",
+    "index": 55
+  },
+  {
+    "key": "BW_messages_common_0003_0056",
+    "original": "大会　ダブル\nシューターあり",
+    "translation": "大会　ダブル\nシューターあり",
+    "index": 56
+  },
+  {
+    "key": "BW_messages_common_0003_0057",
+    "original": "大会　トリプル\nシューターなし",
+    "translation": "大会　トリプル\nシューターなし",
+    "index": 57
+  },
+  {
+    "key": "BW_messages_common_0003_0058",
+    "original": "大会　トリプル\nシューターあり",
+    "translation": "大会　トリプル\nシューターあり",
+    "index": 58
+  },
+  {
+    "key": "BW_messages_common_0003_0059",
+    "original": "大会　ローテーション\nシューターなし",
+    "translation": "大会　ローテーション\nシューターなし",
+    "index": 59
+  },
+  {
+    "key": "BW_messages_common_0003_0060",
+    "original": "大会　ローテーション\nシューターあり",
+    "translation": "大会　ローテーション\nシューターあり",
+    "index": 60
+  }
+]

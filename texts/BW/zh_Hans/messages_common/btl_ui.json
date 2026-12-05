@@ -44,7 +44,7 @@
   {
     "key": "BW_messages_common_0018_0007",
     "original": "そのまま　たたかう",
-    "translation": "继续战斗",
+    "translation": "继续对战",
     "index": 7
   },
   {
@@ -68,7 +68,7 @@
   {
     "key": "BW_messages_common_0018_0011",
     "original": "[0102,0000]\n[0202,0001]/[0202,0002]",
-    "translation": "[0102,0000][0202,0001]/[0202,0002]",
+    "translation": "[0102,0000]\n[0202,0001]/[0202,0002]",
     "index": 11
   },
   {
@@ -80,7 +80,7 @@
   {
     "key": "BW_messages_common_0018_0013",
     "original": "[0102,0000]は\nすでに　せんとうに　でています！",
-    "translation": "[0102,0000]已经\n在场上战斗了！",
+    "translation": "[0102,0000]\n已经在对战中出场了！",
     "index": 13
   },
   {

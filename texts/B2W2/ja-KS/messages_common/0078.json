@@ -1,0 +1,134 @@
+[
+  {
+    "key": "B2W2_messages_common_0078_0000",
+    "original": "メダル獲得数　目標",
+    "translation": "メダル獲得数　目標",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0078_0001",
+    "original": "獲得した　メダル",
+    "translation": "獲得した　メダル",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0078_0002",
+    "original": "持っている　ヒントメダル",
+    "translation": "持っている　ヒントメダル",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0078_0003",
+    "original": "[BD03,0018][0202,0000]",
+    "translation": "[BD03,0018][0202,0000]",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0078_0004",
+    "original": "[BD03,0018][0202,0000]／[0202,0001]",
+    "translation": "[BD03,0018][0202,0000]／[0202,0001]",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0078_0005",
+    "original": "このメダルを　イチオシに　登録し\n他の　プレイヤーに　公開します",
+    "translation": "このメダルを　イチオシに　登録し\n他の　プレイヤーに　公開します",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0078_0006",
+    "original": "イチオシ登録を\n解除しました",
+    "translation": "イチオシ登録を\n解除しました",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0078_0007",
+    "original": "ヒントメダルは　イチオシに\n登録できません！",
+    "translation": "ヒントメダルは　イチオシに\n登録できません！",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0078_0008",
+    "original": "表示の　しかたを\nどのように　変えますか？",
+    "translation": "表示の　しかたを\nどのように　変えますか？",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0078_0009",
+    "original": "いちらんモード",
+    "translation": "いちらんモード",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0078_0010",
+    "original": "いちれつモード",
+    "translation": "いちれつモード",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0078_0011",
+    "original": "メダルだけみる",
+    "translation": "メダルだけみる",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0078_0012",
+    "original": "ヒントだけみる",
+    "translation": "ヒントだけみる",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0078_0013",
+    "original": "しゅるいべつ",
+    "translation": "しゅるいべつ",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0078_0014",
+    "original": "なまえじゅん",
+    "translation": "なまえじゅん",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0078_0015",
+    "original": "あたらしいもの",
+    "translation": "あたらしいもの",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0078_0016",
+    "original": "もとにもどす",
+    "translation": "もとにもどす",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0078_0017",
+    "original": "やめる",
+    "translation": "やめる",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0078_0018",
+    "original": "[BD03,0018]獲得した　日付",
+    "translation": "[BD03,0018]獲得した　日付",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0078_0019",
+    "original": "[BD03,0018]もらった　日付",
+    "translation": "[BD03,0018]もらった　日付",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0078_0020",
+    "original": "[BD03,0018]２０[0201,0000]年　[0201,0001]月　[0201,0002]日",
+    "translation": "[BD03,0018]２０[0201,0000]年　[0201,0001]月　[0201,0002]日",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0078_0021",
+    "original": "メダルボックスに\n説明書が　はさまっていた\\f\n\nメダルボックス　機能説明\\f\n\nメダルに　カーソルを　あわせて\nＡボタンを　押すか\\r\n\n右端の　四角を　タッチすると\\f\n\nその　メダルを\nイチオシメダルに　登録します\\f\n\nイチオシメダルは　通信で\n他の　プレイヤーに　みせられます\\f\n\nまた　ＳＴＡＲＴボタンを　押すか\n左下の　ボタンを　タッチすると\\r\n\nメダルの　表示を　変えられます",
+    "translation": "メダルボックスに\n説明書が　はさまっていた\\f\n\nメダルボックス　機能説明\\f\n\nメダルに　カーソルを　あわせて\nＡボタンを　押すか\\r\n\n右端の　四角を　タッチすると\\f\n\nその　メダルを\nイチオシメダルに　登録します\\f\n\nイチオシメダルは　通信で\n他の　プレイヤーに　みせられます\\f\n\nまた　ＳＴＡＲＴボタンを　押すか\n左下の　ボタンを　タッチすると\\r\n\nメダルの　表示を　変えられます",
+    "index": 21
+  }
+]

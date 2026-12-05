@@ -878,7 +878,7 @@
   {
     "key": "B2W2_messages_common_0008_0146",
     "original": "[BD02][0100,0000]　の　レーティング",
-    "translation": "[BD02][0100,0000]的排名",
+    "translation": "[BD02][0100,0000]的积分",
     "index": 146
   },
   {
@@ -926,7 +926,7 @@
   {
     "key": "B2W2_messages_common_0008_0154",
     "original": "[BD03,0000]ローテーション：",
-    "translation": "[BD03,0000]轮盘：",
+    "translation": "[BD03,0000]转盘：",
     "index": 154
   },
   {
@@ -1058,13 +1058,13 @@
   {
     "key": "B2W2_messages_common_0008_0176",
     "original": "コロシアム　ローテーション\nせいげんなし",
-    "translation": "圆形竞技场　轮盘\n无限制",
+    "translation": "圆形竞技场　转盘\n无限制",
     "index": 176
   },
   {
     "key": "B2W2_messages_common_0008_0177",
     "original": "コロシアム　ローテーション\nフラット",
-    "translation": "圆形竞技场　轮盘\n受限",
+    "translation": "圆形竞技场　转盘\n受限",
     "index": 177
   },
   {
@@ -1076,7 +1076,7 @@
   {
     "key": "B2W2_messages_common_0008_0179",
     "original": "コロシアム　ローテーション\nフラット　シューターあり",
-    "translation": "圆形竞技场　轮盘\n受限　有发射器",
+    "translation": "圆形竞技场　转盘\n受限　有发射器",
     "index": 179
   },
   {
@@ -1172,7 +1172,7 @@
   {
     "key": "B2W2_messages_common_0008_0195",
     "original": "ランダムマッチ　レーティング\nローテーション",
-    "translation": "随机匹配　排名\n转盘",
+    "translation": "随机匹配　积分\n转盘",
     "index": 195
   },
   {
@@ -1640,7 +1640,7 @@
   {
     "key": "B2W2_messages_common_0008_0273",
     "original": "けんさく　できませんでした",
-    "translation": "没有找到。",
+    "translation": "搜索失败。",
     "index": 273
   },
   {
@@ -2228,7 +2228,7 @@
   {
     "key": "B2W2_messages_common_0008_0371",
     "original": "ブラック．",
-    "translation": "布莱克．",
+    "translation": "黑．",
     "index": 371
   }
 ]

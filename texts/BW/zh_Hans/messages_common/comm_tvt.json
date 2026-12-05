@@ -26,7 +26,7 @@
   {
     "key": "BW_messages_common_0027_0004",
     "original": "がぞうを　とめる",
-    "translation": "停止画像",
+    "translation": "定格画面",
     "index": 4
   },
   {
@@ -218,19 +218,19 @@
   {
     "key": "BW_messages_common_0027_0036",
     "original": "リーダーが　しゅうりょうしたので　\nかいさんします",
-    "translation": "由于队长离开，\n队伍已解散。",
+    "translation": "由于组长结束了通话，\n群组将会解散。",
     "index": 36
   },
   {
     "key": "BW_messages_common_0027_0037",
     "original": "あいてが　しゅうりょうしたので　\nかいさんします",
-    "translation": "由于对手离开，\n队伍已解散。",
+    "translation": "由于对方结束了通话，\n群组将会解散。",
     "index": 37
   },
   {
     "key": "BW_messages_common_0027_0038",
     "original": "メンバーが　いなくなったので\nしゅうりょうします",
-    "translation": "由于队员已离开，\n就此结束。",
+    "translation": "由于其他成员均已离开，\n通话将会结束。",
     "index": 38
   },
   {
@@ -248,7 +248,7 @@
   {
     "key": "BW_messages_common_0027_0041",
     "original": "ペアレンタルコントロールの\nせっていにより　しゃしんデータの\nそうじゅしんが　せいげん\nされています\nがぞうを　だしたいときは\nほんたいせっていで\nせいげんを　かいじょ　してください",
-    "translation": "由于家长设置的保护措施，\n限制了照片数据的发送与接收。\n想要发送图片，\n请在主机设置中解除限制。",
+    "translation": "由于家长控制设置，\n照片数据的发送与接收受到限制。\n想要显示影像，\n请在主机设置中解除限制。",
     "index": 41
   },
   {

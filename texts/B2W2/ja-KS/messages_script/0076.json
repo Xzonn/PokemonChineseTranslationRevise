@@ -1,0 +1,176 @@
+[
+  {
+    "key": "B2W2_messages_script_0076_0000",
+    "original": "こちら　ギアステーションから\nバトルサブウェイに　乗れますよ！",
+    "translation": "こちら　ギアステーションから\nバトルサブウェイに　乗れますよ！",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_script_0076_0001",
+    "original": "バトルサブウェイとは　トレーナーが\n強さを　競う　地下鉄です！",
+    "translation": "バトルサブウェイとは　トレーナーが\n強さを　競う　地下鉄です！",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_script_0076_0002",
+    "original": "バトルサブウェイは　全７路線！\\f\n\nだが　最初から　乗れるのは\nシングル　ダブル　マルチ　とよばれる\\r\n\nトレインだけ　らしいぞ！",
+    "translation": "バトルサブウェイは　全７路線！\\f\n\nだが　最初から　乗れるのは\nシングル　ダブル　マルチ　とよばれる\\r\n\nトレインだけ　らしいぞ！",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_script_0076_0003",
+    "original": "バトルサブウェイは　全７路線！\\f\n\nスーパーがつく　トレインに\n乗れるようなら　なかなかの\\r\n\nトレーナー　ということだ！",
+    "translation": "バトルサブウェイは　全７路線！\\f\n\nスーパーがつく　トレインに\n乗れるようなら　なかなかの\\r\n\nトレーナー　ということだ！",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_script_0076_0004",
+    "original": "ねえねえ！\\f\n\n勝負の　前の　自己紹介とか\n勝ったり　負けたりしたときの\\r\n\n気持ちを　教えてくれない？",
+    "translation": "ねえねえ！\\f\n\n勝負の　前の　自己紹介とか\n勝ったり　負けたりしたときの\\r\n\n気持ちを　教えてくれない？",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_script_0076_0005",
+    "original": "じゃあ　勝負の　前の\n自己紹介を　ひとつ　ヨロシク！\\f\n",
+    "translation": "じゃあ　勝負の　前の\n自己紹介を　ひとつ　ヨロシク！\\f\n",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_script_0076_0006",
+    "original": "じゃあ　勝負に　負けたときの\n気持ちを　ひとつ　ヨロシク！\\f\n",
+    "translation": "じゃあ　勝負に　負けたときの\n気持ちを　ひとつ　ヨロシク！\\f\n",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_script_0076_0007",
+    "original": "じゃあ　勝負に　勝ったときの\n気持ちを　ひとつ　ヨロシク！\\f\n",
+    "translation": "じゃあ　勝負に　勝ったときの\n気持ちを　ひとつ　ヨロシク！\\f\n",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_script_0076_0008",
+    "original": "じゃあ　一番に　なったときの\n気持ちを　ひとつ　ヨロシク！\\f\n",
+    "translation": "じゃあ　一番に　なったときの\n気持ちを　ひとつ　ヨロシク！\\f\n",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_script_0076_0009",
+    "original": "わかったよ　ありがとう！\nそうか　[011C,0000]　か……",
+    "translation": "わかったよ　ありがとう！\nそうか　[011C,0000]　か……",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_script_0076_0010",
+    "original": "あれ？　教えてくれないの？\n残念……",
+    "translation": "あれ？　教えてくれないの？\n残念……",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_script_0076_0011",
+    "original": "ありがとう！\n他にも　教えてくれる？",
+    "translation": "ありがとう！\n他にも　教えてくれる？",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_script_0076_0012",
+    "original": "わかったよ　ありがとう！",
+    "translation": "わかったよ　ありがとう！",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_script_0076_0013",
+    "original": "自己紹介",
+    "translation": "自己紹介",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_script_0076_0014",
+    "original": "勝ったとき",
+    "translation": "勝ったとき",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_script_0076_0015",
+    "original": "負けたとき",
+    "translation": "負けたとき",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_script_0076_0016",
+    "original": "一番になったとき",
+    "translation": "一番になったとき",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_script_0076_0017",
+    "original": "教えない",
+    "translation": "教えない",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_script_0076_0018",
+    "original": "シングルトレイン　乗り場",
+    "translation": "シングルトレイン　乗り場",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_script_0076_0019",
+    "original": "ダブルトレイン　乗り場",
+    "translation": "ダブルトレイン　乗り場",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_script_0076_0020",
+    "original": "マルチトレイン　乗り場",
+    "translation": "マルチトレイン　乗り場",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_script_0076_0021",
+    "original": "Ｗｉ－Ｆｉトレイン　乗り場",
+    "translation": "Ｗｉ－Ｆｉトレイン　乗り場",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_script_0076_0022",
+    "original": "スーパーシングルトレイン　乗り場",
+    "translation": "スーパーシングルトレイン　乗り場",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_script_0076_0023",
+    "original": "スーパーダブルトレイン　乗り場",
+    "translation": "スーパーダブルトレイン　乗り場",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_script_0076_0024",
+    "original": "スーパーマルチトレイン　乗り場",
+    "translation": "スーパーマルチトレイン　乗り場",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_script_0076_0025",
+    "original": "カナワタウン行き　トレイン　乗り場",
+    "translation": "カナワタウン行き　トレイン　乗り場",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_script_0076_0026",
+    "original": "ただいま　調整中です",
+    "translation": "ただいま　調整中です",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_script_0076_0027",
+    "original": "no data",
+    "translation": "no data",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_script_0076_0028",
+    "original": "no data",
+    "translation": "no data",
+    "index": 28
+  }
+]

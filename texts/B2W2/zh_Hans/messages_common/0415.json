@@ -248,7 +248,7 @@
   {
     "key": "B2W2_messages_common_0415_0041",
     "original": "てもちがいっぱいで　メールをもってる\nポケモンを　うけとれません！\\f\n",
-    "translation": "身上携带的已经满了，\n无法接收携带着邮件的宝可梦！\\f\n",
+    "translation": "身上的宝可梦已满，\n无法接收携带着邮件的宝可梦！\\f\n",
     "index": 41
   },
   {
@@ -908,7 +908,7 @@
   {
     "key": "B2W2_messages_common_0415_0151",
     "original": "ただいま　ＧＴＳと　つうしんを\nおこなっています……",
-    "translation": "正在和ＧＴＳ\n进行通信……",
+    "translation": "正在与ＧＴＳ\n进行连接……",
     "index": 151
   },
   {
@@ -920,7 +920,7 @@
   {
     "key": "B2W2_messages_common_0415_0153",
     "original": "ＧＴＳは\nげんざい　こみあって　おります\\f\n\nしばらく　おまちいただいたのち\nごりようください（１３２６１）\\f\n",
-    "translation": "ＧＴＳ\n现在人数较多。\\f\n\n请过一段时间\n再使用。（１３２６１）\\f\n",
+    "translation": "ＧＴＳ\n目前服务繁忙。\\f\n\n请稍候\n再使用。（１３２６１）\\f\n",
     "index": 153
   },
   {
@@ -1010,7 +1010,7 @@
   {
     "key": "B2W2_messages_common_0415_0168",
     "original": "もういちど　せつぞくを　かいしします",
-    "translation": "再次请求连接",
+    "translation": "将重新开始连接。",
     "index": 168
   },
   {

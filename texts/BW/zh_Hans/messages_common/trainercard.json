@@ -86,7 +86,7 @@
   {
     "key": "BW_messages_common_0187_0014",
     "original": "とびだしてきた　ポケモンの　かず",
-    "translation": "草丛中出现的宝可梦数",
+    "translation": "遇到的野生宝可梦数",
     "index": 14
   },
   {
@@ -104,13 +104,13 @@
   {
     "key": "BW_messages_common_0187_0017",
     "original": "フィーリングチェック",
-    "translation": "默契测试",
+    "translation": "感情测试",
     "index": 17
   },
   {
     "key": "BW_messages_common_0187_0018",
     "original": "つかえる　デルパワー",
-    "translation": "使用的释出之力",
+    "translation": "可使用的释出之力",
     "index": 18
   },
   {
@@ -128,13 +128,13 @@
   {
     "key": "BW_messages_common_0187_0021",
     "original": "バトルけんてい　ハイスコア",
-    "translation": "对战鉴定　最高分数",
+    "translation": "对战测试　最高分数",
     "index": 21
   },
   {
     "key": "BW_messages_common_0187_0022",
     "original": "バトルけんてい",
-    "translation": "对战测定",
+    "translation": "对战测试",
     "index": 22
   },
   {
@@ -392,7 +392,7 @@
   {
     "key": "BW_messages_common_0187_0065",
     "original": "ナチュラル　ボーン　ママ",
-    "translation": "自然骸骨之母",
+    "translation": "天生的妈妈",
     "index": 65
   },
   {
@@ -452,7 +452,7 @@
   {
     "key": "BW_messages_common_0187_0075",
     "original": "いつだって　じぶんと　ポケモンには\nしょうじきに　いきていたいよな",
-    "translation": "无论什么时候，自己都该和宝可梦\n坦诚相待。",
+    "translation": "无论何时，都想对自己和宝可梦\n坦诚相待啊。",
     "index": 75
   },
   {
@@ -488,7 +488,7 @@
   {
     "key": "BW_messages_common_0187_0081",
     "original": "あついだけでなく　つめたいだけでなく\nふたつを　じざいに　コントロールせよ",
-    "translation": "不能沉醉于热情，也不能执着于冷漠，\n学着自由支配两者吧。",
+    "translation": "既要保持热情，也要懂得冷静，\n学会自由掌控这两者吧。",
     "index": 81
   },
   {
@@ -536,7 +536,7 @@
   {
     "key": "BW_messages_common_0187_0089",
     "original": "ひとからもらった　レベル２０までの\nポケモンが　いうことをきいてくれる",
-    "translation": "能够让从别人那里得到的２０级以下的\n宝可梦听从自己的指挥。",
+    "translation": "别人送来的宝可梦，\n只要不超过２０级就会听从指挥。",
     "index": 89
   },
   {
@@ -554,7 +554,7 @@
   {
     "key": "BW_messages_common_0187_0092",
     "original": "ひとからもらった　レベル３０までの\nポケモンが　いうことをきいてくれる",
-    "translation": "能够让从别人那里得到的３０级以下的\n宝可梦听从自己的指挥。",
+    "translation": "别人送来的宝可梦，\n只要不超过３０级就会听从指挥。",
     "index": 92
   },
   {
@@ -572,7 +572,7 @@
   {
     "key": "BW_messages_common_0187_0095",
     "original": "ひとからもらった　レベル４０までの\nポケモンが　いうことをきいてくれる",
-    "translation": "能够让从别人那里得到的４０级以下的\n宝可梦听从自己的指挥。",
+    "translation": "别人送来的宝可梦，\n只要不超过４０级就会听从指挥。",
     "index": 95
   },
   {
@@ -590,7 +590,7 @@
   {
     "key": "BW_messages_common_0187_0098",
     "original": "ひとからもらった　レベル５０までの\nポケモンが　いうことをきいてくれる",
-    "translation": "能够让从别人那里得到的５０级以下的\n宝可梦听从自己的指挥。",
+    "translation": "别人送来的宝可梦，\n只要不超过５０级就会听从指挥。",
     "index": 98
   },
   {
@@ -608,7 +608,7 @@
   {
     "key": "BW_messages_common_0187_0101",
     "original": "ひとからもらった　レベル６０までの\nポケモンが　いうことをきいてくれる",
-    "translation": "能够让从别人那里得到的６０级以下的\n宝可梦听从自己的指挥。",
+    "translation": "别人送来的宝可梦，\n只要不超过６０级就会听从指挥。",
     "index": 101
   },
   {
@@ -626,7 +626,7 @@
   {
     "key": "BW_messages_common_0187_0104",
     "original": "ひとからもらった　レベル７０までの\nポケモンが　いうことをきいてくれる",
-    "translation": "能够让从别人那里得到的７０级以下的\n宝可梦听从自己的指挥。",
+    "translation": "别人送来的宝可梦，\n只要不超过７０级就会听从指挥。",
     "index": 104
   },
   {
@@ -644,7 +644,7 @@
   {
     "key": "BW_messages_common_0187_0107",
     "original": "ひとからもらった　レベル８０までの\nポケモンが　いうことをきいてくれる",
-    "translation": "能够让从别人那里得到的８０级以下的\n宝可梦听从自己的指挥。",
+    "translation": "别人送来的宝可梦，\n只要不超过８０级就会听从指挥。",
     "index": 107
   },
   {

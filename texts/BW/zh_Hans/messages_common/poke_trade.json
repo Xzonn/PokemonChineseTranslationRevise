@@ -44,7 +44,7 @@
   {
     "key": "BW_messages_common_0157_0007",
     "original": "パートナーとなる　あいてに\nせきがいせんを　むけてください",
-    "translation": "请将红外线对准\n队员的红外线接口。",
+    "translation": "请将红外线接口\n对准要成为搭档的玩家。",
     "index": 7
   },
   {
@@ -56,7 +56,7 @@
   {
     "key": "BW_messages_common_0157_0009",
     "original": "たいせん　あいての　リーダーに\nせきがいせんを　むけてください",
-    "translation": "请将红外线对准\n你想要与之对战的队长。",
+    "translation": "请将红外线接口\n对准对战对手的队长。",
     "index": 9
   },
   {
@@ -74,7 +74,7 @@
   {
     "key": "BW_messages_common_0157_0012",
     "original": "フィーリングチェック",
-    "translation": "默契测试",
+    "translation": "感情测试",
     "index": 12
   },
   {
@@ -134,7 +134,7 @@
   {
     "key": "BW_messages_common_0157_0022",
     "original": "あそぶないようが　ちがったので\nさいしょに　もどります",
-    "translation": "由于游戏内容不同，\n将回到最初状态。",
+    "translation": "双方选择的活动不同，\n将返回最初的画面。",
     "index": 22
   },
   {
@@ -314,169 +314,169 @@
   {
     "key": "BW_messages_common_0157_0052",
     "original": "えらんだ　かしらもじのつく\nポケモンは　いません",
-    "translation": "没有对应已选名字\n首字母的宝可梦。",
+    "translation": "没有名字以所选\n首字母开头的宝可梦。",
     "index": 52
   },
   {
     "key": "BW_messages_common_0157_0053",
     "original": "[BD02]ア",
-    "translation": "[BD02]ア",
+    "translation": "[BD02]Ａ",
     "index": 53
   },
   {
     "key": "BW_messages_common_0157_0054",
     "original": "[BD02]イ",
-    "translation": "[BD02]イ",
+    "translation": "[BD02]Ｂ",
     "index": 54
   },
   {
     "key": "BW_messages_common_0157_0055",
     "original": "[BD02]ウ",
-    "translation": "[BD02]ウ",
+    "translation": "[BD02]Ｃ",
     "index": 55
   },
   {
     "key": "BW_messages_common_0157_0056",
     "original": "[BD02]エ",
-    "translation": "[BD02]エ",
+    "translation": "[BD02]Ｄ",
     "index": 56
   },
   {
     "key": "BW_messages_common_0157_0057",
     "original": "[BD02]オ",
-    "translation": "[BD02]オ",
+    "translation": "[BD02]Ｅ",
     "index": 57
   },
   {
     "key": "BW_messages_common_0157_0058",
     "original": "[BD02]カ",
-    "translation": "[BD02]カ",
+    "translation": "[BD02]Ｆ",
     "index": 58
   },
   {
     "key": "BW_messages_common_0157_0059",
     "original": "[BD02]キ",
-    "translation": "[BD02]キ",
+    "translation": "[BD02]Ｇ",
     "index": 59
   },
   {
     "key": "BW_messages_common_0157_0060",
     "original": "[BD02]ク",
-    "translation": "[BD02]ク",
+    "translation": "[BD02]Ｈ",
     "index": 60
   },
   {
     "key": "BW_messages_common_0157_0061",
     "original": "[BD02]ケ",
-    "translation": "[BD02]ケ",
+    "translation": "[BD02]Ｉ",
     "index": 61
   },
   {
     "key": "BW_messages_common_0157_0062",
     "original": "[BD02]コ",
-    "translation": "[BD02]コ",
+    "translation": "[BD02]Ｊ",
     "index": 62
   },
   {
     "key": "BW_messages_common_0157_0063",
     "original": "[BD02]サ",
-    "translation": "[BD02]サ",
+    "translation": "[BD02]Ｋ",
     "index": 63
   },
   {
     "key": "BW_messages_common_0157_0064",
     "original": "[BD02]シ",
-    "translation": "[BD02]シ",
+    "translation": "[BD02]Ｌ",
     "index": 64
   },
   {
     "key": "BW_messages_common_0157_0065",
     "original": "[BD02]ス",
-    "translation": "[BD02]ス",
+    "translation": "[BD02]Ｍ",
     "index": 65
   },
   {
     "key": "BW_messages_common_0157_0066",
     "original": "[BD02]セ",
-    "translation": "[BD02]セ",
+    "translation": "[BD02]Ｎ",
     "index": 66
   },
   {
     "key": "BW_messages_common_0157_0067",
     "original": "[BD02]ソ",
-    "translation": "[BD02]ソ",
+    "translation": "[BD02]Ｏ",
     "index": 67
   },
   {
     "key": "BW_messages_common_0157_0068",
     "original": "[BD02]タ",
-    "translation": "[BD02]タ",
+    "translation": "[BD02]Ｐ",
     "index": 68
   },
   {
     "key": "BW_messages_common_0157_0069",
     "original": "[BD02]チ",
-    "translation": "[BD02]チ",
+    "translation": "[BD02]Ｑ",
     "index": 69
   },
   {
     "key": "BW_messages_common_0157_0070",
     "original": "[BD02]ツ",
-    "translation": "[BD02]ツ",
+    "translation": "[BD02]Ｒ",
     "index": 70
   },
   {
     "key": "BW_messages_common_0157_0071",
     "original": "[BD02]テ",
-    "translation": "[BD02]テ",
+    "translation": "[BD02]Ｓ",
     "index": 71
   },
   {
     "key": "BW_messages_common_0157_0072",
     "original": "[BD02]ト",
-    "translation": "[BD02]ト",
+    "translation": "[BD02]Ｔ",
     "index": 72
   },
   {
     "key": "BW_messages_common_0157_0073",
     "original": "[BD02]ナ",
-    "translation": "[BD02]ナ",
+    "translation": "[BD02]Ｕ",
     "index": 73
   },
   {
     "key": "BW_messages_common_0157_0074",
     "original": "[BD02]ニ",
-    "translation": "[BD02]ニ",
+    "translation": "[BD02]Ｖ",
     "index": 74
   },
   {
     "key": "BW_messages_common_0157_0075",
     "original": "[BD02]ヌ",
-    "translation": "[BD02]ヌ",
+    "translation": "[BD02]Ｗ",
     "index": 75
   },
   {
     "key": "BW_messages_common_0157_0076",
     "original": "[BD02]ネ",
-    "translation": "[BD02]ネ",
+    "translation": "[BD02]Ｘ",
     "index": 76
   },
   {
     "key": "BW_messages_common_0157_0077",
     "original": "[BD02]ノ",
-    "translation": "[BD02]ノ",
+    "translation": "[BD02]Ｙ",
     "index": 77
   },
   {
     "key": "BW_messages_common_0157_0078",
     "original": "[BD02]ハ",
-    "translation": "[BD02]ハ",
+    "translation": "[BD02]Ｚ",
     "index": 78
   },
   {
     "key": "BW_messages_common_0157_0079",
     "original": "[BD02]ヒ",
-    "translation": "[BD02]ヒ",
+    "translation": "[BD02]３",
     "index": 79
   },
   {
@@ -608,7 +608,7 @@
   {
     "key": "BW_messages_common_0157_0101",
     "original": "たいせつな　わざを　おぼえているので\nてもちから　はずせません",
-    "translation": "此宝可梦学习了重要招式，\n不能从同行宝可梦中拿去交换。",
+    "translation": "学会了重要的招式，\n无法移出同行队伍。",
     "index": 101
   },
   {
@@ -824,7 +824,7 @@
   {
     "key": "BW_messages_common_0157_0137",
     "original": "おたがい　さしだした　ポケモンから\n１ひき　えらびます　よろしいですか？",
-    "translation": "双方将从送出去的宝可梦中\n选择１只，可以吗？",
+    "translation": "双方各从对方提供的宝可梦中\n选择１只，可以吗？",
     "index": 137
   },
   {
@@ -836,7 +836,7 @@
   {
     "key": "BW_messages_common_0157_0139",
     "original": "あいては　こうかん\nしたがっている　ようです",
-    "translation": "对方同意了交换。",
+    "translation": "对方似乎想要\n进行交换。",
     "index": 139
   },
   {

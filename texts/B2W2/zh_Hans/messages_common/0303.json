@@ -2,19 +2,19 @@
   {
     "key": "B2W2_messages_common_0303_0000",
     "original": "[BD02]ゴーストイレイザー……\n\n\n[BD02]かれらの　しょうたいは\n[BD02]いっさい　なぞで　ある……",
-    "translation": "[BD02]ｇｈｏｓｔ　ｅｒａｓｅｒ……\n\n\n[BD02]他们的真实身份\n[BD02]一切成谜……",
+    "translation": "[BD02]除鬼敢死士……\n\n\n[BD02]他们的真实身份\n[BD02]一切成谜……",
     "index": 0
   },
   {
     "key": "B2W2_messages_common_0303_0001",
     "original": "[BD02]いっぱんじんに　まぎれこみ\n[BD02]ひとしれず　じけんを　かいけつ……\n[BD02]それが　ポリシー　なのだ……",
-    "translation": "[BD02]混迹普通人之间\n[BD02]暗中解决案件……\n[BD02]是他们的流程……",
+    "translation": "[BD02]混迹于普通人之间\n[BD02]暗中解决案件……\n[BD02]这就是他们的行事风格……",
     "index": 1
   },
   {
     "key": "B2W2_messages_common_0303_0002",
     "original": "[BD02]ゴーストイレイザー　ほうこくしょ\n\n[BD02]ファイル　Ｎｏ．００２\n\n[BD02]コードネーム　[0102,0000]",
-    "translation": "[BD02]ｇｈｏｓｔ　ｅｒａｓｅｒ报告书\n\n[BD02]Ｎｏ．００２\n\n[BD02]代号[0102,0000]",
+    "translation": "[BD02]除鬼敢死士报告书\n\n[BD02]档案Ｎｏ．００２\n\n[BD02]代号：[0102,0000]",
     "index": 2
   },
   {
@@ -32,7 +32,7 @@
   {
     "key": "B2W2_messages_common_0303_0005",
     "original": "[BD02]これより　ちょうさの　ため\n\n[BD02]せっしょくを　こころみる",
-    "translation": "[BD02]为了调查\n\n[BD02]马上进行接触",
+    "translation": "[BD02]接下来，为展开调查\n\n[BD02]尝试进行接触",
     "index": 5
   },
   {
@@ -62,19 +62,19 @@
   {
     "key": "B2W2_messages_common_0303_0010",
     "original": "[BD02]ゴーストイレイザー……\n\n\n[BD02]かのじょらの　しょうたいは\n[BD02]いっさい　なぞで　ある……",
-    "translation": "[BD02]ｇｈｏｓｔ　ｅｒａｓｅｒ……\n\n[BD02]他们的真实身份\n[BD02]一切成谜……",
+    "translation": "[BD02]除鬼敢死士……\n\n\n[BD02]她们的真实身份\n[BD02]一切成谜……",
     "index": 10
   },
   {
     "key": "B2W2_messages_common_0303_0011",
     "original": "[BD02]いっぱんじんに　まぎれこみ\n[BD02]ひとしれず　じけんを　かいけつ……\n[BD02]それが　ポリシー　なのだ……",
-    "translation": "[BD02]混迹普通人之间\n[BD02]暗中解决案件……\n[BD02]是他们的流程……",
+    "translation": "[BD02]混迹于普通人之间\n[BD02]暗中解决案件……\n[BD02]这就是他们的行事风格……",
     "index": 11
   },
   {
     "key": "B2W2_messages_common_0303_0012",
     "original": "[BD02]ゴーストイレイザー　ほうこくしょ\n\n[BD02]ファイル　Ｎｏ．００２\n\n[BD02]コードネーム　[0102,0000]",
-    "translation": "[BD02]ｇｈｏｓｔ　ｅｒａｓｅｒ报告书\n\n[BD02]Ｎｏ．００２\n\n[BD02]代号[0102,0000]",
+    "translation": "[BD02]除鬼敢死士报告书\n\n[BD02]档案Ｎｏ．００２\n\n[BD02]代号：[0102,0000]",
     "index": 12
   },
   {
@@ -92,7 +92,7 @@
   {
     "key": "B2W2_messages_common_0303_0015",
     "original": "[BD02]これより　ちょうさの　ため\n\n[BD02]せっしょくを　こころみる",
-    "translation": "[BD02]为了调查\n\n[BD02]马上进行接触",
+    "translation": "[BD02]接下来，为展开调查\n\n[BD02]尝试进行接触",
     "index": 15
   },
   {

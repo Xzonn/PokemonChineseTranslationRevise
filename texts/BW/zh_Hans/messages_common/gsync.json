@@ -68,7 +68,7 @@
   {
     "key": "BW_messages_common_0039_0011",
     "original": "ポケモンを　おこしています",
-    "translation": "宝可梦醒来了。",
+    "translation": "正在唤醒宝可梦。",
     "index": 11
   },
   {
@@ -104,7 +104,7 @@
   {
     "key": "BW_messages_common_0039_0017",
     "original": "まだ　ゆめを　みていないみたい",
-    "translation": "还没进入梦境。",
+    "translation": "好像还没有做梦。",
     "index": 17
   },
   {
@@ -116,13 +116,13 @@
   {
     "key": "BW_messages_common_0039_0019",
     "original": "ボックスに　ねむらせる\nポケモンが　いません",
-    "translation": "盒子中没有\n睡着的宝可梦。",
+    "translation": "盒子中没有\n可以入睡的宝可梦。",
     "index": 19
   },
   {
     "key": "BW_messages_common_0039_0020",
     "original": "いまは　ゆめを　みているようだ",
-    "translation": "开始做梦了。",
+    "translation": "现在似乎正在做梦。",
     "index": 20
   },
   {
@@ -296,7 +296,7 @@
   {
     "key": "BW_messages_common_0039_0049",
     "original": "ボックスのなかが　いっぱいです！\\f\nボックスの　ポケモンを　１ぴき\nへらさないと　おこすことができません",
-    "translation": "盒子已经装满了！\\f\n不减少盒子中宝可梦的数量的话，\n就无法唤醒。",
+    "translation": "盒子已经装满了！\\f\n如果不将盒子里的宝可梦\n至少移走１只，就无法唤醒。",
     "index": 49
   }
 ]

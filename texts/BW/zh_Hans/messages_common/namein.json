@@ -32,13 +32,13 @@
   {
     "key": "BW_messages_common_0081_0005",
     "original": "すれちがった　あいてへの　あいさつは？",
-    "translation": "对瞬缘连接的人的问候是？",
+    "translation": "给瞬缘连接对象的问候语是？",
     "index": 5
   },
   {
     "key": "BW_messages_common_0081_0006",
     "original": "すれちがった　あいてへの　おれいは？",
-    "translation": "瞬缘连接时给对方的谢语是？",
+    "translation": "给瞬缘连接对象的感谢语是？",
     "index": 6
   },
   {
@@ -56,7 +56,7 @@
   {
     "key": "BW_messages_common_0081_0009",
     "original": "にゅうりょく　できる　すうじは\n４もじ　まで　です",
-    "translation": "可以输入的字数，\n请控制在４个以内。",
+    "translation": "最多可以输入\n４位数字。",
     "index": 9
   },
   {
@@ -92,7 +92,7 @@
   {
     "key": "BW_messages_common_0081_0015",
     "original": "ブラック．",
-    "translation": "布莱克．",
+    "translation": "黑．",
     "index": 15
   },
   {

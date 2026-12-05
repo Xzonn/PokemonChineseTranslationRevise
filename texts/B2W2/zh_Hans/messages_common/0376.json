@@ -44,7 +44,7 @@
   {
     "key": "B2W2_messages_common_0376_0007",
     "original": "おぅ！　おぅー！\nいえす　うぃー　きゃん！？",
-    "translation": "噢！噢！\n是的，我可以！？",
+    "translation": "噢！噢！\n是的，我们可以！？",
     "index": 7
   },
   {
@@ -56,7 +56,7 @@
   {
     "key": "B2W2_messages_common_0376_0009",
     "original": "こぞう　だからって　ゆだんしてると\nきみ　ないちゃう　かもしれないよー",
-    "translation": "别以为我是个小孩就小看我，\n到时候你可能连哭都来不及哦！",
+    "translation": "小看我这个小孩的话，\n你说不定会哭鼻子哦！",
     "index": 9
   },
   {
@@ -86,7 +86,7 @@
   {
     "key": "B2W2_messages_common_0376_0014",
     "original": "キミに　ドッキ　ドキドキ！\nわたしは　ボッロ　ボロボロ……",
-    "translation": "你让我心跳加速、加加速！\n我要不行了、不行了……",
+    "translation": "你让我心怦怦、怦怦跳！\n我却被打得惨兮兮、惨兮兮……",
     "index": 14
   },
   {
@@ -104,13 +104,13 @@
   {
     "key": "B2W2_messages_common_0376_0017",
     "original": "マジまけてる　マジへこむ　マジつらい\nでも　アンタは　マジで　イケてるかも",
-    "translation": "虽然你这次输得很惨，很难过，\n但是说不定最后笑着的人会是你。",
+    "translation": "真的输了，真的好失落，真的好难受。\n不过，你可能真的很帅气呢。",
     "index": 17
   },
   {
     "key": "B2W2_messages_common_0376_0018",
     "original": "やさしくしなさいよね　アンタ　\nあたし　はじめてなんだから……",
-    "translation": "别下手太重哦，\n这可是人家的处女战哦……",
+    "translation": "别下手太重哦，\n这可是人家的第一次……",
     "index": 18
   },
   {
@@ -122,7 +122,7 @@
   {
     "key": "B2W2_messages_common_0376_0020",
     "original": "アアン！　もう　いったいなァ！！\nでも……　アンタって　スゴい……",
-    "translation": "啊啊啊！我好伤心啊！\n但是……你真的很厉害……",
+    "translation": "啊啊！真是好痛啊！！\n但是……你真的很厉害……",
     "index": 20
   },
   {
@@ -152,13 +152,13 @@
   {
     "key": "B2W2_messages_common_0376_0025",
     "original": "グフフッ　けいさんどおり……\nまけるきが　しませんね",
-    "translation": "哈哈哈，和计算的一样……\n果然是我赢了。",
+    "translation": "咕嘿嘿，一切都在计算之中……\n我可不觉得自己会输呢。",
     "index": 25
   },
   {
     "key": "B2W2_messages_common_0376_0026",
     "original": "ムググ……　けいさんも　ぶんせきも\nぐうぜんには　かなわないか……",
-    "translation": "呜呜……计算和分析\n也会有出错的时候啊……",
+    "translation": "唔唔……计算和分析\n也敌不过偶然吗……",
     "index": 26
   },
   {
@@ -170,7 +170,7 @@
   {
     "key": "B2W2_messages_common_0376_0028",
     "original": "なんか　イマイチでしたけど\nとりあえず　ありがとうございました",
-    "translation": "虽然感觉有点差强人意，\n但还是要谢谢你。",
+    "translation": "虽然感觉有点不尽人意，\n但还是要谢谢你。",
     "index": 28
   },
   {
@@ -212,7 +212,7 @@
   {
     "key": "B2W2_messages_common_0376_0035",
     "original": "ポケモンのこと　もっと　しるために\nしょうぶだって　がんばるんだ",
-    "translation": "为了更多的了解宝可梦，\n宝可梦对战也要加油了。",
+    "translation": "为了更多地了解宝可梦，\n宝可梦对战也要加油了。",
     "index": 35
   },
   {
@@ -284,7 +284,7 @@
   {
     "key": "B2W2_messages_common_0376_0047",
     "original": "ブツブツ……　ブツブツ……\n……あれ？　もう　おしまい？",
-    "translation": "碎碎念……碎碎念……\n……啊？已经输了？",
+    "translation": "碎碎念……碎碎念……\n……咦？已经结束了？",
     "index": 47
   },
   {
@@ -308,7 +308,7 @@
   {
     "key": "B2W2_messages_common_0376_0051",
     "original": "え？　キミが　ボクの　あいてだって？\nなんだか　はらペコな　かおしてるね",
-    "translation": "什么？你要当我的对手？\n看你一副吃不饱饭的样子。",
+    "translation": "什么？你要当我的对手？\n你看起来好像饿扁了呢。",
     "index": 51
   },
   {
@@ -320,7 +320,7 @@
   {
     "key": "B2W2_messages_common_0376_0053",
     "original": "キミは　ほんとに　いっぱんじん？\nなに　たべて　せいかつしてんの？",
-    "translation": "你真的是人类吗？\n你都吃些什么啊？",
+    "translation": "你真的是普通人吗？\n你平时都是吃什么的啊？",
     "index": 53
   },
   {
@@ -374,7 +374,7 @@
   {
     "key": "B2W2_messages_common_0376_0062",
     "original": "あら　しょうぶも　すてきだなんて……\nわたしも　コロっと　いっちゃいそ……",
-    "translation": "对战也这么精彩呀……\n值得称赞……",
+    "translation": "哎呀，连对战都这么出色……\n我也快要迷上你了……",
     "index": 62
   },
   {
@@ -428,37 +428,37 @@
   {
     "key": "B2W2_messages_common_0376_0071",
     "original": "とほほほ……",
-    "translation": "哦哈哈哈……",
+    "translation": "唉唉唉……",
     "index": 71
   },
   {
     "key": "B2W2_messages_common_0376_0072",
     "original": "ほいくえんじが　あいてです！\nよろちく　おねがいします！",
-    "translation": "由我来做你的对手！\n请多多指教！",
+    "translation": "对手是我这个幼儿园小朋友！\n请多多指教！",
     "index": 72
   },
   {
     "key": "B2W2_messages_common_0376_0073",
     "original": "ほいくえんじが　かちました！\nありがとうございまちた！",
-    "translation": "我赢了！\n非常感谢！",
+    "translation": "幼儿园小朋友赢了！\n非常感谢！",
     "index": 73
   },
   {
     "key": "B2W2_messages_common_0376_0074",
     "original": "ほいくえんじが　まけまちた！\nありがとうございまちた！",
-    "translation": "我输了！\n非常感谢！",
+    "translation": "幼儿园小朋友输了！\n非常感谢！",
     "index": 74
   },
   {
     "key": "B2W2_messages_common_0376_0075",
     "original": "わたくし　てんさい　ようちえんじ！\nすでに　だいがくを　めざしております",
-    "translation": "我是天才儿童！\n已经在朝大学努力了。",
+    "translation": "我可是幼儿园里的天才！\n已经立志要考上大学了！",
     "index": 75
   },
   {
     "key": "B2W2_messages_common_0376_0076",
     "original": "ようちえんじに　まけるなど……\nあなたは　おいくつですか？",
-    "translation": "居然输给我这个小孩……\n你今年多大了？",
+    "translation": "居然输给幼儿园小朋友……\n你今年多大了？",
     "index": 76
   },
   {
@@ -476,7 +476,7 @@
   {
     "key": "B2W2_messages_common_0376_0079",
     "original": "ぼくこそ　ひーろー　だ！\nわるものを　やっつけたぞ！",
-    "translation": "我是英雄！\n专门惩治坏人！",
+    "translation": "我才是英雄！\n我打败坏人了！",
     "index": 79
   },
   {
@@ -542,7 +542,7 @@
   {
     "key": "B2W2_messages_common_0376_0090",
     "original": "ぐむー！　ぽけもんさんたち！\nがんばって　くださぁい！",
-    "translation": "宝可梦们！\n加油了！",
+    "translation": "唔——！宝可梦们！\n请加油呀！",
     "index": 90
   },
   {
@@ -572,7 +572,7 @@
   {
     "key": "B2W2_messages_common_0376_0095",
     "original": "４さいです！　がんばりました！\nトレーナーさんも　がんばったな！",
-    "translation": "我今年４岁！我很努力了！\n训练家你也要努力了啊！",
+    "translation": "我今年４岁！我很努力了！\n训练家，你也很努力呢！",
     "index": 95
   },
   {
@@ -614,7 +614,7 @@
   {
     "key": "B2W2_messages_common_0376_0102",
     "original": "びんぼうりょこうの　さいちゅうなのよ\nこれは　これで　オツな　もんですわ",
-    "translation": "我正在体验贫穷旅行，\n不过这样也别有一番风味啊。",
+    "translation": "我正一边省钱一边旅行，\n这样也别有一番风味呢。",
     "index": 102
   },
   {
@@ -716,7 +716,7 @@
   {
     "key": "B2W2_messages_common_0376_0119",
     "original": "おおきな　ゆめを　おっかけるより\nたしかな　しあわせが　ほしいのさ",
-    "translation": "比起那些遥不可及的梦想，\n还是想要触手可及的幸福。",
+    "translation": "比起追逐远大的梦想，\n我更想要实实在在的幸福。",
     "index": 119
   },
   {
@@ -728,13 +728,13 @@
   {
     "key": "B2W2_messages_common_0376_0121",
     "original": "どうでさ？　ウチの　ポケモンは！？\nウチのは　せんどが　ちがいまさぁ！",
-    "translation": "怎么样？我家的宝可梦！？\n与众不同吧！",
+    "translation": "怎么样？我家的宝可梦！？\n这新鲜劲儿可大不一样啊！",
     "index": 121
   },
   {
     "key": "B2W2_messages_common_0376_0122",
     "original": "まいど　ありがとございやしたぁ！\nいかがでしたかい？　ウチのは！？",
-    "translation": "感谢您的光临！\n我们店还不错吧？",
+    "translation": "多谢惠顾！\n我家的宝可梦怎么样啊！？",
     "index": 122
   },
   {
@@ -746,13 +746,13 @@
   {
     "key": "B2W2_messages_common_0376_0124",
     "original": "おびえとったら　あきまへんよ\nかてるはず　あらしまへんで",
-    "translation": "不能害怕啊，否则\n该赢的战斗也赢不了了。",
+    "translation": "要是害怕，可就不行了，\n那样怎么可能赢得了呢？",
     "index": 124
   },
   {
     "key": "B2W2_messages_common_0376_0125",
     "original": "つよいトレーナーはん　どすなぁ\nよう　かんにんして　おくれやす",
-    "translation": "你是个厉害的训练家，\n我真是太佩服了。",
+    "translation": "真是位厉害的训练家啊，\n还请多多包涵。",
     "index": 125
   },
   {
@@ -806,7 +806,7 @@
   {
     "key": "B2W2_messages_common_0376_0134",
     "original": "あいが　あれば　なんでもできるはず\nあいさえ　あれば　かてるはずでは？",
-    "translation": "有爱的话，应该是什么都可以做到，\n但是只有爱的话，不应该会赢吗？",
+    "translation": "只要有爱，就应该无所不能。\n只要有爱，不就应该能赢吗？",
     "index": 134
   },
   {
@@ -830,13 +830,13 @@
   {
     "key": "B2W2_messages_common_0376_0138",
     "original": "しぶちょうの　めいよを　かけて\nいざ！　じんじょうに　まいるぞっ！！",
-    "translation": "拼上这支部长的名誉，\n一决胜负吧！！",
+    "translation": "赌上支部部长的名誉，\n来堂堂正正地一决胜负吧！！",
     "index": 138
   },
   {
     "key": "B2W2_messages_common_0376_0139",
     "original": "だいすきクラブ　しぶちょうの\nこのワシが　うちとったぞーっ！",
-    "translation": "我这个宝可梦发烧友俱乐部的\n支部长赢了啊！",
+    "translation": "我这个宝可梦发烧友俱乐部的\n支部部长赢了啊！",
     "index": 139
   },
   {
@@ -854,7 +854,7 @@
   {
     "key": "B2W2_messages_common_0376_0142",
     "original": "じんせいを　ポケモンに　ささげたんや\nアンタとは　かくごが　ちがうんやで",
-    "translation": "我将一生都献给了宝可梦，和你\n在思想上的觉悟不是一个境界的。",
+    "translation": "我已把人生献给了宝可梦，\n这份觉悟可和你不一样。",
     "index": 142
   },
   {
@@ -902,7 +902,7 @@
   {
     "key": "B2W2_messages_common_0376_0150",
     "original": "ハイキングの　はずが　でんしゃを\nまちがえてしまったで　ゴワス",
-    "translation": "我本来是要去远足的，\n但是打错了电车。",
+    "translation": "我本来是要去远足的，\n却坐错了电车。",
     "index": 150
   },
   {
@@ -920,13 +920,13 @@
   {
     "key": "B2W2_messages_common_0376_0153",
     "original": "ワシを　やまおとことは　しつれいな\nアルピニストと　よびたまえ",
-    "translation": "叫我山男真是不懂礼貌啊，\n请称呼我登山家。",
+    "translation": "叫我登山男真是不懂礼貌啊，\n请称呼我登山家。",
     "index": 153
   },
   {
     "key": "B2W2_messages_common_0376_0154",
     "original": "ワシくらいの　やまマニアに　なると\nアルピニストと　よばれるわけだ",
-    "translation": "像我这样热爱登山的\n才能被叫做登山家。",
+    "translation": "像我这样热爱登山的人，\n已经可以称为登山家啦。",
     "index": 154
   },
   {
@@ -938,19 +938,19 @@
   {
     "key": "B2W2_messages_common_0376_0156",
     "original": "つりびとだからよ　こういうばしょでも\nサオもってるけどさ　じゃまだわなコレ",
-    "translation": "我虽然是钓鱼爱好者，但是在这种\n地方拿着鱼竿好像只会增添麻烦。",
+    "translation": "身为垂钓者，来这里也拿着钓竿，\n不过这东西真碍事啊。",
     "index": 156
   },
   {
     "key": "B2W2_messages_common_0376_0157",
     "original": "しょうぶにゃ　かったが　このサオは\nぜんぜん　ひつよう　なかったよな",
-    "translation": "虽然赢了，但是这个鱼竿\n完全是不需要的么。",
+    "translation": "虽然对战赢了，\n这根钓竿却根本派不上用场啊。",
     "index": 157
   },
   {
     "key": "B2W2_messages_common_0376_0158",
     "original": "あーもー　じゃまくさいな　このサオ！\nもう　オレ　つりびと　やめちゃお！",
-    "translation": "哦，都怪这个鱼竿！\n我已经决定再也不钓鱼了！",
+    "translation": "啊啊，这根钓竿真碍事！\n我干脆不当垂钓者了！",
     "index": 158
   },
   {
@@ -1016,7 +1016,7 @@
   {
     "key": "B2W2_messages_common_0376_0169",
     "original": "やっぱ　あんはんは　さいこうやね\nもう　あんはんのこと　はなしまへん",
-    "translation": "果然你是最棒的，\n我已经离不开你了。",
+    "translation": "果然你是最棒的，\n我再也不会放开你了。",
     "index": 169
   },
   {
@@ -1028,13 +1028,13 @@
   {
     "key": "B2W2_messages_common_0376_0171",
     "original": "ガキだからって　てぬきしねえぞ！\nガッツ　いれて　かかってこいや！",
-    "translation": "别以为我是小孩就手下留情！\n好好认真地和我来对战！",
+    "translation": "就算你是小鬼，我也不会手下留情！\n拿出干劲，放马过来吧！",
     "index": 171
   },
   {
     "key": "B2W2_messages_common_0376_0172",
     "original": "ヘッ　まけることに　ビビッてたらよ\nしょうぶなんか　できねえって",
-    "translation": "哼，输了就怕成这样，\n你怎么可能赢啊。",
+    "translation": "哼，要是害怕输的话，\n根本就没法对战啊。",
     "index": 172
   },
   {
@@ -1046,37 +1046,37 @@
   {
     "key": "B2W2_messages_common_0376_0174",
     "original": "ぼくは　ほんとうに　ワルでバカだけど\nポケモンだけは　マジでやってるんだ",
-    "translation": "虽然我真的是个笨蛋，\n但是对宝可梦，我是认真的。",
+    "translation": "虽然我又坏又笨，\n但对宝可梦，我可是认真的。",
     "index": 174
   },
   {
     "key": "B2W2_messages_common_0376_0175",
     "original": "ポケモンと　いるときだけ　ぼくは\nおだやかな　きもちに　なるんだ",
-    "translation": "只要和宝可梦在一起，\n我就心情愉悦。",
+    "translation": "只有和宝可梦在一起时，\n我的心情才会平静下来。",
     "index": 175
   },
   {
     "key": "B2W2_messages_common_0376_0176",
     "original": "アンタも　マジに　なれるものを\nみつけられると　いいな",
-    "translation": "你要是也能找到真正\n适合你的事情就好了啊。",
+    "translation": "希望你也能找到\n能让你认真投入的事情。",
     "index": 176
   },
   {
     "key": "B2W2_messages_common_0376_0177",
     "original": "ツルツルヘアーは　わたくしの\nポリシーなので　ございます",
-    "translation": "柔顺的头发\n就是我的作风。",
+    "translation": "剃得光溜溜的头\n就是我的坚持。",
     "index": 177
   },
   {
     "key": "B2W2_messages_common_0376_0178",
     "original": "そりあげた　かみの　かずだけ\nわたしは　つよくなれるのです",
-    "translation": "被剃掉的头发数\n就可以让我变强。",
+    "translation": "每剃掉一根头发，\n我就能变强一点。",
     "index": 178
   },
   {
     "key": "B2W2_messages_common_0376_0179",
     "original": "きみが　もっとつよくなる　そのために\nツルツルヘアーを　おススメします",
-    "translation": "如果你想变得更加强大，\n我建议你让头发变得柔顺。",
+    "translation": "如果你想变得更强，\n我建议你也剃个光头。",
     "index": 179
   },
   {
@@ -1100,7 +1100,7 @@
   {
     "key": "B2W2_messages_common_0376_0183",
     "original": "オイラ　オイラだけの　ゴールを\nめざして　だいばくそうちゅうさ",
-    "translation": "我、我在想着自己的终点\n大暴走中……",
+    "translation": "我正朝着只属于自己的终点\n一路狂飙！",
     "index": 183
   },
   {
@@ -1118,7 +1118,7 @@
   {
     "key": "B2W2_messages_common_0376_0186",
     "original": "わがはいは　ぼうそうぞくである\nはしったことは　まだ　ない",
-    "translation": "我是飙车族，\n但是还没有跑过步。",
+    "translation": "我是飙车族，\n不过还从来没飙过车。",
     "index": 186
   },
   {
@@ -1172,19 +1172,19 @@
   {
     "key": "B2W2_messages_common_0376_0195",
     "original": "ちょっと　アンタ！　まいにち\nきちんと　あさゴハン　たべてるかい？",
-    "translation": "喂，我说你！每天早上\n有好好地在吃面包吗？",
+    "translation": "喂，我说你！每天\n都有好好吃早餐吗？",
     "index": 195
   },
   {
     "key": "B2W2_messages_common_0376_0196",
     "original": "あさゴハンを　かかさない　わたしは\nげんきで　ムッチムチなんだよ！",
-    "translation": "因为我每天早上都吃面包，\n所以我才会这么精神饱满的！",
+    "translation": "每天都吃早餐的我，\n既有精神，又肉乎乎的！",
     "index": 196
   },
   {
     "key": "B2W2_messages_common_0376_0197",
     "original": "けんこうの　だいいっぽは　まいにち\nちゃんと　あさゴハンを　たべることさ",
-    "translation": "健康第一步就是每天早上\n乖乖吃面包。",
+    "translation": "健康的第一步，\n就是每天好好吃早餐。",
     "index": 197
   },
   {
@@ -1196,13 +1196,13 @@
   {
     "key": "B2W2_messages_common_0376_0199",
     "original": "ここは　きけんなのでー　ありますっ！\nたのしすぎるのでー　ありますっ！",
-    "translation": "这里很危险！\n太过于开心了！",
+    "translation": "这里很危险！\n因为实在太好玩了！",
     "index": 199
   },
   {
     "key": "B2W2_messages_common_0376_0200",
     "original": "キミ　ようちゅういでー　ありますっ！\nマークしちゃうでー　ありますっ！",
-    "translation": "你要多加注意！\n我记住你了！",
+    "translation": "你是需要特别注意的对象！\n我要盯紧你！",
     "index": 200
   },
   {
@@ -1232,7 +1232,7 @@
   {
     "key": "B2W2_messages_common_0376_0205",
     "original": "へへへっ　ほらなぁー　ここだったら\nオレも　デキる　おとこ　なのによぉ",
-    "translation": "嘿嘿嘿，看吧，在这里我也\n是个为有所作为的男人啊。",
+    "translation": "嘿嘿嘿，看吧，在这里我也\n是个能干的男人啊。",
     "index": 205
   },
   {
@@ -1244,7 +1244,7 @@
   {
     "key": "B2W2_messages_common_0376_0207",
     "original": "ピチピチ　フレッシュな　ボク！\nわかさだけが　とりえでっス！",
-    "translation": "朝气蓬勃！\n青年就是我的优点！",
+    "translation": "朝气蓬勃、活力四射的我！\n唯一的长处就是年轻啦！",
     "index": 207
   },
   {
@@ -1268,13 +1268,13 @@
   {
     "key": "B2W2_messages_common_0376_0211",
     "original": "おわらいの　センスが　あるじゃないか　\nきみ　オレの　つきびとに　ならんか？",
-    "translation": "你有很好的搞笑天赋呀，\n要跟随我一起吗？",
+    "translation": "你有搞笑的天赋嘛，\n要不要来当我的助手？",
     "index": 211
   },
   {
     "key": "B2W2_messages_common_0376_0212",
     "original": "キミを　みていると　したづみじだいの\nなかまの　かげが　むねに　よぎるな",
-    "translation": "看到你，我的脑中就会浮现出\n那些被时代淹没的伙伴们。",
+    "translation": "看到你，就让我想起了\n当年默默打拼时的伙伴。",
     "index": 212
   },
   {
@@ -1298,7 +1298,7 @@
   {
     "key": "B2W2_messages_common_0376_0216",
     "original": "かおで　わらって　こころで　ないて\nいっせいいちだいの　おおしばい！",
-    "translation": "用脸去笑，用心去哭，一生中\n只有一次的表演啊！",
+    "translation": "脸上笑着，心里哭着，\n一生一度的盛大演出！",
     "index": 216
   },
   {
@@ -1376,7 +1376,7 @@
   {
     "key": "B2W2_messages_common_0376_0229",
     "original": "せいこうに　とらわれ　えいえんを\nきたいし　どりょくを　かかしたのだ",
-    "translation": "这应该是我因沉溺在成功之中，\n对未来过分期待而不努力的结果吧。",
+    "translation": "是沉溺于成功，奢望永远如此，\n却疏于努力的结果吧。",
     "index": 229
   },
   {
@@ -1400,25 +1400,25 @@
   {
     "key": "B2W2_messages_common_0376_0233",
     "original": "まってくれ　きみが　モデルならば\nすばらしい　さくひんが　できるのだ",
-    "translation": "等等，如果你来当模特的话，\n肯定是一副很棒的作品。",
+    "translation": "等等，如果你来当模特，\n我就能画出很棒的作品。",
     "index": 233
   },
   {
     "key": "B2W2_messages_common_0376_0234",
     "original": "しょうぶも　かんせいが　かんじんよ！\nさあ　かんじなさいっ！　チミもっ！",
-    "translation": "对战中感觉也很重要哦！\n你也来感受一下吧！！",
+    "translation": "对战中感受力也很重要哦！\n来吧！你也来感受一下吧！",
     "index": 234
   },
   {
     "key": "B2W2_messages_common_0376_0235",
     "original": "もっと！　もっと　かんじなきゃっ！\nしょうぶには　かてないわよっ！",
-    "translation": "还需要更多更多得去感受！\n否则是赢不了的！",
+    "translation": "更多！必须更多地去感受！\n否则可是赢不了对战的！",
     "index": 235
   },
   {
     "key": "B2W2_messages_common_0376_0236",
     "original": "ああんっ！　かんじるわっ！！\nチミの　アツアツの　かんせいをッ！",
-    "translation": "啊啊！我感觉到了！\n你那狂热的氛围！",
+    "translation": "啊啊！我感觉到了！\n你那火热的感受力！",
     "index": 236
   },
   {
@@ -1430,7 +1430,7 @@
   {
     "key": "B2W2_messages_common_0376_0238",
     "original": "このこたちも　ちいさいころから\nたいせつに　そだててきたのさ",
-    "translation": "这个孩子就是我从小\n悉心照顾长大的。",
+    "translation": "这些孩子也是我从小\n悉心照顾长大的。",
     "index": 238
   },
   {
@@ -1442,7 +1442,7 @@
   {
     "key": "B2W2_messages_common_0376_0240",
     "original": "さいきんは　こどもが　ケンカすると\nおやが　かわりに　ケンカしちゃうの",
-    "translation": "最近的小孩子打架的话，\n父母就会帮他们大家啊。",
+    "translation": "现在孩子一闹矛盾，\n父母就替他们吵起来了。",
     "index": 240
   },
   {
@@ -1460,7 +1460,7 @@
   {
     "key": "B2W2_messages_common_0376_0243",
     "original": "キャー！　キミ　かわいいねーっ！　\nつれかえって　そだてちゃいたい！",
-    "translation": "啊！你真可爱啊！　\n真想带回去好好培育呀！",
+    "translation": "啊！你真可爱啊！　\n真想带回去养大呀！",
     "index": 243
   },
   {
@@ -1472,13 +1472,13 @@
   {
     "key": "B2W2_messages_common_0376_0245",
     "original": "もーっ！　ほんと　かわいいわーっ！\nあたしごのみに　そだてちゃいたい！",
-    "translation": "受不了了！真是太可爱了！\n好想按照我的喜好来培育你呀！",
+    "translation": "受不了了！真是太可爱了！\n好想把你养成我喜欢的样子呀！",
     "index": 245
   },
   {
     "key": "B2W2_messages_common_0376_0246",
     "original": "げんばで　きたえた　ワシらの　ちから\nいま　みせちゃるけえのぉ！",
-    "translation": "现在让你看看我们在\n实地锻炼起来的力量吧！",
+    "translation": "我们在工作现场锻炼出的力量，\n现在就让你见识一下！",
     "index": 246
   },
   {
@@ -1526,19 +1526,19 @@
   {
     "key": "B2W2_messages_common_0376_0254",
     "original": "フゥー！　ズキズキ　くるねぇーっ！\nひとりみの　オレには　こたえるなぁ",
-    "translation": "呜！真是疼啊！\n不过孤独的我还是可以承受的。",
+    "translation": "呼——！真是阵阵刺痛啊！\n对孤身一人的我来说太难受了。",
     "index": 254
   },
   {
     "key": "B2W2_messages_common_0376_0255",
     "original": "しょくばでも　ポケモンは　にんき！\nオッサンが　ワイワイ　やっとるよ！",
-    "translation": "在单位里宝可梦也很受欢迎！\n大叔我也很喜欢！",
+    "translation": "在单位里宝可梦也很受欢迎！\n大叔们都玩得热热闹闹的！",
     "index": 255
   },
   {
     "key": "B2W2_messages_common_0376_0256",
     "original": "しごとあいまに　やってるわりには\nオッサン　がんばってんだろ？",
-    "translation": "在工作休息的时候也在玩宝可梦，\n大叔我也很努力吧？",
+    "translation": "虽说只在工作空闲时玩，\n大叔我也挺努力的吧？",
     "index": 256
   },
   {
@@ -1562,7 +1562,7 @@
   {
     "key": "B2W2_messages_common_0376_0260",
     "original": "ワガ　サイクリングハ　ムゲン\nイズレマタ　キサマニ　イドム",
-    "translation": "自行车运动是具有无限潜力的，\n我迟早会再次向你挑战的。",
+    "translation": "我的自行车之旅永无止境，\n总有一天还会再向你挑战。",
     "index": 260
   },
   {
@@ -1574,19 +1574,19 @@
   {
     "key": "B2W2_messages_common_0376_0262",
     "original": "つめたいボディに　ふんわりサドル\nコイツは　さいこうの　こいびとだぜ",
-    "translation": "在冰冷的骨架上有着软绵绵的座椅，\n这真是最好的意中人啊！",
+    "translation": "冰凉的车身，柔软的车座，\n它就是最棒的恋人啊！",
     "index": 262
   },
   {
     "key": "B2W2_messages_common_0376_0263",
     "original": "ノロけて　よろけて　まけちゃった……\nま　いいさ　オレには　コイツが　いる",
-    "translation": "太过大意输掉了……\n算了，反正我还有她在。",
+    "translation": "光顾着夸恋人，自己却垮了……\n算啦，反正还有它陪着我。",
     "index": 263
   },
   {
     "key": "B2W2_messages_common_0376_0264",
     "original": "たのしかった　じかんは　もうオシマイ\nそろそろ　ゆめから　さめる　じかんよ",
-    "translation": "愉快的时光就到到此结束了，\n差不多该从梦中醒来了！",
+    "translation": "愉快的时光就到此结束了，\n差不多该从梦中醒来了！",
     "index": 264
   },
   {
@@ -1616,25 +1616,25 @@
   {
     "key": "B2W2_messages_common_0376_0269",
     "original": "もっとぉ！！　だれにも　まけない\nスピードが　ほしいのォーー！",
-    "translation": "我想要！！我想要不输给\n任何人的速度！",
+    "translation": "还要更快！！我想要不输给\n任何人的速度——！",
     "index": 269
   },
   {
     "key": "B2W2_messages_common_0376_0270",
     "original": "おぬしのような　わかいだけの　もんに\nくっぷくするなど　かんがえられんわ！",
-    "translation": "我怎么会向你这种年轻人屈服呢！",
+    "translation": "我怎么可能向你这种\n只有年轻算长处的家伙屈服！",
     "index": 270
   },
   {
     "key": "B2W2_messages_common_0376_0271",
     "original": "まだまだ　わかいもんには　まけん！\nしょうがいげんえき　バリバリじゃ！",
-    "translation": "要我输给年轻人，还早呢！\n我现在还很麻利呢！",
+    "translation": "要我输给年轻人，还早呢！\n我会一辈子活跃在第一线！",
     "index": 271
   },
   {
     "key": "B2W2_messages_common_0376_0272",
     "original": "アッパレ！　さいきんの　わかいもんに\nしちゃあ　いい　うで　しとるな！",
-    "translation": "漂亮！最近的年轻人\n技术都不错嘛！",
+    "translation": "好样的！作为如今的年轻人，\n你的本领还真不错嘛！",
     "index": 272
   },
   {
@@ -1652,7 +1652,7 @@
   {
     "key": "B2W2_messages_common_0376_0275",
     "original": "つかいふるされ　ボロボロに\nやぶれた　ぞうきんの　ごとし",
-    "translation": "这输得就像被用的\n破旧不堪的抹布一样。",
+    "translation": "简直像一块用旧的\n破破烂烂的抹布。",
     "index": 275
   },
   {
@@ -1664,7 +1664,7 @@
   {
     "key": "B2W2_messages_common_0376_0277",
     "original": "スキナコトヲ　シゴトニ　スルト\nマイニチ　シアワセ　ダヨ",
-    "translation": "如果能够做自己喜欢的事情，\n那每天都会很幸福啊！",
+    "translation": "把自己喜欢的事情当作工作，\n每天都会很幸福哦！",
     "index": 277
   },
   {
@@ -1700,7 +1700,7 @@
   {
     "key": "B2W2_messages_common_0376_0283",
     "original": "おとなげない？　おとなは　かつために\nしゅだんを　えらんだり　せんのだ",
-    "translation": "不像大人吗？大人可是会为了\n胜利不择手段的呀。",
+    "translation": "你说我没大人样？大人为了\n取胜，可是不择手段的。",
     "index": 283
   },
   {
@@ -1730,13 +1730,13 @@
   {
     "key": "B2W2_messages_common_0376_0288",
     "original": "おんなが　げんきな　かいしゃは\nイイ　かいしゃ　なんだってさ！",
-    "translation": "女人都说活力十足的\n公司才是好公司！",
+    "translation": "听说女员工充满活力的公司，\n才是好公司呢！",
     "index": 288
   },
   {
     "key": "B2W2_messages_common_0376_0289",
     "original": "わたし　いつでも　バリバリよ！！\n２４じかん　しょうぶ　できるわ！",
-    "translation": "我一直都精神充沛哦！！\n２４小时持续战也没问题！",
+    "translation": "我一直都精神充沛哦！！\n连续对战２４小时也没问题！",
     "index": 289
   },
   {
@@ -1844,13 +1844,13 @@
   {
     "key": "B2W2_messages_common_0376_0307",
     "original": "しんしたるもの　しょうりのよいんに\nじょうひんに　よわねばいかんね",
-    "translation": "作为绅士，必须高雅得\n沉浸在胜利的喜悦之中。",
+    "translation": "作为绅士，必须高雅地\n沉浸在胜利的余韵之中。",
     "index": 307
   },
   {
     "key": "B2W2_messages_common_0376_0308",
     "original": "しんしたるもの　しょうぶの　けっかは\nじっと　うけとめねば　いかんかね",
-    "translation": "作为绅士，必须认真\n接受对战结果。",
+    "translation": "作为绅士，难道就得\n默默接受对战结果吗？",
     "index": 308
   },
   {
@@ -1880,7 +1880,7 @@
   {
     "key": "B2W2_messages_common_0376_0313",
     "original": "フフ　としうえの　あまい　ポワゾンに\nやられて　しまったの　かしら？",
-    "translation": "呵呵，被成熟女性\n毒倒了吗？",
+    "translation": "呵呵，被年长女性的甜蜜毒药\n迷倒了吗？",
     "index": 313
   },
   {
@@ -1898,13 +1898,13 @@
   {
     "key": "B2W2_messages_common_0376_0316",
     "original": "おほほっ　じしんは　なかったのだけど\nこれは　うれしい　サプライズですわ",
-    "translation": "啊哈哈，我虽然没有什么自行，\n但这真是开心的惊喜呀！",
+    "translation": "哦呵呵，虽然我没什么自信，\n但这真是令人高兴的惊喜呢！",
     "index": 316
   },
   {
     "key": "B2W2_messages_common_0376_0317",
     "original": "クケケーッ！！　おぼえてらっしゃい！",
-    "translation": "可恶！！我会记住你的！",
+    "translation": "咯咯——！！你给我记住！",
     "index": 317
   },
   {
@@ -1922,7 +1922,7 @@
   {
     "key": "B2W2_messages_common_0376_0320",
     "original": "ポケモンの　もっている　こせいを\nいかして　そだてることが　たいせつだ",
-    "translation": "针对宝可梦的性格来培育，\n才是最重要的。",
+    "translation": "发挥宝可梦的个性来培育，\n是十分重要的。",
     "index": 320
   },
   {
@@ -1934,13 +1934,13 @@
   {
     "key": "B2W2_messages_common_0376_0322",
     "original": "かわいくて　だいすきなポケモンでも\nわるいこと　したら　しからないとな",
-    "translation": "就算是让人疼爱最宝贝的宝可梦，\n做了坏事也得训斥训斥啊。",
+    "translation": "即使是可爱又最喜欢的宝可梦，\n做了坏事也得好好训斥啊。",
     "index": 322
   },
   {
     "key": "B2W2_messages_common_0376_0323",
     "original": "ほめてばっかりだと　ポケモンも\nひとも　ダメに　なっちゃうよな",
-    "translation": "一味的表扬会让人和\n宝可梦都变得不中用了。",
+    "translation": "一味地表扬会让人和\n宝可梦都变得不中用了。",
     "index": 323
   },
   {
@@ -1958,7 +1958,7 @@
   {
     "key": "B2W2_messages_common_0376_0326",
     "original": "そろそろ　ひとに　あいじょうを\nそそぎたいんだけどね……",
-    "translation": "我差不多也该对自己\n所爱之人付出爱情了……",
+    "translation": "我也差不多想把爱\n倾注在人身上了呢……",
     "index": 326
   },
   {
@@ -1982,7 +1982,7 @@
   {
     "key": "B2W2_messages_common_0376_0330",
     "original": "よくきたな！　こっから　さきは\nひとすじなわじゃ　いかないぞ！",
-    "translation": "来到这里不容易啊！不过从现在\n开始一般方法可是行不通的！",
+    "translation": "来得好！接下来，\n可没那么容易摆平了！",
     "index": 330
   },
   {
@@ -1994,13 +1994,13 @@
   {
     "key": "B2W2_messages_common_0376_0332",
     "original": "さっきは　いきおいで　いったけど\nひとすじなわ　って　どんな　なわ？",
-    "translation": "虽然我刚才那么说了，\n不过所谓一般方法是什么方法呢？",
+    "translation": "刚才顺口说了“摆平”，\n不过到底要摆得多平啊？",
     "index": 332
   },
   {
     "key": "B2W2_messages_common_0376_0333",
     "original": "パパモ　ママモ　エリートダカラ\nボクモ　オソラク　エリートデス",
-    "translation": "因为爸爸和妈妈都是精英，\n所以将来我也可能会是精英！",
+    "translation": "爸爸妈妈都是精英，\n所以我大概也是精英。",
     "index": 333
   },
   {
@@ -2012,19 +2012,19 @@
   {
     "key": "B2W2_messages_common_0376_0335",
     "original": "エリートノ　イデンシト　ナナヒカリガ\nボクニハ　ツイテイル　ハズナノニ……",
-    "translation": "我明明是被精英ＤＮＡ的\n七彩光环笼罩的呀……",
+    "translation": "我明明既有精英的基因，\n又能沾父母的光才对……",
     "index": 335
   },
   {
     "key": "B2W2_messages_common_0376_0336",
     "original": "どこ　みてたって　いいけどさ\nまけちゃっても　しらないよー",
-    "translation": "东张西望是无所谓，\n不过输了的话就不好了。",
+    "translation": "你想看哪儿都可以，\n不过输了我可不管哦！",
     "index": 336
   },
   {
     "key": "B2W2_messages_common_0376_0337",
     "original": "もー　ほらー　しゅうちゅうしないから\nまけちゃうんだってー",
-    "translation": "真是的，我都说了要集中精神\n才不会输的啊！",
+    "translation": "真是的，你看吧！不集中精神，\n所以才会输嘛！",
     "index": 337
   },
   {
@@ -2084,7 +2084,7 @@
   {
     "key": "B2W2_messages_common_0376_0347",
     "original": "いつか　おかねもちに　なって\nおまえを　みかえしてやるんだぜ",
-    "translation": "等我成为了有钱人，\n一定会找你争口气的！",
+    "translation": "总有一天我要成为有钱人，\n让你对我刮目相看！",
     "index": 347
   },
   {
@@ -2096,13 +2096,13 @@
   {
     "key": "B2W2_messages_common_0376_0349",
     "original": "ふたりが　どう　あるべきか？\nたいせつなのは　それだけでしょ？　",
-    "translation": "重要的是我们要做什么，\n没错吧？",
+    "translation": "我们之间该是怎样的关系？\n重要的只有这一点吧？",
     "index": 349
   },
   {
     "key": "B2W2_messages_common_0376_0350",
     "original": "レッテルなんて　かんけいないでしょ？\nけっきょく　あなたは　あなたでしょ？",
-    "translation": "和头衔什么的没有关系不是吗？\n你不就是你自己吗？",
+    "translation": "别人贴的标签有什么关系？\n说到底，你就是你自己吧？",
     "index": 350
   },
   {
@@ -2150,7 +2150,7 @@
   {
     "key": "B2W2_messages_common_0376_0358",
     "original": "それでは　グッド　バイ！\nおぼっちゃま　でした！",
-    "translation": "那么就再见了！\n我是富家少爷！",
+    "translation": "那么，Ｇｏｏｄ ｂｙｅ！\n富家少爷告辞了！",
     "index": 358
   },
   {
@@ -2162,7 +2162,7 @@
   {
     "key": "B2W2_messages_common_0376_0360",
     "original": "しゅみで　たしなむ　ていどですが\nがんばらせて　いただきますわ",
-    "translation": "虽然我只是因为兴趣才开始\n宝可梦对战的，但也会加油！",
+    "translation": "虽然只是业余爱好，\n我也会尽力的。",
     "index": 360
   },
   {
@@ -2174,13 +2174,13 @@
   {
     "key": "B2W2_messages_common_0376_0362",
     "original": "あそびで　やってるうちが　はな\nガチンコと　なると　なかなか……",
-    "translation": "用玩的心态来对待的话还很华丽，\n如果认真的话就……",
+    "translation": "当成消遣玩玩时才最开心，\n真要动真格，就不容易了……",
     "index": 362
   },
   {
     "key": "B2W2_messages_common_0376_0363",
     "original": "きのうは　パーティ　きょうは　ポケモン\nリッチですもの　あそびづけよ！",
-    "translation": "昨天是聚会，今天是宝可梦，\n真是活动丰富啊，要好好玩才行！",
+    "translation": "昨天参加派对，今天玩宝可梦。\n有钱嘛，就是整天玩个不停！",
     "index": 363
   },
   {
@@ -2222,13 +2222,13 @@
   {
     "key": "B2W2_messages_common_0376_0370",
     "original": "おそとに　でない　おにいちゃん\nぼく　かわりに　がんばったよ！",
-    "translation": "哥哥，我替你赢了！",
+    "translation": "不肯出门的哥哥，\n我代替你好好努力了哦！",
     "index": 370
   },
   {
     "key": "B2W2_messages_common_0376_0371",
     "original": "おにいちゃんも　おへやから　でて\nここで　あそべばいいのにな……",
-    "translation": "哥哥要是也能来这里玩就好了……",
+    "translation": "哥哥要是也能走出房间，\n来这里玩就好了……",
     "index": 371
   },
   {
@@ -2258,7 +2258,7 @@
   {
     "key": "B2W2_messages_common_0376_0376",
     "original": "パパも　ママも　パソコンも　きらい！\nポケモンだけ　いれば　いいもん！",
-    "translation": "我讨厌爸爸妈妈，还有电脑！\n我只有有宝可梦就行了！",
+    "translation": "我讨厌爸爸妈妈，还有电脑！\n我只要有宝可梦就行了！",
     "index": 376
   },
   {
@@ -2306,19 +2306,19 @@
   {
     "key": "B2W2_messages_common_0376_0384",
     "original": "ダーリン　さがして　さんぜんり！\nあては　なくとも　たびは　つづくわ",
-    "translation": "我在找我的未来情人！\n就算没有目标我也要继续！",
+    "translation": "寻觅意中人三千里！\n就算没有线索，旅程也会继续！",
     "index": 384
   },
   {
     "key": "B2W2_messages_common_0376_0385",
     "original": "リッチか　おかねもちか　ゆうふくな\nとのがたが　いたら　おしえてよ！",
-    "translation": "如果你有认识的条件好的人，\n要告诉我哦！",
+    "translation": "富有的、有钱的、家境殷实的男士，\n要是有认识的，就告诉我哦！",
     "index": 385
   },
   {
     "key": "B2W2_messages_common_0376_0386",
     "original": "ゴールは　ウエディングロード……\nでも　それってホントに　ユートピア？",
-    "translation": "终点是婚姻之路……\n但是那真的存在吗？",
+    "translation": "终点是婚礼的红毯……\n可那真的是理想乐园吗？",
     "index": 386
   },
   {
@@ -2330,13 +2330,13 @@
   {
     "key": "B2W2_messages_common_0376_0388",
     "original": "わたしは　いつでも　しんけんだから\nゲームきぶんじゃ　かてないわよ",
-    "translation": "我总是很认真，因为\n以游戏的心态是赢不了的。",
+    "translation": "我随时都很认真，\n你抱着玩玩的心态可赢不了哦。",
     "index": 388
   },
   {
     "key": "B2W2_messages_common_0376_0389",
     "original": "ゲームを　すてて　たびに　でよ！\nなーんつって　な！",
-    "translation": "抛弃游戏出去旅行吧！\n我在说什么呢！",
+    "translation": "放下游戏，出门旅行吧！\n哈哈，开个玩笑啦！",
     "index": 389
   },
   {
@@ -2390,13 +2390,13 @@
   {
     "key": "B2W2_messages_common_0376_0398",
     "original": "ちょっと　もー　じかんですー\nえんちょうは　できませーん！",
-    "translation": "等等，这么看就到时间了呀，\n还不能延时！",
+    "translation": "喂，时间已经到了哦！\n不能再延长了！",
     "index": 398
   },
   {
     "key": "B2W2_messages_common_0376_0399",
     "original": "はたらいてる　おみせの　えいぎょうで\nここで　しょうぶ　してまーす",
-    "translation": "因为店里的业务需要，\n让我们来对战一场吧！",
+    "translation": "为了给我工作的店招揽生意，\n我正在这里对战呢。",
     "index": 399
   },
   {
@@ -2432,7 +2432,7 @@
   {
     "key": "B2W2_messages_common_0376_0405",
     "original": "もはや　だいすきクラブではないんだよ\nだい　だいすきクラブ　なんだよ！",
-    "translation": "现在已经不是宝可梦发烧友俱乐部了，\n变成大宝可梦发烧友俱乐部了哦！",
+    "translation": "如今的宝可梦发烧友俱乐部，\n已经成了宝可梦超发烧友俱乐部！",
     "index": 405
   },
   {
@@ -2450,19 +2450,19 @@
   {
     "key": "B2W2_messages_common_0376_0408",
     "original": "だいすき　ゆえ　われは　あり\nすなわち　われ　だいすきなり",
-    "translation": "因为喜欢，我才在这里。\n也就是说，我就是喜欢。",
+    "translation": "我爱故我在。\n也就是说，我就是热爱本身。",
     "index": 408
   },
   {
     "key": "B2W2_messages_common_0376_0409",
     "original": "だいすきは　ちからなり",
-    "translation": "喜欢会成为力量。",
+    "translation": "热爱就是力量。",
     "index": 409
   },
   {
     "key": "B2W2_messages_common_0376_0410",
     "original": "おぼえておくが　いい\nわれは　だいすきなり",
-    "translation": "记好了，\n我就是喜欢。",
+    "translation": "记住吧，\n我就是热爱本身。",
     "index": 410
   },
   {
@@ -2492,7 +2492,7 @@
   {
     "key": "B2W2_messages_common_0376_0415",
     "original": "ヤッホーーー！！　ヤッホーーー！！\nオレの　おたけびが　こだまするぜ！",
-    "translation": "呀嚯！！呀嚯！！\n大山啊，倾听我发自内心的咆哮吧！",
+    "translation": "呀嚯——！呀嚯——！\n我的呐喊声回荡着呢！",
     "index": 415
   },
   {
@@ -2522,7 +2522,7 @@
   {
     "key": "B2W2_messages_common_0376_0420",
     "original": "こうみえて　わし　そしきの　ボスなの\nみんなには　ないしょに　してよな？",
-    "translation": "别看我这样，我可以是组织的头目哦。\n要对大家保密哦？",
+    "translation": "别看我这样，我可是组织的头目哦。\n记得替我对大家保密哦！",
     "index": 420
   },
   {
@@ -2534,13 +2534,13 @@
   {
     "key": "B2W2_messages_common_0376_0422",
     "original": "ボスには　じゆうが　ないんじゃ\nつられた　ポケモンと　おなじじゃ",
-    "translation": "头目是没有自由的，\n就和被钓上来的鱼是一样的。",
+    "translation": "头目是没有自由的，\n就像被钓上来的宝可梦一样。",
     "index": 422
   },
   {
     "key": "B2W2_messages_common_0376_0423",
     "original": "ほんとうは　いっしょう　つりして\nおだやかに　くらしたいんだがな",
-    "translation": "其实只要能够能钓鱼，\n平稳地度过一生对我来说就足够了。",
+    "translation": "其实我真想一辈子钓鱼，\n过着平静的生活啊。",
     "index": 423
   },
   {
@@ -2564,7 +2564,7 @@
   {
     "key": "B2W2_messages_common_0376_0427",
     "original": "ね　もしもし？　きこえるー？\nいま　しょうぶ　かったからさー",
-    "translation": "喂？听到了吗？\n对战已经结束了哦。",
+    "translation": "喂？听得见吗？\n我刚刚结束对战。",
     "index": 427
   },
   {
@@ -2576,7 +2576,7 @@
   {
     "key": "B2W2_messages_common_0376_0429",
     "original": "かれに　キミ　スコールみたいだ　って\nいわれたんだけど　スコールってなに？",
-    "translation": "我被男友说你简直像骤雨一样……\n到底是什么意思？",
+    "translation": "男朋友说我“像骤雨一样”，\n可“骤雨”是什么呀？",
     "index": 429
   },
   {
@@ -2606,43 +2606,43 @@
   {
     "key": "B2W2_messages_common_0376_0434",
     "original": "みじめな　あたしを　みないで！\nほら　さっさと　いきなさいっ！",
-    "translation": "不要用那种眼光看我！\n赶快向前进吧！",
+    "translation": "别看我这副狼狈的样子！\n好了，赶快走吧！",
     "index": 434
   },
   {
     "key": "B2W2_messages_common_0376_0435",
     "original": "アンタにゃ　アンタのみちが　ある\nオイラにゃ　オイラのみちが　ある",
-    "translation": "你有你的阳关道，\n我也有我的独木桥。",
+    "translation": "你有你要走的路，\n我有我要走的路。",
     "index": 435
   },
   {
     "key": "B2W2_messages_common_0376_0436",
     "original": "オイラは　オイラのみちを　いくぜ\nそれしか　みちは　ねーもんな",
-    "translation": "我也只有走自己的独木桥了，\n除此之外没有别的路。",
+    "translation": "我要走我自己的路，\n毕竟也只有这条路可走。",
     "index": 436
   },
   {
     "key": "B2W2_messages_common_0376_0437",
     "original": "アンタのみちも　けわしいだろうな\nがんばんな　おうえん　してっから",
-    "translation": "你的路也满是荆棘啊，\n我会为你加油的。",
+    "translation": "你的路想必也很艰险吧，\n加油啊，我会支持你的！",
     "index": 437
   },
   {
     "key": "B2W2_messages_common_0376_0438",
     "original": "おんどりゃー！　ワル　なめっとったら\nポケモン　わやくそに　しちゃるぞ！",
-    "translation": "喂！要是敢小看我，我就让宝可梦\n把你臭扁一顿！",
+    "translation": "混账！敢小看我这个坏蛋，\n就把你的宝可梦打得落花流水！",
     "index": 438
   },
   {
     "key": "B2W2_messages_common_0376_0439",
     "original": "もっと　たいぎいかと　おもったが\nまー　さえん　こうげきじゃのぉ！",
-    "translation": "我本来还以为你能有点骨气呢，\n没想到是这么不堪一击！",
+    "translation": "还以为会更难缠呢，\n你的攻击真是不怎么样啊！",
     "index": 439
   },
   {
     "key": "B2W2_messages_common_0376_0440",
     "original": "あがーな　わざに　やられるんか！\nあー　ぶち　はがえぇのうーー！",
-    "translation": "没想到居然会有这种攻击方式！\n啊啊，真是后悔啊！",
+    "translation": "居然被那样的招式打败了！\n啊啊，真是太不甘心了——！",
     "index": 440
   },
   {
@@ -2720,13 +2720,13 @@
   {
     "key": "B2W2_messages_common_0376_0453",
     "original": "はっこうする　パンきじの　ように\nねばりづよい　わたしの　ポケモン！",
-    "translation": "我的宝可梦十分难对付，\n就像是发酵好的面团粘性十足！",
+    "translation": "我的宝可梦像发酵的面团一样，\n韧劲儿十足，顽强得很！",
     "index": 453
   },
   {
     "key": "B2W2_messages_common_0376_0454",
     "original": "わたしの　ポケモンの　ねばりづよさ\nあんたも　おもいしったろ？",
-    "translation": "你也见识到我的宝可梦\n的黏着之处了吧？",
+    "translation": "我的宝可梦有多顽强，\n你也领教到了吧？",
     "index": 454
   },
   {
@@ -2744,7 +2744,7 @@
   {
     "key": "B2W2_messages_common_0376_0457",
     "original": "ありゃまあ　アンタの　ポケモン\nくろコゲの　パンみたいだね",
-    "translation": "哎呀，你的宝可梦就像是\n烤焦的失败作一样啊。",
+    "translation": "哎呀，你的宝可梦\n像烤得焦黑的面包一样呢。",
     "index": 457
   },
   {
@@ -2756,7 +2756,7 @@
   {
     "key": "B2W2_messages_common_0376_0459",
     "original": "パンを　こねるように　あなたを\nこねくりまわして　あげちゃおう",
-    "translation": "让我想捏面包一样地\n来捏捏你吧！",
+    "translation": "让我像揉面团一样，\n把你好好揉捏一番吧！",
     "index": 459
   },
   {
@@ -2816,7 +2816,7 @@
   {
     "key": "B2W2_messages_common_0376_0469",
     "original": "てじな　やから　タネも　しかけも\nたくさん　あるんや",
-    "translation": "魔术还是有很多点子和机关的。",
+    "translation": "既然是魔术，\n当然藏着许多诀窍和机关。",
     "index": 469
   },
   {
@@ -2828,7 +2828,7 @@
   {
     "key": "B2W2_messages_common_0376_0471",
     "original": "ゴタクハ　イラナイヨ……\nタダ　ブッツブスノミ……",
-    "translation": "不要说废话了……\n让我们来对战吧……",
+    "translation": "废话就免了……\n我只管把你击溃……",
     "index": 471
   },
   {
@@ -2852,7 +2852,7 @@
   {
     "key": "B2W2_messages_common_0376_0475",
     "original": "あなた　ごしゅじんさまじゃないし\nよわくても　しかたないですよね",
-    "translation": "你不是我的主人，\n所以才会这么弱吧。",
+    "translation": "你并非我的主人，\n弱一些也没办法呀。",
     "index": 475
   },
   {
@@ -2864,19 +2864,19 @@
   {
     "key": "B2W2_messages_common_0376_0477",
     "original": "このふく　せいふくじゃなくて　しゅみ\nあたしが　じぶんで　ぬったんです",
-    "translation": "这身衣服不是制服，是我自己\n感兴趣亲手缝的！",
+    "translation": "这身衣服可不能算制服，\n是我出于兴趣亲手缝的！",
     "index": 477
   },
   {
     "key": "B2W2_messages_common_0376_0478",
     "original": "アニメに　でてくる　せいふくだよ！\nかわいいでしょ？　にあってるでしょ？",
-    "translation": "这是动画里的衣服哦！\n可爱吧？和我很搭吧？",
+    "translation": "这是动画里出现的制服哦！\n可爱吧？很适合我吧？",
     "index": 478
   },
   {
     "key": "B2W2_messages_common_0376_0479",
     "original": "ゲームやアニメや　まんがの　せかいで\nずっと　いきていけたら　いいのにな",
-    "translation": "要是能永远生活在\n二次元的世界里就好了啊！",
+    "translation": "要是能一直生活在游戏、动画\n和漫画的世界里就好了啊！",
     "index": 479
   },
   {
@@ -2918,7 +2918,7 @@
   {
     "key": "B2W2_messages_common_0376_0486",
     "original": "あきらめを　しらない　きさまに\nかなしみを　プレゼントしよう",
-    "translation": "就送点悲伤给你这个不知\n天高地厚的家伙作为礼物吧！",
+    "translation": "就把悲伤作为礼物，\n送给你这个不肯放弃的家伙吧。",
     "index": 486
   },
   {
@@ -2960,19 +2960,19 @@
   {
     "key": "B2W2_messages_common_0376_0493",
     "original": "こうして　がんばってくれるとさ\nふだんの　くろうも　わすれちゃうよ",
-    "translation": "如果能像这样打场精彩的对战，\n平时的劳累也都会忘记了。",
+    "translation": "看到它们这么努力，\n我就把平日的辛苦都忘了。",
     "index": 493
   },
   {
     "key": "B2W2_messages_common_0376_0494",
     "original": "てしおに　かけて　そだてても\nトレーナーが　わたしじゃね……",
-    "translation": "就算是精心进行培育，我也\n还是敌不过训练家啊……",
+    "translation": "就算把宝可梦精心养大，\n可训练家是我这样的人啊……",
     "index": 494
   },
   {
     "key": "B2W2_messages_common_0376_0495",
     "original": "ね！　そこのキミ！　おねーさんが\nやさしーく　ほいく　しちゃうゾ！",
-    "translation": "喂！那边那位年轻人！让大姐姐\n我来好好的照顾你吧！",
+    "translation": "喂！那边的你！让大姐姐\n来温柔地照顾你吧！",
     "index": 495
   },
   {
@@ -2996,13 +2996,13 @@
   {
     "key": "B2W2_messages_common_0376_0499",
     "original": "こうやって　ポケモンを　きたえて\nげんばに　レッツラ　ゴーなんです",
-    "translation": "就要像这样锻炼宝可梦，\n为现场做好准备才行。",
+    "translation": "像这样锻炼宝可梦之后，\n就向着工作现场出发啦！",
     "index": 499
   },
   {
     "key": "B2W2_messages_common_0376_0500",
     "original": "ハワワ　こんなに　ケガしちゃ　あすは\nメイク　マネ　マネ　できないです",
-    "translation": "哇哇，伤成这样的话\n明天很难进行工作啊。",
+    "translation": "哇哇，伤成这样，\n明天就赚不了钱、钱啦！",
     "index": 500
   },
   {
@@ -3032,31 +3032,31 @@
   {
     "key": "B2W2_messages_common_0376_0505",
     "original": "わしは　すりきれて　ツルツルさ\nもう　なーんも　ひっかからんわ",
-    "translation": "我已经被磨得滑溜溜的了，\n已经不会再挂上任何东西了。",
+    "translation": "我这齿轮已经磨得光溜溜的，\n什么也咬合不上了。",
     "index": 505
   },
   {
     "key": "B2W2_messages_common_0376_0506",
     "original": "しゃかいの　はぐるまにも　なれんより\nしあわせ　なんかな　わしは……",
-    "translation": "连社会的齿轮都当不成，\n我真的幸福吗……",
+    "translation": "比起连社会的齿轮都当不上，\n我这样算是幸福的吧……",
     "index": 506
   },
   {
     "key": "B2W2_messages_common_0376_0507",
     "original": "よ！　チビっこ！　オマエしんいりか？\nオイラが　ウワサの　さぎょういんだ",
-    "translation": "哟！小鬼！你是新来的吗？\n我就是传说中的工作人员！",
+    "translation": "哟！小鬼！你是新来的吗？\n我就是传说中的工人！",
     "index": 507
   },
   {
     "key": "B2W2_messages_common_0376_0508",
     "original": "オイラを　しらなきゃ　モグリだぜ！\nあばよ　さぎょういんは　かえるぞ",
-    "translation": "这下你记住了吧！\n再见了，我要回去了！",
+    "translation": "连我都不知道，你可真是外行！\n再见啦，工人我这就回去啦！",
     "index": 508
   },
   {
     "key": "B2W2_messages_common_0376_0509",
     "original": "チビっこ　よーく　おぼえときな！\nオイラが　ウワサの　さぎょういんだ",
-    "translation": "小鬼，给我记住了！\n我就是传说中的工作人员！",
+    "translation": "小鬼，给我记住了！\n我就是传说中的工人！",
     "index": 509
   },
   {
@@ -3080,7 +3080,7 @@
   {
     "key": "B2W2_messages_common_0376_0513",
     "original": "キコ　キコ　キコ　キコ",
-    "translation": "叮咣、叮咣、叮咣……",
+    "translation": "吱呀、吱呀、吱呀、吱呀。",
     "index": 513
   },
   {
@@ -3098,7 +3098,7 @@
   {
     "key": "B2W2_messages_common_0376_0516",
     "original": "こちらはですね　さいしんモデル　かつ\nげんていせいさんの　じてんしゃですの",
-    "translation": "这可是最新的完全限定版的自行车！",
+    "translation": "这是最新款的\n限量生产的自行车哦！",
     "index": 516
   },
   {
@@ -3206,13 +3206,13 @@
   {
     "key": "B2W2_messages_common_0376_0534",
     "original": "わたしには　やぼうが　あるっ！\nそれは　かいしゃを　のっとることっ！",
-    "translation": "我也是有野心的！\n那就是成为公司的老板！",
+    "translation": "我可是有野心的！\n那就是夺取公司的控制权！",
     "index": 534
   },
   {
     "key": "B2W2_messages_common_0376_0535",
     "original": "すべては　わが　やぼうの　ためにっ！\nこのしょうりも　その　いっぽさ！",
-    "translation": "这次胜利也只是为了我的野心\n迈出去的一步而已！",
+    "translation": "一切都是为了我的野心！\n这场胜利也是实现它的一步！",
     "index": 535
   },
   {
@@ -3230,7 +3230,7 @@
   {
     "key": "B2W2_messages_common_0376_0538",
     "original": "しごとも　みんなが　やってくれるから\nあたしには　なにも　することが　ないの",
-    "translation": "大家都把工作做完了，\n我什么都不用做了。",
+    "translation": "大家都会帮我把工作做完，\n我就什么事也不用做啦。",
     "index": 538
   },
   {
@@ -3260,19 +3260,19 @@
   {
     "key": "B2W2_messages_common_0376_0543",
     "original": "がんこジジイが　がんこに　がんこに\nそだてた　がんこの　けっしょうじゃ",
-    "translation": "这个顽固老头是被顽固地\n培育出来的顽固的结晶。",
+    "translation": "这是我这顽固老头顽固地、\n顽固地培育出的顽固结晶！",
     "index": 543
   },
   {
     "key": "B2W2_messages_common_0376_0544",
     "original": "がんこジジイが　そだてたんじゃぞ\nわかいもんとは　こだわりが　ちがうわ",
-    "translation": "这可是我这个顽固老头培育出来的，\n你们这些小鬼的和我的差远了！",
+    "translation": "这可是我这个顽固老头培育的，\n讲究可跟你们年轻人大不相同！",
     "index": 544
   },
   {
     "key": "B2W2_messages_common_0376_0545",
     "original": "こだわりと　がんこは　かみひとえ\nわしも　そろそろ　いんたいか……",
-    "translation": "顽固和专一的界限薄如纸，\n我也差不多该隐退了吧……",
+    "translation": "执着和顽固只有一线之隔，\n我也差不多该退休了吧……",
     "index": 545
   },
   {
@@ -3284,7 +3284,7 @@
   {
     "key": "B2W2_messages_common_0376_0547",
     "original": "オー　イガイニ　ウマク　イッタゾ\nオレッテ　ジツハ　テクニシャン？",
-    "translation": "噢，我还是挺擅长的么，\n看来我确实是有天赋呀？",
+    "translation": "噢，意外地顺利嘛！\n难道我其实是个技术高手？",
     "index": 547
   },
   {
@@ -3308,7 +3308,7 @@
   {
     "key": "B2W2_messages_common_0376_0551",
     "original": "いつまで　ここに　いるのだろうか\nそとの　せかいには　なにがあるのか",
-    "translation": "我是否永远都在这里？\n外面的世界究竟是怎么样的？",
+    "translation": "我还要在这里待多久呢？\n外面的世界又有些什么呢？",
     "index": 551
   },
   {
@@ -3332,25 +3332,25 @@
   {
     "key": "B2W2_messages_common_0376_0555",
     "original": "みてのとおり　ドクター　だけどさ\nまだ　しんさつしたことも　ないの",
-    "translation": "虽然我看上去是个医生，\n但是我还没有为病人诊察过。",
+    "translation": "如你所见，我是个医生，\n可还从没给病人看过病。",
     "index": 555
   },
   {
     "key": "B2W2_messages_common_0376_0556",
     "original": "ドクターに　なってみたものの\nちを　みると　たおれちゃうんだよね",
-    "translation": "虽然我想当一名医生，\n但是我却有晕血症。",
+    "translation": "虽然已经当上了医生，\n我却一看到血就会晕倒。",
     "index": 556
   },
   {
     "key": "B2W2_messages_common_0376_0557",
     "original": "ペーパードライバー　ならぬ\nペーパードクターですよ　ぼくは",
-    "translation": "虽然没能取得驾照，\n但是我取得了医师执照。",
+    "translation": "我是个只有执照却没经验的医生，\n就像有驾照却没开过车的人一样。",
     "index": 557
   },
   {
     "key": "B2W2_messages_common_0376_0558",
     "original": "いりょうに　たずさわるものに\nひつようなことが　わかるか？",
-    "translation": "你知道治疗\n最需要的是什么吗？",
+    "translation": "你知道从事医疗工作的人，\n需要具备什么吗？",
     "index": 558
   },
   {
@@ -3392,7 +3392,7 @@
   {
     "key": "B2W2_messages_common_0376_0565",
     "original": "あたい　ナースじゃ　ないからさ\nコレ　しゅみで　きてる　ふだんぎさ",
-    "translation": "我不是护士，就是喜欢\n才这样穿的。",
+    "translation": "我可不是护士，\n这是出于爱好穿的便服。",
     "index": 565
   },
   {
@@ -3440,7 +3440,7 @@
   {
     "key": "B2W2_messages_common_0376_0573",
     "original": "バツグンのポケモンを　そだてるコツを\nキミだけに　おしえて　あげましょうか",
-    "translation": "让我来告诉你一些培育\n极品宝可梦的一些诀窍吧！",
+    "translation": "要不要我只告诉你一个人，\n培养出色宝可梦的诀窍？",
     "index": 573
   },
   {
@@ -3452,7 +3452,7 @@
   {
     "key": "B2W2_messages_common_0376_0575",
     "original": "ポケモンを　そだてるコツを　えがいた\nぼくのＤＶＤを　かえば　バッチリさ！",
-    "translation": "你要只要买了我这个讲述培育\n宝可梦的ＤＶＤ就绝对可以了！",
+    "translation": "只要买我介绍宝可梦\n培育诀窍的ＤＶＤ，就没问题啦！",
     "index": 575
   },
   {
@@ -3464,13 +3464,13 @@
   {
     "key": "B2W2_messages_common_0376_0577",
     "original": "やったぜ！　ブラザー！　シスター！\nファミリーの　けっそくは　むてきさ！",
-    "translation": "哥哥！姐姐！我赢了！\n家庭的团结是无敌的！",
+    "translation": "太棒了！兄弟！姐妹！\n家人的团结是无敌的！",
     "index": 577
   },
   {
     "key": "B2W2_messages_common_0376_0578",
     "original": "ノォー！　マイファミリーがっ！！\nアンタ　なんてことをッ！！",
-    "translation": "ＮＯ！我的家人！！\n你究竟是什么人，这么厉害！！",
+    "translation": "ＮＯ！我的家人！！\n你居然做出这种事！！",
     "index": 578
   },
   {
@@ -3512,7 +3512,7 @@
   {
     "key": "B2W2_messages_common_0376_0585",
     "original": "おいぼれと　おもって　みくびるなかれ\nかいしゅんの　いちげきを　くれてやる",
-    "translation": "不要因为我老了就看不起我，\n看我的必杀一击吧！",
+    "translation": "别看我老了就小瞧我，\n让你见识返老还童的一击！",
     "index": 585
   },
   {
@@ -3524,13 +3524,13 @@
   {
     "key": "B2W2_messages_common_0376_0587",
     "original": "いたいけな　じじいを　あいてに\nなんたる　むごい　しうち　じゃ！",
-    "translation": "你还真敢对我这么纯洁的老爷爷\n下手啊！太过分了！",
+    "translation": "对我这个可怜的老爷爷，\n居然下如此狠手！",
     "index": 587
   },
   {
     "key": "B2W2_messages_common_0376_0588",
     "original": "そろそろ　いんきょ　したいのだけど\nあとつぎが　いなくてねえ……",
-    "translation": "我差不多可以去隐居了，\n但就是发愁没有继承人……",
+    "translation": "我也差不多想退下来享清福，\n可就是没有接班人啊……",
     "index": 588
   },
   {
@@ -3560,25 +3560,25 @@
   {
     "key": "B2W2_messages_common_0376_0593",
     "original": "ひとみの　かがやき　はだの　はり\nあのころは　もう　もどってこない",
-    "translation": "年轻的眼神，紧绷的皮肤，\n我再也回不到那个时候了。",
+    "translation": "明亮的眼睛，紧致的肌肤，\n那样的岁月再也回不来了。",
     "index": 593
   },
   {
     "key": "B2W2_messages_common_0376_0594",
     "original": "まいど！　ワシや　ワシや！！\nせかいいちの　パイロットや！",
-    "translation": "谢谢！是我、是我啊！\n世界第一的飞行员！",
+    "translation": "你好啊！是我，是我！！\n世界第一的飞行员！",
     "index": 594
   },
   {
     "key": "B2W2_messages_common_0376_0595",
     "original": "どや！　ブッチギリやで！！",
-    "translation": "怎么样！我很厉害吧！！",
+    "translation": "怎么样！遥遥领先吧！！",
     "index": 595
   },
   {
     "key": "B2W2_messages_common_0376_0596",
     "original": "きさま　だれや！！　ワシを　だれか\nしっての　ろうぜきか　コラ！！",
-    "translation": "你到底是谁！！你肯定是知道我很\n出名所以事先做了准备吧！！",
+    "translation": "你这家伙是谁！！知道我是谁，\n还敢这么放肆吗，喂！！",
     "index": 596
   },
   {
@@ -3602,7 +3602,7 @@
   {
     "key": "B2W2_messages_common_0376_0600",
     "original": "ひかぬ！　たおれぬ！　まけられぬ！\nビジネスマンに　はいぼくは　ない！",
-    "translation": "不后退！不倒下！不会输！\n白领是不会败北的！",
+    "translation": "不后退！不倒下！不会输！\n商务人士是不会败北的！",
     "index": 600
   },
   {
@@ -3632,13 +3632,13 @@
   {
     "key": "B2W2_messages_common_0376_0605",
     "original": "せんせいの　いいはなしを　きいたんだ\nまけるはずない　まけるはずないんだ！",
-    "translation": "这可是老师告诉我的！\n不应该输！我不应该输啊！",
+    "translation": "我听了老师的一番好教诲，\n不可能输！我不可能输啊！",
     "index": 605
   },
   {
     "key": "B2W2_messages_common_0376_0606",
     "original": "ボクノ　ケンキュウガ　セカイヲ\nヘイワト　シアワセニ　ミチビクノデス",
-    "translation": "我的研究将带领世界\n走向和平。",
+    "translation": "我的研究将带领世界\n走向和平与幸福。",
     "index": 606
   },
   {
@@ -3668,25 +3668,25 @@
   {
     "key": "B2W2_messages_common_0376_0611",
     "original": "うちこむものが　あるということは\nときとして　こどくを　まねくのだ",
-    "translation": "如果太专注于一件事情，\n也就注定着孤独。",
+    "translation": "有一件让自己全心投入的事，\n有时也会招来孤独。",
     "index": 611
   },
   {
     "key": "B2W2_messages_common_0376_0612",
     "original": "ふひゃひゃひゃ……　ちょっと\nじっけんに　つきあってくれズラ",
-    "translation": "呼哈哈……来陪我试验一下。",
+    "translation": "呼哈哈……来陪我做个实验吧。",
     "index": 612
   },
   {
     "key": "B2W2_messages_common_0376_0613",
     "original": "ふひゃひゃひゃ……　やったズラ\nじっけん　だいせいこうだズラ！",
-    "translation": "呼哈哈……成功了……\n试验大成功！",
+    "translation": "呼哈哈……成功了……\n实验大成功！",
     "index": 613
   },
   {
     "key": "B2W2_messages_common_0376_0614",
     "original": "オロロ……　これじゃ　ダメだズラ……\nこの　じっけんは　しっぱいズラ……",
-    "translation": "哦哟哟……这样不行啊……\n这次试验失败了……",
+    "translation": "哦哟哟……这样不行啊……\n这次实验失败了……",
     "index": 614
   },
   {
@@ -3722,7 +3722,7 @@
   {
     "key": "B2W2_messages_common_0376_0620",
     "original": "チッ　もうすこしで　じっけんだいが\nてに　はいるとこ　だったのによ",
-    "translation": "可恶，还差一点就能得到一个\n这么好的实验品了！",
+    "translation": "啧，明明差一点\n就能弄到实验对象了！",
     "index": 620
   },
   {
@@ -3734,13 +3734,13 @@
   {
     "key": "B2W2_messages_common_0376_0622",
     "original": "かったところで　あいての　きもちを\nきずつけることが　あるというのに",
-    "translation": "自己获胜，明明会\n伤害到对方……",
+    "translation": "明明即使赢了，\n有时也会伤害到对方的感情……",
     "index": 622
   },
   {
     "key": "B2W2_messages_common_0376_0623",
     "original": "まけて　しまえば　あいてへの\nうらみが　わくことも　あるのに",
-    "translation": "如果自己输了，又会心生对\n对方的怨恨……",
+    "translation": "明明要是输了，\n有时又会对对方心生怨恨……",
     "index": 623
   },
   {
@@ -3776,7 +3776,7 @@
   {
     "key": "B2W2_messages_common_0376_0629",
     "original": "はいぼくには　いっぺんの　かちもない\nはいしゃに　ことばなど　ふよう……",
-    "translation": "败北没有任何的价值……\n败者不需要任何安慰……",
+    "translation": "失败没有丝毫价值，\n败者也无需多言……",
     "index": 629
   },
   {
@@ -3806,13 +3806,13 @@
   {
     "key": "B2W2_messages_common_0376_0634",
     "original": "ちょうのうりょく　なんか　いらない\nこの　ずつう　だれか　とめて……",
-    "translation": "我不要什么超能力……\n谁能制止我的头痛啊……",
+    "translation": "我不要什么超能力……\n谁能让我不再头痛啊……",
     "index": 634
   },
   {
     "key": "B2W2_messages_common_0376_0635",
     "original": "しょうぶで　パワー　つかってないと\nずつうが　おさまらないの……",
-    "translation": "如果不在对战中使用能量的话，\n头痛是好不了的……",
+    "translation": "如果不在对战中使用超能力，\n头痛就不会缓解……",
     "index": 635
   },
   {
@@ -3830,13 +3830,13 @@
   {
     "key": "B2W2_messages_common_0376_0638",
     "original": "エスパーぽくなるため　マジックの\nきょうしつに　かよってるのね",
-    "translation": "为了看起来像个超能力者，\n我在上魔法的课程。",
+    "translation": "为了看起来像个超能力者，\n我在上魔术课。",
     "index": 638
   },
   {
     "key": "B2W2_messages_common_0376_0639",
     "original": "……ブツブツ……　キヨェーッ！！\nあくりょうめっ！　たいさんせよっ！",
-    "translation": "……快显灵！！\n恶灵退散！",
+    "translation": "……念念有词……喝——！！\n可恶的恶灵！退散吧！",
     "index": 639
   },
   {
@@ -3848,7 +3848,7 @@
   {
     "key": "B2W2_messages_common_0376_0641",
     "original": "おのれー！　あくりょうめーっ！！\nそのトレーナーから　でていけえ！",
-    "translation": "可恶！混帐的恶灵！！\n快从那个训练家的身体里滚出去！",
+    "translation": "可恶！混账的恶灵！！\n快从那个训练家的身体里滚出去！",
     "index": 641
   },
   {
@@ -3872,43 +3872,43 @@
   {
     "key": "B2W2_messages_common_0376_0645",
     "original": "ういっす！　ガンガン　いこうと\nおもうんで　よろしくっす！！",
-    "translation": "你好啊！我想要和你进行对战，\n请多多指教！！",
+    "translation": "你好啊！我会全力进攻的，\n请多多指教！！",
     "index": 645
   },
   {
     "key": "B2W2_messages_common_0376_0646",
     "original": "ういーっす！　しゅうりょうっす！\nいのちを　だいじに　してっす！",
-    "translation": "已经结束了！非常感谢！\n请保重自己的身体！",
+    "translation": "嘿！结束啦！\n要珍惜生命啊！",
     "index": 646
   },
   {
     "key": "B2W2_messages_common_0376_0647",
     "original": "ういーっす！　おつかれさまっす！\nいろいろ　やったけど　むねんっす",
-    "translation": "结束了！辛苦了！虽然我\n很努力了，还是输了，真懊悔啊！",
+    "translation": "嘿！辛苦啦！\n尝试了各种办法，可还是好不甘心！",
     "index": 647
   },
   {
     "key": "B2W2_messages_common_0376_0648",
     "original": "てーっす！",
-    "translation": "呜！",
+    "translation": "喝——！",
     "index": 648
   },
   {
     "key": "B2W2_messages_common_0376_0649",
     "original": "てっす！　てっす！てっす！",
-    "translation": "呜！呜！呜！",
+    "translation": "喝！喝！喝！",
     "index": 649
   },
   {
     "key": "B2W2_messages_common_0376_0650",
     "original": "てっす！",
-    "translation": "呜！",
+    "translation": "喝！",
     "index": 650
   },
   {
     "key": "B2W2_messages_common_0376_0651",
     "original": "いいのよ　みえ　はらなくても\nわたしには　まけてもいいのよ",
-    "translation": "输给我也没关系的，\n不用这么追求虚荣的。",
+    "translation": "不用逞强也没关系哦，\n输给我也可以的。",
     "index": 651
   },
   {
@@ -3950,7 +3950,7 @@
   {
     "key": "B2W2_messages_common_0376_0658",
     "original": "ものたりない　ものたりないよお\nあたしが　ボコボコに　したいよお",
-    "translation": "还不够、还不够！\n我想要把你打倒体无完肤！",
+    "translation": "还不够、还不够！\n我想把你打得落花流水！",
     "index": 658
   },
   {
@@ -3998,13 +3998,13 @@
   {
     "key": "B2W2_messages_common_0376_0666",
     "original": "こうみえて　シティボーイだからよ\nいなかぐらしに　あこがれてんのさ",
-    "translation": "虽然我是城里的孩子，\n可是我一直向往着田园生活。",
+    "translation": "别看我这样，我可是城里人，\n一直很向往乡村生活。",
     "index": 666
   },
   {
     "key": "B2W2_messages_common_0376_0667",
     "original": "アンタにゃ　ふるさとは　あんのかい？\nあんなら　たまにゃ　かお　だしなよな",
-    "translation": "你有故乡吗？\n别忘了要常回去看看哦。",
+    "translation": "你有故乡吗？\n要是有，可别忘了偶尔回去看看。",
     "index": 667
   },
   {
@@ -4064,13 +4064,13 @@
   {
     "key": "B2W2_messages_common_0376_0677",
     "original": "このけっかは　アンタだけやない\nポケモンたち　おっての　ことなんやで",
-    "translation": "不要忘记你有今天的成绩\n都是因为有宝可梦陪在你身边。",
+    "translation": "这份成绩可不光靠你，\n也是多亏有宝可梦们在身边啊。",
     "index": 677
   },
   {
     "key": "B2W2_messages_common_0376_0678",
     "original": "じしんまんまんって　かんじ　だなァ\nソッコーで　しずめて　やるよォ！",
-    "translation": "看你一副自信慢慢的样子，\n让我来给你有点打击吧！",
+    "translation": "看你一副自信满满的样子，\n我马上就把你打趴下！",
     "index": 678
   },
   {
@@ -4094,7 +4094,7 @@
   {
     "key": "B2W2_messages_common_0376_0682",
     "original": "きさんは　つよかトレーナーばい\nただ　オレが　ラッキーなだけしゃ",
-    "translation": "你是个很强的训练家，\n只是运气差了一点罢了。",
+    "translation": "你是个很强的训练家，\n只是我运气好罢了。",
     "index": 682
   },
   {
@@ -4112,7 +4112,7 @@
   {
     "key": "B2W2_messages_common_0376_0685",
     "original": "もくひょうが　あれば　つよくなれる\nひとなんて　みな　そんなもんでしょ",
-    "translation": "只要有目标，人就会变强，\n就是这么简单。",
+    "translation": "有了目标就能变强，\n人不都是这样吗？",
     "index": 685
   },
   {
@@ -4130,7 +4130,7 @@
   {
     "key": "B2W2_messages_common_0376_0688",
     "original": "ものがたりの　しゅじんこうは　アタシ！\nユーは　エキストラに　すぎないのさ！",
-    "translation": "真正的主人公是我！\n你只是个过客罢了！",
+    "translation": "故事的主人公是我！\n你不过是个群众演员！",
     "index": 688
   },
   {
@@ -4148,7 +4148,7 @@
   {
     "key": "B2W2_messages_common_0376_0691",
     "original": "タワムレニ　ツキアワサレルトハ！\nソウソウニ　タチサルガヨイ！",
-    "translation": "没想到你是这么弱小！\n速速退去！",
+    "translation": "竟然让我陪你玩这种儿戏！\n还不速速退下！",
     "index": 691
   },
   {
@@ -4160,19 +4160,19 @@
   {
     "key": "B2W2_messages_common_0376_0693",
     "original": "たたかって　たたかって　えいえんに\nたたかってたいのが　エリートなの",
-    "translation": "战斗、战斗、\n不停地在战斗的才是精英。",
+    "translation": "对战、对战，想永远对战下去，\n这才是精英。",
     "index": 693
   },
   {
     "key": "B2W2_messages_common_0376_0694",
     "original": "いくら　たたかっても　ものたりない\nそれがホントの　トレーナーでしょ？",
-    "translation": "不管战斗多少次也不会厌倦，\n这才是真正的训练家吧？",
+    "translation": "不管对战多少次都觉得不够，\n这才是真正的训练家吧？",
     "index": 694
   },
   {
     "key": "B2W2_messages_common_0376_0695",
     "original": "たたかう　すがたが　なじんでるのね\nエリートトレーナーに　なれるよ　キミ",
-    "translation": "你在战斗时也是有模有样呢，\n一定能成为精英训练家的！",
+    "translation": "你对战时的样子已经很熟练了呢，\n一定能成为精英训练家的！",
     "index": 695
   },
   {
@@ -4196,25 +4196,25 @@
   {
     "key": "B2W2_messages_common_0376_0699",
     "original": "なあ　そこの　チビっこ　トレーナー\nオレって　たまんなく　ダンディだろ？　",
-    "translation": "喂，那边的小个子训练家，\n看我是不是特别时髦啊？　",
+    "translation": "喂，那边的小个子训练家，\n我是不是特别有绅士风度啊？",
     "index": 699
   },
   {
     "key": "B2W2_messages_common_0376_0700",
     "original": "ダンディ　そのものだな　オレは\nわれながら　ウットリだぜ……",
-    "translation": "所谓时髦就是\n我沉醉在自己的世界里……",
+    "translation": "我简直就是绅士风度的化身，\n连我自己都看得入迷了……",
     "index": 700
   },
   {
     "key": "B2W2_messages_common_0376_0701",
     "original": "よこがおに　にじむ　あいしゅう……\nダンディすぎんのも　こまりモンさ",
-    "translation": "侧脸透出了哀愁……\n太过时髦也很困扰啊。",
+    "translation": "侧脸透出了哀愁……\n太有绅士风度也令人困扰啊。",
     "index": 701
   },
   {
     "key": "B2W2_messages_common_0376_0702",
     "original": "しょうぶの　ド・レ・ミも　しらん\nこわっぱに　やぶれるはず　なかろう",
-    "translation": "我怎么可能会输给连对战ＡＢＣ\n都不知道的小鬼！",
+    "translation": "我怎么可能输给连对战的\n哆、来、咪都不懂的小鬼！",
     "index": 702
   },
   {
@@ -4226,7 +4226,7 @@
   {
     "key": "B2W2_messages_common_0376_0704",
     "original": "は？　ドレミじゃなくて　い・ろ・は？\nハ　ハハ……　しっとるわ　そんなこと",
-    "translation": "什么？不是对战ＡＢＣ而是对战入门？\n哈、哈哈……这我当然知道啦！",
+    "translation": "什么？该说“基、本、功”？\n哈，哈哈……这我当然知道啦！",
     "index": 704
   },
   {
@@ -4262,7 +4262,7 @@
   {
     "key": "B2W2_messages_common_0376_0710",
     "original": "はいぼくだって　じんせいの　スパイス\nあなた　ピリッと　してるじゃない",
-    "translation": "失败也是人生的调味料，\n你不也是这么过来了么……",
+    "translation": "失败也是人生的调味料，\n你可真够辣的呀。",
     "index": 710
   },
   {
@@ -4310,13 +4310,13 @@
   {
     "key": "B2W2_messages_common_0376_0718",
     "original": "こいも　ポケモンも　まだまだよ！\nしょうがいげんえき　なんだから！",
-    "translation": "恋爱和宝可梦都还没着落！\n我是打算永远对战下去了！",
+    "translation": "恋爱和宝可梦，我都还大有可为！\n我可是要一辈子活跃下去的！",
     "index": 718
   },
   {
     "key": "B2W2_messages_common_0376_0719",
     "original": "め　かた　こしは　つらいけど\nハートは　とわに　ミニスカートなの",
-    "translation": "虽然对眼睛、肩膀和腰的负担很重，\n但我永远保持着一颗少女心。",
+    "translation": "虽然眼睛、肩膀和腰都难受，\n但我永远保持着一颗少女心。",
     "index": 719
   },
   {
@@ -4328,7 +4328,7 @@
   {
     "key": "B2W2_messages_common_0376_0721",
     "original": "ハハハッ　せなかの　バッグみたいに\nビッグだろ？　オレさまって　やつは！",
-    "translation": "哈哈哈，我就像背上的包包\n那样巨大吧！",
+    "translation": "哈哈哈，我就像背上的包包一样，\n是个了不起的大人物吧！",
     "index": 721
   },
   {
@@ -4400,7 +4400,7 @@
   {
     "key": "B2W2_messages_common_0376_0733",
     "original": "どーですか！　おきゃくさん！\nウチじまんの　かんばんポケモンよ！",
-    "translation": "客人觉得怎么样！\n我们店第一的宝可梦！",
+    "translation": "怎么样啊，客人！\n这是我们店引以为傲的招牌宝可梦！",
     "index": 733
   },
   {
@@ -4412,13 +4412,13 @@
   {
     "key": "B2W2_messages_common_0376_0735",
     "original": "ウエーターは　よを　しのぶ\nせいかつの　ための　すがた！",
-    "translation": "其实……服务生只是我为了\n隐瞒身份的替身而已！",
+    "translation": "服务生只是我为了谋生，\n隐藏真实身份的伪装！",
     "index": 735
   },
   {
     "key": "B2W2_messages_common_0376_0736",
     "original": "オフのひの　ほんとうの　オレは\nエリートトレーナー　なのだっ！",
-    "translation": "在不开店的日子里\n我就是精英训练家！",
+    "translation": "休息日里，真正的我\n可是精英训练家！",
     "index": 736
   },
   {
@@ -4454,7 +4454,7 @@
   {
     "key": "B2W2_messages_common_0376_0742",
     "original": "ポケモンの　ための　フルコースが\nあったら　みんな　よろこばないかな",
-    "translation": "要是有为宝可梦设计的全程套餐，\n大家应该会很高兴吧？",
+    "translation": "要是有为宝可梦设计的全套料理，\n大家应该会很高兴吧？",
     "index": 742
   },
   {
@@ -4508,31 +4508,31 @@
   {
     "key": "B2W2_messages_common_0376_0751",
     "original": "つりのごくい　それは　たとえるなら\nいねむりのごとく　ボケーとまつこと",
-    "translation": "钓鱼的新的就是如同睡觉一般\n静静地等待鱼儿上钩！",
+    "translation": "钓鱼的秘诀，打个比方，\n就是像打瞌睡一样发着呆等待。",
     "index": 751
   },
   {
     "key": "B2W2_messages_common_0376_0752",
     "original": "つりのしんずい　それは　ただひたすら\nグイグイと　ひくべし！　ひくべし！",
-    "translation": "钓鱼的精髓就是\n不停的收杆！收杆！收杆！",
+    "translation": "钓鱼的精髓就是一味地\n用力拉竿！拉竿！",
     "index": 752
   },
   {
     "key": "B2W2_messages_common_0376_0753",
     "original": "オイラは　つねに　おおものねらい！\nザコだったら　ひっこんで　おくれよ！",
-    "translation": "我的目标只有比我强大的人！\n杂鱼给我靠边站！",
+    "translation": "我一向只钓大鱼！\n杂鱼就给我靠边站！",
     "index": 753
   },
   {
     "key": "B2W2_messages_common_0376_0754",
     "original": "なかなかの　ひきな　キミ！\nナイス　ファイトだったぞ！",
-    "translation": "你也蛮不赖的么！\n真是场漂亮的战斗！",
+    "translation": "你挣扎的劲头还真不小！\n真是场漂亮的对战！",
     "index": 754
   },
   {
     "key": "B2W2_messages_common_0376_0755",
     "original": "おお！　なんという　ビッグヒット！\nうでも　こころも　ビリビリきたぜ！",
-    "translation": "噢噢！你真是太棒了！\n我的胳膊和心都被你震撼了！",
+    "translation": "噢！居然钓到了这么大的家伙！\n胳膊和内心都被震得发麻了！",
     "index": 755
   },
   {
@@ -4550,7 +4550,7 @@
   {
     "key": "B2W2_messages_common_0376_0758",
     "original": "しょうねんのこころを　もった　おとこ\nなんて　ただの　あまえんぼ　でしょ",
-    "translation": "拥有少年心的男人……\n只是个爱撒娇的胆小鬼吧。",
+    "translation": "拥有少年心的男人……\n说到底只是个爱撒娇的家伙吧。",
     "index": 758
   },
   {
@@ -4574,19 +4574,19 @@
   {
     "key": "B2W2_messages_common_0376_0762",
     "original": "ポケモンやったら　だれにも\nしかられんで　あばれられる！",
-    "translation": "宝可梦就算不被指挥，\n也很喜欢打架！",
+    "translation": "进行宝可梦对战的话，\n就能大闹一场，还不会被骂！",
     "index": 762
   },
   {
     "key": "B2W2_messages_common_0376_0763",
     "original": "どこにも　おこるヤツが　おらん\nせやから　ポケモンは　サイコーや",
-    "translation": "没有让人发火的家伙在，\n果然还是宝可梦最棒了！",
+    "translation": "没有谁会来骂我，\n所以宝可梦最棒了！",
     "index": 763
   },
   {
     "key": "B2W2_messages_common_0376_0764",
     "original": "あんさんも　どエライ　ケンカが\nすきやね　ワイら　なかまやね",
-    "translation": "你也很喜欢打架吧，\n我也是。",
+    "translation": "你也特别喜欢打架吧，\n咱们是一伙的呀。",
     "index": 764
   },
   {
@@ -4616,7 +4616,7 @@
   {
     "key": "B2W2_messages_common_0376_0769",
     "original": "ワシが　ワシらしく　あるためには\nこのマシンが　ひつようなのだ",
-    "translation": "只要有这台机器在，\n我就可以做我自己。",
+    "translation": "为了保持本来的我，\n这台机器是必不可少的。",
     "index": 769
   },
   {
@@ -4628,7 +4628,7 @@
   {
     "key": "B2W2_messages_common_0376_0771",
     "original": "ガソリン　かう　かね　なくてよ\nあしで　おしてるんだわ　コレ",
-    "translation": "由于没钱加油，只要用\n脚来让它动了。",
+    "translation": "没钱买汽油啊，\n这车只能靠脚来推动了。",
     "index": 771
   },
   {
@@ -4652,7 +4652,7 @@
   {
     "key": "B2W2_messages_common_0376_0775",
     "original": "パンを　たらふく　たべたいから\nベーカリーで　はたらいてるの",
-    "translation": "因为可以在这里吃面包吃到爽，\n所以我才在面包房工作的。",
+    "translation": "为了能把面包吃个饱，\n我才在面包房工作。",
     "index": 775
   },
   {
@@ -4682,7 +4682,7 @@
   {
     "key": "B2W2_messages_common_0376_0780",
     "original": "かれいな　ステップで　まどわせるぜ\nあっ　ホイの　ホイの　ホーイッ！",
-    "translation": "迷倒在我这华丽的舞步下吧！",
+    "translation": "看我用华丽的舞步迷惑你！\n啊，嘿哟、嘿哟、嘿——哟！",
     "index": 780
   },
   {
@@ -4754,7 +4754,7 @@
   {
     "key": "B2W2_messages_common_0376_0792",
     "original": "キミノ　ヨウナ　オコサマニ　ワタシノ\nモトメル　ビハ　ワカラナイデース",
-    "translation": "像你这样的小孩子\n是不会明白我所追求的美。",
+    "translation": "像你这样的小孩子，\n是不会明白我所追求的美的。",
     "index": 792
   },
   {
@@ -4772,7 +4772,7 @@
   {
     "key": "B2W2_messages_common_0376_0795",
     "original": "すきなえを　かき　ポケモンと　くらす\nオレは　よせいを　まんきつしてるぜ　",
-    "translation": "能够一边画画一边和喜爱的宝可梦\n生活，我的下半辈子真是充实啊。",
+    "translation": "画喜欢的画，和宝可梦一起生活，\n我正在尽情享受余生。",
     "index": 795
   },
   {
@@ -4790,7 +4790,7 @@
   {
     "key": "B2W2_messages_common_0376_0798",
     "original": "こどもは　おひるねちゅうよ\nその　あいだに　トップをねらうわ！",
-    "translation": "孩子正在午睡，\n趁现在对战一场吧！",
+    "translation": "孩子正在午睡，\n我要趁这段时间冲击顶点！",
     "index": 798
   },
   {
@@ -4808,7 +4808,7 @@
   {
     "key": "B2W2_messages_common_0376_0801",
     "original": "グッバイだけが　じんせいなのよ\nだから　いまを　エンジョイするの",
-    "translation": "人生总有终点，\n所以要充分享受现在才行。",
+    "translation": "人生总是在不断告别，\n所以要尽情享受当下。",
     "index": 801
   },
   {
@@ -4826,13 +4826,13 @@
   {
     "key": "B2W2_messages_common_0376_0804",
     "original": "コツコツと　やりんさいよ　アンタ\nけっかは　たぶん　ついてくるけえの",
-    "translation": "你只要不断努力，\n总有一天会有收获的。",
+    "translation": "你就踏踏实实地努力吧，\n多半会有所收获的。",
     "index": 804
   },
   {
     "key": "B2W2_messages_common_0376_0805",
     "original": "コツコツ　どりょくを　かかさんこと\nこれは　もう　きほんじゃけえ　アンタ",
-    "translation": "努力是成功的基本，\n记住了吧。",
+    "translation": "持之以恒，努力不懈，\n这可是最基本的啊。",
     "index": 805
   },
   {
@@ -4844,19 +4844,19 @@
   {
     "key": "B2W2_messages_common_0376_0807",
     "original": "トオイシマヨリ　タワムレニ　マイッタ\nオアイテ　ヨロシク　オネガイ　イタス",
-    "translation": "我来自远方的小岛，\n请让我做你的对战对手吧。",
+    "translation": "在下从遥远的岛屿前来游玩，\n还请赐教。",
     "index": 807
   },
   {
     "key": "B2W2_messages_common_0376_0808",
     "original": "ソレガシガ　カチモウシタ",
-    "translation": "我赢了。",
+    "translation": "在下获胜了。",
     "index": 808
   },
   {
     "key": "B2W2_messages_common_0376_0809",
     "original": "ソレガシガ　ミジュクデ　ゴザッタ\nデシニ　シテ　イタダケヌカ？",
-    "translation": "我还差得很远……\n您能收我做徒弟吗？",
+    "translation": "在下修行尚浅……\n阁下可愿收我为徒？",
     "index": 809
   },
   {
@@ -4874,13 +4874,13 @@
   {
     "key": "B2W2_messages_common_0376_0812",
     "original": "かえりたくねえなぁ　うちの　カカアな\nでんせつクラスに　おっかねえんだもん",
-    "translation": "不想回家啊，我老婆可以\n传说中暴脾气啊。",
+    "translation": "不想回家啊，我家老婆\n可是传说级别的可怕人物啊。",
     "index": 812
   },
   {
     "key": "B2W2_messages_common_0376_0813",
     "original": "へいぼんな　ひびの　うるおい……\nぼくには　ポケモンが　かかせない",
-    "translation": "我的生活不可缺少宝可梦，\n它是平凡生活的润滑剂啊。",
+    "translation": "平凡生活中的一抹亮色……\n宝可梦对我来说必不可少。",
     "index": 813
   },
   {
@@ -4952,7 +4952,7 @@
   {
     "key": "B2W2_messages_common_0376_0825",
     "original": "うちの　ポケモンの　わざば\nあんたに　みきれるわけが　なか",
-    "translation": "就凭你是看不透我的\n宝可梦的招数的！",
+    "translation": "我家宝可梦的招式，\n你怎么可能看穿！",
     "index": 825
   },
   {
@@ -4970,13 +4970,13 @@
   {
     "key": "B2W2_messages_common_0376_0828",
     "original": "オレ　しんこん　ホヤホヤなんですよ\nしかも　こどもが　うまれるんです",
-    "translation": "我新婚不久，而且孩子都\n已经出生了。",
+    "translation": "我才刚刚结婚，\n而且孩子也快出生了。",
     "index": 828
   },
   {
     "key": "B2W2_messages_common_0376_0829",
     "original": "コッチのほうが　いりよう　なんですよ\nごしゅうぎとか　いただけないすか？",
-    "translation": "您能不能给我一点贺礼？",
+    "translation": "我这边正是用钱的时候，\n您能不能给我一点贺礼？",
     "index": 829
   },
   {
@@ -4988,19 +4988,19 @@
   {
     "key": "B2W2_messages_common_0376_0831",
     "original": "ビジネスマンの　そこぢから……\nしかと　めに　やきつけて　おくんだ",
-    "translation": "就让你看看……\n白领的真正实力吧！",
+    "translation": "就让你看看……\n商务人士的真正实力吧！",
     "index": 831
   },
   {
     "key": "B2W2_messages_common_0376_0832",
     "original": "これは　いっぽん　とられました\nイヨッ！　せかいいちの　うでまえ！",
-    "translation": "赢了一场！\n很好，继续向世界第一迈进！",
+    "translation": "这下被你将了一军啊，\n哟！世界第一的本领！",
     "index": 832
   },
   {
     "key": "B2W2_messages_common_0376_0833",
     "original": "かおでわらって　こころでなく\nそれが　ビジネスマンです　ニコニコ",
-    "translation": "脸在笑，心在哭，\n这就是白领的人生。",
+    "translation": "脸上笑着，心里哭着，\n这就是商务人士。笑眯眯……",
     "index": 833
   },
   {
@@ -5024,19 +5024,19 @@
   {
     "key": "B2W2_messages_common_0376_0837",
     "original": "オレさまを　だれだと　おもってる？\nてんかの　おまわりさま　だぞう！",
-    "translation": "你以为我是谁？\n我可是天下第一的巡逻警察！",
+    "translation": "你以为我是谁？\n我可是堂堂巡警大人！",
     "index": 837
   },
   {
     "key": "B2W2_messages_common_0376_0838",
     "original": "おまわりさまに　さからうからだ！\nオレさま　えらいんだぞう！",
-    "translation": "谁让你反抗巡警！\n我才是最了不起的！",
+    "translation": "谁让你反抗巡警大人！\n我可了不起得很！",
     "index": 838
   },
   {
     "key": "B2W2_messages_common_0376_0839",
     "original": "おまわりさまの　オレさまに……\nいつか　たいほして　やるぞう",
-    "translation": "总有一天……\n我要把你逮捕！",
+    "translation": "居然敢对我这巡警大人……\n总有一天要把你逮捕！",
     "index": 839
   },
   {
@@ -5060,7 +5060,7 @@
   {
     "key": "B2W2_messages_common_0376_0843",
     "original": "キュッ！　キュッキュッキュッ……\nんぁ？　あんだ？　しょうぶかい？",
-    "translation": "啾！啾啾啾……\n嗯？什么？想要对战？",
+    "translation": "吱！吱吱吱……\n嗯？什么？想要对战？",
     "index": 843
   },
   {
@@ -5120,7 +5120,7 @@
   {
     "key": "B2W2_messages_common_0376_0853",
     "original": "きたいどごしすぎて　しまいだス\nビジネスでは　なくて　よかっただな",
-    "translation": "看来是我太过期待了……\n没有派你去谈商务真是太好了。",
+    "translation": "看来是我期待过头了……\n幸好这次和生意无关啊。",
     "index": 853
   },
   {
@@ -5132,7 +5132,7 @@
   {
     "key": "B2W2_messages_common_0376_0855",
     "original": "コドモノコロ　カラ　ズット\nイッショノ　ポケモン　ナノヨ",
-    "translation": "没有一只宝可梦是从小\n开始就陪着我的。",
+    "translation": "这只宝可梦从我小时候起，\n就一直陪在我身边。",
     "index": 855
   },
   {
@@ -5162,7 +5162,7 @@
   {
     "key": "B2W2_messages_common_0376_0860",
     "original": "わあ　きみ　いいうで　してるね！\nだから　さあ　ちゅうしゃ　させてよ！",
-    "translation": "哇！你真是厉害啊！\n所以就让我来打一针吧！",
+    "translation": "哇，你的胳膊真不错！\n来，让我给你打一针吧！",
     "index": 860
   },
   {
@@ -5180,7 +5180,7 @@
   {
     "key": "B2W2_messages_common_0376_0863",
     "original": "いしゃの　ふようじょう　とは……\nゲホッ！　そろそろ　げんかいだ……",
-    "translation": "医生的身体竟然会不好……\n可恶！要到极限了……",
+    "translation": "这就叫医生自己不注意保养……\n咳咳！差不多到极限了……",
     "index": 863
   },
   {
@@ -5198,7 +5198,7 @@
   {
     "key": "B2W2_messages_common_0376_0866",
     "original": "もー　なんだか　イヤな　かんじ！\nアンタは　わたしの　てんてきね！",
-    "translation": "有种不好的预感……\n难道你是我的天敌？",
+    "translation": "真是的，感觉真讨厌！\n你就是我的天敌啊！",
     "index": 866
   },
   {
@@ -5252,7 +5252,7 @@
   {
     "key": "B2W2_messages_common_0376_0875",
     "original": "なんだよオイ！　スゲーなオマエ！！\nなんて　ポケモン　そだててんだよ！",
-    "translation": "什么！你真是太厉害了！！\n你是怎么培育宝可梦的啊！",
+    "translation": "什么！你真是太厉害了！！\n你到底培育了多厉害的宝可梦啊！",
     "index": 875
   },
   {
@@ -5264,13 +5264,13 @@
   {
     "key": "B2W2_messages_common_0376_0877",
     "original": "このポケモンは　わだすの　じまんの\nともだち　だず　たからもの　なんだず",
-    "translation": "宝可梦是我的朋友，\n同时也是我最珍贵的宝物。",
+    "translation": "这只宝可梦是我引以为傲的朋友，\n也是我最珍贵的宝物。",
     "index": 877
   },
   {
     "key": "B2W2_messages_common_0376_0878",
     "original": "おだぐさまは　つよくてかっこええわね\nんだげっと　つぎは　まけねえがらな",
-    "translation": "你真是强大啊，\n但是下次我不会再输了。",
+    "translation": "你又强大又帅气呢，\n不过下次我可不会输了。",
     "index": 878
   },
   {
@@ -5294,7 +5294,7 @@
   {
     "key": "B2W2_messages_common_0376_0882",
     "original": "ムキキーッ！　だれがジェントルだー！\nテメーいますぐ　ぶったおしてやるー！",
-    "translation": "可恶！谁是绅士啊！\n看老子现在就做了你！",
+    "translation": "可恶！谁是绅士啊！\n老子现在就把你打倒！",
     "index": 882
   },
   {
@@ -5342,31 +5342,31 @@
   {
     "key": "B2W2_messages_common_0376_0890",
     "original": "わかいころに　おぼえた　くせって\nとしを　とっても　なおりませんの",
-    "translation": "年轻是养成的坏习惯，\n到老也改不掉呀。",
+    "translation": "年轻时养成的习惯，\n到老也改不掉呀。",
     "index": 890
   },
   {
     "key": "B2W2_messages_common_0376_0891",
     "original": "おそざきにして　くるいざき！\nさかせて　みせます　あでやかに！",
-    "translation": "虽然花开的晚，但是开的灿烂！\n拜倒在花香之下吧！",
+    "translation": "晚开的花也要尽情绽放！\n我要开得娇艳动人！",
     "index": 891
   },
   {
     "key": "B2W2_messages_common_0376_0892",
     "original": "まって　さいて　さきほこれ！\nおんなの　しょうりの　たいりんよ！　",
-    "translation": "女性胜利的鲜花正在\n大朵地盛开！",
+    "translation": "舞动吧，绽放吧，尽情盛开吧！\n属于女人的硕大胜利之花！",
     "index": 892
   },
   {
     "key": "B2W2_messages_common_0376_0893",
     "original": "つぼみの　ままで　かれゆくよりも\nひとはな　さかせて　ちりたいの",
-    "translation": "与其在花蕾的时候就死去，\n还不如盛开之后再死。",
+    "translation": "与其含苞未放就枯萎，\n我更想绽放一次再凋零。",
     "index": 893
   },
   {
     "key": "B2W2_messages_common_0376_0894",
     "original": "まいど！　ワシや　ワシや！\nせかいいちの　パイロットや！",
-    "translation": "谢谢！是我、是我啊！\n世界第一的飞行员！",
+    "translation": "你好啊！是我，是我！\n世界第一的飞行员！",
     "index": 894
   },
   {
@@ -5378,13 +5378,13 @@
   {
     "key": "B2W2_messages_common_0376_0896",
     "original": "ええ　こんじょうしとるな　きさま！\nこんどワシの　セスナに　のせたる！",
-    "translation": "你真是有胆量啊！\n下次来乘坐我的赛斯纳号吧",
+    "translation": "你真是有胆量啊！\n下次让你坐我的赛斯纳飞机！",
     "index": 896
   },
   {
     "key": "B2W2_messages_common_0376_0897",
     "original": "まいど！　オウ！　ワシや！\nせかいいちの　パイロットや！",
-    "translation": "谢谢！是我、是我啊！\n世界第一的飞行员！",
+    "translation": "你好啊！哦！是我！\n世界第一的飞行员！",
     "index": 897
   },
   {
@@ -5516,7 +5516,7 @@
   {
     "key": "B2W2_messages_common_0376_0919",
     "original": "……あなたさまの　たたかいぶり\nけっして　わるくは　ありませんでした\\f\n\nただ　わずかながら　わたくしたちが\nあなたさまを　うわまわったようです\\f\n\nただ　わたくしとしては\nもういちど　おてあわせ　ねがいたい！\\f\n\nぜひ！　ぜひ！　またの\nごじょうしゃを　おまちしております！",
-    "translation": "……您的对战方式并不差，\\f\n\n只是我们的实力\n稍稍在你之上。\\f\n\n我期盼着和您\n再一次交手！\\f\n\n请一定要再来乘坐列车，\n我们恭候您的光临！",
+    "translation": "……您的对战表现\n绝对不差。\\f\n\n只是我们的实力\n稍稍在您之上。\\f\n\n我期盼着和您\n再一次交手！\\f\n\n请一定要再来乘坐列车，\n我们恭候您的光临！",
     "index": 919
   },
   {
@@ -5534,13 +5534,13 @@
   {
     "key": "B2W2_messages_common_0376_0922",
     "original": "たまたま　わたくしが　かてましたが\nあなたさまの　じつりょくは　たかい！\\f\n\nかけひき……　よみ……\nすばらしい　ものを　おもちです\\f\n\nそうです！　わたくしとしては\nなんどでも　おてあわせ　ねがいたい！\\f\n\nぜひ！　ぜひ！　またの\nごじょうしゃを　おまちしております！",
-    "translation": "虽然是我不小心获胜了，\n但是你还是很有实力的！\\f\n\n攻守时机……判断力……\n你拥有天生的才能！\\f\n\n就是这样！我想和你\n永远对战下去！\\f\n\n请一定要再次来乘坐列车！",
+    "translation": "这次只是碰巧由我获胜，\n您的实力可是很强的！\\f\n\n攻守策略……预判能力……\n您都展现出了出色的本领。\\f\n\n没错！我真想和您\n多多交手！\\f\n\n请务必！务必！\n再次前来乘坐列车！",
     "index": 922
   },
   {
     "key": "B2W2_messages_common_0376_0923",
     "original": "ブラボー！！\nスーパー　ブラボー！！\\f\n\nあなたさまの　ような\nすばらしい　ポケモントレーナーに\\f\n\nたいして　ぜんりょくを　だせたこと\nひじょうに　うれしく　おもいます\\f\n\nそうです！\nつよい　あいてに　むかっていってこそ\\r\n\nじぶんも　つよくなれるという　もの\\f\n\nさらに　しょうじんを　かさね\nたかみ　という　もくてきちを　めざし\\r\n\nひたはしって　くださいませ！！",
-    "translation": "太经常了！！\n真是太精彩了！！\\f\n\n能遇到像你这样\n出色的训练家，\\f\n\n让我全力以赴进行对战，\n真是太开心了！\\f\n\n就是这样！\n只有面对强劲的对手，\\r\n\n自己才可以变强，\\f\n\n进而朝着更高的目标\n去努力，直到达到\\r\n\n最高点！！",
+    "translation": "太精彩了！！\n实在太精彩了！！\\f\n\n能遇到像您这样\n出色的宝可梦训练家，\\f\n\n并且全力以赴地交手，\n我感到非常高兴。\\f\n\n没错！\n只有不断挑战强大的对手，\\r\n\n自己才能变得更强。\\f\n\n请继续精进，\n朝着更高的目标，\\r\n\n全力前进吧！！",
     "index": 923
   },
   {
@@ -5552,13 +5552,13 @@
   {
     "key": "B2W2_messages_common_0376_0925",
     "original": "ぼく　クダリ\\f\n\nきみに　かてちゃった\\f\n\nだけど　きょうの　しょうりは\nたまたま　だと　おもう\\f\n\nダブルバトルは　１つ　よみちがえると\nてんかいが　ガラリと　かわるから\\f\n\nあのね\nまた　２０れんしょう　して\\r\n\nぼくと　たたかって！",
-    "translation": "这次是我南厦\\f\n\n取得了胜利。\\f\n\n但是今天的胜利，\n我觉得是个偶然。\\f\n\n双打对战只要一步走错，\n局面就会发生翻天覆地的变化。\\f\n\n等你再次２０连胜的时候，\\r\n\n再来和我对战吧！",
+    "translation": "我叫南厦。\\f\n\n这次赢过了你。\\f\n\n但是今天的胜利，\n我觉得是个偶然。\\f\n\n双打对战只要一次预判出错，\n局面就会发生翻天覆地的变化。\\f\n\n等你再次２０连胜的时候，\n再来和我对战吧！",
     "index": 925
   },
   {
     "key": "B2W2_messages_common_0376_0926",
     "original": "ぼく　クダリ\\f\n\nきみに　まけちゃった\\f\n\nだって　きみ\nさいきんの　チャレンジャーの　なかで\\r\n\nいちばん　つよい　トレーナーだよ！\\r\n\nものすごーく　つよい　トレーナー！\\f\n\nうん！　おもしろかった！\nよかったら　この　トレインや\\r\n\nほかの　トレインにも　のって！",
-    "translation": "这次是我南厦\\f\n\n输掉了对战。\\f\n\n因为你是最近\n所有前来的挑战者中\\r\n\n最强的训练家！\\r\n\n你真的是很厉害的训练家！\\f\n\n嗯！这战很有意思！\n如果你乐意的话，请继续\\r\n\n乘坐本列车或者其他列车！",
+    "translation": "我叫南厦。\\f\n\n这次输给你了。\\f\n\n因为你是最近\n所有前来的挑战者中\\r\n\n最强的训练家！\\r\n\n非常非常厉害的训练家！\\f\n\n嗯！这场对战很有意思！\n如果你乐意的话，请继续\\r\n\n乘坐本列车或者其他列车！",
     "index": 926
   },
   {
@@ -5570,7 +5570,7 @@
   {
     "key": "B2W2_messages_common_0376_0928",
     "original": "ぼく　クダリ\\f\n\nきみに　かてちゃった\nだけど　これで　おわらない\\f\n\nきみは　きっと　また\nぼくのまえに　あらわれる\\f\n\nぼくは　それを　まち　やってきた\nきみに　また　しょうりする\\f\n\nだって　ぼくは\nサブウェイマスター　クダリだから",
-    "translation": "这次是我南厦\\f\n\n获得了胜利，\n但这并不代表结束。\\f\n\n你一定还会\n再次出现在我的面前。\\f\n\n我会等待你再次来挑战，\n然后我会又一次赢你。\\f\n\n因为我是\n地铁总管，南厦！",
+    "translation": "我是南厦。\\f\n\n这次是我获得了胜利，\n但这并不代表结束。\\f\n\n你一定会\n再次出现在我的面前。\\f\n\n我会等待你再次来挑战，\n然后我会又一次赢你。\\f\n\n因为我是\n地铁总管，南厦！",
     "index": 928
   },
   {
@@ -5588,13 +5588,13 @@
   {
     "key": "B2W2_messages_common_0376_0931",
     "original": "わたくし　ノボリと　クダリの\n２りょう　へんせい\\f\n\nこんかいは　しょうりに　むかって\nまいしん　できた　ようす\\f\n\nですが　あなたさまの　じつりょくも\nさすがの　ひとこと　です",
-    "translation": "由我北尚和南厦\n组成的队伍\\f\n\n在这次对战中获胜，\n能够继续前进。\\f\n\n但是你的实力\n也不可小觑呢。",
+    "translation": "由我北尚和南厦\n组成的双车厢编队，\\f\n\n这次似乎朝着胜利\n顺利前进了。\\f\n\n不过，您的实力\n也实在令人佩服。",
     "index": 931
   },
   {
     "key": "B2W2_messages_common_0376_0932",
     "original": "ブラボー！！\\f\n\nあなたさまに　みせていただいたのは\nトレーナーとしての　きらめきです\\f\n\nですが　ひとこと\nいわせて　いただきましょう！\\f\n\nわたしたちに　しょうり　したのも\nじんせいの　つうかてん\\f\n\nあなたさまなら\nもっともっと　うえを　めざせましょう\\f\n\nさらなる　もくひょうに　むかって\nばくそう　なさってくださいまし！",
-    "translation": "太精彩了！！\\f\n\n在你身上我们看到了\n训练家闪耀的光辉。\\f\n\n但是，\n请允许我说一句话吧！\\f\n\n战胜我们也只能说\n是人生的一个小小里程碑，\\f\n\n你应该可以走得很远，\\f\n\n请向着下一个目标\n全力前进吧！",
+    "translation": "太精彩了！！\\f\n\n您向我们展现出了\n身为训练家的闪耀光芒。\\f\n\n不过，\n请容我说一句！\\f\n\n战胜我们，\n也是您人生途中的一站。\\f\n\n以您的实力，\n还可以追求更高更远的目标。\\f\n\n请向着下一个目标，\n全力前进吧！",
     "index": 932
   },
   {
@@ -5606,31 +5606,31 @@
   {
     "key": "B2W2_messages_common_0376_0934",
     "original": "ぼく　クダリ\\f\n\nノボリと　いっしょに　かてちゃった\\f\n\nだけど　つぎに　たたかえば\nどうなるか　まったく　わからない\\f\n\nだから　まっている\nきみたちが　ここに　くることを！",
-    "translation": "这次是我南厦\\f\n\n和北尚一起获得了胜利。\\f\n\n但是下次再战的话，\n结果会是怎样完全无法预料。\\f\n\n所以我期待着\n你们前来挑战！",
+    "translation": "我叫南厦。\\f\n\n这次和北尚一起赢了。\\f\n\n但是下次再战的话，\n结果会是怎样完全无法预料。\\f\n\n所以我期待着\n你们前来挑战！",
     "index": 934
   },
   {
     "key": "B2W2_messages_common_0376_0935",
     "original": "ぼく　クダリ\\f\n\nノボリと　いっしょに　まけちゃった\\f\n\nきみたちの　コンビネーション\nさいこう　バツグン！\\r\n\nものすごーく　つよい　トレーナー！\\f\n\nうん！　さいこうに　おもしろかった！",
-    "translation": "这次是我南厦\\f\n\n和北尚输了。\\f\n\n你们的组合真是完美！\\r\n\n你们是非常厉害的训练家！\\f\n\n嗯！这场对战真是太有意思了！",
+    "translation": "我叫南厦。\\f\n\n这次和北尚一起输了。\\f\n\n你们的配合真是出色！\n你们是非常厉害的训练家！\\f\n\n嗯！这场对战真是太有意思了！",
     "index": 935
   },
   {
     "key": "B2W2_messages_common_0376_0936",
     "original": "あらためまして　あいさつを\\f\n\nわたくし　サブウェイマスターの\nノボリ　と　もうします！\\f\n\nさて　いまさら\nここまで　いらした　あなたさまに\\r\n\nなにも　いうことは　ございません\\f\n\nいままでに　ない\nしじょうさいこうの　たたかいを\\r\n\nさっそく　はじめましょう！\\f\n\nでは　クダリ\nなにかございましたら　どうぞ！",
-    "translation": "请让我再次自我介绍一下，\\f\n\n我是地铁总管，\n我的名字叫北尚！\\f\n\n那么，\n既然你已经来到了这里，\\r\n\n我也就无需多说了。\\f\n\n让我们赶快开始\\r\n\n史上最厉害的对战吧！\\f\n\n南厦，我们上！",
+    "translation": "请让我再次自我介绍一下，\\f\n\n我是地铁总管，\n我的名字叫北尚！\\f\n\n那么，\n既然你已经来到了这里，\\r\n\n我也就无需多说了。\\f\n\n让我们赶快开始\n史上最厉害的对战吧！\\f\n\n南厦，我们上！",
     "index": 936
   },
   {
     "key": "B2W2_messages_common_0376_0937",
     "original": "わたくし　ノボリと　クダリの\n２りょう　へんせい\\f\n\nこんかいは　しょうりに　むかって\nまいしん　できた　ようす\\f\n\nさて　ここで　おわりに　するか\nさいど　いどまれるのか\\f\n\nそれは　あなたさまの　じゆう\nですが　わたくしから　ひとこと\\f\n\nじんせいに　おわり　というなの\nしゅうちゃくてんは　ないのです！",
-    "translation": "由我北尚和南厦\n组成的队伍\\f\n\n在这次对战中获胜，\n能够继续前进。\\f\n\n那么接下来你是要就此结束\n还是再次挑战，\\f\n\n由你自由选择。\n但是我想要说一句，\\f\n\n人生是没有终点的！",
+    "translation": "由我北尚和南厦\n组成的双车厢编队，\\f\n\n这次似乎朝着胜利\n顺利前进了。\\f\n\n那么，是在这里结束，\n还是再次挑战，\\f\n\n全凭您自由选择。\n不过，请容我说一句，\\f\n\n人生中没有一个\n名为结束的终点！",
     "index": 937
   },
   {
     "key": "B2W2_messages_common_0376_0938",
     "original": "ブラボー！！\nほんきで　ブラボー　です！！\\f\n\nあなたがたと　ポケモンの\nさいこうの　コンビネーション\\r\n\nひじょうに　すばらしいです\\f\n\nそう！　じぶんと\nじぶんいがいの　くみあわせは\\f\n\nふだんなら　だせない\nエネルギーを　うみだす\\r\n\nさいこうの　エンジン！\\f\n\nよろしければ　また　あたらしい\nくみあわせで　わたくしどもに\\r\n\nいどんでくださるよう　おねがいします",
-    "translation": "太精彩了！！\n我发自内心地觉得\\r\n\n这次对战太精彩了！！\\f\n\n你和宝可梦\n天衣无缝的配合\\r\n\n真是太出色了！\\f\n\n没错！自己和\n别人的组合\\f\n\n会产生强大的能量，\\r\n\n是最棒的引擎！\\f\n\n如果可以的话，希望您\n下次能够和新的组合\\r\n\n再次来向我们挑战！",
+    "translation": "太精彩了！！\n我发自内心地觉得\\r\n\n这次对战太精彩了！！\\f\n\n您各位和宝可梦\n天衣无缝的配合，\\r\n\n实在太出色了！\\f\n\n没错！自己与他人\n组成的搭档，\\f\n\n就是能产生平时发挥不出的\n强大能量的最佳引擎！\\f\n\n如果可以的话，希望您各位\n下次能以新的组合，\\r\n\n再次前来挑战我们！",
     "index": 938
   },
   {
@@ -5642,13 +5642,13 @@
   {
     "key": "B2W2_messages_common_0376_0940",
     "original": "ぼく　クダリ\\f\n\nかてちゃったけれど\nあんまり　なっとく　していない\\f\n\nだって　きみたちから\nあきらめない　こころを　かんじる\\f\n\nだって　きみたちは\nもっともっと　つよくなる！\\f\n\nだから　まっている\nきみたちが　ここに　くることを！",
-    "translation": "这次是我南厦\\f\n\n获得了胜利，\n但是我不太接受这样的结果。\\f\n\n因为我感受到了\n你们永不言弃的心，\\f\n\n因为我觉得\n你们还可以变得更强！\\f\n\n所以我会继续等待，\n等待你们再次前来挑战！",
+    "translation": "我叫南厦。\\f\n\n虽然这次赢了，\n但我不太接受这样的结果。\\f\n\n因为我从你们身上感受到了\n永不放弃的心。\\f\n\n因为你们\n还会变得更强、更强！\\f\n\n所以我会继续等待，\n等待你们再次前来挑战！",
     "index": 940
   },
   {
     "key": "B2W2_messages_common_0376_0941",
     "original": "ぼく　クダリ\\f\n\nまた　きみたちに　まけちゃった\\f\n\nだけど　なっとく\nきみたち　つよすぎる！\\f\n\nきみじしんが　もつ　つよさ\nポケモンへの　しんらい\\r\n\nつきぬ　おうえん！\\f\n\nうん！　さいこうに　おもしろかった！\nまた　あそびに　きてよ！",
-    "translation": "我南厦\\f\n\n又一次输给了你们，\\f\n\n但是我输得心服口服。\n你们很强！\\f\n\n你们自身的强大实力，\n对宝可梦的完全信赖，\\r\n\n以及不断地互相鼓劲！\\f\n\n嗯！这场对战真的是太有意思了！\n一定要再来玩哦！",
+    "translation": "我是南厦。\\f\n\n又一次输给了你们，\\f\n\n但是我输得心服口服。\n你们很强！\\f\n\n你们自身的强大实力，\n对宝可梦的完全信赖，\\r\n\n以及不断地互相鼓劲！\\f\n\n嗯！这场对战真的是太有意思了！\n一定要再来玩哦！",
     "index": 941
   }
 ]

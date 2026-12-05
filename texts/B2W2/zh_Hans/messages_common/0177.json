@@ -44,7 +44,7 @@
   {
     "key": "B2W2_messages_common_0177_0007",
     "original": "パートナーとなる　あいてに\nせきがいせんを　むけてください",
-    "translation": "请将红外线对准\n队员的红外线接口。",
+    "translation": "请将红外线接口\n对准要成为搭档的玩家。",
     "index": 7
   },
   {
@@ -56,7 +56,7 @@
   {
     "key": "B2W2_messages_common_0177_0009",
     "original": "たいせん　あいての　リーダーに\nせきがいせんを　むけてください",
-    "translation": "请将红外线对准\n你想要与之对战的队长。",
+    "translation": "请将红外线接口\n对准对战对手的队长。",
     "index": 9
   },
   {
@@ -74,7 +74,7 @@
   {
     "key": "B2W2_messages_common_0177_0012",
     "original": "フィーリングチェック",
-    "translation": "默契测试",
+    "translation": "感情测试",
     "index": 12
   },
   {
@@ -134,7 +134,7 @@
   {
     "key": "B2W2_messages_common_0177_0022",
     "original": "あそぶないようが　ちがったので\nさいしょに　もどります",
-    "translation": "由于游戏内容不同，\n将回到最初状态。",
+    "translation": "双方选择的活动不同，\n将返回最初的画面。",
     "index": 22
   },
   {
@@ -314,7 +314,7 @@
   {
     "key": "B2W2_messages_common_0177_0052",
     "original": "えらんだ　かしらもじのつく\nポケモンは　いません",
-    "translation": "没有对应已选名字\n首字母的宝可梦。",
+    "translation": "没有名字以所选\n首字母开头的宝可梦。",
     "index": 52
   },
   {
@@ -608,7 +608,7 @@
   {
     "key": "B2W2_messages_common_0177_0101",
     "original": "たいせつな　わざを　おぼえているので\nてもちから　はずせません",
-    "translation": "此宝可梦学习了重要招式，\n不能从同行宝可梦中拿去交换。",
+    "translation": "学会了重要的招式，\n无法移出同行队伍。",
     "index": 101
   },
   {
@@ -830,7 +830,7 @@
   {
     "key": "B2W2_messages_common_0177_0138",
     "original": "おたがい　さしだした　ポケモンから\n１ひき　えらびます　よろしいですか？",
-    "translation": "双方将从送出去的宝可梦中\n选择１只，可以吗？",
+    "translation": "双方各从对方提供的宝可梦中\n选择１只，可以吗？",
     "index": 138
   },
   {
@@ -842,7 +842,7 @@
   {
     "key": "B2W2_messages_common_0177_0140",
     "original": "あいては　こうかん\nしたがっている　ようです",
-    "translation": "对方同意了交换。",
+    "translation": "对方似乎想要\n进行交换。",
     "index": 140
   },
   {

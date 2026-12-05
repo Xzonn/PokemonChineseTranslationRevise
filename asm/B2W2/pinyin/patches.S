@@ -2,6 +2,22 @@
 .arch armv5te
 .thumb
 
+#if defined(B) || defined(W)
+.section .gauge_patch_base, "ax", %progbits
+    bl Gauge_BasePriorityHook
+
+.section .gauge_patch_hp, "ax", %progbits
+    bl Gauge_HpPriorityHook
+
+.section .gauge_patch_damage, "ax", %progbits
+    bl Gauge_DamagePriorityHook
+#else
+.section .gauge_patch_priority, "ax", %progbits
+    bl Gauge_PriorityHook
+    nop
+    nop
+#endif
+
 .section .namein_patch_init, "ax", %progbits
     bl Pinyin_Init
     add sp, #32

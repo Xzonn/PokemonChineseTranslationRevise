@@ -98,7 +98,7 @@
   {
     "key": "BW_messages_common_0040_0016",
     "original": "あいてのじょうほうを　もらっています",
-    "translation": "已取得对方的信息。",
+    "translation": "正在获取对方的信息。",
     "index": 16
   },
   {
@@ -122,7 +122,7 @@
   {
     "key": "BW_messages_common_0040_0020",
     "original": "こうかんきぼう　じょうけんをきめて\nサーチを　おしてください",
-    "translation": "请确定交换条件后\n按下寻找键。",
+    "translation": "请确定交换条件后\n按下搜索键。",
     "index": 20
   },
   {
@@ -134,7 +134,7 @@
   {
     "key": "BW_messages_common_0040_0022",
     "original": "どちらの　こうかんを　するか\nえらんで　ください",
-    "translation": "请选择要和\n哪一位交换。",
+    "translation": "请选择要使用的\n交换方式。",
     "index": 22
   },
   {
@@ -164,7 +164,7 @@
   {
     "key": "BW_messages_common_0040_0027",
     "original": "まちあわせ",
-    "translation": "等待",
+    "translation": "会合",
     "index": 27
   },
   {
@@ -194,7 +194,7 @@
   {
     "key": "BW_messages_common_0040_0032",
     "original": "こうかんあいての　えらびかたを\nきめてください",
-    "translation": "请选择\n交换对象。",
+    "translation": "请选择寻找\n交换对象的方式。",
     "index": 32
   },
   {
@@ -266,7 +266,7 @@
   {
     "key": "BW_messages_common_0040_0044",
     "original": "みんなと まちあわせ",
-    "translation": "和大家联机",
+    "translation": "与大家会合",
     "index": 44
   },
   {

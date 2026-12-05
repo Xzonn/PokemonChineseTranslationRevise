@@ -8,19 +8,19 @@
   {
     "key": "BW_messages_common_0169_0001",
     "original": "[BD02]すれちがった　みんなのいけんを\n[BD02]ちょうさすることが　できます",
-    "translation": "[BD02]能够调查瞬缘连接后的\n[BD02]大家的意见",
+    "translation": "[BD02]可以调查进行过瞬缘连接的\n[BD02]所有人的意见",
     "index": 1
   },
   {
     "key": "BW_messages_common_0169_0002",
     "original": "[BD02]ちょうさを　きめる",
-    "translation": "[BD02]决定选择的调查问卷",
+    "translation": "[BD02]选择调查内容",
     "index": 2
   },
   {
     "key": "BW_messages_common_0169_0003",
     "original": "[BD02]ちょうさを　みる",
-    "translation": "[BD02]查看调查问卷",
+    "translation": "[BD02]查看调查",
     "index": 3
   },
   {
@@ -62,7 +62,7 @@
   {
     "key": "BW_messages_common_0169_0010",
     "original": "[BD02]まだ　ちょうさ\n[BD02]できていません",
-    "translation": "[BD02]调查\n[BD02]尚未完成",
+    "translation": "[BD02]尚未获得\n[BD02]调查结果",
     "index": 10
   },
   {

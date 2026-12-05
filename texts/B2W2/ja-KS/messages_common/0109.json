@@ -1,0 +1,926 @@
+[
+  {
+    "key": "B2W2_messages_common_0109_0000",
+    "original": "－－－－－－－－－－",
+    "translation": "－－－－－－－－－－",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0109_0001",
+    "original": "なぞの場所",
+    "translation": "なぞの場所",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0109_0002",
+    "original": "遠い場所",
+    "translation": "遠い場所",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0109_0003",
+    "original": "[0100,0000]の[0105,0001]",
+    "translation": "[0100,0000]の[0105,0001]",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0109_0004",
+    "original": "カノコタウン",
+    "translation": "カノコタウン",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0109_0005",
+    "original": "カラクサタウン",
+    "translation": "カラクサタウン",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0109_0006",
+    "original": "サンヨウシティ",
+    "translation": "サンヨウシティ",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0109_0007",
+    "original": "シッポウシティ",
+    "translation": "シッポウシティ",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0109_0008",
+    "original": "ヒウンシティ",
+    "translation": "ヒウンシティ",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0109_0009",
+    "original": "ライモンシティ",
+    "translation": "ライモンシティ",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0109_0010",
+    "original": "ホドモエシティ",
+    "translation": "ホドモエシティ",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0109_0011",
+    "original": "フキヨセシティ",
+    "translation": "フキヨセシティ",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0109_0012",
+    "original": "セッカシティ",
+    "translation": "セッカシティ",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0109_0013",
+    "original": "ソウリュウシティ",
+    "translation": "ソウリュウシティ",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0109_0014",
+    "original": "１番道路",
+    "translation": "１番道路",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0109_0015",
+    "original": "２番道路",
+    "translation": "２番道路",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0109_0016",
+    "original": "３番道路",
+    "translation": "３番道路",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0109_0017",
+    "original": "４番道路",
+    "translation": "４番道路",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0109_0018",
+    "original": "５番道路",
+    "translation": "５番道路",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0109_0019",
+    "original": "６番道路",
+    "translation": "６番道路",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0109_0020",
+    "original": "７番道路",
+    "translation": "７番道路",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0109_0021",
+    "original": "８番道路",
+    "translation": "８番道路",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0109_0022",
+    "original": "９番道路",
+    "translation": "９番道路",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0109_0023",
+    "original": "１０番道路",
+    "translation": "１０番道路",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0109_0024",
+    "original": "１１番道路",
+    "translation": "１１番道路",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0109_0025",
+    "original": "１２番道路",
+    "translation": "１２番道路",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0109_0026",
+    "original": "１３番道路",
+    "translation": "１３番道路",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0109_0027",
+    "original": "１４番道路",
+    "translation": "１４番道路",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0109_0028",
+    "original": "１５番道路",
+    "translation": "１５番道路",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0109_0029",
+    "original": "１６番道路",
+    "translation": "１６番道路",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0109_0030",
+    "original": "１７番水道",
+    "translation": "１７番水道",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0109_0031",
+    "original": "１８番道路",
+    "translation": "１８番道路",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0109_0032",
+    "original": "夢の跡地",
+    "translation": "夢の跡地",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0109_0033",
+    "original": "ヤグルマの森",
+    "translation": "ヤグルマの森",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0109_0034",
+    "original": "リゾートデザート",
+    "translation": "リゾートデザート",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0109_0035",
+    "original": "古代の城",
+    "translation": "古代の城",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0109_0036",
+    "original": "ＰＷＴ",
+    "translation": "ＰＷＴ",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0109_0037",
+    "original": "電気石の洞穴",
+    "translation": "電気石の洞穴",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0109_0038",
+    "original": "ネジ山",
+    "translation": "ネジ山",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0109_0039",
+    "original": "リュウラセンの塔",
+    "translation": "リュウラセンの塔",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0109_0040",
+    "original": "チャンピオンロード",
+    "translation": "チャンピオンロード",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0109_0041",
+    "original": "カゴメタウン",
+    "translation": "カゴメタウン",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0109_0042",
+    "original": "サザナミタウン",
+    "translation": "サザナミタウン",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0109_0043",
+    "original": "カナワタウン",
+    "translation": "カナワタウン",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0109_0044",
+    "original": "ポケモンリーグ",
+    "translation": "ポケモンリーグ",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0109_0045",
+    "original": "Ｎの城",
+    "translation": "Ｎの城",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0109_0046",
+    "original": "ロイヤルイッシュ号",
+    "translation": "ロイヤルイッシュ号",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0109_0047",
+    "original": "ギアステーション",
+    "translation": "ギアステーション",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0109_0048",
+    "original": "バトルサブウェイ",
+    "translation": "バトルサブウェイ",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0109_0049",
+    "original": "ミュージカルホール",
+    "translation": "ミュージカルホール",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0109_0050",
+    "original": "ブラックシティ",
+    "translation": "ブラックシティ",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0109_0051",
+    "original": "ホワイトフォレスト",
+    "translation": "ホワイトフォレスト",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_common_0109_0052",
+    "original": "ユナイテッドタワー",
+    "translation": "ユナイテッドタワー",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_common_0109_0053",
+    "original": "地下水脈の穴",
+    "translation": "地下水脈の穴",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_common_0109_0054",
+    "original": "フキヨセの洞穴",
+    "translation": "フキヨセの洞穴",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_common_0109_0055",
+    "original": "思索の原",
+    "translation": "思索の原",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_common_0109_0056",
+    "original": "タワーオブヘブン",
+    "translation": "タワーオブヘブン",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_common_0109_0057",
+    "original": "セッカの湿原",
+    "translation": "セッカの湿原",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_common_0109_0058",
+    "original": "ショッピングモール",
+    "translation": "ショッピングモール",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_common_0109_0059",
+    "original": "修行の岩屋",
+    "translation": "修行の岩屋",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_common_0109_0060",
+    "original": "シフトファクトリー",
+    "translation": "シフトファクトリー",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_common_0109_0061",
+    "original": "ジャイアントホール",
+    "translation": "ジャイアントホール",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_common_0109_0062",
+    "original": "リバティガーデン島",
+    "translation": "リバティガーデン島",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_common_0109_0063",
+    "original": "Ｐ２ラボ",
+    "translation": "Ｐ２ラボ",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_common_0109_0064",
+    "original": "スカイアローブリッジ",
+    "translation": "スカイアローブリッジ",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_common_0109_0065",
+    "original": "ホドモエの跳ね橋",
+    "translation": "ホドモエの跳ね橋",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_common_0109_0066",
+    "original": "シリンダーブリッジ",
+    "translation": "シリンダーブリッジ",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_common_0109_0067",
+    "original": "ビレッジブリッジ",
+    "translation": "ビレッジブリッジ",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_common_0109_0068",
+    "original": "ワンダーブリッジ",
+    "translation": "ワンダーブリッジ",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_common_0109_0069",
+    "original": "ハイリンク",
+    "translation": "ハイリンク",
+    "index": 69
+  },
+  {
+    "key": "B2W2_messages_common_0109_0070",
+    "original": "ほうじょうの社",
+    "translation": "ほうじょうの社",
+    "index": 70
+  },
+  {
+    "key": "B2W2_messages_common_0109_0071",
+    "original": "サザナミ湾",
+    "translation": "サザナミ湾",
+    "index": 71
+  },
+  {
+    "key": "B2W2_messages_common_0109_0072",
+    "original": "迷いの森",
+    "translation": "迷いの森",
+    "index": 72
+  },
+  {
+    "key": "B2W2_messages_common_0109_0073",
+    "original": "試練の室",
+    "translation": "試練の室",
+    "index": 73
+  },
+  {
+    "key": "B2W2_messages_common_0109_0074",
+    "original": "導の間",
+    "translation": "導の間",
+    "index": 74
+  },
+  {
+    "key": "B2W2_messages_common_0109_0075",
+    "original": "ハイリンクの森",
+    "translation": "ハイリンクの森",
+    "index": 75
+  },
+  {
+    "key": "B2W2_messages_common_0109_0076",
+    "original": "ライモンシティ",
+    "translation": "ライモンシティ",
+    "index": 76
+  },
+  {
+    "key": "B2W2_messages_common_0109_0077",
+    "original": "ホドモエシティ",
+    "translation": "ホドモエシティ",
+    "index": 77
+  },
+  {
+    "key": "B2W2_messages_common_0109_0078",
+    "original": "フキヨセシティ",
+    "translation": "フキヨセシティ",
+    "index": 78
+  },
+  {
+    "key": "B2W2_messages_common_0109_0079",
+    "original": "セッカシティ",
+    "translation": "セッカシティ",
+    "index": 79
+  },
+  {
+    "key": "B2W2_messages_common_0109_0080",
+    "original": "ソウリュウシティ",
+    "translation": "ソウリュウシティ",
+    "index": 80
+  },
+  {
+    "key": "B2W2_messages_common_0109_0081",
+    "original": "カノコタウン",
+    "translation": "カノコタウン",
+    "index": 81
+  },
+  {
+    "key": "B2W2_messages_common_0109_0082",
+    "original": "ホワイトフォレスト",
+    "translation": "ホワイトフォレスト",
+    "index": 82
+  },
+  {
+    "key": "B2W2_messages_common_0109_0083",
+    "original": "ブラックシティ",
+    "translation": "ブラックシティ",
+    "index": 83
+  },
+  {
+    "key": "B2W2_messages_common_0109_0084",
+    "original": "冷凍コンテナ",
+    "translation": "冷凍コンテナ",
+    "index": 84
+  },
+  {
+    "key": "B2W2_messages_common_0109_0085",
+    "original": "電気石の洞穴",
+    "translation": "電気石の洞穴",
+    "index": 85
+  },
+  {
+    "key": "B2W2_messages_common_0109_0086",
+    "original": "ネジ山",
+    "translation": "ネジ山",
+    "index": 86
+  },
+  {
+    "key": "B2W2_messages_common_0109_0087",
+    "original": "リュウラセンの塔",
+    "translation": "リュウラセンの塔",
+    "index": 87
+  },
+  {
+    "key": "B2W2_messages_common_0109_0088",
+    "original": "ジャイアントホール",
+    "translation": "ジャイアントホール",
+    "index": 88
+  },
+  {
+    "key": "B2W2_messages_common_0109_0089",
+    "original": "ホドモエの跳ね橋",
+    "translation": "ホドモエの跳ね橋",
+    "index": 89
+  },
+  {
+    "key": "B2W2_messages_common_0109_0090",
+    "original": "シリンダーブリッジ",
+    "translation": "シリンダーブリッジ",
+    "index": 90
+  },
+  {
+    "key": "B2W2_messages_common_0109_0091",
+    "original": "ビレッジブリッジ",
+    "translation": "ビレッジブリッジ",
+    "index": 91
+  },
+  {
+    "key": "B2W2_messages_common_0109_0092",
+    "original": "ワンダーブリッジ",
+    "translation": "ワンダーブリッジ",
+    "index": 92
+  },
+  {
+    "key": "B2W2_messages_common_0109_0093",
+    "original": "５番道路",
+    "translation": "５番道路",
+    "index": 93
+  },
+  {
+    "key": "B2W2_messages_common_0109_0094",
+    "original": "６番道路",
+    "translation": "６番道路",
+    "index": 94
+  },
+  {
+    "key": "B2W2_messages_common_0109_0095",
+    "original": "７番道路",
+    "translation": "７番道路",
+    "index": 95
+  },
+  {
+    "key": "B2W2_messages_common_0109_0096",
+    "original": "８番道路",
+    "translation": "８番道路",
+    "index": 96
+  },
+  {
+    "key": "B2W2_messages_common_0109_0097",
+    "original": "９番道路",
+    "translation": "９番道路",
+    "index": 97
+  },
+  {
+    "key": "B2W2_messages_common_0109_0098",
+    "original": "１１番道路",
+    "translation": "１１番道路",
+    "index": 98
+  },
+  {
+    "key": "B2W2_messages_common_0109_0099",
+    "original": "１２番道路",
+    "translation": "１２番道路",
+    "index": 99
+  },
+  {
+    "key": "B2W2_messages_common_0109_0100",
+    "original": "１３番道路",
+    "translation": "１３番道路",
+    "index": 100
+  },
+  {
+    "key": "B2W2_messages_common_0109_0101",
+    "original": "１４番道路",
+    "translation": "１４番道路",
+    "index": 101
+  },
+  {
+    "key": "B2W2_messages_common_0109_0102",
+    "original": "１５番道路",
+    "translation": "１５番道路",
+    "index": 102
+  },
+  {
+    "key": "B2W2_messages_common_0109_0103",
+    "original": "１６番道路",
+    "translation": "１６番道路",
+    "index": 103
+  },
+  {
+    "key": "B2W2_messages_common_0109_0104",
+    "original": "カゴメタウン",
+    "translation": "カゴメタウン",
+    "index": 104
+  },
+  {
+    "key": "B2W2_messages_common_0109_0105",
+    "original": "サザナミタウン",
+    "translation": "サザナミタウン",
+    "index": 105
+  },
+  {
+    "key": "B2W2_messages_common_0109_0106",
+    "original": "カラクサゲート",
+    "translation": "カラクサゲート",
+    "index": 106
+  },
+  {
+    "key": "B2W2_messages_common_0109_0107",
+    "original": "サザナミゲート",
+    "translation": "サザナミゲート",
+    "index": 107
+  },
+  {
+    "key": "B2W2_messages_common_0109_0108",
+    "original": "シッポウゲート",
+    "translation": "シッポウゲート",
+    "index": 108
+  },
+  {
+    "key": "B2W2_messages_common_0109_0109",
+    "original": "ヒウンゲート",
+    "translation": "ヒウンゲート",
+    "index": 109
+  },
+  {
+    "key": "B2W2_messages_common_0109_0110",
+    "original": "ライモンゲート",
+    "translation": "ライモンゲート",
+    "index": 110
+  },
+  {
+    "key": "B2W2_messages_common_0109_0111",
+    "original": "ソウリュウゲート",
+    "translation": "ソウリュウゲート",
+    "index": 111
+  },
+  {
+    "key": "B2W2_messages_common_0109_0112",
+    "original": "ブラックゲート",
+    "translation": "ブラックゲート",
+    "index": 112
+  },
+  {
+    "key": "B2W2_messages_common_0109_0113",
+    "original": "ホワイトゲート",
+    "translation": "ホワイトゲート",
+    "index": 113
+  },
+  {
+    "key": "B2W2_messages_common_0109_0114",
+    "original": "ブリッジゲート",
+    "translation": "ブリッジゲート",
+    "index": 114
+  },
+  {
+    "key": "B2W2_messages_common_0109_0115",
+    "original": "ロードゲート",
+    "translation": "ロードゲート",
+    "index": 115
+  },
+  {
+    "key": "B2W2_messages_common_0109_0116",
+    "original": "海底遺跡",
+    "translation": "海底遺跡",
+    "index": 116
+  },
+  {
+    "key": "B2W2_messages_common_0109_0117",
+    "original": "ヒオウギシティ",
+    "translation": "ヒオウギシティ",
+    "index": 117
+  },
+  {
+    "key": "B2W2_messages_common_0109_0118",
+    "original": "タチワキシティ",
+    "translation": "タチワキシティ",
+    "index": 118
+  },
+  {
+    "key": "B2W2_messages_common_0109_0119",
+    "original": "セイガイハシティ",
+    "translation": "セイガイハシティ",
+    "index": 119
+  },
+  {
+    "key": "B2W2_messages_common_0109_0120",
+    "original": "ポケウッド",
+    "translation": "ポケウッド",
+    "index": 120
+  },
+  {
+    "key": "B2W2_messages_common_0109_0121",
+    "original": "ジョインアベニュー",
+    "translation": "ジョインアベニュー",
+    "index": 121
+  },
+  {
+    "key": "B2W2_messages_common_0109_0122",
+    "original": "サンギタウン",
+    "translation": "サンギタウン",
+    "index": 122
+  },
+  {
+    "key": "B2W2_messages_common_0109_0123",
+    "original": "ヤマジタウン",
+    "translation": "ヤマジタウン",
+    "index": 123
+  },
+  {
+    "key": "B2W2_messages_common_0109_0124",
+    "original": "１９番道路",
+    "translation": "１９番道路",
+    "index": 124
+  },
+  {
+    "key": "B2W2_messages_common_0109_0125",
+    "original": "２０番道路",
+    "translation": "２０番道路",
+    "index": 125
+  },
+  {
+    "key": "B2W2_messages_common_0109_0126",
+    "original": "２１番水道",
+    "translation": "２１番水道",
+    "index": 126
+  },
+  {
+    "key": "B2W2_messages_common_0109_0127",
+    "original": "２２番道路",
+    "translation": "２２番道路",
+    "index": 127
+  },
+  {
+    "key": "B2W2_messages_common_0109_0128",
+    "original": "２３番道路",
+    "translation": "２３番道路",
+    "index": 128
+  },
+  {
+    "key": "B2W2_messages_common_0109_0129",
+    "original": "ヒウン下水道",
+    "translation": "ヒウン下水道",
+    "index": 129
+  },
+  {
+    "key": "B2W2_messages_common_0109_0130",
+    "original": "サンギ牧場",
+    "translation": "サンギ牧場",
+    "index": 130
+  },
+  {
+    "key": "B2W2_messages_common_0109_0131",
+    "original": "タチワキコンビナート",
+    "translation": "タチワキコンビナート",
+    "index": 131
+  },
+  {
+    "key": "B2W2_messages_common_0109_0132",
+    "original": "リバースマウンテン",
+    "translation": "リバースマウンテン",
+    "index": 132
+  },
+  {
+    "key": "B2W2_messages_common_0109_0133",
+    "original": "ストレンジャーハウス",
+    "translation": "ストレンジャーハウス",
+    "index": 133
+  },
+  {
+    "key": "B2W2_messages_common_0109_0134",
+    "original": "チャンピオンロード",
+    "translation": "チャンピオンロード",
+    "index": 134
+  },
+  {
+    "key": "B2W2_messages_common_0109_0135",
+    "original": "プラズマフリゲート",
+    "translation": "プラズマフリゲート",
+    "index": 135
+  },
+  {
+    "key": "B2W2_messages_common_0109_0136",
+    "original": "古代の抜け道",
+    "translation": "古代の抜け道",
+    "index": 136
+  },
+  {
+    "key": "B2W2_messages_common_0109_0137",
+    "original": "ヤーコンロード",
+    "translation": "ヤーコンロード",
+    "index": 137
+  },
+  {
+    "key": "B2W2_messages_common_0109_0138",
+    "original": "－－－－－－－－－－",
+    "translation": "－－－－－－－－－－",
+    "index": 138
+  },
+  {
+    "key": "B2W2_messages_common_0109_0139",
+    "original": "白の樹洞",
+    "translation": "白の樹洞",
+    "index": 139
+  },
+  {
+    "key": "B2W2_messages_common_0109_0140",
+    "original": "黒の摩天楼",
+    "translation": "黒の摩天楼",
+    "index": 140
+  },
+  {
+    "key": "B2W2_messages_common_0109_0141",
+    "original": "海辺の洞穴",
+    "translation": "海辺の洞穴",
+    "index": 141
+  },
+  {
+    "key": "B2W2_messages_common_0109_0142",
+    "original": "心の空洞",
+    "translation": "心の空洞",
+    "index": 142
+  },
+  {
+    "key": "B2W2_messages_common_0109_0143",
+    "original": "隠し穴",
+    "translation": "隠し穴",
+    "index": 143
+  },
+  {
+    "key": "B2W2_messages_common_0109_0144",
+    "original": "マリンチューブ",
+    "translation": "マリンチューブ",
+    "index": 144
+  },
+  {
+    "key": "B2W2_messages_common_0109_0145",
+    "original": "タチワキゲート",
+    "translation": "タチワキゲート",
+    "index": 145
+  },
+  {
+    "key": "B2W2_messages_common_0109_0146",
+    "original": "ヒオウギゲート",
+    "translation": "ヒオウギゲート",
+    "index": 146
+  },
+  {
+    "key": "B2W2_messages_common_0109_0147",
+    "original": "自然保護区",
+    "translation": "自然保護区",
+    "index": 147
+  },
+  {
+    "key": "B2W2_messages_common_0109_0148",
+    "original": "メダル事務局",
+    "translation": "メダル事務局",
+    "index": 148
+  },
+  {
+    "key": "B2W2_messages_common_0109_0149",
+    "original": "地底遺跡",
+    "translation": "地底遺跡",
+    "index": 149
+  },
+  {
+    "key": "B2W2_messages_common_0109_0150",
+    "original": "岩山の間",
+    "translation": "岩山の間",
+    "index": 150
+  },
+  {
+    "key": "B2W2_messages_common_0109_0151",
+    "original": "氷山の間",
+    "translation": "氷山の間",
+    "index": 151
+  },
+  {
+    "key": "B2W2_messages_common_0109_0152",
+    "original": "鉄の間",
+    "translation": "鉄の間",
+    "index": 152
+  },
+  {
+    "key": "B2W2_messages_common_0109_0153",
+    "original": "誓いの林",
+    "translation": "誓いの林",
+    "index": 153
+  }
+]

@@ -1,0 +1,104 @@
+[
+  {
+    "key": "BW_messages_script_0080_0000",
+    "original": "ただいま　[0203,0000]連勝！\\f\n\n次は　[0200,0001]両目と　なります\n対戦を　続けますか？",
+    "translation": "ただいま　[0203,0000]連勝！\\f\n\n次は　[0200,0001]両目と　なります\n対戦を　続けますか？",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_script_0080_0001",
+    "original": "続ける",
+    "translation": "続ける",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_script_0080_0002",
+    "original": "記録する",
+    "translation": "記録する",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_script_0080_0003",
+    "original": "やすむ",
+    "translation": "やすむ",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_script_0080_0004",
+    "original": "リタイア",
+    "translation": "リタイア",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_script_0080_0005",
+    "original": "挑戦を　中止しますか？",
+    "translation": "挑戦を　中止しますか？",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_script_0080_0006",
+    "original": "レポートを　書いて　中断しますか？",
+    "translation": "レポートを　書いて　中断しますか？",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_script_0080_0007",
+    "original": "レポートに　書き込んでいます\n電源を　切らないでください",
+    "translation": "レポートに　書き込んでいます\n電源を　切らないでください",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_script_0080_0008",
+    "original": "すでにある　バトルビデオを　消して\n今の　勝負を　記録しますか？",
+    "translation": "すでにある　バトルビデオを　消して\n今の　勝負を　記録しますか？",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_script_0080_0009",
+    "original": "お友達の\n選択を　待っています",
+    "translation": "お友達の\n選択を　待っています",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_script_0080_0010",
+    "original": "ご案内する　前に\nレポートを　書きます",
+    "translation": "ご案内する　前に\nレポートを　書きます",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_script_0080_0011",
+    "original": "リタイアが　選ばれたので\n挑戦を　中止します",
+    "translation": "リタイアが　選ばれたので\n挑戦を　中止します",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_script_0080_0012",
+    "original": "バトルビデオを　記録中です\n電源を　切らないでください！",
+    "translation": "バトルビデオを　記録中です\n電源を　切らないでください！",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_script_0080_0013",
+    "original": "[0100,0000]の　戦いが\n記録されました",
+    "translation": "[0100,0000]の　戦いが\n記録されました",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_script_0080_0014",
+    "original": "今回の　戦いを\nバトルビデオに　記録しますか？",
+    "translation": "今回の　戦いを\nバトルビデオに　記録しますか？",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_script_0080_0015",
+    "original": "通信　待機中",
+    "translation": "通信　待機中",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_script_0080_0016",
+    "original": "test",
+    "translation": "test",
+    "index": 16
+  }
+]

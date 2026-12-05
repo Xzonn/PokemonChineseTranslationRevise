@@ -1,0 +1,224 @@
+[
+  {
+    "key": "B2W2_messages_common_0033_0000",
+    "original": "[0100,0000]",
+    "translation": "[0100,0000]",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0033_0001",
+    "original": "ＩＤ[0204,0000]",
+    "translation": "ＩＤ[0204,0000]",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0033_0002",
+    "original": "あと[0200,0000]人　必要",
+    "translation": "あと[0200,0000]人　必要",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0033_0003",
+    "original": "あと[0200,0000]人　まで",
+    "translation": "あと[0200,0000]人　まで",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0033_0004",
+    "original": "マルチバトル　募集中！",
+    "translation": "マルチバトル　募集中！",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0033_0005",
+    "original": "ミュージカル　募集中！",
+    "translation": "ミュージカル　募集中！",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0033_0006",
+    "original": "バトルサブウェイ　募集中！",
+    "translation": "バトルサブウェイ　募集中！",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0033_0007",
+    "original": "[0100,0000][BD05,0046]ＩＤ：[0204,0001]",
+    "translation": "[0100,0000][BD05,0046]ＩＤ：[0204,0001]",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0033_0008",
+    "original": "参加メンバーを　待っています\nＢボタン：やめる",
+    "translation": "参加メンバーを　待っています\nＢボタン：やめる",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0033_0009",
+    "original": "メンバーが　そろったら\nＡボタン：すすむ　Ｂボタン：やめる",
+    "translation": "メンバーが　そろったら\nＡボタン：すすむ　Ｂボタン：やめる",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0033_0010",
+    "original": "[0100,0000]から　連絡あり！\nメンバーに　しますか？",
+    "translation": "[0100,0000]から　連絡あり！\nメンバーに　しますか？",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0033_0011",
+    "original": "このメンバーで　よろしいですか？",
+    "translation": "このメンバーで　よろしいですか？",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0033_0012",
+    "original": "マルチバトルを　やめますか？",
+    "translation": "マルチバトルを　やめますか？",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0033_0013",
+    "original": "ミュージカルを　やめますか？",
+    "translation": "ミュージカルを　やめますか？",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0033_0014",
+    "original": "バトルサブウェイを　やめますか？",
+    "translation": "バトルサブウェイを　やめますか？",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0033_0015",
+    "original": "リーダーが　やめると　解散に\nなりますが　よろしいですか？",
+    "translation": "リーダーが　やめると　解散に\nなりますが　よろしいですか？",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0033_0016",
+    "original": "それでは　マルチバトルを\n中止します",
+    "translation": "それでは　マルチバトルを\n中止します",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0033_0017",
+    "original": "それでは　ミュージカルを\n中止します",
+    "translation": "それでは　ミュージカルを\n中止します",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0033_0018",
+    "original": "それでは　バトルサブウェイを\n中止します",
+    "translation": "それでは　バトルサブウェイを\n中止します",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0033_0019",
+    "original": "都合の　悪くなってしまった\nメンバーが　います",
+    "translation": "都合の　悪くなってしまった\nメンバーが　います",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0033_0020",
+    "original": "メンバーが　いなくなりました\nマルチバトルを　中止します",
+    "translation": "メンバーが　いなくなりました\nマルチバトルを　中止します",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0033_0021",
+    "original": "そのまま　お待ちください\nＢボタン：やめる",
+    "translation": "そのまま　お待ちください\nＢボタン：やめる",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0033_0022",
+    "original": "そのまま　お待ちください",
+    "translation": "そのまま　お待ちください",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0033_0023",
+    "original": "都合が　悪くなりました\nマルチバトルを　中止します[BE02,003C]",
+    "translation": "都合が　悪くなりました\nマルチバトルを　中止します[BE02,003C]",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0033_0024",
+    "original": "都合が　悪くなりました\nミュージカルを　中止します[BE02,003C]",
+    "translation": "都合が　悪くなりました\nミュージカルを　中止します[BE02,003C]",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0033_0025",
+    "original": "都合が　悪くなりました\nバトルサブウェイを　中止します[BE02,003C]",
+    "translation": "都合が　悪くなりました\nバトルサブウェイを　中止します[BE02,003C]",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0033_0026",
+    "original": "[0201,0000]:",
+    "translation": "[0201,0000]:",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0033_0027",
+    "original": "[0201,0000]:[0100,0001][BD05,006A]ＩＤ：[0204,0002]",
+    "translation": "[0201,0000]:[0100,0001][BD05,006A]ＩＤ：[0204,0002]",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0033_0028",
+    "original": "ミュージカルをする\n友達を　選んでください",
+    "translation": "ミュージカルをする\n友達を　選んでください",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0033_0029",
+    "original": "バトルサブウェイをする\n友達を　選んでください",
+    "translation": "バトルサブウェイをする\n友達を　選んでください",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0033_0030",
+    "original": "メンバーが　そろいました！\nそれでは　こちらへ　どうぞ！",
+    "translation": "メンバーが　そろいました！\nそれでは　こちらへ　どうぞ！",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0033_0031",
+    "original": "[0100,0000]から　ＮＧとの\n返事が　きてしまいました……[BE02,003C]",
+    "translation": "[0100,0000]から　ＮＧとの\n返事が　きてしまいました……[BE02,003C]",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0033_0032",
+    "original": "[0100,0000]の　返事を　待っています\nＢボタン：やめる",
+    "translation": "[0100,0000]の　返事を　待っています\nＢボタン：やめる",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0033_0033",
+    "original": "[0100,0000]から　ＯＫとの\n返事が　きました[BE02,003C]",
+    "translation": "[0100,0000]から　ＯＫとの\n返事が　きました[BE02,003C]",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0033_0034",
+    "original": "そのまま　お待ちください\nＢボタン：やめる",
+    "translation": "そのまま　お待ちください\nＢボタン：やめる",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0033_0035",
+    "original": "メンバーから　抜けますか？",
+    "translation": "メンバーから　抜けますか？",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0033_0036",
+    "original": "都合が　悪いみたい……[BE02,003C]",
+    "translation": "都合が　悪いみたい……[BE02,003C]",
+    "index": 36
+  }
+]

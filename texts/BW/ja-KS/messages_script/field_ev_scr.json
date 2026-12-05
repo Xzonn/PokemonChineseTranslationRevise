@@ -1,0 +1,80 @@
+[
+  {
+    "key": "BW_messages_script_0263_0000",
+    "original": "スプレーの　効果が　切れた",
+    "translation": "スプレーの　効果が　切れた",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_script_0263_0001",
+    "original": "ここには\nなにも　いないようだ……",
+    "translation": "ここには\nなにも　いないようだ……",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_script_0263_0002",
+    "original": "なぜだか\nあまいかおりは　消えてしまった……",
+    "translation": "なぜだか\nあまいかおりは　消えてしまった……",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_script_0263_0003",
+    "original": "ポケモンを　釣り上げた！\\f\n",
+    "translation": "ポケモンを　釣り上げた！\\f\n",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_script_0263_0004",
+    "original": "釣れないなあ……\\f\n",
+    "translation": "釣れないなあ……\\f\n",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_script_0263_0005",
+    "original": "つりざおを　上げるのが　早すぎた！\\f\n",
+    "translation": "つりざおを　上げるのが　早すぎた！\\f\n",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_script_0263_0006",
+    "original": "つりざおを　上げるのが　遅すぎた！\\f\n",
+    "translation": "つりざおを　上げるのが　遅すぎた！\\f\n",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_script_0263_0007",
+    "original": "[0100,0000]は　ハイリンクに\nワープした！\\f\n",
+    "translation": "[0100,0000]は　ハイリンクに\nワープした！\\f\n",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_script_0263_0008",
+    "original": "ここでは　ハイリンクに\nワープできない！",
+    "translation": "ここでは　ハイリンクに\nワープできない！",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_script_0263_0009",
+    "original": "ハイリンクで　ミッションを\n行なっているため　ワープできません",
+    "translation": "ハイリンクで　ミッションを\n行なっているため　ワープできません",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_script_0263_0010",
+    "original": "だれかと　コネクト中　なので\nハイリンクに　ワープできません",
+    "translation": "だれかと　コネクト中　なので\nハイリンクに　ワープできません",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_script_0263_0011",
+    "original": "……ハイリンクで　行なわれている\nミッションに　参加します！\\r\n終了後は　ここに　もどります\\f\nミッションに　参加するため\n相手のハイリンクに　ワープした！\\f\n",
+    "translation": "……ハイリンクで　行なわれている\nミッションに　参加します！\\r\n終了後は　ここに　もどります\\f\nミッションに　参加するため\n相手のハイリンクに　ワープした！\\f\n",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_script_0263_0012",
+    "original": "通信が　切れました",
+    "translation": "通信が　切れました",
+    "index": 12
+  }
+]

@@ -1,0 +1,2234 @@
+[
+  {
+    "key": "B2W2_messages_common_0008_0000",
+    "original": "バトルビデオ",
+    "translation": "バトルビデオ",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0008_0001",
+    "original": "バトルサブウェイ",
+    "translation": "バトルサブウェイ",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0008_0002",
+    "original": "ランダムマッチ",
+    "translation": "ランダムマッチ",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0008_0003",
+    "original": "やめる",
+    "translation": "やめる",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0008_0004",
+    "original": "もどる",
+    "translation": "もどる",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0008_0005",
+    "original": "自分の記録",
+    "translation": "自分の記録",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0008_0006",
+    "original": "だれかの記録",
+    "translation": "だれかの記録",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0008_0007",
+    "original": "記録を消す",
+    "translation": "記録を消す",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0008_0008",
+    "original": "[BD02][0100,0000]　の記録",
+    "translation": "[BD02][0100,0000]　の記録",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0008_0009",
+    "original": "空き",
+    "translation": "空き",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0008_0010",
+    "original": "[0203,0000]",
+    "translation": "[0203,0000]",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0008_0011",
+    "original": "戦目",
+    "translation": "戦目",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0008_0012",
+    "original": "[BD02]ビデオナンバー：[0201,0000]－[0204,0001]－[0204,0002]",
+    "translation": "[BD02]ビデオナンバー：[0201,0000]－[0204,0001]－[0204,0002]",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0008_0013",
+    "original": "[BD02]ビデオナンバー：[0201,0000]－[0204,0001]－[0204,0002]★",
+    "translation": "[BD02]ビデオナンバー：[0201,0000]－[0204,0001]－[0204,0002]★",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0008_0014",
+    "original": "[BD02][0100,0000]　の　プロフィール",
+    "translation": "[BD02][0100,0000]　の　プロフィール",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0008_0015",
+    "original": "年齢",
+    "translation": "年齢",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0008_0016",
+    "original": "[BD02][0201,0000]月生まれ",
+    "translation": "[BD02][0201,0000]月生まれ",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0008_0017",
+    "original": "[BD02]住んでいる場所",
+    "translation": "[BD02]住んでいる場所",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0008_0018",
+    "original": "[BD02]自己紹介",
+    "translation": "[BD02]自己紹介",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0008_0019",
+    "original": "データ",
+    "translation": "データ",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0008_0020",
+    "original": "プロフィール",
+    "translation": "プロフィール",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0008_0021",
+    "original": "",
+    "translation": "",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0008_0022",
+    "original": "未登録",
+    "translation": "未登録",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0008_0023",
+    "original": "[0124,0000]",
+    "translation": "[0124,0000]",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0008_0024",
+    "original": "[0125,0000]",
+    "translation": "[0125,0000]",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0008_0025",
+    "original": "[011C,0000]　[011C,0001]",
+    "translation": "[011C,0000]　[011C,0001]",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0008_0026",
+    "original": "[0100,0000]　の記録",
+    "translation": "[0100,0000]　の記録",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0008_0027",
+    "original": "自分の記録を消す",
+    "translation": "自分の記録を消す",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0008_0028",
+    "original": "だれかの記録を消す",
+    "translation": "だれかの記録を消す",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0008_0029",
+    "original": "空き",
+    "translation": "空き",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0008_0030",
+    "original": "[0100,0000]　の記録を消す",
+    "translation": "[0100,0000]　の記録を消す",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0008_0031",
+    "original": "ランキングで探す",
+    "translation": "ランキングで探す",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0008_0032",
+    "original": "データを送る",
+    "translation": "データを送る",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0008_0033",
+    "original": "最新３０件",
+    "translation": "最新３０件",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0008_0034",
+    "original": "詳しく探す",
+    "translation": "詳しく探す",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0008_0035",
+    "original": "ナンバーで探す",
+    "translation": "ナンバーで探す",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0008_0036",
+    "original": "施設で探す",
+    "translation": "施設で探す",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0008_0037",
+    "original": "ポケモンで探す",
+    "translation": "ポケモンで探す",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0008_0038",
+    "original": "同じ地域で探す",
+    "translation": "同じ地域で探す",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0008_0039",
+    "original": "通信対戦",
+    "translation": "通信対戦",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0008_0040",
+    "original": "バトルサブウェイ",
+    "translation": "バトルサブウェイ",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0008_0041",
+    "original": "写真を送る",
+    "translation": "写真を送る",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0008_0042",
+    "original": "写真をみる",
+    "translation": "写真をみる",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0008_0043",
+    "original": "送る",
+    "translation": "送る",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0008_0044",
+    "original": "みたいポケモンを　選んでください",
+    "translation": "みたいポケモンを　選んでください",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0008_0045",
+    "original": "[0100,0000]　の　写真\n[011C,0001]",
+    "translation": "[0100,0000]　の　写真\n[011C,0001]",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0008_0046",
+    "original": "[0100,0000]\n[011C,0001]",
+    "translation": "[0100,0000]\n[011C,0001]",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0008_0047",
+    "original": "写真",
+    "translation": "写真",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0008_0048",
+    "original": "ボックスを送る",
+    "translation": "ボックスを送る",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0008_0049",
+    "original": "ボックスをみる",
+    "translation": "ボックスをみる",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0008_0050",
+    "original": "だいすき",
+    "translation": "だいすき",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0008_0051",
+    "original": "かっこいい",
+    "translation": "かっこいい",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_common_0008_0052",
+    "original": "かわいい",
+    "translation": "かわいい",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_common_0008_0053",
+    "original": "おすすめ",
+    "translation": "おすすめ",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_common_0008_0054",
+    "original": "おもしろい",
+    "translation": "おもしろい",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_common_0008_0055",
+    "original": "こだわり",
+    "translation": "こだわり",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_common_0008_0056",
+    "original": "ボックス",
+    "translation": "ボックス",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_common_0008_0057",
+    "original": "詳しくみる",
+    "translation": "詳しくみる",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_common_0008_0058",
+    "original": "ア",
+    "translation": "ア",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_common_0008_0059",
+    "original": "カ",
+    "translation": "カ",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_common_0008_0060",
+    "original": "サ",
+    "translation": "サ",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_common_0008_0061",
+    "original": "タ",
+    "translation": "タ",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_common_0008_0062",
+    "original": "ナ",
+    "translation": "ナ",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_common_0008_0063",
+    "original": "ハ",
+    "translation": "ハ",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_common_0008_0064",
+    "original": "マ",
+    "translation": "マ",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_common_0008_0065",
+    "original": "ヤ",
+    "translation": "ヤ",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_common_0008_0066",
+    "original": "ラ",
+    "translation": "ラ",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_common_0008_0067",
+    "original": "ワ",
+    "translation": "ワ",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_common_0008_0068",
+    "original": "今週のランキング",
+    "translation": "今週のランキング",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_common_0008_0069",
+    "original": "先週のランキング",
+    "translation": "先週のランキング",
+    "index": 69
+  },
+  {
+    "key": "B2W2_messages_common_0008_0070",
+    "original": "ランキング切り替え",
+    "translation": "ランキング切り替え",
+    "index": 70
+  },
+  {
+    "key": "B2W2_messages_common_0008_0071",
+    "original": "チーム切り替え",
+    "translation": "チーム切り替え",
+    "index": 71
+  },
+  {
+    "key": "B2W2_messages_common_0008_0072",
+    "original": "チーム：トレーナータイプ",
+    "translation": "チーム：トレーナータイプ",
+    "index": 72
+  },
+  {
+    "key": "B2W2_messages_common_0008_0073",
+    "original": "チーム：生まれた月",
+    "translation": "チーム：生まれた月",
+    "index": 73
+  },
+  {
+    "key": "B2W2_messages_common_0008_0074",
+    "original": "チーム：好きなポケモン",
+    "translation": "チーム：好きなポケモン",
+    "index": 74
+  },
+  {
+    "key": "B2W2_messages_common_0008_0075",
+    "original": "[0100,0001]：[010E,0000]",
+    "translation": "[0100,0001]：[010E,0000]",
+    "index": 75
+  },
+  {
+    "key": "B2W2_messages_common_0008_0076",
+    "original": "[0100,0001]：[0201,0000]月生まれ",
+    "translation": "[0100,0001]：[0201,0000]月生まれ",
+    "index": 76
+  },
+  {
+    "key": "B2W2_messages_common_0008_0077",
+    "original": "[0100,0001]：[0101,0000]",
+    "translation": "[0100,0001]：[0101,0000]",
+    "index": 77
+  },
+  {
+    "key": "B2W2_messages_common_0008_0078",
+    "original": "[0201,0000] [010E,0001]",
+    "translation": "[0201,0000] [010E,0001]",
+    "index": 78
+  },
+  {
+    "key": "B2W2_messages_common_0008_0079",
+    "original": "[0201,0000]：[0201,0001]月",
+    "translation": "[0201,0000]：[0201,0001]月",
+    "index": 79
+  },
+  {
+    "key": "B2W2_messages_common_0008_0080",
+    "original": "[0201,0000]：[0101,0001]",
+    "translation": "[0201,0000]：[0101,0001]",
+    "index": 80
+  },
+  {
+    "key": "B2W2_messages_common_0008_0081",
+    "original": "先週の　結果！",
+    "translation": "先週の　結果！",
+    "index": 81
+  },
+  {
+    "key": "B2W2_messages_common_0008_0082",
+    "original": "コロシアム",
+    "translation": "コロシアム",
+    "index": 82
+  },
+  {
+    "key": "B2W2_messages_common_0008_0083",
+    "original": "バトルフロンティア",
+    "translation": "バトルフロンティア",
+    "index": 83
+  },
+  {
+    "key": "B2W2_messages_common_0008_0084",
+    "original": "保存",
+    "translation": "保存",
+    "index": 84
+  },
+  {
+    "key": "B2W2_messages_common_0008_0085",
+    "original": "バトルビデオを\nみる",
+    "translation": "バトルビデオを\nみる",
+    "index": 85
+  },
+  {
+    "key": "B2W2_messages_common_0008_0086",
+    "original": "バトルビデオ",
+    "translation": "バトルビデオ",
+    "index": 86
+  },
+  {
+    "key": "B2W2_messages_common_0008_0087",
+    "original": "バトルビデオ\n最新３０件",
+    "translation": "バトルビデオ\n最新３０件",
+    "index": 87
+  },
+  {
+    "key": "B2W2_messages_common_0008_0088",
+    "original": "バトルビデオ　人気ランキング\n通信対戦",
+    "translation": "バトルビデオ　人気ランキング\n通信対戦",
+    "index": 88
+  },
+  {
+    "key": "B2W2_messages_common_0008_0089",
+    "original": "バトルビデオ　人気ランキング\nバトルサブウェイ",
+    "translation": "バトルビデオ　人気ランキング\nバトルサブウェイ",
+    "index": 89
+  },
+  {
+    "key": "B2W2_messages_common_0008_0090",
+    "original": "検索した　バトルビデオ\n一覧",
+    "translation": "検索した　バトルビデオ\n一覧",
+    "index": 90
+  },
+  {
+    "key": "B2W2_messages_common_0008_0091",
+    "original": "",
+    "translation": "",
+    "index": 91
+  },
+  {
+    "key": "B2W2_messages_common_0008_0092",
+    "original": "[0100,0000]の 記録を\nどこに　保存しますか？",
+    "translation": "[0100,0000]の 記録を\nどこに　保存しますか？",
+    "index": 92
+  },
+  {
+    "key": "B2W2_messages_common_0008_0093",
+    "original": "上書き保存",
+    "translation": "上書き保存",
+    "index": 93
+  },
+  {
+    "key": "B2W2_messages_common_0008_0094",
+    "original": "[0100,0000]の　バトルビデオを\n消しても　よろしいですか？",
+    "translation": "[0100,0000]の　バトルビデオを\n消しても　よろしいですか？",
+    "index": 94
+  },
+  {
+    "key": "B2W2_messages_common_0008_0095",
+    "original": "バトルビデオをみる",
+    "translation": "バトルビデオをみる",
+    "index": 95
+  },
+  {
+    "key": "B2W2_messages_common_0008_0096",
+    "original": "バトルビデオを送る",
+    "translation": "バトルビデオを送る",
+    "index": 96
+  },
+  {
+    "key": "B2W2_messages_common_0008_0097",
+    "original": "最新３０件",
+    "translation": "最新３０件",
+    "index": 97
+  },
+  {
+    "key": "B2W2_messages_common_0008_0098",
+    "original": "詳しく探す",
+    "translation": "詳しく探す",
+    "index": 98
+  },
+  {
+    "key": "B2W2_messages_common_0008_0099",
+    "original": "ビデオナンバーで探す",
+    "translation": "ビデオナンバーで探す",
+    "index": 99
+  },
+  {
+    "key": "B2W2_messages_common_0008_0100",
+    "original": "施設で探す",
+    "translation": "施設で探す",
+    "index": 100
+  },
+  {
+    "key": "B2W2_messages_common_0008_0101",
+    "original": "ポケモンで探す",
+    "translation": "ポケモンで探す",
+    "index": 101
+  },
+  {
+    "key": "B2W2_messages_common_0008_0102",
+    "original": "同じ地域で探す",
+    "translation": "同じ地域で探す",
+    "index": 102
+  },
+  {
+    "key": "B2W2_messages_common_0008_0103",
+    "original": "ＯＫ！",
+    "translation": "ＯＫ！",
+    "index": 103
+  },
+  {
+    "key": "B2W2_messages_common_0008_0104",
+    "original": "ビデオナンバーを　入力してください",
+    "translation": "ビデオナンバーを　入力してください",
+    "index": 104
+  },
+  {
+    "key": "B2W2_messages_common_0008_0105",
+    "original": "施設を　決定してください",
+    "translation": "施設を　決定してください",
+    "index": 105
+  },
+  {
+    "key": "B2W2_messages_common_0008_0106",
+    "original": "ポケモンを　決定してください",
+    "translation": "ポケモンを　決定してください",
+    "index": 106
+  },
+  {
+    "key": "B2W2_messages_common_0008_0107",
+    "original": "条件を　入力してください",
+    "translation": "条件を　入力してください",
+    "index": 107
+  },
+  {
+    "key": "B2W2_messages_common_0008_0108",
+    "original": "条件が　入力されていません！",
+    "translation": "条件が　入力されていません！",
+    "index": 108
+  },
+  {
+    "key": "B2W2_messages_common_0008_0109",
+    "original": "バトルビデオを　探しています……",
+    "translation": "バトルビデオを　探しています……",
+    "index": 109
+  },
+  {
+    "key": "B2W2_messages_common_0008_0110",
+    "original": "あてはまる　バトルビデオが　ありません……",
+    "translation": "あてはまる　バトルビデオが　ありません……",
+    "index": 110
+  },
+  {
+    "key": "B2W2_messages_common_0008_0111",
+    "original": "バトルビデオを　送っています……",
+    "translation": "バトルビデオを　送っています……",
+    "index": 111
+  },
+  {
+    "key": "B2W2_messages_common_0008_0112",
+    "original": "バトルビデオを　送りました！",
+    "translation": "バトルビデオを　送りました！",
+    "index": 112
+  },
+  {
+    "key": "B2W2_messages_common_0008_0113",
+    "original": "[BD02]プロフィールをみる",
+    "translation": "[BD02]プロフィールをみる",
+    "index": 113
+  },
+  {
+    "key": "B2W2_messages_common_0008_0114",
+    "original": "[BD02]プロフィールをしまう",
+    "translation": "[BD02]プロフィールをしまう",
+    "index": 114
+  },
+  {
+    "key": "B2W2_messages_common_0008_0115",
+    "original": "バトルビデオ　最新３０件",
+    "translation": "バトルビデオ　最新３０件",
+    "index": 115
+  },
+  {
+    "key": "B2W2_messages_common_0008_0116",
+    "original": "条件を　入力してください",
+    "translation": "条件を　入力してください",
+    "index": 116
+  },
+  {
+    "key": "B2W2_messages_common_0008_0117",
+    "original": "なし",
+    "translation": "なし",
+    "index": 117
+  },
+  {
+    "key": "B2W2_messages_common_0008_0118",
+    "original": "検索した　バトルビデオ一覧",
+    "translation": "検索した　バトルビデオ一覧",
+    "index": 118
+  },
+  {
+    "key": "B2W2_messages_common_0008_0119",
+    "original": "同じ　バトルビデオは\n２回　送れません",
+    "translation": "同じ　バトルビデオは\n２回　送れません",
+    "index": 119
+  },
+  {
+    "key": "B2W2_messages_common_0008_0120",
+    "original": "地域を　登録していません",
+    "translation": "地域を　登録していません",
+    "index": 120
+  },
+  {
+    "key": "B2W2_messages_common_0008_0121",
+    "original": "送る　バトルビデオが　ありません",
+    "translation": "送る　バトルビデオが　ありません",
+    "index": 121
+  },
+  {
+    "key": "B2W2_messages_common_0008_0122",
+    "original": "[0201,0000]",
+    "translation": "[0201,0000]",
+    "index": 122
+  },
+  {
+    "key": "B2W2_messages_common_0008_0123",
+    "original": "通信対戦",
+    "translation": "通信対戦",
+    "index": 123
+  },
+  {
+    "key": "B2W2_messages_common_0008_0124",
+    "original": "バトルサブウェイ",
+    "translation": "バトルサブウェイ",
+    "index": 124
+  },
+  {
+    "key": "B2W2_messages_common_0008_0125",
+    "original": "住んでいる場所\n[0124,0000]",
+    "translation": "住んでいる場所\n[0124,0000]",
+    "index": 125
+  },
+  {
+    "key": "B2W2_messages_common_0008_0126",
+    "original": "[BD02]シングルトレイン",
+    "translation": "[BD02]シングルトレイン",
+    "index": 126
+  },
+  {
+    "key": "B2W2_messages_common_0008_0127",
+    "original": "[BD02]ダブルトレイン",
+    "translation": "[BD02]ダブルトレイン",
+    "index": 127
+  },
+  {
+    "key": "B2W2_messages_common_0008_0128",
+    "original": "[BD02]マルチトレイン",
+    "translation": "[BD02]マルチトレイン",
+    "index": 128
+  },
+  {
+    "key": "B2W2_messages_common_0008_0129",
+    "original": "[BD02]Ｗｉ－Ｆｉトレイン",
+    "translation": "[BD02]Ｗｉ－Ｆｉトレイン",
+    "index": 129
+  },
+  {
+    "key": "B2W2_messages_common_0008_0130",
+    "original": "[BD02]バトルサブウェイ",
+    "translation": "[BD02]バトルサブウェイ",
+    "index": 130
+  },
+  {
+    "key": "B2W2_messages_common_0008_0131",
+    "original": "[BD02]スーパーシングルトレイン",
+    "translation": "[BD02]スーパーシングルトレイン",
+    "index": 131
+  },
+  {
+    "key": "B2W2_messages_common_0008_0132",
+    "original": "[BD02]スーパーダブルトレイン",
+    "translation": "[BD02]スーパーダブルトレイン",
+    "index": 132
+  },
+  {
+    "key": "B2W2_messages_common_0008_0133",
+    "original": "[BD02]スーパーマルチトレイン",
+    "translation": "[BD02]スーパーマルチトレイン",
+    "index": 133
+  },
+  {
+    "key": "B2W2_messages_common_0008_0134",
+    "original": "みたい　成績を　選んでください",
+    "translation": "みたい　成績を　選んでください",
+    "index": 134
+  },
+  {
+    "key": "B2W2_messages_common_0008_0135",
+    "original": "前回：",
+    "translation": "前回：",
+    "index": 135
+  },
+  {
+    "key": "B2W2_messages_common_0008_0136",
+    "original": "最高：",
+    "translation": "最高：",
+    "index": 136
+  },
+  {
+    "key": "B2W2_messages_common_0008_0137",
+    "original": "[BD03,0000][0203,0000]",
+    "translation": "[BD03,0000][0203,0000]",
+    "index": 137
+  },
+  {
+    "key": "B2W2_messages_common_0008_0138",
+    "original": "[BD03,0000][0203,0000]",
+    "translation": "[BD03,0000][0203,0000]",
+    "index": 138
+  },
+  {
+    "key": "B2W2_messages_common_0008_0139",
+    "original": "連勝",
+    "translation": "連勝",
+    "index": 139
+  },
+  {
+    "key": "B2W2_messages_common_0008_0140",
+    "original": "トレーナーとマルチ",
+    "translation": "トレーナーとマルチ",
+    "index": 140
+  },
+  {
+    "key": "B2W2_messages_common_0008_0141",
+    "original": "友達とマルチ",
+    "translation": "友達とマルチ",
+    "index": 141
+  },
+  {
+    "key": "B2W2_messages_common_0008_0142",
+    "original": "ランク",
+    "translation": "ランク",
+    "index": 142
+  },
+  {
+    "key": "B2W2_messages_common_0008_0143",
+    "original": "現在の　記録",
+    "translation": "現在の　記録",
+    "index": 143
+  },
+  {
+    "key": "B2W2_messages_common_0008_0144",
+    "original": "[BD02]Ｗｉ－Ｆｉトレイン　成績",
+    "translation": "[BD02]Ｗｉ－Ｆｉトレイン　成績",
+    "index": 144
+  },
+  {
+    "key": "B2W2_messages_common_0008_0145",
+    "original": "現在：",
+    "translation": "現在：",
+    "index": 145
+  },
+  {
+    "key": "B2W2_messages_common_0008_0146",
+    "original": "[BD02][0100,0000]　の　レーティング",
+    "translation": "[BD02][0100,0000]　の　レーティング",
+    "index": 146
+  },
+  {
+    "key": "B2W2_messages_common_0008_0147",
+    "original": "[BD02]レーティングモード　成績",
+    "translation": "[BD02]レーティングモード　成績",
+    "index": 147
+  },
+  {
+    "key": "B2W2_messages_common_0008_0148",
+    "original": "[BD02]フリーモード　成績",
+    "translation": "[BD02]フリーモード　成績",
+    "index": 148
+  },
+  {
+    "key": "B2W2_messages_common_0008_0149",
+    "original": "[BD03,0000]Win",
+    "translation": "[BD03,0000]Win",
+    "index": 149
+  },
+  {
+    "key": "B2W2_messages_common_0008_0150",
+    "original": "[BD03,0000]Lose",
+    "translation": "[BD03,0000]Lose",
+    "index": 150
+  },
+  {
+    "key": "B2W2_messages_common_0008_0151",
+    "original": "[BD03,0000]シングル：",
+    "translation": "[BD03,0000]シングル：",
+    "index": 151
+  },
+  {
+    "key": "B2W2_messages_common_0008_0152",
+    "original": "[BD03,0000]ダブル：",
+    "translation": "[BD03,0000]ダブル：",
+    "index": 152
+  },
+  {
+    "key": "B2W2_messages_common_0008_0153",
+    "original": "[BD03,0000]トリプル：",
+    "translation": "[BD03,0000]トリプル：",
+    "index": 153
+  },
+  {
+    "key": "B2W2_messages_common_0008_0154",
+    "original": "[BD03,0000]ローテーション：",
+    "translation": "[BD03,0000]ローテーション：",
+    "index": 154
+  },
+  {
+    "key": "B2W2_messages_common_0008_0155",
+    "original": "[BD03,0000]シューター：",
+    "translation": "[BD03,0000]シューター：",
+    "index": 155
+  },
+  {
+    "key": "B2W2_messages_common_0008_0156",
+    "original": "[BD03,0000][0203,0000]",
+    "translation": "[BD03,0000][0203,0000]",
+    "index": 156
+  },
+  {
+    "key": "B2W2_messages_common_0008_0157",
+    "original": "[BD03,0000][0204,0000]",
+    "translation": "[BD03,0000][0204,0000]",
+    "index": 157
+  },
+  {
+    "key": "B2W2_messages_common_0008_0158",
+    "original": "[BD03,0000]Rating",
+    "translation": "[BD03,0000]Rating",
+    "index": 158
+  },
+  {
+    "key": "B2W2_messages_common_0008_0159",
+    "original": "[BD02]はい",
+    "translation": "[BD02]はい",
+    "index": 159
+  },
+  {
+    "key": "B2W2_messages_common_0008_0160",
+    "original": "[BD02]いいえ",
+    "translation": "[BD02]いいえ",
+    "index": 160
+  },
+  {
+    "key": "B2W2_messages_common_0008_0161",
+    "original": "はい",
+    "translation": "はい",
+    "index": 161
+  },
+  {
+    "key": "B2W2_messages_common_0008_0162",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 162
+  },
+  {
+    "key": "B2W2_messages_common_0008_0163",
+    "original": "Ｗｉ－Ｆｉコネクションから\n切断　しても　よろしいですか？",
+    "translation": "Ｗｉ－Ｆｉコネクションから\n切断　しても　よろしいですか？",
+    "index": 163
+  },
+  {
+    "key": "B2W2_messages_common_0008_0164",
+    "original": "コロシアム　シングル\n制限なし",
+    "translation": "コロシアム　シングル\n制限なし",
+    "index": 164
+  },
+  {
+    "key": "B2W2_messages_common_0008_0165",
+    "original": "コロシアム　シングル\nフラット",
+    "translation": "コロシアム　シングル\nフラット",
+    "index": 165
+  },
+  {
+    "key": "B2W2_messages_common_0008_0166",
+    "original": "コロシアム　シングル\n制限なし　シューターあり",
+    "translation": "コロシアム　シングル\n制限なし　シューターあり",
+    "index": 166
+  },
+  {
+    "key": "B2W2_messages_common_0008_0167",
+    "original": "コロシアム　シングル\nフラット　シューターあり",
+    "translation": "コロシアム　シングル\nフラット　シューターあり",
+    "index": 167
+  },
+  {
+    "key": "B2W2_messages_common_0008_0168",
+    "original": "コロシアム　ダブル\n制限なし",
+    "translation": "コロシアム　ダブル\n制限なし",
+    "index": 168
+  },
+  {
+    "key": "B2W2_messages_common_0008_0169",
+    "original": "コロシアム　ダブル\nフラット",
+    "translation": "コロシアム　ダブル\nフラット",
+    "index": 169
+  },
+  {
+    "key": "B2W2_messages_common_0008_0170",
+    "original": "コロシアム　ダブル\n制限なし　シューターあり",
+    "translation": "コロシアム　ダブル\n制限なし　シューターあり",
+    "index": 170
+  },
+  {
+    "key": "B2W2_messages_common_0008_0171",
+    "original": "コロシアム　ダブル\nフラット　シューターあり",
+    "translation": "コロシアム　ダブル\nフラット　シューターあり",
+    "index": 171
+  },
+  {
+    "key": "B2W2_messages_common_0008_0172",
+    "original": "コロシアム　トリプル\n制限なし",
+    "translation": "コロシアム　トリプル\n制限なし",
+    "index": 172
+  },
+  {
+    "key": "B2W2_messages_common_0008_0173",
+    "original": "コロシアム　トリプル\nフラット",
+    "translation": "コロシアム　トリプル\nフラット",
+    "index": 173
+  },
+  {
+    "key": "B2W2_messages_common_0008_0174",
+    "original": "コロシアム　トリプル\n制限なし　シューターあり",
+    "translation": "コロシアム　トリプル\n制限なし　シューターあり",
+    "index": 174
+  },
+  {
+    "key": "B2W2_messages_common_0008_0175",
+    "original": "コロシアム　トリプル\nフラット　シューターあり",
+    "translation": "コロシアム　トリプル\nフラット　シューターあり",
+    "index": 175
+  },
+  {
+    "key": "B2W2_messages_common_0008_0176",
+    "original": "コロシアム　ローテーション\n制限なし",
+    "translation": "コロシアム　ローテーション\n制限なし",
+    "index": 176
+  },
+  {
+    "key": "B2W2_messages_common_0008_0177",
+    "original": "コロシアム　ローテーション\nフラット",
+    "translation": "コロシアム　ローテーション\nフラット",
+    "index": 177
+  },
+  {
+    "key": "B2W2_messages_common_0008_0178",
+    "original": "コロシアム　ローテーション\n制限なし　シューターあり",
+    "translation": "コロシアム　ローテーション\n制限なし　シューターあり",
+    "index": 178
+  },
+  {
+    "key": "B2W2_messages_common_0008_0179",
+    "original": "コロシアム　ローテーション\nフラット　シューターあり",
+    "translation": "コロシアム　ローテーション\nフラット　シューターあり",
+    "index": 179
+  },
+  {
+    "key": "B2W2_messages_common_0008_0180",
+    "original": "コロシアム　マルチ\n制限なし",
+    "translation": "コロシアム　マルチ\n制限なし",
+    "index": 180
+  },
+  {
+    "key": "B2W2_messages_common_0008_0181",
+    "original": "コロシアム　マルチ\nフラット",
+    "translation": "コロシアム　マルチ\nフラット",
+    "index": 181
+  },
+  {
+    "key": "B2W2_messages_common_0008_0182",
+    "original": "コロシアム　マルチ\n制限なし　シューターあり",
+    "translation": "コロシアム　マルチ\n制限なし　シューターあり",
+    "index": 182
+  },
+  {
+    "key": "B2W2_messages_common_0008_0183",
+    "original": "コロシアム　マルチ\nフラット　シューターあり",
+    "translation": "コロシアム　マルチ\nフラット　シューターあり",
+    "index": 183
+  },
+  {
+    "key": "B2W2_messages_common_0008_0184",
+    "original": "バトルサブウェイ\nシングル",
+    "translation": "バトルサブウェイ\nシングル",
+    "index": 184
+  },
+  {
+    "key": "B2W2_messages_common_0008_0185",
+    "original": "バトルサブウェイ\nダブル",
+    "translation": "バトルサブウェイ\nダブル",
+    "index": 185
+  },
+  {
+    "key": "B2W2_messages_common_0008_0186",
+    "original": "バトルサブウェイ\nマルチ",
+    "translation": "バトルサブウェイ\nマルチ",
+    "index": 186
+  },
+  {
+    "key": "B2W2_messages_common_0008_0187",
+    "original": "ランダムマッチ　フリー\nシングル",
+    "translation": "ランダムマッチ　フリー\nシングル",
+    "index": 187
+  },
+  {
+    "key": "B2W2_messages_common_0008_0188",
+    "original": "ランダムマッチ　フリー\nダブル",
+    "translation": "ランダムマッチ　フリー\nダブル",
+    "index": 188
+  },
+  {
+    "key": "B2W2_messages_common_0008_0189",
+    "original": "ランダムマッチ　フリー\nトリプル",
+    "translation": "ランダムマッチ　フリー\nトリプル",
+    "index": 189
+  },
+  {
+    "key": "B2W2_messages_common_0008_0190",
+    "original": "ランダムマッチ　フリー\nローテーション",
+    "translation": "ランダムマッチ　フリー\nローテーション",
+    "index": 190
+  },
+  {
+    "key": "B2W2_messages_common_0008_0191",
+    "original": "ランダムマッチ　フリー\nシューターバトル",
+    "translation": "ランダムマッチ　フリー\nシューターバトル",
+    "index": 191
+  },
+  {
+    "key": "B2W2_messages_common_0008_0192",
+    "original": "ランダムマッチ　レーティング\nシングル",
+    "translation": "ランダムマッチ　レーティング\nシングル",
+    "index": 192
+  },
+  {
+    "key": "B2W2_messages_common_0008_0193",
+    "original": "ランダムマッチ　レーティング\nダブル",
+    "translation": "ランダムマッチ　レーティング\nダブル",
+    "index": 193
+  },
+  {
+    "key": "B2W2_messages_common_0008_0194",
+    "original": "ランダムマッチ　レーティング\nトリプル",
+    "translation": "ランダムマッチ　レーティング\nトリプル",
+    "index": 194
+  },
+  {
+    "key": "B2W2_messages_common_0008_0195",
+    "original": "ランダムマッチ　レーティング\nローテーション",
+    "translation": "ランダムマッチ　レーティング\nローテーション",
+    "index": 195
+  },
+  {
+    "key": "B2W2_messages_common_0008_0196",
+    "original": "ランダムマッチ　レーティング\nシューターバトル",
+    "translation": "ランダムマッチ　レーティング\nシューターバトル",
+    "index": 196
+  },
+  {
+    "key": "B2W2_messages_common_0008_0197",
+    "original": "大会　シングル\nシューターなし",
+    "translation": "大会　シングル\nシューターなし",
+    "index": 197
+  },
+  {
+    "key": "B2W2_messages_common_0008_0198",
+    "original": "大会　シングル\nシューターあり",
+    "translation": "大会　シングル\nシューターあり",
+    "index": 198
+  },
+  {
+    "key": "B2W2_messages_common_0008_0199",
+    "original": "大会　ダブル\nシューターなし",
+    "translation": "大会　ダブル\nシューターなし",
+    "index": 199
+  },
+  {
+    "key": "B2W2_messages_common_0008_0200",
+    "original": "大会　ダブル\nシューターあり",
+    "translation": "大会　ダブル\nシューターあり",
+    "index": 200
+  },
+  {
+    "key": "B2W2_messages_common_0008_0201",
+    "original": "大会　トリプル\nシューターなし",
+    "translation": "大会　トリプル\nシューターなし",
+    "index": 201
+  },
+  {
+    "key": "B2W2_messages_common_0008_0202",
+    "original": "大会　トリプル\nシューターあり",
+    "translation": "大会　トリプル\nシューターあり",
+    "index": 202
+  },
+  {
+    "key": "B2W2_messages_common_0008_0203",
+    "original": "大会　ローテーション\nシューターなし",
+    "translation": "大会　ローテーション\nシューターなし",
+    "index": 203
+  },
+  {
+    "key": "B2W2_messages_common_0008_0204",
+    "original": "大会　ローテーション\nシューターあり",
+    "translation": "大会　ローテーション\nシューターあり",
+    "index": 204
+  },
+  {
+    "key": "B2W2_messages_common_0008_0205",
+    "original": "０１：コロシアム　シングル\n　　　シューターなし",
+    "translation": "０１：コロシアム　シングル\n　　　シューターなし",
+    "index": 205
+  },
+  {
+    "key": "B2W2_messages_common_0008_0206",
+    "original": "０２：コロシアム　シングル\n　　　シューターあり",
+    "translation": "０２：コロシアム　シングル\n　　　シューターあり",
+    "index": 206
+  },
+  {
+    "key": "B2W2_messages_common_0008_0207",
+    "original": "０３：コロシアム　ダブル\n　　　シューターなし ",
+    "translation": "０３：コロシアム　ダブル\n　　　シューターなし ",
+    "index": 207
+  },
+  {
+    "key": "B2W2_messages_common_0008_0208",
+    "original": "０４：コロシアム　ダブル\n　　　シューターあり",
+    "translation": "０４：コロシアム　ダブル\n　　　シューターあり",
+    "index": 208
+  },
+  {
+    "key": "B2W2_messages_common_0008_0209",
+    "original": "０５：コロシアム　トリプル\n　　　シューターなし",
+    "translation": "０５：コロシアム　トリプル\n　　　シューターなし",
+    "index": 209
+  },
+  {
+    "key": "B2W2_messages_common_0008_0210",
+    "original": "０６：コロシアム　トリプル\n　　　シューターあり",
+    "translation": "０６：コロシアム　トリプル\n　　　シューターあり",
+    "index": 210
+  },
+  {
+    "key": "B2W2_messages_common_0008_0211",
+    "original": "０７：コロシアム　ローテーション\n　　　シューターなし",
+    "translation": "０７：コロシアム　ローテーション\n　　　シューターなし",
+    "index": 211
+  },
+  {
+    "key": "B2W2_messages_common_0008_0212",
+    "original": "０８：コロシアム　ローテーション\n　　　シューターあり",
+    "translation": "０８：コロシアム　ローテーション\n　　　シューターあり",
+    "index": 212
+  },
+  {
+    "key": "B2W2_messages_common_0008_0213",
+    "original": "０９：コロシアム　マルチ\n　　　シューターなし",
+    "translation": "０９：コロシアム　マルチ\n　　　シューターなし",
+    "index": 213
+  },
+  {
+    "key": "B2W2_messages_common_0008_0214",
+    "original": "１０：コロシアム　マルチ\n　　　シューターあり",
+    "translation": "１０：コロシアム　マルチ\n　　　シューターあり",
+    "index": 214
+  },
+  {
+    "key": "B2W2_messages_common_0008_0215",
+    "original": "１１：バトルサブウェイ\n　　　シングル",
+    "translation": "１１：バトルサブウェイ\n　　　シングル",
+    "index": 215
+  },
+  {
+    "key": "B2W2_messages_common_0008_0216",
+    "original": "１２：バトルサブウェイ\n　　　ダブル",
+    "translation": "１２：バトルサブウェイ\n　　　ダブル",
+    "index": 216
+  },
+  {
+    "key": "B2W2_messages_common_0008_0217",
+    "original": "１３：バトルサブウェイ\n　　　マルチ",
+    "translation": "１３：バトルサブウェイ\n　　　マルチ",
+    "index": 217
+  },
+  {
+    "key": "B2W2_messages_common_0008_0218",
+    "original": "１４：ランダムマッチ\n　　　シングル",
+    "translation": "１４：ランダムマッチ\n　　　シングル",
+    "index": 218
+  },
+  {
+    "key": "B2W2_messages_common_0008_0219",
+    "original": "１５：ランダムマッチ\n　　　ダブル",
+    "translation": "１５：ランダムマッチ\n　　　ダブル",
+    "index": 219
+  },
+  {
+    "key": "B2W2_messages_common_0008_0220",
+    "original": "１６：ランダムマッチ\n　　　トリプル",
+    "translation": "１６：ランダムマッチ\n　　　トリプル",
+    "index": 220
+  },
+  {
+    "key": "B2W2_messages_common_0008_0221",
+    "original": "１７：ランダムマッチ\n　　　ローテーション",
+    "translation": "１７：ランダムマッチ\n　　　ローテーション",
+    "index": 221
+  },
+  {
+    "key": "B2W2_messages_common_0008_0222",
+    "original": "１８：ランダムマッチ\n　　　シューターバトル",
+    "translation": "１８：ランダムマッチ\n　　　シューターバトル",
+    "index": 222
+  },
+  {
+    "key": "B2W2_messages_common_0008_0223",
+    "original": "１９：バトル大会\n",
+    "translation": "１９：バトル大会\n",
+    "index": 223
+  },
+  {
+    "key": "B2W2_messages_common_0008_0224",
+    "original": "２０：バトルキャッスル\n　　　マルチ",
+    "translation": "２０：バトルキャッスル\n　　　マルチ",
+    "index": 224
+  },
+  {
+    "key": "B2W2_messages_common_0008_0225",
+    "original": "２１：バトルルーレット\n　　　シングル",
+    "translation": "２１：バトルルーレット\n　　　シングル",
+    "index": 225
+  },
+  {
+    "key": "B2W2_messages_common_0008_0226",
+    "original": "２２：バトルルーレット\n　　　ダブル",
+    "translation": "２２：バトルルーレット\n　　　ダブル",
+    "index": 226
+  },
+  {
+    "key": "B2W2_messages_common_0008_0227",
+    "original": "２３：バトルルーレット\n　　　マルチ",
+    "translation": "２３：バトルルーレット\n　　　マルチ",
+    "index": 227
+  },
+  {
+    "key": "B2W2_messages_common_0008_0228",
+    "original": "[BD02]TOUCH HERE!",
+    "translation": "[BD02]TOUCH HERE!",
+    "index": 228
+  },
+  {
+    "key": "B2W2_messages_common_0008_0229",
+    "original": "Ｗｉ－Ｆｉコネクション　から\n切断しても　よろしいですか？",
+    "translation": "Ｗｉ－Ｆｉコネクション　から\n切断しても　よろしいですか？",
+    "index": 229
+  },
+  {
+    "key": "B2W2_messages_common_0008_0230",
+    "original": "　",
+    "translation": "　",
+    "index": 230
+  },
+  {
+    "key": "B2W2_messages_common_0008_0231",
+    "original": "認証エラーで\n接続　できませんでした",
+    "translation": "認証エラーで\n接続　できませんでした",
+    "index": 231
+  },
+  {
+    "key": "B2W2_messages_common_0008_0232",
+    "original": "すでに　登録されています",
+    "translation": "すでに　登録されています",
+    "index": 232
+  },
+  {
+    "key": "B2W2_messages_common_0008_0233",
+    "original": "ミュージカルショットの　内容に\n問題が　あるようです",
+    "translation": "ミュージカルショットの　内容に\n問題が　あるようです",
+    "index": 233
+  },
+  {
+    "key": "B2W2_messages_common_0008_0234",
+    "original": "ミュージカルショットの　ポケモンに\n問題が　あるようです",
+    "translation": "ミュージカルショットの　ポケモンに\n問題が　あるようです",
+    "index": 234
+  },
+  {
+    "key": "B2W2_messages_common_0008_0235",
+    "original": "プロフィールの　内容に\n問題が　あるようです",
+    "translation": "プロフィールの　内容に\n問題が　あるようです",
+    "index": 235
+  },
+  {
+    "key": "B2W2_messages_common_0008_0236",
+    "original": "エラーが　発生しました",
+    "translation": "エラーが　発生しました",
+    "index": 236
+  },
+  {
+    "key": "B2W2_messages_common_0008_0237",
+    "original": "　",
+    "translation": "　",
+    "index": 237
+  },
+  {
+    "key": "B2W2_messages_common_0008_0238",
+    "original": "認証エラーで\n接続　できませんでした",
+    "translation": "認証エラーで\n接続　できませんでした",
+    "index": 238
+  },
+  {
+    "key": "B2W2_messages_common_0008_0239",
+    "original": "選んだ　ポケモンに\n問題が　あるようです",
+    "translation": "選んだ　ポケモンに\n問題が　あるようです",
+    "index": 239
+  },
+  {
+    "key": "B2W2_messages_common_0008_0240",
+    "original": "エラーが　発生しました",
+    "translation": "エラーが　発生しました",
+    "index": 240
+  },
+  {
+    "key": "B2W2_messages_common_0008_0241",
+    "original": "　",
+    "translation": "　",
+    "index": 241
+  },
+  {
+    "key": "B2W2_messages_common_0008_0242",
+    "original": "ユーザー認証エラーです\nすこし　待ってから　接続してください",
+    "translation": "ユーザー認証エラーです\nすこし　待ってから　接続してください",
+    "index": 242
+  },
+  {
+    "key": "B2W2_messages_common_0008_0243",
+    "original": "すでに　登録されています",
+    "translation": "すでに　登録されています",
+    "index": 243
+  },
+  {
+    "key": "B2W2_messages_common_0008_0244",
+    "original": "ミュージカルショットの　内容に\n問題が　あるようです",
+    "translation": "ミュージカルショットの　内容に\n問題が　あるようです",
+    "index": 244
+  },
+  {
+    "key": "B2W2_messages_common_0008_0245",
+    "original": "プロフィールの　内容に\n問題が　あるようです",
+    "translation": "プロフィールの　内容に\n問題が　あるようです",
+    "index": 245
+  },
+  {
+    "key": "B2W2_messages_common_0008_0246",
+    "original": "あなたの　チームに\n問題が　あるようです",
+    "translation": "あなたの　チームに\n問題が　あるようです",
+    "index": 246
+  },
+  {
+    "key": "B2W2_messages_common_0008_0247",
+    "original": "エラーが　発生しました",
+    "translation": "エラーが　発生しました",
+    "index": 247
+  },
+  {
+    "key": "B2W2_messages_common_0008_0248",
+    "original": "　",
+    "translation": "　",
+    "index": 248
+  },
+  {
+    "key": "B2W2_messages_common_0008_0249",
+    "original": "ユーザー認証エラーです\nすこし　待ってから　接続してください",
+    "translation": "ユーザー認証エラーです\nすこし　待ってから　接続してください",
+    "index": 249
+  },
+  {
+    "key": "B2W2_messages_common_0008_0250",
+    "original": "あなたの　チームに\n問題が　あるようです",
+    "translation": "あなたの　チームに\n問題が　あるようです",
+    "index": 250
+  },
+  {
+    "key": "B2W2_messages_common_0008_0251",
+    "original": "エラーが　発生しました",
+    "translation": "エラーが　発生しました",
+    "index": 251
+  },
+  {
+    "key": "B2W2_messages_common_0008_0252",
+    "original": "　",
+    "translation": "　",
+    "index": 252
+  },
+  {
+    "key": "B2W2_messages_common_0008_0253",
+    "original": "ユーザー認証エラーです\nすこし　待ってから　接続してください",
+    "translation": "ユーザー認証エラーです\nすこし　待ってから　接続してください",
+    "index": 253
+  },
+  {
+    "key": "B2W2_messages_common_0008_0254",
+    "original": "エラーが　発生しました",
+    "translation": "エラーが　発生しました",
+    "index": 254
+  },
+  {
+    "key": "B2W2_messages_common_0008_0255",
+    "original": "　",
+    "translation": "　",
+    "index": 255
+  },
+  {
+    "key": "B2W2_messages_common_0008_0256",
+    "original": "ユーザー認証エラーが　発生しました\n再度時間を　おいて　接続してください",
+    "translation": "ユーザー認証エラーが　発生しました\n再度時間を　おいて　接続してください",
+    "index": 256
+  },
+  {
+    "key": "B2W2_messages_common_0008_0257",
+    "original": "ランキングの　受け取りに\n失敗しました",
+    "translation": "ランキングの　受け取りに\n失敗しました",
+    "index": 257
+  },
+  {
+    "key": "B2W2_messages_common_0008_0258",
+    "original": "あなたの　ランキングの　成績に\n問題が　あるようです",
+    "translation": "あなたの　ランキングの　成績に\n問題が　あるようです",
+    "index": 258
+  },
+  {
+    "key": "B2W2_messages_common_0008_0259",
+    "original": "プロフィールに\n問題が　あるようです",
+    "translation": "プロフィールに\n問題が　あるようです",
+    "index": 259
+  },
+  {
+    "key": "B2W2_messages_common_0008_0260",
+    "original": "エラーが　発生しました",
+    "translation": "エラーが　発生しました",
+    "index": 260
+  },
+  {
+    "key": "B2W2_messages_common_0008_0261",
+    "original": "　",
+    "translation": "　",
+    "index": 261
+  },
+  {
+    "key": "B2W2_messages_common_0008_0262",
+    "original": "認証エラーで\n接続　できませんでした",
+    "translation": "認証エラーで\n接続　できませんでした",
+    "index": 262
+  },
+  {
+    "key": "B2W2_messages_common_0008_0263",
+    "original": "すでに　登録されています",
+    "translation": "すでに　登録されています",
+    "index": 263
+  },
+  {
+    "key": "B2W2_messages_common_0008_0264",
+    "original": "バトルビデオの　内容に\n問題が　あるようです",
+    "translation": "バトルビデオの　内容に\n問題が　あるようです",
+    "index": 264
+  },
+  {
+    "key": "B2W2_messages_common_0008_0265",
+    "original": "バトルビデオの　内容に\n問題が　あるようです",
+    "translation": "バトルビデオの　内容に\n問題が　あるようです",
+    "index": 265
+  },
+  {
+    "key": "B2W2_messages_common_0008_0266",
+    "original": "プロフィールに\n問題が　あるようです",
+    "translation": "プロフィールに\n問題が　あるようです",
+    "index": 266
+  },
+  {
+    "key": "B2W2_messages_common_0008_0267",
+    "original": "バトルビデオの　ポケモンに\n問題が　あるようです",
+    "translation": "バトルビデオの　ポケモンに\n問題が　あるようです",
+    "index": 267
+  },
+  {
+    "key": "B2W2_messages_common_0008_0268",
+    "original": "エラーが　発生しました",
+    "translation": "エラーが　発生しました",
+    "index": 268
+  },
+  {
+    "key": "B2W2_messages_common_0008_0269",
+    "original": "　",
+    "translation": "　",
+    "index": 269
+  },
+  {
+    "key": "B2W2_messages_common_0008_0270",
+    "original": "認証エラーで\n接続　できませんでした",
+    "translation": "認証エラーで\n接続　できませんでした",
+    "index": 270
+  },
+  {
+    "key": "B2W2_messages_common_0008_0271",
+    "original": "検索内容に\n問題が　あるようです",
+    "translation": "検索内容に\n問題が　あるようです",
+    "index": 271
+  },
+  {
+    "key": "B2W2_messages_common_0008_0272",
+    "original": "検索内容に\n問題が　あるようです",
+    "translation": "検索内容に\n問題が　あるようです",
+    "index": 272
+  },
+  {
+    "key": "B2W2_messages_common_0008_0273",
+    "original": "検索　できませんでした",
+    "translation": "検索　できませんでした",
+    "index": 273
+  },
+  {
+    "key": "B2W2_messages_common_0008_0274",
+    "original": "　",
+    "translation": "　",
+    "index": 274
+  },
+  {
+    "key": "B2W2_messages_common_0008_0275",
+    "original": "認証エラーで\n接続　できませんでした",
+    "translation": "認証エラーで\n接続　できませんでした",
+    "index": 275
+  },
+  {
+    "key": "B2W2_messages_common_0008_0276",
+    "original": "あてはまる　バトルビデオが　ありません……",
+    "translation": "あてはまる　バトルビデオが　ありません……",
+    "index": 276
+  },
+  {
+    "key": "B2W2_messages_common_0008_0277",
+    "original": "この　バトルビデオは\nみることが　できません",
+    "translation": "この　バトルビデオは\nみることが　できません",
+    "index": 277
+  },
+  {
+    "key": "B2W2_messages_common_0008_0278",
+    "original": "バトルビデオの　受け取りに\n失敗　しました",
+    "translation": "バトルビデオの　受け取りに\n失敗　しました",
+    "index": 278
+  },
+  {
+    "key": "B2W2_messages_common_0008_0279",
+    "original": "　",
+    "translation": "　",
+    "index": 279
+  },
+  {
+    "key": "B2W2_messages_common_0008_0280",
+    "original": "　",
+    "translation": "　",
+    "index": 280
+  },
+  {
+    "key": "B2W2_messages_common_0008_0281",
+    "original": "　",
+    "translation": "　",
+    "index": 281
+  },
+  {
+    "key": "B2W2_messages_common_0008_0282",
+    "original": "　",
+    "translation": "　",
+    "index": 282
+  },
+  {
+    "key": "B2W2_messages_common_0008_0283",
+    "original": "　",
+    "translation": "　",
+    "index": 283
+  },
+  {
+    "key": "B2W2_messages_common_0008_0284",
+    "original": "エラーが　発生しました\nエラー１０６０１",
+    "translation": "エラーが　発生しました\nエラー１０６０１",
+    "index": 284
+  },
+  {
+    "key": "B2W2_messages_common_0008_0285",
+    "original": "エラーが　発生しました\nエラー１０６０２",
+    "translation": "エラーが　発生しました\nエラー１０６０２",
+    "index": 285
+  },
+  {
+    "key": "B2W2_messages_common_0008_0286",
+    "original": "エラーが　発生しました\nエラー１０６０３",
+    "translation": "エラーが　発生しました\nエラー１０６０３",
+    "index": 286
+  },
+  {
+    "key": "B2W2_messages_common_0008_0287",
+    "original": "エラーが　発生しました\nエラー１０６０４",
+    "translation": "エラーが　発生しました\nエラー１０６０４",
+    "index": 287
+  },
+  {
+    "key": "B2W2_messages_common_0008_0288",
+    "original": "接続に　失敗しました\nエラー１０６０５",
+    "translation": "接続に　失敗しました\nエラー１０６０５",
+    "index": 288
+  },
+  {
+    "key": "B2W2_messages_common_0008_0289",
+    "original": "エラーが　発生しました\nエラー１０６０６",
+    "translation": "エラーが　発生しました\nエラー１０６０６",
+    "index": 289
+  },
+  {
+    "key": "B2W2_messages_common_0008_0290",
+    "original": "接続に　失敗しました\nエラー１０６０７",
+    "translation": "接続に　失敗しました\nエラー１０６０７",
+    "index": 290
+  },
+  {
+    "key": "B2W2_messages_common_0008_0291",
+    "original": "エラーが　発生しました\nエラー１０６０８",
+    "translation": "エラーが　発生しました\nエラー１０６０８",
+    "index": 291
+  },
+  {
+    "key": "B2W2_messages_common_0008_0292",
+    "original": "エラーが　発生しました\nエラー１０６０９",
+    "translation": "エラーが　発生しました\nエラー１０６０９",
+    "index": 292
+  },
+  {
+    "key": "B2W2_messages_common_0008_0293",
+    "original": "応答が　ありません\nエラー１０６１０",
+    "translation": "応答が　ありません\nエラー１０６１０",
+    "index": 293
+  },
+  {
+    "key": "B2W2_messages_common_0008_0294",
+    "original": "応答が　ありません\nエラー１０６１１",
+    "translation": "応答が　ありません\nエラー１０６１１",
+    "index": 294
+  },
+  {
+    "key": "B2W2_messages_common_0008_0295",
+    "original": "応答が　ありません\nエラー１０６１２",
+    "translation": "応答が　ありません\nエラー１０６１２",
+    "index": 295
+  },
+  {
+    "key": "B2W2_messages_common_0008_0296",
+    "original": "通信が　中断されました\nエラー１０６１３",
+    "translation": "通信が　中断されました\nエラー１０６１３",
+    "index": 296
+  },
+  {
+    "key": "B2W2_messages_common_0008_0297",
+    "original": "接続に　失敗しました\nエラー１０６１４",
+    "translation": "接続に　失敗しました\nエラー１０６１４",
+    "index": 297
+  },
+  {
+    "key": "B2W2_messages_common_0008_0298",
+    "original": "　",
+    "translation": "　",
+    "index": 298
+  },
+  {
+    "key": "B2W2_messages_common_0008_0299",
+    "original": "　",
+    "translation": "　",
+    "index": 299
+  },
+  {
+    "key": "B2W2_messages_common_0008_0300",
+    "original": "　",
+    "translation": "　",
+    "index": 300
+  },
+  {
+    "key": "B2W2_messages_common_0008_0301",
+    "original": "　",
+    "translation": "　",
+    "index": 301
+  },
+  {
+    "key": "B2W2_messages_common_0008_0302",
+    "original": "　",
+    "translation": "　",
+    "index": 302
+  },
+  {
+    "key": "B2W2_messages_common_0008_0303",
+    "original": "　",
+    "translation": "　",
+    "index": 303
+  },
+  {
+    "key": "B2W2_messages_common_0008_0304",
+    "original": "　",
+    "translation": "　",
+    "index": 304
+  },
+  {
+    "key": "B2W2_messages_common_0008_0305",
+    "original": "サーバーとの　接続が　中断しました",
+    "translation": "サーバーとの　接続が　中断しました",
+    "index": 305
+  },
+  {
+    "key": "B2W2_messages_common_0008_0306",
+    "original": "　",
+    "translation": "　",
+    "index": 306
+  },
+  {
+    "key": "B2W2_messages_common_0008_0307",
+    "original": "　",
+    "translation": "　",
+    "index": 307
+  },
+  {
+    "key": "B2W2_messages_common_0008_0308",
+    "original": "記録が　ありません",
+    "translation": "記録が　ありません",
+    "index": 308
+  },
+  {
+    "key": "B2W2_messages_common_0008_0309",
+    "original": "ボックスを　選んでください",
+    "translation": "ボックスを　選んでください",
+    "index": 309
+  },
+  {
+    "key": "B2W2_messages_common_0008_0310",
+    "original": "空の　ボックスは　送れません！",
+    "translation": "空の　ボックスは　送れません！",
+    "index": 310
+  },
+  {
+    "key": "B2W2_messages_common_0008_0311",
+    "original": "どの　コーナーに　送りますか？",
+    "translation": "どの　コーナーに　送りますか？",
+    "index": 311
+  },
+  {
+    "key": "B2W2_messages_common_0008_0312",
+    "original": "ボックスは　１度に\n１つしか　送れません",
+    "translation": "ボックスは　１度に\n１つしか　送れません",
+    "index": 312
+  },
+  {
+    "key": "B2W2_messages_common_0008_0313",
+    "original": "同じ　ボックスは　送れません",
+    "translation": "同じ　ボックスは　送れません",
+    "index": 313
+  },
+  {
+    "key": "B2W2_messages_common_0008_0314",
+    "original": "どの　コーナーを　みますか？",
+    "translation": "どの　コーナーを　みますか？",
+    "index": 314
+  },
+  {
+    "key": "B2W2_messages_common_0008_0315",
+    "original": "記録を　消せませんでした……",
+    "translation": "記録を　消せませんでした……",
+    "index": 315
+  },
+  {
+    "key": "B2W2_messages_common_0008_0316",
+    "original": "同じバトルビデオは　保存できません",
+    "translation": "同じバトルビデオは　保存できません",
+    "index": 316
+  },
+  {
+    "key": "B2W2_messages_common_0008_0317",
+    "original": "保存しています……",
+    "translation": "保存しています……",
+    "index": 317
+  },
+  {
+    "key": "B2W2_messages_common_0008_0318",
+    "original": "ランキングを　受け取っています……",
+    "translation": "ランキングを　受け取っています……",
+    "index": 318
+  },
+  {
+    "key": "B2W2_messages_common_0008_0319",
+    "original": "保存情報を　送っています……",
+    "translation": "保存情報を　送っています……",
+    "index": 319
+  },
+  {
+    "key": "B2W2_messages_common_0008_0320",
+    "original": "保存が　終わりました！",
+    "translation": "保存が　終わりました！",
+    "index": 320
+  },
+  {
+    "key": "B2W2_messages_common_0008_0321",
+    "original": "[0100,0000]の　バトルビデオを\n消しても　よろしいですか？",
+    "translation": "[0100,0000]の　バトルビデオを\n消しても　よろしいですか？",
+    "index": 321
+  },
+  {
+    "key": "B2W2_messages_common_0008_0322",
+    "original": "本当に　消しても　いいですか？",
+    "translation": "本当に　消しても　いいですか？",
+    "index": 322
+  },
+  {
+    "key": "B2W2_messages_common_0008_0323",
+    "original": "記録を　消しています……\n電源を　切らないでください",
+    "translation": "記録を　消しています……\n電源を　切らないでください",
+    "index": 323
+  },
+  {
+    "key": "B2W2_messages_common_0008_0324",
+    "original": "記録を　消しました！",
+    "translation": "記録を　消しました！",
+    "index": 324
+  },
+  {
+    "key": "B2W2_messages_common_0008_0325",
+    "original": "ミュージカルショットを　送っています……",
+    "translation": "ミュージカルショットを　送っています……",
+    "index": 325
+  },
+  {
+    "key": "B2W2_messages_common_0008_0326",
+    "original": "ミュージカルショットを　受け取っています……",
+    "translation": "ミュージカルショットを　受け取っています……",
+    "index": 326
+  },
+  {
+    "key": "B2W2_messages_common_0008_0327",
+    "original": "ボックスショットを　送っています……",
+    "translation": "ボックスショットを　送っています……",
+    "index": 327
+  },
+  {
+    "key": "B2W2_messages_common_0008_0328",
+    "original": "ボックスショットを　受け取っています……",
+    "translation": "ボックスショットを　受け取っています……",
+    "index": 328
+  },
+  {
+    "key": "B2W2_messages_common_0008_0329",
+    "original": "送る　写真が　ありません\nポケモンミュージカルに　参加しよう！",
+    "translation": "送る　写真が　ありません\nポケモンミュージカルに　参加しよう！",
+    "index": 329
+  },
+  {
+    "key": "B2W2_messages_common_0008_0330",
+    "original": "同じ　写真は\n２回　送れません",
+    "translation": "同じ　写真は\n２回　送れません",
+    "index": 330
+  },
+  {
+    "key": "B2W2_messages_common_0008_0331",
+    "original": "バトルビデオを　受け取っています……",
+    "translation": "バトルビデオを　受け取っています……",
+    "index": 331
+  },
+  {
+    "key": "B2W2_messages_common_0008_0332",
+    "original": "あてはまる　写真が　ありません……",
+    "translation": "あてはまる　写真が　ありません……",
+    "index": 332
+  },
+  {
+    "key": "B2W2_messages_common_0008_0333",
+    "original": "あてはまる　ミュージカルショットが\nありません……",
+    "translation": "あてはまる　ミュージカルショットが\nありません……",
+    "index": 333
+  },
+  {
+    "key": "B2W2_messages_common_0008_0334",
+    "original": "バトルビデオを　送りました\nビデオナンバー：[0201,0000]－[0204,0001]－[0204,0002]\n",
+    "translation": "バトルビデオを　送りました\nビデオナンバー：[0201,0000]－[0204,0001]－[0204,0002]\n",
+    "index": 334
+  },
+  {
+    "key": "B2W2_messages_common_0008_0335",
+    "original": "バトルビデオを　みる　前に\nレポートを　書きます",
+    "translation": "バトルビデオを　みる　前に\nレポートを　書きます",
+    "index": 335
+  },
+  {
+    "key": "B2W2_messages_common_0008_0336",
+    "original": "記録を　消しています……\nレポートを　たくさん　書いています……",
+    "translation": "記録を　消しています……\nレポートを　たくさん　書いています……",
+    "index": 336
+  },
+  {
+    "key": "B2W2_messages_common_0008_0337",
+    "original": "レポートを　たくさん　書いています……",
+    "translation": "レポートを　たくさん　書いています……",
+    "index": 337
+  },
+  {
+    "key": "B2W2_messages_common_0008_0338",
+    "original": "レポートを　書いています……\n電源を　切らないでください",
+    "translation": "レポートを　書いています……\n電源を　切らないでください",
+    "index": 338
+  },
+  {
+    "key": "B2W2_messages_common_0008_0339",
+    "original": "ランキングが　ありません……",
+    "translation": "ランキングが　ありません……",
+    "index": 339
+  },
+  {
+    "key": "B2W2_messages_common_0008_0340",
+    "original": "バトルビデオを　送りますか？",
+    "translation": "バトルビデオを　送りますか？",
+    "index": 340
+  },
+  {
+    "key": "B2W2_messages_common_0008_0341",
+    "original": "",
+    "translation": "",
+    "index": 341
+  },
+  {
+    "key": "B2W2_messages_common_0008_0342",
+    "original": "　",
+    "translation": "　",
+    "index": 342
+  },
+  {
+    "key": "B2W2_messages_common_0008_0343",
+    "original": "　",
+    "translation": "　",
+    "index": 343
+  },
+  {
+    "key": "B2W2_messages_common_0008_0344",
+    "original": "　",
+    "translation": "　",
+    "index": 344
+  },
+  {
+    "key": "B2W2_messages_common_0008_0345",
+    "original": "",
+    "translation": "",
+    "index": 345
+  },
+  {
+    "key": "B2W2_messages_common_0008_0346",
+    "original": "　",
+    "translation": "　",
+    "index": 346
+  },
+  {
+    "key": "B2W2_messages_common_0008_0347",
+    "original": "　",
+    "translation": "　",
+    "index": 347
+  },
+  {
+    "key": "B2W2_messages_common_0008_0348",
+    "original": "　",
+    "translation": "　",
+    "index": 348
+  },
+  {
+    "key": "B2W2_messages_common_0008_0349",
+    "original": "だいすきボックス　最新２０件",
+    "translation": "だいすきボックス　最新２０件",
+    "index": 349
+  },
+  {
+    "key": "B2W2_messages_common_0008_0350",
+    "original": "かっこいいボックス　最新２０件",
+    "translation": "かっこいいボックス　最新２０件",
+    "index": 350
+  },
+  {
+    "key": "B2W2_messages_common_0008_0351",
+    "original": "かわいいボックス　最新２０件",
+    "translation": "かわいいボックス　最新２０件",
+    "index": 351
+  },
+  {
+    "key": "B2W2_messages_common_0008_0352",
+    "original": "おすすめボックス　最新２０件",
+    "translation": "おすすめボックス　最新２０件",
+    "index": 352
+  },
+  {
+    "key": "B2W2_messages_common_0008_0353",
+    "original": "おもしろいボックス　最新２０件",
+    "translation": "おもしろいボックス　最新２０件",
+    "index": 353
+  },
+  {
+    "key": "B2W2_messages_common_0008_0354",
+    "original": "こだわりボックス　最新２０件",
+    "translation": "こだわりボックス　最新２０件",
+    "index": 354
+  },
+  {
+    "key": "B2W2_messages_common_0008_0355",
+    "original": "じゅくがえり　おとこ",
+    "translation": "じゅくがえり　おとこ",
+    "index": 355
+  },
+  {
+    "key": "B2W2_messages_common_0008_0356",
+    "original": "むしとりしょうねん",
+    "translation": "むしとりしょうねん",
+    "index": 356
+  },
+  {
+    "key": "B2W2_messages_common_0008_0357",
+    "original": "エリートトレーナー　おとこ",
+    "translation": "エリートトレーナー　おとこ",
+    "index": 357
+  },
+  {
+    "key": "B2W2_messages_common_0008_0358",
+    "original": "スキンヘッズ",
+    "translation": "スキンヘッズ",
+    "index": 358
+  },
+  {
+    "key": "B2W2_messages_common_0008_0359",
+    "original": "いせきマニア",
+    "translation": "いせきマニア",
+    "index": 359
+  },
+  {
+    "key": "B2W2_messages_common_0008_0360",
+    "original": "カラテおう",
+    "translation": "カラテおう",
+    "index": 360
+  },
+  {
+    "key": "B2W2_messages_common_0008_0361",
+    "original": "おぼっちゃま",
+    "translation": "おぼっちゃま",
+    "index": 361
+  },
+  {
+    "key": "B2W2_messages_common_0008_0362",
+    "original": "サイキッカー　おとこ",
+    "translation": "サイキッカー　おとこ",
+    "index": 362
+  },
+  {
+    "key": "B2W2_messages_common_0008_0363",
+    "original": "ミニスカート",
+    "translation": "ミニスカート",
+    "index": 363
+  },
+  {
+    "key": "B2W2_messages_common_0008_0364",
+    "original": "バトルガール",
+    "translation": "バトルガール",
+    "index": 364
+  },
+  {
+    "key": "B2W2_messages_common_0008_0365",
+    "original": "おとなのおねえさん",
+    "translation": "おとなのおねえさん",
+    "index": 365
+  },
+  {
+    "key": "B2W2_messages_common_0008_0366",
+    "original": "エリートトレーナー　おんな",
+    "translation": "エリートトレーナー　おんな",
+    "index": 366
+  },
+  {
+    "key": "B2W2_messages_common_0008_0367",
+    "original": "アイドル",
+    "translation": "アイドル",
+    "index": 367
+  },
+  {
+    "key": "B2W2_messages_common_0008_0368",
+    "original": "マダム",
+    "translation": "マダム",
+    "index": 368
+  },
+  {
+    "key": "B2W2_messages_common_0008_0369",
+    "original": "カウガール",
+    "translation": "カウガール",
+    "index": 369
+  },
+  {
+    "key": "B2W2_messages_common_0008_0370",
+    "original": "おじょうさま",
+    "translation": "おじょうさま",
+    "index": 370
+  },
+  {
+    "key": "B2W2_messages_common_0008_0371",
+    "original": "ブラック．",
+    "translation": "ブラック．",
+    "index": 371
+  }
+]

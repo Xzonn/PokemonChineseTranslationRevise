@@ -116,7 +116,7 @@
   {
     "key": "BW_messages_script_0314_0019",
     "original": "バトルボックス",
-    "translation": "对战盒子",
+    "translation": "对战盒",
     "index": 19
   },
   {
@@ -152,7 +152,7 @@
   {
     "key": "BW_messages_script_0314_0025",
     "original": "てもちとは　べつに　たいせんでつかう\nポケモンを　とうろく　できます",
-    "translation": "可以登录与同行宝可梦不同的\n在战斗中使用的宝可梦。",
+    "translation": "可以另行登录用于对战的宝可梦，\n与随身携带的宝可梦分开。",
     "index": 25
   },
   {
@@ -212,13 +212,13 @@
   {
     "key": "BW_messages_script_0314_0035",
     "original": "はじめて　クリア　したときの\nメンバーを　みることが　できます",
-    "translation": "可以查看初次通关时的成员。",
+    "translation": "查看第一次通关时的\n成员。",
     "index": 35
   },
   {
     "key": "BW_messages_script_0314_0036",
     "original": "でんどういり　したときの\nメンバーを　みることが　できます",
-    "translation": "查看第一次进入殿堂时的\n成员。",
+    "translation": "查看登入名人堂时的\n成员。",
     "index": 36
   },
   {

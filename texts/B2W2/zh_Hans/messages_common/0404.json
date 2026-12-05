@@ -50,7 +50,7 @@
   {
     "key": "B2W2_messages_common_0404_0008",
     "original": "ほぞんした　トーナメント",
-    "translation": "保存了的锦标赛",
+    "translation": "已保存的锦标赛",
     "index": 8
   },
   {
@@ -68,7 +68,7 @@
   {
     "key": "B2W2_messages_common_0404_0011",
     "original": "もたせられない　わざ",
-    "translation": "不能参与的招式",
+    "translation": "不能使用的招式",
     "index": 11
   },
   {
@@ -176,7 +176,7 @@
   {
     "key": "B2W2_messages_common_0404_0029",
     "original": "[013B,0000]　を\nけしても　いいですか？",
-    "translation": "删除[013B,0000]\n没关系吗？",
+    "translation": "要删除\n[013B,0000]吗？",
     "index": 29
   },
   {
@@ -194,7 +194,7 @@
   {
     "key": "B2W2_messages_common_0404_0032",
     "original": "[013B,0000]　を\nほんとうに　けしても　いいですか？",
-    "translation": "删除[013B,0000]\n真的没关系吗？",
+    "translation": "真的要删除\n[013B,0000]吗？",
     "index": 32
   },
   {
@@ -236,7 +236,7 @@
   {
     "key": "B2W2_messages_common_0404_0039",
     "original": "[013B,0000]　を\nどうしますか？",
-    "translation": "要拿[013B,0000]\n做什么？",
+    "translation": "要如何处理\n[013B,0000]？",
     "index": 39
   },
   {

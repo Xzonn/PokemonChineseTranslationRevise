@@ -14,19 +14,19 @@
   {
     "key": "BW_messages_common_0033_0002",
     "original": "ほかの　さんかしゃの\nドレスアップを まっています",
-    "translation": "正在等待\n其他参加成员的装饰。",
+    "translation": "正在等待\n其他参加者完成装扮。",
     "index": 2
   },
   {
     "key": "BW_messages_common_0033_0003",
     "original": "[010A,0000]\n[0131,0001]に　にあう　グッズです",
-    "translation": "[010A,0000]是\n和[0131,0001]很搭配的物品。",
+    "translation": "[010A,0000]是\n适合[0131,0001]的饰品。",
     "index": 3
   },
   {
     "key": "BW_messages_common_0033_0004",
     "original": "[0131,0000]に　にあう　グッズを\nせんとうに　ならびかえました",
-    "translation": "按适合[0131,0000]的程度，\n将装饰重新排序。",
+    "translation": "已将适合[0131,0000]的饰品\n排到列表最前面。",
     "index": 4
   },
   {
@@ -38,7 +38,7 @@
   {
     "key": "BW_messages_common_0033_0006",
     "original": "リストから　グッズを　ひきだして\nポケモンに　つけることが　できます",
-    "translation": "从列表里选择物品之后，\n就可以装饰在宝可梦身上了。",
+    "translation": "从列表中拖出饰品，\n就能给宝可梦穿戴了。",
     "index": 6
   }
 ]

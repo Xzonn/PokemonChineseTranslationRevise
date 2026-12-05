@@ -1,0 +1,3362 @@
+[
+  {
+    "key": "BW_messages_common_0203_0000",
+    "original": "―\n―\n―\n―\n―",
+    "translation": "―\n―\n―\n―\n―",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0203_0001",
+    "original": "長い　しっぽや　手などを　使って\n相手を　はたいて　攻撃する。\n",
+    "translation": "長い　しっぽや　手などを　使って\n相手を　はたいて　攻撃する。\n",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0203_0002",
+    "original": "鋭い　チョップで\n相手を　たたいて　攻撃する。　\n急所に　当たりやすい。",
+    "translation": "鋭い　チョップで\n相手を　たたいて　攻撃する。　\n急所に　当たりやすい。",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0203_0003",
+    "original": "おうふく　ビンタで\n相手を　たたいて　攻撃する。\n２ー５回の　あいだ　連続で　だす。",
+    "translation": "おうふく　ビンタで\n相手を　たたいて　攻撃する。\n２ー５回の　あいだ　連続で　だす。",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0203_0004",
+    "original": "どとうの　パンチで\n相手を　なぐりつけて　攻撃する。\n２ー５回の　あいだ　連続で　だす。",
+    "translation": "どとうの　パンチで\n相手を　なぐりつけて　攻撃する。\n２ー５回の　あいだ　連続で　だす。",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0203_0005",
+    "original": "力を　こめた　パンチで\n相手を　攻撃する。\n",
+    "translation": "力を　こめた　パンチで\n相手を　攻撃する。\n",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0203_0006",
+    "original": "相手の　体に\n小判を　投げつけて　攻撃する。\n戦闘の　あとで　お金が　もらえる。",
+    "translation": "相手の　体に\n小判を　投げつけて　攻撃する。\n戦闘の　あとで　お金が　もらえる。",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0203_0007",
+    "original": "炎を　こめた　パンチで\n相手を　攻撃する。\nやけど状態に　することが　ある。",
+    "translation": "炎を　こめた　パンチで\n相手を　攻撃する。\nやけど状態に　することが　ある。",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0203_0008",
+    "original": "冷気を　こめた　パンチで\n相手を　攻撃する。\nこおり状態に　することが　ある。",
+    "translation": "冷気を　こめた　パンチで\n相手を　攻撃する。\nこおり状態に　することが　ある。",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0203_0009",
+    "original": "電撃を　こめた　パンチで\n相手を　攻撃する。\nまひ状態に　することが　ある。",
+    "translation": "電撃を　こめた　パンチで\n相手を　攻撃する。\nまひ状態に　することが　ある。",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0203_0010",
+    "original": "硬く　とがった　鋭い　ツメで\n相手を　ひっかいて　攻撃する。\n",
+    "translation": "硬く　とがった　鋭い　ツメで\n相手を　ひっかいて　攻撃する。\n",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0203_0011",
+    "original": "相手を　両側から　はさんで\nダメージを　あたえる。\n",
+    "translation": "相手を　両側から　はさんで\nダメージを　あたえる。\n",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0203_0012",
+    "original": "大きな　ハサミで\n相手を　切り裂いて　攻撃する。\n当たれば　一撃で　ひんしに　する。",
+    "translation": "大きな　ハサミで\n相手を　切り裂いて　攻撃する。\n当たれば　一撃で　ひんしに　する。",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0203_0013",
+    "original": "風の　刃を　つくり\n２ターン目に　相手を　攻撃する。\n急所に　当たりやすい。",
+    "translation": "風の　刃を　つくり\n２ターン目に　相手を　攻撃する。\n急所に　当たりやすい。",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0203_0014",
+    "original": "戦いの舞を　激しく　おどって\n気合を　高める。\n自分の　攻撃を　ぐーんと　あげる。",
+    "translation": "戦いの舞を　激しく　おどって\n気合を　高める。\n自分の　攻撃を　ぐーんと　あげる。",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0203_0015",
+    "original": "カマや　ツメなどで\n相手を　切りつけて　攻撃する。\n細い木も　きることが　できる。",
+    "translation": "カマや　ツメなどで\n相手を　切りつけて　攻撃する。\n細い木も　きることが　できる。",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0203_0016",
+    "original": "翼で　おこした　激しい　風を\n相手に　ぶつけて　攻撃する。\n",
+    "translation": "翼で　おこした　激しい　風を\n相手に　ぶつけて　攻撃する。\n",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0203_0017",
+    "original": "大きく　ひろげた　りっぱな　翼を\n相手に　ぶつけて　攻撃する。\n",
+    "translation": "大きく　ひろげた　りっぱな　翼を\n相手に　ぶつけて　攻撃する。\n",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0203_0018",
+    "original": "相手を　吹きとばして\n控えの　ポケモンを　ひきずりだす。\n野生の　場合は　戦闘が　終わる。",
+    "translation": "相手を　吹きとばして\n控えの　ポケモンを　ひきずりだす。\n野生の　場合は　戦闘が　終わる。",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0203_0019",
+    "original": "１ターン目で　空へ　飛び\n２ターン目に　相手を　攻撃する。\n知っている　街に　飛ぶことも　できる。",
+    "translation": "１ターン目で　空へ　飛び\n２ターン目に　相手を　攻撃する。\n知っている　街に　飛ぶことも　できる。",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0203_0020",
+    "original": "長い　体や　つるなどを　使い\n４ー５ターンの　あいだ　\n相手を　締めつけて　攻撃する。",
+    "translation": "長い　体や　つるなどを　使い\n４ー５ターンの　あいだ　\n相手を　締めつけて　攻撃する。",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0203_0021",
+    "original": "長い　しっぽや　つるなどを　使い\n相手を　たたきつけて　攻撃する。\n",
+    "translation": "長い　しっぽや　つるなどを　使い\n相手を　たたきつけて　攻撃する。\n",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0203_0022",
+    "original": "ムチのように　しなる　細長い　つるで\n相手を　たたきつけて　攻撃する。\n",
+    "translation": "ムチのように　しなる　細長い　つるで\n相手を　たたきつけて　攻撃する。\n",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0203_0023",
+    "original": "大きな　足で\n相手を　踏みつけて　攻撃する。\n相手を　ひるませることが　ある。",
+    "translation": "大きな　足で\n相手を　踏みつけて　攻撃する。\n相手を　ひるませることが　ある。",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0203_0024",
+    "original": "２本の　足で　相手を　けとばして\n攻撃する。２回連続で\nダメージを　与える。",
+    "translation": "２本の　足で　相手を　けとばして\n攻撃する。２回連続で\nダメージを　与える。",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_common_0203_0025",
+    "original": "ものすごい　力を　こめた　キックで\n相手を　けとばして　攻撃する。\n",
+    "translation": "ものすごい　力を　こめた　キックで\n相手を　けとばして　攻撃する。\n",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_common_0203_0026",
+    "original": "高い　ジャンプからの　キックで\n相手を　攻撃する。\nはずすと　自分が　ダメージを　受ける。",
+    "translation": "高い　ジャンプからの　キックで\n相手を　攻撃する。\nはずすと　自分が　ダメージを　受ける。",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_common_0203_0027",
+    "original": "体を　素早く　回転させながら\n相手を　けとばして　攻撃する。\n",
+    "translation": "体を　素早く　回転させながら\n相手を　けとばして　攻撃する。\n",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_common_0203_0028",
+    "original": "相手の　顔に　砂を　かけて　\n命中率を　さげる。\n",
+    "translation": "相手の　顔に　砂を　かけて　\n命中率を　さげる。\n",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_common_0203_0029",
+    "original": "頭を　突きだして\nまっすぐ　つっこんで　攻撃する。\n相手を　ひるませることが　ある。",
+    "translation": "頭を　突きだして\nまっすぐ　つっこんで　攻撃する。\n相手を　ひるませることが　ある。",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_common_0203_0030",
+    "original": "鋭く　とがった　つので\n相手を　攻撃する。\n",
+    "translation": "鋭く　とがった　つので\n相手を　攻撃する。\n",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_common_0203_0031",
+    "original": "つのや　くちばしで\n相手を　つついて　攻撃する。\n２ー５回の　あいだ　連続で　だす。",
+    "translation": "つのや　くちばしで\n相手を　つついて　攻撃する。\n２ー５回の　あいだ　連続で　だす。",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_common_0203_0032",
+    "original": "回転する　つのを\n相手に　突き刺して　攻撃する。\n当たれば　一撃で　ひんしに　する。",
+    "translation": "回転する　つのを\n相手に　突き刺して　攻撃する。\n当たれば　一撃で　ひんしに　する。",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_common_0203_0033",
+    "original": "相手に　むかって　全身で\nぶつかっていき　攻撃する。\n",
+    "translation": "相手に　むかって　全身で\nぶつかっていき　攻撃する。\n",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_common_0203_0034",
+    "original": "全身で\n相手に　のしかかり　攻撃する。\nまひ状態に　することが　ある。",
+    "translation": "全身で\n相手に　のしかかり　攻撃する。\nまひ状態に　することが　ある。",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_common_0203_0035",
+    "original": "長い　体や　つるなどを　つかって\n４ー５ターンの　あいだ\n相手に　まきついて　攻撃する。",
+    "translation": "長い　体や　つるなどを　つかって\n４ー５ターンの　あいだ\n相手に　まきついて　攻撃する。",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_common_0203_0036",
+    "original": "すごい　勢いで\n相手に　ぶつかって　攻撃する。\n自分も　少し　ダメージを　受ける。",
+    "translation": "すごい　勢いで\n相手に　ぶつかって　攻撃する。\n自分も　少し　ダメージを　受ける。",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_common_0203_0037",
+    "original": "２ー３ターンの　あいだ\n暴れまくって　相手を　攻撃する。\n暴れたあとは　混乱する。",
+    "translation": "２ー３ターンの　あいだ\n暴れまくって　相手を　攻撃する。\n暴れたあとは　混乱する。",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_common_0203_0038",
+    "original": "命を　懸けて\n相手に　突進して　攻撃する。\n自分も　かなり　ダメージを　受ける。",
+    "translation": "命を　懸けて\n相手に　突進して　攻撃する。\n自分も　かなり　ダメージを　受ける。",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_common_0203_0039",
+    "original": "しっぽを　左右に　かわいく　ふって\n油断を　誘う。\n相手の　防御を　さげる。",
+    "translation": "しっぽを　左右に　かわいく　ふって\n油断を　誘う。\n相手の　防御を　さげる。",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_common_0203_0040",
+    "original": "毒の　ある　ハリを\n相手に　突き刺して　攻撃する。\n毒状態に　することが　ある。",
+    "translation": "毒の　ある　ハリを\n相手に　突き刺して　攻撃する。\n毒状態に　することが　ある。",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_common_0203_0041",
+    "original": "２本の　ハリを　相手に　突き刺し\n２回連続で　ダメージ。\n毒状態に　することが　ある。",
+    "translation": "２本の　ハリを　相手に　突き刺し\n２回連続で　ダメージ。\n毒状態に　することが　ある。",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_common_0203_0042",
+    "original": "鋭い　ハリを\n相手に　発射して　攻撃する。\n２ー５回の　あいだ　連続で　だす。",
+    "translation": "鋭い　ハリを\n相手に　発射して　攻撃する。\n２ー５回の　あいだ　連続で　だす。",
+    "index": 42
+  },
+  {
+    "key": "BW_messages_common_0203_0043",
+    "original": "鋭い　目つきで　おびえさせて\n相手の　防御を　さげる。\n",
+    "translation": "鋭い　目つきで　おびえさせて\n相手の　防御を　さげる。\n",
+    "index": 43
+  },
+  {
+    "key": "BW_messages_common_0203_0044",
+    "original": "鋭く　とがった　歯で\nかみついて　攻撃する。\n相手を　ひるませることが　ある。",
+    "translation": "鋭く　とがった　歯で\nかみついて　攻撃する。\n相手を　ひるませることが　ある。",
+    "index": 44
+  },
+  {
+    "key": "BW_messages_common_0203_0045",
+    "original": "かわいい　なきごえを　聞かせて\n気を　ひき　油断を　させて\n相手の　攻撃を　さげる。",
+    "translation": "かわいい　なきごえを　聞かせて\n気を　ひき　油断を　させて\n相手の　攻撃を　さげる。",
+    "index": 45
+  },
+  {
+    "key": "BW_messages_common_0203_0046",
+    "original": "相手を　逃がして\n控えの　ポケモンを　ひきずりだす。\n野生の　場合は　戦闘が　終わる。",
+    "translation": "相手を　逃がして\n控えの　ポケモンを　ひきずりだす。\n野生の　場合は　戦闘が　終わる。",
+    "index": 46
+  },
+  {
+    "key": "BW_messages_common_0203_0047",
+    "original": "心地好い　きれいな\n歌声を　聞かせて\n相手を　眠り状態に　する。",
+    "translation": "心地好い　きれいな\n歌声を　聞かせて\n相手を　眠り状態に　する。",
+    "index": 47
+  },
+  {
+    "key": "BW_messages_common_0203_0048",
+    "original": "特殊な　音波を\n体から　発して\n相手を　混乱させる。",
+    "translation": "特殊な　音波を\n体から　発して\n相手を　混乱させる。",
+    "index": 48
+  },
+  {
+    "key": "BW_messages_common_0203_0049",
+    "original": "衝撃波を\n相手に　ぶつけて　攻撃する。\n２０の　ダメージを　決まって　与える。",
+    "translation": "衝撃波を\n相手に　ぶつけて　攻撃する。\n２０の　ダメージを　決まって　与える。",
+    "index": 49
+  },
+  {
+    "key": "BW_messages_common_0203_0050",
+    "original": "相手の　動きを　とめて\n直前に　だしていた　技を\n４ターンの　あいだ　使えなくする。",
+    "translation": "相手の　動きを　とめて\n直前に　だしていた　技を\n４ターンの　あいだ　使えなくする。",
+    "index": 50
+  },
+  {
+    "key": "BW_messages_common_0203_0051",
+    "original": "強い　酸を　相手に　かけて\n攻撃する。相手の　特防を\nさげることが　ある。",
+    "translation": "強い　酸を　相手に　かけて\n攻撃する。相手の　特防を\nさげることが　ある。",
+    "index": 51
+  },
+  {
+    "key": "BW_messages_common_0203_0052",
+    "original": "小さな　炎を\n相手に　発射して　攻撃する。\nやけど状態に　することが　ある。",
+    "translation": "小さな　炎を\n相手に　発射して　攻撃する。\nやけど状態に　することが　ある。",
+    "index": 52
+  },
+  {
+    "key": "BW_messages_common_0203_0053",
+    "original": "激しい　炎を\n相手に　発射して　攻撃する。\nやけど状態に　することが　ある。",
+    "translation": "激しい　炎を\n相手に　発射して　攻撃する。\nやけど状態に　することが　ある。",
+    "index": 53
+  },
+  {
+    "key": "BW_messages_common_0203_0054",
+    "original": "白い霧で　体を　おおう。\n５ターンの　あいだ　相手に\n能力を　さげられなく　なる。",
+    "translation": "白い霧で　体を　おおう。\n５ターンの　あいだ　相手に\n能力を　さげられなく　なる。",
+    "index": 54
+  },
+  {
+    "key": "BW_messages_common_0203_0055",
+    "original": "水を　勢いよく\n相手に　発射して　攻撃する。\n",
+    "translation": "水を　勢いよく\n相手に　発射して　攻撃する。\n",
+    "index": 55
+  },
+  {
+    "key": "BW_messages_common_0203_0056",
+    "original": "大量の　水を\n激しい　勢いで\n相手に　発射して　攻撃する。",
+    "translation": "大量の　水を\n激しい　勢いで\n相手に　発射して　攻撃する。",
+    "index": 56
+  },
+  {
+    "key": "BW_messages_common_0203_0057",
+    "original": "大きな　波で　自分の\n周りに　いるものを　攻撃する。\n水上も　泳いで　進める。",
+    "translation": "大きな　波で　自分の\n周りに　いるものを　攻撃する。\n水上も　泳いで　進める。",
+    "index": 57
+  },
+  {
+    "key": "BW_messages_common_0203_0058",
+    "original": "凍える　ビームを\n相手に　発射して　攻撃する。\nこおり状態に　することが　ある。",
+    "translation": "凍える　ビームを\n相手に　発射して　攻撃する。\nこおり状態に　することが　ある。",
+    "index": 58
+  },
+  {
+    "key": "BW_messages_common_0203_0059",
+    "original": "激しい　吹雪を\n相手に　吹きつけて　攻撃する。\nこおり状態に　することが　ある。",
+    "translation": "激しい　吹雪を\n相手に　吹きつけて　攻撃する。\nこおり状態に　することが　ある。",
+    "index": 59
+  },
+  {
+    "key": "BW_messages_common_0203_0060",
+    "original": "不思議な　光線を\n相手に　発射して　攻撃する。\n混乱させることが　ある。",
+    "translation": "不思議な　光線を\n相手に　発射して　攻撃する。\n混乱させることが　ある。",
+    "index": 60
+  },
+  {
+    "key": "BW_messages_common_0203_0061",
+    "original": "泡を　勢いよく\n相手に　発射して　攻撃する。\n素早さを　さげる　ことが　ある。",
+    "translation": "泡を　勢いよく\n相手に　発射して　攻撃する。\n素早さを　さげる　ことが　ある。",
+    "index": 61
+  },
+  {
+    "key": "BW_messages_common_0203_0062",
+    "original": "にじいろの　ビームを\n相手に　発射して　攻撃する。\n攻撃を　さげる　ことが　ある。",
+    "translation": "にじいろの　ビームを\n相手に　発射して　攻撃する。\n攻撃を　さげる　ことが　ある。",
+    "index": 62
+  },
+  {
+    "key": "BW_messages_common_0203_0063",
+    "original": "強い　光線を\n相手に　発射して　攻撃する。\n次の　ターンは　動けなくなる。",
+    "translation": "強い　光線を\n相手に　発射して　攻撃する。\n次の　ターンは　動けなくなる。",
+    "index": 63
+  },
+  {
+    "key": "BW_messages_common_0203_0064",
+    "original": "鋭く　とがった　くちばしや　つので　\n相手を　突いて　攻撃する。\n",
+    "translation": "鋭く　とがった　くちばしや　つので　\n相手を　突いて　攻撃する。\n",
+    "index": 64
+  },
+  {
+    "key": "BW_messages_common_0203_0065",
+    "original": "回転しながら　とがった　くちばしを\n相手に　突き刺して　攻撃する。\n",
+    "translation": "回転しながら　とがった　くちばしを\n相手に　突き刺して　攻撃する。\n",
+    "index": 65
+  },
+  {
+    "key": "BW_messages_common_0203_0066",
+    "original": "地面に　自分ごと\n相手を　投げつけて　攻撃する。\n自分も　少し　ダメージを　受ける。",
+    "translation": "地面に　自分ごと\n相手を　投げつけて　攻撃する。\n自分も　少し　ダメージを　受ける。",
+    "index": 66
+  },
+  {
+    "key": "BW_messages_common_0203_0067",
+    "original": "足を　強く　けり\n相手を　転ばせて　攻撃する。\n相手が　重いほど　威力が　あがる。",
+    "translation": "足を　強く　けり\n相手を　転ばせて　攻撃する。\n相手が　重いほど　威力が　あがる。",
+    "index": 67
+  },
+  {
+    "key": "BW_messages_common_0203_0068",
+    "original": "相手から　受けた　物理攻撃の\nダメージを　２倍に　して\n同じ　相手に　返す。",
+    "translation": "相手から　受けた　物理攻撃の\nダメージを　２倍に　して\n同じ　相手に　返す。",
+    "index": 68
+  },
+  {
+    "key": "BW_messages_common_0203_0069",
+    "original": "引力を　使い　投げとばす。\n自分の　レベルと　同じ　ダメージを\n相手に　与える。",
+    "translation": "引力を　使い　投げとばす。\n自分の　レベルと　同じ　ダメージを\n相手に　与える。",
+    "index": 69
+  },
+  {
+    "key": "BW_messages_common_0203_0070",
+    "original": "こん身の　力で\n相手を　なぐりつけて　攻撃する。\n重たい　岩を　押すことも　できる。",
+    "translation": "こん身の　力で\n相手を　なぐりつけて　攻撃する。\n重たい　岩を　押すことも　できる。",
+    "index": 70
+  },
+  {
+    "key": "BW_messages_common_0203_0071",
+    "original": "養分を　吸い取り　攻撃する。\n相手に　与えた　ダメージの\n半分の　ＨＰを　回復できる。",
+    "translation": "養分を　吸い取り　攻撃する。\n相手に　与えた　ダメージの\n半分の　ＨＰを　回復できる。",
+    "index": 71
+  },
+  {
+    "key": "BW_messages_common_0203_0072",
+    "original": "養分を　吸い取り　攻撃する。\n相手に　与えた　ダメージの\n半分の　ＨＰを　回復できる。",
+    "translation": "養分を　吸い取り　攻撃する。\n相手に　与えた　ダメージの\n半分の　ＨＰを　回復できる。",
+    "index": 72
+  },
+  {
+    "key": "BW_messages_common_0203_0073",
+    "original": "植えつけた　相手の　ＨＰを\n毎ターン　少しだけ　吸い取り\n自分の　ＨＰを　回復する。",
+    "translation": "植えつけた　相手の　ＨＰを\n毎ターン　少しだけ　吸い取り\n自分の　ＨＰを　回復する。",
+    "index": 73
+  },
+  {
+    "key": "BW_messages_common_0203_0074",
+    "original": "体を　一気に\n大きく　生長させて\n攻撃と　特攻を　あげる。",
+    "translation": "体を　一気に\n大きく　生長させて\n攻撃と　特攻を　あげる。",
+    "index": 74
+  },
+  {
+    "key": "BW_messages_common_0203_0075",
+    "original": "はっぱを　とばして　\n相手を　切りつけて　攻撃する。\n急所に　当たりやすい。",
+    "translation": "はっぱを　とばして　\n相手を　切りつけて　攻撃する。\n急所に　当たりやすい。",
+    "index": 75
+  },
+  {
+    "key": "BW_messages_common_0203_0076",
+    "original": "１ターン目に　光を　いっぱいに　集め\n２ターン目に　光の　束を\n発射して　攻撃する。",
+    "translation": "１ターン目に　光を　いっぱいに　集め\n２ターン目に　光の　束を\n発射して　攻撃する。",
+    "index": 76
+  },
+  {
+    "key": "BW_messages_common_0203_0077",
+    "original": "毒の　ある　粉を\nたくさん　ふりまいて\n相手を　毒状態に　する。",
+    "translation": "毒の　ある　粉を\nたくさん　ふりまいて\n相手を　毒状態に　する。",
+    "index": 77
+  },
+  {
+    "key": "BW_messages_common_0203_0078",
+    "original": "しびれる　粉を\nたくさん　ふりまいて\n相手を　まひ状態に　する。",
+    "translation": "しびれる　粉を\nたくさん　ふりまいて\n相手を　まひ状態に　する。",
+    "index": 78
+  },
+  {
+    "key": "BW_messages_common_0203_0079",
+    "original": "眠くなる　粉を\nたくさん　ふりまいて\n相手を　眠り状態に　する。",
+    "translation": "眠くなる　粉を\nたくさん　ふりまいて\n相手を　眠り状態に　する。",
+    "index": 79
+  },
+  {
+    "key": "BW_messages_common_0203_0080",
+    "original": "２ー３ターンの　あいだ　花を\nまきちらして　相手を　攻撃する。\nまきちらした　あとは　混乱する。",
+    "translation": "２ー３ターンの　あいだ　花を\nまきちらして　相手を　攻撃する。\nまきちらした　あとは　混乱する。",
+    "index": 80
+  },
+  {
+    "key": "BW_messages_common_0203_0081",
+    "original": "口から　吹きだした　糸を　まきつけて\n相手の　素早さを　さげる。\n",
+    "translation": "口から　吹きだした　糸を　まきつけて\n相手の　素早さを　さげる。\n",
+    "index": 81
+  },
+  {
+    "key": "BW_messages_common_0203_0082",
+    "original": "怒りの　衝撃波を\n相手に　ぶつけて　攻撃する。\n４０の　ダメージを　決まって　与える。",
+    "translation": "怒りの　衝撃波を\n相手に　ぶつけて　攻撃する。\n４０の　ダメージを　決まって　与える。",
+    "index": 82
+  },
+  {
+    "key": "BW_messages_common_0203_0083",
+    "original": "激しく　渦をまく　炎の中に\n４ー５ターンの　あいだ\n相手を　閉じこめて　攻撃する。",
+    "translation": "激しく　渦をまく　炎の中に\n４ー５ターンの　あいだ\n相手を　閉じこめて　攻撃する。",
+    "index": 83
+  },
+  {
+    "key": "BW_messages_common_0203_0084",
+    "original": "電気の　刺激を\n相手に　浴びせて　攻撃する。\nまひ状態に　することが　ある。",
+    "translation": "電気の　刺激を\n相手に　浴びせて　攻撃する。\nまひ状態に　することが　ある。",
+    "index": 84
+  },
+  {
+    "key": "BW_messages_common_0203_0085",
+    "original": "強い　電撃を\n相手に　浴びせて　攻撃する。\nまひ状態に　することが　ある。",
+    "translation": "強い　電撃を\n相手に　浴びせて　攻撃する。\nまひ状態に　することが　ある。",
+    "index": 85
+  },
+  {
+    "key": "BW_messages_common_0203_0086",
+    "original": "弱い　電撃を　浴びせることで\n相手を　まひ状態に　する。\n",
+    "translation": "弱い　電撃を　浴びせることで\n相手を　まひ状態に　する。\n",
+    "index": 86
+  },
+  {
+    "key": "BW_messages_common_0203_0087",
+    "original": "激しい　雷を\n相手に　落として　攻撃する。\nまひ状態に　することが　ある。",
+    "translation": "激しい　雷を\n相手に　落として　攻撃する。\nまひ状態に　することが　ある。",
+    "index": 87
+  },
+  {
+    "key": "BW_messages_common_0203_0088",
+    "original": "小さな　岩を　持ちあげて\n相手に　投げつけて　攻撃する。\n",
+    "translation": "小さな　岩を　持ちあげて\n相手に　投げつけて　攻撃する。\n",
+    "index": 88
+  },
+  {
+    "key": "BW_messages_common_0203_0089",
+    "original": "地震の　衝撃で　自分の\n周りに　いるものを　攻撃する。\n",
+    "translation": "地震の　衝撃で　自分の\n周りに　いるものを　攻撃する。\n",
+    "index": 89
+  },
+  {
+    "key": "BW_messages_common_0203_0090",
+    "original": "地割れの　裂け目に\n相手を　落として　攻撃する。\n当たれば　一撃で　ひんしに　する。",
+    "translation": "地割れの　裂け目に\n相手を　落として　攻撃する。\n当たれば　一撃で　ひんしに　する。",
+    "index": 90
+  },
+  {
+    "key": "BW_messages_common_0203_0091",
+    "original": "１ターン目に　潜り　２ターン目で\n相手を　攻撃する。\nどうくつからの　脱出も　できる。",
+    "translation": "１ターン目に　潜り　２ターン目で\n相手を　攻撃する。\nどうくつからの　脱出も　できる。",
+    "index": 91
+  },
+  {
+    "key": "BW_messages_common_0203_0092",
+    "original": "相手を　猛毒の　状態に　する。\nターンが　すすむほど\n毒の　ダメージが　増えていく。",
+    "translation": "相手を　猛毒の　状態に　する。\nターンが　すすむほど\n毒の　ダメージが　増えていく。",
+    "index": 92
+  },
+  {
+    "key": "BW_messages_common_0203_0093",
+    "original": "弱い　念力を\n相手に　送って　攻撃する。\n相手を　混乱させることが　ある。",
+    "translation": "弱い　念力を\n相手に　送って　攻撃する。\n相手を　混乱させることが　ある。",
+    "index": 93
+  },
+  {
+    "key": "BW_messages_common_0203_0094",
+    "original": "強い　念力を　相手に　送って\n攻撃する。相手の　特防を\nさげることが　ある。",
+    "translation": "強い　念力を　相手に　送って\n攻撃する。相手の　特防を\nさげることが　ある。",
+    "index": 94
+  },
+  {
+    "key": "BW_messages_common_0203_0095",
+    "original": "眠気を　誘う　暗示を　かけて\n相手を　眠り状態に　する。\n",
+    "translation": "眠気を　誘う　暗示を　かけて\n相手を　眠り状態に　する。\n",
+    "index": 95
+  },
+  {
+    "key": "BW_messages_common_0203_0096",
+    "original": "眠っている　力を\n体の　奥から　ひきだして\n自分の　攻撃を　あげる。",
+    "translation": "眠っている　力を\n体の　奥から　ひきだして\n自分の　攻撃を　あげる。",
+    "index": 96
+  },
+  {
+    "key": "BW_messages_common_0203_0097",
+    "original": "力を　ぬいて　体を　軽くして\n高速で　動く。\n自分の　素早さを　ぐーんと　あげる。",
+    "translation": "力を　ぬいて　体を　軽くして\n高速で　動く。\n自分の　素早さを　ぐーんと　あげる。",
+    "index": 97
+  },
+  {
+    "key": "BW_messages_common_0203_0098",
+    "original": "目にも　留まらぬ　ものすごい　速さで\n相手に　つっこむ。\n必ず　先制攻撃　できる。",
+    "translation": "目にも　留まらぬ　ものすごい　速さで\n相手に　つっこむ。\n必ず　先制攻撃　できる。",
+    "index": 98
+  },
+  {
+    "key": "BW_messages_common_0203_0099",
+    "original": "技を　だしたときに　攻撃を\n受けると　怒りの　力で\n攻撃が　あがる。",
+    "translation": "技を　だしたときに　攻撃を\n受けると　怒りの　力で\n攻撃が　あがる。",
+    "index": 99
+  },
+  {
+    "key": "BW_messages_common_0203_0100",
+    "original": "野生ポケモンとの　戦闘を　やめる。\n最後に　はいった\nポケセンの　ある　街にも　行ける。",
+    "translation": "野生ポケモンとの　戦闘を　やめる。\n最後に　はいった\nポケセンの　ある　街にも　行ける。",
+    "index": 100
+  },
+  {
+    "key": "BW_messages_common_0203_0101",
+    "original": "恐ろしい　幻を　みせて\n自分の　レベルと　同じだけの\nダメージを　相手に　与える。",
+    "translation": "恐ろしい　幻を　みせて\n自分の　レベルと　同じだけの\nダメージを　相手に　与える。",
+    "index": 101
+  },
+  {
+    "key": "BW_messages_common_0203_0102",
+    "original": "相手が　最後に　使った　技を\n戦闘の　あいだ\n自分の　技に　することが　できる。",
+    "translation": "相手が　最後に　使った　技を\n戦闘の　あいだ\n自分の　技に　することが　できる。",
+    "index": 102
+  },
+  {
+    "key": "BW_messages_common_0203_0103",
+    "original": "おもわず　耳を　ふさぎたくなる\nいやなおとを　だして\n相手の　防御を　がくっと　さげる。",
+    "translation": "おもわず　耳を　ふさぎたくなる\nいやなおとを　だして\n相手の　防御を　がくっと　さげる。",
+    "index": 103
+  },
+  {
+    "key": "BW_messages_common_0203_0104",
+    "original": "素早い　動きで　分身を　つくり\n相手を　まどわせて\n回避率を　あげる。",
+    "translation": "素早い　動きで　分身を　つくり\n相手を　まどわせて\n回避率を　あげる。",
+    "index": 104
+  },
+  {
+    "key": "BW_messages_common_0203_0105",
+    "original": "細胞を　再生させて\n自分の　最大ＨＰの\n半分の　ＨＰを　回復する。",
+    "translation": "細胞を　再生させて\n自分の　最大ＨＰの\n半分の　ＨＰを　回復する。",
+    "index": 105
+  },
+  {
+    "key": "BW_messages_common_0203_0106",
+    "original": "全身に　力を　こめて\n体を　硬くして\n自分の　防御を　あげる。",
+    "translation": "全身に　力を　こめて\n体を　硬くして\n自分の　防御を　あげる。",
+    "index": 106
+  },
+  {
+    "key": "BW_messages_common_0203_0107",
+    "original": "体を　ちぢめて　小さく　みせて\n自分の　回避率を\nぐーんと　あげる。",
+    "translation": "体を　ちぢめて　小さく　みせて\n自分の　回避率を\nぐーんと　あげる。",
+    "index": 107
+  },
+  {
+    "key": "BW_messages_common_0203_0108",
+    "original": "煙や　墨などを　吹きかけて\n相手の　命中率を　さげる。\n",
+    "translation": "煙や　墨などを　吹きかけて\n相手の　命中率を　さげる。\n",
+    "index": 108
+  },
+  {
+    "key": "BW_messages_common_0203_0109",
+    "original": "怪しい　光を　\n相手に　みせて　まどわせる。\n相手を　混乱させる。",
+    "translation": "怪しい　光を　\n相手に　みせて　まどわせる。\n相手を　混乱させる。",
+    "index": 109
+  },
+  {
+    "key": "BW_messages_common_0203_0110",
+    "original": "殻に　潜りこんで　身を守り\n自分の　防御を　あげる。\n",
+    "translation": "殻に　潜りこんで　身を守り\n自分の　防御を　あげる。\n",
+    "index": 110
+  },
+  {
+    "key": "BW_messages_common_0203_0111",
+    "original": "体を　まるめて　ちぢこまり\n自分の　防御を　あげる。\n",
+    "translation": "体を　まるめて　ちぢこまり\n自分の　防御を　あげる。\n",
+    "index": 111
+  },
+  {
+    "key": "BW_messages_common_0203_0112",
+    "original": "頑丈な　壁を　つくって\n自分の　防御を　ぐーんと　あげる。\n",
+    "translation": "頑丈な　壁を　つくって\n自分の　防御を　ぐーんと　あげる。\n",
+    "index": 112
+  },
+  {
+    "key": "BW_messages_common_0203_0113",
+    "original": "５ターンの　あいだ　不思議な　かべで\n相手から　受ける　特殊攻撃の\nダメージを　弱める。",
+    "translation": "５ターンの　あいだ　不思議な　かべで\n相手から　受ける　特殊攻撃の\nダメージを　弱める。",
+    "index": 113
+  },
+  {
+    "key": "BW_messages_common_0203_0114",
+    "original": "黒い霧を　だして　戦闘に\nでている　ポケモン　全員の\n能力変化を　もとに　もどす。",
+    "translation": "黒い霧を　だして　戦闘に\nでている　ポケモン　全員の\n能力変化を　もとに　もどす。",
+    "index": 114
+  },
+  {
+    "key": "BW_messages_common_0203_0115",
+    "original": "５ターンの　あいだ　不思議な　かべで\n相手から　受ける　物理攻撃の\nダメージを　弱める。",
+    "translation": "５ターンの　あいだ　不思議な　かべで\n相手から　受ける　物理攻撃の\nダメージを　弱める。",
+    "index": 115
+  },
+  {
+    "key": "BW_messages_common_0203_0116",
+    "original": "深く　息を　吸い　気合を　こめる。\n自分の　攻撃が\n急所に　当たりやすくなる。",
+    "translation": "深く　息を　吸い　気合を　こめる。\n自分の　攻撃が\n急所に　当たりやすくなる。",
+    "index": 116
+  },
+  {
+    "key": "BW_messages_common_0203_0117",
+    "original": "２ターンの　あいだ　攻撃に　たえて\n受けた　ダメージを　２倍にして\n相手に　返す。",
+    "translation": "２ターンの　あいだ　攻撃に　たえて\n受けた　ダメージを　２倍にして\n相手に　返す。",
+    "index": 117
+  },
+  {
+    "key": "BW_messages_common_0203_0118",
+    "original": "指をふり　自分の　脳を　刺激して\nすべての　技の　なかから\nどれか　１つを　くりだす。",
+    "translation": "指をふり　自分の　脳を　刺激して\nすべての　技の　なかから\nどれか　１つを　くりだす。",
+    "index": 118
+  },
+  {
+    "key": "BW_messages_common_0203_0119",
+    "original": "相手の　使った　技を　まねして\n自分も　同じ技を　使う。\n",
+    "translation": "相手の　使った　技を　まねして\n自分も　同じ技を　使う。\n",
+    "index": 119
+  },
+  {
+    "key": "BW_messages_common_0203_0120",
+    "original": "爆発を　おこして　自分の\n周りに　いるものを　攻撃する。\n使ったあとに　ひんしに　なる。",
+    "translation": "爆発を　おこして　自分の\n周りに　いるものを　攻撃する。\n使ったあとに　ひんしに　なる。",
+    "index": 120
+  },
+  {
+    "key": "BW_messages_common_0203_0121",
+    "original": "大きな　タマゴを　力いっぱい\n相手に　投げつけて　攻撃する。\n",
+    "translation": "大きな　タマゴを　力いっぱい\n相手に　投げつけて　攻撃する。\n",
+    "index": 121
+  },
+  {
+    "key": "BW_messages_common_0203_0122",
+    "original": "長い　舌で\n相手を　なめまわして　攻撃する。\nまひ状態に　することが　ある。",
+    "translation": "長い　舌で\n相手を　なめまわして　攻撃する。\nまひ状態に　することが　ある。",
+    "index": 122
+  },
+  {
+    "key": "BW_messages_common_0203_0123",
+    "original": "汚れた　ガスを\n相手に　吹きつけて　攻撃する。\n毒状態に　することが　ある。",
+    "translation": "汚れた　ガスを\n相手に　吹きつけて　攻撃する。\n毒状態に　することが　ある。",
+    "index": 123
+  },
+  {
+    "key": "BW_messages_common_0203_0124",
+    "original": "汚い　ヘドロを\n相手に　投げつけて　攻撃する。\n毒状態に　することが　ある。",
+    "translation": "汚い　ヘドロを\n相手に　投げつけて　攻撃する。\n毒状態に　することが　ある。",
+    "index": 124
+  },
+  {
+    "key": "BW_messages_common_0203_0125",
+    "original": "手に　持った　ホネで\n相手を　なぐりつけて　攻撃する。\n相手を　ひるませることが　ある。",
+    "translation": "手に　持った　ホネで\n相手を　なぐりつけて　攻撃する。\n相手を　ひるませることが　ある。",
+    "index": 125
+  },
+  {
+    "key": "BW_messages_common_0203_0126",
+    "original": "大の字の　炎で\n相手を　焼きつくす。\nやけど状態に　することが　ある。",
+    "translation": "大の字の　炎で\n相手を　焼きつくす。\nやけど状態に　することが　ある。",
+    "index": 126
+  },
+  {
+    "key": "BW_messages_common_0203_0127",
+    "original": "すごい　勢いで　相手に　つっこむ。\n相手を　ひるませることが　ある。\n滝も　泳いで　のぼれる。",
+    "translation": "すごい　勢いで　相手に　つっこむ。\n相手を　ひるませることが　ある。\n滝も　泳いで　のぼれる。",
+    "index": 127
+  },
+  {
+    "key": "BW_messages_common_0203_0128",
+    "original": "とても　頑丈な　ぶあつい　殻に\n４ー５ターンの　あいだ\n相手を　はさんで　攻撃する。",
+    "translation": "とても　頑丈な　ぶあつい　殻に\n４ー５ターンの　あいだ\n相手を　はさんで　攻撃する。",
+    "index": 128
+  },
+  {
+    "key": "BW_messages_common_0203_0129",
+    "original": "星型の　光を　発射して\n相手を　攻撃する。\n攻撃は　必ず　命中する。",
+    "translation": "星型の　光を　発射して\n相手を　攻撃する。\n攻撃は　必ず　命中する。",
+    "index": 129
+  },
+  {
+    "key": "BW_messages_common_0203_0130",
+    "original": "１ターン目に　頭を　ひっこめて\n防御を　あげる。\n２ターン目に　相手を　攻撃する。",
+    "translation": "１ターン目に　頭を　ひっこめて\n防御を　あげる。\n２ターン目に　相手を　攻撃する。",
+    "index": 130
+  },
+  {
+    "key": "BW_messages_common_0203_0131",
+    "original": "鋭い　ハリを\n相手に　発射して　攻撃する。\n２ー５回の　あいだ　連続で　だす。",
+    "translation": "鋭い　ハリを\n相手に　発射して　攻撃する。\n２ー５回の　あいだ　連続で　だす。",
+    "index": 131
+  },
+  {
+    "key": "BW_messages_common_0203_0132",
+    "original": "触手や　ツタなどを　からみつけて\n攻撃する。相手の　素早さを\nさげることが　ある。",
+    "translation": "触手や　ツタなどを　からみつけて\n攻撃する。相手の　素早さを\nさげることが　ある。",
+    "index": 132
+  },
+  {
+    "key": "BW_messages_common_0203_0133",
+    "original": "頭を　からにして\n一瞬　なにかを　忘れることで\n自分の　特防を　ぐーんと　あげる。",
+    "translation": "頭を　からにして\n一瞬　なにかを　忘れることで\n自分の　特防を　ぐーんと　あげる。",
+    "index": 133
+  },
+  {
+    "key": "BW_messages_common_0203_0134",
+    "original": "スプーンを　まげて　注意を　ひき\n相手の　命中率を　さげる。\n",
+    "translation": "スプーンを　まげて　注意を　ひき\n相手の　命中率を　さげる。\n",
+    "index": 134
+  },
+  {
+    "key": "BW_messages_common_0203_0135",
+    "original": "最大ＨＰの　半分\n自分の　ＨＰを　回復する。\n仲間に　ＨＰを　わけることも　できる。",
+    "translation": "最大ＨＰの　半分\n自分の　ＨＰを　回復する。\n仲間に　ＨＰを　わけることも　できる。",
+    "index": 135
+  },
+  {
+    "key": "BW_messages_common_0203_0136",
+    "original": "ジャンプからの　ひざげりで\n相手を　攻撃する。\nはずすと　自分が　ダメージを　受ける。",
+    "translation": "ジャンプからの　ひざげりで\n相手を　攻撃する。\nはずすと　自分が　ダメージを　受ける。",
+    "index": 136
+  },
+  {
+    "key": "BW_messages_common_0203_0137",
+    "original": "おなかの　模様で　おびえさせて\n相手を　まひの　状態に　する。\n",
+    "translation": "おなかの　模様で　おびえさせて\n相手を　まひの　状態に　する。\n",
+    "index": 137
+  },
+  {
+    "key": "BW_messages_common_0203_0138",
+    "original": "寝ている　相手の　夢を　食べて\n攻撃する。ダメージの　半分の\nＨＰを　回復する。",
+    "translation": "寝ている　相手の　夢を　食べて\n攻撃する。ダメージの　半分の\nＨＰを　回復する。",
+    "index": 138
+  },
+  {
+    "key": "BW_messages_common_0203_0139",
+    "original": "毒ガスを　相手の　顔に　吹きかけて\n毒の　状態に　する。\n",
+    "translation": "毒ガスを　相手の　顔に　吹きかけて\n毒の　状態に　する。\n",
+    "index": 139
+  },
+  {
+    "key": "BW_messages_common_0203_0140",
+    "original": "まるい　ものを\n相手に　投げつけて　攻撃する。\n２ー５回の　あいだ　連続で　だす。",
+    "translation": "まるい　ものを\n相手に　投げつけて　攻撃する。\n２ー５回の　あいだ　連続で　だす。",
+    "index": 140
+  },
+  {
+    "key": "BW_messages_common_0203_0141",
+    "original": "血を　吸い取って　相手を\n攻撃する。与えた　ダメージの\n半分の　ＨＰを　回復できる。",
+    "translation": "血を　吸い取って　相手を\n攻撃する。与えた　ダメージの\n半分の　ＨＰを　回復できる。",
+    "index": 141
+  },
+  {
+    "key": "BW_messages_common_0203_0142",
+    "original": "恐ろしい　顔で　キスを　せまる。\n相手を　眠り状態に　する。\n",
+    "translation": "恐ろしい　顔で　キスを　せまる。\n相手を　眠り状態に　する。\n",
+    "index": 142
+  },
+  {
+    "key": "BW_messages_common_0203_0143",
+    "original": "２ターン目に　相手を　攻撃する。\nたまに　ひるませる。\n急所にも　当たりやすい。",
+    "translation": "２ターン目に　相手を　攻撃する。\nたまに　ひるませる。\n急所にも　当たりやすい。",
+    "index": 143
+  },
+  {
+    "key": "BW_messages_common_0203_0144",
+    "original": "相手の　ポケモンに　変身することで\n相手と　まったく\n同じ　技が　使える。",
+    "translation": "相手の　ポケモンに　変身することで\n相手と　まったく\n同じ　技が　使える。",
+    "index": 144
+  },
+  {
+    "key": "BW_messages_common_0203_0145",
+    "original": "無数の　泡を　相手に　吹きかけて\n攻撃する。相手の　素早さを\nさげることが　ある。",
+    "translation": "無数の　泡を　相手に　吹きかけて\n攻撃する。相手の　素早さを\nさげることが　ある。",
+    "index": 145
+  },
+  {
+    "key": "BW_messages_common_0203_0146",
+    "original": "リズミカルに　パンチを　くりだして\n相手を　攻撃する。\n混乱させることが　ある。",
+    "translation": "リズミカルに　パンチを　くりだして\n相手を　攻撃する。\n混乱させることが　ある。",
+    "index": 146
+  },
+  {
+    "key": "BW_messages_common_0203_0147",
+    "original": "催眠効果の　ある\n胞子を　パラパラと　ふりまき\n相手を　眠り状態に　する。",
+    "translation": "催眠効果の　ある\n胞子を　パラパラと　ふりまき\n相手を　眠り状態に　する。",
+    "index": 147
+  },
+  {
+    "key": "BW_messages_common_0203_0148",
+    "original": "まぶしい　光で　\n相手の　命中率を　さげる。\n暗い　どうくつも　明るく　照らせる。",
+    "translation": "まぶしい　光で　\n相手の　命中率を　さげる。\n暗い　どうくつも　明るく　照らせる。",
+    "index": 148
+  },
+  {
+    "key": "BW_messages_common_0203_0149",
+    "original": "不思議な　念波を\n相手に　発射して　攻撃する。\n使うたびに　ダメージが　変わる。",
+    "translation": "不思議な　念波を\n相手に　発射して　攻撃する。\n使うたびに　ダメージが　変わる。",
+    "index": 149
+  },
+  {
+    "key": "BW_messages_common_0203_0150",
+    "original": "攻撃もせずに　ピョン　ピョンと\n跳ねるだけで　なにも　おこらない……。\n",
+    "translation": "攻撃もせずに　ピョン　ピョンと\n跳ねるだけで　なにも　おこらない……。\n",
+    "index": 150
+  },
+  {
+    "key": "BW_messages_common_0203_0151",
+    "original": "細胞の　変化で　液状に　なり\n自分の　防御を　ぐーんと　あげる。\n",
+    "translation": "細胞の　変化で　液状に　なり\n自分の　防御を　ぐーんと　あげる。\n",
+    "index": 151
+  },
+  {
+    "key": "BW_messages_common_0203_0152",
+    "original": "大きな　ハサミを\n相手に　たたきつけて　攻撃する。　\n急所に　当たりやすい。",
+    "translation": "大きな　ハサミを\n相手に　たたきつけて　攻撃する。　\n急所に　当たりやすい。",
+    "index": 152
+  },
+  {
+    "key": "BW_messages_common_0203_0153",
+    "original": "大きな　爆発で　自分の\n周りに　いるものを　攻撃する。\n使ったあとに　ひんしに　なる。",
+    "translation": "大きな　爆発で　自分の\n周りに　いるものを　攻撃する。\n使ったあとに　ひんしに　なる。",
+    "index": 153
+  },
+  {
+    "key": "BW_messages_common_0203_0154",
+    "original": "ツメや　カマなどで\n相手を　ひっかいて　攻撃する。\n２ー５回の　あいだ　連続で　だす。",
+    "translation": "ツメや　カマなどで\n相手を　ひっかいて　攻撃する。\n２ー５回の　あいだ　連続で　だす。",
+    "index": 154
+  },
+  {
+    "key": "BW_messages_common_0203_0155",
+    "original": "手に　持った　ホネを　相手に　投げつけ\n行きと　帰りの　２回連続で\nダメージを　与える。",
+    "translation": "手に　持った　ホネを　相手に　投げつけ\n行きと　帰りの　２回連続で\nダメージを　与える。",
+    "index": 155
+  },
+  {
+    "key": "BW_messages_common_0203_0156",
+    "original": "２ターンの　あいだ　眠り続ける。\n自分の　ＨＰと　状態異常を\nすべて　回復する。",
+    "translation": "２ターンの　あいだ　眠り続ける。\n自分の　ＨＰと　状態異常を\nすべて　回復する。",
+    "index": 156
+  },
+  {
+    "key": "BW_messages_common_0203_0157",
+    "original": "大きな　岩を\n激しく　ぶつけて　攻撃する。\n相手を　ひるませることが　ある。",
+    "translation": "大きな　岩を\n激しく　ぶつけて　攻撃する。\n相手を　ひるませることが　ある。",
+    "index": 157
+  },
+  {
+    "key": "BW_messages_common_0203_0158",
+    "original": "鋭い　前歯で\n強く　かみついて　攻撃する。\n相手を　ひるませることが　ある。",
+    "translation": "鋭い　前歯で\n強く　かみついて　攻撃する。\n相手を　ひるませることが　ある。",
+    "index": 158
+  },
+  {
+    "key": "BW_messages_common_0203_0159",
+    "original": "体の　かどを　増やして\nカクカクに　なることで\n自分の　攻撃を　あげる。",
+    "translation": "体の　かどを　増やして\nカクカクに　なることで\n自分の　攻撃を　あげる。",
+    "index": 159
+  },
+  {
+    "key": "BW_messages_common_0203_0160",
+    "original": "自分の　タイプを\nおぼえている　技の　なかの\nどれか　１つと　同じ　タイプに　する。",
+    "translation": "自分の　タイプを\nおぼえている　技の　なかの\nどれか　１つと　同じ　タイプに　する。",
+    "index": 160
+  },
+  {
+    "key": "BW_messages_common_0203_0161",
+    "original": "３つの　光線で　攻撃する。\nまひか　やけどか　こおり状態の\nどれかに　することが　ある。",
+    "translation": "３つの　光線で　攻撃する。\nまひか　やけどか　こおり状態の\nどれかに　することが　ある。",
+    "index": 161
+  },
+  {
+    "key": "BW_messages_common_0203_0162",
+    "original": "鋭い　前歯で\n激しく　かみついて　攻撃する。\n相手の　ＨＰは　半分に　なる。",
+    "translation": "鋭い　前歯で\n激しく　かみついて　攻撃する。\n相手の　ＨＰは　半分に　なる。",
+    "index": 162
+  },
+  {
+    "key": "BW_messages_common_0203_0163",
+    "original": "ツメや　カマなどで\n相手を　切り裂いて　攻撃する。\n急所に　当たりやすい。",
+    "translation": "ツメや　カマなどで\n相手を　切り裂いて　攻撃する。\n急所に　当たりやすい。",
+    "index": 163
+  },
+  {
+    "key": "BW_messages_common_0203_0164",
+    "original": "自分の　ＨＰを　少し　削って\n分身を　だす。\n分身は　自分の　身代わりに　なる。",
+    "translation": "自分の　ＨＰを　少し　削って\n分身を　だす。\n分身は　自分の　身代わりに　なる。",
+    "index": 164
+  },
+  {
+    "key": "BW_messages_common_0203_0165",
+    "original": "自分の　ＰＰが　なくなると\nあがいて　相手を　攻撃する。\n自分も　少し　ダメージを　受ける。",
+    "translation": "自分の　ＰＰが　なくなると\nあがいて　相手を　攻撃する。\n自分も　少し　ダメージを　受ける。",
+    "index": 165
+  },
+  {
+    "key": "BW_messages_common_0203_0166",
+    "original": "相手が　使った　技を\n自分の　ものに　する。\n１回　使うと　スケッチは　消える。",
+    "translation": "相手が　使った　技を\n自分の　ものに　する。\n１回　使うと　スケッチは　消える。",
+    "index": 166
+  },
+  {
+    "key": "BW_messages_common_0203_0167",
+    "original": "３回連続で　キックを　くりだして\n攻撃する。技が　当たるたびに\n威力は　あがる。",
+    "translation": "３回連続で　キックを　くりだして\n攻撃する。技が　当たるたびに\n威力は　あがる。",
+    "index": 167
+  },
+  {
+    "key": "BW_messages_common_0203_0168",
+    "original": "攻撃と　同時に　道具を　盗む。\n自分が　道具を　持っている　場合は\n盗めない。",
+    "translation": "攻撃と　同時に　道具を　盗む。\n自分が　道具を　持っている　場合は\n盗めない。",
+    "index": 168
+  },
+  {
+    "key": "BW_messages_common_0203_0169",
+    "original": "ネバネバした　細い　糸を\nグルグルと　からませて　相手を\n戦闘から　逃げられなくする。",
+    "translation": "ネバネバした　細い　糸を\nグルグルと　からませて　相手を\n戦闘から　逃げられなくする。",
+    "index": 169
+  },
+  {
+    "key": "BW_messages_common_0203_0170",
+    "original": "相手の　動きを　心で　感じて\n次の　攻撃が　必ず\n相手に　当たるように　する。",
+    "translation": "相手の　動きを　心で　感じて\n次の　攻撃が　必ず\n相手に　当たるように　する。",
+    "index": 170
+  },
+  {
+    "key": "BW_messages_common_0203_0171",
+    "original": "眠り状態の　相手に\n悪夢を　みせて　毎ターン　少しずつ\nＨＰを　減らしていく。",
+    "translation": "眠り状態の　相手に\n悪夢を　みせて　毎ターン　少しずつ\nＨＰを　減らしていく。",
+    "index": 171
+  },
+  {
+    "key": "BW_messages_common_0203_0172",
+    "original": "炎を　まとい\n相手に　突進して　攻撃する。\nやけど状態に　することが　ある。",
+    "translation": "炎を　まとい\n相手に　突進して　攻撃する。\nやけど状態に　することが　ある。",
+    "index": 172
+  },
+  {
+    "key": "BW_messages_common_0203_0173",
+    "original": "自分が　寝ているときに\n雑音を　だして　攻撃する。　\n相手を　ひるませることが　ある。",
+    "translation": "自分が　寝ているときに\n雑音を　だして　攻撃する。　\n相手を　ひるませることが　ある。",
+    "index": 173
+  },
+  {
+    "key": "BW_messages_common_0203_0174",
+    "original": "使う　ポケモンが\nゴーストタイプと　それ以外　とでは\n効果が　変わる。",
+    "translation": "使う　ポケモンが\nゴーストタイプと　それ以外　とでは\n効果が　変わる。",
+    "index": 174
+  },
+  {
+    "key": "BW_messages_common_0203_0175",
+    "original": "じたばた　暴れて　攻撃する。\n自分の　ＨＰが　少ないほど\n技の　威力は　あがる。",
+    "translation": "じたばた　暴れて　攻撃する。\n自分の　ＨＰが　少ないほど\n技の　威力は　あがる。",
+    "index": 175
+  },
+  {
+    "key": "BW_messages_common_0203_0176",
+    "original": "相手が　最後に　使った技に\n抵抗できる　ように\n自分の　タイプを　変化させる。",
+    "translation": "相手が　最後に　使った技に\n抵抗できる　ように\n自分の　タイプを　変化させる。",
+    "index": 176
+  },
+  {
+    "key": "BW_messages_common_0203_0177",
+    "original": "空気の　渦を\n発射して　攻撃する。\n急所に　当たりやすい。",
+    "translation": "空気の　渦を\n発射して　攻撃する。\n急所に　当たりやすい。",
+    "index": 177
+  },
+  {
+    "key": "BW_messages_common_0203_0178",
+    "original": "綿のような　フワフワの　胞子を\nまとわり　つかせて\n相手の　素早さを　がくっと　さげる。",
+    "translation": "綿のような　フワフワの　胞子を\nまとわり　つかせて\n相手の　素早さを　がくっと　さげる。",
+    "index": 178
+  },
+  {
+    "key": "BW_messages_common_0203_0179",
+    "original": "力を　ふりしぼり　攻撃する。\n自分の　ＨＰが　少ないほど\n技の　威力は　あがる。",
+    "translation": "力を　ふりしぼり　攻撃する。\n自分の　ＨＰが　少ないほど\n技の　威力は　あがる。",
+    "index": 179
+  },
+  {
+    "key": "BW_messages_common_0203_0180",
+    "original": "相手が　最後に　使った技に\n恨みを　抱いて\nその技の　ＰＰを　４だけ　減らす。",
+    "translation": "相手が　最後に　使った技に\n恨みを　抱いて\nその技の　ＰＰを　４だけ　減らす。",
+    "index": 180
+  },
+  {
+    "key": "BW_messages_common_0203_0181",
+    "original": "冷たい　粉雪を\n相手に　吹きつけて　攻撃する。\nこおり状態に　することが　ある。",
+    "translation": "冷たい　粉雪を\n相手に　吹きつけて　攻撃する。\nこおり状態に　することが　ある。",
+    "index": 181
+  },
+  {
+    "key": "BW_messages_common_0203_0182",
+    "original": "相手の　攻撃を\nまったく　受けない。\n連続で　だすと　失敗しやすい。",
+    "translation": "相手の　攻撃を\nまったく　受けない。\n連続で　だすと　失敗しやすい。",
+    "index": 182
+  },
+  {
+    "key": "BW_messages_common_0203_0183",
+    "original": "目にも　留まらぬ　ものすごい　速さで\nパンチを　くりだす。\n必ず　先制攻撃　できる。",
+    "translation": "目にも　留まらぬ　ものすごい　速さで\nパンチを　くりだす。\n必ず　先制攻撃　できる。",
+    "index": 183
+  },
+  {
+    "key": "BW_messages_common_0203_0184",
+    "original": "恐ろしい　顔で　にらみ　おびえさせて\n相手の　素早さを　がくっと　さげる。\n",
+    "translation": "恐ろしい　顔で　にらみ　おびえさせて\n相手の　素早さを　がくっと　さげる。\n",
+    "index": 184
+  },
+  {
+    "key": "BW_messages_common_0203_0185",
+    "original": "さりげなく　相手に　ちかづき\n油断した　すきを　みて　なぐりつける。\n攻撃は　必ず　命中する。",
+    "translation": "さりげなく　相手に　ちかづき\n油断した　すきを　みて　なぐりつける。\n攻撃は　必ず　命中する。",
+    "index": 185
+  },
+  {
+    "key": "BW_messages_common_0203_0186",
+    "original": "天使のように　かわいく　キスして\n相手を　混乱させる。\n",
+    "translation": "天使のように　かわいく　キスして\n相手を　混乱させる。\n",
+    "index": 186
+  },
+  {
+    "key": "BW_messages_common_0203_0187",
+    "original": "自分の　ＨＰを　最大ＨＰの\n半分　減らして　自分の　攻撃を\n最大に　あげる。",
+    "translation": "自分の　ＨＰを　最大ＨＰの\n半分　減らして　自分の　攻撃を\n最大に　あげる。",
+    "index": 187
+  },
+  {
+    "key": "BW_messages_common_0203_0188",
+    "original": "汚い　ヘドロを\n相手に　投げつけて　攻撃する。\n毒状態に　することが　ある。",
+    "translation": "汚い　ヘドロを\n相手に　投げつけて　攻撃する。\n毒状態に　することが　ある。",
+    "index": 188
+  },
+  {
+    "key": "BW_messages_common_0203_0189",
+    "original": "相手の　顔などに\n泥を　投げつけて　攻撃する。\n命中率を　さげる。",
+    "translation": "相手の　顔などに\n泥を　投げつけて　攻撃する。\n命中率を　さげる。",
+    "index": 189
+  },
+  {
+    "key": "BW_messages_common_0203_0190",
+    "original": "相手の　顔などに\n墨を　吹きかけて　攻撃する。\n命中率を　さげることが　ある。",
+    "translation": "相手の　顔などに\n墨を　吹きかけて　攻撃する。\n命中率を　さげることが　ある。",
+    "index": 190
+  },
+  {
+    "key": "BW_messages_common_0203_0191",
+    "original": "相手の　足下に　まきびしを\nしかける。交代で　でてきた　相手の\nポケモンに　ダメージを　与える。",
+    "translation": "相手の　足下に　まきびしを\nしかける。交代で　でてきた　相手の\nポケモンに　ダメージを　与える。",
+    "index": 191
+  },
+  {
+    "key": "BW_messages_common_0203_0192",
+    "original": "大砲の　ような\n電気を　発射して　攻撃する。\n相手を　まひの　状態に　する。",
+    "translation": "大砲の　ような\n電気を　発射して　攻撃する。\n相手を　まひの　状態に　する。",
+    "index": 192
+  },
+  {
+    "key": "BW_messages_common_0203_0193",
+    "original": "ゴーストタイプに　効果がない　技や\n回避率の　高い　相手に\n攻撃が　当たるように　なる。",
+    "translation": "ゴーストタイプに　効果がない　技や\n回避率の　高い　相手に\n攻撃が　当たるように　なる。",
+    "index": 193
+  },
+  {
+    "key": "BW_messages_common_0203_0194",
+    "original": "技を　だしたあと　攻撃を　受けて\nひんしに　なったとき\n攻撃　相手も　ひんしに　する。",
+    "translation": "技を　だしたあと　攻撃を　受けて\nひんしに　なったとき\n攻撃　相手も　ひんしに　する。",
+    "index": 194
+  },
+  {
+    "key": "BW_messages_common_0203_0195",
+    "original": "歌を　聴いた　ポケモンは\n３ターン　たつと　ひんしに　なる。\n交代すると　効果は　なくなる。",
+    "translation": "歌を　聴いた　ポケモンは\n３ターン　たつと　ひんしに　なる。\n交代すると　効果は　なくなる。",
+    "index": 195
+  },
+  {
+    "key": "BW_messages_common_0203_0196",
+    "original": "凍てつく　冷気を\n相手に　吹きつけて　攻撃する。\n相手の　素早さを　さげる。",
+    "translation": "凍てつく　冷気を\n相手に　吹きつけて　攻撃する。\n相手の　素早さを　さげる。",
+    "index": 196
+  },
+  {
+    "key": "BW_messages_common_0203_0197",
+    "original": "相手の　攻撃を\nまったく　受けない。\n連続で　だすと　失敗しやすい。",
+    "translation": "相手の　攻撃を\nまったく　受けない。\n連続で　だすと　失敗しやすい。",
+    "index": 197
+  },
+  {
+    "key": "BW_messages_common_0203_0198",
+    "original": "硬い　ホネで\n相手を　なぐりつけて　攻撃する。\n２ー５回の　あいだ　連続で　だす。",
+    "translation": "硬い　ホネで\n相手を　なぐりつけて　攻撃する。\n２ー５回の　あいだ　連続で　だす。",
+    "index": 198
+  },
+  {
+    "key": "BW_messages_common_0203_0199",
+    "original": "照準を　しっかり　あわせて\n次の　攻撃が　必ず　\n相手に　当たるように　する。",
+    "translation": "照準を　しっかり　あわせて\n次の　攻撃が　必ず　\n相手に　当たるように　する。",
+    "index": 199
+  },
+  {
+    "key": "BW_messages_common_0203_0200",
+    "original": "２ー３ターンの　あいだ\n暴れまくって　攻撃する。\n暴れたあとは　混乱する。",
+    "translation": "２ー３ターンの　あいだ\n暴れまくって　攻撃する。\n暴れたあとは　混乱する。",
+    "index": 200
+  },
+  {
+    "key": "BW_messages_common_0203_0201",
+    "original": "５ターンの　あいだ　砂あらしで\nいわ　じめん　はがねタイプ　以外の\nポケモンに　ダメージを　与える。",
+    "translation": "５ターンの　あいだ　砂あらしで\nいわ　じめん　はがねタイプ　以外の\nポケモンに　ダメージを　与える。",
+    "index": 201
+  },
+  {
+    "key": "BW_messages_common_0203_0202",
+    "original": "養分を　吸い取り　攻撃する。\n与えた　ダメージの\n半分の　ＨＰを　回復できる。",
+    "translation": "養分を　吸い取り　攻撃する。\n与えた　ダメージの\n半分の　ＨＰを　回復できる。",
+    "index": 202
+  },
+  {
+    "key": "BW_messages_common_0203_0203",
+    "original": "攻撃を　受けても\nＨＰを　必ず　１だけ　残せる。\n連続で　だすと　失敗しやすい。",
+    "translation": "攻撃を　受けても\nＨＰを　必ず　１だけ　残せる。\n連続で　だすと　失敗しやすい。",
+    "index": 203
+  },
+  {
+    "key": "BW_messages_common_0203_0204",
+    "original": "かわいく　みつめて　油断を　誘い\n相手の　攻撃を　がくっと　さげる。\n",
+    "translation": "かわいく　みつめて　油断を　誘い\n相手の　攻撃を　がくっと　さげる。\n",
+    "index": 204
+  },
+  {
+    "key": "BW_messages_common_0203_0205",
+    "original": "５ターンの　あいだ　転がり続けて\n攻撃する。技が　当たるたびに\n威力が　あがる。",
+    "translation": "５ターンの　あいだ　転がり続けて\n攻撃する。技が　当たるたびに\n威力が　あがる。",
+    "index": 205
+  },
+  {
+    "key": "BW_messages_common_0203_0206",
+    "original": "相手の　ＨＰが　\n必ず　１だけ　残るように\n手加減して　攻撃する。",
+    "translation": "相手の　ＨＰが　\n必ず　１だけ　残るように\n手加減して　攻撃する。",
+    "index": 206
+  },
+  {
+    "key": "BW_messages_common_0203_0207",
+    "original": "相手を　怒らせて　混乱させる。\n怒りで　相手の　攻撃は\nぐーんと　あがってしまう。",
+    "translation": "相手を　怒らせて　混乱させる。\n怒りで　相手の　攻撃は\nぐーんと　あがってしまう。",
+    "index": 207
+  },
+  {
+    "key": "BW_messages_common_0203_0208",
+    "original": "最大ＨＰの　半分\n自分の　ＨＰを　回復する。\n仲間に　ＨＰを　わけることも　できる。",
+    "translation": "最大ＨＰの　半分\n自分の　ＨＰを　回復する。\n仲間に　ＨＰを　わけることも　できる。",
+    "index": 208
+  },
+  {
+    "key": "BW_messages_common_0203_0209",
+    "original": "電気を　まとい\n相手に　突進して　攻撃する。\nまひ状態に　することが　ある。",
+    "translation": "電気を　まとい\n相手に　突進して　攻撃する。\nまひ状態に　することが　ある。",
+    "index": 209
+  },
+  {
+    "key": "BW_messages_common_0203_0210",
+    "original": "カマや　ツメなどで　相手を\n切りつけて　攻撃する。\n連続で　当てると　威力が　あがる。",
+    "translation": "カマや　ツメなどで　相手を\n切りつけて　攻撃する。\n連続で　当てると　威力が　あがる。",
+    "index": 210
+  },
+  {
+    "key": "BW_messages_common_0203_0211",
+    "original": "硬い　翼を　相手に　たたきつけて\n攻撃する。自分の　防御が\nあがることが　ある。",
+    "translation": "硬い　翼を　相手に　たたきつけて\n攻撃する。自分の　防御が\nあがることが　ある。",
+    "index": 211
+  },
+  {
+    "key": "BW_messages_common_0203_0212",
+    "original": "吸いこまれるような　黒い　まなざしで\nじっと　みつめて　相手を\n戦闘から　逃げられなくする。",
+    "translation": "吸いこまれるような　黒い　まなざしで\nじっと　みつめて　相手を\n戦闘から　逃げられなくする。",
+    "index": 212
+  },
+  {
+    "key": "BW_messages_common_0203_0213",
+    "original": "♂なら♀を　♀なら♂を　誘惑して\nメロメロに　する。\n相手は　技が　だしにくくなる。",
+    "translation": "♂なら♀を　♀なら♂を　誘惑して\nメロメロに　する。\n相手は　技が　だしにくくなる。",
+    "index": 213
+  },
+  {
+    "key": "BW_messages_common_0203_0214",
+    "original": "自分が　おぼえている　技の　うち\nどれか　１つを　くりだす。\n自分が　寝ているときだけ　使える。",
+    "translation": "自分が　おぼえている　技の　うち\nどれか　１つを　くりだす。\n自分が　寝ているときだけ　使える。",
+    "index": 214
+  },
+  {
+    "key": "BW_messages_common_0203_0215",
+    "original": "心地好い　鈴の　音色を　聞かせて\n味方　全員の\n状態異常を　回復　する。",
+    "translation": "心地好い　鈴の　音色を　聞かせて\n味方　全員の\n状態異常を　回復　する。",
+    "index": 215
+  },
+  {
+    "key": "BW_messages_common_0203_0216",
+    "original": "トレーナーの　ために　全力で\n相手を　攻撃する。\nなついているほど　威力は　あがる。",
+    "translation": "トレーナーの　ために　全力で\n相手を　攻撃する。\nなついているほど　威力は　あがる。",
+    "index": 216
+  },
+  {
+    "key": "BW_messages_common_0203_0217",
+    "original": "わなを　しかけた　箱を\n相手に　わたして　攻撃する。ＨＰが\n回復して　しまうことも　ある。",
+    "translation": "わなを　しかけた　箱を\n相手に　わたして　攻撃する。ＨＰが\n回復して　しまうことも　ある。",
+    "index": 217
+  },
+  {
+    "key": "BW_messages_common_0203_0218",
+    "original": "不満を　はらすため　全力で\n相手を　攻撃する。\nなついていないほど　威力は　あがる。",
+    "translation": "不満を　はらすため　全力で\n相手を　攻撃する。\nなついていないほど　威力は　あがる。",
+    "index": 218
+  },
+  {
+    "key": "BW_messages_common_0203_0219",
+    "original": "５ターンの　あいだ\n不思議な　力に　守られて\n状態異常に　ならなくなる。",
+    "translation": "５ターンの　あいだ\n不思議な　力に　守られて\n状態異常に　ならなくなる。",
+    "index": 219
+  },
+  {
+    "key": "BW_messages_common_0203_0220",
+    "original": "自分の　ＨＰと　相手の　ＨＰを\nあわせて　それを　自分と　相手で\nなかよく　わける。",
+    "translation": "自分の　ＨＰと　相手の　ＨＰを\nあわせて　それを　自分と　相手で\nなかよく　わける。",
+    "index": 220
+  },
+  {
+    "key": "BW_messages_common_0203_0221",
+    "original": "神秘の　炎で\n相手を　焼きつくして　攻撃する。\nやけど状態に　することが　ある。",
+    "translation": "神秘の　炎で\n相手を　焼きつくして　攻撃する。\nやけど状態に　することが　ある。",
+    "index": 221
+  },
+  {
+    "key": "BW_messages_common_0203_0222",
+    "original": "地面を　揺らして　自分の\n周りに　いるものを　攻撃する。\n技の　威力は　いろいろ　変わる。",
+    "translation": "地面を　揺らして　自分の\n周りに　いるものを　攻撃する。\n技の　威力は　いろいろ　変わる。",
+    "index": 222
+  },
+  {
+    "key": "BW_messages_common_0203_0223",
+    "original": "こん身の　力で\nパンチを　くりだして　攻撃する。\n相手を　必ず　混乱させる。",
+    "translation": "こん身の　力で\nパンチを　くりだして　攻撃する。\n相手を　必ず　混乱させる。",
+    "index": 223
+  },
+  {
+    "key": "BW_messages_common_0203_0224",
+    "original": "硬くて　りっぱな　つので　おもいっきり\n相手を　突き刺して　攻撃する。\n",
+    "translation": "硬くて　りっぱな　つので　おもいっきり\n相手を　突き刺して　攻撃する。\n",
+    "index": 224
+  },
+  {
+    "key": "BW_messages_common_0203_0225",
+    "original": "ものすごい　息を\n相手に　吹きつけて　攻撃する。\nまひ状態に　することが　ある。",
+    "translation": "ものすごい　息を\n相手に　吹きつけて　攻撃する。\nまひ状態に　することが　ある。",
+    "index": 225
+  },
+  {
+    "key": "BW_messages_common_0203_0226",
+    "original": "控えの　ポケモンと　入れ替わる。\n能力変化は　替わった\nポケモンが　そのまま　受けつぐ。",
+    "translation": "控えの　ポケモンと　入れ替わる。\n能力変化は　替わった\nポケモンが　そのまま　受けつぐ。",
+    "index": 226
+  },
+  {
+    "key": "BW_messages_common_0203_0227",
+    "original": "相手が　最後に　使った技を\n３ターンの　あいだ\nずっと　ださせる。",
+    "translation": "相手が　最後に　使った技を\n３ターンの　あいだ\nずっと　ださせる。",
+    "index": 227
+  },
+  {
+    "key": "BW_messages_common_0203_0228",
+    "original": "相手　ポケモンが　入れ替わるときに\n技を　だしていると\n倍の　威力で　攻撃できる。",
+    "translation": "相手　ポケモンが　入れ替わるときに\n技を　だしていると\n倍の　威力で　攻撃できる。",
+    "index": 228
+  },
+  {
+    "key": "BW_messages_common_0203_0229",
+    "original": "回転して　相手を　攻撃する。\nしめつける　まきつく　やどりぎのタネ\nまきびし　なども　吹きとばせる。",
+    "translation": "回転して　相手を　攻撃する。\nしめつける　まきつく　やどりぎのタネ\nまきびし　なども　吹きとばせる。",
+    "index": 229
+  },
+  {
+    "key": "BW_messages_common_0203_0230",
+    "original": "香りで　相手の　回避率を　さげる。\n草むら　などで　使うと\nポケモンが　よってくる。",
+    "translation": "香りで　相手の　回避率を　さげる。\n草むら　などで　使うと\nポケモンが　よってくる。",
+    "index": 230
+  },
+  {
+    "key": "BW_messages_common_0203_0231",
+    "original": "硬い　しっぽで\n相手を　たたきつけて　攻撃する。\n相手の　防御を　さげることが　ある。",
+    "translation": "硬い　しっぽで\n相手を　たたきつけて　攻撃する。\n相手の　防御を　さげることが　ある。",
+    "index": 231
+  },
+  {
+    "key": "BW_messages_common_0203_0232",
+    "original": "鋼鉄の　ツメで\n相手を　切り裂いて　攻撃する。\n自分の　攻撃が　あがることが　ある。",
+    "translation": "鋼鉄の　ツメで\n相手を　切り裂いて　攻撃する。\n自分の　攻撃が　あがることが　ある。",
+    "index": 232
+  },
+  {
+    "key": "BW_messages_common_0203_0233",
+    "original": "相手より　あとに　攻撃する。\nそのかわり　自分の　攻撃は\n必ず　命中する。",
+    "translation": "相手より　あとに　攻撃する。\nそのかわり　自分の　攻撃は\n必ず　命中する。",
+    "index": 233
+  },
+  {
+    "key": "BW_messages_common_0203_0234",
+    "original": "自分の　ＨＰを　回復する。\n天気に　よって\n回復の　量が　変化する。",
+    "translation": "自分の　ＨＰを　回復する。\n天気に　よって\n回復の　量が　変化する。",
+    "index": 234
+  },
+  {
+    "key": "BW_messages_common_0203_0235",
+    "original": "自分の　ＨＰを　回復する。\n天気に　よって\n回復の　量が　変化する。",
+    "translation": "自分の　ＨＰを　回復する。\n天気に　よって\n回復の　量が　変化する。",
+    "index": 235
+  },
+  {
+    "key": "BW_messages_common_0203_0236",
+    "original": "自分の　ＨＰを　回復する。\n天気に　よって\n回復の　量が　変化する。",
+    "translation": "自分の　ＨＰを　回復する。\n天気に　よって\n回復の　量が　変化する。",
+    "index": 236
+  },
+  {
+    "key": "BW_messages_common_0203_0237",
+    "original": "技を　使った　ポケモンに　よって\n相手に　与える\n技の　タイプと　威力が　変わる。",
+    "translation": "技を　使った　ポケモンに　よって\n相手に　与える\n技の　タイプと　威力が　変わる。",
+    "index": 237
+  },
+  {
+    "key": "BW_messages_common_0203_0238",
+    "original": "両手チョップを\n相手に　たたきつけて　攻撃する。\n急所に　当たりやすい。",
+    "translation": "両手チョップを\n相手に　たたきつけて　攻撃する。\n急所に　当たりやすい。",
+    "index": 238
+  },
+  {
+    "key": "BW_messages_common_0203_0239",
+    "original": "竜巻を　おこして\n相手を　まきこみ　攻撃する。\n相手を　ひるませることが　ある。",
+    "translation": "竜巻を　おこして\n相手を　まきこみ　攻撃する。\n相手を　ひるませることが　ある。",
+    "index": 239
+  },
+  {
+    "key": "BW_messages_common_0203_0240",
+    "original": "５ターンの　あいだ　雨を　降らせて\nみずタイプの\n技の　威力を　あげる。",
+    "translation": "５ターンの　あいだ　雨を　降らせて\nみずタイプの\n技の　威力を　あげる。",
+    "index": 240
+  },
+  {
+    "key": "BW_messages_common_0203_0241",
+    "original": "５ターンの　あいだ　日差しを\n強くして　ほのおタイプの\n技の　威力を　あげる。",
+    "translation": "５ターンの　あいだ　日差しを\n強くして　ほのおタイプの\n技の　威力を　あげる。",
+    "index": 241
+  },
+  {
+    "key": "BW_messages_common_0203_0242",
+    "original": "鋭い　歯で\n相手を　かみくだいて　攻撃する。\n相手の　防御を　さげることが　ある。",
+    "translation": "鋭い　歯で\n相手を　かみくだいて　攻撃する。\n相手の　防御を　さげることが　ある。",
+    "index": 242
+  },
+  {
+    "key": "BW_messages_common_0203_0243",
+    "original": "相手から　受けた　特殊攻撃の\nダメージを　２倍に　して\nその相手に　返す。",
+    "translation": "相手から　受けた　特殊攻撃の\nダメージを　２倍に　して\nその相手に　返す。",
+    "index": 243
+  },
+  {
+    "key": "BW_messages_common_0203_0244",
+    "original": "自分に　暗示を　かけることで\n能力変化の　状態を\n相手と　同じにする。",
+    "translation": "自分に　暗示を　かけることで\n能力変化の　状態を\n相手と　同じにする。",
+    "index": 244
+  },
+  {
+    "key": "BW_messages_common_0203_0245",
+    "original": "目にも　留まらぬ　ものすごい　速さで\n相手に　突進して　攻撃する。\n必ず　先制攻撃　できる。",
+    "translation": "目にも　留まらぬ　ものすごい　速さで\n相手に　突進して　攻撃する。\n必ず　先制攻撃　できる。",
+    "index": 245
+  },
+  {
+    "key": "BW_messages_common_0203_0246",
+    "original": "原始の　力で　攻撃する。\n自分の　すべての\n能力が　あがることが　ある。",
+    "translation": "原始の　力で　攻撃する。\n自分の　すべての\n能力が　あがることが　ある。",
+    "index": 246
+  },
+  {
+    "key": "BW_messages_common_0203_0247",
+    "original": "黒い影の　塊を　投げつけて\n攻撃する。相手の　特防を\nさげることが　ある。",
+    "translation": "黒い影の　塊を　投げつけて\n攻撃する。相手の　特防を\nさげることが　ある。",
+    "index": 247
+  },
+  {
+    "key": "BW_messages_common_0203_0248",
+    "original": "技を　使った　２ターン後に\n相手に　念力の\n塊を　送って　攻撃する。",
+    "translation": "技を　使った　２ターン後に\n相手に　念力の\n塊を　送って　攻撃する。",
+    "index": 248
+  },
+  {
+    "key": "BW_messages_common_0203_0249",
+    "original": "岩をも　くだくような\nパンチで　攻撃する。相手の\n防御を　さげる　ことが　ある。",
+    "translation": "岩をも　くだくような\nパンチで　攻撃する。相手の\n防御を　さげる　ことが　ある。",
+    "index": 249
+  },
+  {
+    "key": "BW_messages_common_0203_0250",
+    "original": "激しく　渦をまく　水の中に\n４ー５ターンの　あいだ\n相手を　閉じこめて　攻撃する。",
+    "translation": "激しく　渦をまく　水の中に\n４ー５ターンの　あいだ\n相手を　閉じこめて　攻撃する。",
+    "index": 250
+  },
+  {
+    "key": "BW_messages_common_0203_0251",
+    "original": "味方　全員で　攻撃する。\n仲間の　ポケモンが　多いほど\n技の　攻撃回数が　増える。",
+    "translation": "味方　全員で　攻撃する。\n仲間の　ポケモンが　多いほど\n技の　攻撃回数が　増える。",
+    "index": 251
+  },
+  {
+    "key": "BW_messages_common_0203_0252",
+    "original": "先制攻撃で　相手を　ひるませる。\n戦闘に　でたら\nすぐに　ださないと　成功しない。",
+    "translation": "先制攻撃で　相手を　ひるませる。\n戦闘に　でたら\nすぐに　ださないと　成功しない。",
+    "index": 252
+  },
+  {
+    "key": "BW_messages_common_0203_0253",
+    "original": "３ターンの　あいだ\n騒いで　相手を　攻撃する。\nそのあいだは　だれも　眠れなくなる。",
+    "translation": "３ターンの　あいだ\n騒いで　相手を　攻撃する。\nそのあいだは　だれも　眠れなくなる。",
+    "index": 253
+  },
+  {
+    "key": "BW_messages_common_0203_0254",
+    "original": "力を　蓄えて　自分の\n防御と　特防を　あげる。\n最大　３回まで　蓄えられる。",
+    "translation": "力を　蓄えて　自分の\n防御と　特防を　あげる。\n最大　３回まで　蓄えられる。",
+    "index": 254
+  },
+  {
+    "key": "BW_messages_common_0203_0255",
+    "original": "蓄えた　力を\n相手に　ぶつけて　攻撃する。\n蓄えているほど　威力が　あがる。",
+    "translation": "蓄えた　力を\n相手に　ぶつけて　攻撃する。\n蓄えているほど　威力が　あがる。",
+    "index": 255
+  },
+  {
+    "key": "BW_messages_common_0203_0256",
+    "original": "蓄えた　力を　のみこんで\n自分の　ＨＰを　回復する。\n蓄えているほど　回復する。",
+    "translation": "蓄えた　力を　のみこんで\n自分の　ＨＰを　回復する。\n蓄えているほど　回復する。",
+    "index": 256
+  },
+  {
+    "key": "BW_messages_common_0203_0257",
+    "original": "熱い　息を\n相手に　吹きつけて　攻撃する。\nやけど状態に　することが　ある。",
+    "translation": "熱い　息を\n相手に　吹きつけて　攻撃する。\nやけど状態に　することが　ある。",
+    "index": 257
+  },
+  {
+    "key": "BW_messages_common_0203_0258",
+    "original": "５ターンの　あいだ　あられを　降らして\nこおりタイプで　ない　ポケモン\n全員に　ダメージを　与える。",
+    "translation": "５ターンの　あいだ　あられを　降らして\nこおりタイプで　ない　ポケモン\n全員に　ダメージを　与える。",
+    "index": 258
+  },
+  {
+    "key": "BW_messages_common_0203_0259",
+    "original": "相手に　いちゃもんを　つけて　\n同じ　技を　２回連続で\nだせなくする。",
+    "translation": "相手に　いちゃもんを　つけて　\n同じ　技を　２回連続で\nだせなくする。",
+    "index": 259
+  },
+  {
+    "key": "BW_messages_common_0203_0260",
+    "original": "相手を　おだてて　混乱させる。\n同時に　相手の　特攻も\nあげてしまう。",
+    "translation": "相手を　おだてて　混乱させる。\n同時に　相手の　特攻も\nあげてしまう。",
+    "index": 260
+  },
+  {
+    "key": "BW_messages_common_0203_0261",
+    "original": "不気味で　怪しい　炎を　放って\n相手を　やけどの　状態に　する。\n",
+    "translation": "不気味で　怪しい　炎を　放って\n相手を　やけどの　状態に　する。\n",
+    "index": 261
+  },
+  {
+    "key": "BW_messages_common_0203_0262",
+    "original": "自分は　ひんしに　なるが　そのかわりに\n相手の　攻撃と　特攻を\nがくっと　さげる。",
+    "translation": "自分は　ひんしに　なるが　そのかわりに\n相手の　攻撃と　特攻を\nがくっと　さげる。",
+    "index": 262
+  },
+  {
+    "key": "BW_messages_common_0203_0263",
+    "original": "自分が　毒　まひ　やけど\n状態のとき　相手に　くりだすと\n技の　威力が　２倍に　なる。",
+    "translation": "自分が　毒　まひ　やけど\n状態のとき　相手に　くりだすと\n技の　威力が　２倍に　なる。",
+    "index": 263
+  },
+  {
+    "key": "BW_messages_common_0203_0264",
+    "original": "精神を　高めて　パンチを　くりだす。\n技を　だすまでに\n攻撃を　受けると　失敗する。",
+    "translation": "精神を　高めて　パンチを　くりだす。\n技を　だすまでに\n攻撃を　受けると　失敗する。",
+    "index": 264
+  },
+  {
+    "key": "BW_messages_common_0203_0265",
+    "original": "まひ状態の　相手には\n威力が　２倍に　なるが\nかわりに　相手の　まひが　治る。",
+    "translation": "まひ状態の　相手には\n威力が　２倍に　なるが\nかわりに　相手の　まひが　治る。",
+    "index": 265
+  },
+  {
+    "key": "BW_messages_common_0203_0266",
+    "original": "自分に　注目させて\n相手からの　攻撃を\nすべて　自分に　むけさせる。",
+    "translation": "自分に　注目させて\n相手からの　攻撃を\nすべて　自分に　むけさせる。",
+    "index": 266
+  },
+  {
+    "key": "BW_messages_common_0203_0267",
+    "original": "自然の　力で　攻撃する。\n使う　場所で\nでてくる　技が　変化する。",
+    "translation": "自然の　力で　攻撃する。\n使う　場所で\nでてくる　技が　変化する。",
+    "index": 267
+  },
+  {
+    "key": "BW_messages_common_0203_0268",
+    "original": "次の　ターンに　だす　でんきタイプの\n技の　威力を　あげる。\n自分の　特防も　あがる。",
+    "translation": "次の　ターンに　だす　でんきタイプの\n技の　威力を　あげる。\n自分の　特防も　あがる。",
+    "index": 268
+  },
+  {
+    "key": "BW_messages_common_0203_0269",
+    "original": "相手を　怒らせる。３ターンの\nあいだ　相手は　ダメージを\n与える　技しか　だせなくなる。",
+    "translation": "相手を　怒らせる。３ターンの\nあいだ　相手は　ダメージを\n与える　技しか　だせなくなる。",
+    "index": 269
+  },
+  {
+    "key": "BW_messages_common_0203_0270",
+    "original": "仲間を　助ける。\nてだすけ　された　ポケモンの　技の\n威力は　いつもより　大きくなる。",
+    "translation": "仲間を　助ける。\nてだすけ　された　ポケモンの　技の\n威力は　いつもより　大きくなる。",
+    "index": 270
+  },
+  {
+    "key": "BW_messages_common_0203_0271",
+    "original": "相手の　すきを　ついて\n自分と　相手の\n持ち物を　交換する。",
+    "translation": "相手の　すきを　ついて\n自分と　相手の\n持ち物を　交換する。",
+    "index": 271
+  },
+  {
+    "key": "BW_messages_common_0203_0272",
+    "original": "相手に　なりきって　自分も　相手と\n同じ　特性に　変化する。\n",
+    "translation": "相手に　なりきって　自分も　相手と\n同じ　特性に　変化する。\n",
+    "index": 272
+  },
+  {
+    "key": "BW_messages_common_0203_0273",
+    "original": "次の　ターンに　\n自分の　ＨＰを　最大ＨＰの　\n半分　回復する。",
+    "translation": "次の　ターンに　\n自分の　ＨＰを　最大ＨＰの　\n半分　回復する。",
+    "index": 273
+  },
+  {
+    "key": "BW_messages_common_0203_0274",
+    "original": "大急ぎで　味方の　助けを　かりて\n控えの　ポケモンが　おぼえている\n技を　どれか　１つ　使う。",
+    "translation": "大急ぎで　味方の　助けを　かりて\n控えの　ポケモンが　おぼえている\n技を　どれか　１つ　使う。",
+    "index": 274
+  },
+  {
+    "key": "BW_messages_common_0203_0275",
+    "original": "大地に　根を　張り\n毎ターン　自分の　ＨＰを　回復する。\n根を　張っているので　入れ替えられない。",
+    "translation": "大地に　根を　張り\n毎ターン　自分の　ＨＰを　回復する。\n根を　張っているので　入れ替えられない。",
+    "index": 275
+  },
+  {
+    "key": "BW_messages_common_0203_0276",
+    "original": "すごい　力を　発揮して\n相手を　攻撃する。自分の\n攻撃と　防御が　さがる。",
+    "translation": "すごい　力を　発揮して\n相手を　攻撃する。自分の\n攻撃と　防御が　さがる。",
+    "index": 276
+  },
+  {
+    "key": "BW_messages_common_0203_0277",
+    "original": "状態異常に　なる　技や\nやどりぎのタネ　などを\nだされたとき　相手に　跳ね返す。",
+    "translation": "状態異常に　なる　技や\nやどりぎのタネ　などを\nだされたとき　相手に　跳ね返す。",
+    "index": 277
+  },
+  {
+    "key": "BW_messages_common_0203_0278",
+    "original": "戦闘中に　使って　なくなった\n自分の　持ち物を　再生させて\n使えるように　する。",
+    "translation": "戦闘中に　使って　なくなった\n自分の　持ち物を　再生させて\n使えるように　する。",
+    "index": 278
+  },
+  {
+    "key": "BW_messages_common_0203_0279",
+    "original": "相手から　技を　受けていると\nその相手に　対して\n与える　ダメージが　２倍に　なる。",
+    "translation": "相手から　技を　受けていると\nその相手に　対して\n与える　ダメージが　２倍に　なる。",
+    "index": 279
+  },
+  {
+    "key": "BW_messages_common_0203_0280",
+    "original": "手刀を　勢いよく　振りおろして\n相手を　攻撃する。ひかりのかべや\nリフレクターも　破壊できる。",
+    "translation": "手刀を　勢いよく　振りおろして\n相手を　攻撃する。ひかりのかべや\nリフレクターも　破壊できる。",
+    "index": 280
+  },
+  {
+    "key": "BW_messages_common_0203_0281",
+    "original": "大きな　あくびで　眠気を　誘う。\n次の　ターンに\n相手を　眠り状態に　する。",
+    "translation": "大きな　あくびで　眠気を　誘う。\n次の　ターンに\n相手を　眠り状態に　する。",
+    "index": 281
+  },
+  {
+    "key": "BW_messages_common_0203_0282",
+    "original": "相手の　持ち物を　はたき　落として\n戦闘が　終わるまで\n使えなくする。",
+    "translation": "相手の　持ち物を　はたき　落として\n戦闘が　終わるまで\n使えなくする。",
+    "index": 282
+  },
+  {
+    "key": "BW_messages_common_0203_0283",
+    "original": "相手の　ＨＰが　自分の　ＨＰと\n同じくらいに　なるように\nダメージを　与える。",
+    "translation": "相手の　ＨＰが　自分の　ＨＰと\n同じくらいに　なるように\nダメージを　与える。",
+    "index": 283
+  },
+  {
+    "key": "BW_messages_common_0203_0284",
+    "original": "怒りを　爆発させて　相手を\n攻撃する。自分の　ＨＰが\n少ないほど　技の　威力は　さがる。",
+    "translation": "怒りを　爆発させて　相手を\n攻撃する。自分の　ＨＰが\n少ないほど　技の　威力は　さがる。",
+    "index": 284
+  },
+  {
+    "key": "BW_messages_common_0203_0285",
+    "original": "超能力で　自分の　特性と\n相手の　特性を　入れ替える。\n",
+    "translation": "超能力で　自分の　特性と\n相手の　特性を　入れ替える。\n",
+    "index": 285
+  },
+  {
+    "key": "BW_messages_common_0203_0286",
+    "original": "相手が　自分と　同じ　技を\nおぼえていたら　相手だけ\nその技を　使えなくする。",
+    "translation": "相手が　自分と　同じ　技を\nおぼえていたら　相手だけ\nその技を　使えなくする。",
+    "index": 286
+  },
+  {
+    "key": "BW_messages_common_0203_0287",
+    "original": "体を　やすめて　自分が　おっている\n毒　まひ　やけどの\n状態異常を　治す。",
+    "translation": "体を　やすめて　自分が　おっている\n毒　まひ　やけどの\n状態異常を　治す。",
+    "index": 287
+  },
+  {
+    "key": "BW_messages_common_0203_0288",
+    "original": "相手の　技で　ひんしに　されたとき\nおんねんを　かけて\nその技の　ＰＰを　０に　する。",
+    "translation": "相手の　技で　ひんしに　されたとき\nおんねんを　かけて\nその技の　ＰＰを　０に　する。",
+    "index": 288
+  },
+  {
+    "key": "BW_messages_common_0203_0289",
+    "original": "相手が　使おうと　した\n回復技や　能力変化の\n技を　うばって　自分に　使う。",
+    "translation": "相手が　使おうと　した\n回復技や　能力変化の\n技を　うばって　自分に　使う。",
+    "index": 289
+  },
+  {
+    "key": "BW_messages_common_0203_0290",
+    "original": "秘密の　力で　\n相手を　攻撃する。使う　場所で\n追加効果が　変化する。",
+    "translation": "秘密の　力で　\n相手を　攻撃する。使う　場所で\n追加効果が　変化する。",
+    "index": 290
+  },
+  {
+    "key": "BW_messages_common_0203_0291",
+    "original": "１ターン目で　潜り　２ターン目に\n浮きあがって　攻撃する。\n海の　奥深くに　潜ることも　できる。",
+    "translation": "１ターン目で　潜り　２ターン目に\n浮きあがって　攻撃する。\n海の　奥深くに　潜ることも　できる。",
+    "index": 291
+  },
+  {
+    "key": "BW_messages_common_0203_0292",
+    "original": "ひらいた　両手で\n相手を　つっぱって　攻撃する。\n２ー５回の　あいだ　連続で　だす。",
+    "translation": "ひらいた　両手で\n相手を　つっぱって　攻撃する。\n２ー５回の　あいだ　連続で　だす。",
+    "index": 292
+  },
+  {
+    "key": "BW_messages_common_0203_0293",
+    "original": "水辺や　草むら　どうくつなど\nいる　場所に　あわせて\n自分の　タイプを　変える。",
+    "translation": "水辺や　草むら　どうくつなど\nいる　場所に　あわせて\n自分の　タイプを　変える。",
+    "index": 293
+  },
+  {
+    "key": "BW_messages_common_0203_0294",
+    "original": "点滅する　光を　眺めて\n自分の　精神を　統一し\n特攻を　ぐぐーんと　あげる。",
+    "translation": "点滅する　光を　眺めて\n自分の　精神を　統一し\n特攻を　ぐぐーんと　あげる。",
+    "index": 294
+  },
+  {
+    "key": "BW_messages_common_0203_0295",
+    "original": "まばゆい　光を\n解放して　攻撃する。\n相手の　特防を　さげることが　ある。",
+    "translation": "まばゆい　光を\n解放して　攻撃する。\n相手の　特防を　さげることが　ある。",
+    "index": 295
+  },
+  {
+    "key": "BW_messages_common_0203_0296",
+    "original": "霧状の　羽毛で　包みこみ　\n攻撃する。\n相手の　特攻を　さげることが　ある。",
+    "translation": "霧状の　羽毛で　包みこみ　\n攻撃する。\n相手の　特攻を　さげることが　ある。",
+    "index": 296
+  },
+  {
+    "key": "BW_messages_common_0203_0297",
+    "original": "羽毛を　ふりまいて\n相手の　体に　からませる。\n相手の　攻撃を　がくっと　さげる。",
+    "translation": "羽毛を　ふりまいて\n相手の　体に　からませる。\n相手の　攻撃を　がくっと　さげる。",
+    "index": 297
+  },
+  {
+    "key": "BW_messages_common_0203_0298",
+    "original": "フラフラと　ダンスを　おどって\n自分の　周りに　いるものを\n混乱状態に　させる。",
+    "translation": "フラフラと　ダンスを　おどって\n自分の　周りに　いるものを\n混乱状態に　させる。",
+    "index": 298
+  },
+  {
+    "key": "BW_messages_common_0203_0299",
+    "original": "攻撃した　相手を\nやけど状態に　することが　ある。\n急所にも　当たりやすい。",
+    "translation": "攻撃した　相手を\nやけど状態に　することが　ある。\n急所にも　当たりやすい。",
+    "index": 299
+  },
+  {
+    "key": "BW_messages_common_0203_0300",
+    "original": "泥を　かぶって　どろどろに　なる。\n自分が　いるあいだ\nでんきタイプの　技を　弱める。",
+    "translation": "泥を　かぶって　どろどろに　なる。\n自分が　いるあいだ\nでんきタイプの　技を　弱める。",
+    "index": 300
+  },
+  {
+    "key": "BW_messages_common_0203_0301",
+    "original": "５ターンの　あいだ　転がり続けて\n相手を　攻撃する。技が　当たるたび\n威力が　あがる。",
+    "translation": "５ターンの　あいだ　転がり続けて\n相手を　攻撃する。技が　当たるたび\n威力が　あがる。",
+    "index": 301
+  },
+  {
+    "key": "BW_messages_common_0203_0302",
+    "original": "トゲの　腕を\n激しく　ふるって　攻撃する。\n相手を　ひるませることが　ある。",
+    "translation": "トゲの　腕を\n激しく　ふるって　攻撃する。\n相手を　ひるませることが　ある。",
+    "index": 302
+  },
+  {
+    "key": "BW_messages_common_0203_0303",
+    "original": "怠けて　やすむ。\n自分の　ＨＰを　最大ＨＰの\n半分　回復する。",
+    "translation": "怠けて　やすむ。\n自分の　ＨＰを　最大ＨＰの\n半分　回復する。",
+    "index": 303
+  },
+  {
+    "key": "BW_messages_common_0203_0304",
+    "original": "うるさく　響く　大きな　振動を\n相手に　与えて　攻撃する。\n",
+    "translation": "うるさく　響く　大きな　振動を\n相手に　与えて　攻撃する。\n",
+    "index": 304
+  },
+  {
+    "key": "BW_messages_common_0203_0305",
+    "original": "毒の　ある　キバで\n相手に　かみついて　攻撃する。\n猛毒を　おわせる　ことが　ある。",
+    "translation": "毒の　ある　キバで\n相手に　かみついて　攻撃する。\n猛毒を　おわせる　ことが　ある。",
+    "index": 305
+  },
+  {
+    "key": "BW_messages_common_0203_0306",
+    "original": "硬く　鋭い　ツメで\n切り裂いて　攻撃する。\n相手の　防御を　さげることが　ある。",
+    "translation": "硬く　鋭い　ツメで\n切り裂いて　攻撃する。\n相手の　防御を　さげることが　ある。",
+    "index": 306
+  },
+  {
+    "key": "BW_messages_common_0203_0307",
+    "original": "爆発の　炎で\n相手を　焼きつくして　攻撃する。\n次の　ターンは　動けなくなる。",
+    "translation": "爆発の　炎で\n相手を　焼きつくして　攻撃する。\n次の　ターンは　動けなくなる。",
+    "index": 307
+  },
+  {
+    "key": "BW_messages_common_0203_0308",
+    "original": "水の　大砲を\n相手に　発射して　攻撃する。\n次の　ターンは　動けなくなる。",
+    "translation": "水の　大砲を\n相手に　発射して　攻撃する。\n次の　ターンは　動けなくなる。",
+    "index": 308
+  },
+  {
+    "key": "BW_messages_common_0203_0309",
+    "original": "すい星の　ごとく　パンチを　くりだして\n相手を　攻撃する。自分の　\n攻撃が　あがることが　ある。",
+    "translation": "すい星の　ごとく　パンチを　くりだして\n相手を　攻撃する。自分の　\n攻撃が　あがることが　ある。",
+    "index": 309
+  },
+  {
+    "key": "BW_messages_common_0203_0310",
+    "original": "大きな　声などで\n不意に　驚かして　攻撃する。\n相手を　ひるませることが　ある。",
+    "translation": "大きな　声などで\n不意に　驚かして　攻撃する。\n相手を　ひるませることが　ある。",
+    "index": 310
+  },
+  {
+    "key": "BW_messages_common_0203_0311",
+    "original": "使ったときの　天気に　よって\n技の　タイプと　威力が　変わる。\n",
+    "translation": "使ったときの　天気に　よって\n技の　タイプと　威力が　変わる。\n",
+    "index": 311
+  },
+  {
+    "key": "BW_messages_common_0203_0312",
+    "original": "心地好い　やすらぐ　香りを　かがせて\n味方全員の　状態異常を　回復する。\n",
+    "translation": "心地好い　やすらぐ　香りを　かがせて\n味方全員の　状態異常を　回復する。\n",
+    "index": 312
+  },
+  {
+    "key": "BW_messages_common_0203_0313",
+    "original": "ないた　ふりをして　涙を　流す。\nこまらせる　ことで\n相手の　特防を　がくっと　さげる。",
+    "translation": "ないた　ふりをして　涙を　流す。\nこまらせる　ことで\n相手の　特防を　がくっと　さげる。",
+    "index": 313
+  },
+  {
+    "key": "BW_messages_common_0203_0314",
+    "original": "鋭い　風で\n相手を　切りつけて　攻撃する。\n急所に　当たりやすい。",
+    "translation": "鋭い　風で\n相手を　切りつけて　攻撃する。\n急所に　当たりやすい。",
+    "index": 314
+  },
+  {
+    "key": "BW_messages_common_0203_0315",
+    "original": "フルパワーで　相手を　攻撃する。\n使うと　反動で\n自分の　特攻が　がくっと　さがる。",
+    "translation": "フルパワーで　相手を　攻撃する。\n使うと　反動で\n自分の　特攻が　がくっと　さがる。",
+    "index": 315
+  },
+  {
+    "key": "BW_messages_common_0203_0316",
+    "original": "ゴーストタイプに　効果がない　技や\n回避率の　高い　相手に\n攻撃が　当たるように　なる。",
+    "translation": "ゴーストタイプに　効果がない　技や\n回避率の　高い　相手に\n攻撃が　当たるように　なる。",
+    "index": 316
+  },
+  {
+    "key": "BW_messages_common_0203_0317",
+    "original": "岩石を　投げつけて　攻撃する。\n相手の　動きを　封じることで\n素早さを　さげる。",
+    "translation": "岩石を　投げつけて　攻撃する。\n相手の　動きを　封じることで\n素早さを　さげる。",
+    "index": 317
+  },
+  {
+    "key": "BW_messages_common_0203_0318",
+    "original": "風に　りんぷんを　のせて　相手を\n攻撃する。自分の　すべての\n能力が　あがることが　ある。",
+    "translation": "風に　りんぷんを　のせて　相手を\n攻撃する。自分の　すべての\n能力が　あがることが　ある。",
+    "index": 318
+  },
+  {
+    "key": "BW_messages_common_0203_0319",
+    "original": "金属を　こすって　でるような\nいやな　音を　聞かせる。\n相手の　特防を　がくっと　さげる。",
+    "translation": "金属を　こすって　でるような\nいやな　音を　聞かせる。\n相手の　特防を　がくっと　さげる。",
+    "index": 319
+  },
+  {
+    "key": "BW_messages_common_0203_0320",
+    "original": "心地好い　笛の　音色を　聞かせて\n相手を　眠りの　状態に　する。\n",
+    "translation": "心地好い　笛の　音色を　聞かせて\n相手を　眠りの　状態に　する。\n",
+    "index": 320
+  },
+  {
+    "key": "BW_messages_common_0203_0321",
+    "original": "体を　くすぐり　笑わせる　ことで\n相手の　攻撃と　防御を　さげる。\n",
+    "translation": "体を　くすぐり　笑わせる　ことで\n相手の　攻撃と　防御を　さげる。\n",
+    "index": 321
+  },
+  {
+    "key": "BW_messages_common_0203_0322",
+    "original": "宇宙から　神秘の　力を\nとりこむ　ことで\n自分の　防御と　特防を　あげる。",
+    "translation": "宇宙から　神秘の　力を\nとりこむ　ことで\n自分の　防御と　特防を　あげる。",
+    "index": 322
+  },
+  {
+    "key": "BW_messages_common_0203_0323",
+    "original": "潮を　吹きつけて　攻撃する。\n自分の　ＨＰが　少ないほど\n技の　威力は　さがる。",
+    "translation": "潮を　吹きつけて　攻撃する。\n自分の　ＨＰが　少ないほど\n技の　威力は　さがる。",
+    "index": 323
+  },
+  {
+    "key": "BW_messages_common_0203_0324",
+    "original": "不思議な　光を\n発射して　攻撃する。\n相手を　混乱させることが　ある。",
+    "translation": "不思議な　光を\n発射して　攻撃する。\n相手を　混乱させることが　ある。",
+    "index": 324
+  },
+  {
+    "key": "BW_messages_common_0203_0325",
+    "original": "影に　まぎれて　パンチを　くりだす。\n攻撃は　必ず　命中する。\n",
+    "translation": "影に　まぎれて　パンチを　くりだす。\n攻撃は　必ず　命中する。\n",
+    "index": 325
+  },
+  {
+    "key": "BW_messages_common_0203_0326",
+    "original": "みえない　不思議な　力を\n送って　攻撃する。\n相手を　ひるませることが　ある。",
+    "translation": "みえない　不思議な　力を\n送って　攻撃する。\n相手を　ひるませることが　ある。",
+    "index": 326
+  },
+  {
+    "key": "BW_messages_common_0203_0327",
+    "original": "空に　むかうような　高い　アッパーで\n相手を　突きあげて　攻撃する。\n",
+    "translation": "空に　むかうような　高い　アッパーで\n相手を　突きあげて　攻撃する。\n",
+    "index": 327
+  },
+  {
+    "key": "BW_messages_common_0203_0328",
+    "original": "激しく　吹きあれる　砂あらしの\n中に　４ー５ターンの　あいだ\n相手を　閉じこめて　攻撃する。",
+    "translation": "激しく　吹きあれる　砂あらしの\n中に　４ー５ターンの　あいだ\n相手を　閉じこめて　攻撃する。",
+    "index": 328
+  },
+  {
+    "key": "BW_messages_common_0203_0329",
+    "original": "絶対零度の　冷たさで\n相手を　攻撃する。\n当たれば　一撃で　ひんしに　する。",
+    "translation": "絶対零度の　冷たさで\n相手を　攻撃する。\n当たれば　一撃で　ひんしに　する。",
+    "index": 329
+  },
+  {
+    "key": "BW_messages_common_0203_0330",
+    "original": "濁った　水を\n相手に　発射して　攻撃する。\n命中率を　さげることが　ある。",
+    "translation": "濁った　水を\n相手に　発射して　攻撃する。\n命中率を　さげることが　ある。",
+    "index": 330
+  },
+  {
+    "key": "BW_messages_common_0203_0331",
+    "original": "タネを　勢いよく\n相手に　発射して　攻撃する。\n２ー５回の　あいだ　連続で　だす。",
+    "translation": "タネを　勢いよく\n相手に　発射して　攻撃する。\n２ー５回の　あいだ　連続で　だす。",
+    "index": 331
+  },
+  {
+    "key": "BW_messages_common_0203_0332",
+    "original": "素早い　動きで\n相手を　ほんろうして　切りつける。\n攻撃は　必ず　命中する。",
+    "translation": "素早い　動きで\n相手を　ほんろうして　切りつける。\n攻撃は　必ず　命中する。",
+    "index": 332
+  },
+  {
+    "key": "BW_messages_common_0203_0333",
+    "original": "鋭い　氷柱を\n相手に　発射して　攻撃する。\n２ー５回の　あいだ　連続で　だす。",
+    "translation": "鋭い　氷柱を\n相手に　発射して　攻撃する。\n２ー５回の　あいだ　連続で　だす。",
+    "index": 333
+  },
+  {
+    "key": "BW_messages_common_0203_0334",
+    "original": "皮膚を　鉄のように\n硬くする　ことで\n自分の　防御を　ぐーんと　あげる。",
+    "translation": "皮膚を　鉄のように\n硬くする　ことで\n自分の　防御を　ぐーんと　あげる。",
+    "index": 334
+  },
+  {
+    "key": "BW_messages_common_0203_0335",
+    "original": "両手を　ひろげて　たちはだかり\n相手の　逃げ道を　ふさいで\n逃げられなくする。",
+    "translation": "両手を　ひろげて　たちはだかり\n相手の　逃げ道を　ふさいで\n逃げられなくする。",
+    "index": 335
+  },
+  {
+    "key": "BW_messages_common_0203_0336",
+    "original": "大声で　ほえて　気合を　高め\n自分の　攻撃を　あげる。\n",
+    "translation": "大声で　ほえて　気合を　高め\n自分の　攻撃を　あげる。\n",
+    "index": 336
+  },
+  {
+    "key": "BW_messages_common_0203_0337",
+    "original": "鋭く　とがった　巨大な　ツメで\n相手を　切り裂いて　攻撃する。\n",
+    "translation": "鋭く　とがった　巨大な　ツメで\n相手を　切り裂いて　攻撃する。\n",
+    "index": 337
+  },
+  {
+    "key": "BW_messages_common_0203_0338",
+    "original": "大きな　樹木で\n相手を　たたきつけて　攻撃する。\n次の　ターンは　動けなくなる。",
+    "translation": "大きな　樹木で\n相手を　たたきつけて　攻撃する。\n次の　ターンは　動けなくなる。",
+    "index": 338
+  },
+  {
+    "key": "BW_messages_common_0203_0339",
+    "original": "体に　力を　こめて\n筋肉を　ぶあつく　することで\n自分の　攻撃と　防御を　あげる。",
+    "translation": "体に　力を　こめて\n筋肉を　ぶあつく　することで\n自分の　攻撃と　防御を　あげる。",
+    "index": 339
+  },
+  {
+    "key": "BW_messages_common_0203_0340",
+    "original": "空高く　飛び跳ねて\n２ターン目に　相手を　攻撃する。\nまひ状態に　することが　ある。",
+    "translation": "空高く　飛び跳ねて\n２ターン目に　相手を　攻撃する。\nまひ状態に　することが　ある。",
+    "index": 340
+  },
+  {
+    "key": "BW_messages_common_0203_0341",
+    "original": "泥の　塊を\n相手に　投げつけて　攻撃する。\n同時に　相手の　素早さを　さげる。",
+    "translation": "泥の　塊を\n相手に　投げつけて　攻撃する。\n同時に　相手の　素早さを　さげる。",
+    "index": 341
+  },
+  {
+    "key": "BW_messages_common_0203_0342",
+    "original": "しっぽで　たたく。\n毒状態に　することが　あり\n急所にも　当たりやすい。",
+    "translation": "しっぽで　たたく。\n毒状態に　することが　あり\n急所にも　当たりやすい。",
+    "index": 342
+  },
+  {
+    "key": "BW_messages_common_0203_0343",
+    "original": "かわいく　あまえながら\n相手に　ちかづき\n持っている　道具を　うばう。",
+    "translation": "かわいく　あまえながら\n相手に　ちかづき\n持っている　道具を　うばう。",
+    "index": 343
+  },
+  {
+    "key": "BW_messages_common_0203_0344",
+    "original": "電気を　まとって　突進する。\n自分も　かなり　ダメージを　受ける。\nまひ状態に　することが　ある。",
+    "translation": "電気を　まとって　突進する。\n自分も　かなり　ダメージを　受ける。\nまひ状態に　することが　ある。",
+    "index": 344
+  },
+  {
+    "key": "BW_messages_common_0203_0345",
+    "original": "相手を　追跡する\n不思議な　はっぱを まきちらす。\n攻撃は　必ず　命中する。",
+    "translation": "相手を　追跡する\n不思議な　はっぱを まきちらす。\n攻撃は　必ず　命中する。",
+    "index": 345
+  },
+  {
+    "key": "BW_messages_common_0203_0346",
+    "original": "水を　かぶって　びしょびしょに　なる。\n自分が　いるあいだ\nほのおタイプの　技を　弱める。",
+    "translation": "水を　かぶって　びしょびしょに　なる。\n自分が　いるあいだ\nほのおタイプの　技を　弱める。",
+    "index": 346
+  },
+  {
+    "key": "BW_messages_common_0203_0347",
+    "original": "静かに　精神を　統一し\n心を　鎮めることで　自分の\n特攻と　特防を　あげる。",
+    "translation": "静かに　精神を　統一し\n心を　鎮めることで　自分の\n特攻と　特防を　あげる。",
+    "index": 347
+  },
+  {
+    "key": "BW_messages_common_0203_0348",
+    "original": "はっぱを　剣のように　あやつり\n相手を　切りつけて　攻撃する。\n急所に　当たりやすい。",
+    "translation": "はっぱを　剣のように　あやつり\n相手を　切りつけて　攻撃する。\n急所に　当たりやすい。",
+    "index": 348
+  },
+  {
+    "key": "BW_messages_common_0203_0349",
+    "original": "神秘的で　力づよい　舞を\n激しく　おどる。自分の\n攻撃と　素早さを　あげる。",
+    "translation": "神秘的で　力づよい　舞を\n激しく　おどる。自分の\n攻撃と　素早さを　あげる。",
+    "index": 349
+  },
+  {
+    "key": "BW_messages_common_0203_0350",
+    "original": "硬い　岩石を\n相手に　発射して　攻撃する。\n２ー５回の　あいだ　連続で　だす。",
+    "translation": "硬い　岩石を\n相手に　発射して　攻撃する。\n２ー５回の　あいだ　連続で　だす。",
+    "index": 350
+  },
+  {
+    "key": "BW_messages_common_0203_0351",
+    "original": "電撃を　素早く\n相手に　浴びせる。\n攻撃は　必ず　命中する。",
+    "translation": "電撃を　素早く\n相手に　浴びせる。\n攻撃は　必ず　命中する。",
+    "index": 351
+  },
+  {
+    "key": "BW_messages_common_0203_0352",
+    "original": "水の　振動を\n相手に　与えて　攻撃する。\n相手を　混乱させることが　ある。",
+    "translation": "水の　振動を\n相手に　与えて　攻撃する。\n相手を　混乱させることが　ある。",
+    "index": 352
+  },
+  {
+    "key": "BW_messages_common_0203_0353",
+    "original": "技を　使った　２ターン後に\n無数の　光の　束で\n相手を　攻撃する。",
+    "translation": "技を　使った　２ターン後に\n無数の　光の　束で\n相手を　攻撃する。",
+    "index": 353
+  },
+  {
+    "key": "BW_messages_common_0203_0354",
+    "original": "フルパワーで　相手を　攻撃する。\n使うと　反動で\n自分の　特攻が　がくっと　さがる。",
+    "translation": "フルパワーで　相手を　攻撃する。\n使うと　反動で\n自分の　特攻が　がくっと　さがる。",
+    "index": 354
+  },
+  {
+    "key": "BW_messages_common_0203_0355",
+    "original": "地面に　降りて　体を　やすめる。\n最大ＨＰの　半分の\nＨＰを　回復する。",
+    "translation": "地面に　降りて　体を　やすめる。\n最大ＨＰの　半分の\nＨＰを　回復する。",
+    "index": 355
+  },
+  {
+    "key": "BW_messages_common_0203_0356",
+    "original": "５ターンの　あいだ\n重力を　強くして　ふゆうや\n空へ　飛ぶ　技を　使えなくする。",
+    "translation": "５ターンの　あいだ\n重力を　強くして　ふゆうや\n空へ　飛ぶ　技を　使えなくする。",
+    "index": 356
+  },
+  {
+    "key": "BW_messages_common_0203_0357",
+    "original": "あくタイプに　効果がない　技や\n回避率の　高い　相手に\n攻撃が　当たるように　なる。",
+    "translation": "あくタイプに　効果がない　技や\n回避率の　高い　相手に\n攻撃が　当たるように　なる。",
+    "index": 357
+  },
+  {
+    "key": "BW_messages_common_0203_0358",
+    "original": "眠り状態の　相手に\n大きな　ダメージを　与える。　\nかわりに　相手は　眠りから　さめる。",
+    "translation": "眠り状態の　相手に\n大きな　ダメージを　与える。　\nかわりに　相手は　眠りから　さめる。",
+    "index": 358
+  },
+  {
+    "key": "BW_messages_common_0203_0359",
+    "original": "強くて　重い　こぶしを\nふるって　ダメージを　与える。\n自分の　素早さが　さがる。",
+    "translation": "強くて　重い　こぶしを\nふるって　ダメージを　与える。\n自分の　素早さが　さがる。",
+    "index": 359
+  },
+  {
+    "key": "BW_messages_common_0203_0360",
+    "original": "体を　高速に　回転させて\n体当たりする。相手より　素早さが\n遅いほど　強い。",
+    "translation": "体を　高速に　回転させて\n体当たりする。相手より　素早さが\n遅いほど　強い。",
+    "index": 360
+  },
+  {
+    "key": "BW_messages_common_0203_0361",
+    "original": "自分は　ひんしに　なるが\n控えから　でてくる　ポケモンの\n状態異常と　ＨＰを　回復する。",
+    "translation": "自分は　ひんしに　なるが\n控えから　でてくる　ポケモンの\n状態異常と　ＨＰを　回復する。",
+    "index": 361
+  },
+  {
+    "key": "BW_messages_common_0203_0362",
+    "original": "相手が　ＨＰの　半分くらい\nきずを　おっていると　技の　威力が\n２倍に　なる。",
+    "translation": "相手が　ＨＰの　半分くらい\nきずを　おっていると　技の　威力が\n２倍に　なる。",
+    "index": 362
+  },
+  {
+    "key": "BW_messages_common_0203_0363",
+    "original": "きのみから　力を　もらい\n攻撃する。持たせた　きのみで\n技の　タイプと　威力が　変わる。",
+    "translation": "きのみから　力を　もらい\n攻撃する。持たせた　きのみで\n技の　タイプと　威力が　変わる。",
+    "index": 363
+  },
+  {
+    "key": "BW_messages_common_0203_0364",
+    "original": "まもるや　みきりを　している\n相手に　攻撃が　できる。\n守りの　効果を　解除させる。",
+    "translation": "まもるや　みきりを　している\n相手に　攻撃が　できる。\n守りの　効果を　解除させる。",
+    "index": 364
+  },
+  {
+    "key": "BW_messages_common_0203_0365",
+    "original": "くちばしで　攻撃。\n相手が　きのみを　持っているとき\n食べて　きのみの　効果を　受けられる。",
+    "translation": "くちばしで　攻撃。\n相手が　きのみを　持っているとき\n食べて　きのみの　効果を　受けられる。",
+    "index": 365
+  },
+  {
+    "key": "BW_messages_common_0203_0366",
+    "original": "激しく　吹きあれる\n風の渦を　つくり　４ターンの　あいだ\n味方　全員の　素早さを　あげる。",
+    "translation": "激しく　吹きあれる\n風の渦を　つくり　４ターンの　あいだ\n味方　全員の　素早さを　あげる。",
+    "index": 366
+  },
+  {
+    "key": "BW_messages_common_0203_0367",
+    "original": "つぼおしで　体を　活性化させる。\n能力の　どれか　１つを\nぐーんと　あげる。",
+    "translation": "つぼおしで　体を　活性化させる。\n能力の　どれか　１つを\nぐーんと　あげる。",
+    "index": 367
+  },
+  {
+    "key": "BW_messages_common_0203_0368",
+    "original": "技を　だす前に\n最後に　受けた　技の　ダメージを\n大きくして　だした　相手に　返す。",
+    "translation": "技を　だす前に\n最後に　受けた　技の　ダメージを\n大きくして　だした　相手に　返す。",
+    "index": 368
+  },
+  {
+    "key": "BW_messages_common_0203_0369",
+    "original": "攻撃したあと\nものすごい　スピードで　もどってきて\n控えの　ポケモンと　入れ替わる。",
+    "translation": "攻撃したあと\nものすごい　スピードで　もどってきて\n控えの　ポケモンと　入れ替わる。",
+    "index": 369
+  },
+  {
+    "key": "BW_messages_common_0203_0370",
+    "original": "守りを　捨てて　相手の　ふところに\n突撃する。自分の\n防御と　特防が　さがる。",
+    "translation": "守りを　捨てて　相手の　ふところに\n突撃する。自分の\n防御と　特防が　さがる。",
+    "index": 370
+  },
+  {
+    "key": "BW_messages_common_0203_0371",
+    "original": "ためこんで　攻撃する。\n相手より　あとに　攻撃できると\n技の　威力は　２倍に　なる。",
+    "translation": "ためこんで　攻撃する。\n相手より　あとに　攻撃できると\n技の　威力は　２倍に　なる。",
+    "index": 371
+  },
+  {
+    "key": "BW_messages_common_0203_0372",
+    "original": "そのターンに　相手が\nすでに　ダメージを　受けていたら\n技の　威力は　２倍に　なる。",
+    "translation": "そのターンに　相手が\nすでに　ダメージを　受けていたら\n技の　威力は　２倍に　なる。",
+    "index": 372
+  },
+  {
+    "key": "BW_messages_common_0203_0373",
+    "original": "持たせた　道具を　使えなくする。\nトレーナーも　その　ポケモンには\n道具を　使えない。",
+    "translation": "持たせた　道具を　使えなくする。\nトレーナーも　その　ポケモンには\n道具を　使えない。",
+    "index": 373
+  },
+  {
+    "key": "BW_messages_common_0203_0374",
+    "original": "持たせた　道具を\n素早く　投げつけて　攻撃する。\n道具で　威力と　効果が　変わる。",
+    "translation": "持たせた　道具を\n素早く　投げつけて　攻撃する。\n道具で　威力と　効果が　変わる。",
+    "index": 374
+  },
+  {
+    "key": "BW_messages_common_0203_0375",
+    "original": "超能力で　暗示を　かけて\n自分の　受けている　状態異常を\n相手に　うつす。",
+    "translation": "超能力で　暗示を　かけて\n自分の　受けている　状態異常を\n相手に　うつす。",
+    "index": 375
+  },
+  {
+    "key": "BW_messages_common_0203_0376",
+    "original": "きりふだの　残り　ＰＰが\n少なければ　少ないほど\n技の　威力が　あがる。",
+    "translation": "きりふだの　残り　ＰＰが\n少なければ　少ないほど\n技の　威力が　あがる。",
+    "index": 376
+  },
+  {
+    "key": "BW_messages_common_0203_0377",
+    "original": "５ターンの　あいだ　技や\n特性や　持っている　道具によって\nＨＰを　回復　できなくする。",
+    "translation": "５ターンの　あいだ　技や\n特性や　持っている　道具によって\nＨＰを　回復　できなくする。",
+    "index": 377
+  },
+  {
+    "key": "BW_messages_common_0203_0378",
+    "original": "強く　締めあげて　攻撃を　する。\n相手の　ＨＰが　残っているほど\n威力は　あがる。",
+    "translation": "強く　締めあげて　攻撃を　する。\n相手の　ＨＰが　残っているほど\n威力は　あがる。",
+    "index": 378
+  },
+  {
+    "key": "BW_messages_common_0203_0379",
+    "original": "超能力で\n自分の　攻撃と　防御の　\n力を　交換する。",
+    "translation": "超能力で\n自分の　攻撃と　防御の　\n力を　交換する。",
+    "index": 379
+  },
+  {
+    "key": "BW_messages_common_0203_0380",
+    "original": "胃液を　相手の\n体に　吐きつける。ついた　胃液は\n相手の　特性の　効果を　消す。",
+    "translation": "胃液を　相手の\n体に　吐きつける。ついた　胃液は\n相手の　特性の　効果を　消す。",
+    "index": 380
+  },
+  {
+    "key": "BW_messages_common_0203_0381",
+    "original": "天に　むかって　おいのりを　ささげ\n相手の　攻撃を\n急所に　当たらなくする。",
+    "translation": "天に　むかって　おいのりを　ささげ\n相手の　攻撃を\n急所に　当たらなくする。",
+    "index": 381
+  },
+  {
+    "key": "BW_messages_common_0203_0382",
+    "original": "威力を　あげて　相手が\nだそうとする　技を　先にだす。\n先に　だせないと　失敗する。",
+    "translation": "威力を　あげて　相手が\nだそうとする　技を　先にだす。\n先に　だせないと　失敗する。",
+    "index": 382
+  },
+  {
+    "key": "BW_messages_common_0203_0383",
+    "original": "直前に　でた　技を　まねして\n同じ　技を　だす。\n技が　でていないと　失敗する。",
+    "translation": "直前に　でた　技を　まねして\n同じ　技を　だす。\n技が　でていないと　失敗する。",
+    "index": 383
+  },
+  {
+    "key": "BW_messages_common_0203_0384",
+    "original": "超能力で　自分と　相手の\n攻撃と　特攻の\n能力変化を　入れ替える。",
+    "translation": "超能力で　自分と　相手の\n攻撃と　特攻の\n能力変化を　入れ替える。",
+    "index": 384
+  },
+  {
+    "key": "BW_messages_common_0203_0385",
+    "original": "超能力で　自分と　相手の\n防御と　特防の\n能力変化を　入れ替える。",
+    "translation": "超能力で　自分と　相手の\n防御と　特防の\n能力変化を　入れ替える。",
+    "index": 385
+  },
+  {
+    "key": "BW_messages_common_0203_0386",
+    "original": "能力変化で\n相手が　パワーアップ　しているほど\n技の　威力が　あがる。",
+    "translation": "能力変化で\n相手が　パワーアップ　しているほど\n技の　威力が　あがる。",
+    "index": 386
+  },
+  {
+    "key": "BW_messages_common_0203_0387",
+    "original": "戦闘中に　おぼえている　技を\nすべて　使うと　はじめて　だせる\nとっておきの　技。",
+    "translation": "戦闘中に　おぼえている　技を\nすべて　使うと　はじめて　だせる\nとっておきの　技。",
+    "index": 387
+  },
+  {
+    "key": "BW_messages_common_0203_0388",
+    "original": "心を　なやませる　タネを\n植えつける。相手を　眠れなくして\n特性を　ふみんに　する。",
+    "translation": "心を　なやませる　タネを\n植えつける。相手を　眠れなくして\n特性を　ふみんに　する。",
+    "index": 388
+  },
+  {
+    "key": "BW_messages_common_0203_0389",
+    "original": "相手より　先に　攻撃　できる。\n相手が　だす技が\n攻撃技でないと　失敗する。",
+    "translation": "相手より　先に　攻撃　できる。\n相手が　だす技が\n攻撃技でないと　失敗する。",
+    "index": 389
+  },
+  {
+    "key": "BW_messages_common_0203_0390",
+    "original": "相手の　足下に　どくびしを\nしかける。交代で　でてきた　相手の\nポケモンに　毒を　おわせる。",
+    "translation": "相手の　足下に　どくびしを\nしかける。交代で　でてきた　相手の\nポケモンに　毒を　おわせる。",
+    "index": 390
+  },
+  {
+    "key": "BW_messages_common_0203_0391",
+    "original": "超能力で\n自分と　相手に　かかっている\n能力変化を　入れ替える。",
+    "translation": "超能力で\n自分と　相手に　かかっている\n能力変化を　入れ替える。",
+    "index": 391
+  },
+  {
+    "key": "BW_messages_common_0203_0392",
+    "original": "自分の　体の　周りを\n水で　つくった　ベールで　おおう。\n毎ターン　ＨＰを　回復する。",
+    "translation": "自分の　体の　周りを\n水で　つくった　ベールで　おおう。\n毎ターン　ＨＰを　回復する。",
+    "index": 392
+  },
+  {
+    "key": "BW_messages_common_0203_0393",
+    "original": "電気で　つくった　磁力の　力で\n宙に　浮かぶ。\n５ターンの　あいだ　浮遊できる。",
+    "translation": "電気で　つくった　磁力の　力で\n宙に　浮かぶ。\n５ターンの　あいだ　浮遊できる。",
+    "index": 393
+  },
+  {
+    "key": "BW_messages_common_0203_0394",
+    "original": "炎を　まとって　突進する。\n自分も　かなり　ダメージを　受ける。\nやけど状態に　することが　ある。",
+    "translation": "炎を　まとって　突進する。\n自分も　かなり　ダメージを　受ける。\nやけど状態に　することが　ある。",
+    "index": 394
+  },
+  {
+    "key": "BW_messages_common_0203_0395",
+    "original": "相手の　体に\n衝撃波を　当てて　攻撃する。\nまひ状態に　することが　ある。",
+    "translation": "相手の　体に\n衝撃波を　当てて　攻撃する。\nまひ状態に　することが　ある。",
+    "index": 395
+  },
+  {
+    "key": "BW_messages_common_0203_0396",
+    "original": "体の　奥から　波導の　力を\n相手に　うち放つ。\n攻撃は　必ず　命中する。",
+    "translation": "体の　奥から　波導の　力を\n相手に　うち放つ。\n攻撃は　必ず　命中する。",
+    "index": 396
+  },
+  {
+    "key": "BW_messages_common_0203_0397",
+    "original": "自分の　体を　磨いて　空気の\n抵抗を　少なくする。素早さを\nぐーんと　あげることが　できる。",
+    "translation": "自分の　体を　磨いて　空気の\n抵抗を　少なくする。素早さを\nぐーんと　あげることが　できる。",
+    "index": 397
+  },
+  {
+    "key": "BW_messages_common_0203_0398",
+    "original": "毒に　そまった　触手や　腕で\n相手を　突き刺す。\n毒状態に　することが　ある。",
+    "translation": "毒に　そまった　触手や　腕で\n相手を　突き刺す。\n毒状態に　することが　ある。",
+    "index": 398
+  },
+  {
+    "key": "BW_messages_common_0203_0399",
+    "original": "体から　悪意に　みちた\n恐ろしい　オーラを　発する。\n相手を　ひるませることが　ある。",
+    "translation": "体から　悪意に　みちた\n恐ろしい　オーラを　発する。\n相手を　ひるませることが　ある。",
+    "index": 399
+  },
+  {
+    "key": "BW_messages_common_0203_0400",
+    "original": "一瞬の　すきを　ついて\n相手を　切りはらう。\n急所に　当たりやすい。",
+    "translation": "一瞬の　すきを　ついて\n相手を　切りはらう。\n急所に　当たりやすい。",
+    "index": 400
+  },
+  {
+    "key": "BW_messages_common_0203_0401",
+    "original": "激しく　あれくるう　荒波の　ように\n大きな　しっぽを　ふって\n相手を　攻撃する。",
+    "translation": "激しく　あれくるう　荒波の　ように\n大きな　しっぽを　ふって\n相手を　攻撃する。",
+    "index": 401
+  },
+  {
+    "key": "BW_messages_common_0203_0402",
+    "original": "硬い　殻を　もつ　大きな　タネを\n上から　たたきつけて\n相手を　攻撃する。",
+    "translation": "硬い　殻を　もつ　大きな　タネを\n上から　たたきつけて\n相手を　攻撃する。",
+    "index": 402
+  },
+  {
+    "key": "BW_messages_common_0203_0403",
+    "original": "空をも　切り裂く\n空気の　刃で　攻撃する。\n相手を　ひるませることが　ある。",
+    "translation": "空をも　切り裂く\n空気の　刃で　攻撃する。\n相手を　ひるませることが　ある。",
+    "index": 403
+  },
+  {
+    "key": "BW_messages_common_0203_0404",
+    "original": "カマや　ツメを　ハサミのように\n交差させながら　相手を　切り裂く。\n",
+    "translation": "カマや　ツメを　ハサミのように\n交差させながら　相手を　切り裂く。\n",
+    "index": 404
+  },
+  {
+    "key": "BW_messages_common_0203_0405",
+    "original": "はねの　振動で　音波を　おこして\n攻撃する。相手の　特防を\nさげることが　ある。",
+    "translation": "はねの　振動で　音波を　おこして\n攻撃する。相手の　特防を\nさげることが　ある。",
+    "index": 405
+  },
+  {
+    "key": "BW_messages_common_0203_0406",
+    "original": "大きな　口から　衝撃波を\nまきおこして　相手を　攻撃する。\n",
+    "translation": "大きな　口から　衝撃波を\nまきおこして　相手を　攻撃する。\n",
+    "index": 406
+  },
+  {
+    "key": "BW_messages_common_0203_0407",
+    "original": "すさまじい　殺気で　威圧しながら\n体当たりする。\n相手を　ひるませることが　ある。",
+    "translation": "すさまじい　殺気で　威圧しながら\n体当たりする。\n相手を　ひるませることが　ある。",
+    "index": 407
+  },
+  {
+    "key": "BW_messages_common_0203_0408",
+    "original": "宝石のように　きらめく　光を\n発射して　相手を　攻撃する。\n",
+    "translation": "宝石のように　きらめく　光を\n発射して　相手を　攻撃する。\n",
+    "index": 408
+  },
+  {
+    "key": "BW_messages_common_0203_0409",
+    "original": "こぶしから　相手の　力を　吸い取る。\n与えた　ダメージの\n半分の　ＨＰを　回復できる。",
+    "translation": "こぶしから　相手の　力を　吸い取る。\n与えた　ダメージの\n半分の　ＨＰを　回復できる。",
+    "index": 409
+  },
+  {
+    "key": "BW_messages_common_0203_0410",
+    "original": "こぶしを　ふって\n真空の　波を　まきおこす。\n必ず　先制攻撃できる。",
+    "translation": "こぶしを　ふって\n真空の　波を　まきおこす。\n必ず　先制攻撃できる。",
+    "index": 410
+  },
+  {
+    "key": "BW_messages_common_0203_0411",
+    "original": "気合を　高めて\nありったけの　力を　放出する。\n相手の　特防を　さげることが　ある。",
+    "translation": "気合を　高めて\nありったけの　力を　放出する。\n相手の　特防を　さげることが　ある。",
+    "index": 411
+  },
+  {
+    "key": "BW_messages_common_0203_0412",
+    "original": "自然から　集めた\n命の力を　発射する。\n相手の　特防を　さげることが　ある。",
+    "translation": "自然から　集めた\n命の力を　発射する。\n相手の　特防を　さげることが　ある。",
+    "index": 412
+  },
+  {
+    "key": "BW_messages_common_0203_0413",
+    "original": "はねを　おりたたみ\n低空飛行で　突撃する。\n自分も　かなり　ダメージを　受ける。",
+    "translation": "はねを　おりたたみ\n低空飛行で　突撃する。\n自分も　かなり　ダメージを　受ける。",
+    "index": 413
+  },
+  {
+    "key": "BW_messages_common_0203_0414",
+    "original": "相手の　足下へ　大地の力を\n放出する。相手の　特防を\nさげることが　ある。",
+    "translation": "相手の　足下へ　大地の力を\n放出する。相手の　特防を\nさげることが　ある。",
+    "index": 414
+  },
+  {
+    "key": "BW_messages_common_0203_0415",
+    "original": "目にも　留まらぬ　速さで\n自分と　相手の　\n持ち物を　交換する。",
+    "translation": "目にも　留まらぬ　速さで\n自分と　相手の　\n持ち物を　交換する。",
+    "index": 415
+  },
+  {
+    "key": "BW_messages_common_0203_0416",
+    "original": "持てる　力を　すべて　使って\n相手に　突撃する。\n次の　ターンは　動けなくなる。",
+    "translation": "持てる　力を　すべて　使って\n相手に　突撃する。\n次の　ターンは　動けなくなる。",
+    "index": 416
+  },
+  {
+    "key": "BW_messages_common_0203_0417",
+    "original": "悪いことを　考えて\n頭を　活性化させる。\n自分の　特攻を　ぐーんと　あげる。",
+    "translation": "悪いことを　考えて\n頭を　活性化させる。\n自分の　特攻を　ぐーんと　あげる。",
+    "index": 417
+  },
+  {
+    "key": "BW_messages_common_0203_0418",
+    "original": "弾丸の　ような　速くて　硬い\nパンチを　相手に　くりだす。\n必ず　先制攻撃　できる。",
+    "translation": "弾丸の　ような　速くて　硬い\nパンチを　相手に　くりだす。\n必ず　先制攻撃　できる。",
+    "index": 418
+  },
+  {
+    "key": "BW_messages_common_0203_0419",
+    "original": "相手から　技を　受けていると\nその　相手に　対して\n技の　威力が　２倍に　なる。",
+    "translation": "相手から　技を　受けていると\nその　相手に　対して\n技の　威力が　２倍に　なる。",
+    "index": 419
+  },
+  {
+    "key": "BW_messages_common_0203_0420",
+    "original": "氷の塊を　一瞬で　つくり\n相手に　素早く　放つ。\n必ず　先制攻撃　できる。",
+    "translation": "氷の塊を　一瞬で　つくり\n相手に　素早く　放つ。\n必ず　先制攻撃　できる。",
+    "index": 420
+  },
+  {
+    "key": "BW_messages_common_0203_0421",
+    "original": "影から　つくった　鋭い　ツメで\n相手を　切り裂く。\n急所に　当たりやすい。",
+    "translation": "影から　つくった　鋭い　ツメで\n相手を　切り裂く。\n急所に　当たりやすい。",
+    "index": 421
+  },
+  {
+    "key": "BW_messages_common_0203_0422",
+    "original": "電気を　ためた　キバで　かみつく。\n相手を　ひるませたり\nまひ状態に　することが　ある。",
+    "translation": "電気を　ためた　キバで　かみつく。\n相手を　ひるませたり\nまひ状態に　することが　ある。",
+    "index": 422
+  },
+  {
+    "key": "BW_messages_common_0203_0423",
+    "original": "冷気を　ひめた　キバで　かみつく。\n相手を　ひるませたり\nこおり状態に　することが　ある。",
+    "translation": "冷気を　ひめた　キバで　かみつく。\n相手を　ひるませたり\nこおり状態に　することが　ある。",
+    "index": 423
+  },
+  {
+    "key": "BW_messages_common_0203_0424",
+    "original": "炎を　まとった　キバで　かみつく。\n相手を　ひるませたり\nやけど状態に　することが　ある。",
+    "translation": "炎を　まとった　キバで　かみつく。\n相手を　ひるませたり\nやけど状態に　することが　ある。",
+    "index": 424
+  },
+  {
+    "key": "BW_messages_common_0203_0425",
+    "original": "影を　のばして\n相手の　背後から　攻撃する。\n必ず　先制攻撃　できる。",
+    "translation": "影を　のばして\n相手の　背後から　攻撃する。\n必ず　先制攻撃　できる。",
+    "index": 425
+  },
+  {
+    "key": "BW_messages_common_0203_0426",
+    "original": "硬い　泥の　弾を\n相手に　発射して　攻撃する。\n命中率を　さげることが　ある。",
+    "translation": "硬い　泥の　弾を\n相手に　発射して　攻撃する。\n命中率を　さげることが　ある。",
+    "index": 426
+  },
+  {
+    "key": "BW_messages_common_0203_0427",
+    "original": "実体化させた\n心の　刃で　相手を　切り裂く。\n急所に　当たりやすい。",
+    "translation": "実体化させた\n心の　刃で　相手を　切り裂く。\n急所に　当たりやすい。",
+    "index": 427
+  },
+  {
+    "key": "BW_messages_common_0203_0428",
+    "original": "思念の　力を\n額に　集めて　攻撃する。\n相手を　ひるませることが　ある。",
+    "translation": "思念の　力を\n額に　集めて　攻撃する。\n相手を　ひるませることが　ある。",
+    "index": 428
+  },
+  {
+    "key": "BW_messages_common_0203_0429",
+    "original": "磨きあげられた　体から\nせん光の　力を　相手に　放つ。\n命中率を　さげることが　ある。",
+    "translation": "磨きあげられた　体から\nせん光の　力を　相手に　放つ。\n命中率を　さげることが　ある。",
+    "index": 429
+  },
+  {
+    "key": "BW_messages_common_0203_0430",
+    "original": "体の　光を　一点に　集めて\n力を　放つ。\n相手の　特防を　さげることが　ある。",
+    "translation": "体の　光を　一点に　集めて\n力を　放つ。\n相手の　特防を　さげることが　ある。",
+    "index": 430
+  },
+  {
+    "key": "BW_messages_common_0203_0431",
+    "original": "すごい　勢いで　相手に\nつっこみ　攻撃する。\n相手を　混乱させることが　ある。",
+    "translation": "すごい　勢いで　相手に\nつっこみ　攻撃する。\n相手を　混乱させることが　ある。",
+    "index": 431
+  },
+  {
+    "key": "BW_messages_common_0203_0432",
+    "original": "強い風で　相手の　リフレクターや\nひかりのかべ　などを　はらいのける。\n回避率も　さげる。",
+    "translation": "強い風で　相手の　リフレクターや\nひかりのかべ　などを　はらいのける。\n回避率も　さげる。",
+    "index": 432
+  },
+  {
+    "key": "BW_messages_common_0203_0433",
+    "original": "まか不思議な　空間を　つくる。\n５ターンの　あいだ\n遅い　ポケモンから　行動できる。",
+    "translation": "まか不思議な　空間を　つくる。\n５ターンの　あいだ\n遅い　ポケモンから　行動できる。",
+    "index": 433
+  },
+  {
+    "key": "BW_messages_common_0203_0434",
+    "original": "天空から　いん石を　\n相手に　落とす。使うと　反動で\n自分の　特攻が　がくっと　さがる。",
+    "translation": "天空から　いん石を　\n相手に　落とす。使うと　反動で\n自分の　特攻が　がくっと　さがる。",
+    "index": 434
+  },
+  {
+    "key": "BW_messages_common_0203_0435",
+    "original": "まばゆい　電撃で　自分の\n周りに　いるものを　攻撃する。\nまひ状態に　することが　ある。",
+    "translation": "まばゆい　電撃で　自分の\n周りに　いるものを　攻撃する。\nまひ状態に　することが　ある。",
+    "index": 435
+  },
+  {
+    "key": "BW_messages_common_0203_0436",
+    "original": "真っ赤な　炎で　自分の\n周りに　いるものを　攻撃する。\nやけど状態に　することが　ある。",
+    "translation": "真っ赤な　炎で　自分の\n周りに　いるものを　攻撃する。\nやけど状態に　することが　ある。",
+    "index": 436
+  },
+  {
+    "key": "BW_messages_common_0203_0437",
+    "original": "とがった　はっぱで　相手に　あらしを\nおこす。使うと　反動で\n自分の　特攻が　がくっと　さがる。",
+    "translation": "とがった　はっぱで　相手に　あらしを\nおこす。使うと　反動で\n自分の　特攻が　がくっと　さがる。",
+    "index": 437
+  },
+  {
+    "key": "BW_messages_common_0203_0438",
+    "original": "ツタや　触手を　激しく　ふるって\n相手を　たたきつけ　攻撃する。\n",
+    "translation": "ツタや　触手を　激しく　ふるって\n相手を　たたきつけ　攻撃する。\n",
+    "index": 438
+  },
+  {
+    "key": "BW_messages_common_0203_0439",
+    "original": "巨大な　岩を\n相手に　発射して　攻撃する。\n次の　ターンは　動けなくなる。",
+    "translation": "巨大な　岩を\n相手に　発射して　攻撃する。\n次の　ターンは　動けなくなる。",
+    "index": 439
+  },
+  {
+    "key": "BW_messages_common_0203_0440",
+    "original": "毒の　刃で　相手を　切り裂く。\n毒状態に　することが　あり\n急所にも　当たりやすい。",
+    "translation": "毒の　刃で　相手を　切り裂く。\n毒状態に　することが　あり\n急所にも　当たりやすい。",
+    "index": 440
+  },
+  {
+    "key": "BW_messages_common_0203_0441",
+    "original": "汚い　ゴミを\n相手に　ぶつけて　攻撃する。\n毒状態に　することが　ある。",
+    "translation": "汚い　ゴミを\n相手に　ぶつけて　攻撃する。\n毒状態に　することが　ある。",
+    "index": 441
+  },
+  {
+    "key": "BW_messages_common_0203_0442",
+    "original": "鋼の　ような\n硬い　頭で　攻撃する。\n相手を　ひるませることが　ある。",
+    "translation": "鋼の　ような\n硬い　頭で　攻撃する。\n相手を　ひるませることが　ある。",
+    "index": 442
+  },
+  {
+    "key": "BW_messages_common_0203_0443",
+    "original": "相手に　吸いつく\n鋼の　爆弾を　発射する。\n攻撃は　必ず　命中　する。",
+    "translation": "相手に　吸いつく\n鋼の　爆弾を　発射する。\n攻撃は　必ず　命中　する。",
+    "index": 443
+  },
+  {
+    "key": "BW_messages_common_0203_0444",
+    "original": "とがった　岩を\n相手に　突き刺して　攻撃する。\n急所に　当たりやすい。",
+    "translation": "とがった　岩を\n相手に　突き刺して　攻撃する。\n急所に　当たりやすい。",
+    "index": 444
+  },
+  {
+    "key": "BW_messages_common_0203_0445",
+    "original": "♂なら♀を　♀なら♂を　誘惑して\n相手の　特攻を　がくっと　さげる。\n",
+    "translation": "♂なら♀を　♀なら♂を　誘惑して\n相手の　特攻を　がくっと　さげる。\n",
+    "index": 445
+  },
+  {
+    "key": "BW_messages_common_0203_0446",
+    "original": "相手の　周りに　無数の　岩を\n浮かべて　交代で　でてきた　相手の\nポケモンに　ダメージを　与える。",
+    "translation": "相手の　周りに　無数の　岩を\n浮かべて　交代で　でてきた　相手の\nポケモンに　ダメージを　与える。",
+    "index": 446
+  },
+  {
+    "key": "BW_messages_common_0203_0447",
+    "original": "草を　からませて　相手を\n転ばせる。相手が　重いほど\n威力が　あがる。",
+    "translation": "草を　からませて　相手を\n転ばせる。相手が　重いほど\n威力が　あがる。",
+    "index": 447
+  },
+  {
+    "key": "BW_messages_common_0203_0448",
+    "original": "おぼえた　言葉で\n音波を　おこして　攻撃する。\n相手を　混乱させることが　ある。",
+    "translation": "おぼえた　言葉で\n音波を　おこして　攻撃する。\n相手を　混乱させることが　ある。",
+    "index": 448
+  },
+  {
+    "key": "BW_messages_common_0203_0449",
+    "original": "無数の　光弾を　相手に　放出する。\n自分の　持つ　プレートに　より　\nタイプが　変わる。",
+    "translation": "無数の　光弾を　相手に　放出する。\n自分の　持つ　プレートに　より　\nタイプが　変わる。",
+    "index": 449
+  },
+  {
+    "key": "BW_messages_common_0203_0450",
+    "original": "かみついて　攻撃する。\n相手が　きのみを　持っているとき\n食べて　きのみの　効果を　受けられる。",
+    "translation": "かみついて　攻撃する。\n相手が　きのみを　持っているとき\n食べて　きのみの　効果を　受けられる。",
+    "index": 450
+  },
+  {
+    "key": "BW_messages_common_0203_0451",
+    "original": "電撃の　束を　相手に\n発射する。電気を　ためて　自分の\n特攻を　あげることが　ある。",
+    "translation": "電撃の　束を　相手に\n発射する。電気を　ためて　自分の\n特攻を　あげることが　ある。",
+    "index": 451
+  },
+  {
+    "key": "BW_messages_common_0203_0452",
+    "original": "硬い　胴体を\n相手に　たたきつけて　攻撃する。\n自分も　かなり　ダメージを　受ける。",
+    "translation": "硬い　胴体を\n相手に　たたきつけて　攻撃する。\n自分も　かなり　ダメージを　受ける。",
+    "index": 452
+  },
+  {
+    "key": "BW_messages_common_0203_0453",
+    "original": "目にも　留まらぬ　ものすごい　速さで\n相手に　つっこむ。\n必ず　先制攻撃　できる。",
+    "translation": "目にも　留まらぬ　ものすごい　速さで\n相手に　つっこむ。\n必ず　先制攻撃　できる。",
+    "index": 453
+  },
+  {
+    "key": "BW_messages_common_0203_0454",
+    "original": "しもべを　呼びだして\n相手に　むかって　攻撃させる。\n急所に　当たりやすい。",
+    "translation": "しもべを　呼びだして\n相手に　むかって　攻撃させる。\n急所に　当たりやすい。",
+    "index": 454
+  },
+  {
+    "key": "BW_messages_common_0203_0455",
+    "original": "しもべを　呼びだして　自分の　体に\nおおい　つかせる。防御と　特防を\nあげることが　できる。",
+    "translation": "しもべを　呼びだして　自分の　体に\nおおい　つかせる。防御と　特防を\nあげることが　できる。",
+    "index": 455
+  },
+  {
+    "key": "BW_messages_common_0203_0456",
+    "original": "しもべを　呼びだして　きずを　治す。\n最大ＨＰの　半分\n自分の　ＨＰを　回復する。",
+    "translation": "しもべを　呼びだして　きずを　治す。\n最大ＨＰの　半分\n自分の　ＨＰを　回復する。",
+    "index": 456
+  },
+  {
+    "key": "BW_messages_common_0203_0457",
+    "original": "命を　懸けて　こん身の　力で\n相手に　ずつきを　する。自分も\nものすごい　ダメージを　受ける。",
+    "translation": "命を　懸けて　こん身の　力で\n相手に　ずつきを　する。自分も\nものすごい　ダメージを　受ける。",
+    "index": 457
+  },
+  {
+    "key": "BW_messages_common_0203_0458",
+    "original": "しっぽなどを　使い\n相手を　たたいて　攻撃する。\n２回連続で　ダメージを　与える。",
+    "translation": "しっぽなどを　使い\n相手を　たたいて　攻撃する。\n２回連続で　ダメージを　与える。",
+    "index": 458
+  },
+  {
+    "key": "BW_messages_common_0203_0459",
+    "original": "時間が　ゆがむほどの　力を\nうちだして　相手を　攻撃する。\n次の　ターンは　動けなくなる。",
+    "translation": "時間が　ゆがむほどの　力を\nうちだして　相手を　攻撃する。\n次の　ターンは　動けなくなる。",
+    "index": 459
+  },
+  {
+    "key": "BW_messages_common_0203_0460",
+    "original": "周りの　空間ごと　相手を\n引き裂き　ダメージを　与える。\n急所に　当たりやすい。",
+    "translation": "周りの　空間ごと　相手を\n引き裂き　ダメージを　与える。\n急所に　当たりやすい。",
+    "index": 460
+  },
+  {
+    "key": "BW_messages_common_0203_0461",
+    "original": "自分は　ひんしに　なるが\n控えから　でてくる　ポケモンの\nすべての　状態を　回復する。",
+    "translation": "自分は　ひんしに　なるが\n控えから　でてくる　ポケモンの\nすべての　状態を　回復する。",
+    "index": 461
+  },
+  {
+    "key": "BW_messages_common_0203_0462",
+    "original": "すさまじい　力で　相手を　にぎりつぶす。\n相手の　ＨＰが　残っているほど\n威力が　あがる。",
+    "translation": "すさまじい　力で　相手を　にぎりつぶす。\n相手の　ＨＰが　残っているほど\n威力が　あがる。",
+    "index": 462
+  },
+  {
+    "key": "BW_messages_common_0203_0463",
+    "original": "激しく　燃えたぎる　炎の　なかに\n４ー５ターンの　あいだ\n相手を　閉じこめて　攻撃する。",
+    "translation": "激しく　燃えたぎる　炎の　なかに\n４ー５ターンの　あいだ\n相手を　閉じこめて　攻撃する。",
+    "index": 463
+  },
+  {
+    "key": "BW_messages_common_0203_0464",
+    "original": "暗黒の　世界に　ひきずり　落として\n相手を　眠り状態に　する。\n",
+    "translation": "暗黒の　世界に　ひきずり　落として\n相手を　眠り状態に　する。\n",
+    "index": 464
+  },
+  {
+    "key": "BW_messages_common_0203_0465",
+    "original": "体の　中から　衝撃波を\n発生させる。相手の　特防を　\nがくっと　さげることが　ある。",
+    "translation": "体の　中から　衝撃波を\n発生させる。相手の　特防を　\nがくっと　さげることが　ある。",
+    "index": 465
+  },
+  {
+    "key": "BW_messages_common_0203_0466",
+    "original": "みのけも　よだつ　突風で　相手を\n攻撃する。自分の　すべての\n能力が　あがることが　ある。",
+    "translation": "みのけも　よだつ　突風で　相手を\n攻撃する。自分の　すべての\n能力が　あがることが　ある。",
+    "index": 466
+  },
+  {
+    "key": "BW_messages_common_0203_0467",
+    "original": "１ターン目で　姿を　消して\n２ターン目に　相手を　攻撃する。\n守っていても　攻撃は　当たる。",
+    "translation": "１ターン目で　姿を　消して\n２ターン目に　相手を　攻撃する。\n守っていても　攻撃は　当たる。",
+    "index": 467
+  },
+  {
+    "key": "BW_messages_common_0203_0468",
+    "original": "ツメを　磨いて　鋭く　する。\n自分の　攻撃と　\n命中率を　あげる。",
+    "translation": "ツメを　磨いて　鋭く　する。\n自分の　攻撃と　\n命中率を　あげる。",
+    "index": 468
+  },
+  {
+    "key": "BW_messages_common_0203_0469",
+    "original": "味方全員に　当たる　攻撃を\n１ターンの　あいだ　防ぐ。\n連続で　だすと　失敗しやすい。",
+    "translation": "味方全員に　当たる　攻撃を\n１ターンの　あいだ　防ぐ。\n連続で　だすと　失敗しやすい。",
+    "index": 469
+  },
+  {
+    "key": "BW_messages_common_0203_0470",
+    "original": "超能力で　自分と　相手の\n防御と　特防を　たして\n半分に　わける。",
+    "translation": "超能力で　自分と　相手の\n防御と　特防を　たして\n半分に　わける。",
+    "index": 470
+  },
+  {
+    "key": "BW_messages_common_0203_0471",
+    "original": "超能力で　自分と　相手の\n攻撃と　特攻を　たして\n半分に　わける。",
+    "translation": "超能力で　自分と　相手の\n攻撃と　特攻を　たして\n半分に　わける。",
+    "index": 471
+  },
+  {
+    "key": "BW_messages_common_0203_0472",
+    "original": "まか不思議な　空間を　つくる。\n５ターンのあいだ　すべてのポケモンの\n防御と　特防が　入れ替わる。",
+    "translation": "まか不思議な　空間を　つくる。\n５ターンのあいだ　すべてのポケモンの\n防御と　特防が　入れ替わる。",
+    "index": 472
+  },
+  {
+    "key": "BW_messages_common_0203_0473",
+    "original": "不思議な　念波を　実体化して\n相手を　攻撃する。\n物理的な　ダメージを　与える。",
+    "translation": "不思議な　念波を　実体化して\n相手を　攻撃する。\n物理的な　ダメージを　与える。",
+    "index": 473
+  },
+  {
+    "key": "BW_messages_common_0203_0474",
+    "original": "特殊な　毒液を　浴びせかける。\n毒状態の　相手には\n威力が　２倍に　なる。",
+    "translation": "特殊な　毒液を　浴びせかける。\n毒状態の　相手には\n威力が　２倍に　なる。",
+    "index": 474
+  },
+  {
+    "key": "BW_messages_common_0203_0475",
+    "original": "体の　ムダな　部分を　削る。　\n自分の　素早さを　ぐーんと　あげて\n体重も　軽くなる。",
+    "translation": "体の　ムダな　部分を　削る。　\n自分の　素早さを　ぐーんと　あげて\n体重も　軽くなる。",
+    "index": 475
+  },
+  {
+    "key": "BW_messages_common_0203_0476",
+    "original": "イライラさせる　粉を　自分に\nふりかけて　注意を　ひく。相手の\n攻撃を　すべて　自分に　むける。",
+    "translation": "イライラさせる　粉を　自分に\nふりかけて　注意を　ひく。相手の\n攻撃を　すべて　自分に　むける。",
+    "index": 476
+  },
+  {
+    "key": "BW_messages_common_0203_0477",
+    "original": "超能力で　相手を　浮かせる。\n３ターンの　あいだ　攻撃が\n相手に　当たりやすく　なる。",
+    "translation": "超能力で　相手を　浮かせる。\n３ターンの　あいだ　攻撃が\n相手に　当たりやすく　なる。",
+    "index": 477
+  },
+  {
+    "key": "BW_messages_common_0203_0478",
+    "original": "まか不思議な　空間を　つくる。\n５ターンのあいだ　すべてのポケモンの\n道具の　効果が　なくなる。",
+    "translation": "まか不思議な　空間を　つくる。\n５ターンのあいだ　すべてのポケモンの\n道具の　効果が　なくなる。",
+    "index": 478
+  },
+  {
+    "key": "BW_messages_common_0203_0479",
+    "original": "石や　弾を　投げて　飛んでいる\n相手を　攻撃する。相手は\nうち落とされて　地面に　落ちる。",
+    "translation": "石や　弾を　投げて　飛んでいる\n相手を　攻撃する。相手は\nうち落とされて　地面に　落ちる。",
+    "index": 479
+  },
+  {
+    "key": "BW_messages_common_0203_0480",
+    "original": "強烈な　一撃を\n相手に　くりだす。攻撃は\n必ず　急所に　当たる。",
+    "translation": "強烈な　一撃を\n相手に　くりだす。攻撃は\n必ず　急所に　当たる。",
+    "index": 480
+  },
+  {
+    "key": "BW_messages_common_0203_0481",
+    "original": "当たると　はじける　炎で　相手を\n攻撃する。はじけた　炎は\n隣の　相手にも　ふりかかる。",
+    "translation": "当たると　はじける　炎で　相手を\n攻撃する。はじけた　炎は\n隣の　相手にも　ふりかかる。",
+    "index": 481
+  },
+  {
+    "key": "BW_messages_common_0203_0482",
+    "original": "ヘドロの　波で　自分の\n周りに　いるものを　攻撃する。\n毒状態に　することが　ある。",
+    "translation": "ヘドロの　波で　自分の\n周りに　いるものを　攻撃する。\n毒状態に　することが　ある。",
+    "index": 482
+  },
+  {
+    "key": "BW_messages_common_0203_0483",
+    "original": "神秘的で　美しい　舞を\n軽やかに　おどる。自分の　特攻と\n特防と　素早さを　あげる。",
+    "translation": "神秘的で　美しい　舞を\n軽やかに　おどる。自分の　特攻と\n特防と　素早さを　あげる。",
+    "index": 483
+  },
+  {
+    "key": "BW_messages_common_0203_0484",
+    "original": "重たい　体で　相手に　ぶつかって\n攻撃する。自分が　相手より\n重いほど　威力が　あがる。",
+    "translation": "重たい　体で　相手に　ぶつかって\n攻撃する。自分が　相手より\n重いほど　威力が　あがる。",
+    "index": 484
+  },
+  {
+    "key": "BW_messages_common_0203_0485",
+    "original": "不思議な　電波で　周りに　いる\n自分と　同じ　タイプの　\nポケモンに　ダメージを　与える。",
+    "translation": "不思議な　電波で　周りに　いる\n自分と　同じ　タイプの　\nポケモンに　ダメージを　与える。",
+    "index": 485
+  },
+  {
+    "key": "BW_messages_common_0203_0486",
+    "original": "電気の　塊を　相手に\nぶつける。相手より　素早さが\n速いほど　威力が　あがる。",
+    "translation": "電気の　塊を　相手に\nぶつける。相手より　素早さが\n速いほど　威力が　あがる。",
+    "index": 486
+  },
+  {
+    "key": "BW_messages_common_0203_0487",
+    "original": "たくさんの　水を　浴びせかけて\n相手を　みずタイプに　する。\n",
+    "translation": "たくさんの　水を　浴びせかけて\n相手を　みずタイプに　する。\n",
+    "index": 487
+  },
+  {
+    "key": "BW_messages_common_0203_0488",
+    "original": "炎を　まとい　相手を　攻撃する。\n力を　ためて　自分の\n素早さを　あげる。",
+    "translation": "炎を　まとい　相手を　攻撃する。\n力を　ためて　自分の\n素早さを　あげる。",
+    "index": 488
+  },
+  {
+    "key": "BW_messages_common_0203_0489",
+    "original": "とぐろを　まいて　集中する。\n自分の　攻撃と　防御と　\n命中率を　あげる。",
+    "translation": "とぐろを　まいて　集中する。\n自分の　攻撃と　防御と　\n命中率を　あげる。",
+    "index": 489
+  },
+  {
+    "key": "BW_messages_common_0203_0490",
+    "original": "素早い　動きで　相手の　足を\nねらって　攻撃する。\n相手の　素早さを　さげる。",
+    "translation": "素早い　動きで　相手の　足を\nねらって　攻撃する。\n相手の　素早さを　さげる。",
+    "index": 490
+  },
+  {
+    "key": "BW_messages_common_0203_0491",
+    "original": "相手を　とかす　液体を\n吐きだして　攻撃する。\n相手の　特防を　がくっと　さげる。",
+    "translation": "相手を　とかす　液体を\n吐きだして　攻撃する。\n相手の　特防を　がくっと　さげる。",
+    "index": 491
+  },
+  {
+    "key": "BW_messages_common_0203_0492",
+    "original": "相手の　力を　利用する。\n戦っている　相手の　攻撃が\n高いほど　ダメージが　あがる。",
+    "translation": "相手の　力を　利用する。\n戦っている　相手の　攻撃が\n高いほど　ダメージが　あがる。",
+    "index": 492
+  },
+  {
+    "key": "BW_messages_common_0203_0493",
+    "original": "なぞの　念波を　相手に　送る。\n念波を　受けとった　相手は　\n特性が　たんじゅんに　なる。",
+    "translation": "なぞの　念波を　相手に　送る。\n念波を　受けとった　相手は　\n特性が　たんじゅんに　なる。",
+    "index": 493
+  },
+  {
+    "key": "BW_messages_common_0203_0494",
+    "original": "不思議な　リズムで　おどる。\n動きを　まねさせて　自分と　相手の\n特性を　同じに　する。",
+    "translation": "不思議な　リズムで　おどる。\n動きを　まねさせて　自分と　相手の\n特性を　同じに　する。",
+    "index": 494
+  },
+  {
+    "key": "BW_messages_common_0203_0495",
+    "original": "相手の　行動を　サポートして\n自分の　行動の　あとに\n続けて　動けるように　する。",
+    "translation": "相手の　行動を　サポートして\n自分の　行動の　あとに\n続けて　動けるように　する。",
+    "index": 495
+  },
+  {
+    "key": "BW_messages_common_0203_0496",
+    "original": "歌で　相手を　攻撃する。\nみんなで　輪唱すると　続けて\nだすことが　でき　威力も　あがる。",
+    "translation": "歌で　相手を　攻撃する。\nみんなで　輪唱すると　続けて\nだすことが　でき　威力も　あがる。",
+    "index": 496
+  },
+  {
+    "key": "BW_messages_common_0203_0497",
+    "original": "響く　声で　相手を　攻撃する。\n毎ターン　だれかが　技を\n使い続けると　威力が　あがる。",
+    "translation": "響く　声で　相手を　攻撃する。\n毎ターン　だれかが　技を\n使い続けると　威力が　あがる。",
+    "index": 497
+  },
+  {
+    "key": "BW_messages_common_0203_0498",
+    "original": "すきを　みて　堅実に　攻撃する。\n相手の　能力変化に　\n関係なく　ダメージを　与える。",
+    "translation": "すきを　みて　堅実に　攻撃する。\n相手の　能力変化に　\n関係なく　ダメージを　与える。",
+    "index": 498
+  },
+  {
+    "key": "BW_messages_common_0203_0499",
+    "original": "特殊な　泥の　塊を\n相手に　投げつけて　攻撃する。\n能力変化を　もとに　もどす。",
+    "translation": "特殊な　泥の　塊を\n相手に　投げつけて　攻撃する。\n能力変化を　もとに　もどす。",
+    "index": 499
+  },
+  {
+    "key": "BW_messages_common_0203_0500",
+    "original": "蓄積された　パワーで　相手を\n攻撃する。自分の　能力が\nあがっているほど　威力が　あがる。",
+    "translation": "蓄積された　パワーで　相手を\n攻撃する。自分の　能力が\nあがっているほど　威力が　あがる。",
+    "index": 500
+  },
+  {
+    "key": "BW_messages_common_0203_0501",
+    "original": "自分と　味方を　相手の\n先制攻撃から　守る。\n連続で　だすと　失敗しやすい。",
+    "translation": "自分と　味方を　相手の\n先制攻撃から　守る。\n連続で　だすと　失敗しやすい。",
+    "index": 501
+  },
+  {
+    "key": "BW_messages_common_0203_0502",
+    "original": "不思議な　力で　テレポートして\n自分と　味方の　居場所を\n入れ替える。",
+    "translation": "不思議な　力で　テレポートして\n自分と　味方の　居場所を\n入れ替える。",
+    "index": 502
+  },
+  {
+    "key": "BW_messages_common_0203_0503",
+    "original": "熱く　煮えたぎる　水を\n相手に　発射して　攻撃する。\nやけど状態に　することが　ある。",
+    "translation": "熱く　煮えたぎる　水を\n相手に　発射して　攻撃する。\nやけど状態に　することが　ある。",
+    "index": 503
+  },
+  {
+    "key": "BW_messages_common_0203_0504",
+    "original": "殻を　やぶって　自分の　防御\n特防を　さげるが　攻撃　特攻\n素早さを　ぐーんと　あげる。",
+    "translation": "殻を　やぶって　自分の　防御\n特防を　さげるが　攻撃　特攻\n素早さを　ぐーんと　あげる。",
+    "index": 504
+  },
+  {
+    "key": "BW_messages_common_0203_0505",
+    "original": "いやしのはどうを　とばして\n最大ＨＰの　半分\n相手の　ＨＰを　回復する。",
+    "translation": "いやしのはどうを　とばして\n最大ＨＰの　半分\n相手の　ＨＰを　回復する。",
+    "index": 505
+  },
+  {
+    "key": "BW_messages_common_0203_0506",
+    "original": "たたみかける　ように　攻撃する。\n状態異常の　相手に\n大きな　ダメージを　与える。　",
+    "translation": "たたみかける　ように　攻撃する。\n状態異常の　相手に\n大きな　ダメージを　与える。　",
+    "index": 506
+  },
+  {
+    "key": "BW_messages_common_0203_0507",
+    "original": "１ターン目で　相手を　空へ　連れさり\n２ターン目に　落として　攻撃する。\n連れさられた　相手は　動けない。",
+    "translation": "１ターン目で　相手を　空へ　連れさり\n２ターン目に　落として　攻撃する。\n連れさられた　相手は　動けない。",
+    "index": 507
+  },
+  {
+    "key": "BW_messages_common_0203_0508",
+    "original": "歯車を　回して\n自分の　攻撃を　あげる　だけでなく\n素早さも　ぐーんと　あげる。",
+    "translation": "歯車を　回して\n自分の　攻撃を　あげる　だけでなく\n素早さも　ぐーんと　あげる。",
+    "index": 508
+  },
+  {
+    "key": "BW_messages_common_0203_0509",
+    "original": "相手を　投げとばして\n控えの　ポケモンを　ひきずりだす。\n野生の　場合は　戦闘が　終わる。",
+    "translation": "相手を　投げとばして\n控えの　ポケモンを　ひきずりだす。\n野生の　場合は　戦闘が　終わる。",
+    "index": 509
+  },
+  {
+    "key": "BW_messages_common_0203_0510",
+    "original": "炎で　相手を　攻撃する。\n相手が　きのみを　持っているとき\n燃やして　使えなくする。",
+    "translation": "炎で　相手を　攻撃する。\n相手が　きのみを　持っているとき\n燃やして　使えなくする。",
+    "index": 510
+  },
+  {
+    "key": "BW_messages_common_0203_0511",
+    "original": "相手を　おさえつけて\n行動の　順番を\n最後に　する。",
+    "translation": "相手を　おさえつけて\n行動の　順番を\n最後に　する。",
+    "index": 511
+  },
+  {
+    "key": "BW_messages_common_0203_0512",
+    "original": "軽やかに　相手を　攻撃する。\n自分が　道具を　持っていないとき\n大きな　ダメージを　与える。　",
+    "translation": "軽やかに　相手を　攻撃する。\n自分が　道具を　持っていないとき\n大きな　ダメージを　与える。　",
+    "index": 512
+  },
+  {
+    "key": "BW_messages_common_0203_0513",
+    "original": "相手の　タイプを　反射して\n自分も　同じ　タイプに　なる。\n",
+    "translation": "相手の　タイプを　反射して\n自分も　同じ　タイプに　なる。\n",
+    "index": 513
+  },
+  {
+    "key": "BW_messages_common_0203_0514",
+    "original": "倒れた　味方の　かたきを　討つ。\n前の　ターンに　味方が\n倒されていると　威力が　あがる。　",
+    "translation": "倒れた　味方の　かたきを　討つ。\n前の　ターンに　味方が\n倒されていると　威力が　あがる。　",
+    "index": 514
+  },
+  {
+    "key": "BW_messages_common_0203_0515",
+    "original": "命懸けで　相手を　攻撃する。\n自分は　ひんしに　なるが　相手に\nＨＰ分の　ダメージを　与える。",
+    "translation": "命懸けで　相手を　攻撃する。\n自分は　ひんしに　なるが　相手に\nＨＰ分の　ダメージを　与える。",
+    "index": 515
+  },
+  {
+    "key": "BW_messages_common_0203_0516",
+    "original": "相手が　道具を　持っていないとき\n自分が　持っている　道具を\n相手に　わたす。",
+    "translation": "相手が　道具を　持っていないとき\n自分が　持っている　道具を\n相手に　わたす。",
+    "index": 516
+  },
+  {
+    "key": "BW_messages_common_0203_0517",
+    "original": "激しい　炎で\n相手を　包みこみ　攻撃する。\nやけど状態に　する。",
+    "translation": "激しい　炎で\n相手を　包みこみ　攻撃する。\nやけど状態に　する。",
+    "index": 517
+  },
+  {
+    "key": "BW_messages_common_0203_0518",
+    "original": "水の柱で　攻撃する。\nほのおと　組みあわせると　威力が\nあがって　空に　にじが　かかる。",
+    "translation": "水の柱で　攻撃する。\nほのおと　組みあわせると　威力が\nあがって　空に　にじが　かかる。",
+    "index": 518
+  },
+  {
+    "key": "BW_messages_common_0203_0519",
+    "original": "炎の柱で　攻撃する。\nくさと　組みあわせると　威力が\nあがって　周りが　火の海に　なる。",
+    "translation": "炎の柱で　攻撃する。\nくさと　組みあわせると　威力が\nあがって　周りが　火の海に　なる。",
+    "index": 519
+  },
+  {
+    "key": "BW_messages_common_0203_0520",
+    "original": "草の柱で　攻撃する。\nみずと　組みあわせると　威力が\nあがって　あたりが　湿原に　なる。",
+    "translation": "草の柱で　攻撃する。\nみずと　組みあわせると　威力が\nあがって　あたりが　湿原に　なる。",
+    "index": 520
+  },
+  {
+    "key": "BW_messages_common_0203_0521",
+    "original": "攻撃したあと\nものすごい　スピードで　もどってきて\n控えポケモンと　入れ替わる。",
+    "translation": "攻撃したあと\nものすごい　スピードで　もどってきて\n控えポケモンと　入れ替わる。",
+    "index": 521
+  },
+  {
+    "key": "BW_messages_common_0203_0522",
+    "original": "抵抗して　相手を　攻撃する。\n相手の　特攻を　さげる。\n",
+    "translation": "抵抗して　相手を　攻撃する。\n相手の　特攻を　さげる。\n",
+    "index": 522
+  },
+  {
+    "key": "BW_messages_common_0203_0523",
+    "original": "地面を　踏みならして　自分の\n周りに　いるものを　攻撃する。\n相手の　素早さを　さげる。",
+    "translation": "地面を　踏みならして　自分の\n周りに　いるものを　攻撃する。\n相手の　素早さを　さげる。",
+    "index": 523
+  },
+  {
+    "key": "BW_messages_common_0203_0524",
+    "original": "冷たい　息を\n相手に　吹きつけて　攻撃する。\n必ず　急所に　当たる。",
+    "translation": "冷たい　息を\n相手に　吹きつけて　攻撃する。\n必ず　急所に　当たる。",
+    "index": 524
+  },
+  {
+    "key": "BW_messages_common_0203_0525",
+    "original": "相手を　はじきとばして\n控えの　ポケモンを　ひきずりだす。\n野生の　場合は　戦闘が　終わる。",
+    "translation": "相手を　はじきとばして\n控えの　ポケモンを　ひきずりだす。\n野生の　場合は　戦闘が　終わる。",
+    "index": 525
+  },
+  {
+    "key": "BW_messages_common_0203_0526",
+    "original": "自分を　奮いたてて\n攻撃と　特攻を　あげる。\n",
+    "translation": "自分を　奮いたてて\n攻撃と　特攻を　あげる。\n",
+    "index": 526
+  },
+  {
+    "key": "BW_messages_common_0203_0527",
+    "original": "電気の　ネットで\n相手を　捕まえて　攻撃する。\n相手の　素早さを　さげる。",
+    "translation": "電気の　ネットで\n相手を　捕まえて　攻撃する。\n相手の　素早さを　さげる。",
+    "index": 527
+  },
+  {
+    "key": "BW_messages_common_0203_0528",
+    "original": "電気を　まとって\n相手に　ぶつかって　攻撃する。\n自分も　少し　ダメージを　受ける。",
+    "translation": "電気を　まとって\n相手に　ぶつかって　攻撃する。\n自分も　少し　ダメージを　受ける。",
+    "index": 528
+  },
+  {
+    "key": "BW_messages_common_0203_0529",
+    "original": "ドリルのように　体を　回転しながら\n相手に　体当たりする。\n急所に　当たりやすい。",
+    "translation": "ドリルのように　体を　回転しながら\n相手に　体当たりする。\n急所に　当たりやすい。",
+    "index": 529
+  },
+  {
+    "key": "BW_messages_common_0203_0530",
+    "original": "体の　硬い部分で　相手を\nたたいて　攻撃する。\n２回連続で　ダメージを　与える。",
+    "translation": "体の　硬い部分で　相手を\nたたいて　攻撃する。\n２回連続で　ダメージを　与える。",
+    "index": 530
+  },
+  {
+    "key": "BW_messages_common_0203_0531",
+    "original": "かわいい　しぐさで　油断させて\n強烈な　一撃を　浴びせる。\n相手を　ひるませることが　ある。",
+    "translation": "かわいい　しぐさで　油断させて\n強烈な　一撃を　浴びせる。\n相手を　ひるませることが　ある。",
+    "index": 531
+  },
+  {
+    "key": "BW_messages_common_0203_0532",
+    "original": "つのを　突き刺して　相手の　養分を\n吸い取る。与えた　ダメージの\n半分の　ＨＰを　回復できる。",
+    "translation": "つのを　突き刺して　相手の　養分を\n吸い取る。与えた　ダメージの\n半分の　ＨＰを　回復できる。",
+    "index": 532
+  },
+  {
+    "key": "BW_messages_common_0203_0533",
+    "original": "長い　つので　切りつけて　攻撃する。\n相手の　能力変化に　\n関係なく　ダメージを　与える。",
+    "translation": "長い　つので　切りつけて　攻撃する。\n相手の　能力変化に　\n関係なく　ダメージを　与える。",
+    "index": 533
+  },
+  {
+    "key": "BW_messages_common_0203_0534",
+    "original": "鋭い　貝殻で　切りつけて\n攻撃する。相手の　防御を\nさげることが　ある。",
+    "translation": "鋭い　貝殻で　切りつけて\n攻撃する。相手の　防御を\nさげることが　ある。",
+    "index": 534
+  },
+  {
+    "key": "BW_messages_common_0203_0535",
+    "original": "燃える　体で　相手に　ぶつかって\n攻撃する。自分が　相手より\n重いほど　威力が　あがる。",
+    "translation": "燃える　体で　相手に　ぶつかって\n攻撃する。自分が　相手より\n重いほど　威力が　あがる。",
+    "index": 535
+  },
+  {
+    "key": "BW_messages_common_0203_0536",
+    "original": "鋭い　はっぱで　相手を\n包みこんで　攻撃する。\n命中率を　さげることが　ある。",
+    "translation": "鋭い　はっぱで　相手を\n包みこんで　攻撃する。\n命中率を　さげることが　ある。",
+    "index": 536
+  },
+  {
+    "key": "BW_messages_common_0203_0537",
+    "original": "まるめた　体で　回転して\n相手を　おしつぶす。\n相手を　ひるませることが　ある。",
+    "translation": "まるめた　体で　回転して\n相手を　おしつぶす。\n相手を　ひるませることが　ある。",
+    "index": 537
+  },
+  {
+    "key": "BW_messages_common_0203_0538",
+    "original": "フワフワの　綿毛で　自分の\n体を　包みこんで　守る。\n防御を　ぐぐーんと　あげる。",
+    "translation": "フワフワの　綿毛で　自分の\n体を　包みこんで　守る。\n防御を　ぐぐーんと　あげる。",
+    "index": 538
+  },
+  {
+    "key": "BW_messages_common_0203_0539",
+    "original": "暗黒の　衝撃波を\nとばして　相手を　攻撃する。\n命中率を　さげることが　ある。",
+    "translation": "暗黒の　衝撃波を\nとばして　相手を　攻撃する。\n命中率を　さげることが　ある。",
+    "index": 539
+  },
+  {
+    "key": "BW_messages_common_0203_0540",
+    "original": "不思議な　念波を　実体化して\n相手を　攻撃する。\n物理的な　ダメージを　与える。",
+    "translation": "不思議な　念波を　実体化して\n相手を　攻撃する。\n物理的な　ダメージを　与える。",
+    "index": 540
+  },
+  {
+    "key": "BW_messages_common_0203_0541",
+    "original": "硬い　しっぽで\n相手を　たたいて　攻撃する。\n２ー５回の　あいだ　連続で　だす。",
+    "translation": "硬い　しっぽで\n相手を　たたいて　攻撃する。\n２ー５回の　あいだ　連続で　だす。",
+    "index": 541
+  },
+  {
+    "key": "BW_messages_common_0203_0542",
+    "original": "強烈な　風で　相手を\n包みこんで　攻撃する。\n相手を　混乱させることが　ある。",
+    "translation": "強烈な　風で　相手を\n包みこんで　攻撃する。\n相手を　混乱させることが　ある。",
+    "index": 542
+  },
+  {
+    "key": "BW_messages_common_0203_0543",
+    "original": "すごい　アフロの　頭で\n相手に　突進して　攻撃する。\n自分も　少し　ダメージを　受ける。",
+    "translation": "すごい　アフロの　頭で\n相手に　突進して　攻撃する。\n自分も　少し　ダメージを　受ける。",
+    "index": 543
+  },
+  {
+    "key": "BW_messages_common_0203_0544",
+    "original": "鋼鉄の　ギアを　相手に\n投げつけて　攻撃する。\n２回連続で　ダメージを　与える。",
+    "translation": "鋼鉄の　ギアを　相手に\n投げつけて　攻撃する。\n２回連続で　ダメージを　与える。",
+    "index": 544
+  },
+  {
+    "key": "BW_messages_common_0203_0545",
+    "original": "真っ赤な　炎で　自分の\n周りに　いるものを　攻撃する。\nやけど状態に　することが　ある。",
+    "translation": "真っ赤な　炎で　自分の\n周りに　いるものを　攻撃する。\nやけど状態に　することが　ある。",
+    "index": 545
+  },
+  {
+    "key": "BW_messages_common_0203_0546",
+    "original": "光弾を　相手に　放出する。\n自分の　持つ\nカセットにより　タイプが　変わる。",
+    "translation": "光弾を　相手に　放出する。\n自分の　持つ\nカセットにより　タイプが　変わる。",
+    "index": 546
+  },
+  {
+    "key": "BW_messages_common_0203_0547",
+    "original": "いにしえのうたを　相手に　聞かせて\n心に　うったえて　攻撃する。\n眠り状態に　することが　ある。",
+    "translation": "いにしえのうたを　相手に　聞かせて\n心に　うったえて　攻撃する。\n眠り状態に　することが　ある。",
+    "index": 547
+  },
+  {
+    "key": "BW_messages_common_0203_0548",
+    "original": "長い　つので　切りつけて　攻撃する。\nつのが　まとった　不思議な　力は\n物理的な　ダメージを　与える。",
+    "translation": "長い　つので　切りつけて　攻撃する。\nつのが　まとった　不思議な　力は\n物理的な　ダメージを　与える。",
+    "index": 548
+  },
+  {
+    "key": "BW_messages_common_0203_0549",
+    "original": "凍えるような　冷気を\n相手に　吹きつけて　攻撃する。\n相手の　素早さを　さげる。",
+    "translation": "凍えるような　冷気を\n相手に　吹きつけて　攻撃する。\n相手の　素早さを　さげる。",
+    "index": 549
+  },
+  {
+    "key": "BW_messages_common_0203_0550",
+    "original": "ぼうだいな　電気を　身に　まとって\n相手に　突進して　攻撃する。\nまひ状態に　することが　ある。",
+    "translation": "ぼうだいな　電気を　身に　まとって\n相手に　突進して　攻撃する。\nまひ状態に　することが　ある。",
+    "index": 550
+  },
+  {
+    "key": "BW_messages_common_0203_0551",
+    "original": "美しくも　激しい　青い炎で\n相手を　包みこんで　攻撃する。\nやけど状態に　することが　ある。",
+    "translation": "美しくも　激しい　青い炎で\n相手を　包みこんで　攻撃する。\nやけど状態に　することが　ある。",
+    "index": 551
+  },
+  {
+    "key": "BW_messages_common_0203_0552",
+    "original": "炎を　まとい　はばたいて　相手を\n攻撃する。自分の　特攻が\nあがることが　ある。",
+    "translation": "炎を　まとい　はばたいて　相手を\n攻撃する。自分の　特攻が\nあがることが　ある。",
+    "index": 552
+  },
+  {
+    "key": "BW_messages_common_0203_0553",
+    "original": "電気を　まとった　氷の　塊で\n２ターン目に　相手を　たたきつける。\nまひ状態に　することが　ある。",
+    "translation": "電気を　まとった　氷の　塊で\n２ターン目に　相手を　たたきつける。\nまひ状態に　することが　ある。",
+    "index": 553
+  },
+  {
+    "key": "BW_messages_common_0203_0554",
+    "original": "すべてを　凍らせる　激しい　冷気で\n２ターン目に　相手を　包みこむ。\nやけど状態に　することが　ある。",
+    "translation": "すべてを　凍らせる　激しい　冷気で\n２ターン目に　相手を　包みこむ。\nやけど状態に　することが　ある。",
+    "index": 554
+  },
+  {
+    "key": "BW_messages_common_0203_0555",
+    "original": "まくしたてる　ように　怒鳴りつけて\n相手の　特攻を　さげる。\n",
+    "translation": "まくしたてる　ように　怒鳴りつけて\n相手の　特攻を　さげる。\n",
+    "index": 555
+  },
+  {
+    "key": "BW_messages_common_0203_0556",
+    "original": "大きな　氷柱を\n激しく　ぶつけて　攻撃する。\n相手を　ひるませることが　ある。",
+    "translation": "大きな　氷柱を\n激しく　ぶつけて　攻撃する。\n相手を　ひるませることが　ある。",
+    "index": 556
+  },
+  {
+    "key": "BW_messages_common_0203_0557",
+    "original": "しゃく熱の　炎を　額から\n発生させて　捨て身の　体当たり。\n防御　特防　素早さが　さがる。",
+    "translation": "しゃく熱の　炎を　額から\n発生させて　捨て身の　体当たり。\n防御　特防　素早さが　さがる。",
+    "index": 557
+  },
+  {
+    "key": "BW_messages_common_0203_0558",
+    "original": "巨大な　炎を　たたきつける。\n巨大な　雷の　影響を受け\n技の　威力が　あがる。",
+    "translation": "巨大な　炎を　たたきつける。\n巨大な　雷の　影響を受け\n技の　威力が　あがる。",
+    "index": 558
+  },
+  {
+    "key": "BW_messages_common_0203_0559",
+    "original": "巨大な　雷を　たたきつける。\n巨大な　炎の　影響を受け\n技の　威力が　あがる。",
+    "translation": "巨大な　雷を　たたきつける。\n巨大な　炎の　影響を受け\n技の　威力が　あがる。",
+    "index": 559
+  }
+]

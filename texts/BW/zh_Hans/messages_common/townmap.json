@@ -14,7 +14,7 @@
   {
     "key": "BW_messages_common_0185_0002",
     "original": "ここちよい　しおかぜが　ふきぬけ\nなにかを　よかんさせる　いなかまち",
-    "translation": "吹过清爽的海风，\n让人有所遐想的乡风小镇",
+    "translation": "吹过舒适的海风，\n让人心生某种预感的乡村小镇",
     "index": 2
   },
   {
@@ -26,7 +26,7 @@
   {
     "key": "BW_messages_common_0185_0004",
     "original": "こうていさが　ある　おかげで\nみはらしが　いいのが　とくちょう",
-    "translation": "由于这里地形的高低起伏，\n一眼望去风景甚是美丽",
+    "translation": "得益于起伏的地形，\n视野开阔是这里的特色",
     "index": 4
   },
   {
@@ -38,7 +38,7 @@
   {
     "key": "BW_messages_common_0185_0006",
     "original": "ゆきよけの　かいだんは　すみついた\nひとが　ふるさとをおもい　つけたもの",
-    "translation": "除雪楼梯是移居到这里的人们\n为了表达对故乡的思念而建造的。",
+    "translation": "防雪台阶是移居到这里的人们\n怀着对故乡的思念而建造的。",
     "index": 6
   },
   {
@@ -68,7 +68,7 @@
   {
     "key": "BW_messages_common_0185_0011",
     "original": "１００ねんほどまえの　そうこが\nさいりようされ　かっきづく　まち",
-    "translation": "再利用１００年前的仓库\n从而增添活力的小镇。",
+    "translation": "将约１００年前的仓库重新利用，\n因此焕发活力的城市。",
     "index": 11
   },
   {
@@ -98,7 +98,7 @@
   {
     "key": "BW_messages_common_0185_0016",
     "original": "じょうくうの　くもを　つらぬくような\nこうそうビルが　そびえる　だいとし",
-    "translation": "摩天大楼贯穿云层而\n耸立于空中的大都市。",
+    "translation": "摩天大楼耸立，\n仿佛直穿云霄的大都市。",
     "index": 16
   },
   {
@@ -140,7 +140,7 @@
   {
     "key": "BW_messages_common_0185_0023",
     "original": "テーマパークが　たちならび\nかっき　あふれる　ごらくとし",
-    "translation": "拥有主题公园，\n充满活力的娱乐城市",
+    "translation": "主题公园林立，\n充满活力的娱乐城市",
     "index": 23
   },
   {
@@ -212,7 +212,7 @@
   {
     "key": "BW_messages_common_0185_0035",
     "original": "かっそうろの　そばで　さいばいし\nとれた　やさいを　かもつきで　はこぶ",
-    "translation": "在滑行跑道周边种植的蔬菜，\n通过运输机运至各地",
+    "translation": "在飞机跑道旁种植的蔬菜，\n收获后会用货机运送出去",
     "index": 35
   },
   {
@@ -332,7 +332,7 @@
   {
     "key": "BW_messages_common_0185_0055",
     "original": "てつどうしゃりょうが　せいびされたり\nていはくする　しゃりょうきちの　まち",
-    "translation": "列车进行整备\n和停靠的车辆基地。",
+    "translation": "设有车辆基地，供列车\n检修和停靠的小镇。",
     "index": 55
   },
   {
@@ -350,7 +350,7 @@
   {
     "key": "BW_messages_common_0185_0058",
     "original": "ゆたかな　しぜんに　あこがれた\nひとが　かくちから　あつまる　ばしょ",
-    "translation": "向往着丰富自然的人们，\n从世界各地前来聚集于此",
+    "translation": "向往丰富自然环境的人们，\n从各地聚集而来的地方",
     "index": 58
   },
   {
@@ -380,13 +380,13 @@
   {
     "key": "BW_messages_common_0185_0063",
     "original": "たおれて　くうどうに　なった\nきの　うろも　とおることが　できる",
-    "translation": "可以从倒下成为空洞的\n树洞里面穿过去",
+    "translation": "倒下的树木内部已经中空，\n可以从树洞中穿行",
     "index": 63
   },
   {
     "key": "BW_messages_common_0185_0064",
     "original": "かんこうきゃくに　にんきだが\nリゾートとよぶには　きびしい　さばく",
-    "translation": "虽然是观光客的人气景点，\n但也是沙尘肆虐，危险的大沙漠",
+    "translation": "深受游客欢迎，\n但环境严酷，难称度假胜地的沙漠",
     "index": 64
   },
   {
@@ -398,7 +398,7 @@
   {
     "key": "BW_messages_common_0185_0066",
     "original": "あつめられた　たいりょうの　しなを\nいっていの　おんどで　ほぞんしている",
-    "translation": "能够用一定的温度\n保存大量的物品。",
+    "translation": "将收集来的大量物品，\n在恒温下保存。",
     "index": 66
   },
   {
@@ -422,19 +422,19 @@
   {
     "key": "BW_messages_common_0185_0070",
     "original": "けいしゃで　トレーナーを　はばむ\nポケモンリーグ　さいごの　かんもん",
-    "translation": "倾斜着阻碍训练家们的\n宝可梦联盟最后的关卡。",
+    "translation": "以陡坡阻挡训练家的去路，\n通往宝可梦联盟的最后关卡。",
     "index": 70
   },
   {
     "key": "BW_messages_common_0185_0071",
     "original": "ちかづけば　わざわいが　ふりかかると\nいいつたえられる　きょだいな　あな",
-    "translation": "传言一旦靠近就有\n灾祸降临的巨人洞窟。",
+    "translation": "传说一旦靠近就会\n遭遇灾祸的巨大深坑。",
     "index": 71
   },
   {
     "key": "BW_messages_common_0185_0072",
     "original": "ひとと　ポケモンとが　じゆうに\nくらせる　せかいを　ねがう　しま",
-    "translation": "祈祷人和宝可梦可以\n自由生活的小岛。",
+    "translation": "祈愿世界上的人和宝可梦\n都能自由生活的小岛。",
     "index": 72
   },
   {
@@ -446,7 +446,7 @@
   {
     "key": "BW_messages_common_0185_0074",
     "original": "しみこんだ　あまみずが　わきあがり\nちかに　みずたまりを　つくりだした　",
-    "translation": "雨水聚积后在地下\n形成了水塘。",
+    "translation": "渗入地下的雨水涌出，\n在地下形成了水塘。",
     "index": 74
   },
   {
@@ -458,13 +458,13 @@
   {
     "key": "BW_messages_common_0185_0076",
     "original": "たましいを　じょうか　させるという\nおおきな　かねが　ある　たかいとう",
-    "translation": "能让灵魂得以净化，\n有着大钟的高塔",
+    "translation": "高塔上有一口大钟，\n据说能够净化灵魂",
     "index": 76
   },
   {
     "key": "BW_messages_common_0185_0077",
     "original": "たいらな　とちの　くぼみに　たまった\nみずでできた　しつげんと　されている",
-    "translation": "由平地上的坑洼里聚集着水，\n从而形成了湿地",
+    "translation": "据说是平地上的洼地\n积水后形成的湿地",
     "index": 77
   },
   {
@@ -476,7 +476,7 @@
   {
     "key": "BW_messages_common_0185_0079",
     "original": "なみが　かがやいている　として\nせかいでも　ひょうばんの　うみ",
-    "translation": "波光粼粼，世界上\n深受好评的大海",
+    "translation": "以波光粼粼的景色\n闻名世界的海域",
     "index": 79
   },
   {
@@ -488,7 +488,7 @@
   {
     "key": "BW_messages_common_0185_0081",
     "original": "トレーナーが　いないため　ゆっくり\nけしきを　たのしめる　うみぞいのみち",
-    "translation": "因为没有训练家在，\n所以可以慢慢享受景色的\\r\n海岸边的小路。",
+    "translation": "没有训练家，可以悠闲欣赏\n风景的海边小路。",
     "index": 81
   },
   {
@@ -500,13 +500,13 @@
   {
     "key": "BW_messages_common_0185_0083",
     "original": "おおくの　くさむらと　いけによって\nまがりくねった　ながい　どうろ",
-    "translation": "由于有很多草丛和水池，\n从而有些蜿蜒连绵不绝道路",
+    "translation": "由于草丛和池塘众多，\n道路漫长而又蜿蜒曲折",
     "index": 83
   },
   {
     "key": "BW_messages_common_0185_0084",
     "original": "すなあらしのため　２つの　としを\nつなぐ　こうじが　おくれている　みち",
-    "translation": "因为沙暴的影响，连接着两个都市的\n道路的铺装工程被耽搁了。",
+    "translation": "受沙暴影响，连接两座城市的\n道路施工迟迟无法完成。",
     "index": 84
   },
   {
@@ -524,19 +524,19 @@
   {
     "key": "BW_messages_common_0185_0087",
     "original": "ながい　くさむらに　はいらなくても\nすすめるよう　いっぽんばしが　ある",
-    "translation": "为了可以不走进高高的草丛也能\n前进，这里架设了很多独木桥",
+    "translation": "架设了独木桥，\n不进入高草丛也能前进",
     "index": 87
   },
   {
     "key": "BW_messages_common_0185_0088",
     "original": "あめが　おおく　ぬかるんだ\nしっちのなかには　ポケモンが　ひそむ",
-    "translation": "下雨时这里到处都会是泥泞，\n在湿地中也藏有大量的宝可梦",
+    "translation": "这里经常下雨，\n泥泞的湿地中潜伏着宝可梦",
     "index": 88
   },
   {
     "key": "BW_messages_common_0185_0089",
     "original": "ほそうされた　どうろが　はしりやすく\nバイクを　あいするものが　あつまる",
-    "translation": "新铺好的路面很适合摩托车行驶，\n因此聚集了众多摩托车爱好者",
+    "translation": "铺设好的路面易于行驶，\n吸引了众多摩托车爱好者",
     "index": 89
   },
   {
@@ -560,13 +560,13 @@
   {
     "key": "BW_messages_common_0185_0093",
     "original": "あるくだけで　たのしくなってしまう\nなだらかな　おかが　つらなる　ばしょ",
-    "translation": "光是走着就会感到开心的\n平稳丘陵地带。",
+    "translation": "光是走着就会感到开心的\n平缓丘陵地带。",
     "index": 93
   },
   {
     "key": "BW_messages_common_0185_0094",
     "original": "うみの　うえを　つらぬく　すなはまが\nめいぶつの　みずぎわの　みち",
-    "translation": "拥有著名的海边沙滩\n的海边小道。",
+    "translation": "以横贯海面的沙滩闻名的\n水边道路。",
     "index": 94
   },
   {
@@ -608,7 +608,7 @@
   {
     "key": "BW_messages_common_0185_0101",
     "original": "ふねの　うんこうに　あわせて\nあがったり　さがったりする　はし",
-    "translation": "可以让船通行的开合桥。",
+    "translation": "配合船只通行，\n上下开合的桥。",
     "index": 101
   },
   {
@@ -620,13 +620,13 @@
   {
     "key": "BW_messages_common_0185_0103",
     "original": "イッシュを　かいたくした　ひとびとが\nつくり　くらしはじめた　ふるい　はし",
-    "translation": "开拓合众地区的人们\n建造的古老的桥。",
+    "translation": "开拓合众地区的人们\n建造并在上面生活的古老桥梁。",
     "index": 103
   },
   {
     "key": "BW_messages_common_0185_0104",
     "original": "どんな　しょうげきも　やわらげるよう\nデザインされた　さいせんたんの　はし",
-    "translation": "能够缓冲任何冲击，\n用世界最先进设计建造而成的桥",
+    "translation": "为缓冲各种冲击\n而设计的先进桥梁",
     "index": 104
   },
   {

@@ -80,7 +80,7 @@
   {
     "key": "BW_messages_common_0003_0013",
     "original": "この　あいてとは　ろくが　できません\nしばらく　おまち　ください！",
-    "translation": "不能和这个对手进行录像，\n请稍等！",
+    "translation": "无法录制和此对手的对战，\n请稍等！",
     "index": 13
   },
   {
@@ -92,7 +92,7 @@
   {
     "key": "BW_messages_common_0003_0015",
     "original": "この　しょうぶは　ろくが　できません",
-    "translation": "这场战斗不能录像。",
+    "translation": "这场对战无法录像。",
     "index": 15
   },
   {
@@ -194,25 +194,25 @@
   {
     "key": "BW_messages_common_0003_0032",
     "original": "コロシアム　ローテーション\nせいげんなし",
-    "translation": "圆形竞技场　轮盘\n无限制",
+    "translation": "圆形竞技场　转盘\n无限制",
     "index": 32
   },
   {
     "key": "BW_messages_common_0003_0033",
     "original": "コロシアム　ローテーション\nフラット",
-    "translation": "圆形竞技场　轮盘\n受限",
+    "translation": "圆形竞技场　转盘\n受限",
     "index": 33
   },
   {
     "key": "BW_messages_common_0003_0034",
     "original": "コロシアム　ローテーション\nせいげんなし シューターあり",
-    "translation": "圆形竞技场　轮盘\n无限制　有发射器",
+    "translation": "圆形竞技场　转盘\n无限制　有发射器",
     "index": 34
   },
   {
     "key": "BW_messages_common_0003_0035",
     "original": "コロシアム　ローテーション\nフラット　シューターあり",
-    "translation": "圆形竞技场　轮盘\n受限　有发射器",
+    "translation": "圆形竞技场　转盘\n受限　有发射器",
     "index": 35
   },
   {
@@ -308,7 +308,7 @@
   {
     "key": "BW_messages_common_0003_0051",
     "original": "ランダムマッチ　レーティング\nローテーション",
-    "translation": "随机匹配　排名\n转盘",
+    "translation": "随机匹配　积分\n转盘",
     "index": 51
   },
   {

@@ -1,0 +1,164 @@
+[
+  {
+    "key": "B2W2_messages_common_0413_0000",
+    "original": "トレインナンバーを\n入力してください（０１ー[0202,0000]）\\f\n",
+    "translation": "トレインナンバーを\n入力してください（０１ー[0202,0000]）\\f\n",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0413_0001",
+    "original": "ランク[0201,0001]　トレインナンバー[0202,0000]の\nデータを　受け取っています……",
+    "translation": "ランク[0201,0001]　トレインナンバー[0202,0000]の\nデータを　受け取っています……",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0413_0002",
+    "original": "そのトレインは　次の\n更新まで　挑戦できません\\f\n",
+    "translation": "そのトレインは　次の\n更新まで　挑戦できません\\f\n",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0413_0003",
+    "original": "データを　受け取りました！\\f\n",
+    "translation": "データを　受け取りました！\\f\n",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0413_0004",
+    "original": "挑戦を　中止しますか？",
+    "translation": "挑戦を　中止しますか？",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0413_0005",
+    "original": "トレインの　ランクを\n入力してください（０１ー１０）\\f\n",
+    "translation": "トレインの　ランクを\n入力してください（０１ー１０）\\f\n",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0413_0006",
+    "original": "トレインナンバーを\n入力してください（０１ー[0202,0000]）\\f\n",
+    "translation": "トレインナンバーを\n入力してください（０１ー[0202,0000]）\\f\n",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0413_0007",
+    "original": "成績データを　送っています……\n電源を　切らないでください",
+    "translation": "成績データを　送っています……\n電源を　切らないでください",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0413_0008",
+    "original": "データを　送りました\\f\n",
+    "translation": "データを　送りました\\f\n",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0413_0009",
+    "original": "受け取るのを\n中止しますか？",
+    "translation": "受け取るのを\n中止しますか？",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0413_0010",
+    "original": "トレインナンバーを\n入力してください（００１ー[0202,0000]）",
+    "translation": "トレインナンバーを\n入力してください（００１ー[0202,0000]）",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0413_0011",
+    "original": "トレインナンバーを\n入力してください（００１ー[0202,0000]）",
+    "translation": "トレインナンバーを\n入力してください（００１ー[0202,0000]）",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0413_0012",
+    "original": "Ｗｉ－Ｆｉコネクションに　接続",
+    "translation": "Ｗｉ－Ｆｉコネクションに　接続",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0413_0013",
+    "original": "Ｗｉ－Ｆｉトレインは\n現在　メンテナンス中　です\\f\n\nしばらく　お待ちいただいたのち　\nご利用ください\\f\n\n（エラーコード：１３２８１）\\f\n",
+    "translation": "Ｗｉ－Ｆｉトレインは\n現在　メンテナンス中　です\\f\n\nしばらく　お待ちいただいたのち　\nご利用ください\\f\n\n（エラーコード：１３２８１）\\f\n",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0413_0014",
+    "original": "Ｗｉ－Ｆｉトレインは\n現在　混み合っております\\f\n\nしばらく　お待ちいただいたのち\nご利用ください\\f\n\n（エラーコード：１３２８２）\\f\n",
+    "translation": "Ｗｉ－Ｆｉトレインは\n現在　混み合っております\\f\n\nしばらく　お待ちいただいたのち\nご利用ください\\f\n\n（エラーコード：１３２８２）\\f\n",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0413_0015",
+    "original": "Ｗｉ－Ｆｉトレインは\n現在　混み合っております\\f\n\nしばらく　お待ちいただいたのち\nご利用ください\\f\n\n（エラーコード：１３２６１）\\f\n",
+    "translation": "Ｗｉ－Ｆｉトレインは\n現在　混み合っております\\f\n\nしばらく　お待ちいただいたのち\nご利用ください\\f\n\n（エラーコード：１３２６１）\\f\n",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0413_0016",
+    "original": "Ｗｉ－Ｆｉトレインに\n接続できませんでした\\f\n\n受付に　もどります\n（エラーコード：１３２６２）\\f\n",
+    "translation": "Ｗｉ－Ｆｉトレインに\n接続できませんでした\\f\n\n受付に　もどります\n（エラーコード：１３２６２）\\f\n",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0413_0017",
+    "original": "Ｗｉ－Ｆｉトレインに\n接続できませんでした\\f\n\n受付に　もどります\n（エラーコード：１３２６６）\\f\n",
+    "translation": "Ｗｉ－Ｆｉトレインに\n接続できませんでした\\f\n\n受付に　もどります\n（エラーコード：１３２６６）\\f\n",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0413_0018",
+    "original": "Ｗｉ－Ｆｉトレインとの　\n通信が　切断されました\\f\n\n受付に　もどります\n（エラーコード：１３２６４）\\f\n",
+    "translation": "Ｗｉ－Ｆｉトレインとの　\n通信が　切断されました\\f\n\n受付に　もどります\n（エラーコード：１３２６４）\\f\n",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0413_0019",
+    "original": "Ｗｉ－Ｆｉトレインとの　\n通信が　切断されました\\f\n\n受付に　もどります\n（エラーコード：１３２６７）\\f\n",
+    "translation": "Ｗｉ－Ｆｉトレインとの　\n通信が　切断されました\\f\n\n受付に　もどります\n（エラーコード：１３２６７）\\f\n",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0413_0020",
+    "original": "Ｗｉ－Ｆｉトレインに\n指定できない　数字です\\f\n\n（エラーコード：１３２６３）\\f\n",
+    "translation": "Ｗｉ－Ｆｉトレインに\n指定できない　数字です\\f\n\n（エラーコード：１３２６３）\\f\n",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0413_0021",
+    "original": "通信エラーが\n発生しました\\f\n",
+    "translation": "通信エラーが\n発生しました\\f\n",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0413_0022",
+    "original": "通信エラーが\n発生しました\\f\n\n（エラーコード：１３２６７）\\f\n",
+    "translation": "通信エラーが\n発生しました\\f\n\n（エラーコード：１３２６７）\\f\n",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0413_0023",
+    "original": "ポケモンに　問題が　あるようです\\f\n",
+    "translation": "ポケモンに　問題が　あるようです\\f\n",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0413_0024",
+    "original": "Ｗｉ－Ｆｉコネクション　から\n切断しています",
+    "translation": "Ｗｉ－Ｆｉコネクション　から\n切断しています",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0413_0025",
+    "original": "Ｗｉ－Ｆｉコネクション　から\n切断しました",
+    "translation": "Ｗｉ－Ｆｉコネクション　から\n切断しました",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0413_0026",
+    "original": "通信待機中です\nしばらく　お待ちください……",
+    "translation": "通信待機中です\nしばらく　お待ちください……",
+    "index": 26
+  }
+]

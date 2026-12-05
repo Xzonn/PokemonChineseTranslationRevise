@@ -1,0 +1,878 @@
+[
+  {
+    "key": "B2W2_messages_common_0000_0000",
+    "original": "無回答",
+    "translation": "無回答",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0000_0001",
+    "original": "ブラック２",
+    "translation": "ブラック２",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0000_0002",
+    "original": "ホワイト２",
+    "translation": "ホワイト２",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0000_0003",
+    "original": "男",
+    "translation": "男",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0000_0004",
+    "original": "女",
+    "translation": "女",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0000_0005",
+    "original": "対戦",
+    "translation": "対戦",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0000_0006",
+    "original": "交換",
+    "translation": "交換",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0000_0007",
+    "original": "都会",
+    "translation": "都会",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0000_0008",
+    "original": "田舎",
+    "translation": "田舎",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0000_0009",
+    "original": "頭がいい",
+    "translation": "頭がいい",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0000_0010",
+    "original": "運動できる",
+    "translation": "運動できる",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0000_0011",
+    "original": "時間",
+    "translation": "時間",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0000_0012",
+    "original": "お金",
+    "translation": "お金",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0000_0013",
+    "original": "外見",
+    "translation": "外見",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0000_0014",
+    "original": "中身",
+    "translation": "中身",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0000_0015",
+    "original": "かっこいい",
+    "translation": "かっこいい",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0000_0016",
+    "original": "かわいい",
+    "translation": "かわいい",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0000_0017",
+    "original": "変な",
+    "translation": "変な",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0000_0018",
+    "original": "ポカブ",
+    "translation": "ポカブ",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0000_0019",
+    "original": "ミジュマル",
+    "translation": "ミジュマル",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0000_0020",
+    "original": "ツタージャ",
+    "translation": "ツタージャ",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0000_0021",
+    "original": "競争",
+    "translation": "競争",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0000_0022",
+    "original": "協力",
+    "translation": "協力",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0000_0023",
+    "original": "ー",
+    "translation": "ー",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0000_0024",
+    "original": "過去に行く",
+    "translation": "過去に行く",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0000_0025",
+    "original": "未来に行く",
+    "translation": "未来に行く",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0000_0026",
+    "original": "必要ない",
+    "translation": "必要ない",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0000_0027",
+    "original": "家族",
+    "translation": "家族",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0000_0028",
+    "original": "友達",
+    "translation": "友達",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0000_0029",
+    "original": "自分",
+    "translation": "自分",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0000_0030",
+    "original": "かっこいい人",
+    "translation": "かっこいい人",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0000_0031",
+    "original": "賢い人",
+    "translation": "賢い人",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0000_0032",
+    "original": "面白い人",
+    "translation": "面白い人",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0000_0033",
+    "original": "不思議な人",
+    "translation": "不思議な人",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0000_0034",
+    "original": "夢を追う",
+    "translation": "夢を追う",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0000_0035",
+    "original": "現実を見る",
+    "translation": "現実を見る",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0000_0036",
+    "original": "ー",
+    "translation": "ー",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0000_0037",
+    "original": "ー",
+    "translation": "ー",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0000_0038",
+    "original": "面白い",
+    "translation": "面白い",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0000_0039",
+    "original": "かっこいい",
+    "translation": "かっこいい",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0000_0040",
+    "original": "優しい",
+    "translation": "優しい",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0000_0041",
+    "original": "お金持ち",
+    "translation": "お金持ち",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0000_0042",
+    "original": "戦い",
+    "translation": "戦い",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0000_0043",
+    "original": "集める",
+    "translation": "集める",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0000_0044",
+    "original": "お話",
+    "translation": "お話",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0000_0045",
+    "original": "ポケモン",
+    "translation": "ポケモン",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0000_0046",
+    "original": "空を飛ぶ",
+    "translation": "空を飛ぶ",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0000_0047",
+    "original": "透明になる",
+    "translation": "透明になる",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0000_0048",
+    "original": "時間を止める",
+    "translation": "時間を止める",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0000_0049",
+    "original": "心を読む",
+    "translation": "心を読む",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0000_0050",
+    "original": "使う",
+    "translation": "使う",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0000_0051",
+    "original": "貯める",
+    "translation": "貯める",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_common_0000_0052",
+    "original": "自慢する",
+    "translation": "自慢する",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_common_0000_0053",
+    "original": "寄付する",
+    "translation": "寄付する",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_common_0000_0054",
+    "original": "０ー５年",
+    "translation": "０ー５年",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_common_0000_0055",
+    "original": "５ー１０年",
+    "translation": "５ー１０年",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_common_0000_0056",
+    "original": "１０ー１５年",
+    "translation": "１０ー１５年",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_common_0000_0057",
+    "original": "１５年ー",
+    "translation": "１５年ー",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_common_0000_0058",
+    "original": "外で遊ぶ",
+    "translation": "外で遊ぶ",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_common_0000_0059",
+    "original": "買い物",
+    "translation": "買い物",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_common_0000_0060",
+    "original": "読書",
+    "translation": "読書",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_common_0000_0061",
+    "original": "ゲーム",
+    "translation": "ゲーム",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_common_0000_0062",
+    "original": "寝てる",
+    "translation": "寝てる",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_common_0000_0063",
+    "original": "ポップス",
+    "translation": "ポップス",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_common_0000_0064",
+    "original": "ロック",
+    "translation": "ロック",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_common_0000_0065",
+    "original": "ジャズ",
+    "translation": "ジャズ",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_common_0000_0066",
+    "original": "ラップ",
+    "translation": "ラップ",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_common_0000_0067",
+    "original": "クラシック",
+    "translation": "クラシック",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_common_0000_0068",
+    "original": "ニュース",
+    "translation": "ニュース",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_common_0000_0069",
+    "original": "ドラマ",
+    "translation": "ドラマ",
+    "index": 69
+  },
+  {
+    "key": "B2W2_messages_common_0000_0070",
+    "original": "お笑い",
+    "translation": "お笑い",
+    "index": 70
+  },
+  {
+    "key": "B2W2_messages_common_0000_0071",
+    "original": "スポーツ",
+    "translation": "スポーツ",
+    "index": 71
+  },
+  {
+    "key": "B2W2_messages_common_0000_0072",
+    "original": "アニメ",
+    "translation": "アニメ",
+    "index": 72
+  },
+  {
+    "key": "B2W2_messages_common_0000_0073",
+    "original": "アクション",
+    "translation": "アクション",
+    "index": 73
+  },
+  {
+    "key": "B2W2_messages_common_0000_0074",
+    "original": "SF",
+    "translation": "SF",
+    "index": 74
+  },
+  {
+    "key": "B2W2_messages_common_0000_0075",
+    "original": "恋愛",
+    "translation": "恋愛",
+    "index": 75
+  },
+  {
+    "key": "B2W2_messages_common_0000_0076",
+    "original": "サスペンス",
+    "translation": "サスペンス",
+    "index": 76
+  },
+  {
+    "key": "B2W2_messages_common_0000_0077",
+    "original": "コメディ",
+    "translation": "コメディ",
+    "index": 77
+  },
+  {
+    "key": "B2W2_messages_common_0000_0078",
+    "original": "ホラー",
+    "translation": "ホラー",
+    "index": 78
+  },
+  {
+    "key": "B2W2_messages_common_0000_0079",
+    "original": "アクション",
+    "translation": "アクション",
+    "index": 79
+  },
+  {
+    "key": "B2W2_messages_common_0000_0080",
+    "original": "パズル",
+    "translation": "パズル",
+    "index": 80
+  },
+  {
+    "key": "B2W2_messages_common_0000_0081",
+    "original": "ＲＰＧ",
+    "translation": "ＲＰＧ",
+    "index": 81
+  },
+  {
+    "key": "B2W2_messages_common_0000_0082",
+    "original": "アドベンチャー",
+    "translation": "アドベンチャー",
+    "index": 82
+  },
+  {
+    "key": "B2W2_messages_common_0000_0083",
+    "original": "シミュレーション",
+    "translation": "シミュレーション",
+    "index": 83
+  },
+  {
+    "key": "B2W2_messages_common_0000_0084",
+    "original": "スポーツ",
+    "translation": "スポーツ",
+    "index": 84
+  },
+  {
+    "key": "B2W2_messages_common_0000_0085",
+    "original": "仕事",
+    "translation": "仕事",
+    "index": 85
+  },
+  {
+    "key": "B2W2_messages_common_0000_0086",
+    "original": "人付き合い",
+    "translation": "人付き合い",
+    "index": 86
+  },
+  {
+    "key": "B2W2_messages_common_0000_0087",
+    "original": "趣味",
+    "translation": "趣味",
+    "index": 87
+  },
+  {
+    "key": "B2W2_messages_common_0000_0088",
+    "original": "健康",
+    "translation": "健康",
+    "index": 88
+  },
+  {
+    "key": "B2W2_messages_common_0000_0089",
+    "original": "偉くなる",
+    "translation": "偉くなる",
+    "index": 89
+  },
+  {
+    "key": "B2W2_messages_common_0000_0090",
+    "original": "ー",
+    "translation": "ー",
+    "index": 90
+  },
+  {
+    "key": "B2W2_messages_common_0000_0091",
+    "original": "運動",
+    "translation": "運動",
+    "index": 91
+  },
+  {
+    "key": "B2W2_messages_common_0000_0092",
+    "original": "読書",
+    "translation": "読書",
+    "index": 92
+  },
+  {
+    "key": "B2W2_messages_common_0000_0093",
+    "original": "音楽",
+    "translation": "音楽",
+    "index": 93
+  },
+  {
+    "key": "B2W2_messages_common_0000_0094",
+    "original": "映画",
+    "translation": "映画",
+    "index": 94
+  },
+  {
+    "key": "B2W2_messages_common_0000_0095",
+    "original": "旅行",
+    "translation": "旅行",
+    "index": 95
+  },
+  {
+    "key": "B2W2_messages_common_0000_0096",
+    "original": "料理",
+    "translation": "料理",
+    "index": 96
+  },
+  {
+    "key": "B2W2_messages_common_0000_0097",
+    "original": "釣り",
+    "translation": "釣り",
+    "index": 97
+  },
+  {
+    "key": "B2W2_messages_common_0000_0098",
+    "original": "ゲーム",
+    "translation": "ゲーム",
+    "index": 98
+  },
+  {
+    "key": "B2W2_messages_common_0000_0099",
+    "original": "学生",
+    "translation": "学生",
+    "index": 99
+  },
+  {
+    "key": "B2W2_messages_common_0000_0100",
+    "original": "サラリーマン",
+    "translation": "サラリーマン",
+    "index": 100
+  },
+  {
+    "key": "B2W2_messages_common_0000_0101",
+    "original": "クリエーター",
+    "translation": "クリエーター",
+    "index": 101
+  },
+  {
+    "key": "B2W2_messages_common_0000_0102",
+    "original": "自営業",
+    "translation": "自営業",
+    "index": 102
+  },
+  {
+    "key": "B2W2_messages_common_0000_0103",
+    "original": "公務員",
+    "translation": "公務員",
+    "index": 103
+  },
+  {
+    "key": "B2W2_messages_common_0000_0104",
+    "original": "主婦",
+    "translation": "主婦",
+    "index": 104
+  },
+  {
+    "key": "B2W2_messages_common_0000_0105",
+    "original": "芸術家",
+    "translation": "芸術家",
+    "index": 105
+  },
+  {
+    "key": "B2W2_messages_common_0000_0106",
+    "original": "フリーター",
+    "translation": "フリーター",
+    "index": 106
+  },
+  {
+    "key": "B2W2_messages_common_0000_0107",
+    "original": "チェレン",
+    "translation": "チェレン",
+    "index": 107
+  },
+  {
+    "key": "B2W2_messages_common_0000_0108",
+    "original": "ホミカ",
+    "translation": "ホミカ",
+    "index": 108
+  },
+  {
+    "key": "B2W2_messages_common_0000_0109",
+    "original": "アーティ",
+    "translation": "アーティ",
+    "index": 109
+  },
+  {
+    "key": "B2W2_messages_common_0000_0110",
+    "original": "カミツレ",
+    "translation": "カミツレ",
+    "index": 110
+  },
+  {
+    "key": "B2W2_messages_common_0000_0111",
+    "original": "ヤーコン",
+    "translation": "ヤーコン",
+    "index": 111
+  },
+  {
+    "key": "B2W2_messages_common_0000_0112",
+    "original": "フウロ",
+    "translation": "フウロ",
+    "index": 112
+  },
+  {
+    "key": "B2W2_messages_common_0000_0113",
+    "original": "シャガ",
+    "translation": "シャガ",
+    "index": 113
+  },
+  {
+    "key": "B2W2_messages_common_0000_0114",
+    "original": "シズイ",
+    "translation": "シズイ",
+    "index": 114
+  },
+  {
+    "key": "B2W2_messages_common_0000_0115",
+    "original": "ー",
+    "translation": "ー",
+    "index": 115
+  },
+  {
+    "key": "B2W2_messages_common_0000_0116",
+    "original": "ー",
+    "translation": "ー",
+    "index": 116
+  },
+  {
+    "key": "B2W2_messages_common_0000_0117",
+    "original": "ー",
+    "translation": "ー",
+    "index": 117
+  },
+  {
+    "key": "B2W2_messages_common_0000_0118",
+    "original": "ノーマル",
+    "translation": "ノーマル",
+    "index": 118
+  },
+  {
+    "key": "B2W2_messages_common_0000_0119",
+    "original": "ほのお",
+    "translation": "ほのお",
+    "index": 119
+  },
+  {
+    "key": "B2W2_messages_common_0000_0120",
+    "original": "みず",
+    "translation": "みず",
+    "index": 120
+  },
+  {
+    "key": "B2W2_messages_common_0000_0121",
+    "original": "でんき",
+    "translation": "でんき",
+    "index": 121
+  },
+  {
+    "key": "B2W2_messages_common_0000_0122",
+    "original": "くさ",
+    "translation": "くさ",
+    "index": 122
+  },
+  {
+    "key": "B2W2_messages_common_0000_0123",
+    "original": "こおり",
+    "translation": "こおり",
+    "index": 123
+  },
+  {
+    "key": "B2W2_messages_common_0000_0124",
+    "original": "かくとう",
+    "translation": "かくとう",
+    "index": 124
+  },
+  {
+    "key": "B2W2_messages_common_0000_0125",
+    "original": "どく",
+    "translation": "どく",
+    "index": 125
+  },
+  {
+    "key": "B2W2_messages_common_0000_0126",
+    "original": "じめん",
+    "translation": "じめん",
+    "index": 126
+  },
+  {
+    "key": "B2W2_messages_common_0000_0127",
+    "original": "ひこう",
+    "translation": "ひこう",
+    "index": 127
+  },
+  {
+    "key": "B2W2_messages_common_0000_0128",
+    "original": "エスパー",
+    "translation": "エスパー",
+    "index": 128
+  },
+  {
+    "key": "B2W2_messages_common_0000_0129",
+    "original": "むし",
+    "translation": "むし",
+    "index": 129
+  },
+  {
+    "key": "B2W2_messages_common_0000_0130",
+    "original": "いわ",
+    "translation": "いわ",
+    "index": 130
+  },
+  {
+    "key": "B2W2_messages_common_0000_0131",
+    "original": "ゴースト",
+    "translation": "ゴースト",
+    "index": 131
+  },
+  {
+    "key": "B2W2_messages_common_0000_0132",
+    "original": "ドラゴン",
+    "translation": "ドラゴン",
+    "index": 132
+  },
+  {
+    "key": "B2W2_messages_common_0000_0133",
+    "original": "あく",
+    "translation": "あく",
+    "index": 133
+  },
+  {
+    "key": "B2W2_messages_common_0000_0134",
+    "original": "はがね",
+    "translation": "はがね",
+    "index": 134
+  },
+  {
+    "key": "B2W2_messages_common_0000_0135",
+    "original": "０ー１０時間",
+    "translation": "０ー１０時間",
+    "index": 135
+  },
+  {
+    "key": "B2W2_messages_common_0000_0136",
+    "original": "１０ー２０時間",
+    "translation": "１０ー２０時間",
+    "index": 136
+  },
+  {
+    "key": "B2W2_messages_common_0000_0137",
+    "original": "２０ー３０時間",
+    "translation": "２０ー３０時間",
+    "index": 137
+  },
+  {
+    "key": "B2W2_messages_common_0000_0138",
+    "original": "３０ー４０時間",
+    "translation": "３０ー４０時間",
+    "index": 138
+  },
+  {
+    "key": "B2W2_messages_common_0000_0139",
+    "original": "４０ー５０時間",
+    "translation": "４０ー５０時間",
+    "index": 139
+  },
+  {
+    "key": "B2W2_messages_common_0000_0140",
+    "original": "５０ー６０時間",
+    "translation": "５０ー６０時間",
+    "index": 140
+  },
+  {
+    "key": "B2W2_messages_common_0000_0141",
+    "original": "６０ー７０時間",
+    "translation": "６０ー７０時間",
+    "index": 141
+  },
+  {
+    "key": "B2W2_messages_common_0000_0142",
+    "original": "７０ー８０時間",
+    "translation": "７０ー８０時間",
+    "index": 142
+  },
+  {
+    "key": "B2W2_messages_common_0000_0143",
+    "original": "８０ー９０時間",
+    "translation": "８０ー９０時間",
+    "index": 143
+  },
+  {
+    "key": "B2W2_messages_common_0000_0144",
+    "original": "９０ー１００時間",
+    "translation": "９０ー１００時間",
+    "index": 144
+  },
+  {
+    "key": "B2W2_messages_common_0000_0145",
+    "original": "１００時間ー",
+    "translation": "１００時間ー",
+    "index": 145
+  }
+]

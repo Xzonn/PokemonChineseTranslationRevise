@@ -1,0 +1,410 @@
+[
+  {
+    "key": "BW_messages_common_0011_0000",
+    "original": "[0201,0000]人",
+    "translation": "[0201,0000]人",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0011_0001",
+    "original": "合計[0204,0000]人",
+    "translation": "合計[0204,0000]人",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0011_0002",
+    "original": "だれにお礼をする？",
+    "translation": "だれにお礼をする？",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0011_0003",
+    "original": "[0100,0000]さんに\nお礼を　しました！",
+    "translation": "[0100,0000]さんに\nお礼を　しました！",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0011_0004",
+    "original": "[0111,0001]を\n使いますか？\n必要　[0202,0002]個／持ってる　[0202,0003]個",
+    "translation": "[0111,0001]を\n使いますか？\n必要　[0202,0002]個／持ってる　[0202,0003]個",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0011_0005",
+    "original": "[0100,0000]さんが　発動した\n[0111,0001]を\n使いますか？",
+    "translation": "[0100,0000]さんが　発動した\n[0111,0001]を\n使いますか？",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0011_0006",
+    "original": "特殊デルパワー　発動！！\n[0111,0001]を\n使いますか？",
+    "translation": "特殊デルパワー　発動！！\n[0111,0001]を\n使いますか？",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0011_0007",
+    "original": "[0111,0001]を\n使いました！",
+    "translation": "[0111,0001]を\n使いました！",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0011_0008",
+    "original": "デルパワーを　使うには\nデルダマが　不足しています\n必要　[0202,0002]個／持ってる　[0202,0003]個",
+    "translation": "デルパワーを　使うには\nデルダマが　不足しています\n必要　[0202,0002]個／持ってる　[0202,0003]個",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0011_0009",
+    "original": "[0111,0001]を\n使っています\n残り　[0201,0005]秒",
+    "translation": "[0111,0001]を\n使っています\n残り　[0201,0005]秒",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0011_0010",
+    "original": "[0111,0001]を\n使っています\n残り　[0202,0004]分[0201,0005]秒",
+    "translation": "[0111,0001]を\n使っています\n残り　[0202,0004]分[0201,0005]秒",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0011_0011",
+    "original": "『[011C,0000]』と\n発言しました！",
+    "translation": "『[011C,0000]』と\n発言しました！",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0011_0012",
+    "original": "確認",
+    "translation": "確認",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0011_0013",
+    "original": "はい",
+    "translation": "はい",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0011_0014",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0011_0015",
+    "original": "確認",
+    "translation": "確認",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0011_0016",
+    "original": "閉じる",
+    "translation": "閉じる",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0011_0017",
+    "original": "げんき？",
+    "translation": "げんき？",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0011_0018",
+    "original": "『[0100,0000]』さんが\n近くに　います",
+    "translation": "『[0100,0000]』さんが\n近くに　います",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0011_0019",
+    "original": "[0100,0000]さんが\n野生の　[0101,0001]との\n戦闘を　開始しました！",
+    "translation": "[0100,0000]さんが\n野生の　[0101,0001]との\n戦闘を　開始しました！",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0011_0020",
+    "original": "[0100,0000]さんが\n野生の　[0101,0001]との\n戦闘に　勝利しました！",
+    "translation": "[0100,0000]さんが\n野生の　[0101,0001]との\n戦闘に　勝利しました！",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0011_0021",
+    "original": "[0100,0000]さんが\n特別な　ポケモンとの\n戦闘を　開始しました！",
+    "translation": "[0100,0000]さんが\n特別な　ポケモンとの\n戦闘を　開始しました！",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0011_0022",
+    "original": "[0100,0000]さんが\n特別な　ポケモンとの\n戦闘に　勝利しました！",
+    "translation": "[0100,0000]さんが\n特別な　ポケモンとの\n戦闘に　勝利しました！",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0011_0023",
+    "original": "[0100,0000]さんが\n[010E,0001]の　[0100,0002]との\n対戦を　開始しました！",
+    "translation": "[0100,0000]さんが\n[010E,0001]の　[0100,0002]との\n対戦を　開始しました！",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0011_0024",
+    "original": "[0100,0000]さんが\n[010E,0001]の　[0100,0002]との\n対戦に　勝利しました！",
+    "translation": "[0100,0000]さんが\n[010E,0001]の　[0100,0002]との\n対戦に　勝利しました！",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_common_0011_0025",
+    "original": "[0100,0000]さんが\nジムリーダーとの\n対戦を　開始しました！",
+    "translation": "[0100,0000]さんが\nジムリーダーとの\n対戦を　開始しました！",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_common_0011_0026",
+    "original": "[0100,0000]さんが\nジムリーダーとの\n対戦に　勝利しました！",
+    "translation": "[0100,0000]さんが\nジムリーダーとの\n対戦に　勝利しました！",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_common_0011_0027",
+    "original": "[0100,0000]さんが\n特別な　トレーナーとの\n対戦を　開始しました！",
+    "translation": "[0100,0000]さんが\n特別な　トレーナーとの\n対戦を　開始しました！",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_common_0011_0028",
+    "original": "[0100,0000]さんが\n特別な　トレーナーとの\n対戦に　勝利しました！",
+    "translation": "[0100,0000]さんが\n特別な　トレーナーとの\n対戦に　勝利しました！",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_common_0011_0029",
+    "original": "[0100,0000]さんが\n特別な　トレーナーとの\n対戦を　開始しました！",
+    "translation": "[0100,0000]さんが\n特別な　トレーナーとの\n対戦を　開始しました！",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_common_0011_0030",
+    "original": "[0100,0000]さんが\n特別な　トレーナーとの\n対戦に　勝利しました！",
+    "translation": "[0100,0000]さんが\n特別な　トレーナーとの\n対戦に　勝利しました！",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_common_0011_0031",
+    "original": "[0100,0000]さんが\n野生の　[0101,0001]を\n捕まえました！",
+    "translation": "[0100,0000]さんが\n野生の　[0101,0001]を\n捕まえました！",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_common_0011_0032",
+    "original": "[0100,0000]さんが\n特別な　ポケモンを\n捕まえました！",
+    "translation": "[0100,0000]さんが\n特別な　ポケモンを\n捕まえました！",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_common_0011_0033",
+    "original": "[0100,0000]さんの\n[0102,0002]の\nレベルが　あがりました！",
+    "translation": "[0100,0000]さんの\n[0102,0002]の\nレベルが　あがりました！",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_common_0011_0034",
+    "original": "[0100,0000]さんの\n[0102,0002]が　進化して\n[0101,0001]に　なりました！",
+    "translation": "[0100,0000]さんの\n[0102,0002]が　進化して\n[0101,0001]に　なりました！",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_common_0011_0035",
+    "original": "アクションIDと並びを同一にするための\nダミーメッセージです",
+    "translation": "アクションIDと並びを同一にするための\nダミーメッセージです",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_common_0011_0036",
+    "original": "[0100,0000]さんが\n[0109,0001]を\n見つけました！",
+    "translation": "[0100,0000]さんが\n[0109,0001]を\n見つけました！",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_common_0011_0037",
+    "original": "[0100,0000]さんの\nプレイ時間が　[0202,0001]時間を\n超えました！",
+    "translation": "[0100,0000]さんの\nプレイ時間が　[0202,0001]時間を\n超えました！",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_common_0011_0038",
+    "original": "[0100,0000]さんの\nポケモン図鑑が　完成しました！",
+    "translation": "[0100,0000]さんの\nポケモン図鑑が　完成しました！",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_common_0011_0039",
+    "original": "[0100,0000]さんの\nお礼回数が　[0202,0001]回を\n超えました！",
+    "translation": "[0100,0000]さんの\nお礼回数が　[0202,0001]回を\n超えました！",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_common_0011_0040",
+    "original": "[0100,0000]さんが\nユニオンルームの　受付にいます",
+    "translation": "[0100,0000]さんが\nユニオンルームの　受付にいます",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_common_0011_0041",
+    "original": "[0100,0000]さんから\n感謝されました！",
+    "translation": "[0100,0000]さんから\n感謝されました！",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_common_0011_0042",
+    "original": "現在　[0101,0001]を\n配信中です！",
+    "translation": "現在　[0101,0001]を\n配信中です！",
+    "index": 42
+  },
+  {
+    "key": "BW_messages_common_0011_0043",
+    "original": "現在　[0109,0001]を\n配信中です！",
+    "translation": "現在　[0109,0001]を\n配信中です！",
+    "index": 43
+  },
+  {
+    "key": "BW_messages_common_0011_0044",
+    "original": "現在　ふしぎな　おくりものを\n配信中です！",
+    "translation": "現在　ふしぎな　おくりものを\n配信中です！",
+    "index": 44
+  },
+  {
+    "key": "BW_messages_common_0011_0045",
+    "original": "[0100,0000]さんの\n[0102,0002]の　攻撃が\n急所に　当たりました！",
+    "translation": "[0100,0000]さんの\n[0102,0002]の　攻撃が\n急所に　当たりました！",
+    "index": 45
+  },
+  {
+    "key": "BW_messages_common_0011_0046",
+    "original": "[0100,0000]さんの\n[0102,0002]が　攻撃を\n急所に　受けました！",
+    "translation": "[0100,0000]さんの\n[0102,0002]が　攻撃を\n急所に　受けました！",
+    "index": 46
+  },
+  {
+    "key": "BW_messages_common_0011_0047",
+    "original": "[0100,0000]さんは\n戦闘から　逃げ出しました！",
+    "translation": "[0100,0000]さんは\n戦闘から　逃げ出しました！",
+    "index": 47
+  },
+  {
+    "key": "BW_messages_common_0011_0048",
+    "original": "[0100,0000]さんの\n[0102,0002]の　ＨＰが\n残り少ない　状態です！",
+    "translation": "[0100,0000]さんの\n[0102,0002]の　ＨＰが\n残り少ない　状態です！",
+    "index": 48
+  },
+  {
+    "key": "BW_messages_common_0011_0049",
+    "original": "[0100,0000]さんの\n[0102,0002]の　ＰＰが\n残り少ない　状態です！",
+    "translation": "[0100,0000]さんの\n[0102,0002]の　ＰＰが\n残り少ない　状態です！",
+    "index": 49
+  },
+  {
+    "key": "BW_messages_common_0011_0050",
+    "original": "[0100,0000]さんの\n[0102,0002]が\nひんしの　状態です！",
+    "translation": "[0100,0000]さんの\n[0102,0002]が\nひんしの　状態です！",
+    "index": 50
+  },
+  {
+    "key": "BW_messages_common_0011_0051",
+    "original": "[0100,0000]さんの\n[0102,0002]が\n状態異常です！",
+    "translation": "[0100,0000]さんの\n[0102,0002]が\n状態異常です！",
+    "index": 51
+  },
+  {
+    "key": "BW_messages_common_0011_0052",
+    "original": "[0100,0000]さんが\n[0109,0001]を\n使っています",
+    "translation": "[0100,0000]さんが\n[0109,0001]を\n使っています",
+    "index": 52
+  },
+  {
+    "key": "BW_messages_common_0011_0053",
+    "original": "[0100,0000]さんが\n[0107,0001]を\n使っています",
+    "translation": "[0100,0000]さんが\n[0107,0001]を\n使っています",
+    "index": 53
+  },
+  {
+    "key": "BW_messages_common_0011_0054",
+    "original": "[0100,0000]さんは\nタマゴを　受け取りました",
+    "translation": "[0100,0000]さんは\nタマゴを　受け取りました",
+    "index": 54
+  },
+  {
+    "key": "BW_messages_common_0011_0055",
+    "original": "[0100,0000]さんの　タマゴから\n[0101,0001]が　生まれました！",
+    "translation": "[0100,0000]さんの　タマゴから\n[0101,0001]が　生まれました！",
+    "index": 55
+  },
+  {
+    "key": "BW_messages_common_0011_0056",
+    "original": "[0100,0000]さんは\n買い物中です",
+    "translation": "[0100,0000]さんは\n買い物中です",
+    "index": 56
+  },
+  {
+    "key": "BW_messages_common_0011_0057",
+    "original": "[0100,0000]さんは\nバトルサブウェイに\n挑戦中です",
+    "translation": "[0100,0000]さんは\nバトルサブウェイに\n挑戦中です",
+    "index": 57
+  },
+  {
+    "key": "BW_messages_common_0011_0058",
+    "original": "[0100,0000]さんは\nバトルサブウェイで\n[0200,0001]連勝中です！",
+    "translation": "[0100,0000]さんは\nバトルサブウェイで\n[0200,0001]連勝中です！",
+    "index": 58
+  },
+  {
+    "key": "BW_messages_common_0011_0059",
+    "original": "[0100,0000]さんは\nバトルサブウェイで\nトロフィーを　手に入れました！",
+    "translation": "[0100,0000]さんは\nバトルサブウェイで\nトロフィーを　手に入れました！",
+    "index": 59
+  },
+  {
+    "key": "BW_messages_common_0011_0060",
+    "original": "[0100,0000]さんは\nトライアルハウスに\n挑戦しました",
+    "translation": "[0100,0000]さんは\nトライアルハウスに\n挑戦しました",
+    "index": 60
+  },
+  {
+    "key": "BW_messages_common_0011_0061",
+    "original": "[0100,0000]さんは\nトライアルハウスで\n[0123,0001]に　認定されました！",
+    "translation": "[0100,0000]さんは\nトライアルハウスで\n[0123,0001]に　認定されました！",
+    "index": 61
+  },
+  {
+    "key": "BW_messages_common_0011_0062",
+    "original": "[0100,0000]さんは\n観覧車に　乗りました",
+    "translation": "[0100,0000]さんは\n観覧車に　乗りました",
+    "index": 62
+  },
+  {
+    "key": "BW_messages_common_0011_0063",
+    "original": "[0100,0000]さんは\nポケシフターに　入りました",
+    "translation": "[0100,0000]さんは\nポケシフターに　入りました",
+    "index": 63
+  },
+  {
+    "key": "BW_messages_common_0011_0064",
+    "original": "[0100,0000]さんの\n[0102,0002]は　ミュージカルに\n挑戦中です",
+    "translation": "[0100,0000]さんの\n[0102,0002]は　ミュージカルに\n挑戦中です",
+    "index": 64
+  },
+  {
+    "key": "BW_messages_common_0011_0065",
+    "original": "[0100,0000]さんは　受け取った\n[0111,0001]を\n使いました！",
+    "translation": "[0100,0000]さんは　受け取った\n[0111,0001]を\n使いました！",
+    "index": 65
+  },
+  {
+    "key": "BW_messages_common_0011_0066",
+    "original": "[0100,0000]さんが\n『[011C,0001]』と\n発言しました",
+    "translation": "[0100,0000]さんが\n『[011C,0001]』と\n発言しました",
+    "index": 66
+  },
+  {
+    "key": "BW_messages_common_0011_0067",
+    "original": "アクションIDと並びを同一にするための\nダミーメッセージです",
+    "translation": "アクションIDと並びを同一にするための\nダミーメッセージです",
+    "index": 67
+  }
+]

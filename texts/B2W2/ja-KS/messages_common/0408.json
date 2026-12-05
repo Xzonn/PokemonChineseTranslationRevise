@@ -1,0 +1,1442 @@
+[
+  {
+    "key": "B2W2_messages_common_0408_0000",
+    "original": "どんな　ポケモンで　戦うの？\nねぇ！　早く　みせてよ！\\f\n",
+    "translation": "どんな　ポケモンで　戦うの？\nねぇ！　早く　みせてよ！\\f\n",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0408_0001",
+    "original": "きみは　珍しいポケモンを\n持っていそうだね！\\r\n\nこの勝負　楽しみだよ！\\f\n",
+    "translation": "きみは　珍しいポケモンを\n持っていそうだね！\\r\n\nこの勝負　楽しみだよ！\\f\n",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0408_0002",
+    "original": "どんな　ポケモンで\nここまで　勝ち抜いてきたの？\\f\n\nもったいぶらないで\nきみの　すべてを　みせてくれ！！\\f\n",
+    "translation": "どんな　ポケモンで\nここまで　勝ち抜いてきたの？\\f\n\nもったいぶらないで\nきみの　すべてを　みせてくれ！！\\f\n",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0408_0003",
+    "original": "すごいや！　どこで\nその　ポケモン　捕まえたの！？\\f\n",
+    "translation": "すごいや！　どこで\nその　ポケモン　捕まえたの！？\\f\n",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0408_0004",
+    "original": "その　ポケモンなら　知ってるよ\n珍しいのが　みたかったなぁ\\f\n",
+    "translation": "その　ポケモンなら　知ってるよ\n珍しいのが　みたかったなぁ\\f\n",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0408_0005",
+    "original": "負けたけど　こんな　すごいポケモンと\n戦えて　満足だよ！\\f\n",
+    "translation": "負けたけど　こんな　すごいポケモンと\n戦えて　満足だよ！\\f\n",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0408_0006",
+    "original": "次は　もっと　珍しいポケモンを\n持ってきて　ほしいな！\\f\n",
+    "translation": "次は　もっと　珍しいポケモンを\n持ってきて　ほしいな！\\f\n",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0408_0007",
+    "original": "選りすぐりの　ポケモンを　携えて\nわくわくトレーナー　カモーンッ！！\\f\n",
+    "translation": "選りすぐりの　ポケモンを　携えて\nわくわくトレーナー　カモーンッ！！\\f\n",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0408_0008",
+    "original": "わわっ！　いきなり　おまえみたいな\n強そうな奴と　当たるなんて！\\f\n",
+    "translation": "わわっ！　いきなり　おまえみたいな\n強そうな奴と　当たるなんて！\\f\n",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0408_0009",
+    "original": "ただものじゃ　なさそうだな！\\f\n\nだけど　おれだって　簡単に\n負けたりしないぞ！\\f\n",
+    "translation": "ただものじゃ　なさそうだな！\\f\n\nだけど　おれだって　簡単に\n負けたりしないぞ！\\f\n",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0408_0010",
+    "original": "げげっ！　めちゃくちゃ　強そうな\nトレーナーだな！\\f\n\nこれが　決勝戦か……\nまっ……負けないぞ！\\f\n",
+    "translation": "げげっ！　めちゃくちゃ　強そうな\nトレーナーだな！\\f\n\nこれが　決勝戦か……\nまっ……負けないぞ！\\f\n",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0408_0011",
+    "original": "くっそー！　おれの　負けだ！\n手も足も　でなかったぞ！\\f\n",
+    "translation": "くっそー！　おれの　負けだ！\n手も足も　でなかったぞ！\\f\n",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0408_0012",
+    "original": "勝った……？\nおれも　なかなか　だな！\\f\n",
+    "translation": "勝った……？\nおれも　なかなか　だな！\\f\n",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0408_0013",
+    "original": "こんなに　すごいトレーナーが\nでてきちゃったら\\r\n\nおれに　勝ち目なんて　ないぜ……\\f\n",
+    "translation": "こんなに　すごいトレーナーが\nでてきちゃったら\\r\n\nおれに　勝ち目なんて　ないぜ……\\f\n",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0408_0014",
+    "original": "強そうなのは　みた目だけだったな！\n全然　たいしたことないぜ！\\f\n",
+    "translation": "強そうなのは　みた目だけだったな！\n全然　たいしたことないぜ！\\f\n",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0408_0015",
+    "original": "その可能性は　無限大！\n期待の新人の　登場だッ！！\\f\n",
+    "translation": "その可能性は　無限大！\n期待の新人の　登場だッ！！\\f\n",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0408_0016",
+    "original": "ポケモンは　ぼくの　友達さ！\n友情の　一撃を　くらえっ！！\\f\n",
+    "translation": "ポケモンは　ぼくの　友達さ！\n友情の　一撃を　くらえっ！！\\f\n",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0408_0017",
+    "original": "一緒に　遊びまわって\n仲良くなった　ポケモンとの\\r\n\n友情を　みせてあげるよ！\\f\n",
+    "translation": "一緒に　遊びまわって\n仲良くなった　ポケモンとの\\r\n\n友情を　みせてあげるよ！\\f\n",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0408_0018",
+    "original": "ポケモンとの　友情パワーで\nここまで　勝ち抜いてきた！\\f\n\nぼくたちの　きずなの前に\n敵は　いなーい！！\\f\n",
+    "translation": "ポケモンとの　友情パワーで\nここまで　勝ち抜いてきた！\\f\n\nぼくたちの　きずなの前に\n敵は　いなーい！！\\f\n",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0408_0019",
+    "original": "きみも　ポケモンと　仲良しだ！\n息が　ぴったりだね！\\f\n",
+    "translation": "きみも　ポケモンと　仲良しだ！\n息が　ぴったりだね！\\f\n",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0408_0020",
+    "original": "みたか！　これが\nぼくたちの　友情パワーだ！！\\f\n",
+    "translation": "みたか！　これが\nぼくたちの　友情パワーだ！！\\f\n",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0408_0021",
+    "original": "ぼくの　友達も　がんばったけど\nこりゃ　かなわないや！\\f\n",
+    "translation": "ぼくの　友達も　がんばったけど\nこりゃ　かなわないや！\\f\n",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0408_0022",
+    "original": "そんな　バラバラな　連携じゃ\nぼくたちは　倒せないよ！\\f\n",
+    "translation": "そんな　バラバラな　連携じゃ\nぼくたちは　倒せないよ！\\f\n",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0408_0023",
+    "original": "ポケモンこそが　ベストフレンド！\n手を　取り合って　戦ってくれッ！！\\f\n",
+    "translation": "ポケモンこそが　ベストフレンド！\n手を　取り合って　戦ってくれッ！！\\f\n",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0408_0024",
+    "original": "すごい数の　観客だね！\n燃えてきた！　行くよっ！！\\f\n",
+    "translation": "すごい数の　観客だね！\n燃えてきた！　行くよっ！！\\f\n",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0408_0025",
+    "original": "こんな　たくさんの　声援を受けて\n戦えるなんて\\r\n\n本当に　幸せだね！\\f\n",
+    "translation": "こんな　たくさんの　声援を受けて\n戦えるなんて\\r\n\n本当に　幸せだね！\\f\n",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0408_0026",
+    "original": "観客席を　みてごらん！\\f\n\nみんなが　ぼくと　きみとの\n決戦を　楽しみにしてる！\\f\n\n情けない　戦いは　できないよ！！\\f\n",
+    "translation": "観客席を　みてごらん！\\f\n\nみんなが　ぼくと　きみとの\n決戦を　楽しみにしてる！\\f\n\n情けない　戦いは　できないよ！！\\f\n",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0408_0027",
+    "original": "いい　勝負だったね！\n観客も　盛り上がってるよ！\\f\n",
+    "translation": "いい　勝負だったね！\n観客も　盛り上がってるよ！\\f\n",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0408_0028",
+    "original": "……もっと　白熱した\n勝負が　したかったなぁ\\f\n",
+    "translation": "……もっと　白熱した\n勝負が　したかったなぁ\\f\n",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0408_0029",
+    "original": "こういう　戦いが　したかったんだ\n楽しかったよ　ありがとう！\\f\n",
+    "translation": "こういう　戦いが　したかったんだ\n楽しかったよ　ありがとう！\\f\n",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0408_0030",
+    "original": "ちょっと　期待外れだったな\n腕を　みがいて　出直してきなよ！\\f\n",
+    "translation": "ちょっと　期待外れだったな\n腕を　みがいて　出直してきなよ！\\f\n",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0408_0031",
+    "original": "ひときわ　大きな　歓声を受けて\nいつもの　アイツの　入場だッ！！\\f\n",
+    "translation": "ひときわ　大きな　歓声を受けて\nいつもの　アイツの　入場だッ！！\\f\n",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0408_0032",
+    "original": "よしっ！　決まった！\nいつもの　作戦で　勝負だ！\\f\n",
+    "translation": "よしっ！　決まった！\nいつもの　作戦で　勝負だ！\\f\n",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0408_0033",
+    "original": "なるほどな\nかなり　手ごわい　相手のようだね！\\r\n\nＢ作戦で　いかせてもらうよ！\\f\n",
+    "translation": "なるほどな\nかなり　手ごわい　相手のようだね！\\r\n\nＢ作戦で　いかせてもらうよ！\\f\n",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0408_0034",
+    "original": "ひらめいた！\\f\n\nこの　作戦なら\n絶対に　負けるわけがない！\\f\n\nさぁ　勝負だ！！\\f\n",
+    "translation": "ひらめいた！\\f\n\nこの　作戦なら\n絶対に　負けるわけがない！\\f\n\nさぁ　勝負だ！！\\f\n",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0408_0035",
+    "original": "きみの　予想外の　攻撃に\n対応できなかった！\\f\n",
+    "translation": "きみの　予想外の　攻撃に\n対応できなかった！\\f\n",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0408_0036",
+    "original": "作戦通り！\nははっ！　ぼくの　勝ちだ！\\f\n",
+    "translation": "作戦通り！\nははっ！　ぼくの　勝ちだ！\\f\n",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0408_0037",
+    "original": "すごい　戦い方を　するね！\n勉強になったよ！\\f\n",
+    "translation": "すごい　戦い方を　するね！\n勉強になったよ！\\f\n",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0408_0038",
+    "original": "きみ　もう少し　考えて\n戦った方が　いいんじゃない？\\f\n",
+    "translation": "きみ　もう少し　考えて\n戦った方が　いいんじゃない？\\f\n",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0408_0039",
+    "original": "うわさの　インテリ　トレーナー！\nどんな　戦法を　みせるのかァ！？\\f\n",
+    "translation": "うわさの　インテリ　トレーナー！\nどんな　戦法を　みせるのかァ！？\\f\n",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0408_0040",
+    "original": "三度の　飯より　ポケモン勝負が\n大好きさ！　やろうぜ！\\f\n",
+    "translation": "三度の　飯より　ポケモン勝負が\n大好きさ！　やろうぜ！\\f\n",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0408_0041",
+    "original": "おまえも　なかなか　やりそうだな！\\f\n\n思いっきり　楽しい　勝負を\nしようじゃないか！\\f\n",
+    "translation": "おまえも　なかなか　やりそうだな！\\f\n\n思いっきり　楽しい　勝負を\nしようじゃないか！\\f\n",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0408_0042",
+    "original": "こんなに　たくさん　戦えて\n幸せな　一日だったな！\\f\n\n最後の　勝負は　派手にいくか！\nとりゃあああッ！！\\f\n",
+    "translation": "こんなに　たくさん　戦えて\n幸せな　一日だったな！\\f\n\n最後の　勝負は　派手にいくか！\nとりゃあああッ！！\\f\n",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0408_0043",
+    "original": "これぞ　ポケモン勝負！\nって　感じの　一戦だったな！\\f\n",
+    "translation": "これぞ　ポケモン勝負！\nって　感じの　一戦だったな！\\f\n",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0408_0044",
+    "original": "おれの　勝ちだ！\nへへっ！　また今度　やろうぜ！\\f\n",
+    "translation": "おれの　勝ちだ！\nへへっ！　また今度　やろうぜ！\\f\n",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0408_0045",
+    "original": "へへっ！　またトーナメントで\nおまえと　当たりたいもんだな！\\f\n",
+    "translation": "へへっ！　またトーナメントで\nおまえと　当たりたいもんだな！\\f\n",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0408_0046",
+    "original": "つぎは　もうちょい　強いポケモンを\n連れてきてくれよな！\\f\n",
+    "translation": "つぎは　もうちょい　強いポケモンを\n連れてきてくれよな！\\f\n",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0408_0047",
+    "original": "このオトコォ！　朝から　晩まで\n対戦相手を　募集中だッ！\\f\n",
+    "translation": "このオトコォ！　朝から　晩まで\n対戦相手を　募集中だッ！\\f\n",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0408_0048",
+    "original": "みんなに　ぼくの　戦いを\nみせつけて　やるのさっ！\\f\n",
+    "translation": "みんなに　ぼくの　戦いを\nみせつけて　やるのさっ！\\f\n",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0408_0049",
+    "original": "ぼくの　戦いで　会場を\nヒートアップさせる！\\r\n\nみんなみんな　熱くなれっ！\\f\n",
+    "translation": "ぼくの　戦いで　会場を\nヒートアップさせる！\\r\n\nみんなみんな　熱くなれっ！\\f\n",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0408_0050",
+    "original": "こんなに　たくさんの　人が\nぼくたちの　戦いを　みてる！！\\f\n\n熱く　激しい\n最高の　舞台に　しようよ！\\f\n",
+    "translation": "こんなに　たくさんの　人が\nぼくたちの　戦いを　みてる！！\\f\n\n熱く　激しい\n最高の　舞台に　しようよ！\\f\n",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0408_0051",
+    "original": "すごい　ポケモンだね……\n思わず　みとれちゃったよ！\\f\n",
+    "translation": "すごい　ポケモンだね……\n思わず　みとれちゃったよ！\\f\n",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_common_0408_0052",
+    "original": "みたかっ！！\nどうだい　ぼくの　ポケモンは！\\f\n",
+    "translation": "みたかっ！！\nどうだい　ぼくの　ポケモンは！\\f\n",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_common_0408_0053",
+    "original": "この　ぼくに　勝ったんだ！\nきみの　活躍　期待してるよ！\\f\n",
+    "translation": "この　ぼくに　勝ったんだ！\nきみの　活躍　期待してるよ！\\f\n",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_common_0408_0054",
+    "original": "観客も　盛り上がってる！\n最高の　試合が　できたよ！\\f\n",
+    "translation": "観客も　盛り上がってる！\n最高の　試合が　できたよ！\\f\n",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_common_0408_0055",
+    "original": "おれたちの　魂を　震わせる！\nその戦い　みせてくれッ！！\\f\n",
+    "translation": "おれたちの　魂を　震わせる！\nその戦い　みせてくれッ！！\\f\n",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_common_0408_0056",
+    "original": "なかなか　おまえも　やりそうだな！\nははっ！　楽しくなってきたぞ！\\f\n",
+    "translation": "なかなか　おまえも　やりそうだな！\nははっ！　楽しくなってきたぞ！\\f\n",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_common_0408_0057",
+    "original": "強敵と　次々と　出会える！\nこれぞ　トーナメントの　だいごみ！\\r\n\n最高の　勝負をしよう！\\f\n",
+    "translation": "強敵と　次々と　出会える！\nこれぞ　トーナメントの　だいごみ！\\r\n\n最高の　勝負をしよう！\\f\n",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_common_0408_0058",
+    "original": "この最高の　舞台で\nおまえのような\\r\n\n最高のトレーナーと　戦える！\\f\n\nああ！　おれは　いま　幸せだ！\\f\n",
+    "translation": "この最高の　舞台で\nおまえのような\\r\n\n最高のトレーナーと　戦える！\\f\n\nああ！　おれは　いま　幸せだ！\\f\n",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_common_0408_0059",
+    "original": "おおっ！\nこんな　強い相手は　初めてだ！\\f\n",
+    "translation": "おおっ！\nこんな　強い相手は　初めてだ！\\f\n",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_common_0408_0060",
+    "original": "はっはっは！　おれの　勝ちだ！\n惜しかったな！\\f\n",
+    "translation": "はっはっは！　おれの　勝ちだ！\n惜しかったな！\\f\n",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_common_0408_0061",
+    "original": "見事な　攻撃だった！\nまたいつか　対戦しような！\\f\n",
+    "translation": "見事な　攻撃だった！\nまたいつか　対戦しような！\\f\n",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_common_0408_0062",
+    "original": "悪い　戦い方では　なかった！\nまた　チャレンジ　しろよ！\\f\n",
+    "translation": "悪い　戦い方では　なかった！\nまた　チャレンジ　しろよ！\\f\n",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_common_0408_0063",
+    "original": "そう！　強い奴と　戦いたいッ！\nそれだけが　このオトコの　望みだァ！\\f\n",
+    "translation": "そう！　強い奴と　戦いたいッ！\nそれだけが　このオトコの　望みだァ！\\f\n",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_common_0408_0064",
+    "original": "ははっ！　笑顔が　ステキな\nぼくの　ポケモンと　勝負だ！\\f\n",
+    "translation": "ははっ！　笑顔が　ステキな\nぼくの　ポケモンと　勝負だ！\\f\n",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_common_0408_0065",
+    "original": "チャーミングな　ぼくの\nポケモンを　みてみたいだろ！？\\r\n\n思う存分　たんのうしてくれ！\\f\n",
+    "translation": "チャーミングな　ぼくの\nポケモンを　みてみたいだろ！？\\r\n\n思う存分　たんのうしてくれ！\\f\n",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_common_0408_0066",
+    "original": "ついに　決勝か！\\f\n\nみんな　ぼくの　ポケモンの\nかわいさに　ひれ伏すのだ！！\\f\n\nカモーン！　マイベイビー！！\\f\n",
+    "translation": "ついに　決勝か！\\f\n\nみんな　ぼくの　ポケモンの\nかわいさに　ひれ伏すのだ！！\\f\n\nカモーン！　マイベイビー！！\\f\n",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_common_0408_0067",
+    "original": "ああっ！　ぼくの　かわいい\nポケモンに　なんてことをするんだ！？\\f\n",
+    "translation": "ああっ！　ぼくの　かわいい\nポケモンに　なんてことをするんだ！？\\f\n",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_common_0408_0068",
+    "original": "ぼくの　かわいい　ポケモンたちよ\nよく　頑張りました！\\f\n",
+    "translation": "ぼくの　かわいい　ポケモンたちよ\nよく　頑張りました！\\f\n",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_common_0408_0069",
+    "original": "ふん……　きみの　ポケモンも\nなかなかの　かわゆさじゃないか！\\f\n",
+    "translation": "ふん……　きみの　ポケモンも\nなかなかの　かわゆさじゃないか！\\f\n",
+    "index": 69
+  },
+  {
+    "key": "B2W2_messages_common_0408_0070",
+    "original": "ふふっ！　観客は　みんな\nこの子たちに　くぎづけだな！\\f\n",
+    "translation": "ふふっ！　観客は　みんな\nこの子たちに　くぎづけだな！\\f\n",
+    "index": 70
+  },
+  {
+    "key": "B2W2_messages_common_0408_0071",
+    "original": "ほとばしる　ポケモン愛を　胸に\nこのオトコは　戦い続けるッ！！\\f\n",
+    "translation": "ほとばしる　ポケモン愛を　胸に\nこのオトコは　戦い続けるッ！！\\f\n",
+    "index": 71
+  },
+  {
+    "key": "B2W2_messages_common_0408_0072",
+    "original": "全力を　出し合って\n正々堂々　戦おう！！\\f\n",
+    "translation": "全力を　出し合って\n正々堂々　戦おう！！\\f\n",
+    "index": 72
+  },
+  {
+    "key": "B2W2_messages_common_0408_0073",
+    "original": "いい目を　しているな！\\f\n\nきみとなら　フェアな\n戦いが　できそうだよ！\\f\n",
+    "translation": "いい目を　しているな！\\f\n\nきみとなら　フェアな\n戦いが　できそうだよ！\\f\n",
+    "index": 73
+  },
+  {
+    "key": "B2W2_messages_common_0408_0074",
+    "original": "最後の　勝負だ！\\f\n\n正々堂々と\nすべての力を　出し切って\\r\n\n決着を　つけようじゃないか！\\f\n",
+    "translation": "最後の　勝負だ！\\f\n\n正々堂々と\nすべての力を　出し切って\\r\n\n決着を　つけようじゃないか！\\f\n",
+    "index": 74
+  },
+  {
+    "key": "B2W2_messages_common_0408_0075",
+    "original": "一点の　曇りもない\nとてもフェアな　勝負だったね！\\f\n",
+    "translation": "一点の　曇りもない\nとてもフェアな　勝負だったね！\\f\n",
+    "index": 75
+  },
+  {
+    "key": "B2W2_messages_common_0408_0076",
+    "original": "ほんの　ちょっとだけ\nこちらが　強かったみたいだね！\\f\n",
+    "translation": "ほんの　ちょっとだけ\nこちらが　強かったみたいだね！\\f\n",
+    "index": 76
+  },
+  {
+    "key": "B2W2_messages_common_0408_0077",
+    "original": "真っ向から　ぶつかってきてくれて\n本当に　ありがとう！\\f\n",
+    "translation": "真っ向から　ぶつかってきてくれて\n本当に　ありがとう！\\f\n",
+    "index": 77
+  },
+  {
+    "key": "B2W2_messages_common_0408_0078",
+    "original": "接戦だったよ！\n次は　どうなるか　分からないな！\\f\n",
+    "translation": "接戦だったよ！\n次は　どうなるか　分からないな！\\f\n",
+    "index": 78
+  },
+  {
+    "key": "B2W2_messages_common_0408_0079",
+    "original": "こいつは　フェアプレートレーナー！\n曲がったことが　大嫌いだァァ！！\\f\n",
+    "translation": "こいつは　フェアプレートレーナー！\n曲がったことが　大嫌いだァァ！！\\f\n",
+    "index": 79
+  },
+  {
+    "key": "B2W2_messages_common_0408_0080",
+    "original": "うわー！　すごい　お客さんいるね！\n照れちゃうけど　勝負よ！\\f\n",
+    "translation": "うわー！　すごい　お客さんいるね！\n照れちゃうけど　勝負よ！\\f\n",
+    "index": 80
+  },
+  {
+    "key": "B2W2_messages_common_0408_0081",
+    "original": "こんな　たくさんの　人の前で\n戦えるなんて　すごいよね！\\r\n\nポケモン　みてもらおうよ！\\f\n",
+    "translation": "こんな　たくさんの　人の前で\n戦えるなんて　すごいよね！\\r\n\nポケモン　みてもらおうよ！\\f\n",
+    "index": 81
+  },
+  {
+    "key": "B2W2_messages_common_0408_0082",
+    "original": "やっぱり　決勝戦だけあって\nすごい数の　お客さん！\\f\n\n足が　震えてきちゃったよ\nうまく　戦えるかな？\\f\n",
+    "translation": "やっぱり　決勝戦だけあって\nすごい数の　お客さん！\\f\n\n足が　震えてきちゃったよ\nうまく　戦えるかな？\\f\n",
+    "index": 82
+  },
+  {
+    "key": "B2W2_messages_common_0408_0083",
+    "original": "えーん！　キンチョーして\nうまく　戦えなかったよー！\\f\n",
+    "translation": "えーん！　キンチョーして\nうまく　戦えなかったよー！\\f\n",
+    "index": 83
+  },
+  {
+    "key": "B2W2_messages_common_0408_0084",
+    "original": "もしかして　わたしの　勝ち？\nわーい！　やったぁ！！\\f\n",
+    "translation": "もしかして　わたしの　勝ち？\nわーい！　やったぁ！！\\f\n",
+    "index": 84
+  },
+  {
+    "key": "B2W2_messages_common_0408_0085",
+    "original": "こんな　たくさんの　人の前でも\nちゃんと戦えて　すごいね！\\f\n",
+    "translation": "こんな　たくさんの　人の前でも\nちゃんと戦えて　すごいね！\\f\n",
+    "index": 85
+  },
+  {
+    "key": "B2W2_messages_common_0408_0086",
+    "original": "おお！　すっごい　応援の声！\nみんな　ありがとー！\\f\n",
+    "translation": "おお！　すっごい　応援の声！\nみんな　ありがとー！\\f\n",
+    "index": 86
+  },
+  {
+    "key": "B2W2_messages_common_0408_0087",
+    "original": "新人　女の子トレーナーだ！\n勇気を　持って　出てきておくれッ！\\f\n",
+    "translation": "新人　女の子トレーナーだ！\n勇気を　持って　出てきておくれッ！\\f\n",
+    "index": 87
+  },
+  {
+    "key": "B2W2_messages_common_0408_0088",
+    "original": "いろんな　ポケモン　持ってきたの♪\nめいっぱい　遊んでね！\\f\n",
+    "translation": "いろんな　ポケモン　持ってきたの♪\nめいっぱい　遊んでね！\\f\n",
+    "index": 88
+  },
+  {
+    "key": "B2W2_messages_common_0408_0089",
+    "original": "まだまだ　遊び足りない！\\f\n\nねえねえ　どんな　ポケモンで\nわたしと　遊んでくれるの？\\f\n",
+    "translation": "まだまだ　遊び足りない！\\f\n\nねえねえ　どんな　ポケモンで\nわたしと　遊んでくれるの？\\f\n",
+    "index": 89
+  },
+  {
+    "key": "B2W2_messages_common_0408_0090",
+    "original": "わたし　おままごとより\nポケモン勝負が　だいすき♪\\f\n\nすっごいの　持ってるんでしょ？\nはやく　遊ぼうよ！\\f\n",
+    "translation": "わたし　おままごとより\nポケモン勝負が　だいすき♪\\f\n\nすっごいの　持ってるんでしょ？\nはやく　遊ぼうよ！\\f\n",
+    "index": 90
+  },
+  {
+    "key": "B2W2_messages_common_0408_0091",
+    "original": "まけたー！　ありがと！\nめちゃくちゃ　楽しかったよ！\\f\n",
+    "translation": "まけたー！　ありがと！\nめちゃくちゃ　楽しかったよ！\\f\n",
+    "index": 91
+  },
+  {
+    "key": "B2W2_messages_common_0408_0092",
+    "original": "えー！　もう終わり！？\nつまんないよー！\\f\n",
+    "translation": "えー！　もう終わり！？\nつまんないよー！\\f\n",
+    "index": 92
+  },
+  {
+    "key": "B2W2_messages_common_0408_0093",
+    "original": "また　遊んでちょうだい！\n約束だからねっ！\\f\n",
+    "translation": "また　遊んでちょうだい！\n約束だからねっ！\\f\n",
+    "index": 93
+  },
+  {
+    "key": "B2W2_messages_common_0408_0094",
+    "original": "もっと　遊びたかったのにー！\n終わるの　はやすぎだよ！\\f\n",
+    "translation": "もっと　遊びたかったのにー！\n終わるの　はやすぎだよ！\\f\n",
+    "index": 94
+  },
+  {
+    "key": "B2W2_messages_common_0408_0095",
+    "original": "いつも　ポケモンと　いっしょ！\nポケモン勝負で　遊ばせろォ！！\\f\n",
+    "translation": "いつも　ポケモンと　いっしょ！\nポケモン勝負で　遊ばせろォ！！\\f\n",
+    "index": 95
+  },
+  {
+    "key": "B2W2_messages_common_0408_0096",
+    "original": "あたしの　ポケモンは　むてきだもん！\n負けるわけ　ないもん！\\f\n",
+    "translation": "あたしの　ポケモンは　むてきだもん！\n負けるわけ　ないもん！\\f\n",
+    "index": 96
+  },
+  {
+    "key": "B2W2_messages_common_0408_0097",
+    "original": "あたしの　ポケモンが　一番！\\f\n\nどんな　ポケモンを　だしてきても\nぜーったいに　負けないもん！\\f\n",
+    "translation": "あたしの　ポケモンが　一番！\\f\n\nどんな　ポケモンを　だしてきても\nぜーったいに　負けないもん！\\f\n",
+    "index": 97
+  },
+  {
+    "key": "B2W2_messages_common_0408_0098",
+    "original": "いーっぱい　育てて\nかっこいい　技だって　たくさん\\r\n\nおぼえさせたんだもん！\\f\n\nあたしが　優勝するの！\\f\n",
+    "translation": "いーっぱい　育てて\nかっこいい　技だって　たくさん\\r\n\nおぼえさせたんだもん！\\f\n\nあたしが　優勝するの！\\f\n",
+    "index": 98
+  },
+  {
+    "key": "B2W2_messages_common_0408_0099",
+    "original": "どうしてぇ！？\nあたしの　むてきの　ポケモンがぁ……\\f\n",
+    "translation": "どうしてぇ！？\nあたしの　むてきの　ポケモンがぁ……\\f\n",
+    "index": 99
+  },
+  {
+    "key": "B2W2_messages_common_0408_0100",
+    "original": "みた！？　わたしの　ポケモン\nすっごいでしょー！\\f\n",
+    "translation": "みた！？　わたしの　ポケモン\nすっごいでしょー！\\f\n",
+    "index": 100
+  },
+  {
+    "key": "B2W2_messages_common_0408_0101",
+    "original": "ちょうしが　悪かっただけだもん！\nいつもは　もっと　すごいんだもん！\\f\n",
+    "translation": "ちょうしが　悪かっただけだもん！\nいつもは　もっと　すごいんだもん！\\f\n",
+    "index": 101
+  },
+  {
+    "key": "B2W2_messages_common_0408_0102",
+    "original": "すごいでしょ？\nわたしは　だれにも　負けないもん！\\f\n",
+    "translation": "すごいでしょ？\nわたしは　だれにも　負けないもん！\\f\n",
+    "index": 102
+  },
+  {
+    "key": "B2W2_messages_common_0408_0103",
+    "original": "ポケモン勝負に　自信あり！？\nカモーン！　その力を　みせてくれッ！\\f\n",
+    "translation": "ポケモン勝負に　自信あり！？\nカモーン！　その力を　みせてくれッ！\\f\n",
+    "index": 103
+  },
+  {
+    "key": "B2W2_messages_common_0408_0104",
+    "original": "苦労して　手に入れた　ポケモンで\nトーナメントを　勝ち抜くよ！\\f\n",
+    "translation": "苦労して　手に入れた　ポケモンで\nトーナメントを　勝ち抜くよ！\\f\n",
+    "index": 104
+  },
+  {
+    "key": "B2W2_messages_common_0408_0105",
+    "original": "やっぱり　このポケモン　強い！\\f\n\n何日も　探しまわって\n捕まえただけのことは　あるね！\\f\n",
+    "translation": "やっぱり　このポケモン　強い！\\f\n\n何日も　探しまわって\n捕まえただけのことは　あるね！\\f\n",
+    "index": 105
+  },
+  {
+    "key": "B2W2_messages_common_0408_0106",
+    "original": "雨の日も　風の日も\n粘って　手に入れた　このポケモン！\\f\n\nこの子と　一緒に　わたしは\n一番に　なるんだからっ！\\f\n",
+    "translation": "雨の日も　風の日も\n粘って　手に入れた　このポケモン！\\f\n\nこの子と　一緒に　わたしは\n一番に　なるんだからっ！\\f\n",
+    "index": 106
+  },
+  {
+    "key": "B2W2_messages_common_0408_0107",
+    "original": "そんなぁ！\nなんで　この子が　負けちゃうの！？\\f\n",
+    "translation": "そんなぁ！\nなんで　この子が　負けちゃうの！？\\f\n",
+    "index": 107
+  },
+  {
+    "key": "B2W2_messages_common_0408_0108",
+    "original": "うん！　やっぱり\nこの子が　最強の　ポケモンね！\\f\n",
+    "translation": "うん！　やっぱり\nこの子が　最強の　ポケモンね！\\f\n",
+    "index": 108
+  },
+  {
+    "key": "B2W2_messages_common_0408_0109",
+    "original": "もっと　きちんと　育ててから\n出直してくるわ！\\f\n",
+    "translation": "もっと　きちんと　育ててから\n出直してくるわ！\\f\n",
+    "index": 109
+  },
+  {
+    "key": "B2W2_messages_common_0408_0110",
+    "original": "うふふっ！　運命の　ポケモンを\nみつけたって感じ！\\f\n",
+    "translation": "うふふっ！　運命の　ポケモンを\nみつけたって感じ！\\f\n",
+    "index": 110
+  },
+  {
+    "key": "B2W2_messages_common_0408_0111",
+    "original": "新しいポケモンでの　参戦！\nどんなポケモンが　飛び出るのかッ！？\\f\n",
+    "translation": "新しいポケモンでの　参戦！\nどんなポケモンが　飛び出るのかッ！？\\f\n",
+    "index": 111
+  },
+  {
+    "key": "B2W2_messages_common_0408_0112",
+    "original": "怖くなったら　逃げてもいいのよ\n無理しないで　降参しなさい！\\f\n",
+    "translation": "怖くなったら　逃げてもいいのよ\n無理しないで　降参しなさい！\\f\n",
+    "index": 112
+  },
+  {
+    "key": "B2W2_messages_common_0408_0113",
+    "original": "ふふっ！　圧倒的な\n力で　勝ってみせるわ！\\f\n\n逃げ出すなら　いまのうちよ！\\f\n",
+    "translation": "ふふっ！　圧倒的な\n力で　勝ってみせるわ！\\f\n\n逃げ出すなら　いまのうちよ！\\f\n",
+    "index": 113
+  },
+  {
+    "key": "B2W2_messages_common_0408_0114",
+    "original": "１回戦も　２回戦も\n相手は　降参したわ！\\f\n\n圧倒的な　わたしの実力\nあなたにも　みせてあげる！！\\f\n",
+    "translation": "１回戦も　２回戦も\n相手は　降参したわ！\\f\n\n圧倒的な　わたしの実力\nあなたにも　みせてあげる！！\\f\n",
+    "index": 114
+  },
+  {
+    "key": "B2W2_messages_common_0408_0115",
+    "original": "わわっ！　ちょっと　待って！\nまっ……！　まいったわ！\\f\n",
+    "translation": "わわっ！　ちょっと　待って！\nまっ……！　まいったわ！\\f\n",
+    "index": 115
+  },
+  {
+    "key": "B2W2_messages_common_0408_0116",
+    "original": "ふふっ！　実力の差を\nみせつけちゃったわね！\\f\n",
+    "translation": "ふふっ！　実力の差を\nみせつけちゃったわね！\\f\n",
+    "index": 116
+  },
+  {
+    "key": "B2W2_messages_common_0408_0117",
+    "original": "[0100,0000]……　こんなトレーナーが\n参加してたなんて……\\f\n",
+    "translation": "[0100,0000]……　こんなトレーナーが\n参加してたなんて……\\f\n",
+    "index": 117
+  },
+  {
+    "key": "B2W2_messages_common_0408_0118",
+    "original": "わたしと　ぶつかっちゃうなんて\n運が　なかったわね！\\f\n",
+    "translation": "わたしと　ぶつかっちゃうなんて\n運が　なかったわね！\\f\n",
+    "index": 118
+  },
+  {
+    "key": "B2W2_messages_common_0408_0119",
+    "original": "ついに　彼女の　出番が　きた！\nその実力は　だてじゃないッ！！\\f\n",
+    "translation": "ついに　彼女の　出番が　きた！\nその実力は　だてじゃないッ！！\\f\n",
+    "index": 119
+  },
+  {
+    "key": "B2W2_messages_common_0408_0120",
+    "original": "うーん……　あなたは　どんな\n戦い方を　してくるのかな？\\f\n",
+    "translation": "うーん……　あなたは　どんな\n戦い方を　してくるのかな？\\f\n",
+    "index": 120
+  },
+  {
+    "key": "B2W2_messages_common_0408_0121",
+    "original": "見知らぬ人との　対戦は\nなにが起こるか　わからないから\\r\n\n面白いよねっ！　行くよ！！\\f\n",
+    "translation": "見知らぬ人との　対戦は\nなにが起こるか　わからないから\\r\n\n面白いよねっ！　行くよ！！\\f\n",
+    "index": 121
+  },
+  {
+    "key": "B2W2_messages_common_0408_0122",
+    "original": "あなたも　ここまできた　トレーナー\nとんでもない　奥の手を\\r\n\n持っていそうよね……\\f\n\nうん！　読みきってみせるから！\\f\n",
+    "translation": "あなたも　ここまできた　トレーナー\nとんでもない　奥の手を\\r\n\n持っていそうよね……\\f\n\nうん！　読みきってみせるから！\\f\n",
+    "index": 122
+  },
+  {
+    "key": "B2W2_messages_common_0408_0123",
+    "original": "あなたの　攻撃\n全く　読みきれなかったわ……\\f\n",
+    "translation": "あなたの　攻撃\n全く　読みきれなかったわ……\\f\n",
+    "index": 123
+  },
+  {
+    "key": "B2W2_messages_common_0408_0124",
+    "original": "ドンピシャ！　思った通りの\n攻撃を　してきてくれたわ！\\f\n",
+    "translation": "ドンピシャ！　思った通りの\n攻撃を　してきてくれたわ！\\f\n",
+    "index": 124
+  },
+  {
+    "key": "B2W2_messages_common_0408_0125",
+    "original": "まさか　あそこで　ああくるなんて……\nすごい　戦い方するね！\\f\n",
+    "translation": "まさか　あそこで　ああくるなんて……\nすごい　戦い方するね！\\f\n",
+    "index": 125
+  },
+  {
+    "key": "B2W2_messages_common_0408_0126",
+    "original": "もうちょっと　工夫しないと\n相手に　読まれちゃうからね！\\f\n",
+    "translation": "もうちょっと　工夫しないと\n相手に　読まれちゃうからね！\\f\n",
+    "index": 126
+  },
+  {
+    "key": "B2W2_messages_common_0408_0127",
+    "original": "心理戦が　得意な　彼女だ！\n隠し事は　できないぞッ！\\f\n",
+    "translation": "心理戦が　得意な　彼女だ！\n隠し事は　できないぞッ！\\f\n",
+    "index": 127
+  },
+  {
+    "key": "B2W2_messages_common_0408_0128",
+    "original": "超ド級の　一発で\nぶっとばしてやるんだから！\\f\n",
+    "translation": "超ド級の　一発で\nぶっとばしてやるんだから！\\f\n",
+    "index": 128
+  },
+  {
+    "key": "B2W2_messages_common_0408_0129",
+    "original": "ガツーンと　ぶっとばして\nスカッと　したいな！\\f\n\n気持ちいい　試合を　しようよ！\\f\n",
+    "translation": "ガツーンと　ぶっとばして\nスカッと　したいな！\\f\n\n気持ちいい　試合を　しようよ！\\f\n",
+    "index": 129
+  },
+  {
+    "key": "B2W2_messages_common_0408_0130",
+    "original": "よく　ここまできたわね！\\f\n\nあんたの　ポケモン\nイッシュの　果てまで\\r\n\nぶっとばしてあげる！！\\f\n",
+    "translation": "よく　ここまできたわね！\\f\n\nあんたの　ポケモン\nイッシュの　果てまで\\r\n\nぶっとばしてあげる！！\\f\n",
+    "index": 130
+  },
+  {
+    "key": "B2W2_messages_common_0408_0131",
+    "original": "ひゃ～！！　あたしの　ポケモンが\nぶっとばされちゃった！\\f\n",
+    "translation": "ひゃ～！！　あたしの　ポケモンが\nぶっとばされちゃった！\\f\n",
+    "index": 131
+  },
+  {
+    "key": "B2W2_messages_common_0408_0132",
+    "original": "向かう所　敵なしね！\nあー！　気持ち良かった！\\f\n",
+    "translation": "向かう所　敵なしね！\nあー！　気持ち良かった！\\f\n",
+    "index": 132
+  },
+  {
+    "key": "B2W2_messages_common_0408_0133",
+    "original": "ここまで　豪快に　やられると\n逆に　気持ちいいかな！\\f\n",
+    "translation": "ここまで　豪快に　やられると\n逆に　気持ちいいかな！\\f\n",
+    "index": 133
+  },
+  {
+    "key": "B2W2_messages_common_0408_0134",
+    "original": "ふふっ！　もっと　鍛えないと\nあたしには　勝てないわよ！\\f\n",
+    "translation": "ふふっ！　もっと　鍛えないと\nあたしには　勝てないわよ！\\f\n",
+    "index": 134
+  },
+  {
+    "key": "B2W2_messages_common_0408_0135",
+    "original": "来たれ　パワフルトレーナー！！\nその　一撃は　岩をも砕くッ！\\f\n",
+    "translation": "来たれ　パワフルトレーナー！！\nその　一撃は　岩をも砕くッ！\\f\n",
+    "index": 135
+  },
+  {
+    "key": "B2W2_messages_common_0408_0136",
+    "original": "考え抜いた　戦術が\nわたしの　最大の　武器よ！\\f\n",
+    "translation": "考え抜いた　戦術が\nわたしの　最大の　武器よ！\\f\n",
+    "index": 136
+  },
+  {
+    "key": "B2W2_messages_common_0408_0137",
+    "original": "あなたが　どんな　こうげきを\nしてきたって　わたしの　戦術を\\r\n\n打ち破ることは　できないわ！\\f\n",
+    "translation": "あなたが　どんな　こうげきを\nしてきたって　わたしの　戦術を\\r\n\n打ち破ることは　できないわ！\\f\n",
+    "index": 137
+  },
+  {
+    "key": "B2W2_messages_common_0408_0138",
+    "original": "朝から　晩まで　ポケモンたちを\nどう戦わせるか　考えてきた！\\f\n\nそして　導きだされたのが\nわたしの　戦い方よ！！\\f\n",
+    "translation": "朝から　晩まで　ポケモンたちを\nどう戦わせるか　考えてきた！\\f\n\nそして　導きだされたのが\nわたしの　戦い方よ！！\\f\n",
+    "index": 138
+  },
+  {
+    "key": "B2W2_messages_common_0408_0139",
+    "original": "えっ？　裏を　かかれた！？\nなんて　賢い　トレーナーなの！\\f\n",
+    "translation": "えっ？　裏を　かかれた！？\nなんて　賢い　トレーナーなの！\\f\n",
+    "index": 139
+  },
+  {
+    "key": "B2W2_messages_common_0408_0140",
+    "original": "戦術に　はまったわね！\nこれが　わたしの　戦い方よ！\\f\n",
+    "translation": "戦術に　はまったわね！\nこれが　わたしの　戦い方よ！\\f\n",
+    "index": 140
+  },
+  {
+    "key": "B2W2_messages_common_0408_0141",
+    "original": "ううん　賢いだけじゃない！\\f\n\n戦術を　打ち破る　あなたの\n情熱！　見事だったわ！\\f\n",
+    "translation": "ううん　賢いだけじゃない！\\f\n\n戦術を　打ち破る　あなたの\n情熱！　見事だったわ！\\f\n",
+    "index": 141
+  },
+  {
+    "key": "B2W2_messages_common_0408_0142",
+    "original": "こうして　勝つことで\n戦術を　洗練させるの！\\f\n",
+    "translation": "こうして　勝つことで\n戦術を　洗練させるの！\\f\n",
+    "index": 142
+  },
+  {
+    "key": "B2W2_messages_common_0408_0143",
+    "original": "ポケモン戦術家！　今日は\nどんな　タクティクスを　みせるッ！？\\f\n",
+    "translation": "ポケモン戦術家！　今日は\nどんな　タクティクスを　みせるッ！？\\f\n",
+    "index": 143
+  },
+  {
+    "key": "B2W2_messages_common_0408_0144",
+    "original": "みなさい！　これが　わたしの\n最高の　相棒の　ポケモンよ！\\f\n",
+    "translation": "みなさい！　これが　わたしの\n最高の　相棒の　ポケモンよ！\\f\n",
+    "index": 144
+  },
+  {
+    "key": "B2W2_messages_common_0408_0145",
+    "original": "やっと　自信を持って　戦える\nポケモンが　育てられたわ！\\f\n\nあなたに　勝ち目は　ないわよ！\\f\n",
+    "translation": "やっと　自信を持って　戦える\nポケモンが　育てられたわ！\\f\n\nあなたに　勝ち目は　ないわよ！\\f\n",
+    "index": 145
+  },
+  {
+    "key": "B2W2_messages_common_0408_0146",
+    "original": "ここまでの　ポケモンを　育てるのに\nどれだけ　苦労したか……\\f\n\nこれが　わたしの　最高の　相棒\nいざ　勝負よ！！\\f\n",
+    "translation": "ここまでの　ポケモンを　育てるのに\nどれだけ　苦労したか……\\f\n\nこれが　わたしの　最高の　相棒\nいざ　勝負よ！！\\f\n",
+    "index": 146
+  },
+  {
+    "key": "B2W2_messages_common_0408_0147",
+    "original": "ははは……\n上には　上が　いるものね……\\f\n",
+    "translation": "ははは……\n上には　上が　いるものね……\\f\n",
+    "index": 147
+  },
+  {
+    "key": "B2W2_messages_common_0408_0148",
+    "original": "ふふっ！　このポケモンなら\nだれにも　負けない　自信があるわ！\\f\n",
+    "translation": "ふふっ！　このポケモンなら\nだれにも　負けない　自信があるわ！\\f\n",
+    "index": 148
+  },
+  {
+    "key": "B2W2_messages_common_0408_0149",
+    "original": "うーん　ポケモン育成の　道は\n果てしなく　深いわね！\\f\n",
+    "translation": "うーん　ポケモン育成の　道は\n果てしなく　深いわね！\\f\n",
+    "index": 149
+  },
+  {
+    "key": "B2W2_messages_common_0408_0150",
+    "original": "その程度じゃ　わたしの　最高の\n相棒には　勝てないわよ！\\f\n",
+    "translation": "その程度じゃ　わたしの　最高の\n相棒には　勝てないわよ！\\f\n",
+    "index": 150
+  },
+  {
+    "key": "B2W2_messages_common_0408_0151",
+    "original": "理想の　ポケモンを　従えてェ！\n彼女は　この地に　やってきたッ！\\f\n",
+    "translation": "理想の　ポケモンを　従えてェ！\n彼女は　この地に　やってきたッ！\\f\n",
+    "index": 151
+  },
+  {
+    "key": "B2W2_messages_common_0408_0152",
+    "original": "ポケモン勝負の前は\nいつも　ドキドキが　止まらないの！\\f\n",
+    "translation": "ポケモン勝負の前は\nいつも　ドキドキが　止まらないの！\\f\n",
+    "index": 152
+  },
+  {
+    "key": "B2W2_messages_common_0408_0153",
+    "original": "あなたが　次の　相手か！\\f\n\nワクワクしてきたよ！\nどんな　戦いに　なるのかな！？\\f\n",
+    "translation": "あなたが　次の　相手か！\\f\n\nワクワクしてきたよ！\nどんな　戦いに　なるのかな！？\\f\n",
+    "index": 153
+  },
+  {
+    "key": "B2W2_messages_common_0408_0154",
+    "original": "いよいよ　最後の　試合だね！\n胸が　高鳴ってきた…！\\f\n\nやりましょ！　手加減なんかしたら\n承知しないからね！\\f\n",
+    "translation": "いよいよ　最後の　試合だね！\n胸が　高鳴ってきた…！\\f\n\nやりましょ！　手加減なんかしたら\n承知しないからね！\\f\n",
+    "index": 154
+  },
+  {
+    "key": "B2W2_messages_common_0408_0155",
+    "original": "こんな　面白い戦いなら\n何回だって　したいな！\\f\n",
+    "translation": "こんな　面白い戦いなら\n何回だって　したいな！\\f\n",
+    "index": 155
+  },
+  {
+    "key": "B2W2_messages_common_0408_0156",
+    "original": "ふぅー！　最後の瞬間まで\n気が　抜けなかったよ！\\f\n",
+    "translation": "ふぅー！　最後の瞬間まで\n気が　抜けなかったよ！\\f\n",
+    "index": 156
+  },
+  {
+    "key": "B2W2_messages_common_0408_0157",
+    "original": "いっぱい　いっぱい\nワクワクさせてくれて　ありがとうね！\\f\n",
+    "translation": "いっぱい　いっぱい\nワクワクさせてくれて　ありがとうね！\\f\n",
+    "index": 157
+  },
+  {
+    "key": "B2W2_messages_common_0408_0158",
+    "original": "こういう　勝負が　味わえるから\nトーナメントって　いいよね！\\f\n",
+    "translation": "こういう　勝負が　味わえるから\nトーナメントって　いいよね！\\f\n",
+    "index": 158
+  },
+  {
+    "key": "B2W2_messages_common_0408_0159",
+    "original": "元気な　ワクワクトレーナー！\n笑顔を忘れず　戦うぞッ！！\\f\n",
+    "translation": "元気な　ワクワクトレーナー！\n笑顔を忘れず　戦うぞッ！！\\f\n",
+    "index": 159
+  },
+  {
+    "key": "B2W2_messages_common_0408_0160",
+    "original": "この日の　ために　やってきた\n練習の成果を　みせてやる！\\f\n",
+    "translation": "この日の　ために　やってきた\n練習の成果を　みせてやる！\\f\n",
+    "index": 160
+  },
+  {
+    "key": "B2W2_messages_common_0408_0161",
+    "original": "このトーナメントで　勝つために\n毎日　練習してきたんだ！\\f\n\n絶対に　負けないぞ！！\\f\n",
+    "translation": "このトーナメントで　勝つために\n毎日　練習してきたんだ！\\f\n\n絶対に　負けないぞ！！\\f\n",
+    "index": 161
+  },
+  {
+    "key": "B2W2_messages_common_0408_0162",
+    "original": "チャンピオンに　なるために\n厳しい　練習を　やってきた！\\f\n\nどんな　ポケモンを　出してきても\nぜーったいに　負けないぞ！！\\f\n",
+    "translation": "チャンピオンに　なるために\n厳しい　練習を　やってきた！\\f\n\nどんな　ポケモンを　出してきても\nぜーったいに　負けないぞ！！\\f\n",
+    "index": 162
+  },
+  {
+    "key": "B2W2_messages_common_0408_0163",
+    "original": "負けちゃったの…？\nちくしょう……　強すぎる……\\f\n",
+    "translation": "負けちゃったの…？\nちくしょう……　強すぎる……\\f\n",
+    "index": 163
+  },
+  {
+    "key": "B2W2_messages_common_0408_0164",
+    "original": "楽勝っ！！\n練習した　かいが　あったな！\\f\n",
+    "translation": "楽勝っ！！\n練習した　かいが　あったな！\\f\n",
+    "index": 164
+  },
+  {
+    "key": "B2W2_messages_common_0408_0165",
+    "original": "……もっと　いっぱい　練習して\nいつか　追い越してやるからな！\\f\n",
+    "translation": "……もっと　いっぱい　練習して\nいつか　追い越してやるからな！\\f\n",
+    "index": 165
+  },
+  {
+    "key": "B2W2_messages_common_0408_0166",
+    "original": "ふふーん！　ちょっと\n練習不足なんじゃないの？\\f\n",
+    "translation": "ふふーん！　ちょっと\n練習不足なんじゃないの？\\f\n",
+    "index": 166
+  },
+  {
+    "key": "B2W2_messages_common_0408_0167",
+    "original": "毎日　さぼらず　トレーニングッ！\n努力の人が　ここにいるゥ！！\\f\n",
+    "translation": "毎日　さぼらず　トレーニングッ！\n努力の人が　ここにいるゥ！！\\f\n",
+    "index": 167
+  },
+  {
+    "key": "B2W2_messages_common_0408_0168",
+    "original": "ぼくの　ポケモンが　世界一だって\nこの大会で　しめしてやる！\\f\n",
+    "translation": "ぼくの　ポケモンが　世界一だって\nこの大会で　しめしてやる！\\f\n",
+    "index": 168
+  },
+  {
+    "key": "B2W2_messages_common_0408_0169",
+    "original": "どんな奴が　来たって\nぼくの　ポケモンは　負けない！\\f\n\nだって　世界一　強いんだから！！\\f\n",
+    "translation": "どんな奴が　来たって\nぼくの　ポケモンは　負けない！\\f\n\nだって　世界一　強いんだから！！\\f\n",
+    "index": 169
+  },
+  {
+    "key": "B2W2_messages_common_0408_0170",
+    "original": "頂点に　立てるのは　ひとり！\nそれは……　きみ　じゃない！\\f\n\n世界一の　ポケモンを　持つ\nぼくなんだ！！\\f\n",
+    "translation": "頂点に　立てるのは　ひとり！\nそれは……　きみ　じゃない！\\f\n\n世界一の　ポケモンを　持つ\nぼくなんだ！！\\f\n",
+    "index": 170
+  },
+  {
+    "key": "B2W2_messages_common_0408_0171",
+    "original": "ポケモンは　悪くない……！\nぼくが　ダメだったんだ\\f\n",
+    "translation": "ポケモンは　悪くない……！\nぼくが　ダメだったんだ\\f\n",
+    "index": 171
+  },
+  {
+    "key": "B2W2_messages_common_0408_0172",
+    "original": "へへっ！\nちょっとだけ　苦戦しちゃったかな？\\f\n",
+    "translation": "へへっ！\nちょっとだけ　苦戦しちゃったかな？\\f\n",
+    "index": 172
+  },
+  {
+    "key": "B2W2_messages_common_0408_0173",
+    "original": "もう一度　あいぼうの　ポケモンと\nきたえなおしてくるよ！\\f\n",
+    "translation": "もう一度　あいぼうの　ポケモンと\nきたえなおしてくるよ！\\f\n",
+    "index": 173
+  },
+  {
+    "key": "B2W2_messages_common_0408_0174",
+    "original": "恥ずかしがることは　ないよ！\nぼくの　ポケモンが　すごすぎるんだ！\\f\n",
+    "translation": "恥ずかしがることは　ないよ！\nぼくの　ポケモンが　すごすぎるんだ！\\f\n",
+    "index": 174
+  },
+  {
+    "key": "B2W2_messages_common_0408_0175",
+    "original": "頂点を　目指し　ひた走るゥ\n自称　世界一の　オトコォ！！\\f\n",
+    "translation": "頂点を　目指し　ひた走るゥ\n自称　世界一の　オトコォ！！\\f\n",
+    "index": 175
+  },
+  {
+    "key": "B2W2_messages_common_0408_0176",
+    "original": "どちらか　強い方が　勝つ……\nただ　それだけのことだ！　行くぞ！\\f\n",
+    "translation": "どちらか　強い方が　勝つ……\nただ　それだけのことだ！　行くぞ！\\f\n",
+    "index": 176
+  },
+  {
+    "key": "B2W2_messages_common_0408_0177",
+    "original": "戦術なんて　いらない！\\f\n\nごちゃごちゃ　考えたところで\n強い方が　勝つだけだ！！\\f\n",
+    "translation": "戦術なんて　いらない！\\f\n\nごちゃごちゃ　考えたところで\n強い方が　勝つだけだ！！\\f\n",
+    "index": 177
+  },
+  {
+    "key": "B2W2_messages_common_0408_0178",
+    "original": "深く　考えるな！\\f\n\nもっとも　強いトレーナーが\nチャンピオンになる！\\f\n\nそれだけのこと！　行くぞ！\\f\n",
+    "translation": "深く　考えるな！\\f\n\nもっとも　強いトレーナーが\nチャンピオンになる！\\f\n\nそれだけのこと！　行くぞ！\\f\n",
+    "index": 178
+  },
+  {
+    "key": "B2W2_messages_common_0408_0179",
+    "original": "おまえのほうが　強かった！\n悔しいが　それが　事実だ！\\f\n",
+    "translation": "おまえのほうが　強かった！\n悔しいが　それが　事実だ！\\f\n",
+    "index": 179
+  },
+  {
+    "key": "B2W2_messages_common_0408_0180",
+    "original": "真正面から　来たな！\n悪くない　戦いだった！\\f\n",
+    "translation": "真正面から　来たな！\n悪くない　戦いだった！\\f\n",
+    "index": 180
+  },
+  {
+    "key": "B2W2_messages_common_0408_0181",
+    "original": "考えずに　突き進め！\nおまえなら　どこまでも　行ける！\\f\n",
+    "translation": "考えずに　突き進め！\nおまえなら　どこまでも　行ける！\\f\n",
+    "index": 181
+  },
+  {
+    "key": "B2W2_messages_common_0408_0182",
+    "original": "勝負とは　こういうものさ！\n努力して　もっと　強くなれ！\\f\n",
+    "translation": "勝負とは　こういうものさ！\n努力して　もっと　強くなれ！\\f\n",
+    "index": 182
+  },
+  {
+    "key": "B2W2_messages_common_0408_0183",
+    "original": "ただ　強さのみを　信じてッ！\nどこまで　彼は　突き進むのかァ！？\\f\n",
+    "translation": "ただ　強さのみを　信じてッ！\nどこまで　彼は　突き進むのかァ！？\\f\n",
+    "index": 183
+  },
+  {
+    "key": "B2W2_messages_common_0408_0184",
+    "original": "集中して　ミスせず　やれば\n絶対に　勝てる……！\\f\n",
+    "translation": "集中して　ミスせず　やれば\n絶対に　勝てる……！\\f\n",
+    "index": 184
+  },
+  {
+    "key": "B2W2_messages_common_0408_0185",
+    "original": "敵は　自分の中にいる……\n意識を　とぎすまさせろ……\\r\n\nミスせず　パーフェクトに　勝つんだ！\\f\n",
+    "translation": "敵は　自分の中にいる……\n意識を　とぎすまさせろ……\\r\n\nミスせず　パーフェクトに　勝つんだ！\\f\n",
+    "index": 185
+  },
+  {
+    "key": "B2W2_messages_common_0408_0186",
+    "original": "ここまで　ひとつも　ミスをしなかった\nおれは　集中できてる……！\\f\n\nパーフェクトな　試合をして\nこのまま　優勝するんだ！！\\f\n",
+    "translation": "ここまで　ひとつも　ミスをしなかった\nおれは　集中できてる……！\\f\n\nパーフェクトな　試合をして\nこのまま　優勝するんだ！！\\f\n",
+    "index": 186
+  },
+  {
+    "key": "B2W2_messages_common_0408_0187",
+    "original": "そんな！　なんでだ！？\nミスは　していない　はずなのに！\\f\n",
+    "translation": "そんな！　なんでだ！？\nミスは　していない　はずなのに！\\f\n",
+    "index": 187
+  },
+  {
+    "key": "B2W2_messages_common_0408_0188",
+    "original": "パーフェクトな　勝利だな\nふぅ　良かった……\\f\n",
+    "translation": "パーフェクトな　勝利だな\nふぅ　良かった……\\f\n",
+    "index": 188
+  },
+  {
+    "key": "B2W2_messages_common_0408_0189",
+    "original": "きみという　トレーナーを　しっかり\nみなかったのが　敗因か……\\f\n",
+    "translation": "きみという　トレーナーを　しっかり\nみなかったのが　敗因か……\\f\n",
+    "index": 189
+  },
+  {
+    "key": "B2W2_messages_common_0408_0190",
+    "original": "ミスは　怖い……\nみすみす　勝ちを　逃しちゃう\\f\n",
+    "translation": "ミスは　怖い……\nみすみす　勝ちを　逃しちゃう\\f\n",
+    "index": 190
+  },
+  {
+    "key": "B2W2_messages_common_0408_0191",
+    "original": "彼は　パーフェクトトレーナー！\n計算通りに　すべてを　進めるッ！\\f\n",
+    "translation": "彼は　パーフェクトトレーナー！\n計算通りに　すべてを　進めるッ！\\f\n",
+    "index": 191
+  },
+  {
+    "key": "B2W2_messages_common_0408_0192",
+    "original": "経験の差と　いうものを\n思い知らせてやる！\\f\n",
+    "translation": "経験の差と　いうものを\n思い知らせてやる！\\f\n",
+    "index": 192
+  },
+  {
+    "key": "B2W2_messages_common_0408_0193",
+    "original": "いままで　学んできた\nトレーナーの経験　すべてを\\r\n\nこの勝負に　かける！\\f\n",
+    "translation": "いままで　学んできた\nトレーナーの経験　すべてを\\r\n\nこの勝負に　かける！\\f\n",
+    "index": 193
+  },
+  {
+    "key": "B2W2_messages_common_0408_0194",
+    "original": "この　大一番！\n最後に　ものをいうのは\\r\n\n積み重ねてきた　経験だ！\\f\n\nそれを　思い知らせてやる！\\f\n",
+    "translation": "この　大一番！\n最後に　ものをいうのは\\r\n\n積み重ねてきた　経験だ！\\f\n\nそれを　思い知らせてやる！\\f\n",
+    "index": 194
+  },
+  {
+    "key": "B2W2_messages_common_0408_0195",
+    "original": "そんな……！\nおれの　経験が　通用しないなんて！\\f\n",
+    "translation": "そんな……！\nおれの　経験が　通用しないなんて！\\f\n",
+    "index": 195
+  },
+  {
+    "key": "B2W2_messages_common_0408_0196",
+    "original": "みたか！\nこれが　経験の差というものだ！\\f\n",
+    "translation": "みたか！\nこれが　経験の差というものだ！\\f\n",
+    "index": 196
+  },
+  {
+    "key": "B2W2_messages_common_0408_0197",
+    "original": "おまえ……よほどの　修羅場を\nくぐりぬけて　来たんだろうな！\\f\n",
+    "translation": "おまえ……よほどの　修羅場を\nくぐりぬけて　来たんだろうな！\\f\n",
+    "index": 197
+  },
+  {
+    "key": "B2W2_messages_common_0408_0198",
+    "original": "もっと　修行を　積むんだな！\n出直してこい！\\f\n",
+    "translation": "もっと　修行を　積むんだな！\n出直してこい！\\f\n",
+    "index": 198
+  },
+  {
+    "key": "B2W2_messages_common_0408_0199",
+    "original": "こいつは　歴戦の　ベテランだッ！\nついに　真打ち登場ォォ！！\\f\n",
+    "translation": "こいつは　歴戦の　ベテランだッ！\nついに　真打ち登場ォォ！！\\f\n",
+    "index": 199
+  },
+  {
+    "key": "B2W2_messages_common_0408_0200",
+    "original": "応援してくれる　みんなのために\nあたしは　かちたいの！\\f\n",
+    "translation": "応援してくれる　みんなのために\nあたしは　かちたいの！\\f\n",
+    "index": 200
+  },
+  {
+    "key": "B2W2_messages_common_0408_0201",
+    "original": "会場の　みんなの　応援が\nあたしと　ポケモンの　力になる！\\f\n\n負けるわけには　いかないんだから！\\f\n",
+    "translation": "会場の　みんなの　応援が\nあたしと　ポケモンの　力になる！\\f\n\n負けるわけには　いかないんだから！\\f\n",
+    "index": 201
+  },
+  {
+    "key": "B2W2_messages_common_0408_0202",
+    "original": "あたしが　優勝したら\n応援してくれてる\\r\n\nみんなが　喜んでくれるの！\\f\n\nぜったい　負けられないよっ！\\f\n",
+    "translation": "あたしが　優勝したら\n応援してくれてる\\r\n\nみんなが　喜んでくれるの！\\f\n\nぜったい　負けられないよっ！\\f\n",
+    "index": 202
+  },
+  {
+    "key": "B2W2_messages_common_0408_0203",
+    "original": "負けちゃった～\nや～ん　みんな　ごめんなさい！\\f\n",
+    "translation": "負けちゃった～\nや～ん　みんな　ごめんなさい！\\f\n",
+    "index": 203
+  },
+  {
+    "key": "B2W2_messages_common_0408_0204",
+    "original": "会場の　みんなの　声が\n苦しいときの　支えになったよ！\\f\n",
+    "translation": "会場の　みんなの　声が\n苦しいときの　支えになったよ！\\f\n",
+    "index": 204
+  },
+  {
+    "key": "B2W2_messages_common_0408_0205",
+    "original": "まずは　トレーナーが　自分の\nポケモンを　応援しないとね！\\f\n",
+    "translation": "まずは　トレーナーが　自分の\nポケモンを　応援しないとね！\\f\n",
+    "index": 205
+  },
+  {
+    "key": "B2W2_messages_common_0408_0206",
+    "original": "うふふっ！\nみんな　応援　ありがとー！\\f\n",
+    "translation": "うふふっ！\nみんな　応援　ありがとー！\\f\n",
+    "index": 206
+  },
+  {
+    "key": "B2W2_messages_common_0408_0207",
+    "original": "皆を　魅了する　その戦い！\nイエス！　でてこい　人気者ッ！！\\f\n",
+    "translation": "皆を　魅了する　その戦い！\nイエス！　でてこい　人気者ッ！！\\f\n",
+    "index": 207
+  },
+  {
+    "key": "B2W2_messages_common_0408_0208",
+    "original": "ポケモンを　大好きな　気持ち！\nだれにも　負けないよっ！！\\f\n",
+    "translation": "ポケモンを　大好きな　気持ち！\nだれにも　負けないよっ！！\\f\n",
+    "index": 208
+  },
+  {
+    "key": "B2W2_messages_common_0408_0209",
+    "original": "大好きな　ポケモンたちと\nここまで　一緒に　やってきた！\\r\n\n負けるわけには　いかないよ！！\\f\n",
+    "translation": "大好きな　ポケモンたちと\nここまで　一緒に　やってきた！\\r\n\n負けるわけには　いかないよ！！\\f\n",
+    "index": 209
+  },
+  {
+    "key": "B2W2_messages_common_0408_0210",
+    "original": "だれにも　負けたくないものが　ある！\nそれは　ポケモンの　ことが\\r\n\n大好きな　この　気持ち！！\\f\n\nうんっ！　勝負だよ！！\\f\n",
+    "translation": "だれにも　負けたくないものが　ある！\nそれは　ポケモンの　ことが\\r\n\n大好きな　この　気持ち！！\\f\n\nうんっ！　勝負だよ！！\\f\n",
+    "index": 210
+  },
+  {
+    "key": "B2W2_messages_common_0408_0211",
+    "original": "負けたのは　くやしいけど……\nあなたも　ポケモン　大好きなんだ！\\f\n",
+    "translation": "負けたのは　くやしいけど……\nあなたも　ポケモン　大好きなんだ！\\f\n",
+    "index": 211
+  },
+  {
+    "key": "B2W2_messages_common_0408_0212",
+    "original": "やったね♪\nあははっ！　みんな　だーい好き！\\f\n",
+    "translation": "やったね♪\nあははっ！　みんな　だーい好き！\\f\n",
+    "index": 212
+  },
+  {
+    "key": "B2W2_messages_common_0408_0213",
+    "original": "次は　負けないからね！\n大好きな　ポケモンたちと\\r\n\nまた　特訓するんだ！\\f\n",
+    "translation": "次は　負けないからね！\n大好きな　ポケモンたちと\\r\n\nまた　特訓するんだ！\\f\n",
+    "index": 213
+  },
+  {
+    "key": "B2W2_messages_common_0408_0214",
+    "original": "あなたの　ポケモンへの　気持ちも\nすっごい　伝わってきた！\\r\n\nうんっ！　良い　勝負だったよ！\\f\n",
+    "translation": "あなたの　ポケモンへの　気持ちも\nすっごい　伝わってきた！\\r\n\nうんっ！　良い　勝負だったよ！\\f\n",
+    "index": 214
+  },
+  {
+    "key": "B2W2_messages_common_0408_0215",
+    "original": "愛　それは　ポケモンとの　キズナ！\nその想い　みせてみろッ！！\\f\n",
+    "translation": "愛　それは　ポケモンとの　キズナ！\nその想い　みせてみろッ！！\\f\n",
+    "index": 215
+  },
+  {
+    "key": "B2W2_messages_common_0408_0216",
+    "original": "目指すものは　ただひとつ！\nチャンピオンに　なるのは　わたしよ！\\f\n",
+    "translation": "目指すものは　ただひとつ！\nチャンピオンに　なるのは　わたしよ！\\f\n",
+    "index": 216
+  },
+  {
+    "key": "B2W2_messages_common_0408_0217",
+    "original": "わたしは　チャンピオンに　なる！\n立ち止まるわけには　いかないの！\\f\n",
+    "translation": "わたしは　チャンピオンに　なる！\n立ち止まるわけには　いかないの！\\f\n",
+    "index": 217
+  },
+  {
+    "key": "B2W2_messages_common_0408_0218",
+    "original": "ここは　選ばれた者の　舞台\nわたしか　あなたか……\\r\n\nどちらかが　チャンピオンになる！\\f\n\n悔いのない　戦いを　しましょう！\\f\n",
+    "translation": "ここは　選ばれた者の　舞台\nわたしか　あなたか……\\r\n\nどちらかが　チャンピオンになる！\\f\n\n悔いのない　戦いを　しましょう！\\f\n",
+    "index": 218
+  },
+  {
+    "key": "B2W2_messages_common_0408_0219",
+    "original": "えっ？　わたし……　負けたの？\nこんなところで　つまずくなんて……\\f\n",
+    "translation": "えっ？　わたし……　負けたの？\nこんなところで　つまずくなんて……\\f\n",
+    "index": 219
+  },
+  {
+    "key": "B2W2_messages_common_0408_0220",
+    "original": "勝ったぁ！！　さすが　わたし！\nチャンピオンに　なるべき　存在！\\f\n",
+    "translation": "勝ったぁ！！　さすが　わたし！\nチャンピオンに　なるべき　存在！\\f\n",
+    "index": 220
+  },
+  {
+    "key": "B2W2_messages_common_0408_0221",
+    "original": "チャンピオンへの　道のりは\n甘くないわね……\\f\n",
+    "translation": "チャンピオンへの　道のりは\n甘くないわね……\\f\n",
+    "index": 221
+  },
+  {
+    "key": "B2W2_messages_common_0408_0222",
+    "original": "チャンピオンに　ふさわしいのは\nわたし　だったようね！\\f\n",
+    "translation": "チャンピオンに　ふさわしいのは\nわたし　だったようね！\\f\n",
+    "index": 222
+  },
+  {
+    "key": "B2W2_messages_common_0408_0223",
+    "original": "王者と　なるべく　生まれたオンナ\nその真価が　今　問われるッ！\\f\n",
+    "translation": "王者と　なるべく　生まれたオンナ\nその真価が　今　問われるッ！\\f\n",
+    "index": 223
+  },
+  {
+    "key": "B2W2_messages_common_0408_0224",
+    "original": "あなたが　どんな　トレーナーでも\nあたしは　乗り越えてみせる！\\f\n",
+    "translation": "あなたが　どんな　トレーナーでも\nあたしは　乗り越えてみせる！\\f\n",
+    "index": 224
+  },
+  {
+    "key": "B2W2_messages_common_0408_0225",
+    "original": "あなた　とっても　強そうね！\\f\n\n……望むところよ！\nあたし　乗り越えてみせるから！！\\f\n",
+    "translation": "あなた　とっても　強そうね！\\f\n\n……望むところよ！\nあたし　乗り越えてみせるから！！\\f\n",
+    "index": 225
+  },
+  {
+    "key": "B2W2_messages_common_0408_0226",
+    "original": "あいてが　強ければ　強いほど\nあたしだって　強くなる！\\r\n\nそれが　真剣勝負って　もの！\\f\n\nさぁ！　かかってきなさい！\\f\n",
+    "translation": "あいてが　強ければ　強いほど\nあたしだって　強くなる！\\r\n\nそれが　真剣勝負って　もの！\\f\n\nさぁ！　かかってきなさい！\\f\n",
+    "index": 226
+  },
+  {
+    "key": "B2W2_messages_common_0408_0227",
+    "original": "届かなかった……\nあなた　本当に　強いわ！\\f\n",
+    "translation": "届かなかった……\nあなた　本当に　強いわ！\\f\n",
+    "index": 227
+  },
+  {
+    "key": "B2W2_messages_common_0408_0228",
+    "original": "あたしの　勝ちね！\nあなたも　かなり　すごかったわよ！\\f\n",
+    "translation": "あたしの　勝ちね！\nあなたも　かなり　すごかったわよ！\\f\n",
+    "index": 228
+  },
+  {
+    "key": "B2W2_messages_common_0408_0229",
+    "original": "あなたを　いつか　乗り越えるって\n目標が　あたしには　できた！\\r\n\nまだ　強くなるわよ！\\f\n",
+    "translation": "あなたを　いつか　乗り越えるって\n目標が　あたしには　できた！\\r\n\nまだ　強くなるわよ！\\f\n",
+    "index": 229
+  },
+  {
+    "key": "B2W2_messages_common_0408_0230",
+    "original": "あなたとの　戦いで\nわたし　また　強くなれたわ！\\r\n\n素晴らしい　試合を　ありがとう！\\f\n",
+    "translation": "あなたとの　戦いで\nわたし　また　強くなれたわ！\\r\n\n素晴らしい　試合を　ありがとう！\\f\n",
+    "index": 230
+  },
+  {
+    "key": "B2W2_messages_common_0408_0231",
+    "original": "どこまでも　彼女は　強くなる！\nヘイッ！　限界を　超えろ！！\\f\n",
+    "translation": "どこまでも　彼女は　強くなる！\nヘイッ！　限界を　超えろ！！\\f\n",
+    "index": 231
+  },
+  {
+    "key": "B2W2_messages_common_0408_0232",
+    "original": "世界中を　旅して　覚えた\n技の数々を　受けてみなさい！\\f\n",
+    "translation": "世界中を　旅して　覚えた\n技の数々を　受けてみなさい！\\f\n",
+    "index": 232
+  },
+  {
+    "key": "B2W2_messages_common_0408_0233",
+    "original": "長かった　修行の　旅も\nすべて　今日の　勝利のため！\\f\n\n力を　全部　出しきってみせるわ！\\f\n",
+    "translation": "長かった　修行の　旅も\nすべて　今日の　勝利のため！\\f\n\n力を　全部　出しきってみせるわ！\\f\n",
+    "index": 233
+  },
+  {
+    "key": "B2W2_messages_common_0408_0234",
+    "original": "トーナメントで　優勝するため\nポケモンと　一緒に\\r\n\n世界中を　旅してまわった！\\f\n\nその　すべてを　ぶつけるわよ！\\f\n",
+    "translation": "トーナメントで　優勝するため\nポケモンと　一緒に\\r\n\n世界中を　旅してまわった！\\f\n\nその　すべてを　ぶつけるわよ！\\f\n",
+    "index": 234
+  },
+  {
+    "key": "B2W2_messages_common_0408_0235",
+    "original": "やられちゃった……　けど\n全部　出し切れた……　かな？\\f\n",
+    "translation": "やられちゃった……　けど\n全部　出し切れた……　かな？\\f\n",
+    "index": 235
+  },
+  {
+    "key": "B2W2_messages_common_0408_0236",
+    "original": "みんな……　強くなってる！\n旅した意味が　あったみたいね\\f\n",
+    "translation": "みんな……　強くなってる！\n旅した意味が　あったみたいね\\f\n",
+    "index": 236
+  },
+  {
+    "key": "B2W2_messages_common_0408_0237",
+    "original": "また　修行の　旅にでるわ……\n次こそ　負けないからね！\\f\n",
+    "translation": "また　修行の　旅にでるわ……\n次こそ　負けないからね！\\f\n",
+    "index": 237
+  },
+  {
+    "key": "B2W2_messages_common_0408_0238",
+    "original": "まだまだね！　あなたも\nもうすこし　修行しなきゃ！\\f\n",
+    "translation": "まだまだね！　あなたも\nもうすこし　修行しなきゃ！\\f\n",
+    "index": 238
+  },
+  {
+    "key": "B2W2_messages_common_0408_0239",
+    "original": "放浪の　旅の　果てェェ！！\n彼女が　みつけた　ものとはッ！？\\f\n",
+    "translation": "放浪の　旅の　果てェェ！！\n彼女が　みつけた　ものとはッ！？\\f\n",
+    "index": 239
+  }
+]

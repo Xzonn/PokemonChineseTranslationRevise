@@ -12,6 +12,9 @@ SECTIONS
     .dex_patch_size DexBase + 0x82E : { *(.dex_patch_size) }
     .trainer_patch_count TrainerBase + 0x413E : { *(.trainer_patch_count) }
 #if defined(B) || defined(W)
+    .gauge_patch_base GaugeBase + 0x110AE : { *(.gauge_patch_base) }
+    .gauge_patch_hp GaugeBase + 0x110E0 : { *(.gauge_patch_hp) }
+    .gauge_patch_damage GaugeBase + 0x11192 : { *(.gauge_patch_damage) }
     .field_patch_intrude_reserve FieldBase + 0x22 : { *(.field_patch_intrude_reserve) }
     .field_patch_intrude_size FieldBase + 0x32 : { *(.field_patch_intrude_size) }
     .field_patch_comm_size FieldBase + 0xF96A : { *(.field_patch_comm_size) }
@@ -35,6 +38,7 @@ SECTIONS
     .search_patch_count_second SearchBase + 0xD45C : { *(.search_patch_count_second) }
     .country_patch_group CountryBase + 0x578E : { *(.country_patch_group) }
 #else
+    .gauge_patch_priority GaugeBase + 0x12874 : { *(.gauge_patch_priority) }
     .field_patch_comm_size FieldBase + 0xF33E : { *(.field_patch_comm_size) }
     .gsync_patch_font_create GsyncBase + 0x618 : { *(.gsync_patch_font_create) }
     .gsync_patch_font_setup GsyncBase + 0x76E : { *(.gsync_patch_font_setup) }

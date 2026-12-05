@@ -1,0 +1,122 @@
+[
+  {
+    "key": "BW_messages_script_0264_0000",
+    "original": "[0100,0000]は　デルパワー\n「[011C,0002]」を使った！\\f\n",
+    "translation": "[0100,0000]は　デルパワー\n「[011C,0002]」を使った！\\f\n",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_script_0264_0001",
+    "original": "「[011C,0002]」の\n効果が　切れた",
+    "translation": "「[011C,0002]」の\n効果が　切れた",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_script_0264_0002",
+    "original": "「[011C,0002]」の\n効果が　切れた\\f\n",
+    "translation": "「[011C,0002]」の\n効果が　切れた\\f\n",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_script_0264_0003",
+    "original": "デルパワーの　状態を　確認します\\f\n",
+    "translation": "デルパワーの　状態を　確認します\\f\n",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_script_0264_0004",
+    "original": "[FF00,0002]設定しているデルパワー[FF00,0000]",
+    "translation": "[FF00,0002]設定しているデルパワー[FF00,0000]",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_script_0264_0005",
+    "original": "[FF00,0002]発動中のデルパワー[FF00,0000]",
+    "translation": "[FF00,0002]発動中のデルパワー[FF00,0000]",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_script_0264_0006",
+    "original": "[011C,0000]",
+    "translation": "[011C,0000]",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_script_0264_0007",
+    "original": "[011C,0000][BD03,0000][0201,0001]：[0201,0002]",
+    "translation": "[011C,0000][BD03,0000][0201,0001]：[0201,0002]",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_script_0264_0008",
+    "original": "[0100,0000]は　ポケモンに\n遭遇しやすくなった！",
+    "translation": "[0100,0000]は　ポケモンに\n遭遇しやすくなった！",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_script_0264_0009",
+    "original": "[0100,0000]は　ポケモンに\n遭遇しづらくなった！",
+    "translation": "[0100,0000]は　ポケモンに\n遭遇しづらくなった！",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_script_0264_0010",
+    "original": "ポケモンが　タマゴから\nかえりやすくなった！",
+    "translation": "ポケモンが　タマゴから\nかえりやすくなった！",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_script_0264_0011",
+    "original": "[0100,0000]の　ポケモンは\nなつきやすくなった！",
+    "translation": "[0100,0000]の　ポケモンは\nなつきやすくなった！",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_script_0264_0012",
+    "original": "フレンドリィショップで\n安売りが　開始された！",
+    "translation": "フレンドリィショップで\n安売りが　開始された！",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_script_0264_0013",
+    "original": "[0100,0000]の　[0102,0001]は\n体力が　回復した！",
+    "translation": "[0100,0000]の　[0102,0001]は\n体力が　回復した！",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_script_0264_0014",
+    "original": "[0100,0000]の　[0102,0001]は\nＰＰが　回復した！",
+    "translation": "[0100,0000]の　[0102,0001]は\nＰＰが　回復した！",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_script_0264_0015",
+    "original": "[0100,0000]の　ポケモンは\n経験値を　もらいやすくなった！",
+    "translation": "[0100,0000]の　ポケモンは\n経験値を　もらいやすくなった！",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_script_0264_0016",
+    "original": "[0100,0000]の　ポケモンは\n経験値を　もらいづらくなった！",
+    "translation": "[0100,0000]の　ポケモンは\n経験値を　もらいづらくなった！",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_script_0264_0017",
+    "original": "[0100,0000]は　おこづかいを\nもらいやすくなった！",
+    "translation": "[0100,0000]は　おこづかいを\nもらいやすくなった！",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_script_0264_0018",
+    "original": "[0100,0000]は　ポケモンを\n捕まえやすくなった！",
+    "translation": "[0100,0000]は　ポケモンを\n捕まえやすくなった！",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_script_0264_0019",
+    "original": "[0100,0000]の　ポケモンは\nみんな　元気に　なった！",
+    "translation": "[0100,0000]の　ポケモンは\nみんな　元気に　なった！",
+    "index": 19
+  }
+]

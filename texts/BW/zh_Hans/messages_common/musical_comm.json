@@ -20,7 +20,7 @@
   {
     "key": "BW_messages_common_0075_0003",
     "original": "はじめる",
-    "translation": "开始吧",
+    "translation": "开始",
     "index": 3
   },
   {
@@ -56,13 +56,13 @@
   {
     "key": "BW_messages_common_0075_0009",
     "original": "リーダーになるか　グループにはいるか\nえらんでください",
-    "translation": "请选择成为队长\n或是加入队伍。",
+    "translation": "请选择成为组长，\n或加入群组。",
     "index": 9
   },
   {
     "key": "BW_messages_common_0075_0010",
     "original": "メンバーが　そろったら\nはじめるを　せんたく　してください",
-    "translation": "队员准备好后，\n请选择开始。",
+    "translation": "成员到齐后，\n请选择“开始”。",
     "index": 10
   }
 ]

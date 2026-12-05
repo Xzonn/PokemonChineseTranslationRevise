@@ -32,13 +32,13 @@
   {
     "key": "B2W2_messages_common_0101_0005",
     "original": "すれちがった　あいてへの　あいさつは？",
-    "translation": "对瞬缘连接的人的问候是？",
+    "translation": "给瞬缘连接对象的问候语是？",
     "index": 5
   },
   {
     "key": "B2W2_messages_common_0101_0006",
     "original": "すれちがった　あいてへの　おれいは？",
-    "translation": "瞬缘连接时给对方的谢语是？",
+    "translation": "给瞬缘连接对象的感谢语是？",
     "index": 6
   },
   {
@@ -74,7 +74,7 @@
   {
     "key": "B2W2_messages_common_0101_0012",
     "original": "ゲームシンクＩＤコードを\nにゅうりょく　してください",
-    "translation": "请输入游戏同步ＩＤ号码。",
+    "translation": "请输入游戏同步ＩＤ代码。",
     "index": 12
   },
   {
@@ -110,13 +110,13 @@
   {
     "key": "B2W2_messages_common_0101_0018",
     "original": "にゅうりょく　できる　すうじは\n４もじ　まで　です",
-    "translation": "可以输入的字数，\n请控制在４个以内。",
+    "translation": "最多可以输入\n４位数字。",
     "index": 18
   },
   {
     "key": "B2W2_messages_common_0101_0019",
     "original": "ゲームシンクＩＤコードが\nまちがっています",
-    "translation": "游戏同步ＩＤ号码不正确。",
+    "translation": "游戏同步ＩＤ代码不正确。",
     "index": 19
   },
   {
@@ -152,7 +152,7 @@
   {
     "key": "B2W2_messages_common_0101_0025",
     "original": "ブラック．",
-    "translation": "布莱克．",
+    "translation": "黑．",
     "index": 25
   },
   {

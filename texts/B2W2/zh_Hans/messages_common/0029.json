@@ -26,7 +26,7 @@
   {
     "key": "B2W2_messages_common_0029_0004",
     "original": "がぞうを　とめる",
-    "translation": "停止画像",
+    "translation": "定格画面",
     "index": 4
   },
   {
@@ -218,19 +218,19 @@
   {
     "key": "B2W2_messages_common_0029_0036",
     "original": "リーダーが　しゅうりょうしたので　\nかいさんします",
-    "translation": "由于队长离开，\n队伍已解散。",
+    "translation": "由于组长结束了通话，\n群组将会解散。",
     "index": 36
   },
   {
     "key": "B2W2_messages_common_0029_0037",
     "original": "あいてが　しゅうりょうしたので　\nかいさんします",
-    "translation": "由于对手离开，\n队伍已解散。",
+    "translation": "由于对方结束了通话，\n群组将会解散。",
     "index": 37
   },
   {
     "key": "B2W2_messages_common_0029_0038",
     "original": "メンバーが　いなくなったので\nしゅうりょうします",
-    "translation": "由于队员已离开，\n就此结束。",
+    "translation": "由于其他成员均已离开，\n通话将会结束。",
     "index": 38
   },
   {
@@ -248,7 +248,7 @@
   {
     "key": "B2W2_messages_common_0029_0041",
     "original": "ペアレンタルコントロールの\nせっていにより　しゃしんデータの\nそうじゅしんが\nせいげん　されています\nがぞうを　だしたいときは\nほんたいせっていで\nせいげんを　かいじょ　してください",
-    "translation": "照片数据的传送已被\n家长监控的\n设定限制。\n传送画像时，\n请在主机设置中\n解除限制。",
+    "translation": "由于家长监控的设置，\n照片数据的发送和接收\n受到限制。\n如果想显示图像，\n请在主机设置中\n解除限制。",
     "index": 41
   },
   {
@@ -266,7 +266,7 @@
   {
     "key": "B2W2_messages_common_0029_0044",
     "original": "『[011C,0000]』の\nかいしまで　しばらくおまちください",
-    "translation": "离“[011C,0000]”\n开始还有段时间，请稍等。",
+    "translation": "请等待\n“[011C,0000]”开始。",
     "index": 44
   },
   {
@@ -302,7 +302,7 @@
   {
     "key": "B2W2_messages_common_0029_0050",
     "original": "すました　おかおで……",
-    "translation": "毫不在意的样子……",
+    "translation": "摆出平静的表情……",
     "index": 50
   },
   {
@@ -332,31 +332,31 @@
   {
     "key": "B2W2_messages_common_0029_0055",
     "original": "よーい……\nスタート！",
-    "translation": "好……\n开始！",
+    "translation": "预备……\n开始！",
     "index": 55
   },
   {
     "key": "B2W2_messages_common_0029_0056",
     "original": "ほかの　ひとの　じゅんびが\nおわるまで　おまちください",
-    "translation": "请等待\n其他人开始。",
+    "translation": "请等待\n其他人准备完毕。",
     "index": 56
   },
   {
     "key": "B2W2_messages_common_0029_0057",
     "original": "じゅんびが　ととのいました！\nそれでは　ゲーム　スタートです！",
-    "translation": "已经准备好了哟！\n那么游戏马上要开始喽！",
+    "translation": "准备完毕！\n那么，游戏开始！",
     "index": 57
   },
   {
     "key": "B2W2_messages_common_0029_0058",
     "original": "[011C,0000]いろの　ふうせんを　タッチして\nたくさんの　ふうせんを　キャッチしよう！\nほかのいろを　タッチすると　げんてんだぞ！",
-    "translation": "戳[011C,0000]色的气球，\n看清这些气球！\n戳到其它颜色的会扣分！",
+    "translation": "点击[011C,0000]的气球，\n尽可能多地抓住气球吧！\n点击其他颜色的气球会扣分！",
     "index": 58
   },
   {
     "key": "B2W2_messages_common_0029_0059",
     "original": "タッチスクリーンを　こうごに　タッチ！\nふうせんに　くうきを　いれて\nたくさん　はれつさせよう！",
-    "translation": "触摸屏两边顺次点击！\n给气球充气，\n让气球被冲爆吧！",
+    "translation": "交替点击触摸屏两侧！\n给气球充气，\n尽可能多地撑爆气球吧！",
     "index": 59
   },
   {

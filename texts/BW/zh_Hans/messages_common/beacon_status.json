@@ -32,13 +32,13 @@
   {
     "key": "BW_messages_common_0011_0005",
     "original": "[0100,0000]さんが　はつどうした\n[0111,0001]を\nつかいますか？",
-    "translation": "[0100,0000]发动了。\n要使用[0111,0001]吗？",
+    "translation": "要使用[0100,0000]发动的\n[0111,0001]吗？",
     "index": 5
   },
   {
     "key": "BW_messages_common_0011_0006",
     "original": "とくしゅデルパワー　はつどう！！\n[0111,0001]を\nつかいますか？",
-    "translation": "释出之力发动！！\n要使用[0111,0001]吗？",
+    "translation": "特殊释出之力发动！！\n要使用[0111,0001]吗？",
     "index": 6
   },
   {
@@ -212,7 +212,7 @@
   {
     "key": "BW_messages_common_0011_0035",
     "original": "アクションIDと並びを同一にするための\nダミーメッセージです",
-    "translation": "这是为了与Action ID达成一致的\n测试信息。",
+    "translation": "这是为了使排列顺序\n与Action ID一致的占位信息。",
     "index": 35
   },
   {
@@ -368,7 +368,7 @@
   {
     "key": "BW_messages_common_0011_0061",
     "original": "[0100,0000]さんは\nトライアルハウスで\n[0123,0001]に　にんていされました！",
-    "translation": "[0100,0000]\n在试炼屋中\n获得了[0123,0001]认定！",
+    "translation": "[0100,0000]\n在试炼屋\n被认定为[0123,0001]！",
     "index": 61
   },
   {
@@ -404,7 +404,7 @@
   {
     "key": "BW_messages_common_0011_0067",
     "original": "アクションIDと並びを同一にするための\nダミーメッセージです",
-    "translation": "这是为了与Action ID达成一致的\n测试信息。",
+    "translation": "这是为了使排列顺序\n与Action ID一致的占位信息。",
     "index": 67
   }
 ]

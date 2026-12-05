@@ -115,10 +115,22 @@ class PngImage:
     self.colors = colors
     self.pixels = list(self.image.get_flattened_data())
     self.lookups = {}
-    for bank in range(max(1, len(colors) // 16)):
+    entries = list(dict.fromkeys(pixel[:3] for pixel in self.pixels if pixel[3]))
+    samples = Image.new("RGB", (max(1, len(entries)), 1))
+    if entries:
+      samples.putdata(entries)
+    ranges = [(bank, bank * 16 + 1, bank * 16 + 16) for bank in range(max(1, len(colors) // 16))]
+    ranges.append((None, 1, len(colors)))
+    for bank, start, end in ranges:
       self.lookups[bank] = {}
-      for index, entry in enumerate(colors[bank * 16 + 1 : bank * 16 + 16], 1):
+      values = colors[start:end]
+      for index, entry in enumerate(values, start if bank is None else 1):
         self.lookups[bank].setdefault(entry, index)
+      palette = Image.new("P", (1, 1))
+      palette.putpalette([channel for entry in values + [values[-1]] * (256 - len(values)) for channel in entry])
+      converted = samples.quantize(palette=palette, dither=Image.Dither.NONE).convert("RGB")
+      for entry, mapped in zip(entries, converted.get_flattened_data()):
+        self.lookups[bank].setdefault(entry, self.lookups[bank][mapped])
 
   def pixel(self, x, y, bank, bpp=4):
     if not 0 <= x < self.image.width or not 0 <= y < self.image.height:
@@ -132,9 +144,7 @@ class PngImage:
       index = self.indices[position]
       if index < len(self.colors) and (bpp == 8 or index // 16 == bank):
         return index if bpp == 8 else index % 16
-    if bpp == 8:
-      return next(index for index, entry in enumerate(self.colors[1:], 1) if entry == rgb)
-    return self.lookups[bank][rgb]
+    return self.lookups[None if bpp == 8 else bank][rgb]
 
 
 def read_png(path, colors):
@@ -215,7 +225,7 @@ def import_sprites(archive, original, folder, job):
       for x in range(image.image.width):
         if not image.pixels[y * image.image.width + x][3]:
           continue
-        placed = False
+        selected = None
         for part_index, (oam, part) in enumerate(parts):
           left, top = oam_position(oam)
           dx, dy = x + origin_x - left, y + origin_y - top
@@ -223,11 +233,16 @@ def import_sprites(archive, original, folder, job):
           if 0 <= dx < part.width and 0 <= dy < part.height:
             rgb = image.pixels[y * image.image.width + x][:3]
             native = image.indices is not None and image.indices[y * image.image.width + x] // 16 == bank
-            if native or rgb in image.lookups[bank]:
-              pixels[part_index][dx, dy] = image.pixel(x, y, bank)
-              placed = True
+            value = image.pixel(x, y, bank)
+            mapped = colors[bank * 16 + value]
+            distance = 0 if native else sum((one - two) ** 2 for one, two in zip(rgb, mapped))
+            if selected is None or distance < selected[0]:
+              selected = distance, part_index, dx, dy, value
+            if distance == 0:
               break
-        assert placed, (view["cell"], x, y)
+        assert selected is not None, (view["cell"], x, y)
+        _, part_index, dx, dy, value = selected
+        pixels[part_index][dx, dy] = value
     for oam, part in parts:
       if not oam.rot:
         if oam.rotsca & 8:

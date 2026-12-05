@@ -86,7 +86,7 @@
   {
     "key": "BW_messages_script_0159_0014",
     "original": "ジムリーダーの　アーティさんと\nポケモンしょうぶ　したかい？\\f\nあのひと　つかみどころが　ないが\nポケモンのこと　だいすき　だよね",
-    "translation": "你想和道馆馆主\n亚堤先生对战吗？\\f\n那个人虽然很难捉摸，\n但是很喜欢宝可梦。",
+    "translation": "你和道馆馆主亚堤先生\n进行过宝可梦对战了吗？\\f\n那个人虽然很难捉摸，\n但是很喜欢宝可梦。",
     "index": 14
   },
   {
@@ -110,7 +110,7 @@
   {
     "key": "BW_messages_script_0159_0018",
     "original": "みんな　ウォーキングの　プロ！",
-    "translation": "大家都是职业步行选手！",
+    "translation": "大家都是走路高手！",
     "index": 18
   },
   {
@@ -128,7 +128,7 @@
   {
     "key": "BW_messages_script_0159_0021",
     "original": "ぼくは　じぶんの　めいしに　すきな\nポケモンの　イラストを　いれているよ",
-    "translation": "我喜欢把自己喜欢的宝可梦\n画在自己的名片上。",
+    "translation": "我的名片上有\n我喜欢的宝可梦的插画。",
     "index": 21
   },
   {
@@ -218,13 +218,13 @@
   {
     "key": "BW_messages_script_0159_0036",
     "original": "じみ　だな",
-    "translation": "真土啊。",
+    "translation": "真不起眼啊。",
     "index": 36
   },
   {
     "key": "BW_messages_script_0159_0037",
     "original": "ハヒー",
-    "translation": "嘿哈！",
+    "translation": "呼哧……",
     "index": 37
   },
   {
@@ -272,7 +272,7 @@
   {
     "key": "BW_messages_script_0159_0045",
     "original": "はらへった",
-    "translation": "吃什么？",
+    "translation": "肚子饿了。",
     "index": 45
   },
   {
@@ -290,7 +290,7 @@
   {
     "key": "BW_messages_script_0159_0048",
     "original": "４６４９！",
-    "translation": "夜露死苦！",
+    "translation": "多多关照！",
     "index": 48
   },
   {
@@ -308,7 +308,7 @@
   {
     "key": "BW_messages_script_0159_0051",
     "original": "ぶーん",
-    "translation": "轰ーー",
+    "translation": "轰——",
     "index": 51
   },
   {
@@ -320,7 +320,7 @@
   {
     "key": "BW_messages_script_0159_0053",
     "original": "グログロー",
-    "translation": "有点恶心……",
+    "translation": "咕噜咕噜——",
     "index": 53
   },
   {
@@ -338,7 +338,7 @@
   {
     "key": "BW_messages_script_0159_0056",
     "original": "とばせー！",
-    "translation": "飞吧！",
+    "translation": "加速啊！",
     "index": 56
   },
   {

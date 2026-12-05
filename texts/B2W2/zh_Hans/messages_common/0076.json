@@ -8,13 +8,13 @@
   {
     "key": "B2W2_messages_common_0076_0001",
     "original": "ただしい　ソフトが　ささっていません\nでんげんをきり　ただしい　ソフトを\nさしてから　おもいでリンクを\nきどうしなおして　ください\\f\n",
-    "translation": "没有插入正确的软件。\n请切断电源，\n插入正确的软件后\n重新启动回忆连接。\\f\n",
+    "translation": "没有插入正确的游戏卡。\n请关闭电源，\n插入正确的游戏卡后\n重新启动记忆连接。\\f\n",
     "index": 1
   },
   {
     "key": "B2W2_messages_common_0076_0002",
     "original": "おもいでリンクを　しゅうりょうします\nでんげんを　きって\nしゅうりょうしてください",
-    "translation": "回忆连接结束。\n请关闭电源\n结束游戏。",
+    "translation": "记忆连接结束。\n请关闭电源\n结束游戏。",
     "index": 2
   },
   {
@@ -32,7 +32,7 @@
   {
     "key": "B2W2_messages_common_0076_0005",
     "original": "おもいでリンク　きどうちゅう！\nレポートを　リンクしています\nこのまま　しばらく　おまちください",
-    "translation": "回忆连接启动中！\n正在连接记录，\n请保持这样等待片刻。",
+    "translation": "记忆连接启动中！\n正在连接记录，\n请保持这样等待片刻。",
     "index": 5
   },
   {
@@ -56,7 +56,7 @@
   {
     "key": "B2W2_messages_common_0076_0009",
     "original": "おもいでリンク",
-    "translation": "回忆连接",
+    "translation": "记忆连接",
     "index": 9
   }
 ]

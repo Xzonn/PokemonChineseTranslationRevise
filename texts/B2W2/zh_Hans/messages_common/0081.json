@@ -44,7 +44,7 @@
   {
     "key": "B2W2_messages_common_0081_0007",
     "original": "きみの　まえに　みちはなく\nきみの　うしろに　みちが　できる！",
-    "translation": "你的前面没有路\n路在你的背后！",
+    "translation": "你的前方没有道路，\n你走过的地方才会成为道路！",
     "index": 7
   },
   {
@@ -68,7 +68,7 @@
   {
     "key": "B2W2_messages_common_0081_0011",
     "original": "たびの　きろくは\nこまめに　つけよう",
-    "translation": "记录下旅行的\n点点滴滴吧！",
+    "translation": "要经常写下\n旅行的记录哦。",
     "index": 11
   },
   {
@@ -98,7 +98,7 @@
   {
     "key": "B2W2_messages_common_0081_0016",
     "original": "いろいろな　ばしょに　ある\nおとくな　けいじばんを\nチェックしよう！",
-    "translation": "查看\n在各处\n的提示版吧！",
+    "translation": "查看各处的\n有用的公告牌吧！",
     "index": 16
   },
   {
@@ -116,7 +116,7 @@
   {
     "key": "B2W2_messages_common_0081_0019",
     "original": "べんりな　じてんしゃを\nかっこよく　のりこなせ！",
-    "translation": "帅气地乘上\n方便的自行车吧！",
+    "translation": "熟练骑上方便的自行车，\n帅气地出发吧！",
     "index": 19
   },
   {
@@ -164,103 +164,103 @@
   {
     "key": "B2W2_messages_common_0081_0027",
     "original": "イッシュちほうの\nノーマルタイプの　ポケモン\nぜんぶ　つかまえられるかな？",
-    "translation": "收服合众地方\n全部的\n一般属性宝可梦了吗？",
+    "translation": "能把合众地区的\n一般属性宝可梦\n全部收服吗？",
     "index": 27
   },
   {
     "key": "B2W2_messages_common_0081_0028",
     "original": "イッシュちほうの\nほのおタイプの　ポケモン\nぜんぶ　つかまえられるかな？",
-    "translation": "收服合众地方\n全部的\n火属性宝可梦了吗？",
+    "translation": "能把合众地区的\n火属性宝可梦\n全部收服吗？",
     "index": 28
   },
   {
     "key": "B2W2_messages_common_0081_0029",
     "original": "イッシュちほうの\nみずタイプの　ポケモン\nぜんぶ　つかまえられるかな？",
-    "translation": "收服合众地方\n全部的\n水属性宝可梦了吗？",
+    "translation": "能把合众地区的\n水属性宝可梦\n全部收服吗？",
     "index": 29
   },
   {
     "key": "B2W2_messages_common_0081_0030",
     "original": "イッシュちほうの\nでんきタイプの　ポケモン\nぜんぶ　つかまえられるかな？",
-    "translation": "收服合众地方\n全部的\n电属性宝可梦了吗？",
+    "translation": "能把合众地区的\n电属性宝可梦\n全部收服吗？",
     "index": 30
   },
   {
     "key": "B2W2_messages_common_0081_0031",
     "original": "イッシュちほうの\nくさタイプの　ポケモン\nぜんぶ　つかまえられるかな？",
-    "translation": "收服合众地方\n全部的\n草属性宝可梦了吗？",
+    "translation": "能把合众地区的\n草属性宝可梦\n全部收服吗？",
     "index": 31
   },
   {
     "key": "B2W2_messages_common_0081_0032",
     "original": "イッシュちほうの\nこおりタイプの　ポケモン\nぜんぶ　つかまえられるかな？",
-    "translation": "收服合众地方\n全部的\n冰属性宝可梦了吗？",
+    "translation": "能把合众地区的\n冰属性宝可梦\n全部收服吗？",
     "index": 32
   },
   {
     "key": "B2W2_messages_common_0081_0033",
     "original": "イッシュちほうの\nかくとうタイプの　ポケモン\nぜんぶ　つかまえられるかな？",
-    "translation": "收服合众地方\n全部的\n格斗属性宝可梦了吗？",
+    "translation": "能把合众地区的\n格斗属性宝可梦\n全部收服吗？",
     "index": 33
   },
   {
     "key": "B2W2_messages_common_0081_0034",
     "original": "イッシュちほうの\nどくタイプの　ポケモン\nぜんぶ　つかまえられるかな？",
-    "translation": "收服合众地方\n全部的\n毒属性宝可梦了吗？",
+    "translation": "能把合众地区的\n毒属性宝可梦\n全部收服吗？",
     "index": 34
   },
   {
     "key": "B2W2_messages_common_0081_0035",
     "original": "イッシュちほうの\nじめんタイプの　ポケモン\nぜんぶ　つかまえられるかな？",
-    "translation": "收服合众地方\n全部的\n地面属性宝可梦了吗？",
+    "translation": "能把合众地区的\n地面属性宝可梦\n全部收服吗？",
     "index": 35
   },
   {
     "key": "B2W2_messages_common_0081_0036",
     "original": "イッシュちほうの\nひこうタイプの　ポケモン\nぜんぶ　つかまえられるかな？",
-    "translation": "收服合众地方\n全部的\n飞行属性宝可梦了吗？",
+    "translation": "能把合众地区的\n飞行属性宝可梦\n全部收服吗？",
     "index": 36
   },
   {
     "key": "B2W2_messages_common_0081_0037",
     "original": "イッシュちほうの\nエスパータイプの　ポケモン\nぜんぶ　つかまえられるかな？",
-    "translation": "收服合众地方\n全部的\n超能力属性宝可梦了吗？",
+    "translation": "能把合众地区的\n超能力属性宝可梦\n全部收服吗？",
     "index": 37
   },
   {
     "key": "B2W2_messages_common_0081_0038",
     "original": "イッシュちほうの\nむしタイプの　ポケモン\nぜんぶ　つかまえられるかな？",
-    "translation": "收服合众地方\n全部的\n虫属性宝可梦了吗？",
+    "translation": "能把合众地区的\n虫属性宝可梦\n全部收服吗？",
     "index": 38
   },
   {
     "key": "B2W2_messages_common_0081_0039",
     "original": "イッシュちほうの\nいわタイプの　ポケモン\nぜんぶ　つかまえられるかな？",
-    "translation": "收服合众地方\n全部的\n岩石属性宝可梦了吗？",
+    "translation": "能把合众地区的\n岩石属性宝可梦\n全部收服吗？",
     "index": 39
   },
   {
     "key": "B2W2_messages_common_0081_0040",
     "original": "イッシュちほうの\nゴーストタイプの　ポケモン\nぜんぶ　つかまえられるかな？",
-    "translation": "收服合众地方\n全部的\n幽灵属性宝可梦了吗？",
+    "translation": "能把合众地区的\n幽灵属性宝可梦\n全部收服吗？",
     "index": 40
   },
   {
     "key": "B2W2_messages_common_0081_0041",
     "original": "イッシュちほうの\nドラゴンタイプの　ポケモン\nぜんぶ　つかまえられるかな？",
-    "translation": "收服合众地方\n全部的\n龙属性宝可梦了吗？",
+    "translation": "能把合众地区的\n龙属性宝可梦\n全部收服吗？",
     "index": 41
   },
   {
     "key": "B2W2_messages_common_0081_0042",
     "original": "イッシュちほうの\nあくタイプの　ポケモン\nぜんぶ　つかまえられるかな？",
-    "translation": "收服合众地方\n全部的\n恶属性宝可梦了吗？",
+    "translation": "能把合众地区的\n恶属性宝可梦\n全部收服吗？",
     "index": 42
   },
   {
     "key": "B2W2_messages_common_0081_0043",
     "original": "イッシュちほうの\nはがねタイプの　ポケモン\nぜんぶ　つかまえられるかな？",
-    "translation": "收服合众地方\n全部的\n钢属性宝可梦了吗？",
+    "translation": "能把合众地区的\n钢属性宝可梦\n全部收服吗？",
     "index": 43
   },
   {
@@ -278,7 +278,7 @@
   {
     "key": "B2W2_messages_common_0081_0046",
     "original": "パソコンの　ボックス　ひとつが\nいっぱいに　なる　くらい\nポケモンを　あつめてみよう！",
-    "translation": "收集装满电脑的\n一个盒子程度的\n宝可梦吧！",
+    "translation": "试着收集宝可梦，\n把电脑里的一个盒子\n装满吧！",
     "index": 46
   },
   {
@@ -320,7 +320,7 @@
   {
     "key": "B2W2_messages_common_0081_0053",
     "original": "ポケモンの　なかには\nそだてると　すがたが　かわる\nものが　いる　らしいぞ！",
-    "translation": "宝可梦里有\n随着培养\n而改变样子的哦！",
+    "translation": "听说有些宝可梦\n经过培育之后\n样子会发生变化哦！",
     "index": 53
   },
   {
@@ -362,7 +362,7 @@
   {
     "key": "B2W2_messages_common_0081_0060",
     "original": "２ほんの　ぼうが　さししめす\nまだみぬ　たからを　さがしもとめて\nみぎへ　ひだりへ　ちゅういを　こらせ！",
-    "translation": "根据２根棒子的\n指示寻找看不到的宝物\n向左向右注意力集中！",
+    "translation": "跟着２根指针的指示，\n寻找尚未发现的宝物，\n集中注意，留心左右！",
     "index": 60
   },
   {
@@ -404,7 +404,7 @@
   {
     "key": "B2W2_messages_common_0081_0067",
     "original": "ためた　おかねを\nおみせで　つかって\nきぶんは　セレブリティ！",
-    "translation": "在商店尽情使用\n存下来的钱吧\n心情舒畅！",
+    "translation": "在商店花掉\n存下来的钱，\n感受名流的生活吧！",
     "index": 67
   },
   {
@@ -434,13 +434,13 @@
   {
     "key": "B2W2_messages_common_0081_0072",
     "original": "たまには　ふるさとで\nしょしんに　かえって\nひとやすみ　してみては？",
-    "translation": "偶尔在\n故乡好好\n休息一晚如何？",
+    "translation": "偶尔回到故乡，\n重拾初心，\n稍作休息如何？",
     "index": 72
   },
   {
     "key": "B2W2_messages_common_0081_0073",
     "original": "Ｃギアを　ひらいて\nいろいろな　ひとと\nすれちがって　みよう！",
-    "translation": "打开ＣーＧＥＡＲ\n与各种各样的人\n产生瞬间的缘分吧！",
+    "translation": "打开Ｃ装置，\n尝试与各种各样的人\n进行瞬缘连接吧！",
     "index": 73
   },
   {
@@ -464,7 +464,7 @@
   {
     "key": "B2W2_messages_common_0081_0077",
     "original": "ふしぎな　ちから\nデルパワーを　つかって\nぼうけんを　より　たのしく　しよう！",
-    "translation": "使用不可思议的力量\n初生之力\n让冒险更加有趣吧！",
+    "translation": "使用不可思议的力量\n释出之力，\n让冒险更加有趣吧！",
     "index": 77
   },
   {
@@ -518,7 +518,7 @@
   {
     "key": "B2W2_messages_common_0081_0086",
     "original": "タマゴから　なにが　うまれる？\nたしかめてみよう！",
-    "translation": "从蛋里面生出什么了？\n确认下吧！",
+    "translation": "蛋里会孵出什么呢？\n确认一下吧！",
     "index": 86
   },
   {
@@ -542,13 +542,13 @@
   {
     "key": "B2W2_messages_common_0081_0090",
     "original": "そだてやさんに　ポケモンを\nあずけて　あずけて　あずけまくれ！\n……ひきとることも　わすれずに",
-    "translation": "将宝可梦\n寄存到培育屋那吧\n不过不要忘记取回来吧！",
+    "translation": "寄存、寄存，将宝可梦\n多多寄存到培育屋吧！\n……也别忘了领回来。",
     "index": 90
   },
   {
     "key": "B2W2_messages_common_0081_0091",
     "original": "おおむかしの　ポケモンが\nきみの　なかまに　なる\nカセキの　ふしぎを　たいけんしよう",
-    "translation": "远古的宝可梦\n成为了你的伙伴\n体验下化石的不可思议吧！",
+    "translation": "远古的宝可梦\n将成为你的伙伴，\n体验化石的神奇之处吧！",
     "index": 91
   },
   {
@@ -656,7 +656,7 @@
   {
     "key": "B2W2_messages_common_0081_0109",
     "original": "つうしんたいせんで\nしんけんしょうぶの\nカンを　きたえろ！",
-    "translation": "连接对战\n真枪实干\n提高自己直觉吧！",
+    "translation": "通过连接对战，\n锻炼自己在认真较量时的\n直觉吧！",
     "index": 109
   },
   {
@@ -698,7 +698,7 @@
   {
     "key": "B2W2_messages_common_0081_0116",
     "original": "タイプを　おぼえ\nあいしょうを　しれば\nポケモンしょうぶ　あやうからず",
-    "translation": "牢记属性\n知道对手强弱\n就不会让宝可梦的战斗陷入危境。",
+    "translation": "牢记属性，\n熟知相克关系，\n宝可梦对战便能百战不殆。",
     "index": 116
   },
   {
@@ -770,25 +770,25 @@
   {
     "key": "B2W2_messages_common_0081_0128",
     "original": "１にちの　うちに　１００００００もの\nけいけんちを　てにいれられるか\nちょうせんだ！",
-    "translation": "来挑战１天内\n获得\n１００００００经验吧！",
+    "translation": "能在１天内\n获得１００００００经验值吗？\n挑战一下吧！",
     "index": 128
   },
   {
     "key": "B2W2_messages_common_0081_0129",
     "original": "しょうりの　みかえりに　もらえる\nポイントを　じみちに　ためて\nじぶんの　つよさを　かちほこれ！",
-    "translation": "收集地铁里\n给予胜利者的点数\n展示自己独有的强大吧！",
+    "translation": "脚踏实地地积攒\n作为胜利回报的点数，\n为自己的实力感到自豪吧！",
     "index": 129
   },
   {
     "key": "B2W2_messages_common_0081_0130",
     "original": "ゆれる　くさむら　つちけむり\nなみたつ　すいめん　おちる　かげ\nそこに　なにかが　いるのかも？",
-    "translation": "摇动的草丛和沙尘\n还有水面波纹里的影子\n那里到底有什么呢？",
+    "translation": "摇动的草丛、扬起的尘土，\n泛起波纹的水面、落下的影子，\n那里也许有什么哦？",
     "index": 130
   },
   {
     "key": "B2W2_messages_common_0081_0131",
     "original": "ビッグスタジアムと　リトルコート\nスポーツと　ポケモンしょうぶで\nすさまじく　アツい　スポット！",
-    "translation": "大竞技场与小运动场\n运动与宝可梦战斗\n惊人热烈的场所！",
+    "translation": "大竞技场与小运动场，\n因运动和宝可梦对战\n而热火朝天的地方！",
     "index": 131
   },
   {
@@ -872,13 +872,13 @@
   {
     "key": "B2W2_messages_common_0081_0145",
     "original": "タイプエキスパートトーナメントの\nすべての　タイプの　トーナメントで\nゆうしょう　しよう！",
-    "translation": "属性专家锦标赛\n全部的属性的锦标赛\n取得优胜吧！",
+    "translation": "在属性专家赛的\n所有属性锦标赛中\n取得优胜吧！",
     "index": 145
   },
   {
     "key": "B2W2_messages_common_0081_0146",
     "original": "はてなく　つづく　まてんろう\nじぶんの　ちからで\nすすんで　いこう！",
-    "translation": "靠自己的力量\n朝没有止境的\n摩天楼前进吧！",
+    "translation": "在无尽的摩天楼中，\n靠自己的力量\n不断前进吧！",
     "index": 146
   },
   {
@@ -890,7 +890,7 @@
   {
     "key": "B2W2_messages_common_0081_0148",
     "original": "はてなく　つづく　たいじゅのなか\nじぶんの　ちからで\nすすんで　いこう！",
-    "translation": "靠自己的力量\n朝没有止境的\n大树的内部前进吧！",
+    "translation": "在无尽的大树内部，\n靠自己的力量\n不断前进吧！",
     "index": 148
   },
   {
@@ -926,37 +926,37 @@
   {
     "key": "B2W2_messages_common_0081_0154",
     "original": "イッシュのなんかんの\nエリア２から５の　いずれかで\nすべての　トレーナーを　たおせ！",
-    "translation": "试试合众的难关的区域２到５的\n任意一区域，打倒全部\n训练家吧！",
+    "translation": "在合众的难关区域２到５中，\n选择任意一个区域，\n打倒其中的所有训练家吧！",
     "index": 154
   },
   {
     "key": "B2W2_messages_common_0081_0155",
     "original": "イッシュのなんかんの\nエリア６から１０の　いずれかで\nすべての　トレーナーを　たおせ！",
-    "translation": "试试合众的难关的区域６到１０的\n任意一区域，打倒全部\n训练家的吧！",
+    "translation": "在合众的难关区域６到１０中，\n选择任意一个区域，\n打倒其中的所有训练家吧！",
     "index": 155
   },
   {
     "key": "B2W2_messages_common_0081_0156",
     "original": "イッシュのなんかんの\nエリア２から５の　いずれかを\nせんとう　４かい　いかで　クリア！",
-    "translation": "试试合众的难关的区域２到５的\n任意一区域，战斗次数４以下\n通过吧！",
+    "translation": "在合众的难关区域２到５中，\n选择任意一个区域，\n以４次以下的战斗通过吧！",
     "index": 156
   },
   {
     "key": "B2W2_messages_common_0081_0157",
     "original": "イッシュのなんかんの\nエリア６から１０の　いずれかを\nせんとう　６かい　いかで　クリア！",
-    "translation": "试试合众的难关的区域６到１０的\n任意一区域，战斗次数６以下\n通过吧！",
+    "translation": "在合众的难关区域６到１０中，\n选择任意一个区域，\n以６次以下的战斗通过吧！",
     "index": 157
   },
   {
     "key": "B2W2_messages_common_0081_0158",
     "original": "イッシュのなんかんの\nエリア２から５の　いずれかを\n１００ほ　いないに　クリアしろ！",
-    "translation": "试试合众的难关的区域２到５的\n任意一区域，１００步以内\n通过吧！",
+    "translation": "在合众的难关区域２到５中，\n选择任意一个区域，\n在１００步以内通过吧！",
     "index": 158
   },
   {
     "key": "B2W2_messages_common_0081_0159",
     "original": "イッシュのなんかんの\nエリア６から１０の　いずれかを\n１０００ほ　いないに　クリアしろ！",
-    "translation": "试试合众的难关的区域６到１０的\n任意一区域，１０００步以内\n通过吧！",
+    "translation": "在合众的难关区域６到１０中，\n选择任意一个区域，\n在１０００步以内通过吧！",
     "index": 159
   },
   {
@@ -992,19 +992,19 @@
   {
     "key": "B2W2_messages_common_0081_0165",
     "original": "きみが　もっていない　ポケモンも\nちがう　せかいの　ひとならば\nもっているかも　しれない",
-    "translation": "你没有的宝可梦\n说不定在\n其他世界的人拥有。",
+    "translation": "你没有的宝可梦，\n其他世界的人\n说不定会拥有哦。",
     "index": 165
   },
   {
     "key": "B2W2_messages_common_0081_0166",
     "original": "ポケモンに　メールを　もたせて\nメッセージを　かいてみよう！",
-    "translation": "将书信交给宝可梦\n写点留言吧！",
+    "translation": "让宝可梦携带邮件，\n写些留言吧！",
     "index": 166
   },
   {
     "key": "B2W2_messages_common_0081_0167",
     "original": "ミュージカルに　ポケモンを\nなんども　しゅつえんさせて\nめだっちゃおう！",
-    "translation": "让你的宝可梦\n出演音乐剧\n成为万众瞩目的焦点吧！",
+    "translation": "让宝可梦多次出演\n音乐剧，\n成为万众瞩目的焦点吧！",
     "index": 167
   },
   {
@@ -1040,13 +1040,13 @@
   {
     "key": "B2W2_messages_common_0081_0173",
     "original": "ミュージカルに　たくさん\nさんかして　めざせ\nでまちファン　１０にん！",
-    "translation": "多多参加音乐剧吧\n目标，等待你的\n仰慕者达到１０人！",
+    "translation": "多多参加音乐剧，\n目标是让等候散场的\n粉丝达到１０人！",
     "index": 173
   },
   {
     "key": "B2W2_messages_common_0081_0174",
     "original": "ともだちコードを　こうかんすれば\nたいせんも　こうかんも\nさらに　べんりになる！",
-    "translation": "交换好友编号的话\n不论是通信对战还是通信交换\n都更加方便了！",
+    "translation": "交换好友编号后，\n连接对战和连接交换\n都会更加方便！",
     "index": 174
   },
   {
@@ -1070,19 +1070,19 @@
   {
     "key": "B2W2_messages_common_0081_0178",
     "original": "ともだちと　ポケモンの\nタマゴを　もちよって\nぐるぐるまわして　こうかんしよう！",
-    "translation": "和朋友一起把宝可梦的\n蛋放进去\n用滚滚交换来交换吧！",
+    "translation": "和朋友各自带来\n宝可梦的蛋，\n转呀转地交换吧！",
     "index": 178
   },
   {
     "key": "B2W2_messages_common_0081_0179",
     "original": "めと　めが　あったら\nフィーリングチェック！",
-    "translation": "两眼相对的话\n玩玩情感检定吧！",
+    "translation": "两眼相对的话\n玩玩感情测试吧！",
     "index": 179
   },
   {
     "key": "B2W2_messages_common_0081_0180",
     "original": "こうとくてんを　めざして\nいろいろな　ともだちと\nフィーリングチェックを　しよう！",
-    "translation": "目标高分\n和不同的朋友\n游玩情感检定吧！",
+    "translation": "目标高分，\n和不同的朋友\n游玩感情测试吧！",
     "index": 180
   },
   {
@@ -1304,25 +1304,25 @@
   {
     "key": "B2W2_messages_common_0081_0217",
     "original": "おうどうの　えいがを\nたくさん　とって　めざせ\nめいさくえいが　はいゆう！",
-    "translation": "拍大量的王道\n电影，目标\n名片演员！",
+    "translation": "多拍经典套路的电影，\n目标是成为\n名作电影的演员！",
     "index": 217
   },
   {
     "key": "B2W2_messages_common_0081_0218",
     "original": "えいがを　とるなら　やっぱり\nうれる　えいが！　めざせ\nこうぎょうしゅうにゅう　１０００おく円",
-    "translation": "拍电影的话果然还是\n要拍大片！目标\n票房１０００亿元！",
+    "translation": "拍电影果然还是\n要拍卖座的电影！目标是\n票房１０００亿元！",
     "index": 218
   },
   {
     "key": "B2W2_messages_common_0081_0219",
     "original": "だいほんの　ななめうえを　いく\nヘンテコな　えいがを　とって\nカルトムービー　デビュー！",
-    "translation": "朝剧本上没写的方向前进\n拍摄诡异的电影\n邪典电影出道！",
+    "translation": "拍出超乎剧本预料的\n奇异电影，\n以邪典电影出道吧！",
     "index": 219
   },
   {
     "key": "B2W2_messages_common_0081_0220",
     "original": "ヘンテコな　えいがを\nたくさん　とって　めざせ\nカルトえいが　はいゆう！",
-    "translation": "拍摄很多诡异的\n电影,目标\n邪典电影演员！",
+    "translation": "多拍奇异的电影，\n目标是成为\n邪典电影的演员！",
     "index": 220
   },
   {
@@ -1352,7 +1352,7 @@
   {
     "key": "B2W2_messages_common_0081_0225",
     "original": "ハイリンクへ　いき\nフェスミッションを\nかいさい　しよう！",
-    "translation": "进入连入\n开启\n庆典任务吧！",
+    "translation": "前往连入，\n举办\n庆典任务吧！",
     "index": 225
   },
   {
@@ -1394,13 +1394,13 @@
   {
     "key": "B2W2_messages_common_0081_0232",
     "original": "ゲームシンク　それは\nゆめと　げんじつを　つなげる\nすてきな　テクノロジー",
-    "translation": "游戏同步\n那是令梦想与现实\n相连接的梦幻的技术！",
+    "translation": "游戏同步，\n那是连接梦境与现实的\n美妙技术。",
     "index": 232
   },
   {
     "key": "B2W2_messages_common_0081_0233",
     "original": "おもいでリンク　それは\nかこと　みらいを　つなげる\nふしぎな　ノスタルジー",
-    "translation": "回忆链接\n那是令过去与未来\n相连接的不可思议的技术！",
+    "translation": "记忆连接，\n那是连接过去与未来的\n奇妙怀旧之情。",
     "index": 233
   },
   {
@@ -1418,109 +1418,109 @@
   {
     "key": "B2W2_messages_common_0081_0236",
     "original": "ノーマルタイプの　ポケモンだけで\nチャンピオンに　かち\nでんどういりを　はたせ！",
-    "translation": "只用一般属性宝可梦\n打败冠军\n进入殿堂吧！",
+    "translation": "只用一般属性宝可梦\n打败冠军\n登入名人堂吧！",
     "index": 236
   },
   {
     "key": "B2W2_messages_common_0081_0237",
     "original": "ほのおタイプの　ポケモンだけで\nチャンピオンに　かち\nでんどういりを　はたせ！",
-    "translation": "只用火属性宝可梦\n打败冠军\n进入殿堂吧！",
+    "translation": "只用火属性宝可梦\n打败冠军\n登入名人堂吧！",
     "index": 237
   },
   {
     "key": "B2W2_messages_common_0081_0238",
     "original": "みずタイプの　ポケモンだけで\nチャンピオンに　かち\nでんどういりを　はたせ！",
-    "translation": "只用水属性宝可梦\n打败冠军\n进入殿堂吧！",
+    "translation": "只用水属性宝可梦\n打败冠军\n登入名人堂吧！",
     "index": 238
   },
   {
     "key": "B2W2_messages_common_0081_0239",
     "original": "でんきタイプの　ポケモンだけで\nチャンピオンに　かち\nでんどういりを　はたせ！",
-    "translation": "只用电属性宝可梦\n打败冠军\n进入殿堂吧！",
+    "translation": "只用电属性宝可梦\n打败冠军\n登入名人堂吧！",
     "index": 239
   },
   {
     "key": "B2W2_messages_common_0081_0240",
     "original": "くさタイプの　ポケモンだけで\nチャンピオンに　かち\nでんどういりを　はたせ！",
-    "translation": "只用草属性宝可梦\n打败冠军\n进入殿堂吧！",
+    "translation": "只用草属性宝可梦\n打败冠军\n登入名人堂吧！",
     "index": 240
   },
   {
     "key": "B2W2_messages_common_0081_0241",
     "original": "こおりタイプの　ポケモンだけで\nチャンピオンに　かち\nでんどういりを　はたせ！",
-    "translation": "只用冰属性宝可梦\n打败冠军\n进入殿堂吧！",
+    "translation": "只用冰属性宝可梦\n打败冠军\n登入名人堂吧！",
     "index": 241
   },
   {
     "key": "B2W2_messages_common_0081_0242",
     "original": "かくとうタイプの　ポケモンだけで\nチャンピオンに　かち\nでんどういりを　はたせ！",
-    "translation": "只用格斗属性宝可梦\n打败冠军\n进入殿堂吧！",
+    "translation": "只用格斗属性宝可梦\n打败冠军\n登入名人堂吧！",
     "index": 242
   },
   {
     "key": "B2W2_messages_common_0081_0243",
     "original": "どくタイプの　ポケモンだけで\nチャンピオンに　かち\nでんどういりを　はたせ！",
-    "translation": "只用毒属性宝可梦\n打败冠军\n进入殿堂吧！",
+    "translation": "只用毒属性宝可梦\n打败冠军\n登入名人堂吧！",
     "index": 243
   },
   {
     "key": "B2W2_messages_common_0081_0244",
     "original": "じめんタイプの　ポケモンだけで\nチャンピオンに　かち\nでんどういりを　はたせ！",
-    "translation": "只用地面属性宝可梦\n打败冠军\n进入殿堂吧！",
+    "translation": "只用地面属性宝可梦\n打败冠军\n登入名人堂吧！",
     "index": 244
   },
   {
     "key": "B2W2_messages_common_0081_0245",
     "original": "ひこうタイプの　ポケモンだけで\nチャンピオンに　かち\nでんどういりを　はたせ！",
-    "translation": "只用飞行属性宝可梦\n打败冠军\n进入殿堂吧！",
+    "translation": "只用飞行属性宝可梦\n打败冠军\n登入名人堂吧！",
     "index": 245
   },
   {
     "key": "B2W2_messages_common_0081_0246",
     "original": "エスパータイプの　ポケモンだけで\nチャンピオンに　かち\nでんどういりを　はたせ！",
-    "translation": "只用超能力属性宝可梦\n打败冠军\n进入殿堂吧！",
+    "translation": "只用超能力属性宝可梦\n打败冠军\n登入名人堂吧！",
     "index": 246
   },
   {
     "key": "B2W2_messages_common_0081_0247",
     "original": "むしタイプの　ポケモンだけで\nチャンピオンに　かち\nでんどういりを　はたせ！",
-    "translation": "只用虫属性宝可梦\n打败冠军\n进入殿堂吧！",
+    "translation": "只用虫属性宝可梦\n打败冠军\n登入名人堂吧！",
     "index": 247
   },
   {
     "key": "B2W2_messages_common_0081_0248",
     "original": "いわタイプの　ポケモンだけで\nチャンピオンに　かち\nでんどういりを　はたせ！",
-    "translation": "只用岩石属性宝可梦\n打败冠军\n进入殿堂吧！",
+    "translation": "只用岩石属性宝可梦\n打败冠军\n登入名人堂吧！",
     "index": 248
   },
   {
     "key": "B2W2_messages_common_0081_0249",
     "original": "ゴーストタイプの　ポケモンだけで\nチャンピオンに　かち\nでんどういりを　はたせ！",
-    "translation": "只用幽灵属性宝可梦\n打败冠军\n进入殿堂吧！",
+    "translation": "只用幽灵属性宝可梦\n打败冠军\n登入名人堂吧！",
     "index": 249
   },
   {
     "key": "B2W2_messages_common_0081_0250",
     "original": "ドラゴンタイプの　ポケモンだけで\nチャンピオンに　かち\nでんどういりを　はたせ！",
-    "translation": "只用龙属性宝可梦\n打败冠军\n进入殿堂吧！",
+    "translation": "只用龙属性宝可梦\n打败冠军\n登入名人堂吧！",
     "index": 250
   },
   {
     "key": "B2W2_messages_common_0081_0251",
     "original": "あくタイプの　ポケモンだけで\nチャンピオンに　かち\nでんどういりを　はたせ！",
-    "translation": "只用恶属性宝可梦\n打败冠军\n进入殿堂吧！",
+    "translation": "只用恶属性宝可梦\n打败冠军\n登入名人堂吧！",
     "index": 251
   },
   {
     "key": "B2W2_messages_common_0081_0252",
     "original": "はがねタイプの　ポケモンだけで\nチャンピオンに　かち\nでんどういりを　はたせ！",
-    "translation": "只用钢属性宝可梦\n打败冠军\n进入殿堂吧！",
+    "translation": "只用钢属性宝可梦\n打败冠军\n登入名人堂吧！",
     "index": 252
   },
   {
     "key": "B2W2_messages_common_0081_0253",
     "original": "てもちポケモン　１ひきだけで\nチャンピオンに　かち\nでんどういりを　はたせ！",
-    "translation": "手上只带１匹宝可梦\n打败冠军\n进入殿堂吧！",
+    "translation": "同行宝可梦只带１只，\n打败冠军，\n登入名人堂吧！",
     "index": 253
   },
   {

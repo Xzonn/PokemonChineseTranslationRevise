@@ -91,6 +91,12 @@ def create_font(original: bytes, characters: list[str], index: int) -> bytes:
       replacement = Glyph(font.glyphWidth, font.glyphHeight, font.bpp, bytes(font.glyphDataLength))
       replacement.setPixels(pixels)
       font.glyphs[glyph_index] = replacement
+  if index in (1, 2):
+    for glyph in font.glyphs:
+      pixels = glyph.getPixels()
+      rows = [position // glyph.width for position, value in enumerate(pixels) if value == 1]
+      if rows and max(rows) - min(rows) < 7:
+        glyph.setPixels(pixels[glyph.width :] + [0] * glyph.width)
   rounded = index == 2
   mapping = font.mappingBlocks[-1].characterToGlyph
   slots = [glyph for code, glyph in mapping.items() if 0x4E00 <= code < 0xE000]

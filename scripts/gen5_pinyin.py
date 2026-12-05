@@ -49,6 +49,7 @@ def build_pinyin(game: str):
       "gsync": 123,
       "wireless": 122,
       "multi": 97,
+      "gauge": 94,
     }
     if group == "BW"
     else {
@@ -62,6 +63,7 @@ def build_pinyin(game: str):
       "gsync": 199,
       "wireless": 198,
       "multi": 171,
+      "gauge": 168,
     }
   )
   sorted_indices = {119, 135, 210} if group == "BW" else {194, 214, 255, 300}

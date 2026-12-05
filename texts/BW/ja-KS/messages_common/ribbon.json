@@ -1,0 +1,992 @@
+[
+  {
+    "key": "BW_messages_common_0170_0000",
+    "original": "ホウエン　チャンプリボン",
+    "translation": "ホウエン　チャンプリボン",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0170_0001",
+    "original": "シンオウ　チャンプリボン",
+    "translation": "シンオウ　チャンプリボン",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0170_0002",
+    "original": "クールリボン",
+    "translation": "クールリボン",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0170_0003",
+    "original": "クールリボンスーパー",
+    "translation": "クールリボンスーパー",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0170_0004",
+    "original": "クールリボンハイパー",
+    "translation": "クールリボンハイパー",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0170_0005",
+    "original": "クールリボンマスター",
+    "translation": "クールリボンマスター",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0170_0006",
+    "original": "ビューティリボン",
+    "translation": "ビューティリボン",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0170_0007",
+    "original": "ビューティリボンスーパー",
+    "translation": "ビューティリボンスーパー",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0170_0008",
+    "original": "ビューティリボンハイパー",
+    "translation": "ビューティリボンハイパー",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0170_0009",
+    "original": "ビューティリボンマスター",
+    "translation": "ビューティリボンマスター",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0170_0010",
+    "original": "キュートリボン",
+    "translation": "キュートリボン",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0170_0011",
+    "original": "キュートリボンスーパー",
+    "translation": "キュートリボンスーパー",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0170_0012",
+    "original": "キュートリボンハイパー",
+    "translation": "キュートリボンハイパー",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0170_0013",
+    "original": "キュートリボンマスター",
+    "translation": "キュートリボンマスター",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0170_0014",
+    "original": "ジーニアスリボン",
+    "translation": "ジーニアスリボン",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0170_0015",
+    "original": "ジーニアスリボンスーパー",
+    "translation": "ジーニアスリボンスーパー",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0170_0016",
+    "original": "ジーニアスリボンハイパー",
+    "translation": "ジーニアスリボンハイパー",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0170_0017",
+    "original": "ジーニアスリボンマスター",
+    "translation": "ジーニアスリボンマスター",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0170_0018",
+    "original": "パワフルリボン",
+    "translation": "パワフルリボン",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0170_0019",
+    "original": "パワフルリボンスーパー",
+    "translation": "パワフルリボンスーパー",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0170_0020",
+    "original": "パワフルリボンハイパー",
+    "translation": "パワフルリボンハイパー",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0170_0021",
+    "original": "パワフルリボンマスター",
+    "translation": "パワフルリボンマスター",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0170_0022",
+    "original": "クールリボン",
+    "translation": "クールリボン",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0170_0023",
+    "original": "クールリボングレート",
+    "translation": "クールリボングレート",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0170_0024",
+    "original": "クールリボンウルトラ",
+    "translation": "クールリボンウルトラ",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_common_0170_0025",
+    "original": "クールリボンマスター",
+    "translation": "クールリボンマスター",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_common_0170_0026",
+    "original": "ビューティリボン",
+    "translation": "ビューティリボン",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_common_0170_0027",
+    "original": "ビューティリボングレート",
+    "translation": "ビューティリボングレート",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_common_0170_0028",
+    "original": "ビューティリボンウルトラ",
+    "translation": "ビューティリボンウルトラ",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_common_0170_0029",
+    "original": "ビューティリボンマスター",
+    "translation": "ビューティリボンマスター",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_common_0170_0030",
+    "original": "キュートリボン",
+    "translation": "キュートリボン",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_common_0170_0031",
+    "original": "キュートリボングレート",
+    "translation": "キュートリボングレート",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_common_0170_0032",
+    "original": "キュートリボンウルトラ",
+    "translation": "キュートリボンウルトラ",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_common_0170_0033",
+    "original": "キュートリボンマスター",
+    "translation": "キュートリボンマスター",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_common_0170_0034",
+    "original": "ジーニアスリボン",
+    "translation": "ジーニアスリボン",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_common_0170_0035",
+    "original": "ジーニアスリボングレート",
+    "translation": "ジーニアスリボングレート",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_common_0170_0036",
+    "original": "ジーニアスリボンウルトラ",
+    "translation": "ジーニアスリボンウルトラ",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_common_0170_0037",
+    "original": "ジーニアスリボンマスター",
+    "translation": "ジーニアスリボンマスター",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_common_0170_0038",
+    "original": "パワフルリボン",
+    "translation": "パワフルリボン",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_common_0170_0039",
+    "original": "パワフルリボングレート",
+    "translation": "パワフルリボングレート",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_common_0170_0040",
+    "original": "パワフルリボンウルトラ",
+    "translation": "パワフルリボンウルトラ",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_common_0170_0041",
+    "original": "パワフルリボンマスター",
+    "translation": "パワフルリボンマスター",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_common_0170_0042",
+    "original": "ウイニングリボン",
+    "translation": "ウイニングリボン",
+    "index": 42
+  },
+  {
+    "key": "BW_messages_common_0170_0043",
+    "original": "ビクトリーリボン",
+    "translation": "ビクトリーリボン",
+    "index": 43
+  },
+  {
+    "key": "BW_messages_common_0170_0044",
+    "original": "アビリティリボン",
+    "translation": "アビリティリボン",
+    "index": 44
+  },
+  {
+    "key": "BW_messages_common_0170_0045",
+    "original": "グレートアビリティリボン",
+    "translation": "グレートアビリティリボン",
+    "index": 45
+  },
+  {
+    "key": "BW_messages_common_0170_0046",
+    "original": "ダブルアビリティリボン",
+    "translation": "ダブルアビリティリボン",
+    "index": 46
+  },
+  {
+    "key": "BW_messages_common_0170_0047",
+    "original": "マルチアビリティリボン",
+    "translation": "マルチアビリティリボン",
+    "index": 47
+  },
+  {
+    "key": "BW_messages_common_0170_0048",
+    "original": "ペアアビリティリボン",
+    "translation": "ペアアビリティリボン",
+    "index": 48
+  },
+  {
+    "key": "BW_messages_common_0170_0049",
+    "original": "ワールドアビリティリボン",
+    "translation": "ワールドアビリティリボン",
+    "index": 49
+  },
+  {
+    "key": "BW_messages_common_0170_0050",
+    "original": "ブロマイドリボン",
+    "translation": "ブロマイドリボン",
+    "index": 50
+  },
+  {
+    "key": "BW_messages_common_0170_0051",
+    "original": "がんばリボン",
+    "translation": "がんばリボン",
+    "index": 51
+  },
+  {
+    "key": "BW_messages_common_0170_0052",
+    "original": "しゃっきリボン",
+    "translation": "しゃっきリボン",
+    "index": 52
+  },
+  {
+    "key": "BW_messages_common_0170_0053",
+    "original": "どっきリボン",
+    "translation": "どっきリボン",
+    "index": 53
+  },
+  {
+    "key": "BW_messages_common_0170_0054",
+    "original": "しょんぼリボン",
+    "translation": "しょんぼリボン",
+    "index": 54
+  },
+  {
+    "key": "BW_messages_common_0170_0055",
+    "original": "うっかリボン",
+    "translation": "うっかリボン",
+    "index": 55
+  },
+  {
+    "key": "BW_messages_common_0170_0056",
+    "original": "すっきリボン",
+    "translation": "すっきリボン",
+    "index": 56
+  },
+  {
+    "key": "BW_messages_common_0170_0057",
+    "original": "ぐっすリボン",
+    "translation": "ぐっすリボン",
+    "index": 57
+  },
+  {
+    "key": "BW_messages_common_0170_0058",
+    "original": "にっこリボン",
+    "translation": "にっこリボン",
+    "index": 58
+  },
+  {
+    "key": "BW_messages_common_0170_0059",
+    "original": "ゴージャスリボン",
+    "translation": "ゴージャスリボン",
+    "index": 59
+  },
+  {
+    "key": "BW_messages_common_0170_0060",
+    "original": "ロイヤルリボン",
+    "translation": "ロイヤルリボン",
+    "index": 60
+  },
+  {
+    "key": "BW_messages_common_0170_0061",
+    "original": "ゴージャスロイヤルリボン",
+    "translation": "ゴージャスロイヤルリボン",
+    "index": 61
+  },
+  {
+    "key": "BW_messages_common_0170_0062",
+    "original": "あしあとリボン",
+    "translation": "あしあとリボン",
+    "index": 62
+  },
+  {
+    "key": "BW_messages_common_0170_0063",
+    "original": "レコードリボン",
+    "translation": "レコードリボン",
+    "index": 63
+  },
+  {
+    "key": "BW_messages_common_0170_0064",
+    "original": "レジェンドリボン",
+    "translation": "レジェンドリボン",
+    "index": 64
+  },
+  {
+    "key": "BW_messages_common_0170_0065",
+    "original": "カントリーリボン",
+    "translation": "カントリーリボン",
+    "index": 65
+  },
+  {
+    "key": "BW_messages_common_0170_0066",
+    "original": "ナショナルリボン",
+    "translation": "ナショナルリボン",
+    "index": 66
+  },
+  {
+    "key": "BW_messages_common_0170_0067",
+    "original": "アースリボン",
+    "translation": "アースリボン",
+    "index": 67
+  },
+  {
+    "key": "BW_messages_common_0170_0068",
+    "original": "ワールドリボン",
+    "translation": "ワールドリボン",
+    "index": 68
+  },
+  {
+    "key": "BW_messages_common_0170_0069",
+    "original": "クラシックリボン",
+    "translation": "クラシックリボン",
+    "index": 69
+  },
+  {
+    "key": "BW_messages_common_0170_0070",
+    "original": "プレミアリボン",
+    "translation": "プレミアリボン",
+    "index": 70
+  },
+  {
+    "key": "BW_messages_common_0170_0071",
+    "original": "イベントリボン",
+    "translation": "イベントリボン",
+    "index": 71
+  },
+  {
+    "key": "BW_messages_common_0170_0072",
+    "original": "バースデーリボン",
+    "translation": "バースデーリボン",
+    "index": 72
+  },
+  {
+    "key": "BW_messages_common_0170_0073",
+    "original": "スペシャルリボン",
+    "translation": "スペシャルリボン",
+    "index": 73
+  },
+  {
+    "key": "BW_messages_common_0170_0074",
+    "original": "メモリアルリボン",
+    "translation": "メモリアルリボン",
+    "index": 74
+  },
+  {
+    "key": "BW_messages_common_0170_0075",
+    "original": "ウィッシュリボン",
+    "translation": "ウィッシュリボン",
+    "index": 75
+  },
+  {
+    "key": "BW_messages_common_0170_0076",
+    "original": "バトルチャンプリボン",
+    "translation": "バトルチャンプリボン",
+    "index": 76
+  },
+  {
+    "key": "BW_messages_common_0170_0077",
+    "original": "エリアチャンプリボン",
+    "translation": "エリアチャンプリボン",
+    "index": 77
+  },
+  {
+    "key": "BW_messages_common_0170_0078",
+    "original": "ナショナルチャンプリボン",
+    "translation": "ナショナルチャンプリボン",
+    "index": 78
+  },
+  {
+    "key": "BW_messages_common_0170_0079",
+    "original": "ワールドチャンプリボン",
+    "translation": "ワールドチャンプリボン",
+    "index": 79
+  },
+  {
+    "key": "BW_messages_common_0170_0080",
+    "original": "別地方の　リーグで　勝ち抜き\n殿堂入りした　記念リボン",
+    "translation": "別地方の　リーグで　勝ち抜き\n殿堂入りした　記念リボン",
+    "index": 80
+  },
+  {
+    "key": "BW_messages_common_0170_0081",
+    "original": "シンオウで　チャンピオンに　勝利し\n殿堂入りした　記念リボン",
+    "translation": "シンオウで　チャンピオンに　勝利し\n殿堂入りした　記念リボン",
+    "index": 81
+  },
+  {
+    "key": "BW_messages_common_0170_0082",
+    "original": "ホウエン地方　かっこよさコンテスト\nノーマルランク　優勝！",
+    "translation": "ホウエン地方　かっこよさコンテスト\nノーマルランク　優勝！",
+    "index": 82
+  },
+  {
+    "key": "BW_messages_common_0170_0083",
+    "original": "ホウエン地方　かっこよさコンテスト\nスーパーランク　優勝！",
+    "translation": "ホウエン地方　かっこよさコンテスト\nスーパーランク　優勝！",
+    "index": 83
+  },
+  {
+    "key": "BW_messages_common_0170_0084",
+    "original": "ホウエン地方　かっこよさコンテスト\nハイパーランク　優勝！",
+    "translation": "ホウエン地方　かっこよさコンテスト\nハイパーランク　優勝！",
+    "index": 84
+  },
+  {
+    "key": "BW_messages_common_0170_0085",
+    "original": "ホウエン地方　かっこよさコンテスト\nマスターランク　優勝！",
+    "translation": "ホウエン地方　かっこよさコンテスト\nマスターランク　優勝！",
+    "index": 85
+  },
+  {
+    "key": "BW_messages_common_0170_0086",
+    "original": "ホウエン地方　うつくしさコンテスト\nノーマルランク　優勝！",
+    "translation": "ホウエン地方　うつくしさコンテスト\nノーマルランク　優勝！",
+    "index": 86
+  },
+  {
+    "key": "BW_messages_common_0170_0087",
+    "original": "ホウエン地方　うつくしさコンテスト\nスーパーランク　優勝！",
+    "translation": "ホウエン地方　うつくしさコンテスト\nスーパーランク　優勝！",
+    "index": 87
+  },
+  {
+    "key": "BW_messages_common_0170_0088",
+    "original": "ホウエン地方　うつくしさコンテスト\nハイパーランク　優勝！",
+    "translation": "ホウエン地方　うつくしさコンテスト\nハイパーランク　優勝！",
+    "index": 88
+  },
+  {
+    "key": "BW_messages_common_0170_0089",
+    "original": "ホウエン地方　うつくしさコンテスト\nマスターランク　優勝！",
+    "translation": "ホウエン地方　うつくしさコンテスト\nマスターランク　優勝！",
+    "index": 89
+  },
+  {
+    "key": "BW_messages_common_0170_0090",
+    "original": "ホウエン地方　かわいさコンテスト\nノーマルランク　優勝！",
+    "translation": "ホウエン地方　かわいさコンテスト\nノーマルランク　優勝！",
+    "index": 90
+  },
+  {
+    "key": "BW_messages_common_0170_0091",
+    "original": "ホウエン地方　かわいさコンテスト\nスーパーランク　優勝！",
+    "translation": "ホウエン地方　かわいさコンテスト\nスーパーランク　優勝！",
+    "index": 91
+  },
+  {
+    "key": "BW_messages_common_0170_0092",
+    "original": "ホウエン地方　かわいさコンテスト\nハイパーランク　優勝！",
+    "translation": "ホウエン地方　かわいさコンテスト\nハイパーランク　優勝！",
+    "index": 92
+  },
+  {
+    "key": "BW_messages_common_0170_0093",
+    "original": "ホウエン地方　かわいさコンテスト\nマスターランク　優勝！",
+    "translation": "ホウエン地方　かわいさコンテスト\nマスターランク　優勝！",
+    "index": 93
+  },
+  {
+    "key": "BW_messages_common_0170_0094",
+    "original": "ホウエン地方　かしこさコンテスト\nノーマルランク　優勝！",
+    "translation": "ホウエン地方　かしこさコンテスト\nノーマルランク　優勝！",
+    "index": 94
+  },
+  {
+    "key": "BW_messages_common_0170_0095",
+    "original": "ホウエン地方　かしこさコンテスト\nスーパーランク　優勝！",
+    "translation": "ホウエン地方　かしこさコンテスト\nスーパーランク　優勝！",
+    "index": 95
+  },
+  {
+    "key": "BW_messages_common_0170_0096",
+    "original": "ホウエン地方　かしこさコンテスト\nハイパーランク　優勝！",
+    "translation": "ホウエン地方　かしこさコンテスト\nハイパーランク　優勝！",
+    "index": 96
+  },
+  {
+    "key": "BW_messages_common_0170_0097",
+    "original": "ホウエン地方　かしこさコンテスト\nマスターランク　優勝！",
+    "translation": "ホウエン地方　かしこさコンテスト\nマスターランク　優勝！",
+    "index": 97
+  },
+  {
+    "key": "BW_messages_common_0170_0098",
+    "original": "ホウエン地方　たくましさコンテスト\nノーマルランク　優勝！",
+    "translation": "ホウエン地方　たくましさコンテスト\nノーマルランク　優勝！",
+    "index": 98
+  },
+  {
+    "key": "BW_messages_common_0170_0099",
+    "original": "ホウエン地方　たくましさコンテスト\nスーパーランク　優勝！",
+    "translation": "ホウエン地方　たくましさコンテスト\nスーパーランク　優勝！",
+    "index": 99
+  },
+  {
+    "key": "BW_messages_common_0170_0100",
+    "original": "ホウエン地方　たくましさコンテスト\nハイパーランク　優勝！",
+    "translation": "ホウエン地方　たくましさコンテスト\nハイパーランク　優勝！",
+    "index": 100
+  },
+  {
+    "key": "BW_messages_common_0170_0101",
+    "original": "ホウエン地方　たくましさコンテスト\nマスターランク　優勝！",
+    "translation": "ホウエン地方　たくましさコンテスト\nマスターランク　優勝！",
+    "index": 101
+  },
+  {
+    "key": "BW_messages_common_0170_0102",
+    "original": "スーパーコンテスト　かっこよさ部門\nノーマルランク　優勝！",
+    "translation": "スーパーコンテスト　かっこよさ部門\nノーマルランク　優勝！",
+    "index": 102
+  },
+  {
+    "key": "BW_messages_common_0170_0103",
+    "original": "スーパーコンテスト　かっこよさ部門\nグレートランク　優勝！",
+    "translation": "スーパーコンテスト　かっこよさ部門\nグレートランク　優勝！",
+    "index": 103
+  },
+  {
+    "key": "BW_messages_common_0170_0104",
+    "original": "スーパーコンテスト　かっこよさ部門\nウルトラランク　優勝！",
+    "translation": "スーパーコンテスト　かっこよさ部門\nウルトラランク　優勝！",
+    "index": 104
+  },
+  {
+    "key": "BW_messages_common_0170_0105",
+    "original": "スーパーコンテスト　かっこよさ部門\nマスターランク　優勝！",
+    "translation": "スーパーコンテスト　かっこよさ部門\nマスターランク　優勝！",
+    "index": 105
+  },
+  {
+    "key": "BW_messages_common_0170_0106",
+    "original": "スーパーコンテスト　うつくしさ部門\nノーマルランク　優勝！",
+    "translation": "スーパーコンテスト　うつくしさ部門\nノーマルランク　優勝！",
+    "index": 106
+  },
+  {
+    "key": "BW_messages_common_0170_0107",
+    "original": "スーパーコンテスト　うつくしさ部門\nグレートランク　優勝！",
+    "translation": "スーパーコンテスト　うつくしさ部門\nグレートランク　優勝！",
+    "index": 107
+  },
+  {
+    "key": "BW_messages_common_0170_0108",
+    "original": "スーパーコンテスト　うつくしさ部門\nウルトラランク　優勝！",
+    "translation": "スーパーコンテスト　うつくしさ部門\nウルトラランク　優勝！",
+    "index": 108
+  },
+  {
+    "key": "BW_messages_common_0170_0109",
+    "original": "スーパーコンテスト　うつくしさ部門\nマスターランク　優勝！",
+    "translation": "スーパーコンテスト　うつくしさ部門\nマスターランク　優勝！",
+    "index": 109
+  },
+  {
+    "key": "BW_messages_common_0170_0110",
+    "original": "スーパーコンテスト　かわいさ部門\nノーマルランク　優勝！",
+    "translation": "スーパーコンテスト　かわいさ部門\nノーマルランク　優勝！",
+    "index": 110
+  },
+  {
+    "key": "BW_messages_common_0170_0111",
+    "original": "スーパーコンテスト　かわいさ部門\nグレートランク　優勝！",
+    "translation": "スーパーコンテスト　かわいさ部門\nグレートランク　優勝！",
+    "index": 111
+  },
+  {
+    "key": "BW_messages_common_0170_0112",
+    "original": "スーパーコンテスト　かわいさ部門\nウルトラランク　優勝！",
+    "translation": "スーパーコンテスト　かわいさ部門\nウルトラランク　優勝！",
+    "index": 112
+  },
+  {
+    "key": "BW_messages_common_0170_0113",
+    "original": "スーパーコンテスト　かわいさ部門\nマスターランク　優勝！",
+    "translation": "スーパーコンテスト　かわいさ部門\nマスターランク　優勝！",
+    "index": 113
+  },
+  {
+    "key": "BW_messages_common_0170_0114",
+    "original": "スーパーコンテスト　かしこさ部門\nノーマルランク　優勝！",
+    "translation": "スーパーコンテスト　かしこさ部門\nノーマルランク　優勝！",
+    "index": 114
+  },
+  {
+    "key": "BW_messages_common_0170_0115",
+    "original": "スーパーコンテスト　かしこさ部門\nグレートランク　優勝！",
+    "translation": "スーパーコンテスト　かしこさ部門\nグレートランク　優勝！",
+    "index": 115
+  },
+  {
+    "key": "BW_messages_common_0170_0116",
+    "original": "スーパーコンテスト　かしこさ部門\nウルトラランク　優勝！",
+    "translation": "スーパーコンテスト　かしこさ部門\nウルトラランク　優勝！",
+    "index": 116
+  },
+  {
+    "key": "BW_messages_common_0170_0117",
+    "original": "スーパーコンテスト　かしこさ部門\nマスターランク　優勝！",
+    "translation": "スーパーコンテスト　かしこさ部門\nマスターランク　優勝！",
+    "index": 117
+  },
+  {
+    "key": "BW_messages_common_0170_0118",
+    "original": "スーパーコンテスト　たくましさ部門\nノーマルランク　優勝！",
+    "translation": "スーパーコンテスト　たくましさ部門\nノーマルランク　優勝！",
+    "index": 118
+  },
+  {
+    "key": "BW_messages_common_0170_0119",
+    "original": "スーパーコンテスト　たくましさ部門\nグレートランク　優勝！",
+    "translation": "スーパーコンテスト　たくましさ部門\nグレートランク　優勝！",
+    "index": 119
+  },
+  {
+    "key": "BW_messages_common_0170_0120",
+    "original": "スーパーコンテスト　たくましさ部門\nウルトラランク　優勝！",
+    "translation": "スーパーコンテスト　たくましさ部門\nウルトラランク　優勝！",
+    "index": 120
+  },
+  {
+    "key": "BW_messages_common_0170_0121",
+    "original": "スーパーコンテスト　たくましさ部門\nマスターランク　優勝！",
+    "translation": "スーパーコンテスト　たくましさ部門\nマスターランク　優勝！",
+    "index": 121
+  },
+  {
+    "key": "BW_messages_common_0170_0122",
+    "original": "ホウエンの　バトルタワー　レベル５０を\n勝ち抜いた　記念の　リボン",
+    "translation": "ホウエンの　バトルタワー　レベル５０を\n勝ち抜いた　記念の　リボン",
+    "index": 122
+  },
+  {
+    "key": "BW_messages_common_0170_0123",
+    "original": "ホウエンの　バトルタワー　レベル１００を\n勝ち抜いた　記念の　リボン",
+    "translation": "ホウエンの　バトルタワー　レベル１００を\n勝ち抜いた　記念の　リボン",
+    "index": 123
+  },
+  {
+    "key": "BW_messages_common_0170_0124",
+    "original": "バトルタワーで　タワータイクーンに\n勝利した　記念の　リボン",
+    "translation": "バトルタワーで　タワータイクーンに\n勝利した　記念の　リボン",
+    "index": 124
+  },
+  {
+    "key": "BW_messages_common_0170_0125",
+    "original": "バトルタワーで　タワータイクーンに\n勝利した　記念の　リボン",
+    "translation": "バトルタワーで　タワータイクーンに\n勝利した　記念の　リボン",
+    "index": 125
+  },
+  {
+    "key": "BW_messages_common_0170_0126",
+    "original": "バトルタワー　ダブルを\n勝ち抜いた　記念の　リボン",
+    "translation": "バトルタワー　ダブルを\n勝ち抜いた　記念の　リボン",
+    "index": 126
+  },
+  {
+    "key": "BW_messages_common_0170_0127",
+    "original": "バトルタワー　マルチを\n勝ち抜いた　記念の　リボン",
+    "translation": "バトルタワー　マルチを\n勝ち抜いた　記念の　リボン",
+    "index": 127
+  },
+  {
+    "key": "BW_messages_common_0170_0128",
+    "original": "バトルタワー　通信マルチを\n勝ち抜いた　記念の　リボン",
+    "translation": "バトルタワー　通信マルチを\n勝ち抜いた　記念の　リボン",
+    "index": 128
+  },
+  {
+    "key": "BW_messages_common_0170_0129",
+    "original": "Ｗｉ－Ｆｉバトルタワーを\n勝ち抜いた　記念の　リボン",
+    "translation": "Ｗｉ－Ｆｉバトルタワーを\n勝ち抜いた　記念の　リボン",
+    "index": 129
+  },
+  {
+    "key": "BW_messages_common_0170_0130",
+    "original": "ホウエンで　豪華な　似顔絵の\nモデルになった　記念の　リボン",
+    "translation": "ホウエンで　豪華な　似顔絵の\nモデルになった　記念の　リボン",
+    "index": 130
+  },
+  {
+    "key": "BW_messages_common_0170_0131",
+    "original": "たくさん　努力している\nポケモンに　贈られる　リボン",
+    "translation": "たくさん　努力している\nポケモンに　贈られる　リボン",
+    "index": 131
+  },
+  {
+    "key": "BW_messages_common_0170_0132",
+    "original": "しゃっきりする　できごとを　思い出して\n人生の　エネルギーとなる　リボン",
+    "translation": "しゃっきりする　できごとを　思い出して\n人生の　エネルギーとなる　リボン",
+    "index": 132
+  },
+  {
+    "key": "BW_messages_common_0170_0133",
+    "original": "どきどきした　事柄を　思い出して\n人生を　わくわくさせてくれる　リボン",
+    "translation": "どきどきした　事柄を　思い出して\n人生を　わくわくさせてくれる　リボン",
+    "index": 133
+  },
+  {
+    "key": "BW_messages_common_0170_0134",
+    "original": "しょんぼりした　気持ちを　思い出して\n人生の　スパイスとなる　リボン",
+    "translation": "しょんぼりした　気持ちを　思い出して\n人生の　スパイスとなる　リボン",
+    "index": 134
+  },
+  {
+    "key": "BW_messages_common_0170_0135",
+    "original": "うっかりした　失敗を　思い出して\n人生の　エッセンスとなる　リボン",
+    "translation": "うっかりした　失敗を　思い出して\n人生の　エッセンスとなる　リボン",
+    "index": 135
+  },
+  {
+    "key": "BW_messages_common_0170_0136",
+    "original": "すっきりした　経験を　思い出して\n人生を　リフレッシュさせる　リボン",
+    "translation": "すっきりした　経験を　思い出して\n人生を　リフレッシュさせる　リボン",
+    "index": 136
+  },
+  {
+    "key": "BW_messages_common_0170_0137",
+    "original": "ぐっすり　眠ったことを　思い出して\n人生の　安らぎとなる　リボン",
+    "translation": "ぐっすり　眠ったことを　思い出して\n人生の　安らぎとなる　リボン",
+    "index": 137
+  },
+  {
+    "key": "BW_messages_common_0170_0138",
+    "original": "にっこり　ほほえむことを　思い出して\n人生を　ゆたかにしてくれる　リボン",
+    "translation": "にっこり　ほほえむことを　思い出して\n人生を　ゆたかにしてくれる　リボン",
+    "index": 138
+  },
+  {
+    "key": "BW_messages_common_0170_0139",
+    "original": "このうえなく　ゴージャスで\nきらびやかな　感じの　リボン",
+    "translation": "このうえなく　ゴージャスで\nきらびやかな　感じの　リボン",
+    "index": 139
+  },
+  {
+    "key": "BW_messages_common_0170_0140",
+    "original": "とてつもなく　ロイヤルで\n気高い　感じのする　リボン",
+    "translation": "とてつもなく　ロイヤルで\n気高い　感じのする　リボン",
+    "index": 140
+  },
+  {
+    "key": "BW_messages_common_0170_0141",
+    "original": "これ以上　素晴らしいものは　ない\nゴージャスで　ロイヤルな　リボン",
+    "translation": "これ以上　素晴らしいものは　ない\nゴージャスで　ロイヤルな　リボン",
+    "index": 141
+  },
+  {
+    "key": "BW_messages_common_0170_0142",
+    "original": "最高の　あしあとを　持つ\nポケモンが　もらえる　リボン",
+    "translation": "最高の　あしあとを　持つ\nポケモンが　もらえる　リボン",
+    "index": 142
+  },
+  {
+    "key": "BW_messages_common_0170_0143",
+    "original": "ものすごい　記録を　残した\n記念の　リボン",
+    "translation": "ものすごい　記録を　残した\n記念の　リボン",
+    "index": 143
+  },
+  {
+    "key": "BW_messages_common_0170_0144",
+    "original": "伝説的　記録を　残した\n記念の　リボン",
+    "translation": "伝説的　記録を　残した\n記念の　リボン",
+    "index": 144
+  },
+  {
+    "key": "BW_messages_common_0170_0145",
+    "original": "ポケモンリーグ\n優勝　記念リボン",
+    "translation": "ポケモンリーグ\n優勝　記念リボン",
+    "index": 145
+  },
+  {
+    "key": "BW_messages_common_0170_0146",
+    "original": "すべての　困難を\n乗り越えた　記念リボン",
+    "translation": "すべての　困難を\n乗り越えた　記念リボン",
+    "index": 146
+  },
+  {
+    "key": "BW_messages_common_0170_0147",
+    "original": "１００人抜き　達成\n記念リボン",
+    "translation": "１００人抜き　達成\n記念リボン",
+    "index": 147
+  },
+  {
+    "key": "BW_messages_common_0170_0148",
+    "original": "ポケモンリーグ\n優勝　記念リボン",
+    "translation": "ポケモンリーグ\n優勝　記念リボン",
+    "index": 148
+  },
+  {
+    "key": "BW_messages_common_0170_0149",
+    "original": "ポケモンが　大好きな　ことを\n証明する　記念リボン",
+    "translation": "ポケモンが　大好きな　ことを\n証明する　記念リボン",
+    "index": 149
+  },
+  {
+    "key": "BW_messages_common_0170_0150",
+    "original": "記念日　記念リボン",
+    "translation": "記念日　記念リボン",
+    "index": 150
+  },
+  {
+    "key": "BW_messages_common_0170_0151",
+    "original": "ポケモンの　イベントに\n参加した　記念リボン",
+    "translation": "ポケモンの　イベントに\n参加した　記念リボン",
+    "index": 151
+  },
+  {
+    "key": "BW_messages_common_0170_0152",
+    "original": "お誕生日　記念　リボン",
+    "translation": "お誕生日　記念　リボン",
+    "index": 152
+  },
+  {
+    "key": "BW_messages_common_0170_0153",
+    "original": "特別な　日の　特別な　リボン",
+    "translation": "特別な　日の　特別な　リボン",
+    "index": 153
+  },
+  {
+    "key": "BW_messages_common_0170_0154",
+    "original": "特別な　思い出を　記念する　リボン",
+    "translation": "特別な　思い出を　記念する　リボン",
+    "index": 154
+  },
+  {
+    "key": "BW_messages_common_0170_0155",
+    "original": "願いが　かなうと　いわれている　リボン",
+    "translation": "願いが　かなうと　いわれている　リボン",
+    "index": 155
+  },
+  {
+    "key": "BW_messages_common_0170_0156",
+    "original": "バトル大会　優勝記念リボン",
+    "translation": "バトル大会　優勝記念リボン",
+    "index": 156
+  },
+  {
+    "key": "BW_messages_common_0170_0157",
+    "original": "ポケモンワールドチャンピオンシップス\nエリア大会　優勝記念リボン",
+    "translation": "ポケモンワールドチャンピオンシップス\nエリア大会　優勝記念リボン",
+    "index": 157
+  },
+  {
+    "key": "BW_messages_common_0170_0158",
+    "original": "ポケモンワールドチャンピオンシップス\n国内大会　優勝記念リボン",
+    "translation": "ポケモンワールドチャンピオンシップス\n国内大会　優勝記念リボン",
+    "index": 158
+  },
+  {
+    "key": "BW_messages_common_0170_0159",
+    "original": "ポケモンワールドチャンピオンシップス\n世界大会　優勝記念リボン",
+    "translation": "ポケモンワールドチャンピオンシップス\n世界大会　優勝記念リボン",
+    "index": 159
+  },
+  {
+    "key": "BW_messages_common_0170_0160",
+    "original": "リーグリボン[0201,0000]",
+    "translation": "リーグリボン[0201,0000]",
+    "index": 160
+  },
+  {
+    "key": "BW_messages_common_0170_0161",
+    "original": "コンテストリボン[0201,0000]",
+    "translation": "コンテストリボン[0201,0000]",
+    "index": 161
+  },
+  {
+    "key": "BW_messages_common_0170_0162",
+    "original": "タワーリボン[0201,0000]",
+    "translation": "タワーリボン[0201,0000]",
+    "index": 162
+  },
+  {
+    "key": "BW_messages_common_0170_0163",
+    "original": "メモリーリボン[0201,0000]",
+    "translation": "メモリーリボン[0201,0000]",
+    "index": 163
+  },
+  {
+    "key": "BW_messages_common_0170_0164",
+    "original": "プレゼントリボン[0201,0000]",
+    "translation": "プレゼントリボン[0201,0000]",
+    "index": 164
+  }
+]

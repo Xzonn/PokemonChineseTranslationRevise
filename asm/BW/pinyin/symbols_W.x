@@ -27,6 +27,7 @@ TrainerBase = 0x021BC0E0;
 GsyncBase = 0x021D4120;
 WirelessBase = 0x021D4120;
 MultiBase = 0x021F63A0;
+GaugeBase = 0x021F63A0;
 FontAllocate = 0x020305A4;
 FontFree = 0x02030620;
 FontReadArchive = 0x02049370;

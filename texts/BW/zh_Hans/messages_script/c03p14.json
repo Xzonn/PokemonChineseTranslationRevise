@@ -2,7 +2,7 @@
   {
     "key": "BW_messages_script_0042_0000",
     "original": "ハロー！\nユナイテッドタワーに　ごようですか？",
-    "translation": "你好！\n来联合塔有什么需要的吗？",
+    "translation": "你好！\n您要去联合塔吗？",
     "index": 0
   },
   {
@@ -56,19 +56,19 @@
   {
     "key": "BW_messages_script_0042_0009",
     "original": "ダンスの　レッスンするために\nヒウンシティに　きたんだよー！",
-    "translation": "我是为了学习舞蹈课\n来到飞云市的哦！",
+    "translation": "我是为了上舞蹈课，\n才来到飞云市的哦！",
     "index": 9
   },
   {
     "key": "BW_messages_script_0042_0010",
     "original": "なんか　よう？\\f\nおー！　ダンスチーム！！\nしょうかい　してくれるんだ！！\\f\nおー！　じゃあ　そのまえに\nオレと　ポケモンしょうぶ　だぜ！",
-    "translation": "干嘛？\\f\n哦！是舞蹈队！！\n能为我介绍吗！！\\f\n哦！那在那之前，\n和我来场宝可梦对战吧！",
+    "translation": "干嘛？\\f\n哦！舞蹈队！！\n你要介绍给我啊！！\\f\n哦！那在那之前，\n和我来场宝可梦对战吧！",
     "index": 10
   },
   {
     "key": "BW_messages_script_0042_0011",
     "original": "ポケモンの　レッスンも\nばっちり　なんだぜ！\\f\n",
-    "translation": "宝可梦的课堂\n也完成的很好！\\f\n",
+    "translation": "我的宝可梦\n也训练得很出色哦！\\f\n",
     "index": 11
   },
   {
@@ -80,7 +80,7 @@
   {
     "key": "BW_messages_script_0042_0013",
     "original": "なんだったっけ？\\f\nそうだ！　ダンスチーム！！\nレッツ　ごうりゅう　しまーす！\\f\n",
-    "translation": "你说什么？\\f\n哦对了！舞蹈队！！\n让我们来组队吧！\\f\n",
+    "translation": "刚才说到哪里了？\\f\n对了！舞蹈队！！\n我这就去会合！\\f\n",
     "index": 13
   }
 ]

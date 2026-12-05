@@ -1,0 +1,416 @@
+[
+  {
+    "key": "B2W2_messages_common_0418_0000",
+    "original": "ともだち　てちょう",
+    "translation": "ともだち　てちょう",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0418_0001",
+    "original": "ともだちリストを　みる",
+    "translation": "ともだちリストを　みる",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0418_0002",
+    "original": "ともだちコードを　登録",
+    "translation": "ともだちコードを　登録",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0418_0003",
+    "original": "[0100,0000]の　ともだちコード",
+    "translation": "[0100,0000]の　ともだちコード",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0418_0004",
+    "original": "とじる",
+    "translation": "とじる",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0418_0005",
+    "original": "ともだちリスト",
+    "translation": "ともだちリスト",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0418_0006",
+    "original": "[0100,0000]",
+    "translation": "[0100,0000]",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0418_0007",
+    "original": "[BD02]もどる",
+    "translation": "[BD02]もどる",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0418_0008",
+    "original": "詳しく　みる",
+    "translation": "詳しく　みる",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0418_0009",
+    "original": "名前を　書き換える",
+    "translation": "名前を　書き換える",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0418_0010",
+    "original": "削除する",
+    "translation": "削除する",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0418_0011",
+    "original": "やめる",
+    "translation": "やめる",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0418_0012",
+    "original": "[0100,0000]の　データを\nどうしますか？",
+    "translation": "[0100,0000]の　データを\nどうしますか？",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0418_0013",
+    "original": "[0100,0000]との　記録",
+    "translation": "[0100,0000]との　記録",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0418_0014",
+    "original": "[BD02]Ａ：前の　画面に　戻ります",
+    "translation": "[BD02]Ａ：前の　画面に　戻ります",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0418_0015",
+    "original": "グループ",
+    "translation": "グループ",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0418_0016",
+    "original": "[0100,0000]",
+    "translation": "[0100,0000]",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0418_0017",
+    "original": "[BD02][0100,0000]",
+    "translation": "[BD02][0100,0000]",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0418_0018",
+    "original": "[BD02][0201,0000]／[0201,0001]",
+    "translation": "[BD02][0201,0000]／[0201,0001]",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0418_0019",
+    "original": "対戦成績",
+    "translation": "対戦成績",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0418_0020",
+    "original": "勝ち",
+    "translation": "勝ち",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0418_0021",
+    "original": "負け",
+    "translation": "負け",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0418_0022",
+    "original": "[BD03,0000][0203,0000]",
+    "translation": "[BD03,0000][0203,0000]",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0418_0023",
+    "original": "ポケモン交換",
+    "translation": "ポケモン交換",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0418_0024",
+    "original": "[BD03,0000][0203,0000]",
+    "translation": "[BD03,0000][0203,0000]",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0418_0025",
+    "original": "料理回数",
+    "translation": "料理回数",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0418_0026",
+    "original": "[0203,0000]",
+    "translation": "[0203,0000]",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0418_0027",
+    "original": "最後に遊んだ日付",
+    "translation": "最後に遊んだ日付",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0418_0028",
+    "original": "[0203,0000]／[0201,0001]／[0201,0002]",
+    "translation": "[0203,0000]／[0201,0001]／[0201,0002]",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0418_0029",
+    "original": "バトルタワー",
+    "translation": "バトルタワー",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0418_0030",
+    "original": "バトルファクトリー",
+    "translation": "バトルファクトリー",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0418_0031",
+    "original": "バトルキャッスル",
+    "translation": "バトルキャッスル",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0418_0032",
+    "original": "バトルステージ",
+    "translation": "バトルステージ",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0418_0033",
+    "original": "バトルルーレット",
+    "translation": "バトルルーレット",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0418_0034",
+    "original": "ぜんかい",
+    "translation": "ぜんかい",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0418_0035",
+    "original": "げんざい",
+    "translation": "げんざい",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0418_0036",
+    "original": "さいこう",
+    "translation": "さいこう",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0418_0037",
+    "original": "[0203,0000]れんしょう",
+    "translation": "[0203,0000]れんしょう",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0418_0038",
+    "original": "レベル５０",
+    "translation": "レベル５０",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0418_0039",
+    "original": "オープンレベル",
+    "translation": "オープンレベル",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0418_0040",
+    "original": "レンタル／こうかん",
+    "translation": "レンタル／こうかん",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0418_0041",
+    "original": "[BD03,0000]キャッスルポイント",
+    "translation": "[BD03,0000]キャッスルポイント",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0418_0042",
+    "original": "[0101,0000]の　きろく",
+    "translation": "[0101,0000]の　きろく",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0418_0043",
+    "original": "[BD03,0000][0203,0000]かい",
+    "translation": "[BD03,0000][0203,0000]かい",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0418_0044",
+    "original": "[BD03,0000][0203,0000]ＣＰ",
+    "translation": "[BD03,0000][0203,0000]ＣＰ",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0418_0045",
+    "original": "[0203,0000]れんしょう",
+    "translation": "[0203,0000]れんしょう",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0418_0046",
+    "original": "[0203,0000]ゲーム　クリア",
+    "translation": "[0203,0000]ゲーム　クリア",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0418_0047",
+    "original": "ひろばゲームのかいすう",
+    "translation": "ひろばゲームのかいすう",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0418_0048",
+    "original": "広場ミニゲーム",
+    "translation": "広場ミニゲーム",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0418_0049",
+    "original": "[0203,0000]かい",
+    "translation": "[0203,0000]かい",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0418_0050",
+    "original": "[0100,0000]の　ともだちコード",
+    "translation": "[0100,0000]の　ともだちコード",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0418_0051",
+    "original": "[BD02]もどる",
+    "translation": "[BD02]もどる",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_common_0418_0052",
+    "original": "[BD02][0203,0001]　[0203,0002]　[0203,0003]",
+    "translation": "[BD02][0203,0001]　[0203,0002]　[0203,0003]",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_common_0418_0053",
+    "original": "ともだちコードを　教えあうと\nＷｉ－Ｆｉコネクションを　使って\n遠くの友達と\n対戦や　交換が　たのしめます",
+    "translation": "ともだちコードを　教えあうと\nＷｉ－Ｆｉコネクションを　使って\n遠くの友達と\n対戦や　交換が　たのしめます",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_common_0418_0054",
+    "original": "ともだちコードを　もらうには\n一度　Ｗｉ－Ｆｉコネクションに\n接続してください",
+    "translation": "ともだちコードを　もらうには\n一度　Ｗｉ－Ｆｉコネクションに\n接続してください",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_common_0418_0055",
+    "original": "[0203,0001]　[0203,0002]　[0203,0003]\n[0100,0000]を　登録します",
+    "translation": "[0203,0001]　[0203,0002]　[0203,0003]\n[0100,0000]を　登録します",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_common_0418_0056",
+    "original": "ともだちコードが　間違っています\n[0203,0001]　[0203,0002]　[0203,0003]",
+    "translation": "ともだちコードが　間違っています\n[0203,0001]　[0203,0002]　[0203,0003]",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_common_0418_0057",
+    "original": "[0100,0000]を　消します\n本当に　よろしいですか？",
+    "translation": "[0100,0000]を　消します\n本当に　よろしいですか？",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_common_0418_0058",
+    "original": "ともだちリストが　一杯です！",
+    "translation": "ともだちリストが　一杯です！",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_common_0418_0059",
+    "original": "同じ　ともだちコードが\n登録されていました",
+    "translation": "同じ　ともだちコードが\n登録されていました",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_common_0418_0060",
+    "original": "[0100,0000]の　ともだちコード\n[0203,0001]　[0203,0002]　[0203,0003]",
+    "translation": "[0100,0000]の　ともだちコード\n[0203,0001]　[0203,0002]　[0203,0003]",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_common_0418_0061",
+    "original": "ともだちコードをみる",
+    "translation": "ともだちコードをみる",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_common_0418_0062",
+    "original": "[0100,0000]さんを　ともだちてちょう　に\n登録しますか？",
+    "translation": "[0100,0000]さんを　ともだちてちょう　に\n登録しますか？",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_common_0418_0063",
+    "original": "ともだちリストが　一杯です！\nだれか　削除しますか？",
+    "translation": "ともだちリストが　一杯です！\nだれか　削除しますか？",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_common_0418_0064",
+    "original": "[0100,0000]さんの　登録を\nあきらめますか？",
+    "translation": "[0100,0000]さんの　登録を\nあきらめますか？",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_common_0418_0065",
+    "original": "[0100,0000]の　データを\n削除しますか？",
+    "translation": "[0100,0000]の　データを\n削除しますか？",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_common_0418_0066",
+    "original": "はい",
+    "translation": "はい",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_common_0418_0067",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_common_0418_0068",
+    "original": "[0100,0000]さんと　一緒に\nＷｉ－Ｆｉクラブへ　行ってください",
+    "translation": "[0100,0000]さんと　一緒に\nＷｉ－Ｆｉクラブへ　行ってください",
+    "index": 68
+  }
+]

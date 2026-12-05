@@ -1,0 +1,674 @@
+[
+  {
+    "key": "BW_messages_common_0187_0000",
+    "original": "名前",
+    "translation": "名前",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0187_0001",
+    "original": "　",
+    "translation": "　",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0187_0002",
+    "original": "性格",
+    "translation": "性格",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0187_0003",
+    "original": "図鑑",
+    "translation": "図鑑",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0187_0004",
+    "original": "おこづかい",
+    "translation": "おこづかい",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0187_0005",
+    "original": "ＩＤＮｏ．",
+    "translation": "ＩＤＮｏ．",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0187_0006",
+    "original": "プレイ時間",
+    "translation": "プレイ時間",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0187_0007",
+    "original": "冒険を　始めたとき",
+    "translation": "冒険を　始めたとき",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0187_0008",
+    "original": "初めての　殿堂入り",
+    "translation": "初めての　殿堂入り",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0187_0009",
+    "original": "通信回数",
+    "translation": "通信回数",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0187_0010",
+    "original": "通信対戦",
+    "translation": "通信対戦",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0187_0011",
+    "original": "通信対戦　勝ち",
+    "translation": "通信対戦　勝ち",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0187_0012",
+    "original": "通信対戦　負け",
+    "translation": "通信対戦　負け",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0187_0013",
+    "original": "通信交換",
+    "translation": "通信交換",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0187_0014",
+    "original": "飛び出してきた　ポケモンの数",
+    "translation": "飛び出してきた　ポケモンの数",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0187_0015",
+    "original": "トレーナーと　目が合った　回数",
+    "translation": "トレーナーと　目が合った　回数",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0187_0016",
+    "original": "すれ違った　人数",
+    "translation": "すれ違った　人数",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0187_0017",
+    "original": "フィーリングチェック",
+    "translation": "フィーリングチェック",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0187_0018",
+    "original": "使える　デルパワー",
+    "translation": "使える　デルパワー",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0187_0019",
+    "original": "ミュージカル　参加回数",
+    "translation": "ミュージカル　参加回数",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0187_0020",
+    "original": "ポケシフター　ハイスコア",
+    "translation": "ポケシフター　ハイスコア",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0187_0021",
+    "original": "バトル検定　ハイスコア",
+    "translation": "バトル検定　ハイスコア",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0187_0022",
+    "original": "バトル検定",
+    "translation": "バトル検定",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0187_0023",
+    "original": "：",
+    "translation": "：",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0187_0024",
+    "original": "－－－－年 －－月 －－日 －－時 －－分",
+    "translation": "－－－－年 －－月 －－日 －－時 －－分",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_common_0187_0025",
+    "original": "ーー：ーー",
+    "translation": "ーー：ーー",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_common_0187_0026",
+    "original": "もどる",
+    "translation": "もどる",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_common_0187_0027",
+    "original": "タッチで　めくる",
+    "translation": "タッチで　めくる",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_common_0187_0028",
+    "original": "サインを　かく",
+    "translation": "サインを　かく",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_common_0187_0029",
+    "original": "トレーナーカードに\nサインを　かきますか？",
+    "translation": "トレーナーカードに\nサインを　かきますか？",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_common_0187_0030",
+    "original": "いま　かかれている　サインは\n消えますが　よろしいですか？",
+    "translation": "いま　かかれている　サインは\n消えますが　よろしいですか？",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_common_0187_0031",
+    "original": "がんばりや",
+    "translation": "がんばりや",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_common_0187_0032",
+    "original": "さみしがり",
+    "translation": "さみしがり",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_common_0187_0033",
+    "original": "ゆうかん",
+    "translation": "ゆうかん",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_common_0187_0034",
+    "original": "いじっぱり",
+    "translation": "いじっぱり",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_common_0187_0035",
+    "original": "やんちゃ",
+    "translation": "やんちゃ",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_common_0187_0036",
+    "original": "ずぶとい",
+    "translation": "ずぶとい",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_common_0187_0037",
+    "original": "すなお",
+    "translation": "すなお",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_common_0187_0038",
+    "original": "のんき",
+    "translation": "のんき",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_common_0187_0039",
+    "original": "わんぱく",
+    "translation": "わんぱく",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_common_0187_0040",
+    "original": "のうてんき",
+    "translation": "のうてんき",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_common_0187_0041",
+    "original": "おくびょう",
+    "translation": "おくびょう",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_common_0187_0042",
+    "original": "せっかち",
+    "translation": "せっかち",
+    "index": 42
+  },
+  {
+    "key": "BW_messages_common_0187_0043",
+    "original": "まじめ",
+    "translation": "まじめ",
+    "index": 43
+  },
+  {
+    "key": "BW_messages_common_0187_0044",
+    "original": "ようき",
+    "translation": "ようき",
+    "index": 44
+  },
+  {
+    "key": "BW_messages_common_0187_0045",
+    "original": "むじゃき",
+    "translation": "むじゃき",
+    "index": 45
+  },
+  {
+    "key": "BW_messages_common_0187_0046",
+    "original": "ひかえめ",
+    "translation": "ひかえめ",
+    "index": 46
+  },
+  {
+    "key": "BW_messages_common_0187_0047",
+    "original": "おっとり",
+    "translation": "おっとり",
+    "index": 47
+  },
+  {
+    "key": "BW_messages_common_0187_0048",
+    "original": "れいせい",
+    "translation": "れいせい",
+    "index": 48
+  },
+  {
+    "key": "BW_messages_common_0187_0049",
+    "original": "てれや",
+    "translation": "てれや",
+    "index": 49
+  },
+  {
+    "key": "BW_messages_common_0187_0050",
+    "original": "うっかり",
+    "translation": "うっかり",
+    "index": 50
+  },
+  {
+    "key": "BW_messages_common_0187_0051",
+    "original": "おだやか",
+    "translation": "おだやか",
+    "index": 51
+  },
+  {
+    "key": "BW_messages_common_0187_0052",
+    "original": "おとなしい",
+    "translation": "おとなしい",
+    "index": 52
+  },
+  {
+    "key": "BW_messages_common_0187_0053",
+    "original": "なまいき",
+    "translation": "なまいき",
+    "index": 53
+  },
+  {
+    "key": "BW_messages_common_0187_0054",
+    "original": "しんちょう",
+    "translation": "しんちょう",
+    "index": 54
+  },
+  {
+    "key": "BW_messages_common_0187_0055",
+    "original": "きまぐれ",
+    "translation": "きまぐれ",
+    "index": 55
+  },
+  {
+    "key": "BW_messages_common_0187_0056",
+    "original": "[0204,0000]",
+    "translation": "[0204,0000]",
+    "index": 56
+  },
+  {
+    "key": "BW_messages_common_0187_0057",
+    "original": "[0206,0000]円",
+    "translation": "[0206,0000]円",
+    "index": 57
+  },
+  {
+    "key": "BW_messages_common_0187_0058",
+    "original": "[0203,0000]年 [0201,0001]月 [0201,0002]日",
+    "translation": "[0203,0000]年 [0201,0001]月 [0201,0002]日",
+    "index": 58
+  },
+  {
+    "key": "BW_messages_common_0187_0059",
+    "original": "[0203,0000]年 [0201,0001]月 [0201,0002]日 [0201,0003]時 [0201,0004]分",
+    "translation": "[0203,0000]年 [0201,0001]月 [0201,0002]日 [0201,0003]時 [0201,0004]分",
+    "index": 59
+  },
+  {
+    "key": "BW_messages_common_0187_0060",
+    "original": "[0202,0000]匹",
+    "translation": "[0202,0000]匹",
+    "index": 60
+  },
+  {
+    "key": "BW_messages_common_0187_0061",
+    "original": "サンヨウシティ　ジムリーダー\nポッド　コーン　デント",
+    "translation": "サンヨウシティ　ジムリーダー\nポッド　コーン　デント",
+    "index": 61
+  },
+  {
+    "key": "BW_messages_common_0187_0062",
+    "original": "トライアル　トライアングル",
+    "translation": "トライアル　トライアングル",
+    "index": 62
+  },
+  {
+    "key": "BW_messages_common_0187_0063",
+    "original": "ポケモン勝負の　基本は\nタイプ相性！　これ　大事！",
+    "translation": "ポケモン勝負の　基本は\nタイプ相性！　これ　大事！",
+    "index": 63
+  },
+  {
+    "key": "BW_messages_common_0187_0064",
+    "original": "シッポウシティ　ジムリーダー\nアロエ",
+    "translation": "シッポウシティ　ジムリーダー\nアロエ",
+    "index": 64
+  },
+  {
+    "key": "BW_messages_common_0187_0065",
+    "original": "ナチュラル　ボーン　ママ",
+    "translation": "ナチュラル　ボーン　ママ",
+    "index": 65
+  },
+  {
+    "key": "BW_messages_common_0187_0066",
+    "original": "好奇心は　人生の　スパイス\n無くすと　味気なく　なっちゃうよ！",
+    "translation": "好奇心は　人生の　スパイス\n無くすと　味気なく　なっちゃうよ！",
+    "index": 66
+  },
+  {
+    "key": "BW_messages_common_0187_0067",
+    "original": "ヒウンシティ　ジムリーダー\nアーティ",
+    "translation": "ヒウンシティ　ジムリーダー\nアーティ",
+    "index": 67
+  },
+  {
+    "key": "BW_messages_common_0187_0068",
+    "original": "モスト　インセクト　アーティスト",
+    "translation": "モスト　インセクト　アーティスト",
+    "index": 68
+  },
+  {
+    "key": "BW_messages_common_0187_0069",
+    "original": "あー　そーだねー　キミ\nむしポケモン　使いなよ",
+    "translation": "あー　そーだねー　キミ\nむしポケモン　使いなよ",
+    "index": 69
+  },
+  {
+    "key": "BW_messages_common_0187_0070",
+    "original": "ライモンシティ　ジムリーダー\nカミツレ",
+    "translation": "ライモンシティ　ジムリーダー\nカミツレ",
+    "index": 70
+  },
+  {
+    "key": "BW_messages_common_0187_0071",
+    "original": "シャイニング　ビューティ",
+    "translation": "シャイニング　ビューティ",
+    "index": 71
+  },
+  {
+    "key": "BW_messages_common_0187_0072",
+    "original": "あなたが　これからも　周りを\n輝かせる　人で　ありますように",
+    "translation": "あなたが　これからも　周りを\n輝かせる　人で　ありますように",
+    "index": 72
+  },
+  {
+    "key": "BW_messages_common_0187_0073",
+    "original": "ホドモエシティ　ジムリーダー\nヤーコン",
+    "translation": "ホドモエシティ　ジムリーダー\nヤーコン",
+    "index": 73
+  },
+  {
+    "key": "BW_messages_common_0187_0074",
+    "original": "アンダーグラウンド　ボス",
+    "translation": "アンダーグラウンド　ボス",
+    "index": 74
+  },
+  {
+    "key": "BW_messages_common_0187_0075",
+    "original": "いつだって　自分と　ポケモンには\n正直に　生きていたいよな",
+    "translation": "いつだって　自分と　ポケモンには\n正直に　生きていたいよな",
+    "index": 75
+  },
+  {
+    "key": "BW_messages_common_0187_0076",
+    "original": "フキヨセシティ　ジムリーダー\nフウロ",
+    "translation": "フキヨセシティ　ジムリーダー\nフウロ",
+    "index": 76
+  },
+  {
+    "key": "BW_messages_common_0187_0077",
+    "original": "大空の　ぶっとびガール",
+    "translation": "大空の　ぶっとびガール",
+    "index": 77
+  },
+  {
+    "key": "BW_messages_common_0187_0078",
+    "original": "キミが　見てる　空の下\nみんなが　笑ってるんだよ！",
+    "translation": "キミが　見てる　空の下\nみんなが　笑ってるんだよ！",
+    "index": 78
+  },
+  {
+    "key": "BW_messages_common_0187_0079",
+    "original": "セッカシティ　ジムリーダー\nハチク",
+    "translation": "セッカシティ　ジムリーダー\nハチク",
+    "index": 79
+  },
+  {
+    "key": "BW_messages_common_0187_0080",
+    "original": "アイス　マスク",
+    "translation": "アイス　マスク",
+    "index": 80
+  },
+  {
+    "key": "BW_messages_common_0187_0081",
+    "original": "熱いだけでなく　冷たいだけでなく\n２つを　自在に　コントロールせよ",
+    "translation": "熱いだけでなく　冷たいだけでなく\n２つを　自在に　コントロールせよ",
+    "index": 81
+  },
+  {
+    "key": "BW_messages_common_0187_0082",
+    "original": "ソウリュウシティ　ジムリーダー\nシャガ",
+    "translation": "ソウリュウシティ　ジムリーダー\nシャガ",
+    "index": 82
+  },
+  {
+    "key": "BW_messages_common_0187_0083",
+    "original": "スパルタン　メイヤー",
+    "translation": "スパルタン　メイヤー",
+    "index": 83
+  },
+  {
+    "key": "BW_messages_common_0187_0084",
+    "original": "まっすぐな　心の　トレーナーよ\nそのまま　たくましくなれ！",
+    "translation": "まっすぐな　心の　トレーナーよ\nそのまま　たくましくなれ！",
+    "index": 84
+  },
+  {
+    "key": "BW_messages_common_0187_0085",
+    "original": "ソウリュウシティ　ジムリーダー\nアイリス",
+    "translation": "ソウリュウシティ　ジムリーダー\nアイリス",
+    "index": 85
+  },
+  {
+    "key": "BW_messages_common_0187_0086",
+    "original": "竜の心を　知る　娘",
+    "translation": "竜の心を　知る　娘",
+    "index": 86
+  },
+  {
+    "key": "BW_messages_common_0187_0087",
+    "original": "アイリスねー！　とっても　つよかった\nきみのこと　ぜったいに　わすれない！",
+    "translation": "アイリスねー！　とっても　つよかった\nきみのこと　ぜったいに　わすれない！",
+    "index": 87
+  },
+  {
+    "key": "BW_messages_common_0187_0088",
+    "original": "トライバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　獲得",
+    "translation": "トライバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　獲得",
+    "index": 88
+  },
+  {
+    "key": "BW_messages_common_0187_0089",
+    "original": "人からもらった　レベル２０までの\nポケモンが　いうことをきいてくれる",
+    "translation": "人からもらった　レベル２０までの\nポケモンが　いうことをきいてくれる",
+    "index": 89
+  },
+  {
+    "key": "BW_messages_common_0187_0090",
+    "original": "",
+    "translation": "",
+    "index": 90
+  },
+  {
+    "key": "BW_messages_common_0187_0091",
+    "original": "ベーシックバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　獲得",
+    "translation": "ベーシックバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　獲得",
+    "index": 91
+  },
+  {
+    "key": "BW_messages_common_0187_0092",
+    "original": "人からもらった　レベル３０までの\nポケモンが　いうことをきいてくれる",
+    "translation": "人からもらった　レベル３０までの\nポケモンが　いうことをきいてくれる",
+    "index": 92
+  },
+  {
+    "key": "BW_messages_common_0187_0093",
+    "original": "",
+    "translation": "",
+    "index": 93
+  },
+  {
+    "key": "BW_messages_common_0187_0094",
+    "original": "ビートルバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　獲得",
+    "translation": "ビートルバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　獲得",
+    "index": 94
+  },
+  {
+    "key": "BW_messages_common_0187_0095",
+    "original": "人からもらった　レベル４０までの\nポケモンが　いうことをきいてくれる",
+    "translation": "人からもらった　レベル４０までの\nポケモンが　いうことをきいてくれる",
+    "index": 95
+  },
+  {
+    "key": "BW_messages_common_0187_0096",
+    "original": "",
+    "translation": "",
+    "index": 96
+  },
+  {
+    "key": "BW_messages_common_0187_0097",
+    "original": "ボルトバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　獲得",
+    "translation": "ボルトバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　獲得",
+    "index": 97
+  },
+  {
+    "key": "BW_messages_common_0187_0098",
+    "original": "人からもらった　レベル５０までの\nポケモンが　いうことをきいてくれる",
+    "translation": "人からもらった　レベル５０までの\nポケモンが　いうことをきいてくれる",
+    "index": 98
+  },
+  {
+    "key": "BW_messages_common_0187_0099",
+    "original": "",
+    "translation": "",
+    "index": 99
+  },
+  {
+    "key": "BW_messages_common_0187_0100",
+    "original": "クエイクバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　獲得",
+    "translation": "クエイクバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　獲得",
+    "index": 100
+  },
+  {
+    "key": "BW_messages_common_0187_0101",
+    "original": "人からもらった　レベル６０までの\nポケモンが　いうことをきいてくれる",
+    "translation": "人からもらった　レベル６０までの\nポケモンが　いうことをきいてくれる",
+    "index": 101
+  },
+  {
+    "key": "BW_messages_common_0187_0102",
+    "original": "",
+    "translation": "",
+    "index": 102
+  },
+  {
+    "key": "BW_messages_common_0187_0103",
+    "original": "ジェットバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　獲得",
+    "translation": "ジェットバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　獲得",
+    "index": 103
+  },
+  {
+    "key": "BW_messages_common_0187_0104",
+    "original": "人からもらった　レベル７０までの\nポケモンが　いうことをきいてくれる",
+    "translation": "人からもらった　レベル７０までの\nポケモンが　いうことをきいてくれる",
+    "index": 104
+  },
+  {
+    "key": "BW_messages_common_0187_0105",
+    "original": "",
+    "translation": "",
+    "index": 105
+  },
+  {
+    "key": "BW_messages_common_0187_0106",
+    "original": "アイシクルバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　獲得",
+    "translation": "アイシクルバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　獲得",
+    "index": 106
+  },
+  {
+    "key": "BW_messages_common_0187_0107",
+    "original": "人からもらった　レベル８０までの\nポケモンが　いうことをきいてくれる",
+    "translation": "人からもらった　レベル８０までの\nポケモンが　いうことをきいてくれる",
+    "index": 107
+  },
+  {
+    "key": "BW_messages_common_0187_0108",
+    "original": "",
+    "translation": "",
+    "index": 108
+  },
+  {
+    "key": "BW_messages_common_0187_0109",
+    "original": "レジェンドバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　獲得",
+    "translation": "レジェンドバッジ\n[0203,0000]年[0201,0001]月[0201,0002]日　獲得",
+    "index": 109
+  },
+  {
+    "key": "BW_messages_common_0187_0110",
+    "original": "人からもらった　すべての\nポケモンが　いうことをきいてくれる",
+    "translation": "人からもらった　すべての\nポケモンが　いうことをきいてくれる",
+    "index": 110
+  },
+  {
+    "key": "BW_messages_common_0187_0111",
+    "original": "",
+    "translation": "",
+    "index": 111
+  }
+]
