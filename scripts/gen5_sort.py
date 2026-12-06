@@ -1,8 +1,9 @@
 import struct
 
 from gen5_common import original_path, read_bytes, read_json, write_bytes
-
 from ndspy import code
+
+SORT_OVERLAYS = {"BW": {110, 119, 135, 186, 210}, "B2W2": {142, 185, 194, 214, 255, 271, 300}}
 
 
 def build_sort(game: str):
@@ -12,7 +13,7 @@ def build_sort(game: str):
   overlays = code.loadOverlayTable(
     read_bytes(original_path(group, game, "overarm9.bin")),
     lambda index, file_id: read_bytes(original_path(group, game, f"overlay/overlay_{index:04}.bin")),
-    {110, 119, 135, 186, 210} if group == "BW" else {142, 185, 194, 214, 255, 271, 300},
+    SORT_OVERLAYS[group],
   )
   for index, patches in tables["layouts"].items():
     for offset, data in patches.items():

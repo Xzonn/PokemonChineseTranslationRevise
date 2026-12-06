@@ -6,7 +6,9 @@ TEXT_ARCHIVES = {"a/0/0/2": "messages_common", "a/0/0/3": "messages_script"}
 EMBEDDED_TEXTS = {f"a/1/1/{index}": 1 for index in range(2, 6)}
 
 
-def write_bytes(path: str, data: bytes):
+def write_bytes(path: str, data: bytes, *, if_changed: bool = False):
+  if if_changed and os.path.isfile(path) and read_bytes(path) == data:
+    return
   os.makedirs(os.path.dirname(path), exist_ok=True)
   with open(path, "wb") as writer:
     writer.write(data)

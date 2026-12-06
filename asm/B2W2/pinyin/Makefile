@@ -34,10 +34,14 @@ PINYIN_DIR := ../../pinyin_keyboard/overlay
 
 CFLAGS := -mthumb -mthumb-interwork -march=armv5te -mtune=arm946e-s -Os \
   -ffreestanding -fno-builtin -fno-unwind-tables -fno-asynchronous-unwind-tables \
-  -fno-stack-protector -Wall -Werror \
+  -fno-stack-protector -Wall -Werror -MMD -MP \
   -I"$(DEVKITARM)/../libnds/include" -I"$(DEVKITARM)/../calico/include" -I$(PINYIN_DIR)/include -D$(GAME)
 OBJECTS := $(BUILD_DIR)/native_pinyin.o $(BUILD_DIR)/native_namein.o $(BUILD_DIR)/font_runtime.o $(BUILD_DIR)/hooks.o $(BUILD_DIR)/imports.o $(BUILD_DIR)/ap.o
 PATCH_OBJECTS := $(BUILD_DIR)/font.o $(BUILD_DIR)/patches.o $(BUILD_DIR)/sort_patches.o
+
+$(OBJECTS) $(PATCH_OBJECTS): $(SOURCE_DIR)/Makefile
+
+-include $(wildcard $(BUILD_DIR)/*.d)
 
 .PHONY: all
 all: $(BUILD_DIR)/module.bin $(BUILD_DIR)/module.sym $(BUILD_DIR)/patches.elf

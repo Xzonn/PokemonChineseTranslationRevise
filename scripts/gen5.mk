@@ -1,0 +1,82 @@
+gen5_games := $(sort $(filter B W B2 W2,$(MAKECMDGOALS)) $(if $(filter BW,$(MAKECMDGOALS)),B W) $(if $(filter B2W2,$(MAKECMDGOALS)),B2 W2) $(patsubst out/Patch-%.xzp,%,$(filter out/Patch-%.xzp,$(MAKECMDGOALS))) $(foreach gen5_game,B W B2 W2,$(if $(filter out/$(gen5_game)/% temp/gen5/$(gen5_game)/%,$(MAKECMDGOALS)),$(gen5_game))))
+ifeq ($(strip $(MAKECMDGOALS)),)
+gen5_games := B W B2 W2
+endif
+ifneq ($(filter all gen5,$(MAKECMDGOALS)),)
+gen5_games := B W B2 W2
+endif
+
+gen5_common := scripts/gen5_build.py scripts/gen5_common.py requirements.txt scripts/gen5.mk
+gen5_original = $(firstword $(wildcard original_files/$(2)/$(1)/$(3)) original_files/$(2)/$(3))
+gen5_overlays_BW := 0021 0070 0094 0097 0110 0119 0122 0123 0135 0170 0186 0194 0208 0210
+gen5_overlays_B2W2 := 0036 0142 0168 0171 0185 0194 0198 0199 0214 0255 0271 0280 0298 0300
+gen5_kana_BW := a/1/1/9
+gen5_kana_B2W2 := a/1/2/0
+
+ifneq ($(strip $(gen5_games)),)
+ifeq ($(origin XZ_PATCH_VERSION),undefined)
+XZ_PATCH_VERSION := $(shell git rev-parse HEAD)
+ifneq ($(.SHELLSTATUS),0)
+$(error Failed to read Git version)
+endif
+endif
+export XZ_PATCH_VERSION
+
+gen5_font_inputs := $(shell "$(PYTHON)" scripts/gen5_build.py font-inputs B)
+ifneq ($(.SHELLSTATUS),0)
+$(error Failed to read font inputs)
+endif
+endif
+
+.PHONY: gen5 BW B2W2 B W B2 W2 gen5-check-version gen5-check-compile
+gen5: BW B2W2
+BW: out/Patch-B.xzp out/Patch-W.xzp
+B2W2: out/Patch-B2.xzp out/Patch-W2.xzp
+B W B2 W2: %: out/Patch-%.xzp
+
+define GEN5_RULES
+gen5_resource_inputs_$(1) := $$(shell "$$(PYTHON)" scripts/gen5_build.py inputs $(1))
+ifneq ($$(.SHELLSTATUS),0)
+$$(error Failed to read $(1) resource inputs)
+endif
+gen5_resources_$(1) := $$(shell "$$(PYTHON)" scripts/gen5_build.py outputs $(1))
+ifneq ($$(.SHELLSTATUS),0)
+$$(error Failed to read $(1) resource outputs)
+endif
+gen5_original_dirs_$(1) := $$(shell /usr/bin/find original_files/$(2) -type d)
+gen5_data_$(1) := $$(addprefix asm/$(2)/pinyin/build/$(1)/,pinyin_table.data hiragana.data katakana.data $(if $(filter BW,$(2)),items.data))
+gen5_compiled_$(1) := $$(addprefix asm/$(2)/pinyin/build/$(1)/,module.bin module.sym module.elf patches.elf)
+gen5_binaries_$(1) := out/$(1)/arm9.bin out/$(1)/overarm9.bin $$(addprefix out/$(1)/overlay/overlay_,$$(addsuffix .bin,$$(gen5_overlays_$(2))))
+
+out/$(1)/metadata.json: $(call gen5_original,$(1),$(2),metadata.json) $$(gen5_common) gen5-check-version
+	"$$(PYTHON)" scripts/gen5_build.py metadata $(1)
+
+temp/gen5/$(1)/resources.stamp: $$(gen5_resource_inputs_$(1)) $$(gen5_common)
+	"$$(PYTHON)" scripts/gen5_build.py resources $(1)
+
+$$(gen5_resources_$(1)): | temp/gen5/$(1)/resources.stamp
+	"$$(PYTHON)" scripts/gen5_build.py resources $(1)
+
+out/$(1)/data/a/0/2/3: $(call gen5_original,$(1),$(2),data/a/0/2/3) $$(gen5_original_dirs_$(1)) $$(gen5_font_inputs) files/CharTable.txt files/fonts/Zfull-GB.ttf scripts/gen5_font.py scripts/helper.py $$(gen5_common)
+	"$$(PYTHON)" scripts/gen5_build.py archive $(1) a/0/2/3
+
+out/$(1)/banner.bin: $(call gen5_original,$(1),$(2),banner.bin) $$(gen5_original_dirs_$(1)) out/$(1)/metadata.json $$(gen5_common)
+	"$$(PYTHON)" scripts/gen5_build.py banner $(1)
+
+temp/gen5/$(1)/pinyin-data.stamp: out/$(1)/data/a/0/2/3 $(call gen5_original,$(1),$(2),data/$(gen5_kana_$(2))) $$(gen5_original_dirs_$(1)) files/pinyin.txt $(if $(filter BW,$(2)),files/BW/sort.json) scripts/gen5_pinyin.py scripts/create_pinyin_table.py scripts/helper.py $$(gen5_common)
+	"$$(PYTHON)" scripts/gen5_build.py pinyin-data $(1)
+
+$$(gen5_data_$(1)): | temp/gen5/$(1)/pinyin-data.stamp
+	"$$(PYTHON)" scripts/gen5_build.py pinyin-data $(1)
+
+$$(gen5_compiled_$(1)) &: gen5-check-compile | $$(gen5_data_$(1))
+	$$(MAKE) --no-print-directory -C asm/$(2)/pinyin GAME=$(1)
+
+$$(gen5_binaries_$(1)) &: $(call gen5_original,$(1),$(2),arm9.bin) $(call gen5_original,$(1),$(2),overarm9.bin) $(foreach index,$(gen5_overlays_$(2)),$(call gen5_original,$(1),$(2),overlay/overlay_$(index).bin)) $$(gen5_original_dirs_$(1)) files/$(2)/sort.json scripts/gen5_pinyin.py scripts/gen5_sort.py $$(gen5_compiled_$(1)) $$(gen5_common)
+	"$$(PYTHON)" scripts/gen5_build.py binaries $(1)
+
+out/Patch-$(1).xzp: temp/gen5/$(1)/resources.stamp $$(gen5_resources_$(1)) out/$(1)/data/a/0/2/3 out/$(1)/metadata.json out/$(1)/banner.bin $$(gen5_binaries_$(1)) scripts/gen5.mk
+	"$$(PYTHON)" scripts/gen5_build.py package $(1)
+endef
+
+$(foreach gen5_game,$(gen5_games),$(eval $(call GEN5_RULES,$(gen5_game),$(if $(filter B W,$(gen5_game)),BW,B2W2))))

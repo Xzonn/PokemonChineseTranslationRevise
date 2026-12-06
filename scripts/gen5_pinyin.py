@@ -1,6 +1,5 @@
 import os
 import struct
-import subprocess
 
 from create_pinyin_table import create_binary_pinyin_table, read_pinyin_table
 from elftools.elf.elffile import ELFFile
@@ -10,7 +9,7 @@ from ndspy.narc import NARC
 from ndspy.nftr import NFTR
 
 
-def build_pinyin(game: str):
+def create_pinyin_data(game: str):
   group = "BW" if game in {"B", "W"} else "B2W2"
   build = f"asm/{group}/pinyin/build/{game}"
   os.makedirs(build, exist_ok=True)
@@ -20,23 +19,18 @@ def build_pinyin(game: str):
     key: "".join(character for character in characters if character in mapping)
     for key, characters in read_pinyin_table("files/pinyin.txt").items()
   }
-  create_binary_pinyin_table(table, f"{build}/pinyin_table.data", mapping)
+  create_binary_pinyin_table(table, f"{build}/pinyin_table.data", mapping, if_changed=True)
   kana_path = "a/1/1/9" if group == "BW" else "a/1/2/0"
   kana = NARC(read_bytes(original_path(group, game, f"data/{kana_path}")))
-  write_bytes(f"{build}/hiragana.data", kana.files[0])
-  write_bytes(f"{build}/katakana.data", kana.files[1])
+  write_bytes(f"{build}/hiragana.data", kana.files[0], if_changed=True)
+  write_bytes(f"{build}/katakana.data", kana.files[1], if_changed=True)
   if group == "BW":
     ranks = read_json("files/BW/sort.json")["items"]
-    write_bytes(f"{build}/items.data", struct.pack(f"<{len(ranks)}H", *ranks))
-  subprocess.run(["make", "-C", f"asm/{group}/pinyin", f"GAME={game}"], check=True)
-  with open(f"{build}/module.sym", "r", -1, "utf8") as reader:
-    symbols = {name: int(value, 16) for value, kind, name in (line.split() for line in reader.read().splitlines())}
-  module = read_bytes(f"{build}/module.bin")
-  address = {"B": 0x02213B80, "W": 0x02213BA0, "B2": 0x021FCA20, "W2": 0x021FCA40}[game]
-  arena = (address + symbols["__size__"] + 31) & ~31
+    write_bytes(f"{build}/items.data", struct.pack(f"<{len(ranks)}H", *ranks), if_changed=True)
 
-  original_table = read_bytes(original_path(group, game, "overarm9.bin"))
-  indices = (
+
+def overlay_indices(group: str):
+  return (
     {
       "field": 21,
       "pc": 170,
@@ -66,6 +60,18 @@ def build_pinyin(game: str):
       "gauge": 168,
     }
   )
+
+
+def build_pinyin(game: str):
+  group = "BW" if game in {"B", "W"} else "B2W2"
+  build = f"asm/{group}/pinyin/build/{game}"
+  with open(f"{build}/module.sym", "r", -1, "utf8") as reader:
+    symbols = {name: int(value, 16) for value, kind, name in (line.split() for line in reader.read().splitlines())}
+  module = read_bytes(f"{build}/module.bin")
+  address = {"B": 0x02213B80, "W": 0x02213BA0, "B2": 0x021FCA20, "W2": 0x021FCA40}[game]
+  arena = (address + symbols["__size__"] + 31) & ~31
+  original_table = read_bytes(original_path(group, game, "overarm9.bin"))
+  indices = overlay_indices(group)
   sorted_indices = {119, 135, 210} if group == "BW" else {194, 214, 255, 300}
   output = f"out/{game}"
   overlays = code.loadOverlayTable(
