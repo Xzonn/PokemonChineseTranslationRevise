@@ -22,6 +22,7 @@ from gen5_common import (
 from gen5_download import DOWNLOAD_FILES, DOWNLOAD_OVERLAYS, build_download
 from gen5_font import create_font, read_characters
 from gen5_image import import_images, read_image_config
+from gen5_memory_link import LINK_FILES, build_memory_link
 from gen5_pinyin import build_pinyin, create_pinyin_data, overlay_indices
 from gen5_pokewood import import_text as import_pokewood_text
 from gen5_sort import SORT_OVERLAYS, build_pms_messages, build_sort
@@ -277,6 +278,9 @@ def import_resources(group: str, game: str):
     ):
       write_bytes(target, read_bytes(source))
   indices = set(overlay_indices(group).values()) | SORT_OVERLAYS[group] | {DOWNLOAD_OVERLAYS[group]}
+  if group == "BW":
+    indices.update((88, 237, 238, 239))
+    outputs.update(f"{output}/data/dl_rom/{name}" for name in LINK_FILES)
   expected = outputs | {
     f"{output}/arm9.bin",
     f"{output}/overarm9.bin",
@@ -354,5 +358,7 @@ if __name__ == "__main__":
     build_sort(game)
     build_pinyin(game)
     build_download(game)
+    if group == "BW":
+      build_memory_link(game, import_text)
   else:
     package_game(game)

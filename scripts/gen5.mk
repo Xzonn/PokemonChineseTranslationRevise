@@ -8,7 +8,7 @@ endif
 
 gen5_common := scripts/gen5_build.py scripts/gen5_common.py scripts/gen5_download.py requirements.txt scripts/gen5.mk
 gen5_original = $(firstword $(wildcard original_files/$(2)/$(1)/$(3)) original_files/$(2)/$(3))
-gen5_overlays_BW := 0021 0070 0094 0097 0107 0110 0119 0122 0123 0135 0170 0186 0194 0208 0210
+gen5_overlays_BW := 0021 0070 0088 0094 0097 0107 0110 0119 0122 0123 0135 0170 0186 0194 0208 0210
 gen5_overlays_B2W2 := 0036 0142 0168 0171 0181 0185 0194 0198 0199 0214 0255 0271 0280 0298 0300
 gen5_kana_BW := a/1/1/9
 gen5_kana_B2W2 := a/1/2/0
@@ -48,6 +48,13 @@ gen5_data_$(1) := $$(addprefix asm/$(2)/pinyin/build/$(1)/,pinyin_table.data hir
 gen5_compiled_$(1) := $$(addprefix asm/$(2)/pinyin/build/$(1)/,module.bin module.sym module.elf patches.elf)
 gen5_download_$(1) := $$(addprefix asm/download_play/build/$(1)/,module.bin module.sym module.elf)
 gen5_binaries_$(1) := out/$(1)/arm9.bin out/$(1)/overarm9.bin $$(addprefix out/$(1)/overlay/overlay_,$$(addsuffix .bin,$$(gen5_overlays_$(2)))) $$(addprefix out/$(1)/data/dl_rom/,child_r.srl child2_r.srl station.srl demomenu)
+ifeq ($(2),BW)
+gen5_binaries_$(1) += $$(addprefix out/$(1)/overlay/overlay_,0237.bin 0238.bin 0239.bin) out/$(1)/data/dl_rom/receiver.dat $$(addprefix out/$(1)/data/dl_rom/link,$$(addsuffix .narc,00 01 02 03 04 05 06 07 08 09 10 11 12 13 14))
+gen5_link_$(1) := $$(addprefix asm/BW/memory_link/build/$(1)/,menu.elf application.elf)
+$$(gen5_link_$(1)) &: gen5-check-compile
+	$$(MAKE) --no-print-directory -C asm/BW/memory_link GAME=$(1)
+$$(gen5_binaries_$(1)): $$(gen5_link_$(1)) scripts/gen5_memory_link.py scripts/gen5_receiver.py $$(wildcard asm/BW/memory_link/*.json original_files/BW/receiver/*.bin) original_files/B2W2/data/dl_rom/child2_r.srl texts/B2W2/messages_common_list.txt texts/B2W2/zh_Hans/messages_common/0076.json texts/B2W2/zh_Hans/messages_common/0090.json texts/BW/zh_Hans/messages_common/net_err.json texts/BW/zh_Hans/messages_common/backup_err.json
+endif
 
 out/$(1)/metadata.json: $(call gen5_original,$(1),$(2),metadata.json) $$(gen5_common) gen5-check-version
 	"$$(PYTHON)" scripts/gen5_build.py metadata $(1)

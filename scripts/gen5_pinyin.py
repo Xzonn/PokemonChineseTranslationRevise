@@ -101,6 +101,8 @@ def build_pinyin(game: str):
   table_start = {"B": 0xA6520, "W": 0xA6540, "B2": 0x9A5A0, "W2": 0x9A5C0}[game]
   ram_address = struct.unpack_from("<I", original, 0xFB0)[0] - table_start
   arm9 = bytearray(original[:table_start])
+  if group == "BW":
+    struct.pack_into("<I", arm9, {"B": 0x74DB4, "W": 0x74DCC}[game], 240)
   with open(f"{build}/patches.elf", "rb") as reader:
     for section in ELFFile(reader).iter_sections():
       if section.name.startswith(".arm9_patch_"):
