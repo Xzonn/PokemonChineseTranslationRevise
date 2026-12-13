@@ -1,5 +1,6 @@
 SECTIONS
 {
+    .arm9_patch_error_string ErrorStringPatch : { *(.arm9_patch_error_string) }
     .arm9_patch_font_mapping FontMappingPatch : { *(.arm9_patch_font_mapping) }
     .arm9_patch_font_free FontMappingFreePatch : { *(.arm9_patch_font_free) }
     .arm9_patch_font_cache FontCachePatch : { *(.arm9_patch_font_cache) }
@@ -12,6 +13,9 @@ SECTIONS
     .dex_patch_size DexBase + 0x82E : { *(.dex_patch_size) }
     .trainer_patch_count TrainerBase + 0x413E : { *(.trainer_patch_count) }
 #if defined(B) || defined(W)
+    .wireless_patch_caster_position WirelessBase + 0x1560 : { *(.wireless_patch_caster_position) }
+    .gsync_patch_label_left GsyncBase + 0x6760 : { *(.gsync_patch_label_left) }
+    .field_patch_feeling_position FieldBase + 0x559A4 : { *(.field_patch_feeling_position) }
     .gauge_patch_base GaugeBase + 0x110AE : { *(.gauge_patch_base) }
     .gauge_patch_hp GaugeBase + 0x110E0 : { *(.gauge_patch_hp) }
     .gauge_patch_damage GaugeBase + 0x11192 : { *(.gauge_patch_damage) }
@@ -38,6 +42,18 @@ SECTIONS
     .search_patch_count_second SearchBase + 0xD45C : { *(.search_patch_count_second) }
     .country_patch_group CountryBase + 0x578E : { *(.country_patch_group) }
 #else
+    .wireless_patch_caster_position WirelessBase + 0x1580 : { *(.wireless_patch_caster_position) }
+    .gsync_patch_label_left GsyncBase + 0x6980 : { *(.gsync_patch_label_left) }
+    .field_patch_feeling_position FieldBase + 0x554A4 : { *(.field_patch_feeling_position) }
+    .pc_patch_filter_cursor_pokemon PcBase + 0x18E7C : { *(.pc_patch_filter_cursor_pokemon) }
+    .pc_patch_filter_cursor_ability PcBase + 0x19818 : { *(.pc_patch_filter_cursor_ability) }
+    .pc_patch_filter_back_pokemon PcBase + 0x195B6 : { *(.pc_patch_filter_back_pokemon) }
+    .pc_patch_filter_back_ability PcBase + 0x19F3A : { *(.pc_patch_filter_back_ability) }
+    .pc_patch_filter_count_pokemon PcBase + 0x1AFCE : { *(.pc_patch_filter_count_pokemon) }
+    .pc_patch_filter_count_ability PcBase + 0x1B020 : { *(.pc_patch_filter_count_ability) }
+    .pc_patch_filter_labels PcBase + 0x1B2DC : { *(.pc_patch_filter_labels) }
+    .pc_patch_filter_select_pokemon PcBase + 0x190D6 : { *(.pc_patch_filter_select_pokemon) }
+    .pc_patch_filter_select_ability PcBase + 0x19A76 : { *(.pc_patch_filter_select_ability) }
     .gauge_patch_priority GaugeBase + 0x12874 : { *(.gauge_patch_priority) }
     .field_patch_comm_size FieldBase + 0xF33E : { *(.field_patch_comm_size) }
     .gsync_patch_font_create GsyncBase + 0x618 : { *(.gsync_patch_font_create) }

@@ -101,6 +101,7 @@ def create_font(original: bytes, characters: list[str], index: int) -> bytes:
   mapping = font.mappingBlocks[-1].characterToGlyph
   slots = [glyph for code, glyph in mapping.items() if 0x4E00 <= code < 0xE000]
   mapping = {code: glyph for code, glyph in mapping.items() if not 0x4E00 <= code < 0xE000}
+  mapping[0x2014] = font.characterMap[0x2015]
   widths = font.widthBlocks[0].widths
   for offset, character in enumerate(characters):
     if offset < len(slots):
@@ -111,7 +112,7 @@ def create_font(original: bytes, characters: list[str], index: int) -> bytes:
       widths.append(CharacterWidth())
     mapping[ord(character)] = glyph_index
     set_character(font.glyphs[glyph_index], draw_character(character, draw_font, *position, rounded))
-    widths[glyph_index] = CharacterWidth(0, font.glyphWidth, width)
+    widths[glyph_index] = CharacterWidth(0 if rounded else 1, font.glyphWidth, width)
   font.mappingBlocks[-1].characterToGlyph = dict(sorted(mapping.items()))
   if index == 0:
     punctuation_font = ImageFont.truetype("msgothic.ttc", 12)
@@ -121,7 +122,7 @@ def create_font(original: bytes, characters: list[str], index: int) -> bytes:
       if glyph_index:
         pixels = draw_character(draw, punctuation_font if use_gothic else draw_font, x, y + 1, False)
         set_character(font.glyphs[glyph_index], pixels)
-        widths[glyph_index] = CharacterWidth(0, 12, 12)
+        widths[glyph_index] = CharacterWidth(1, 12, 12)
   return font.save()
 
 

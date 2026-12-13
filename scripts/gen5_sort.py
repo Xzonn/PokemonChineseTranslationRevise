@@ -24,6 +24,24 @@ def build_sort(game: str):
     data = struct.pack(f"<{len(values)}{kind}", *values)
     overlays[index].data[offset : offset + len(data)] = data
 
+  keys = {}
+  for row, letters in enumerate(["QWERTYUIOP", "ASDFGHJKL", "ZXCVBNM"]):
+    for column, letter in enumerate(letters):
+      keys[letter] = (8 + column * 24, 44 + row * 24)
+  positions = [keys[letter] for letter in "ABCDEFGHIJKLMNOPQRSTUVWXYZ"]
+  search = 119 if group == "BW" else 194
+  write_table(
+    search,
+    0xF6A4 if group == "BW" else 0xF784,
+    "B",
+    [value for left, top in positions for value in (top, top + 24, left, left + 24)] + [255, 0, 0, 0],
+  )
+  write_table(
+    search,
+    0xF87C if group == "BW" else 0xF95C,
+    "I",
+    [value for left, top in positions for value in (left // 8, (top + 4) // 8)],
+  )
   pokemon = tables["pokemon"]
   countries = tables["countries"]
   pages = [pokemon["bounds"][index] for index in [0, 3, 6, 9, 12, 15, 18, 21, 24, 26, 27]]

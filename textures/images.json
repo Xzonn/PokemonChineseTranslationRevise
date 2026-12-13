@@ -1502,6 +1502,58 @@
   },
   {
     "group": "B2W2",
+    "resource": "a/1/5/0",
+    "type": "screen",
+    "graphics": 1,
+    "screens": [
+      {
+        "layout": 2,
+        "palette": 0,
+        "png": "B2W2/a/1/5/0/0001_0002.png"
+      }
+    ]
+  },
+  {
+    "group": "B2W2",
+    "resource": "a/1/5/0",
+    "type": "screen",
+    "graphics": 4,
+    "screens": [
+      {
+        "layout": 5,
+        "palette": 3,
+        "png": "B2W2/a/1/5/0/0004_0005.png"
+      }
+    ]
+  },
+  {
+    "group": "B2W2",
+    "resource": "a/1/5/0",
+    "type": "screen",
+    "graphics": 7,
+    "screens": [
+      {
+        "layout": 8,
+        "palette": 6,
+        "png": "B2W2/a/1/5/0/0007_0008.png"
+      }
+    ]
+  },
+  {
+    "group": "B2W2",
+    "resource": "a/1/5/0",
+    "type": "screen",
+    "graphics": 10,
+    "screens": [
+      {
+        "layout": 11,
+        "palette": 9,
+        "png": "B2W2/a/1/5/0/0010_0011.png"
+      }
+    ]
+  },
+  {
+    "group": "B2W2",
     "resource": "a/1/6/2",
     "type": "screen",
     "graphics": 5,
@@ -3693,6 +3745,58 @@
         "layout": 11,
         "palette": 3,
         "png": "B2W2/a/1/3/9/0007_0011.png"
+      }
+    ]
+  },
+  {
+    "group": "BW",
+    "resource": "a/1/5/1",
+    "type": "screen",
+    "graphics": 1,
+    "screens": [
+      {
+        "layout": 2,
+        "palette": 0,
+        "png": "B2W2/a/1/5/0/0001_0002.png"
+      }
+    ]
+  },
+  {
+    "group": "BW",
+    "resource": "a/1/5/1",
+    "type": "screen",
+    "graphics": 4,
+    "screens": [
+      {
+        "layout": 5,
+        "palette": 3,
+        "png": "B2W2/a/1/5/0/0004_0005.png"
+      }
+    ]
+  },
+  {
+    "group": "BW",
+    "resource": "a/1/5/1",
+    "type": "screen",
+    "graphics": 7,
+    "screens": [
+      {
+        "layout": 8,
+        "palette": 6,
+        "png": "B2W2/a/1/5/0/0007_0008.png"
+      }
+    ]
+  },
+  {
+    "group": "BW",
+    "resource": "a/1/5/1",
+    "type": "screen",
+    "graphics": 10,
+    "screens": [
+      {
+        "layout": 11,
+        "palette": 9,
+        "png": "B2W2/a/1/5/0/0010_0011.png"
       }
     ]
   },

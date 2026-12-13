@@ -12,6 +12,16 @@
 .equ COMM_HEAP_SIZE, 128 * 1024
 .equ MULTI_HEAP_SIZE, 128 * 1024
 .equ INTRUDE_HEAP_SIZE, 96 * 1024
+.equ ERROR_TEXT_CAPACITY, 255
+
+.section .arm9_patch_error_string, "ax", %progbits
+    movs r0, #ERROR_TEXT_CAPACITY
+    movs r1, #1
+#if defined(B) || defined(W)
+    blx CreateStringBuffer
+#else
+    bl CreateStringBuffer
+#endif
 
 .section .field_patch_size, "ax", %progbits
     movs r2, #(FIELD_HEAP_SIZE >> 16)
@@ -73,6 +83,15 @@
 
 .section .wireless_patch_font_setup, "ax", %progbits
     bl Font_SetupWireless
+
+.section .wireless_patch_caster_position, "a", %progbits
+    .word 19, 6
+
+.section .gsync_patch_label_left, "a", %progbits
+    .word 13
+
+.section .field_patch_feeling_position, "a", %progbits
+    .word 13, 12
 
 .section .gsync_patch_font_setup, "ax", %progbits
     bl Font_SetupGsync

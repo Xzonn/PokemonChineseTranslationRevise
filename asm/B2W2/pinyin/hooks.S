@@ -185,7 +185,69 @@ Gauge_PriorityHook:
     pop {r0, r2, r3, pc}
 #endif
 
+#if defined(B2) || defined(W2)
+.global Sort_FilterCursor
+.thumb_func
+Sort_FilterCursor:
+    movs r0, r4
+    ldrsh r1, [r0, r2]
+    cmp r1, #0
+    beq 2f
+    subs r1, #1
+    movs r3, #3
+    muls r1, r3
+    adds r1, #1
+    adds r2, #2
+    ldrsh r2, [r0, r2]
+    cmp r2, #0
+    bge 1f
+    movs r2, #0
+1:
+    adds r2, r1, r2
+    bx lr
+2:
+    movs r2, #0
+    bx lr
+
+.global Sort_FilterGroup
+.thumb_func
+Sort_FilterGroup:
+    movs r3, #0x7D
+    lsls r3, r3, #2
+    ldrsh r1, [r0, r3]
+    cmp r1, #0
+    beq 4f
+    subs r1, #1
+    movs r2, #1
+1:
+    cmp r1, #3
+    blo 2f
+    subs r1, #3
+    adds r2, #1
+    b 1b
+2:
+    strh r2, [r0, r3]
+    adds r3, #2
+    strh r1, [r0, r3]
+    movs r0, #1
+    bx lr
+4:
+    movs r0, #0
+    bx lr
+#endif
+
 .section .rodata
+#if defined(B2) || defined(W2)
+.balign 2
+.global gFilterLetterLabels
+gFilterLetterLabels:
+    .hword 199
+    .set filter_letter, 155
+    .rept 26
+    .hword filter_letter
+    .set filter_letter, filter_letter + 1
+    .endr
+#endif
 .balign 4
 .global gPinyinTableBin
 gPinyinTableBin:

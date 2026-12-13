@@ -20,7 +20,7 @@
   {
     "key": "B2W2_messages_common_0036_0003",
     "original": "かけらを　さがせ！",
-    "translation": "寻找碎片吧！",
+    "translation": "寻找碎片！",
     "index": 3
   },
   {
@@ -38,37 +38,37 @@
   {
     "key": "B2W2_messages_common_0036_0006",
     "original": "きえた　[0203,0001]この　ざいほう",
-    "translation": "消失的　[0203,0001]个财宝",
+    "translation": "消失了的[0203,0001]个财宝",
     "index": 6
   },
   {
     "key": "B2W2_messages_common_0036_0007",
     "original": "なぞの　こうせきを　さがせ！",
-    "translation": "寻找迷之矿石！",
+    "translation": "寻找神秘的矿石！",
     "index": 7
   },
   {
     "key": "B2W2_messages_common_0036_0008",
     "original": "ひかる　こうせきを　さがせ！",
-    "translation": "寻找发光的矿石！",
+    "translation": "寻找闪亮的矿石！",
     "index": 8
   },
   {
     "key": "B2W2_messages_common_0036_0009",
     "original": "きのみを　あつめろ！",
-    "translation": "收集树果吧！",
+    "translation": "收集树果！",
     "index": 9
   },
   {
     "key": "B2W2_messages_common_0036_0010",
     "original": "きのみ　だいしゅうかく！",
-    "translation": "树果，大丰收！",
+    "translation": "树果大丰收！",
     "index": 10
   },
   {
     "key": "B2W2_messages_common_0036_0011",
     "original": "おとしものを　さがせ！",
-    "translation": "寻找失物！",
+    "translation": "寻找丢失的东西！",
     "index": 11
   },
   {
@@ -86,7 +86,7 @@
   {
     "key": "B2W2_messages_common_0036_0014",
     "original": "こやし　コレクター！",
-    "translation": "肥料收集家！",
+    "translation": "肥料收藏家！",
     "index": 14
   },
   {
@@ -128,7 +128,7 @@
   {
     "key": "B2W2_messages_common_0036_0021",
     "original": "そのどうぐ　ちょうだいな！",
-    "translation": "那个道具送我吧！",
+    "translation": "那个道具我要了！",
     "index": 21
   },
   {
@@ -140,7 +140,7 @@
   {
     "key": "B2W2_messages_common_0036_0023",
     "original": "[0203,0001]にん　くみて！",
-    "translation": "[0203,0001]人交手！",
+    "translation": "[0203,0001]人对打！",
     "index": 23
   },
   {
@@ -170,7 +170,7 @@
   {
     "key": "B2W2_messages_common_0036_0028",
     "original": "エンジョイ　ショッピング！",
-    "translation": "欢乐的购物！",
+    "translation": "享受购物！",
     "index": 28
   },
   {
@@ -182,13 +182,13 @@
   {
     "key": "B2W2_messages_common_0036_0030",
     "original": "りそうの　おねだんは……？",
-    "translation": "理想价位是……？",
+    "translation": "理想的价格是……？",
     "index": 30
   },
   {
     "key": "B2W2_messages_common_0036_0031",
     "original": "ホントの　おねだんは……？",
-    "translation": "真实价位是……？",
+    "translation": "真实的价格是……？",
     "index": 31
   },
   {
@@ -206,7 +206,7 @@
   {
     "key": "B2W2_messages_common_0036_0034",
     "original": "じゃんけん　たいかい！",
-    "translation": "猜拳大赛！",
+    "translation": "石头剪子布大会！",
     "index": 34
   },
   {
@@ -260,7 +260,7 @@
   {
     "key": "B2W2_messages_common_0036_0043",
     "original": "ゆれる　くさむらを　さがせ！",
-    "translation": "寻找晃动的草丛！",
+    "translation": "寻找摇动的草丛！",
     "index": 43
   },
   {
@@ -290,13 +290,13 @@
   {
     "key": "B2W2_messages_common_0036_0048",
     "original": "きのこの　かくれんぼ！",
-    "translation": "蘑菇捉迷藏！",
+    "translation": "蘑菇的捉迷藏！",
     "index": 48
   },
   {
     "key": "B2W2_messages_common_0036_0049",
     "original": "はねばしに　まいおちる　ハネ",
-    "translation": "飘落在吊桥上的羽毛",
+    "translation": "吊桥上飘落的羽毛",
     "index": 49
   },
   {
@@ -308,13 +308,13 @@
   {
     "key": "B2W2_messages_common_0036_0051",
     "original": "タマゴと　おさんぽ！",
-    "translation": "和蛋散步！",
+    "translation": "和蛋一起散步！",
     "index": 51
   },
   {
     "key": "B2W2_messages_common_0036_0052",
     "original": "つり　たいかい！",
-    "translation": "钓鱼大赛！",
+    "translation": "钓鱼大会！",
     "index": 52
   },
   {
@@ -326,13 +326,13 @@
   {
     "key": "B2W2_messages_common_0036_0054",
     "original": "ざわめきの　かくしあな！",
-    "translation": "嘈杂的隐藏洞穴！",
+    "translation": "喧闹的隐藏洞穴！",
     "index": 54
   },
   {
     "key": "B2W2_messages_common_0036_0055",
     "original": "しずかなる　かくしあな！",
-    "translation": "安静的隐藏洞穴！",
+    "translation": "静谧的隐藏洞穴！",
     "index": 55
   },
   {
@@ -602,43 +602,43 @@
   {
     "key": "B2W2_messages_common_0036_0100",
     "original": "ゆれる　くさむらや\nつちけむりの　なかに　いる\nポケモンを　さがしてみよう！",
-    "translation": "在晃动的草丛\n和烟团中\n寻找宝可梦吧！",
+    "translation": "在摇动草丛\n和卷尘地面中\n寻找宝可梦吧！",
     "index": 100
   },
   {
     "key": "B2W2_messages_common_0036_0101",
     "original": "ゆれる　くさむらや\nつちけむりの　あがる　ばしょにいる\nポケモンを　さがしてみよう！\n[0203,0001]ひき　さがせば　たっせい！",
-    "translation": "寻找在晃动的草丛\n和烟团中的宝可梦！\n找到[0203,0001]只即成功！",
+    "translation": "寻找在摇动草丛\n和卷尘地面中的宝可梦！\n找到[0203,0001]只即成功！",
     "index": 101
   },
   {
     "key": "B2W2_messages_common_0036_0102",
     "original": "ゆれる　くさむらにいる\n[0101,0000]を　さがしてみよう！\n[0203,0001]ひきいじょう　たおすか\nつかまえたら　ミッション　たっせい！",
-    "translation": "寻找在晃动的草丛中\n的[0101,0000]！\n打倒或者捕捉[0203,0001]只以上\n则任务成功！",
+    "translation": "寻找在摇动草丛中\n的[0101,0000]！\n打倒或者捕捉[0203,0001]只以上\n则任务成功！",
     "index": 102
   },
   {
     "key": "B2W2_messages_common_0036_0103",
     "original": "ゆれる　くさむらにいる\n[0101,0000]を　さがしてみよう！\n５ばんどうろで　であえる　らしい\nとくせいを　うまく　りようしろ！",
-    "translation": "在晃动的草丛中\n寻找[0101,0000]！\n好像在５号道路可以遇到？\n合理利用特性哦！",
+    "translation": "在摇动草丛中\n寻找[0101,0000]！\n好像在５号道路可以遇到？\n合理利用特性哦！",
     "index": 103
   },
   {
     "key": "B2W2_messages_common_0036_0104",
     "original": "ゆれる　くさむらにいる\n[0101,0000]を　さがしてみよう！\nどこかに　いるのか　いないのか……\nデルパワーの　ちからを　かりるべきか",
-    "translation": "寻找晃动草丛中的\n[0101,0000]！\n究竟有没有呢……\n要不要借助释出之力呢？",
+    "translation": "寻找摇动草丛中的\n[0101,0000]！\n究竟有没有呢……\n要不要借助释出之力呢？",
     "index": 104
   },
   {
     "key": "B2W2_messages_common_0036_0105",
     "original": "[0101,0000]を　さがせ！\nほらあなで　つちけむりの\nあがる　ばしょを　さがしてみよう！",
-    "translation": "寻找[0101,0000]！\n在洞穴里的\n烟团中寻找！",
+    "translation": "寻找[0101,0000]！\n在洞穴里的\n卷尘地面中寻找！",
     "index": 105
   },
   {
     "key": "B2W2_messages_common_0036_0106",
     "original": "ゆれる　くさむらにいる\n[0101,0000]を　さがしてみよう！\n５ばんどうろに　いるかも？？",
-    "translation": "寻找在晃动的草丛中\n的[0101,0000]！\n可能在５号道路？？",
+    "translation": "寻找在摇动草丛中\n的[0101,0000]！\n可能在５号道路？？",
     "index": 106
   },
   {
@@ -668,7 +668,7 @@
   {
     "key": "B2W2_messages_common_0036_0111",
     "original": "かくちの　ほらあなで\nみつかる　おたからを　あつめよう！\nボコボコと　つちけむりの\nあがる　ばしょを　さがせ！",
-    "translation": "收集在各个洞穴\n发现的宝物！\n在烟团中寻找！",
+    "translation": "收集在各个洞穴\n发现的宝物！\n在卷尘地面中寻找！",
     "index": 111
   },
   {

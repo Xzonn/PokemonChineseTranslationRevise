@@ -38,3 +38,5 @@ FontMappingFreePatch = 0x0201DA24;
 FontCachePatch = 0x0201DA68;
 WirelessSetup = 0x021D451D;
 GsyncSetup = 0x021D4621;
+ErrorStringPatch = 0x020103C2;
+CreateStringBuffer = 0x020456D4;
