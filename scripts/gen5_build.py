@@ -19,6 +19,7 @@ from gen5_common import (
   read_text_list,
   write_bytes,
 )
+from gen5_download import DOWNLOAD_FILES, DOWNLOAD_OVERLAYS, build_download
 from gen5_font import create_font, read_characters
 from gen5_image import import_images, read_image_config
 from gen5_pinyin import build_pinyin, create_pinyin_data, overlay_indices
@@ -214,12 +215,13 @@ def resource_files(group: str, game: str):
   for resource in archives:
     copies.pop(f"data/{resource}", None)
 
-  indices = set(overlay_indices(group).values()) | SORT_OVERLAYS[group]
+  indices = set(overlay_indices(group).values()) | SORT_OVERLAYS[group] | {DOWNLOAD_OVERLAYS[group]}
   for relative in [
     "arm9.bin",
     "overarm9.bin",
     "metadata.json",
     "banner.bin",
+    *(f"data/dl_rom/{name}" for name in DOWNLOAD_FILES),
     *(f"overlay/overlay_{index:04}.bin" for index in indices),
   ]:
     copies.pop(relative, None)
@@ -270,13 +272,14 @@ def import_resources(group: str, game: str):
       < max(os.stat(path).st_mtime_ns for path in (source, "scripts/gen5_build.py", "scripts/gen5_common.py"))
     ):
       write_bytes(target, read_bytes(source))
-  indices = set(overlay_indices(group).values()) | SORT_OVERLAYS[group]
+  indices = set(overlay_indices(group).values()) | SORT_OVERLAYS[group] | {DOWNLOAD_OVERLAYS[group]}
   expected = outputs | {
     f"{output}/arm9.bin",
     f"{output}/overarm9.bin",
     f"{output}/metadata.json",
     f"{output}/banner.bin",
     f"{output}/data/a/0/2/3",
+    *(f"{output}/data/dl_rom/{name}" for name in DOWNLOAD_FILES),
     *(f"{output}/overlay/overlay_{index:04}.bin" for index in sorted(indices)),
   }
   for relative, path in source_files(output).items():
@@ -346,5 +349,6 @@ if __name__ == "__main__":
     write_bytes(f"out/{game}/overarm9.bin", read_bytes(original_path(group, game, "overarm9.bin")))
     build_sort(game)
     build_pinyin(game)
+    build_download(game)
   else:
     package_game(game)

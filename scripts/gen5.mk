@@ -6,10 +6,10 @@ ifneq ($(filter all gen5,$(MAKECMDGOALS)),)
 gen5_games := B W B2 W2
 endif
 
-gen5_common := scripts/gen5_build.py scripts/gen5_common.py requirements.txt scripts/gen5.mk
+gen5_common := scripts/gen5_build.py scripts/gen5_common.py scripts/gen5_download.py requirements.txt scripts/gen5.mk
 gen5_original = $(firstword $(wildcard original_files/$(2)/$(1)/$(3)) original_files/$(2)/$(3))
-gen5_overlays_BW := 0021 0070 0094 0097 0110 0119 0122 0123 0135 0170 0186 0194 0208 0210
-gen5_overlays_B2W2 := 0036 0142 0168 0171 0185 0194 0198 0199 0214 0255 0271 0280 0298 0300
+gen5_overlays_BW := 0021 0070 0094 0097 0107 0110 0119 0122 0123 0135 0170 0186 0194 0208 0210
+gen5_overlays_B2W2 := 0036 0142 0168 0171 0181 0185 0194 0198 0199 0214 0255 0271 0280 0298 0300
 gen5_kana_BW := a/1/1/9
 gen5_kana_B2W2 := a/1/2/0
 
@@ -46,7 +46,8 @@ endif
 gen5_original_dirs_$(1) := $$(shell /usr/bin/find original_files/$(2) -type d)
 gen5_data_$(1) := $$(addprefix asm/$(2)/pinyin/build/$(1)/,pinyin_table.data hiragana.data katakana.data $(if $(filter BW,$(2)),items.data))
 gen5_compiled_$(1) := $$(addprefix asm/$(2)/pinyin/build/$(1)/,module.bin module.sym module.elf patches.elf)
-gen5_binaries_$(1) := out/$(1)/arm9.bin out/$(1)/overarm9.bin $$(addprefix out/$(1)/overlay/overlay_,$$(addsuffix .bin,$$(gen5_overlays_$(2))))
+gen5_download_$(1) := $$(addprefix asm/download_play/build/$(1)/,module.bin module.sym module.elf)
+gen5_binaries_$(1) := out/$(1)/arm9.bin out/$(1)/overarm9.bin $$(addprefix out/$(1)/overlay/overlay_,$$(addsuffix .bin,$$(gen5_overlays_$(2)))) $$(addprefix out/$(1)/data/dl_rom/,child_r.srl child2_r.srl station.srl demomenu)
 
 out/$(1)/metadata.json: $(call gen5_original,$(1),$(2),metadata.json) $$(gen5_common) gen5-check-version
 	"$$(PYTHON)" scripts/gen5_build.py metadata $(1)
@@ -72,7 +73,11 @@ $$(gen5_data_$(1)): | temp/gen5/$(1)/pinyin-data.stamp
 $$(gen5_compiled_$(1)) &: gen5-check-compile | $$(gen5_data_$(1))
 	$$(MAKE) --no-print-directory -C asm/$(2)/pinyin GAME=$(1)
 
-$$(gen5_binaries_$(1)) &: $(call gen5_original,$(1),$(2),arm9.bin) $(call gen5_original,$(1),$(2),overarm9.bin) $(foreach index,$(gen5_overlays_$(2)),$(call gen5_original,$(1),$(2),overlay/overlay_$(index).bin)) $$(gen5_original_dirs_$(1)) files/$(2)/sort.json scripts/gen5_pinyin.py scripts/gen5_sort.py $$(gen5_compiled_$(1)) $$(gen5_common)
+$$(gen5_download_$(1)) &: gen5-check-compile
+	$$(MAKE) --no-print-directory -C asm/download_play GAME=$(1)
+
+$$(gen5_binaries_$(1)): files/CharTable.txt scripts/create_pinyin_table.py scripts/helper.py
+$$(gen5_binaries_$(1)) &: $(call gen5_original,$(1),$(2),arm9.bin) $(call gen5_original,$(1),$(2),overarm9.bin) $(foreach index,$(gen5_overlays_$(2)),$(call gen5_original,$(1),$(2),overlay/overlay_$(index).bin)) $(foreach name,child_r.srl child2_r.srl,$(call gen5_original,$(1),$(2),data/dl_rom/$(name))) original_files/station/ds_demo_client.srl asm/download_play/child.S asm/download_play/Makefile out/$(1)/data/a/0/0/2 out/$(1)/data/a/0/2/3 $$(gen5_original_dirs_$(1)) files/$(2)/sort.json scripts/gen5_pinyin.py scripts/gen5_sort.py $$(gen5_compiled_$(1)) $$(gen5_download_$(1)) $$(gen5_common)
 	"$$(PYTHON)" scripts/gen5_build.py binaries $(1)
 
 out/Patch-$(1).xzp: temp/gen5/$(1)/resources.stamp $$(gen5_resources_$(1)) out/$(1)/data/a/0/2/3 out/$(1)/metadata.json out/$(1)/banner.bin $$(gen5_binaries_$(1)) scripts/gen5.mk
