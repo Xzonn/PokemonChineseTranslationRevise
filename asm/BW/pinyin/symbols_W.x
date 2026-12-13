@@ -21,6 +21,7 @@ PcBase = 0x021DC760;
 DexBase = 0x021BC0E0;
 NameinBase = 0x021F1340;
 BagBase = 0x021B5FC0;
+PmsBase = 0x021B9460;
 SearchBase = 0x021D8860;
 CountryBase = 0x021F4500;
 TrainerBase = 0x021BC0E0;

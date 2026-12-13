@@ -74,7 +74,7 @@
   {
     "key": "BW_messages_common_0139_0012",
     "original": "あいうえお\nモード",
-    "translation": "假名模式",
+    "translation": "拼音模式",
     "index": 12
   },
   {
@@ -152,13 +152,13 @@
   {
     "key": "BW_messages_common_0139_0025",
     "original": "あいうえおモード：\nもじを　えらんでいって\nことばを　しぼりこんでください！",
-    "translation": "注音模式：\n请选择文字来寻找\n自己想要说的话！",
+    "translation": "拼音模式：\n请输入拼音首字母\n来寻找自己想要说的话！",
     "index": 25
   },
   {
     "key": "BW_messages_common_0139_0026",
     "original": "あいうえおモード：\nしぼりこんだ　なかから\nことばを　えらんで　ください！",
-    "translation": "注音模式：\n请从找到的对话中\n选择自己想要说的！",
+    "translation": "拼音模式：\n请从找到的对话中\n选择自己想要说的！",
     "index": 26
   },
   {

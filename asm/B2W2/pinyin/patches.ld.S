@@ -12,7 +12,22 @@ SECTIONS
     .field_patch_shift FieldBase + 0x44 : { *(.field_patch_shift) }
     .dex_patch_size DexBase + 0x82E : { *(.dex_patch_size) }
     .trainer_patch_count TrainerBase + 0x413E : { *(.trainer_patch_count) }
+    .pms_patch_groups PmsBase + 0x32E : { *(.pms_patch_groups) }
+    .pms_patch_load PmsBase + 0x1952 : { *(.pms_patch_load) }
+    .pms_patch_init PmsBase + 0x195C : { *(.pms_patch_init) }
+    .pms_patch_size PmsBase + 0x1978 : { *(.pms_patch_size) }
+    .pms_patch_free PmsBase + 0x19AC : { *(.pms_patch_free) }
+    .pms_patch_limit PmsBase + 0x1AA2 : { *(.pms_patch_limit) }
+    .pms_patch_search PmsBase + 0x1AC4 : { *(.pms_patch_search) }
+    .pms_patch_string PmsBase + 0x1C0C : { *(.pms_patch_string) }
+    .pms_patch_word PmsBase + 0x1C20 : { *(.pms_patch_word) }
+    .pms_patch_keys PmsBase + 0x1C24 : { *(.pms_patch_keys) }
+    .pms_patch_up PmsBase + 0x568C : { *(.pms_patch_up) }
+    .pms_patch_down PmsBase + 0x56E8 : { *(.pms_patch_down) }
+    PmsGetWordToOriginalPos = PmsBase + 0x435;
+    PmsFilter = PmsBase + 0x41D;
 #if defined(B) || defined(W)
+    PmsSearch = PmsBase - 0x28C4 + 1;
     .wireless_patch_caster_position WirelessBase + 0x1560 : { *(.wireless_patch_caster_position) }
     .gsync_patch_label_left GsyncBase + 0x6760 : { *(.gsync_patch_label_left) }
     .field_patch_feeling_position FieldBase + 0x559A4 : { *(.field_patch_feeling_position) }
@@ -42,6 +57,7 @@ SECTIONS
     .search_patch_count_second SearchBase + 0xD45C : { *(.search_patch_count_second) }
     .country_patch_group CountryBase + 0x578E : { *(.country_patch_group) }
 #else
+    PmsSearch = PmsBase - 0x29E0 + 1;
     .wireless_patch_caster_position WirelessBase + 0x1580 : { *(.wireless_patch_caster_position) }
     .gsync_patch_label_left GsyncBase + 0x6980 : { *(.gsync_patch_label_left) }
     .field_patch_feeling_position FieldBase + 0x554A4 : { *(.field_patch_feeling_position) }

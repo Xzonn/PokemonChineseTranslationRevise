@@ -20,6 +20,7 @@ FieldBase = 0x0217EF80;
 PcBase = 0x021BB080;
 DexBase = 0x0219F580;
 NameinBase = 0x021D9340;
+PmsBase = 0x0219C860;
 SearchBase = 0x021B70A0;
 CountryBase = 0x021D2E20;
 TrainerBase = 0x0219F580;

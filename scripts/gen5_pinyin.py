@@ -37,6 +37,7 @@ def overlay_indices(group: str):
       "dex": 208,
       "namein": 194,
       "bag": 70,
+      "pms": 110,
       "search": 119,
       "country": 135,
       "trainer": 210,
@@ -51,6 +52,7 @@ def overlay_indices(group: str):
       "pc": 255,
       "dex": 298,
       "namein": 280,
+      "pms": 185,
       "search": 194,
       "country": 214,
       "trainer": 300,
@@ -72,7 +74,7 @@ def build_pinyin(game: str):
   arena = (address + symbols["__size__"] + 31) & ~31
   original_table = read_bytes(original_path(group, game, "overarm9.bin"))
   indices = overlay_indices(group)
-  sorted_indices = {119, 135, 210} if group == "BW" else {194, 214, 255, 300}
+  sorted_indices = {110, 119, 135, 210} if group == "BW" else {185, 194, 214, 255, 300}
   output = f"out/{game}"
   overlays = code.loadOverlayTable(
     read_bytes(f"{output}/overarm9.bin"),

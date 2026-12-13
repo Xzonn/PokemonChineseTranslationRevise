@@ -3,3 +3,4 @@ ndspy-xzonn==4.3.1
 nitrogfx-py @ git+https://github.com/Xzonn/nitrogfx-py.git@974259abb2b8914c9563ea58cf14dc74600a6183
 Pillow==12.3.0
 pyelftools==0.33
+pypinyin==0.55.0

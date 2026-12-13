@@ -24,7 +24,7 @@ from gen5_font import create_font, read_characters
 from gen5_image import import_images, read_image_config
 from gen5_pinyin import build_pinyin, create_pinyin_data, overlay_indices
 from gen5_pokewood import import_text as import_pokewood_text
-from gen5_sort import SORT_OVERLAYS, build_sort
+from gen5_sort import SORT_OVERLAYS, build_pms_messages, build_sort
 from gen5_text import TextGen5
 from ndspy._common import crc16
 from ndspy.narc import NARC
@@ -132,6 +132,8 @@ def archive_inputs(group: str, game: str, resource: str):
   if resource in TEXT_ARCHIVES:
     folder = TEXT_ARCHIVES[resource]
     inputs.extend([f"texts/{group}/{folder}_list.txt", "scripts/gen5_text.py"])
+    if resource == "a/0/0/2":
+      inputs.append("scripts/gen5_sort.py")
     texts = read_text_list(group, folder)
   elif group == "B2W2" and resource in EMBEDDED_TEXTS:
     index = EMBEDDED_TEXTS[resource]
@@ -172,7 +174,9 @@ def build_archive(group: str, game: str, resource: str, changed_inputs: bool = F
     ):
       write_bytes(cache, import_text(source, name, bytes(archive.files[index])))
     archive.files[index] = read_bytes(cache)
-  if group == "B2W2" and resource == "a/2/6/9":
+  if resource == "a/0/0/2":
+    build_pms_messages(group, archive)
+  elif group == "B2W2" and resource == "a/2/6/9":
     archive.files[41] = import_pokewood_text(original[41])
   elif group == "B2W2" and resource == "a/0/5/6":
     archive.files[854] = fix_aspertia_mother(original[854])
