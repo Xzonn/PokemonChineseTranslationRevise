@@ -78,6 +78,13 @@ def localize_client(game: str, index: int) -> NintendoDSRom:
       length = max(characters) + 1
       struct.pack_into("<II", main, convert_str + offset, address + len(resources), length)
       resources.extend(struct.pack(f"<{length}H", *(characters.get(src, 0x3F) for src in range(length))))
+    if index == 0:
+      resources.extend(bytes(-len(resources) % 4))
+      call = 0x02017788 if group == "BW" else 0x02013C18
+      branch = (address + len(resources) - call - 8) >> 2
+      struct.pack_into("<I", main, call - rom.arm9RamAddress, 0xEB000000 | branch)
+      with open(f"asm/download_play/build/{game}/module.elf", "rb") as reader:
+        resources.extend(ELFFile(reader).get_section_by_name(".client_nickname").data())
   resources.extend(bytes(-len(resources) % 32))
   for offset in arena_offsets:
     struct.pack_into("<I", main, offset, address + len(resources))

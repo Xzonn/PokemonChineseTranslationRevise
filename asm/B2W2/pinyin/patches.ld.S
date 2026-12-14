@@ -1,5 +1,15 @@
 SECTIONS
 {
+    .arm9_patch_name_setup SetupNamePatch : { *(.arm9_patch_name_setup) }
+    .arm9_patch_name_change SetupNamePatch + 0x256 : { *(.arm9_patch_name_change) }
+    .arm9_patch_name_birth SetupNamePatch + 0x488 : { *(.arm9_patch_name_birth) }
+    .arm9_patch_name_party (RegisterWord & ~1) + 0xC4 : { *(.arm9_patch_name_party) }
+    .arm9_patch_name_box (RegisterWord & ~1) + 0xE4 : { *(.arm9_patch_name_box) }
+    .field_patch_egg ScriptEggPatch : { *(.field_patch_egg) }
+    .status_patch_name StatusBase + 0x2B04 : { *(.status_patch_name) }
+    .hall_patch_name HallBase + 0x15BA : { *(.hall_patch_name) }
+    .search_patch_party SearchBase + 0x1180 : { *(.search_patch_party) }
+    .evolution_patch_original EvolutionBase + 0x5A : { *(.evolution_patch_original) }
     .arm9_patch_error_string ErrorStringPatch : { *(.arm9_patch_error_string) }
     .arm9_patch_font_mapping FontMappingPatch : { *(.arm9_patch_font_mapping) }
     .arm9_patch_font_free FontMappingFreePatch : { *(.arm9_patch_font_free) }
@@ -27,6 +37,23 @@ SECTIONS
     PmsGetWordToOriginalPos = PmsBase + 0x435;
     PmsFilter = PmsBase + 0x41D;
 #if defined(B) || defined(W)
+    .arm9_patch_name_section MessageSection - 0x30 : { *(.arm9_patch_name_section) }
+    .arm9_patch_name_check SetupNamePatch + 0x23D4 : { *(.arm9_patch_name_check) }
+    .arm9_patch_name_reset SetupNamePatch + 0x246C : { *(.arm9_patch_name_reset) }
+    .common_patch_egg CommonBase + 0x3132 : { *(.common_patch_egg) }
+    .common_patch_egg_gift CommonBase + 0x7272 : { *(.common_patch_egg_gift) }
+    .field_patch_trade_name FieldBase + 0x2E620 : { *(.field_patch_trade_name) }
+    .evolution_patch_display EvolutionBase + 0x16F0 : { *(.evolution_patch_display) }
+    .evolution_patch_shedinja EvolutionBase + 0x180C : { *(.evolution_patch_shedinja) }
+    .gauge_patch_name GaugeBase + 0x11BB8 : { *(.gauge_patch_name) }
+    .country_patch_deposit CountryBase + 0x3EB4 : { *(.country_patch_deposit) }
+    .country_patch_details CountryBase + 0x83CE : { *(.country_patch_details) }
+    .namein_patch_prompt NameinBase + 0x2A6C : { *(.namein_patch_prompt) }
+    .search_patch_offer SearchBase + 0x565C : { *(.search_patch_offer) }
+    .search_patch_received SearchBase + 0x7520 : { *(.search_patch_received) }
+    .search_patch_confirm SearchBase + 0x75C8 : { *(.search_patch_confirm) }
+    .search_patch_menu SearchBase + 0x8AF4 : { *(.search_patch_menu) }
+    .namein_patch_finish NameinBase + 0x2DC : { *(.namein_patch_finish) }
     PmsSearch = PmsBase - 0x28C4 + 1;
     .wireless_patch_caster_position WirelessBase + 0x1560 : { *(.wireless_patch_caster_position) }
     .gsync_patch_label_left GsyncBase + 0x6760 : { *(.gsync_patch_label_left) }
@@ -57,6 +84,25 @@ SECTIONS
     .search_patch_count_second SearchBase + 0xD45C : { *(.search_patch_count_second) }
     .country_patch_group CountryBase + 0x578E : { *(.country_patch_group) }
 #else
+    .arm9_patch_name_section (MessageSection & ~1) - 0x1C : { *(.arm9_patch_name_section) }
+    .arm9_patch_name_check SetupNamePatch + 0x2784 : { *(.arm9_patch_name_check) }
+    .arm9_patch_name_reset SetupNamePatch + 0x281C : { *(.arm9_patch_name_reset) }
+    .common_patch_egg CommonBase + 0x3186 : { *(.common_patch_egg) }
+    .common_patch_egg_gift CommonBase + 0x6E82 : { *(.common_patch_egg_gift) }
+    .field_patch_trade_name FieldBase + 0x30264 : { *(.field_patch_trade_name) }
+    .evolution_patch_display EvolutionBase + 0x16F8 : { *(.evolution_patch_display) }
+    .evolution_patch_shedinja EvolutionBase + 0x1814 : { *(.evolution_patch_shedinja) }
+    .gauge_patch_name GaugeBase + 0x134B4 : { *(.gauge_patch_name) }
+    .country_patch_deposit CountryBase + 0x3E30 : { *(.country_patch_deposit) }
+    .country_patch_details CountryBase + 0x8376 : { *(.country_patch_details) }
+    .namein_patch_prompt NameinBase + 0x2BF4 : { *(.namein_patch_prompt) }
+    .search_patch_offer SearchBase + 0x56C8 : { *(.search_patch_offer) }
+    .search_patch_received SearchBase + 0x758C : { *(.search_patch_received) }
+    .search_patch_confirm SearchBase + 0x7634 : { *(.search_patch_confirm) }
+    .search_patch_menu SearchBase + 0x8BC0 : { *(.search_patch_menu) }
+    .pokewood_patch_player PokewoodBase + 0xD64 : { *(.pokewood_patch_player) }
+    .pokewood_patch_opponent PokewoodBase + 0xDDA : { *(.pokewood_patch_opponent) }
+    .namein_patch_finish NameinBase + 0x342 : { *(.namein_patch_finish) }
     PmsSearch = PmsBase - 0x29E0 + 1;
     .wireless_patch_caster_position WirelessBase + 0x1580 : { *(.wireless_patch_caster_position) }
     .gsync_patch_label_left GsyncBase + 0x6980 : { *(.gsync_patch_label_left) }

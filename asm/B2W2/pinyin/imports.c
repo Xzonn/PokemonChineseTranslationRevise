@@ -23,3 +23,14 @@ IMPORT_WINDOW void FontReadArchive(void *archive, u32 member, u32 offset, u32 si
 IMPORT void *FontCreate(int archive, int member, int mode, int widthMode, u32 heap) {}
 IMPORT void WirelessSetup(void *scene) {}
 IMPORT void GsyncSetup(void *scene) {}
+IMPORT_WINDOW int MessageSection(void *header) {}
+IMPORT_WINDOW void GetStringRaw(void *message, u32 index, u16 *out, u32 length) {}
+IMPORT_WINDOW void GetString(void *message, u32 index, void *out) {}
+IMPORT_WINDOW void *CreateString(void *message, u32 index) {}
+IMPORT_WINDOW void CopyString(void *out, const void *source) {}
+IMPORT_WINDOW void SetString(void *out, const u16 *text) {}
+IMPORT u32 PP_Get(const void *pokemon, u32 field, void *out) {}
+IMPORT u32 PPP_Get(const void *pokemon, u32 field, void *out) {}
+IMPORT void RegisterWord(void *words, u32 index, void *name, u32 sex, u32 singular, u32 language) {}
+IMPORT u32 TradeSpecies(const void *save, u32 type, u32 version) {}
+IMPORT const u16 *TradeNickname(const void *save, u32 type) {}

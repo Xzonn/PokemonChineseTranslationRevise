@@ -32,7 +32,11 @@ def create_pinyin_data(game: str):
 def overlay_indices(group: str):
   return (
     {
+      "common": 10,
       "field": 21,
+      "status": 131,
+      "hall": 171,
+      "evolution": 195,
       "pc": 170,
       "dex": 208,
       "namein": 194,
@@ -48,7 +52,12 @@ def overlay_indices(group: str):
     }
     if group == "BW"
     else {
+      "common": 12,
       "field": 36,
+      "status": 207,
+      "hall": 256,
+      "evolution": 284,
+      "pokewood": 324,
       "pc": 255,
       "dex": 298,
       "namein": 280,

@@ -84,3 +84,75 @@ Native_Start:
 .Lkorean_count: .word 0
 .Lchinese: .word 0
 .Lchinese_count: .word 0
+
+.section .client_nickname,"",%progbits
+.arm
+#if defined(B) || defined(W)
+.equ SelectGet, 0x0200AE2C
+.equ SelectNames, 0x0206405C
+.equ SelectRaw, 0x020336F8
+.equ SelectString, 0x02033454
+#else
+.equ SelectGet, 0x02006920
+.equ SelectNames, 0x02057944
+.equ SelectRaw, 0x0202AAA1
+.equ SelectString, 0x0202A8F1
+#endif
+  push {r4-r8, lr}
+  mov r4, r0
+  mov r5, r2
+  ldr r6, =SelectGet
+  blx r6
+  mov r0, r4
+  mov r1, #12
+  mov r2, #0
+  blx r6
+  cmp r0, #1
+  popne {r4-r8, pc}
+  mov r0, r4
+  mov r1, #117
+  mov r2, #0
+  blx r6
+  cmp r0, #0
+  popne {r4-r8, pc}
+  mov r0, r4
+  mov r1, #5
+  mov r2, #0
+  blx r6
+  mov r7, r0
+  ldr r8, =SelectNames
+  ldr r8, [r8]
+  // Read section 1 through a local copy of the selection screen's message handle.
+  sub sp, sp, #0x60
+  ldm r8, {r0-r3, r4, r6, ip}
+  stm sp, {r0-r3, r4, r6, ip}
+  ldr r1, [r0, #12]
+  ldr r2, [r0, #16]
+  sub r4, r4, r1
+  add r4, r4, r2
+  str r4, [sp, #16]
+  mov r0, sp
+  mov r1, r7
+  add r2, sp, #32
+  mov r3, #32
+  ldr ip, =SelectRaw
+  blx ip
+  add r0, r5, #8
+  add r1, sp, #32
+  ldr ip, =0xffff
+.Lmatch:
+  ldrh r2, [r0], #2
+  ldrh r3, [r1], #2
+  cmp r2, r3
+  bne .Ldone
+  cmp r2, ip
+  bne .Lmatch
+  mov r0, r8
+  mov r1, r7
+  mov r2, r5
+  ldr ip, =SelectString
+  blx ip
+.Ldone:
+  add sp, sp, #0x60
+  pop {r4-r8, pc}
+.ltorg

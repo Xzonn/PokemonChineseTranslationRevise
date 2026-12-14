@@ -2,6 +2,44 @@
 .arch armv5te
 .thumb
 
+.global Name_TradeMenu
+.thumb_func
+Name_TradeMenu:
+    ldr r3, =0x118C
+    ldr r3, [r4, r3]
+    b 1f
+
+.global Name_TradeScene
+.thumb_func
+Name_TradeScene:
+    ldr r3, =0x118C
+    ldr r3, [r5, r3]
+1:
+    cmp r3, #4                  // POKEMONTRADE_TYPE_EVENT
+    beq 2f
+    ldr r3, =RegisterNickname
+    bx r3
+2:
+    push {r3, r4, r5, lr}
+    adds r5, r0, #0
+    adds r0, r2, #0
+    adds r4, r1, #0
+    ldr r2, [r5, #12]
+    movs r1, #0x73
+    bl PP_Get
+    ldr r3, =RegisterNickname + 0x10
+    bx r3
+
+.global Name_Close
+.thumb_func
+Name_Close:
+    push {r4, lr}
+    bl Name_Finish
+    adds r0, r6, #0
+    ldr r3, =NameinRelease
+    blx r3
+    pop {r4, pc}
+
 #if defined(B) || defined(W)
 .equ NAMEIN_WORK, 0x68
 #else

@@ -8,8 +8,8 @@ endif
 
 gen5_common := scripts/gen5_build.py scripts/gen5_common.py scripts/gen5_download.py requirements.txt scripts/gen5.mk
 gen5_original = $(firstword $(wildcard original_files/$(2)/$(1)/$(3)) original_files/$(2)/$(3))
-gen5_overlays_BW := 0021 0070 0088 0094 0097 0107 0110 0119 0122 0123 0135 0170 0186 0194 0208 0210
-gen5_overlays_B2W2 := 0036 0142 0168 0171 0181 0185 0194 0198 0199 0214 0255 0271 0280 0298 0300
+gen5_overlays_BW := 0010 0021 0070 0088 0094 0097 0107 0110 0119 0122 0123 0131 0135 0170 0171 0186 0194 0195 0208 0210
+gen5_overlays_B2W2 := 0012 0036 0142 0168 0171 0181 0185 0194 0198 0199 0207 0214 0255 0256 0271 0280 0284 0298 0300 0324
 gen5_kana_BW := a/1/1/9
 gen5_kana_B2W2 := a/1/2/0
 
