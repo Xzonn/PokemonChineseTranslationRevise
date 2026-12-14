@@ -49,7 +49,7 @@ def localize_client(game: str, index: int) -> NintendoDSRom:
       for character, glyph_index in original.characterMap.items():
         if 0xAC00 <= character <= 0xD7A3:
           glyph = Glyph(localized.glyphWidth, localized.glyphHeight, localized.bpp, bytes(localized.glyphDataLength))
-          glyph.setPixels([0] * localized.glyphWidth + original.glyphs[glyph_index].getPixels())
+          glyph.setPixels(original.glyphs[glyph_index].getPixels() + [0] * localized.glyphWidth)
           mapping[character] = len(localized.glyphs)
           localized.glyphs.append(glyph)
           localized.widthBlocks[0].widths.append(original.widthBlocks[0].widths[glyph_index])

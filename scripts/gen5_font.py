@@ -78,15 +78,10 @@ def create_font(original: bytes, characters: list[str], index: int) -> bytes:
     width = 9 if index == 1 else 10
   if index in (0, 1):
     padding = 1 if index == 0 else 2
-    fullwidth_letters = {
-      glyph
-      for code, glyph in font.characterMap.items()
-      if index == 0 and (0xFF21 <= code <= 0xFF3A or 0xFF41 <= code <= 0xFF5A)
-    }
+    top = 0 if index == 0 else padding
     font.glyphHeight += padding
     font.glyphDataLength = (font.glyphWidth * font.glyphHeight * font.bpp + 7) // 8
     for glyph_index, glyph in enumerate(font.glyphs):
-      top = 0 if glyph_index in fullwidth_letters else padding
       pixels = [0] * (font.glyphWidth * top) + glyph.getPixels() + [0] * (font.glyphWidth * (padding - top))
       replacement = Glyph(font.glyphWidth, font.glyphHeight, font.bpp, bytes(font.glyphDataLength))
       replacement.setPixels(pixels)
