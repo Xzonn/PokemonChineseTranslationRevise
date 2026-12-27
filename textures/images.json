@@ -201,6 +201,7 @@
     "resource": "a/0/2/6",
     "type": "screen",
     "graphics": 9,
+    "palette_game": "B2",
     "tile_limit": 512,
     "screens": [
       {
@@ -2930,6 +2931,21 @@
       {
         "layout": 111,
         "palette": 92
+      }
+    ]
+  },
+  {
+    "group": "BW",
+    "resource": "a/0/2/6",
+    "type": "screen",
+    "graphics": 9,
+    "palette_game": "B",
+    "tile_limit": 512,
+    "screens": [
+      {
+        "layout": 10,
+        "palette": 8,
+        "png": "BW/a/0/2/6/0009_0010.png"
       }
     ]
   },

@@ -125,6 +125,8 @@ def archive_inputs(group: str, game: str, resource: str):
   if jobs:
     inputs.extend(["textures/images.json", "scripts/gen5_image.py"])
     for job in jobs:
+      if "palette_source" in job:
+        inputs.append(job["palette_source"])
       for view in [job, *job.get("screens", []), *job.get("frames", []), *job.get("parts", [])]:
         for key in ("png", "layout"):
           if isinstance(view.get(key), str):

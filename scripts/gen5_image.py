@@ -1,7 +1,8 @@
 import copy
 
-from gen5_common import read_json
+from gen5_common import original_path, read_json
 from ndspy import _common, color, lz10, lz11
+from ndspy.narc import NARC
 from nitrogfx.convert import NCER, NCGR, NSCR, Tile, json_to_ncer
 from nitrogfx.util import TilesetBuilder
 from PIL import Image
@@ -155,6 +156,8 @@ def read_png(path, colors):
 def import_screens(archive, original, folder, job, edited):
   index = job["graphics"]
   graphics = NCGR.unpack(decode(original[index]))
+  # 共用 RGBA 图片按绘制时的调色板还原索引，各版本沿用自己的显示配色。
+  palettes = NARC.fromFile(job["palette_source"]).files if "palette_source" in job else original
   limit = job.get("tile_limit", 1024)
   used = set()
   for number, member in enumerate(original):
@@ -179,7 +182,7 @@ def import_screens(archive, original, folder, job, edited):
       continue
     layout = view["layout"]
     screen = NSCR.unpack(decode(original[layout]))
-    image = read_png(f"{folder}/{view['png']}", palette_colors(original[view["palette"]]))
+    image = read_png(f"{folder}/{view['png']}", palette_colors(palettes[view["palette"]]))
     assert image.image.size == (screen.width, screen.height), view["png"]
     for position in range(len(screen.map)):
       mapped = map_position(position, screen.width)
@@ -296,6 +299,8 @@ def read_image_config(group: str, game: str):
   resources = {}
   for job in read_json("textures/images.json"):
     if job["group"] == group and job.get("game", game) == game:
+      if job.get("palette_game", game) != game:
+        job["palette_source"] = original_path(group, job["palette_game"], f"data/{job['resource']}")
       resources.setdefault(job["resource"], []).append(job)
   return resources
 
