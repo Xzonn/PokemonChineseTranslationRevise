@@ -12,21 +12,19 @@ typedef struct {
     void *queue;
     u8 reserved6C[0x8C];
     void *frames[8], *frameManager, *blink;
-    u8 list[8], position, result, subSeq, wait, continueResult, buttonSeq, buttonCount;
-    s8 cursor;
-    int scroll, scrollCount, scrollSpeed;
+    u8 list[8], position, result;
 } Menu;
 
 extern int Native_MenuInitWait(Menu *menu);
 extern int Native_MenuMain(Menu *menu);
 extern int Native_MenuRelease(Menu *menu);
 extern int Native_MenuEnd(void *proc, int *state, void *args, Menu *menu);
-extern void Native_ListPalette(Menu *menu, unsigned item, int y, unsigned palette);
+extern void Native_PutListItem(Menu *menu, unsigned item, int y);
+extern void Native_PutListObj(Menu *menu, unsigned index, int y);
+extern void Native_ScrollObj(Menu *menu, int pixels);
 extern int Native_Button(Menu *menu, unsigned next);
 extern void Native_PlaySound(unsigned sound);
 extern unsigned Native_Keys(void);
-extern unsigned Native_Repeat(void);
-extern void Native_Blink(void *blink);
 extern void *Native_CreateWindow(unsigned bg, unsigned x, unsigned y, unsigned width, unsigned height, unsigned palette, unsigned type);
 extern void Native_DeleteWindow(void *window);
 extern void Native_UpdateWindow(void *window);
@@ -42,17 +40,21 @@ extern void NativeHeap_Delete(unsigned heap);
 extern void NativeProc_Next(unsigned overlay, const void *application, void *args);
 extern const u8 LinkApplication[];
 
-enum { INIT_WAIT = 4, MAIN, SCROLL, END_SET = 11 };
-enum { LINK = 8, LINK_RESULT = 9 };
+enum { INIT_WAIT = 4, SCROLL = 6, END_SET = 11 };
+enum { GIFT = 2, LINK = 8, LINK_RESULT = 9 };
 static void *label;
-static unsigned count, selected;
+static unsigned selected;
 
 int LinkMenu_InitWait(Menu *menu)
 {
     if (!label && menu->list[0] == 0) {
-        count = 1;
-        while (count < 8 && menu->list[count] != 8) count++;
-        unsigned y = 16 + (count - 1) * 3;
+        unsigned gift = 1;
+        while (gift < 8 && menu->list[gift] != GIFT) gift++;
+        unsigned y = 16 + gift * 3;
+        for (unsigned i = gift + 1; i < 8 && menu->list[i] != 8; i++)
+            Native_PutListItem(menu, menu->list[i], 16 + i * 3);
+        Native_ScrollObj(menu, 24);
+        Native_PutListObj(menu, 0, 64);
         label = Native_CreateWindow(1, 2, 0, 19, 3, 5, 1);
         Native_AddFrame(menu->frameManager, LINK, 1, 26, 3);
         Native_BindWindow(menu->frameManager, LINK, label);
@@ -73,29 +75,24 @@ int LinkMenu_InitWait(Menu *menu)
 
 int LinkMenu_Main(Menu *menu)
 {
-    unsigned keys = Native_Keys();
-    if (selected && (keys & 1)) {
+    if (selected && (Native_Keys() & 1)) {
         Native_PlaySound(0x54C);
         menu->result = LINK_RESULT;
         return Native_Button(menu, END_SET);
     }
-    unsigned repeat = Native_Repeat();
-    if (label && menu->position + 1 == count && !(keys & 3) && (repeat & (selected ? 64 : 128))) {
-        Native_ListPalette(menu, 7, menu->cursor + menu->scroll / 8, 1);
-        int step = selected ? -3 : 3;
-        int y = menu->cursor + step;
-        menu->scrollCount = 0;
-        if (y < 2 || y + 3 > 24) menu->scrollSpeed = step * 8 / 3;
-        else menu->cursor = y;
-        selected = !selected;
-        Native_PlaySound(0x548);
-        return SCROLL;
+    unsigned previous = menu->position;
+    int state = Native_MenuMain(menu);
+    if (label && state == SCROLL) {
+        // 两行共用神秘礼物的列表位置，滚动和高亮由原菜单处理。
+        unsigned down = menu->position > previous;
+        if (menu->list[previous] == GIFT && down != selected) {
+            menu->position = previous;
+            selected = down;
+        } else {
+            selected = !down && menu->list[menu->position] == GIFT;
+        }
     }
-    if (selected && !(keys & 2)) {
-        Native_Blink(menu->blink);
-        return MAIN;
-    }
-    return Native_MenuMain(menu);
+    return state;
 }
 
 int LinkMenu_Release(Menu *menu)
@@ -103,6 +100,7 @@ int LinkMenu_Release(Menu *menu)
     if (label) {
         Native_DeleteWindow(label);
         label = NULL;
+        selected = 0;
     }
     return Native_MenuRelease(menu);
 }
