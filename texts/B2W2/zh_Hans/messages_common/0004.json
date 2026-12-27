@@ -2,7 +2,7 @@
   {
     "key": "B2W2_messages_common_0004_0000",
     "original": "すべての　セーブデータエリアを\nしょうきょ　しますか？",
-    "translation": "要删除所有的保存数据吗？",
+    "translation": "要删除所有的保存数据吗？\n当前版本：${VERSION}",
     "index": 0
   },
   {
