@@ -1,0 +1,26 @@
+---
+type Props = ({ aid: string } | { bvid: string }) & { page?: string; title?: string };
+const { page, title = "Bilibili视频播放器" } = Astro.props;
+const params = new URLSearchParams("aid" in Astro.props ? { aid: Astro.props.aid } : { bvid: Astro.props.bvid });
+if (page) {
+  params.set("page", page);
+}
+---
+
+<iframe
+  src={`https://player.bilibili.com/player.html?${params}`}
+  title={title}
+  allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+  allowfullscreen
+  loading="lazy"
+></iframe>
+<style>
+  iframe {
+    display: block;
+    margin: 15px auto;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16/9;
+    border: 0;
+  }
+</style>

@@ -1,0 +1,316 @@
+---
+import Default from "../layouts/Default.astro";
+import Figure from "../components/Figure.astro";
+import Instructions from "../components/Instructions.astro";
+const base = import.meta.env.BASE_URL;
+---
+
+<Default>
+  <div class="alert alert-info" role="alert">
+    <p>
+      <strong>
+        <a href="#使用方式">太长不看，跳转到链接</a>
+      </strong>
+    </p>
+  </div>
+
+  <h2 id="说明">说明</h2>
+  <p>
+    近年来，官方中文版的《宝可梦》系列游戏所用的译名已经深入人心。对于旧世代的《宝可梦》游戏而言，使用官方译名无疑将更有利于玩家间的交流。
+  </p>
+  <p>
+    本项目是对Nintendo
+    DS平台的第四世代《宝可梦》游戏（《钻石／珍珠／白金／心金／魂银》）的简体中文汉化，不仅采用了《宝可梦》系列最新官方译名，还对原有的汉化文本进行了完全修订，提升了翻译质量，此外还添加了一些额外功能。
+  </p>
+  <p>
+    本汉化以补丁形式提供。
+    <strong style="color: var(--color-warm);">如需转载，请保留压缩包中的说明文件以方便获取进一步更新。</strong>
+  </p>
+
+  <h2 id="汉化名单">汉化名单</h2>
+  <ul>
+    <li>
+      <strong>初始版本汉化</strong>：YYJoy汉化组（《
+      <a target="_blank" href={`${base}DP.html`}>
+        钻石／珍珠
+      </a>
+      》）、ACG汉化组（《
+      <a target="_blank" href={`${base}Pt.html`}>
+        白金
+      </a>
+      ／
+      <a target="_blank" href={`${base}HGSS.html`}>
+        心金／魂银
+      </a>
+      》）
+    </li>
+    <li>
+      <strong>文本修正、本地化改动</strong>：Xzonn
+    </li>
+    <li>
+      <strong>二进制代码构建</strong>：Xzonn（基于{" "}
+      <a target="_blank" href="https://devkitpro.org/wiki/Getting_Started">
+        devkitPro
+      </a>{" "}
+      编译，参考了Jonko编写的{" "}
+      <a target="_blank" href="https://github.com/haroohie-club/NitroPacker">
+        NitroPacker
+      </a>
+      ）
+    </li>
+    <li>
+      <strong>
+        <a target="_blank" href="https://tieba.baidu.com/p/4518179164?see_lz=1">
+          标题图标制作
+        </a>
+      </strong>
+      ：大神丶橡皮
+    </li>
+    <li>
+      <strong>
+        <a target="_blank" href="https://bbs.oldmantvg.net/thread-18167.htm">
+          宝可计步器汉化
+        </a>
+      </strong>
+      ：OS（翻译）、圈叉汉化组（制作）
+    </li>
+    <li>
+      <strong>
+        <a target="_blank" href="https://bbs.oldmantvg.net/thread-44009.htm">
+          第三、四世代汉化版中文字符转换程序
+        </a>
+      </strong>
+      ：圈叉汉化组
+    </li>
+    <li>
+      <strong>
+        <a target="_blank" href="https://github.com/R-YaTian/DS-Internet-CHS">
+          Wi-Fi Connection设置界面汉化
+        </a>
+      </strong>
+      ：天涯、F君
+    </li>
+  </ul>
+
+  <h2 id="使用方式">使用方式</h2>
+  <Instructions />
+  <p>原始ROM可以为日本版或汉化修正版2.0.0及以后的版本。其中日本版的MD5校验码：</p>
+  <ul>
+    <li>
+      <a target="_blank" href="https://datomatic.no-intro.org/index.php?page=show_record&s=28&n=6641">
+        《钻石》
+      </a>
+      ：<code>c1d66b8d4fbdbfa57ff4868970fe19d2</code>
+    </li>
+    <li>
+      <a target="_blank" href="https://datomatic.no-intro.org/index.php?page=show_record&s=28&n=4929">
+        《珍珠》
+      </a>
+      ：<code>751d4a0524e4ef38b153ccfb5d21271f</code>
+    </li>
+    <li>
+      <a target="_blank" href="https://datomatic.no-intro.org/index.php?page=show_record&s=28&n=2641">
+        《白金》
+      </a>
+      ：<code>8271f64f5c7fb299adf937a8be6d8c88</code>
+    </li>
+    <li>
+      <a target="_blank" href="https://datomatic.no-intro.org/index.php?page=show_record&s=28&n=4168">
+        《心金》
+      </a>
+      ：<code>e3f7933aee8cc2694629293f16c1c0a8</code>
+    </li>
+    <li>
+      <a target="_blank" href="https://datomatic.no-intro.org/index.php?page=show_record&s=28&n=4169">
+        《魂银》
+      </a>
+      ：<code>a1211b2d44e551197712177e3d50b491</code>
+    </li>
+  </ul>
+  <p>补丁压缩包下载地址：</p>
+  <ul>
+    <li>
+      GitHub：
+      <a target="_blank" href="https://github.com/Xzonn/PokemonChineseTranslationRevise/releases/latest/">
+        https://github.com/Xzonn/PokemonChineseTranslationRevise/releases/latest/
+      </a>
+    </li>
+    <li>
+      百度网盘：
+      <a target="_blank" href="https://pan.baidu.com/s/1tLhRCJjMfZJuxZSvD4I1GQ?pwd=pkmn">
+        https://pan.baidu.com/s/1tLhRCJjMfZJuxZSvD4I1GQ?pwd=pkmn
+      </a>
+    </li>
+  </ul>
+  <p>补丁应用工具下载地址（Windows/Linux/macOS/Android）：</p>
+  <ul>
+    <li>
+      GitHub：
+      <a target="_blank" href="https://github.com/Xzonn/NitroPatcher/releases/latest/">
+        https://github.com/Xzonn/NitroPatcher/releases/latest/
+      </a>
+    </li>
+    <li>
+      百度网盘：
+      <a target="_blank" href="https://pan.baidu.com/s/1vXynSX1WauU3FeGHDnrDfg?pwd=ntro">
+        https://pan.baidu.com/s/1vXynSX1WauU3FeGHDnrDfg?pwd=ntro
+      </a>
+    </li>
+  </ul>
+  <p>各版本详细说明：</p>
+  <table class="figure-table">
+    <tbody>
+      <tr>
+        <td>
+          <Figure
+            link="DP.html"
+            src="9938f0f795848274294631bb0d8fa323.jpg"
+            alt="《宝可梦 钻石／珍珠》"
+            width={588}
+            height={331}
+          />
+        </td>
+        <td>
+          <Figure
+            link="Pt.html"
+            src="efdd474ffac175997868fa704bdc063e.jpg"
+            alt="《宝可梦 白金》"
+            width={588}
+            height={331}
+          />
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <Figure
+            link="HGSS.html"
+            src="3e6f40d11d826cc1f4babd1c5b2147b0.jpg"
+            alt="《宝可梦 心金／魂银》"
+            width={588}
+            height={331}
+          />
+        </td>
+        <td>
+          <Figure
+            link="PKHeX.html"
+            src="a7b4b821e754b775055372bb0380bc0d.png"
+            alt="可用于《宝可梦》第四世代汉化修正版的PKHeX版本"
+            width={588}
+            height={331}
+          />
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 id="功能介绍">功能介绍</h2>
+  <h5 id="连接交换">连接交换</h5>
+  <p>
+    自《白金／心金／魂银》1.5.0版、《钻石／珍珠》2.0.0版起，第四世代所有游戏之间均采用了完全相同的码表，因此可以实现不同版本之间的连接交换，而不会出现乱码问题。
+  </p>
+  <p>
+    对于新版本汉化修正补丁读取旧版本存档时可能存在的乱码问题，请参见
+    <a href={`${base}CharTable.html#各汉化版本的码表兼容性`}>各汉化版本的码表兼容性</a>。
+  </p>
+  <h5 id="宝可计步器汉化">宝可计步器汉化</h5>
+  <p>（1.5.0版加入，OS翻译、圈叉汉化组制作）</p>
+  <p>
+    详情：
+    <a target="_blank" href="https://bbs.oldmantvg.net/thread-18167.htm">
+      https://bbs.oldmantvg.net/thread-18167.htm
+    </a>
+  </p>
+  <p>
+    《心金／魂银》发售时捆绑了一个宝可计步器。在拥有《心金／魂银／黑／白／黑2／白2》正版卡带和宝可计步器的情况下，可以通过TWiLight
+    Menu++ 运行汉化版游戏，将宝可计步器的汉化程序发送到宝可计步器中。
+  </p>
+  <h5 id="通过简单会话解锁神秘礼物">通过“简单会话”解锁神秘礼物</h5>
+  <p>（2.0.0版加入）</p>
+  <p>
+    在第四世代游戏中，可以通过输入特定的短语，解锁神秘礼物，或获得特殊壁纸、宝可梦的蛋等。在《钻石／珍珠／白金》中，需要对祝庆电视台三楼的制作人输入。在《心金／魂银》中，需要对桔梗市宝可梦中心的阿始输入。
+  </p>
+  <p>在《钻石／珍珠／白金》中，输入特定的短语后可以解锁神秘礼物界面。神秘礼物的开启密语为“大家 快乐 Wi-Fi 连接”。</p>
+  <p>
+    此外，特殊壁纸、宝可梦的蛋密语的四个词语是根据训练家ID（ID No.）确定的，可以使用
+    <a href={`${base}Aikotoba.html`}>密语计算器</a>计算适用于汉化版的密语。
+  </p>
+  <h5 id="第三四世代汉化版联动">第三、四世代汉化版联动</h5>
+  <p>（2.1.0版加入）</p>
+  <p>
+    详情：
+    <a target="_blank" href="https://bbs.oldmantvg.net/thread-44009.htm">
+      https://bbs.oldmantvg.net/thread-44009.htm
+    </a>
+  </p>
+  <p>
+    第三、四世代《宝可梦》游戏可通过伙伴公园联动，从而将第三世代的宝可梦传送到第四世代。自2.1.0版本起，加入了一个中文字符转换程序，允许将口袋群星SP汉化组制作的《火红／叶绿／绿宝石》汉化版中的宝可梦传送到第四世代而不会出现乱码的问题。
+  </p>
+  <h5 id="日文宝可梦名字补丁">日文宝可梦名字补丁</h5>
+  <p>（2.1.0版加入）</p>
+  <p>
+    考虑到部分玩家的联机、向后世代传送的需求，特别提供了一个日文宝可梦名字补丁。使用这个补丁后，游戏中新捕捉的宝可梦的名字将会使用日文名（不影响已有的宝可梦）。
+  </p>
+  <p>如需使用，需要先对ROM使用通常版本的补丁，再使用此补丁。</p>
+
+  <h2 id="常见问题">常见问题</h2>
+  <h5 id="1-提示原始rom的md5校验失败是怎么回事">1. 提示“原始ROM的MD5校验失败”是怎么回事？</h5>
+  <p>原始ROM为日本版ROM，也可使用已经打好2.0.0及以后版本的补丁的ROM。</p>
+  <p>如果你使用过日文宝可梦名字补丁，那么应用更新补丁时也会提示“原始ROM的MD5校验失败”，这是正常现象。</p>
+  <h5 id="2-如何获取rom">2. 如何获取ROM？</h5>
+  <p>
+    如果你有正版卡带，请参照
+    <a target="_blank" href="https://haroohie.club/zh-hans/chokuretsu/guide/dumping-the-rom">
+      这篇文章
+    </a>
+    提取ROM。
+  </p>
+  <h5 id="3-正版卡带能否使用补丁">3. 正版卡带能否使用补丁？</h5>
+  <p>
+    目前还没有能够给正版卡带打补丁的方式。你仍然需要提取ROM后对ROM打补丁，然后使用烧录卡或
+    <a target="_blank" href="https://github.com/DS-Homebrew/TWiLightMenu">
+      TWiLight Menu++
+    </a>{" "}
+    运行。采用TWiLight Menu++ 时，通过特定操作可以读写正版卡带的存档，请参照
+    <a target="_blank" href="https://bbs.oldmantvg.net/thread-22894.htm">
+      这篇文章
+    </a>
+    。
+  </p>
+  <h5 id="4-如何确定汉化修正版的版本">4. 如何确定汉化修正版的版本？</h5>
+  <p>
+    在标题屏幕上按 <kbd>↑ + SELECT + B</kbd>
+    ，即可查看汉化修正版的版本信息。注意这个组合按键实际上是删除保存数据的按键，如果你只是想查看版本信息，请务必不要误删存档。
+  </p>
+
+  <h2 id="截图预览">截图预览</h2>
+  <div class="gallery">
+    <Figure src="title-D.png" alt="《宝可梦 钻石》标题" />
+    <Figure src="title-P.png" alt="《宝可梦 珍珠》标题" />
+    <Figure src="title-Pt.png" alt="《宝可梦 白金》标题" />
+    <Figure src="title-HG.png" alt="《宝可梦 心金》标题" />
+    <Figure src="title-SS.png" alt="《宝可梦 魂银》标题" />
+  </div>
+  <h2 id="进阶说明">进阶说明</h2>
+  <p>
+    如果你有任何问题反馈、意见建议，请通过
+    <a target="_blank" href="https://space.bilibili.com/16114399">
+      Bilibili
+    </a>
+    私信联系我。
+  </p>
+  <p>
+    如果你想获取最新的汉化版本，可以访问
+    <a target="_blank" href="https://github.com/Xzonn/PokemonChineseTranslationRevise">
+      GitHub上的项目仓库
+    </a>
+    。
+  </p>
+  <p>
+    如果你希望自己处理文本、字库、替换narc中的文件，可以使用<a href={`${base}Tools.html`}>我编写的命令行工具</a>
+    ，或是使用
+    <a target="_blank" href="https://xzonn.top/posts/Pokemon-Gen-4-Font-Patch.html">
+      字库扩容补丁
+    </a>
+    。
+  </p>
+</Default>

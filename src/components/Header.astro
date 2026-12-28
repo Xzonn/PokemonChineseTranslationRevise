@@ -1,0 +1,31 @@
+---
+interface Props {
+  name: string;
+}
+const base = import.meta.env.BASE_URL;
+---
+
+<header class="pg-header">
+  <a class="brand" href={base}>
+    {Astro.props.name}
+  </a>
+  <button type="button" aria-label="切换导航条" aria-controls="pg-navbar" aria-expanded="false">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+  <nav id="pg-navbar">
+    <a href={`${base}DP.html`}>《钻石／珍珠》</a>
+    <a href={`${base}Pt.html`}>《白金》</a>
+    <a href={`${base}HGSS.html`}>《心金／魂银》</a>
+    <a href={`${base}Tools.html`}>补丁工具</a>
+    <a href={`${base}Aikotoba.html`}>密语计算器</a>
+    <a href={`${base}PKHeX.html`}>PKHeX</a>
+  </nav>
+</header>
+<script>
+  const button = document.querySelector<HTMLButtonElement>(".pg-header button")!;
+  button.addEventListener("click", () => {
+    button.ariaExpanded = String(button.ariaExpanded !== "true");
+  });
+</script>

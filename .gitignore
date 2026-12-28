@@ -1,8 +1,5 @@
-# Jekyll
-_site/
-.sass-cache/
-.jekyll-cache/
-.jekyll-metadata
+# Astro
+.astro/
 
 # Visual Studio
 .vs
@@ -11,11 +8,7 @@ _site/
 .vscode
 *.code-workspace
 
-# Bundler
-.bundle/
-vendor/
-
-# Npm
+# pnpm
 node_modules/
 
 # Ossutil

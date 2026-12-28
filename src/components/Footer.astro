@@ -1,0 +1,41 @@
+---
+interface Props {
+  name: string;
+  isPatch: boolean;
+}
+const { name, isPatch } = Astro.props;
+---
+
+<footer class="pg-footer">
+  <div class="container">
+    <p>
+      本站为爱好者设立，与任天堂无关。
+      {isPatch ? (
+        <>
+          本补丁采用“
+          <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/deed.zh">署名-非商业性使用-相同方式共享 3.0</a>
+          ”进行许可。
+        </>
+      ) : (
+        <>
+          本工具采用“
+          <a href="https://github.com/Xzonn/PokemonChineseTranslationRevise/blob/master/LICENSE">
+            GNU General Public License v3.0
+          </a>
+          ”进行许可。
+        </>
+      )}
+    </p>
+    <ul>
+      <li>
+        &copy; 2021 - {new Date().getFullYear()} 来自{name}
+      </li>
+      <li>
+        由<a href="https://pages.github.com/">GitHub Pages</a>生成
+      </li>
+      <li>
+        <a href="https://github.com/Xzonn/PokemonChineseTranslationRevise/">源代码</a>
+      </li>
+    </ul>
+  </div>
+</footer>

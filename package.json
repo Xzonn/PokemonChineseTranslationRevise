@@ -2,14 +2,38 @@
   "name": "pctr",
   "version": "0.0.1",
   "description": "《宝可梦》第四世代汉化修正",
-  "main": "index.html",
-  "dependencies": {
-    "less": "^4.1.1",
-    "bootstrap": "^3.4.1"
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.29.0",
+  "engines": {
+    "node": "^24.0.0"
   },
-  "devDependencies": {},
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/sitemap": "^3.7.8",
+    "@eslint/js": "^10.0.1",
+    "@xzonn/han-css": "^3.3.0",
+    "astro": "^7.5.3",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-parser-plain": "^0.1.1",
+    "eslint-plugin-astro": "^3.2.3",
+    "eslint-plugin-prettier": "^5.5.7",
+    "globals": "^17.15.1",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
+    "prettier-plugin-astro": "^1.1.2",
+    "sass": "^1.109.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.77.0"
+  },
   "scripts": {
-    "test": "echo \"Hello, World!\""
+    "dev": "astro dev",
+    "build": "astro build",
+    "check": "astro check",
+    "lint": "eslint . --max-warnings 0",
+    "lint:fix": "pnpm lint --fix",
+    "preview": "astro preview"
   },
   "repository": {
     "type": "git",

@@ -1,0 +1,50 @@
+---
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import "../styles/style.scss";
+
+interface Props {
+  title?: string;
+  isPatch?: boolean;
+}
+
+const name = "《宝可梦》第四世代汉化修正";
+const { title, isPatch = false } = Astro.props;
+const icon = `${import.meta.env.BASE_URL}assets/images/favicon.ico`;
+---
+
+<!doctype html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="keywords" content="宝可梦,精灵宝可梦,钻石,珍珠,白金,心金,魂银,第四世代,汉化修正" />
+    <meta name="referrer" content="same-origin" />
+    <link rel="shortcut icon" href={icon} />
+    <link rel="apple-touch-icon" href={icon} />
+    <link rel="sitemap" href={`${import.meta.env.BASE_URL}sitemap-index.xml`} />
+    <meta name="theme-color" content="#0073ff" />
+    <title>{title ? `${title} - ${name}` : name}</title>
+    {import.meta.env.PROD && (
+      <script
+        is:inline
+        src="https://hm.baidu.com/hm.js?e51c63f6dc2ddbf35c41b08cd39eb20a"
+        referrerpolicy="no-referrer-when-downgrade"
+      ></script>
+    )}
+  </head>
+  <body>
+    <Header name={name} />
+    <div class="pg-heading">
+      <div class="container">
+        <h1>{title ?? name}</h1>
+      </div>
+    </div>
+    <main class="container pg-content">
+      <article>
+        <slot />
+      </article>
+    </main>
+    <Footer name={name} isPatch={isPatch} />
+  </body>
+</html>
