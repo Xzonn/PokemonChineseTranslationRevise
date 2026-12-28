@@ -1,93 +1,21 @@
 ---
-import Patch from "../layouts/Patch.astro";
-import Figure from "../components/Figure.astro";
+const target = `${import.meta.env.BASE_URL}Gen4.html`;
 ---
 
-<Patch
-  game="心金／魂银"
-  banner="3e6f40d11d826cc1f4babd1c5b2147b0.jpg"
-  icons="“精灵宝可梦 心灵之金”“精灵宝可梦 灵魂之银”"
->
-  <table slot="checksums" class="table">
-    <thead>
-      <tr>
-        <th>版本</th>
-        <th>
-          <a target="_blank" href="https://datomatic.no-intro.org/index.php?page=show_record&s=28&n=4168">
-            《心金》
-          </a>
-        </th>
-        <th>
-          <a target="_blank" href="https://datomatic.no-intro.org/index.php?page=show_record&s=28&n=4169">
-            《魂银》
-          </a>
-        </th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>日文原版</td>
-        <td>
-          <code>e3f7933aee8cc2694629293f16c1c0a8</code>
-        </td>
-        <td>
-          <code>a1211b2d44e551197712177e3d50b491</code>
-        </td>
-      </tr>
-      <tr>
-        <td>2.0.0汉化修正版</td>
-        <td>
-          <code>07fc5de0dd108469ca47734c004f3059</code>
-        </td>
-        <td>
-          <code>82c48bcb3bc987b577f341e60511b93b</code>
-        </td>
-      </tr>
-      <tr>
-        <td>2.1.0汉化修正版</td>
-        <td>
-          <code>e05ae6d7be450df85d6c992b367c5161</code>
-        </td>
-        <td>
-          <code>7062238e8d866bd439dd42dfdada9f41</code>
-        </td>
-      </tr>
-      <tr>
-        <td>2.1.1汉化修正版</td>
-        <td>
-          <code>4235f6e2a57e5d48761dd8adf06728b3</code>
-        </td>
-        <td>
-          <code>00fc0be9c07d2790e5b937b527e205ba</code>
-        </td>
-      </tr>
-    </tbody>
-  </table>
-  <Fragment slot="gallery">
-    <Figure src="title-HG.png" alt="《宝可梦 心金》标题" />
-    <Figure src="title-SS.png" alt="《宝可梦 魂银》标题" />
-    <Figure src="9541899781e79952151c312c60affbc1.png" alt="宝可计步器" />
-  </Fragment>
-  <p>
-    ACG汉化组发布页面：
-    <a target="_blank" href="http://zt.tgbus.com/acghh/Work/2010/07/02/18593618170.shtml">
-      【ACG】0060-NDS-ACG汉化组作品《口袋妖怪：心灵之金》
-    </a>
-    ／
-    <a target="_blank" href="http://zt.tgbus.com/acghh/Work/2010/07/09/23061618359.shtml">
-      【ACG】0061-NDS-ACG汉化组作品《口袋妖怪：灵魂之银》
-    </a>
-  </p>
-  <p>汉化名单：</p>
-  <ul>
-    <li>破解：Joyce，EW</li>
-    <li>
-      翻译：囧囧的小霏，悠幻翼逝，xiaolincryst，猫姫やんこ，海客，水天兰，WGWG，倒霉孩子，takutaku，零，Aquariusの群，小侠，Our
-      Story℃
-    </li>
-    <li>润色：圣月祭司，Our Story℃</li>
-    <li>美工：OPERA，骏狼不凡</li>
-    <li>名词：pk迪、fb1324</li>
-    <li>测试：Rambutan、宝石海星、圣幻光线、ganzihe，河马，无冰南极，bless1001</li>
-  </ul>
-</Patch>
+<!doctype html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="refresh" content={`0; url=${target}`} />
+    <link rel="canonical" href={new URL(target, Astro.site)} />
+    <title>《宝可梦》第四世代汉化补丁</title>
+    <script is:inline define:vars={{ target }}>
+      location.replace(target);
+    </script>
+  </head>
+  <body>
+    <p>
+      正在跳转到<a href={target}>《宝可梦》第四世代汉化补丁</a>。
+    </p>
+  </body>
+</html>

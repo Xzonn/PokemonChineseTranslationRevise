@@ -1,80 +1,21 @@
 ---
-import Patch from "../layouts/Patch.astro";
-import Figure from "../components/Figure.astro";
+const target = `${import.meta.env.BASE_URL}Gen4.html`;
 ---
 
-<Patch game="白金" banner="efdd474ffac175997868fa704bdc063e.jpg" icons="“精灵宝可梦 白金”">
-  <table slot="checksums" class="table">
-    <thead>
-      <tr>
-        <th>版本</th>
-        <th>
-          <a target="_blank" href="https://datomatic.no-intro.org/index.php?page=show_record&s=28&n=2641">
-            《白金》
-          </a>
-        </th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>日文原版</td>
-        <td>
-          <code>8271f64f5c7fb299adf937a8be6d8c88</code>
-        </td>
-      </tr>
-      <tr>
-        <td>2.0.0汉化修正版</td>
-        <td>
-          <code>4133c9053a5fe47b815184e0e725671e</code>
-        </td>
-      </tr>
-      <tr>
-        <td>2.1.0汉化修正版</td>
-        <td>
-          <code>38b985d314db90efc9a174a63e7d6d5c</code>
-        </td>
-      </tr>
-      <tr>
-        <td>2.1.1汉化修正版</td>
-        <td>
-          <code>203b3fe94134406db7681ea51af5fd0f</code>
-        </td>
-      </tr>
-    </tbody>
-  </table>
-  <Fragment slot="gallery">
-    <Figure src="title-Pt.png" alt="《宝可梦 白金》标题" />
-    <Figure src="953bc2bd9b1f4e47d006d16d51a726eb.png" alt="宝可梦图鉴列表" />
-    <Figure src="4602d59f4207eb6fee356575a2fec45a.png" alt="宝可梦图鉴介绍" />
-  </Fragment>
-  <p>
-    ACG汉化组发布页面：
-    <a target="_blank" href="http://zt.tgbus.com/acghh/Work/2009/08/01/1057257087.shtml">
-      0038-NDS-口袋妖怪:白金
-    </a>
-  </p>
-  <p>汉化名单：</p>
-  <ul>
-    <li>
-      破解：
-      <ul>
-        <li>技术顾问：flyeyes</li>
-        <li>文本解密：chyt</li>
-        <li>资源拆包：阿德</li>
-        <li>文本破解：Joyce</li>
-        <li>字库破解：Joyce</li>
-        <li>图片破解：easyWorld</li>
-      </ul>
-    </li>
-    <li>美工：LOGO制作：骏狼不凡 字模制作：hippopo</li>
-    <li>
-      翻译：由基拉，海客，oddboy，降谷建志，東瀛流水，无恨生，忘却巡回，S-R-X，小白羊，chunjie，真红命，阿牛，-273℃，佐仓蜜柑，OurStory℃
-    </li>
-    <li>
-      润色：ahlai，wjy1987，zmmc，brain，小心点，马里，宝石海星123，deathkira，winepanda1234，Fb1324，圣月祭司，pk迪
-    </li>
-    <li>测试：溪云山雨，禾口言皆，LeeMingYu，樱染，lovemusic</li>
-    <li>打杂：Pluto</li>
-    <li>友情支援：幻化绝影</li>
-  </ul>
-</Patch>
+<!doctype html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="refresh" content={`0; url=${target}`} />
+    <link rel="canonical" href={new URL(target, Astro.site)} />
+    <title>《宝可梦》第四世代汉化补丁</title>
+    <script is:inline define:vars={{ target }}>
+      location.replace(target);
+    </script>
+  </head>
+  <body>
+    <p>
+      正在跳转到<a href={target}>《宝可梦》第四世代汉化补丁</a>。
+    </p>
+  </body>
+</html>

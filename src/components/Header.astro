@@ -3,29 +3,68 @@ interface Props {
   name: string;
 }
 const base = import.meta.env.BASE_URL;
+const pages = [
+  ["Gen4", "第四世代"],
+  ["Gen5", "第五世代"],
+  ["Gen6", "第六世代"],
+  ["PKHeX", "PKHeX"],
+  ["Aikotoba", "密语计算器"],
+];
+const current = Astro.url.pathname.slice(base.length).replace(/(\.html|\/)$/, "");
+const section = ["Nightly", "CharTable"].includes(current) ? "Gen4" : current;
 ---
 
 <header class="pg-header">
-  <a class="brand" href={base}>
-    {Astro.props.name}
-  </a>
-  <button type="button" aria-label="切换导航条" aria-controls="pg-navbar" aria-expanded="false">
-    <span></span>
-    <span></span>
-    <span></span>
-  </button>
-  <nav id="pg-navbar">
-    <a href={`${base}DP.html`}>《钻石／珍珠》</a>
-    <a href={`${base}Pt.html`}>《白金》</a>
-    <a href={`${base}HGSS.html`}>《心金／魂银》</a>
-    <a href={`${base}Tools.html`}>补丁工具</a>
-    <a href={`${base}Aikotoba.html`}>密语计算器</a>
-    <a href={`${base}PKHeX.html`}>PKHeX</a>
-  </nav>
+  <div class="container">
+    <a class="brand" href={base} aria-current={!current || current === "index" ? "page" : undefined}>
+      <img src={`${base}assets/images/favicon.ico`} width="30" height="30" alt="" />
+      <span>{Astro.props.name}</span>
+    </a>
+    <button type="button" id="menu" aria-label="切换导航条" aria-controls="pg-navbar" aria-expanded="false">
+      <svg viewBox="0 0 24 24">
+        <path d="M3 6h18M3 12h18M3 18h18" />
+      </svg>
+    </button>
+    <nav id="pg-navbar">
+      {pages.map(([path, label]) => (
+        <a href={`${base}${path}.html`} aria-current={section === path ? "page" : undefined}>
+          <span>{label}</span>
+        </a>
+      ))}
+    </nav>
+    <button type="button" id="mode" aria-label="切换深色模式">
+      <svg viewBox="0 0 24 24" class="moon">
+        <path d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z" />
+      </svg>
+      <svg viewBox="0 0 24 24" class="sun">
+        <circle cx="12" cy="12" r="4" />
+        <path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2" />
+      </svg>
+    </button>
+    <a class="repo" aria-label="GitHub 仓库" href="https://github.com/Xzonn/PokemonChineseTranslationRevise/">
+      <svg viewBox="0 0 24 24" fill="currentColor" stroke="none">
+        <g id="github-mark">
+          <path d="M12 .7a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2.14c-3.21.7-3.89-1.36-3.89-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.27 5.69.42.36.78 1.06.78 2.14v3.18c0 .31.21.68.8.56A11.5 11.5 0 0 0 12 .7Z" />
+        </g>
+      </svg>
+    </a>
+  </div>
 </header>
 <script>
-  const button = document.querySelector<HTMLButtonElement>(".pg-header button")!;
-  button.addEventListener("click", () => {
-    button.ariaExpanded = String(button.ariaExpanded !== "true");
+  const menu = document.querySelector<HTMLButtonElement>("#menu")!;
+  document.addEventListener("click", (event) => {
+    menu.ariaExpanded = String(menu.contains(event.target as Node) && menu.ariaExpanded !== "true");
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && menu.ariaExpanded === "true") {
+      menu.ariaExpanded = "false";
+      menu.focus();
+    }
+  });
+  document.querySelector("#mode")!.addEventListener("click", () => {
+    const root = document.documentElement;
+    const mode = getComputedStyle(root).colorScheme === "dark" ? "light" : "dark";
+    root.dataset.mode = mode;
+    localStorage.setItem("pctr-mode", mode);
   });
 </script>

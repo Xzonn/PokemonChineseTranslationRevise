@@ -107,84 +107,160 @@ const files = "https://github.com/Xzonn/PokemonChineseTranslationRevise/raw/mast
     表示对话翻页。为了兼容之前的版本，使用新版本导出的文本第一行会加入<code>#3</code>，表明为新版本导出的文本。
   </p>
   <h2 id="各汉化版本的码表兼容性">各汉化版本的码表兼容性</h2>
-  <table class="table table-bordered">
-    <thead>
-      <tr>
-        <th rowspan="2">语言</th>
-        <th colspan="2" rowspan="2">
-          存档来源
-        </th>
-        <th colspan="2">钻石／珍珠</th>
-        <th>白金／心金／魂银</th>
-      </tr>
-      <tr>
-        <th>2.0.0 及以后版本</th>
-        <th>0.9.0 版</th>
-        <th>所有版本</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>日文</td>
-        <td colspan="2">任意游戏</td>
-        <td class="success">正常</td>
-        <td class="success">正常</td>
-        <td class="success">正常</td>
-      </tr>
-      <tr>
-        <td>英文</td>
-        <td colspan="2">任意游戏</td>
-        <td class="success">正常</td>
-        <td class="success">正常</td>
-        <td class="success">正常</td>
-      </tr>
-      <tr>
-        <td rowspan="6">中文</td>
-        <td rowspan="2">钻石／珍珠</td>
-        <td>YYJoy版</td>
-        <td class="danger">不正常，显示为乱码</td>
-        <td class="success">正常</td>
-        <td class="danger">不正常，显示为乱码</td>
-      </tr>
-      <tr>
-        <td>Xzonn 修正版，0.9.0 版</td>
-        <td class="danger">不正常，显示为乱码</td>
-        <td class="success">正常</td>
-        <td class="danger">不正常，显示为乱码</td>
-      </tr>
-      <tr>
-        <td rowspan="2">白金</td>
-        <td>ACG 版</td>
-        <td class="success">正常</td>
-        <td class="danger">不正常，显示为乱码</td>
-        <td class="success">正常</td>
-      </tr>
-      <tr>
-        <td>Xzonn 修正版，1.5.0 版</td>
-        <td class="success">正常</td>
-        <td class="danger">不正常，显示为乱码</td>
-        <td class="success">正常</td>
-      </tr>
-      <tr>
-        <td rowspan="2">心金／魂银</td>
-        <td>ACG 版</td>
-        <td class="danger">不正常，显示为乱码</td>
-        <td class="danger">不正常，显示为乱码</td>
-        <td class="danger">不正常，显示为乱码</td>
-      </tr>
-      <tr>
-        <td>Xzonn 修正版，1.5.0 版</td>
-        <td class="success">正常</td>
-        <td class="danger">不正常，显示为乱码</td>
-        <td class="success">正常</td>
-      </tr>
-      <tr>
-        <td>韩文</td>
-        <td colspan="2">非汉化版游戏</td>
-        <td class="danger">不正常，显示为中文</td>
-        <td class="danger">不正常，显示为中文</td>
-        <td class="danger">不正常，显示为中文</td>
-      </tr>
-    </tbody>
-  </table>
+  <div class="table-scroll">
+    <table class="table">
+      <thead>
+        <tr>
+          <th rowspan="2">语言</th>
+          <th colspan="2" rowspan="2">
+            存档来源
+          </th>
+          <th colspan="2">钻石／珍珠</th>
+          <th>白金／心金／魂银</th>
+        </tr>
+        <tr>
+          <th>2.0.0 及以后版本</th>
+          <th>0.9.0 版</th>
+          <th>所有版本</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>日文</td>
+          <td colspan="2">任意游戏</td>
+          <td>
+            <span class="badge success">正常</span>
+          </td>
+          <td>
+            <span class="badge success">正常</span>
+          </td>
+          <td>
+            <span class="badge success">正常</span>
+          </td>
+        </tr>
+        <tr>
+          <td>英文</td>
+          <td colspan="2">任意游戏</td>
+          <td>
+            <span class="badge success">正常</span>
+          </td>
+          <td>
+            <span class="badge success">正常</span>
+          </td>
+          <td>
+            <span class="badge success">正常</span>
+          </td>
+        </tr>
+        <tr>
+          <td rowspan="6">中文</td>
+          <td rowspan="2">钻石／珍珠</td>
+          <td>YYJoy版</td>
+          <td>
+            <span class="badge danger" title="不正常，显示为乱码">
+              乱码
+            </span>
+          </td>
+          <td>
+            <span class="badge success">正常</span>
+          </td>
+          <td>
+            <span class="badge danger" title="不正常，显示为乱码">
+              乱码
+            </span>
+          </td>
+        </tr>
+        <tr>
+          <td>Xzonn 修正版，0.9.0 版</td>
+          <td>
+            <span class="badge danger" title="不正常，显示为乱码">
+              乱码
+            </span>
+          </td>
+          <td>
+            <span class="badge success">正常</span>
+          </td>
+          <td>
+            <span class="badge danger" title="不正常，显示为乱码">
+              乱码
+            </span>
+          </td>
+        </tr>
+        <tr>
+          <td rowspan="2">白金</td>
+          <td>ACG 版</td>
+          <td>
+            <span class="badge success">正常</span>
+          </td>
+          <td>
+            <span class="badge danger" title="不正常，显示为乱码">
+              乱码
+            </span>
+          </td>
+          <td>
+            <span class="badge success">正常</span>
+          </td>
+        </tr>
+        <tr>
+          <td>Xzonn 修正版，1.5.0 版</td>
+          <td>
+            <span class="badge success">正常</span>
+          </td>
+          <td>
+            <span class="badge danger" title="不正常，显示为乱码">
+              乱码
+            </span>
+          </td>
+          <td>
+            <span class="badge success">正常</span>
+          </td>
+        </tr>
+        <tr>
+          <td rowspan="2">心金／魂银</td>
+          <td>ACG 版</td>
+          <td>
+            <span class="badge danger" title="不正常，显示为乱码">
+              乱码
+            </span>
+          </td>
+          <td>
+            <span class="badge danger" title="不正常，显示为乱码">
+              乱码
+            </span>
+          </td>
+          <td>
+            <span class="badge danger" title="不正常，显示为乱码">
+              乱码
+            </span>
+          </td>
+        </tr>
+        <tr>
+          <td>Xzonn 修正版，1.5.0 版</td>
+          <td>
+            <span class="badge success">正常</span>
+          </td>
+          <td>
+            <span class="badge danger" title="不正常，显示为乱码">
+              乱码
+            </span>
+          </td>
+          <td>
+            <span class="badge success">正常</span>
+          </td>
+        </tr>
+        <tr>
+          <td>韩文</td>
+          <td colspan="2">非汉化版游戏</td>
+          <td>
+            <span class="badge danger">不正常，显示为中文</span>
+          </td>
+          <td>
+            <span class="badge danger">不正常，显示为中文</span>
+          </td>
+          <td>
+            <span class="badge danger">不正常，显示为中文</span>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
 </Default>

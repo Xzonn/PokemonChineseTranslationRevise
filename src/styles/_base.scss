@@ -1,0 +1,154 @@
+$font-family-sans-serif-chinese:
+  "Source Han Sans CN", "Source Han Sans SC", "Source Han Sans", "Noto Sans CJK SC", "Hiragino Sans GB", "PingFang SC",
+  "Microsoft YaHei";
+$font-family-sans-serif-latin: "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  font-size: 16px;
+  scroll-padding-top: 96px;
+}
+body {
+  display: flex;
+  flex-flow: column;
+  min-height: 100vh;
+  margin: 0;
+  font-family: $font-family-sans-serif-latin, $font-family-sans-serif-chinese, sans-serif;
+  line-height: 1.75;
+  color: var(--text);
+  background: var(--canvas);
+  overflow-wrap: anywhere;
+}
+.biaodian {
+  font-family: $font-family-sans-serif-chinese, sans-serif;
+}
+body,
+.biaodian {
+  &[lang="en"],
+  [lang="en"],
+  [lang="en"] & {
+    font-family: $font-family-sans-serif-latin, sans-serif;
+  }
+}
+h-hws:not(.quote-inner, .quote-outer) {
+  display: inline;
+  user-select: none;
+  letter-spacing: -0.15em;
+}
+a {
+  color: var(--accent);
+  text-decoration: none;
+  text-underline-offset: 0.2em;
+}
+a:hover {
+  text-decoration: underline;
+}
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+button,
+summary {
+  cursor: pointer;
+}
+button {
+  border: 0;
+  padding: 0;
+  background: none;
+}
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+svg {
+  width: 21px;
+  height: 21px;
+}
+svg:not([fill]) {
+  stroke: currentColor;
+  stroke-width: 1.8;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+h1,
+h2,
+h3,
+h4 {
+  line-height: 1.4;
+  text-wrap: balance;
+}
+h1 {
+  margin: 0;
+  font-size: clamp(1.65rem, 3.4vw, 2.65rem);
+}
+h2 {
+  font-size: 1.52rem;
+  margin: 2.3em 0 0.85em;
+}
+h2::before {
+  content: "";
+  display: inline-block;
+  width: 0.21em;
+  height: 0.95em;
+  border-radius: 5px;
+  background: var(--glow);
+  margin-right: 0.5em;
+  vertical-align: -0.04em;
+}
+h3 {
+  font-size: 1.16rem;
+  margin: 1.6em 0 0.75em;
+}
+p,
+ul,
+ol {
+  margin: 0 0 1em;
+}
+ol,
+ul {
+  padding-left: 1.45em;
+}
+li > ul,
+li > ol {
+  margin: 0;
+}
+li::marker {
+  color: var(--local);
+}
+small,
+time,
+figcaption {
+  color: var(--muted);
+}
+u {
+  text-decoration: none;
+  background: linear-gradient(transparent 61%, color-mix(in srgb, var(--color-warm) 24%, transparent) 0);
+}
+code,
+kbd,
+pre {
+  font-family: Menlo, Monaco, Consolas, "Courier New", monospace;
+}
+:not(pre) > code,
+kbd {
+  font-size: 0.9em;
+  padding: 0.12em 0.35em;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--soft);
+}
+kbd {
+  background: var(--surface);
+  box-shadow: 0 2px var(--line);
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

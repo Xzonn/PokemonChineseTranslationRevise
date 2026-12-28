@@ -5,12 +5,29 @@ import "../styles/style.scss";
 
 interface Props {
   title?: string;
-  isPatch?: boolean;
+  theme?: "gen4" | "gen5" | "gen6";
+  tags?: string[];
 }
 
-const name = "《宝可梦》第四世代汉化修正";
-const { title, isPatch = false } = Astro.props;
+const name = "《宝可梦》简体中文补丁";
+const { title, theme, tags = [] } = Astro.props;
 const icon = `${import.meta.env.BASE_URL}assets/images/favicon.ico`;
+
+const content = await Astro.slots.render("default");
+const toc: Array<{ level: 2 | 3; id: string; text: string }> = [];
+for (const match of content.matchAll(/<h([23])\b[^>]*\bid="([^"]+)"[^>]*>([\s\S]*?)<\/h\1>/g)) {
+  const text = match[3]
+    .replace(/<[^>]+>/g, "")
+    .replace(/&quot;/g, '"')
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .trim();
+  if (text) {
+    toc.push({ level: Number(match[1]) as 2 | 3, id: match[2], text });
+  }
+}
+const hasToc = toc.length >= 2;
 ---
 
 <!doctype html>
@@ -18,12 +35,21 @@ const icon = `${import.meta.env.BASE_URL}assets/images/favicon.ico`;
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="keywords" content="宝可梦,精灵宝可梦,钻石,珍珠,白金,心金,魂银,第四世代,汉化修正" />
+    <meta
+      name="keywords"
+      content="宝可梦,精灵宝可梦,简体中文补丁,汉化修正,第四世代,第五世代,第六世代,钻石,珍珠,白金,心金,魂银,黑,白,黑２,白２,X,Y,欧米伽红宝石,阿尔法蓝宝石"
+    />
     <meta name="referrer" content="same-origin" />
     <link rel="shortcut icon" href={icon} />
     <link rel="apple-touch-icon" href={icon} />
     <link rel="sitemap" href={`${import.meta.env.BASE_URL}sitemap-index.xml`} />
-    <meta name="theme-color" content="#0073ff" />
+    <meta name="theme-color" content="#2563eb" />
+    <script is:inline>
+      const mode = localStorage.getItem("pctr-mode");
+      if (mode) {
+        document.documentElement.dataset.mode = mode;
+      }
+    </script>
     <title>{title ? `${title} - ${name}` : name}</title>
     {import.meta.env.PROD && (
       <script
@@ -35,16 +61,148 @@ const icon = `${import.meta.env.BASE_URL}assets/images/favicon.ico`;
   </head>
   <body>
     <Header name={name} />
-    <div class="pg-heading">
-      <div class="container">
-        <h1>{title ?? name}</h1>
+    <div class="pg-heading" data-theme={theme}>
+      <div class="container hero">
+        <div>
+          {tags.length > 0 && (
+            <div class="tags">
+              {tags.map((tag) => (
+                <span class="badge">{tag}</span>
+              ))}
+            </div>
+          )}
+          <h1>{title ?? name}</h1>
+          <slot name="actions" />
+        </div>
+        <svg
+          class="hero-pokeball"
+          aria-hidden="true"
+          viewBox="0 0 200 200"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="7"
+        >
+          <path
+            d="M12 100a88 88 0 0 1 176 0h-60a28 28 0 0 0-56 0Z"
+            fill="currentColor"
+            fill-opacity=".32"
+            stroke="none"
+          />
+          <circle cx="100" cy="100" r="88" />
+          <path d="M12 100h60m56 0h60" />
+          <circle cx="100" cy="100" r="28" />
+          <circle cx="100" cy="100" r="14" fill="currentColor" fill-opacity=".42" stroke-width="4" />
+        </svg>
       </div>
     </div>
-    <main class="container pg-content">
+    <main class:list={["container", "pg-content", { "has-toc": hasToc }]}>
+      {hasToc && (
+        <aside class="pg-toc">
+          <div class="toc-box">
+            <button type="button" class="toc-toggle" aria-expanded="false" aria-controls="toc-nav">
+              <span>本页目录</span>
+            </button>
+            <div class="toc-title">本页目录</div>
+            <div class="toc-collapse">
+              <div class="toc-collapse-inner">
+                <nav id="toc-nav" aria-label="本页目录">
+                  {toc.map((item, idx) => (
+                    <a
+                      href={`#${item.id}`}
+                      class={item.level === 3 ? "h3" : "h2"}
+                      aria-current={idx === 0 ? "location" : undefined}
+                    >
+                      <span>{item.text}</span>
+                    </a>
+                  ))}
+                </nav>
+              </div>
+            </div>
+          </div>
+        </aside>
+      )}
       <article>
-        <slot />
+        <Fragment set:html={content} />
       </article>
     </main>
-    <Footer name={name} isPatch={isPatch} />
+    <Footer />
+    <script>
+      const tocAside = document.querySelector<HTMLElement>(".pg-toc");
+      if (tocAside) {
+        const toggle = tocAside.querySelector<HTMLButtonElement>(".toc-toggle")!;
+        const nav = tocAside.querySelector<HTMLElement>("#toc-nav")!;
+        const links = [...nav.querySelectorAll<HTMLAnchorElement>("a")];
+        const headings = links.map((link) => document.getElementById(decodeURIComponent(link.hash.slice(1)))!);
+        const wide = matchMedia("(min-width: 1120px)");
+
+        toggle.addEventListener("click", () => {
+          const expanded = toggle.getAttribute("aria-expanded") === "true";
+          toggle.setAttribute("aria-expanded", String(!expanded));
+        });
+        links.forEach((link) => {
+          link.addEventListener("click", () => {
+            if (!wide.matches) {
+              toggle.setAttribute("aria-expanded", "false");
+            }
+          });
+        });
+
+        let active = nav.querySelector<HTMLAnchorElement>('a[aria-current="location"]') ?? links[0];
+        const highlight = () => {
+          let index = 0;
+          headings.forEach((heading, i) => {
+            if (heading.getBoundingClientRect().top <= 130) {
+              index = i;
+            }
+          });
+          if (innerHeight + scrollY >= document.documentElement.scrollHeight - 1) {
+            index = links.length - 1;
+          }
+          if (active !== links[index]) {
+            active?.removeAttribute("aria-current");
+            active = links[index];
+            active.setAttribute("aria-current", "location");
+            if (wide.matches) {
+              nav.scrollTop = active.offsetTop - nav.clientHeight / 2;
+            }
+          }
+        };
+        addEventListener("scroll", highlight, { passive: true });
+        addEventListener("resize", highlight);
+        addEventListener("hashchange", highlight);
+        highlight();
+      }
+
+      for (const code of document.querySelectorAll<HTMLElement>("pre code")) {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.dataset.copy = code.textContent!;
+        const caption = document.createElement("span");
+        caption.textContent = "复制";
+        button.append(caption);
+        const pre = code.closest("pre")!;
+        const bar = document.createElement("div");
+        bar.className = "code-bar";
+        const lang = document.createElement("span");
+        lang.textContent = pre.dataset.language ?? "";
+        bar.append(lang, button);
+        pre.before(bar);
+      }
+      document.addEventListener("click", async (event) => {
+        const button = (event.target as Element).closest<HTMLButtonElement>("button[data-copy]");
+        if (!button || button.disabled) {
+          return;
+        }
+        await navigator.clipboard.writeText(button.dataset.copy!);
+        const caption = button.querySelector("span")!;
+        const label = caption.textContent;
+        button.disabled = true;
+        caption.textContent = "已复制";
+        setTimeout(() => {
+          caption.textContent = label;
+          button.disabled = false;
+        }, 1500);
+      });
+    </script>
   </body>
 </html>

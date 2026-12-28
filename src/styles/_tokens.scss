@@ -1,0 +1,71 @@
+:root {
+  color-scheme: light;
+  --canvas: #f6f8fc;
+  --surface: white;
+  --soft: #edf2f8;
+  --line: #dfe5ef;
+  --text: #18253b;
+  --muted: #566780;
+  --accent: #2563eb;
+  --on-accent: #fff;
+  --color-warm: #d97706;
+  --success: #047857;
+  --danger: #be2348;
+  --radius: 18px;
+  --shadow: 0 5px 20px #20385909, 0 1px 3px #20385905;
+  --sun: none;
+  --moon: block;
+}
+@mixin dark {
+  color-scheme: dark;
+  --canvas: #0e1420;
+  --surface: #171f2e;
+  --soft: #202c40;
+  --line: #2d3a50;
+  --text: #edf3fc;
+  --muted: #abbad0;
+  --accent: #60a5fa;
+  --on-accent: #091a35;
+  --color-warm: #fbbf24;
+  --success: #6ee7b7;
+  --danger: #fb869d;
+  --shadow: 0 6px 24px #0002;
+  --sun: block;
+  --moon: none;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-mode]) {
+    @include dark;
+  }
+}
+:root[data-mode="dark"] {
+  @include dark;
+}
+body {
+  --glow: var(--accent);
+  --second: #85bde9;
+  --flare: #85bde9;
+  --ink: var(--accent);
+  --tint: color-mix(in srgb, var(--accent) 10%, var(--surface));
+  --local: color-mix(in srgb, var(--glow) 48%, var(--text));
+  --wash: color-mix(in srgb, var(--glow) 13%, var(--surface));
+}
+[data-theme="gen4"] {
+  --glow: #38aff4;
+  --second: #9571eb;
+  --flare: #f5ae34;
+  --ink: light-dark(#5545ac, #c5b4ff);
+}
+[data-theme="gen5"] {
+  --glow: light-dark(#879bbd, #dfeafa);
+  --second: light-dark(#1a2349, #6474ae);
+  --flare: #ff6845;
+  --ink: light-dark(#202d48, #deefff);
+  --hero-base: light-dark(#eff8ff, #142437);
+}
+[data-theme="gen6"] {
+  --glow: #225bff;
+  --second: #f43476;
+  --flare: #387eff;
+  --ink: light-dark(#b4205d, #ffaac7);
+}

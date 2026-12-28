@@ -1,23 +1,64 @@
 ---
-type Props = ({ aid: string } | { bvid: string }) & { page?: string; title?: string };
-const { page, title = "Bilibili视频播放器" } = Astro.props;
+type Props = ({ aid: string } | { bvid: string }) & { page?: string; t?: string; title?: string };
+const { page, t, title = "Bilibili视频播放器" } = Astro.props;
 const params = new URLSearchParams("aid" in Astro.props ? { aid: Astro.props.aid } : { bvid: Astro.props.bvid });
+const url = new URL(
+  `https://www.bilibili.com/video/${"aid" in Astro.props ? `av${Astro.props.aid}` : Astro.props.bvid}`
+);
 if (page) {
   params.set("page", page);
+  url.searchParams.set("p", page);
+}
+if (t) {
+  params.set("t", t);
+  url.searchParams.set("t", t);
 }
 ---
 
-<iframe
-  src={`https://player.bilibili.com/player.html?${params}`}
-  title={title}
-  allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-  allowfullscreen
-  loading="lazy"
-></iframe>
+<details class="video">
+  <summary>
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="12" cy="12" r="10" />
+      <path d="M10 8l6 4-6 4Z" />
+    </svg>
+    <span>{title}</span>
+  </summary>
+  <div class="details-body">
+    <iframe
+      data-src={`https://player.bilibili.com/player.html?${params}`}
+      title={title}
+      allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen
+    ></iframe>
+    <p class="caption">
+      <a target="_blank" href={url}>
+        在 Bilibili 观看
+      </a>
+    </p>
+  </div>
+</details>
+<script>
+  for (const video of document.querySelectorAll<HTMLDetailsElement>("details.video")) {
+    video.addEventListener("toggle", () => {
+      const frame = video.querySelector("iframe")!;
+      if (video.open && !frame.hasAttribute("src")) {
+        frame.src = frame.dataset.src!;
+      }
+    });
+  }
+</script>
 <style>
+  summary {
+    color: var(--accent);
+    gap: 0.6rem;
+  }
+  summary span {
+    flex: 1;
+  }
   iframe {
     display: block;
-    margin: 15px auto;
+    margin: 0 auto 1rem;
+    border-radius: 12px;
     width: 100%;
     height: auto;
     aspect-ratio: 16/9;

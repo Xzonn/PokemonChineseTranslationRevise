@@ -12,7 +12,10 @@ form.addEventListener("submit", function (e) {
     const words = calc(game, id, i);
     results.insertAdjacentHTML(
       "beforeend",
-      `<div><div class="aikotoba-image"><img src="${import.meta.env.BASE_URL}assets/aikotoba/${game}_${i + 1}.png" /></div><div>${words.join("<br>")}</div></div>`
+      `<section class="card">
+        <div class="aikotoba-image"><img class="pixelated" src="${import.meta.env.BASE_URL}assets/aikotoba/${game}_${i + 1}.png" alt="密语奖励 ${i + 1}" /></div>
+        <ol>${words.map((word) => `<li>${word}</li>`).join("")}</ol>
+      </section>`
     );
   }
 });

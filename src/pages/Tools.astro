@@ -4,7 +4,7 @@ import Default from "../layouts/Default.astro";
 import Figure from "../components/Figure.astro";
 ---
 
-<Default title="汉化工具说明">
+<Default title="汉化工具说明" tags={["v4.1.0"]}>
   <h2 id="发布链接">发布链接</h2>
   <ul>
     <li>
@@ -226,7 +226,7 @@ import Figure from "../components/Figure.astro";
   <p>示例：</p>
   <Code
     lang="bash"
-    theme="github-light"
+    themes={{ light: "github-light", dark: "github-dark" }}
     code="PCTRTools.exe text-export -c CharTable/Original_DP.txt -i DP/Original/msgdata/msg.narc -o DP/Original/Messages.txt"
   />
   <p>
@@ -237,7 +237,7 @@ import Figure from "../components/Figure.astro";
   <p>示例：</p>
   <Code
     lang="bash"
-    theme="github-light"
+    themes={{ light: "github-light", dark: "github-dark" }}
     code="PCTRTools.exe text-import -c CharTable/Expanded.txt -i DP/Original/msgdata/msg.narc -t DP/Revised/Messages.txt -o DP/Revised/msgdata/msg.narc"
   />
   <p>
@@ -297,7 +297,7 @@ import Figure from "../components/Figure.astro";
   <p>示例：</p>
   <Code
     lang="bash"
-    theme="github-light"
+    themes={{ light: "github-light", dark: "github-dark" }}
     code="PCTRTools.exe font -c CharTable/Expanded.txt -i DP/Original/graphic/font.narc -o DP/Revised/graphic/font.narc"
   />
   <p>
@@ -313,7 +313,7 @@ import Figure from "../components/Figure.astro";
   <p>示例：</p>
   <Code
     lang="bash"
-    theme="github-light"
+    themes={{ light: "github-light", dark: "github-dark" }}
     code="PCTRTools.exe replace-narc -i files/DP/data/ -n textures/DP/ -o out/D/data/"
   />
   <p>

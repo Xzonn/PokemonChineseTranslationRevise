@@ -1,0 +1,594 @@
+---
+import Default from "../layouts/Default.astro";
+import Figure from "../components/Figure.astro";
+import Download from "../components/Download.astro";
+const base = import.meta.env.BASE_URL;
+const artist = "https://tieba.baidu.com/home/main?un=%E5%A4%A7%E7%A5%9E%E4%B8%B6%E6%A9%A1%E7%9A%AE&ie=utf-8";
+const games = [
+  ["钻石", "6641", "c1d66b8d4fbdbfa57ff4868970fe19d2", "d833434320777e80e70c93d57e058f32"],
+  ["珍珠", "4929", "751d4a0524e4ef38b153ccfb5d21271f", "580177a6997b003a7eb18ac43ecbaefd"],
+  ["白金", "2641", "8271f64f5c7fb299adf937a8be6d8c88", "203b3fe94134406db7681ea51af5fd0f"],
+  ["心金", "4168", "e3f7933aee8cc2694629293f16c1c0a8", "4235f6e2a57e5d48761dd8adf06728b3"],
+  ["魂银", "4169", "a1211b2d44e551197712177e3d50b491", "00fc0be9c07d2790e5b937b527e205ba"],
+];
+---
+
+<Default title="《宝可梦》第四世代汉化补丁" theme="gen4" tags={["v2.1.1"]}>
+  <h2 id="使用方式">使用方式</h2>
+  <div class="alert alert-info" role="alert">
+    <p>
+      下载前请先阅读<a href={base}>首页</a>的说明。
+    </p>
+  </div>
+  <Download
+    github="https://github.com/Xzonn/PokemonChineseTranslationRevise/releases/latest/"
+    baidu="https://pan.baidu.com/s/1tLhRCJjMfZJuxZSvD4I1GQ?pwd=pkmn"
+  />
+  <p>
+    请下载压缩包并解压。对于正版卡带，建议使用正版卡带补丁工具
+    <a target="_blank" href="https://github.com/Xzonn/NitroPatcherDS/">
+      NitroPatcher
+    </a>
+    。对于其他场景，请使用
+    <a target="_blank" href="https://xzonn.top/NitroPatcher/">
+      在线工具
+    </a>
+    将补丁应用于日版ROM。
+  </p>
+  <h3 id="MD5校验码">各版本ROM的MD5校验码</h3>
+  <p>链接指向No-Intro网站，不提供ROM下载。</p>
+  <div class="table-scroll checksums">
+    <table class="table">
+      <thead>
+        <tr>
+          <th>游戏</th>
+          <th>日版</th>
+          <th>汉化版v2.1.1</th>
+        </tr>
+      </thead>
+      <tbody>
+        {games.map(([game, id, original, revised]) => (
+          <tr>
+            <td>
+              <a target="_blank" href={`https://datomatic.no-intro.org/index.php?page=show_record&s=28&n=${id}`}>
+                《{game}》
+              </a>
+            </td>
+            <td>
+              <code>{original}</code>
+            </td>
+            <td>
+              <code>{revised}</code>
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="功能介绍">功能介绍</h2>
+  <div class="features">
+    <section class="card">
+      <span class="badge">1.2.0+</span>
+      <h3 id="中文标题">中文标题</h3>
+      <p>
+        大神丶橡皮制作，链接：
+        <a
+          target="_blank"
+          href="https://tieba.baidu.com/home/main?un=%E5%A4%A7%E7%A5%9E%E4%B8%B6%E6%A9%A1%E7%9A%AE&ie=utf-8"
+        >
+          贴吧
+        </a>
+        。
+      </p>
+      <p>标题图标改为基于“精灵宝可梦”设计的标题，由原作者授权使用。</p>
+    </section>
+    <section class="card">
+      <span class="badge">1.5.0+</span>
+      <h3 id="连接交换码表">连接交换码表</h3>
+      <p>
+        自《白金／心金／魂银》1.5.0版、《钻石／珍珠》2.0.0版起，第四世代所有游戏之间均采用了完全相同的码表，因此可以实现不同版本之间的连接交换，而不会出现乱码问题。
+      </p>
+      <p>
+        对于新版本汉化修正补丁读取旧版本存档时可能存在的乱码问题，请参见
+        <a href={`${base}CharTable.html#各汉化版本的码表兼容性`}>各汉化版本的码表兼容性</a>。
+      </p>
+      <p>
+        如需修改宝可梦、主角、劲敌的名字，请使用
+        <a href={`${base}PKHeX.html`}>我修改的PKHeX</a>。
+      </p>
+    </section>
+    <section class="card">
+      <span class="badge">1.5.0+</span>
+      <h3 id="宝可计步器汉化">宝可计步器汉化</h3>
+      <p>
+        OS翻译、圈叉汉化组制作，链接：
+        <a target="_blank" href="https://web.archive.org/web/0/https://bbs.oldmantvg.net/thread-18167.htm">
+          老男人游戏网配套论坛（存档）
+        </a>
+        。
+      </p>
+      <p>
+        《心金／魂银》发售时捆绑了一个宝可计步器。在拥有《心金／魂银／黑／白／黑2／白2》正版卡带和宝可计步器的情况下，可以通过TWiLight
+        Menu++ 运行汉化版游戏，将宝可计步器的汉化程序发送到宝可计步器中。
+      </p>
+    </section>
+    <section class="card">
+      <span class="badge">2.0.0+</span>
+      <h3 id="通过简单会话解锁神秘礼物">通过“简单会话”解锁神秘礼物</h3>
+      <p>
+        在第四世代游戏中，可以通过输入特定的短语，解锁神秘礼物，或获得特殊壁纸、宝可梦的蛋等。在《钻石／珍珠／白金》中，需要对祝庆电视台三楼的制作人输入。在《心金／魂银》中，需要对桔梗市宝可梦中心的阿始输入。
+      </p>
+      <p>
+        在《钻石／珍珠／白金》中，输入特定的短语后可以解锁神秘礼物界面。神秘礼物的开启密语为“大家 快乐 Wi-Fi 连接”。
+      </p>
+      <p>
+        此外，特殊壁纸、宝可梦的蛋密语的四个词语是根据训练家ID（ID No.）确定的，可以使用
+        <a href={`${base}Aikotoba.html`}>密语计算器</a>计算适用于汉化版的密语。
+      </p>
+    </section>
+    <section class="card">
+      <span class="badge">2.1.0+</span>
+      <h3 id="第三四世代汉化版联动">第三、四世代汉化版联动</h3>
+      <p>
+        圈叉汉化组制作，链接：
+        <a target="_blank" href="https://web.archive.org/web/0/https://bbs.oldmantvg.net/thread-44009.htm">
+          老男人游戏网配套论坛（存档）
+        </a>
+      </p>
+      <p>
+        第三、四世代《宝可梦》游戏可通过伙伴公园联动，从而将第三世代的宝可梦传送到第四世代。自2.1.0版本起，加入了一个中文字符转换程序，允许将口袋群星SP汉化组制作的《火红／叶绿／绿宝石》汉化版中的宝可梦传送到第四世代而不会出现乱码的问题。
+      </p>
+    </section>
+    <section class="card">
+      <span class="badge">2.1.0+</span>
+      <h3 id="Wi-Fi-Connection设置界面汉化">Wi-Fi Connection设置界面汉化</h3>
+      <p>
+        天涯、F君制作，链接：
+        <a target="_blank" href="https://github.com/R-YaTian/DS-Internet-CHS">
+          GitHub
+        </a>
+      </p>
+      <p>如需使用，需要先对ROM使用通常版本的补丁，再使用此补丁。</p>
+    </section>
+    <section class="card">
+      <span class="badge">2.1.0+</span>
+      <h3 id="日文宝可梦名字补丁">日文宝可梦名字补丁</h3>
+      <p>
+        考虑到部分玩家的联机、向后世代传送的需求，特别提供了一个日文宝可梦名字补丁。使用这个补丁后，游戏中新捕捉的宝可梦的名字将会使用日文名（不影响已有的宝可梦）。
+      </p>
+      <p>如需使用，需要先对ROM使用通常版本的补丁，再使用此补丁。</p>
+    </section>
+    <section class="card">
+      <span class="badge">2.2.0+</span>
+      <h3 id="拼音输入法">拼音输入法</h3>
+      <p>
+        基于enler开发的
+        <a target="_blank" href="https://github.com/enler/NitroKeyboardPlugin">
+          拼音输入法插件
+        </a>
+        改造。
+      </p>
+      <p>支持给主角、宝可梦等起中文名，收录了GB2312的六千余个汉字。</p>
+    </section>
+  </div>
+  <h2 id="更新日志">更新日志</h2>
+  <ul class="timeline">
+    <li>
+      <b class="badge">2.2.1</b> <time>2026-10-10</time>
+      <ul>
+        <li>修复拼音输入法的光标处理与拼音组合显示。</li>
+      </ul>
+    </li>
+    <li>
+      <b class="badge">2.2.0</b> <time>2026-09-28</time>
+      <ul>
+        <li>添加拼音输入法。</li>
+      </ul>
+    </li>
+    <li>
+      <b class="badge">2.1.1</b> <time>2025-08-25</time>
+      <ul>
+        <li>修改了部分翻译。</li>
+        <li>修复了《心金／魂银》与宝可计步器连接的问题。</li>
+        <li>更新了Wi-Fi Connection设置界面的汉化。</li>
+        <li>添加了对《钻石／珍珠》Rev 0和Rev 5版本的支持。</li>
+        <li>修复了一些细节。</li>
+      </ul>
+    </li>
+    <li>
+      <b class="badge">2.1.0</b> <time>2024-10-27</time>
+      <ul>
+        <li>
+          整合了第三、四世代汉化版中文字符转换程序（感谢 <strong>圈叉汉化组</strong> 制作并允许本项目整合加入，
+          <a target="_blank" href="https://bbs.oldmantvg.net/thread-44009.htm">
+            发布链接
+          </a>
+          ）。
+        </li>
+        <li>
+          整合了Wi-Fi Connection设置界面的汉化程序（感谢 <strong>天涯</strong>、<strong>F君</strong>{" "}
+          汉化制作并允许本项目整合加入，
+          <a target="_blank" href="https://github.com/R-YaTian/DS-Internet-CHS">
+            发布链接
+          </a>
+          ）。
+        </li>
+        <li>修复部分招式文本控制符错误的问题。</li>
+        <li>
+          修复《白金》神奥图鉴在部分情况下仅显示编号小于等于151的宝可梦的问题（感谢{" "}
+          <strong>
+            <a target="_blank" href="https://github.com/Rainzard">
+              Rainzard
+            </a>
+          </strong>{" "}
+          反馈）。
+        </li>
+        <li>修复训练家卡无法显示星星的问题。</li>
+        <li>
+          额外提供了保留日文宝可梦名字的补丁（对于大多数人来说并不需要此补丁）。如需使用，需要先对ROM使用通常版本的补丁，再使用此补丁。
+        </li>
+      </ul>
+    </li>
+    <li>
+      <b class="badge">2.0.0</b> <time>2024-02-04</time>
+      <ul>
+        <li>
+          <strong>应用补丁所需要的原始ROM由原汉化版本修改为日本版</strong>。此版本的《钻石／珍珠》需要Rev
+          6版本，以其他版本作为原始ROM会导致生成的ROM无法运行。补丁应用工具会自动计算原始ROM的MD5校验码，如果没有提示“原始ROM的MD5校验失败”，则说明原始ROM的版本正确。
+        </li>
+        <li>
+          <strong>同步更新《钻石／珍珠》补丁</strong>，并修改《钻石／珍珠》的图标（感谢{" "}
+          <strong>
+            <a target="_blank" href="https://github.com/ppllouf">
+              ppllouf
+            </a>
+          </strong>
+          ）。
+        </li>
+        <li>采用了更细致的匹配算法，导入了更多与《晶灿钻石／明亮珍珠》等官方中文化游戏匹配的文本。</li>
+        <li>
+          版本号修改为删除存档界面显示，可在标题界面按<kbd>↑ + SELECT + B</kbd>查看。
+        </li>
+        <li>修复招式文本与实际效果不一致的问题。此问题自从导入官方招式文本后就一直存在，此前未能引起注意。</li>
+        <li>
+          修复《心金》图鉴文本实际为《魂银》图鉴文本的问题（感谢 <strong>Konyaka</strong> 反馈）。
+        </li>
+        <li>
+          修复《钻石／珍珠／白金》无法开启神秘礼物的问题。神秘礼物的开启密语为“大家 快乐 Wi-Fi 连接”（感谢{" "}
+          <strong>
+            <a target="_blank" href="https://tieba.baidu.com/home/main?id=tb.1.b078b4c8.5EUyhmk8zkrkK__di08swQ">
+              兔隐
+            </a>
+          </strong>{" "}
+          等人反馈，
+          <a target="_blank" href="https://tieba.baidu.com/p/7213514184">
+            链接
+          </a>
+          ）。
+        </li>
+        <li>修复几处小图标未更新至官译的问题。</li>
+        <li>
+          修改《钻石／珍珠／白金》简单会话的词语排序。
+          <strong>注意，这一修改会导致日版《钻石／珍珠》壁纸密语不适用于汉化版</strong>。请参考
+          <a href={`${base}Aikotoba.html`}>“密语计算器”</a>页面的说明。
+        </li>
+        <li>
+          修复了多处翻译不准确、不恰当的地方（非常感谢{" "}
+          <strong>
+            <a target="_blank" href="https://space.bilibili.com/101749351">
+              爱儿aiko
+            </a>
+          </strong>{" "}
+          细心反馈并提出了很多修改建议）。
+        </li>
+      </ul>
+    </li>
+  </ul>
+  <details>
+    <summary>
+      <span>查看更早版本</span>
+    </summary>
+    <div class="details-body">
+      <ul class="timeline">
+        <li>
+          <b class="badge">1.5.0</b> <time>2022-06-03</time> 《白金／心金／魂银》
+          <ul>
+            <li>导入部分《晶灿钻石／明亮珍珠》的译名。</li>
+            <li>
+              《心金／魂银》整合了宝可计步器汉化文本及汉化补丁（感谢 <strong>OS</strong> 翻译、
+              <strong>圈叉汉化组</strong> 制作并允许本项目整合加入，
+              <a target="_blank" href="https://bbs.oldmantvg.net/thread-18167.htm">
+                发布链接
+              </a>
+              ）。
+            </li>
+            <li>版本号修改到初始菜单的神秘礼物中。</li>
+            <li>其他部分修正。</li>
+          </ul>
+        </li>
+        <li>
+          <b class="badge">1.4.1</b> <time>2021-06-28</time> 《白金／心金／魂银》
+          <ul>
+            <li>
+              改用<a href={`${base}Tools.html`}>自制的汉化补丁应用工具</a>。
+            </li>
+            <li>部分译名和控制符修正。</li>
+            <li>本次更新未对《钻石／珍珠》进行修改。</li>
+          </ul>
+        </li>
+        <li>
+          <b class="badge">1.4.0</b> <time>2021-02-27</time> 《白金／心金／魂银》
+          <ul>
+            <li>部分译名和控制符修正。</li>
+            <li>本次更新未对《钻石／珍珠》进行修改。</li>
+          </ul>
+        </li>
+        <li>
+          <b class="badge">1.3.0</b> <time>2020-04-22</time> 《白金／心金／魂银》
+          <ul>
+            <li>
+              将道具说明修正为与第四世代相符（感谢{" "}
+              <strong>
+                <a target="_blank" href="https://space.bilibili.com/313754647">
+                  刀刀是个ky
+                </a>
+              </strong>{" "}
+              反馈）。
+            </li>
+            <li>将部分名词修正为官方译名（如捕虫大赛、超级华丽大赛等）。</li>
+            <li>将部分地理名词修正为常用译名。</li>
+            <li>
+              其他部分修正（感谢{" "}
+              <strong>
+                <a target="_blank" href="https://space.bilibili.com/32451014">
+                  TONE-TONG
+                </a>
+              </strong>
+              、<strong>k90单反</strong>、<strong>MrVilla</strong>、<strong>yggdra</strong>等反馈）。
+            </li>
+          </ul>
+        </li>
+        <li>
+          <b class="badge">0.9.0</b> <time>2020-04-22</time> 《钻石／珍珠》
+          <ul>
+            <li>最初发布版本。</li>
+          </ul>
+        </li>
+        <li>
+          <b class="badge">1.2.0</b> <time>2020-03-24</time> 《白金／心金／魂银》
+          <ul>
+            <li>
+              更新标题图标（由{" "}
+              <strong>
+                <a target="_blank" href={artist}>
+                  大神丶橡皮
+                </a>
+              </strong>{" "}
+              制作）。
+            </li>
+          </ul>
+        </li>
+        <li>
+          <b class="badge">1.1.0</b> <time>2020-03-05</time> 《白金／心金／魂银》
+          <ul>
+            <li>根据《精灵宝可梦 究极之日》的文本修改了部分用语。</li>
+          </ul>
+        </li>
+        <li>
+          <b class="badge">1.0.0</b> <time>2020-02-28</time> 《白金／心金／魂银》
+          <ul>
+            <li>最初发布版本。</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </details>
+  <h2 id="截图预览">截图预览</h2>
+  <section class="carousel" aria-label="游戏截图" aria-roledescription="轮播">
+    <div class="gallery" id="screenshots">
+      <Figure src="title-D.png" alt="《宝可梦 钻石》标题" />
+      <Figure src="title-P.png" alt="《宝可梦 珍珠》标题" />
+      <Figure src="title-Pt.png" alt="《宝可梦 白金》标题" />
+      <Figure src="title-HG.png" alt="《宝可梦 心金》标题" />
+      <Figure src="title-SS.png" alt="《宝可梦 魂银》标题" />
+      <Figure src="c348b6da9ae9feacef723f6183c7f04c.png" alt="训练家卡" />
+      <Figure src="953bc2bd9b1f4e47d006d16d51a726eb.png" alt="宝可梦图鉴列表" />
+      <Figure src="4602d59f4207eb6fee356575a2fec45a.png" alt="宝可梦图鉴介绍" />
+      <Figure src="9541899781e79952151c312c60affbc1.png" alt="宝可计步器" />
+    </div>
+    <div class="gallery-controls">
+      <button type="button" class="previous" aria-controls="screenshots" aria-label="上一页">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M15 5l-7 7 7 7" />
+        </svg>
+      </button>
+      <div class="gallery-dots"></div>
+      <button type="button" class="next" aria-controls="screenshots" aria-label="下一页">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M9 5l7 7-7 7" />
+        </svg>
+      </button>
+    </div>
+  </section>
+  <h2 id="原汉化组汉化名单">原汉化组汉化名单</h2>
+  <h3 id="钻石珍珠汉化名单">《钻石／珍珠》YYJoy汉化组</h3>
+  <p>
+    YYJoy汉化组发布页面：
+    <a target="_blank" href="http://bbs.yyjoy.com/thread-54130-1-1.html">
+      「口袋妖怪 珍珠 &amp; 钻石」简体中文补丁！
+    </a>
+    （链接已失效）
+  </p>
+  <ul class="credits">
+    <li>
+      <strong>破解</strong>
+      <span>DNA</span>
+    </li>
+    <li>
+      <strong>协力</strong>
+      <span>沙滩凉鞋</span>
+    </li>
+    <li>
+      <strong>翻译</strong>
+      <span>非典型性废言、猫猫爱雪、Jiofu、口袋茶叶、Tristan、初二的夏天、天使、Li9s 等……</span>
+    </li>
+    <li>
+      <strong>润色</strong>
+      <span>非典型性废言</span>
+    </li>
+    <li>
+      <strong>美工</strong>
+      <span>Deapho、月下风铃</span>
+    </li>
+    <li>
+      <strong>监制</strong>
+      <span>幺幺的任天堂</span>
+    </li>
+    <li>
+      <strong>打杂</strong>
+      <span>AK47</span>
+    </li>
+    <li>
+      <strong>测试</strong>
+      <span>Obi-Wan、月下雪影、泉此方、YYJoy 汉化组成员</span>
+    </li>
+  </ul>
+  <h3 id="白金汉化名单">《白金》ACG汉化组</h3>
+  <p>
+    ACG汉化组发布页面：
+    <a target="_blank" href="http://zt.tgbus.com/acghh/Work/2009/08/01/1057257087.shtml">
+      0038-NDS-口袋妖怪:白金
+    </a>
+  </p>
+  <ul class="credits">
+    <li>
+      <strong>破解</strong>
+      <span>
+        技术顾问：flyeyes
+        <br />
+        文本解密：chyt
+        <br />
+        资源拆包：阿德
+        <br />
+        文本破解：Joyce
+        <br />
+        字库破解：Joyce
+        <br />
+        图片破解：easyWorld
+      </span>
+    </li>
+    <li>
+      <strong>美工</strong>
+      <span>LOGO制作：骏狼不凡 字模制作：hippopo</span>
+    </li>
+    <li>
+      <strong>翻译</strong>
+      <span>
+        由基拉，海客，oddboy，降谷建志，東瀛流水，无恨生，忘却巡回，S-R-X，小白羊，chunjie，真红命，阿牛，-273℃，佐仓蜜柑，OurStory℃
+      </span>
+    </li>
+    <li>
+      <strong>润色</strong>
+      <span>
+        ahlai，wjy1987，zmmc，brain，小心点，马里，宝石海星123，deathkira，winepanda1234，Fb1324，圣月祭司，pk迪
+      </span>
+    </li>
+    <li>
+      <strong>测试</strong>
+      <span>溪云山雨，禾口言皆，LeeMingYu，樱染，lovemusic</span>
+    </li>
+    <li>
+      <strong>打杂</strong>
+      <span>Pluto</span>
+    </li>
+    <li>
+      <strong>友情支援</strong>
+      <span>幻化绝影</span>
+    </li>
+  </ul>
+  <h3 id="心金魂银汉化名单">《心金／魂银》ACG汉化组</h3>
+  <p>
+    ACG汉化组发布页面：
+    <a target="_blank" href="http://zt.tgbus.com/acghh/Work/2010/07/02/18593618170.shtml">
+      【ACG】0060-NDS-ACG汉化组作品《口袋妖怪：心灵之金》
+    </a>
+    ／
+    <a target="_blank" href="http://zt.tgbus.com/acghh/Work/2010/07/09/23061618359.shtml">
+      【ACG】0061-NDS-ACG汉化组作品《口袋妖怪：灵魂之银》
+    </a>
+  </p>
+  <ul class="credits">
+    <li>
+      <strong>破解</strong>
+      <span>Joyce，EW</span>
+    </li>
+    <li>
+      <strong>翻译</strong>
+      <span>
+        囧囧的小霏，悠幻翼逝，xiaolincryst，猫姫やんこ，海客，水天兰，WGWG，倒霉孩子，takutaku，零，Aquariusの群，小侠，Our
+        Story℃
+      </span>
+    </li>
+    <li>
+      <strong>润色</strong>
+      <span>圣月祭司，Our Story℃</span>
+    </li>
+    <li>
+      <strong>美工</strong>
+      <span>OPERA，骏狼不凡</span>
+    </li>
+    <li>
+      <strong>名词</strong>
+      <span>pk迪、fb1324</span>
+    </li>
+    <li>
+      <strong>测试</strong>
+      <span>Rambutan、宝石海星、圣幻光线、ganzihe，河马，无冰南极，bless1001</span>
+    </li>
+  </ul>
+  <script>
+    const gallery = document.querySelector<HTMLElement>("#screenshots")!;
+    const count = gallery.querySelectorAll("figure").length;
+    const dots = document.querySelector<HTMLElement>(".gallery-dots")!;
+    const previous = document.querySelector<HTMLButtonElement>(".carousel .previous")!;
+    const next = document.querySelector<HTMLButtonElement>(".carousel .next")!;
+    let current = 0;
+    let perPage = 0;
+    function showPage(index: number) {
+      current = index;
+      previous.disabled = index === 0;
+      next.disabled = index === dots.childElementCount - 1;
+      Array.from(dots.children).forEach((dot, i) => dot.setAttribute("aria-current", String(i === index)));
+    }
+    function goTo(index: number) {
+      gallery.scrollTo({ left: index * gallery.clientWidth });
+    }
+    previous.onclick = () => goTo(current - 1);
+    next.onclick = () => goTo(current + 1);
+    gallery.addEventListener("scroll", () => {
+      const index = Math.round(gallery.scrollLeft / gallery.clientWidth);
+      if (index !== current) {
+        showPage(index);
+      }
+    });
+    new ResizeObserver(() => {
+      const size = Number(getComputedStyle(gallery).getPropertyValue("--per-page"));
+      if (size === perPage) {
+        return;
+      }
+      const index = Math.floor((current * perPage) / size);
+      perPage = size;
+      dots.replaceChildren();
+      for (let i = 0; i < Math.ceil(count / size); i++) {
+        const dot = document.createElement("button");
+        dot.type = "button";
+        dot.setAttribute("aria-label", `第 ${i + 1} 页`);
+        dot.onclick = () => goTo(i);
+        dots.append(dot);
+      }
+      showPage(index);
+      gallery.scrollTo({ left: index * gallery.clientWidth, behavior: "instant" });
+    }).observe(gallery);
+  </script>
+</Default>

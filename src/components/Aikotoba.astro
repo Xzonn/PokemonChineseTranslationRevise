@@ -1,114 +1,30 @@
-<form id="aikotoba-form">
-  <div>
-    <strong>游戏：</strong>
-    <div>
+<form id="aikotoba-form" class="card">
+  <fieldset>
+    <legend>游戏：</legend>
+    <div class="segments">
       <label>
         <input type="radio" name="game" value="dp" checked />
-        钻石／珍珠
+        <span>钻石／珍珠</span>
       </label>
       <label>
         <input type="radio" name="game" value="pt" />
-        白金
+        <span>白金</span>
       </label>
       <label>
         <input type="radio" name="game" value="hgss" />
-        心金／魂银
+        <span>心金／魂银</span>
       </label>
     </div>
-  </div>
-  <div>
-    <label for="id">
-      <strong>训练家ID：</strong>
-    </label>
-    <div>
-      <input type="number" id="id" name="id" value="0" min="0" max="65535" />
-    </div>
-  </div>
-  <div>
-    <div>
-      <button type="submit">计算</button>
-    </div>
-  </div>
+  </fieldset>
+  <label for="id">
+    <span class="field-label">
+      训练家ID：<small>0–65535</small>
+    </span>
+    <input type="number" id="id" name="id" value="0" min="0" max="65535" required />
+  </label>
+  <button class="button primary" type="submit">
+    <span>计算</span>
+  </button>
 </form>
-<div id="aikotoba-results"></div>
+<div id="aikotoba-results" aria-live="polite"></div>
 <script src="../scripts/aikotoba.ts"></script>
-<style lang="scss">
-  form,
-  #aikotoba-results {
-    margin: 10px auto;
-  }
-  form > div {
-    margin: 0 -15px 15px;
-    > * {
-      display: block;
-      padding: 0 15px;
-    }
-    @media (min-width: 768px) {
-      display: grid;
-      grid-template-columns: 1fr 5fr;
-      > :first-child {
-        text-align: right;
-        padding-top: 7px;
-      }
-      > :last-child {
-        grid-column: 2;
-        text-align: left;
-        padding-top: 0;
-      }
-    }
-  }
-  div div label {
-    display: inline-block;
-    padding-top: 7px;
-  }
-  label + label {
-    margin-left: 10px;
-  }
-  input[type="radio"] {
-    margin: 4px 7px 0 0;
-  }
-  input[type="number"],
-  button {
-    padding: 6px 12px;
-    font: inherit;
-    border: 1px solid #ccc;
-    border-radius: 4px;
-  }
-  input[type="number"] {
-    width: 100%;
-    height: 39px;
-    color: #555;
-    box-shadow: inset 0 1px 1px rgb(0 0 0 / 7.5%);
-    &:focus {
-      outline: 0;
-      border-color: #66afe9;
-      box-shadow: 0 0 8px rgb(102 175 233 / 60%);
-    }
-  }
-  button {
-    color: white;
-    background: #cc7400;
-    border-color: #b36600;
-    cursor: pointer;
-    &:hover,
-    &:focus {
-      background: #995700;
-      border-color: #754300;
-    }
-  }
-  #aikotoba-results,
-  #aikotoba-results :global(.aikotoba-image) {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-  #aikotoba-results {
-    flex-wrap: wrap;
-    text-align: center;
-    gap: 10px;
-    :global(.aikotoba-image) {
-      width: 256px;
-      height: 192px;
-    }
-  }
-</style>

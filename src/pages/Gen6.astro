@@ -1,0 +1,126 @@
+---
+import Default from "../layouts/Default.astro";
+import Download from "../components/Download.astro";
+import Video from "../components/Video.astro";
+const base = import.meta.env.BASE_URL;
+---
+
+<Default title="《宝可梦》第六世代汉化修正补丁" theme="gen6" tags={["v261017"]}>
+  <h2 id="说明">使用方式</h2>
+  <div class="alert alert-info" role="alert">
+    <p>
+      下载前请先阅读<a href={base}>首页</a>的说明。
+    </p>
+  </div>
+  <Download
+    github="https://github.com/Xzonn/PCTRGen6/releases/latest/"
+    baidu="https://pan.baidu.com/s/1s9HWA5DB5JYXZUCRb_j47w?pwd=pkmn"
+  />
+  <p>
+    补丁不包含游戏本体。以下两种方式<strong>任选一种，请勿同时使用</strong>。如果此前安装过 Luma3DS 补丁，想替换为 CIA
+    更新补丁，建议先删除原 Luma3DS 补丁。
+  </p>
+  <h3 id="Luma3DS">Luma3DS 补丁</h3>
+  <div class="alert alert-warning">
+    <p>
+      使用前请先安装官方最新更新补丁，《X／Y》为 1.5 版本，《欧米伽红宝石／阿尔法蓝宝石》为 1.4
+      版本，否则可能无法启动游戏。
+    </p>
+  </div>
+  <p>
+    <strong>3DS 主机</strong>
+  </p>
+  <ol>
+    <li>
+      确保已安装最新版{" "}
+      <a target="_blank" href="https://github.com/AuroraWright/Luma3DS">
+        Luma3DS
+      </a>
+      。
+    </li>
+    <li>
+      开机时按住 <kbd>Select</kbd>，确认已开启“启用游戏补丁”（Enable game patching）。
+    </li>
+    <li>
+      将对应游戏的 Title ID 文件夹复制到 SD 卡的 <code>luma/titles/</code> 目录下，启动游戏。
+    </li>
+  </ol>
+  <p>
+    <strong>Citra 及衍生模拟器</strong>
+  </p>
+  <p>
+    将对应游戏文件夹中的 <code>code.ips</code> 文件和 <code>romfs</code> 文件夹复制到该游戏的模组目录后启动游戏。
+  </p>
+  <h3 id="CIA">CIA 更新补丁</h3>
+  <p>
+    <strong>3DS 主机</strong>：安装对应游戏的 CIA 更新补丁文件，然后通过主机主菜单启动游戏。
+  </p>
+  <p>
+    <strong>Citra 及衍生模拟器</strong>：使用模拟器的 CIA 安装功能安装对应游戏的 CIA 更新补丁文件后启动游戏。
+  </p>
+  <h3 id="各版本的title-id">各版本的Title ID</h3>
+  <div class="table-scroll">
+    <table class="table">
+      <thead>
+        <tr>
+          <th>游戏</th>
+          <th>Title ID</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>《宝可梦 X》</td>
+          <td>
+            <code>0004000000055D00</code>
+          </td>
+        </tr>
+        <tr>
+          <td>《宝可梦 Y》</td>
+          <td>
+            <code>0004000000055E00</code>
+          </td>
+        </tr>
+        <tr>
+          <td>《宝可梦 欧米伽红宝石》</td>
+          <td>
+            <code>000400000011C400</code>
+          </td>
+        </tr>
+        <tr>
+          <td>《宝可梦 阿尔法蓝宝石》</td>
+          <td>
+            <code>000400000011C500</code>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <h2 id="更新日志">更新日志</h2>
+  <ul class="timeline">
+    <li>
+      <b class="badge">261017</b> <time>2026-10-17</time>
+      <ul>
+        <li>新增 CIA 格式的更新补丁。</li>
+        <li>修正字体加载时可能卡在黑屏的问题。</li>
+        <li>新增拼音输入法（未经完整测试，理论上不会导致死机，如有问题请反馈）。</li>
+        <li>新增高清字体纹理。</li>
+      </ul>
+    </li>
+    <li>
+      <b class="badge">261013</b> <time>2026-10-13</time>
+      <ul>
+        <li>新增《欧米伽红宝石／阿尔法蓝宝石》的汉化修正补丁。</li>
+        <li>修正《X／Y》英文版的宝可梦名字、预设昵称和盒子名字显示。</li>
+        <li>更新字体渲染方式。</li>
+      </ul>
+    </li>
+    <li>
+      <b class="badge">251013</b> <time>2025-10-13</time>
+      <ul>
+        <li>最初发布版本（未经完整测试，理论上不会导致死机，如有问题请反馈）。</li>
+      </ul>
+    </li>
+  </ul>
+  <h2 id="预览视频">预览视频</h2>
+  <Video bvid="BV1aYMdz2EaY" title="预览视频" />
+</Default>

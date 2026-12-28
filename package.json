@@ -1,7 +1,7 @@
 {
   "name": "pctr",
   "version": "0.0.1",
-  "description": "《宝可梦》第四世代汉化修正",
+  "description": "《宝可梦》简体中文补丁",
   "private": true,
   "type": "module",
   "packageManager": "pnpm@12.29.0",
@@ -41,7 +41,8 @@
   },
   "keywords": [
     "Nintendo",
-    "Interview"
+    "Pokemon",
+    "Chinese"
   ],
   "author": "Xzonn",
   "license": "CC-BY-NC-SA 4.0",

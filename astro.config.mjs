@@ -27,6 +27,7 @@ export default defineConfig({
                 ({ html, typography }) => {
                   const doc = new globalThis.DOMParser().parseFromString(html, "text/html");
                   typography.renderTypography(doc.body);
+                  doc.querySelectorAll("nav > h-hws, .actions > h-hws").forEach((space) => space.remove());
                   return `<!DOCTYPE html>${doc.documentElement.outerHTML}`;
                 },
                 { html, typography }
@@ -40,6 +41,7 @@ export default defineConfig({
       },
     },
     sitemap({
+      filter: (url) => !/\/(DP|Pt|HGSS)$/.test(new URL(url).pathname),
       serialize(item) {
         if (!item.url.endsWith("/")) {
           item.url = `${item.url}.html`;
