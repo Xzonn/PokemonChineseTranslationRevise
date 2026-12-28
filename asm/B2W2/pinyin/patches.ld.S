@@ -11,7 +11,11 @@ SECTIONS
     .search_patch_party SearchBase + 0x1180 : { *(.search_patch_party) }
     .evolution_patch_original EvolutionBase + 0x5A : { *(.evolution_patch_original) }
     .arm9_patch_error_string ErrorStringPatch : { *(.arm9_patch_error_string) }
+    .arm9_patch_twl_heap TwlAppHeapSize : { *(.arm9_patch_twl_heap) }
+    .arm9_patch_font_setup (FontCreate & ~1) + 0x40 : { *(.arm9_patch_font_setup) }
     .arm9_patch_font_mapping FontMappingPatch : { *(.arm9_patch_font_mapping) }
+    FontLookup = (FontCreate & ~1) + 0x334;
+    .arm9_patch_font_lookup FontLookup : { *(.arm9_patch_font_lookup) }
     .arm9_patch_font_free FontMappingFreePatch : { *(.arm9_patch_font_free) }
     .arm9_patch_font_cache FontCachePatch : { *(.arm9_patch_font_cache) }
     .wireless_patch_size WirelessBase + 0x106E : { *(.wireless_patch_size) }
@@ -67,6 +71,7 @@ SECTIONS
     .gsync_patch_font_create GsyncBase + 0x616 : { *(.gsync_patch_font_create) }
     .gsync_patch_font_setup GsyncBase + 0x76A : { *(.gsync_patch_font_setup) }
     .gsync_patch_size GsyncBase + 0xE96 : { *(.gsync_patch_size) }
+    .pc_patch_font_create PcBase + 0x5CA : { *(.pc_patch_font_create) }
     .pc_patch_size PcBase + 0x5640 : { *(.pc_patch_size) }
     .pc_patch_free PcBase + 0x56F8 : { *(.pc_patch_free) }
     .namein_patch_size NameinBase + 0x1A : { *(.namein_patch_size) }
@@ -121,6 +126,7 @@ SECTIONS
     .gsync_patch_font_create GsyncBase + 0x618 : { *(.gsync_patch_font_create) }
     .gsync_patch_font_setup GsyncBase + 0x76E : { *(.gsync_patch_font_setup) }
     .gsync_patch_size GsyncBase + 0xE9A : { *(.gsync_patch_size) }
+    .pc_patch_font_create PcBase + 0x5BE : { *(.pc_patch_font_create) }
     .pc_patch_size PcBase + 0x7234 : { *(.pc_patch_size) }
     .pc_patch_free PcBase + 0x72EC : { *(.pc_patch_free) }
     .namein_patch_size NameinBase + 0x46 : { *(.namein_patch_size) }

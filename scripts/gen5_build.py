@@ -20,7 +20,7 @@ from gen5_common import (
   write_bytes,
 )
 from gen5_download import DOWNLOAD_FILES, DOWNLOAD_OVERLAYS, build_download
-from gen5_font import create_font, read_characters
+from gen5_font import create_font, create_font_index, read_characters
 from gen5_image import import_images, read_image_config
 from gen5_memory_link import LINK_FILES, build_memory_link
 from gen5_pinyin import build_pinyin, create_pinyin_data, overlay_indices
@@ -187,6 +187,7 @@ def build_archive(group: str, game: str, resource: str, changed_inputs: bool = F
     characters = read_characters()
     for index in range(3):
       archive.files[index] = create_font(bytes(archive.files[index]), characters, index)
+    archive.files.append(create_font_index(archive.files[0]))
   write_bytes(f"out/{game}/data/{resource}", archive.save())
 
 

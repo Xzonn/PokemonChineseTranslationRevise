@@ -1,5 +1,6 @@
 import csv
 import os
+import struct
 
 from helper import PATH_CHAR_TABLE
 from ndspy.narc import NARC
@@ -120,6 +121,35 @@ def create_font(original: bytes, characters: list[str], index: int) -> bytes:
         set_character(font.glyphs[glyph_index], pixels)
         widths[glyph_index] = CharacterWidth(1, 12, 12)
   return font.save()
+
+
+def create_font_index(data: bytes) -> bytes:
+  font = NFTR(data)
+  mapping = font.characterMap
+  for block in font.mappingBlocks:
+    if block.type == 1:
+      for code in range(block.firstCharacterCode, block.lastCharacterCode + 1):
+        mapping.setdefault(code, 0xFFFF)
+
+  # Each page has 16 masks and their first glyph indices. Nonconsecutive glyphs use an explicit list.
+  index = [0] * 256
+  for page in sorted({code >> 8 for code in mapping}):
+    start = len(index)
+    index[page] = start
+    index.extend([0] * 32)
+    for group in range(16):
+      first = (page << 8) | (group << 4)
+      codes = [code for code in range(first, first + 16) if code in mapping]
+      if not codes:
+        continue
+      glyphs = [mapping[code] for code in codes]
+      base = glyphs[0]
+      if base >= 0x8000 or glyphs != list(range(base, base + len(glyphs))):
+        base = 0x8000 | len(index)
+        index.extend(glyphs)
+      index[start + group * 2] = sum(1 << (code - first) for code in codes)
+      index[start + group * 2 + 1] = base
+  return struct.pack(f"<{len(index)}H", *index)
 
 
 def export_image(font: NFTR, path: str):
