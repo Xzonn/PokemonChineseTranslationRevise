@@ -114,6 +114,9 @@ int Pinyin_KeyAction(const int *cursor, int *position)
 int Pinyin_GetAction(void *work, u16 *character)
 {
     int action = *Word(work, 0xE4);
+    // Route B to the pinyin backspace key while composing.
+    if (action == 5 && *Word(work, 0xFC) == 0 && NativePinyin_GetLetterCount() > 0)
+        return 13;
     if (character && (action == 1 || action == 2 || action == 9 || action == 12))
         *character = *(u16 *)((u8 *)work + 0xF8);
     return action;
