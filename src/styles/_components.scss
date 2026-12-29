@@ -282,13 +282,12 @@ details[open] > summary {
     border: 1px solid var(--line);
     background: var(--surface);
     color: var(--accent);
-    &:disabled {
-      opacity: 0.45;
-      cursor: default;
-    }
-    &:enabled:hover {
+    &:hover {
       background: var(--tint);
     }
+  }
+  .previous svg {
+    transform: rotate(180deg);
   }
   @media (max-width: 599px) {
     gap: 0.25rem;
@@ -438,7 +437,7 @@ figcaption {
 dialog {
   padding: 0;
   border: 0;
-  border-radius: 12px;
+  overflow: visible;
   background: transparent;
   cursor: zoom-out;
   max-width: 96vw;
@@ -447,6 +446,18 @@ dialog {
 dialog::backdrop {
   background: #020711dc;
 }
+@media (prefers-reduced-motion: no-preference) {
+  dialog[open]::backdrop {
+    transition: opacity 0.26s ease-out;
+    @starting-style {
+      opacity: 0;
+    }
+  }
+  dialog.closing::backdrop {
+    opacity: 0;
+    transition: opacity 0.24s ease-in;
+  }
+}
 dialog img {
   display: block;
   width: auto;
@@ -454,6 +465,7 @@ dialog img {
   max-width: 96vw;
   max-height: 96dvh;
   object-fit: contain;
+  box-shadow: 0 16px 48px rgb(0 0 0 / 45%);
 }
 dialog img.pixelated {
   width: min(512px, 96vw, 64dvh);

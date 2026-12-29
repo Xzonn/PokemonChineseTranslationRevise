@@ -27,7 +27,9 @@ export default defineConfig({
                 ({ html, typography }) => {
                   const doc = new globalThis.DOMParser().parseFromString(html, "text/html");
                   typography.renderTypography(doc.body);
-                  doc.querySelectorAll("nav > h-hws, .actions > h-hws").forEach((space) => space.remove());
+                  doc
+                    .querySelectorAll("nav > h-hws, .actions > h-hws, .credits > :is(li, p) > h-hws")
+                    .forEach((space) => space.remove());
                   return `<!DOCTYPE html>${doc.documentElement.outerHTML}`;
                 },
                 { html, typography }

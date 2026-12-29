@@ -34,13 +34,52 @@ const Wrapper = link ? "a" : "button";
 </figure>
 <script>
   const dialog = document.createElement("dialog");
+  const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+  let source: HTMLImageElement;
   dialog.setAttribute("aria-label", "图片预览");
   document.body.append(dialog);
-  dialog.onclick = () => dialog.close();
+
+  function animateImage(closing: boolean) {
+    const from = source.getBoundingClientRect();
+    const to = dialog.getBoundingClientRect();
+    const dx = from.left - to.left + (from.width - to.width) / 2;
+    const dy = from.top - to.top + (from.height - to.height) / 2;
+    const thumbnail = {
+      transform: `translate(${dx}px, ${dy}px) scale(${from.width / to.width}, ${from.height / to.height})`,
+      boxShadow: "none",
+    };
+    return dialog.firstElementChild!.animate(closing ? [{}, thumbnail] : [thumbnail, {}], {
+      duration: closing ? 270 : 320,
+      easing: "cubic-bezier(0.22, 1, 0.36, 1)",
+      fill: closing ? "forwards" : "none",
+    });
+  }
+
+  function closePreview() {
+    if (reducedMotion.matches) {
+      dialog.close();
+    } else if (!dialog.classList.contains("closing")) {
+      dialog.classList.add("closing");
+      animateImage(true).onfinish = () => dialog.close();
+    }
+  }
+  dialog.onclick = closePreview;
+  dialog.oncancel = (event) => {
+    event.preventDefault();
+    closePreview();
+  };
   document.querySelectorAll<HTMLButtonElement>("figure button").forEach((button) => {
-    button.onclick = () => {
-      dialog.replaceChildren(button.querySelector("img")!.cloneNode());
+    button.onclick = async () => {
+      source = button.querySelector("img")!;
+      const image = source.cloneNode() as HTMLImageElement;
+      image.loading = "eager";
+      await image.decode();
+      dialog.replaceChildren(image);
+      dialog.classList.remove("closing");
       dialog.showModal();
+      if (!reducedMotion.matches) {
+        animateImage(false);
+      }
     };
   });
 </script>

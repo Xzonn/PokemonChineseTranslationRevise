@@ -15,37 +15,92 @@ const section = ["Nightly", "CharTable"].includes(current) ? "Gen4" : current;
 ---
 
 <header class="pg-header">
+  <svg display="none" aria-hidden="true">
+    <defs>
+      <symbol id="icon-menu" viewBox="0 0 24 24">
+        <path d="M3 6h18M3 12h18M3 18h18" />
+      </symbol>
+      <symbol id="icon-moon" viewBox="0 0 24 24">
+        <path d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z" />
+      </symbol>
+      <symbol id="icon-sun" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="4" />
+        <path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2" />
+      </symbol>
+      <symbol id="github-mark" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+        <path d="M12 .7a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2.14c-3.21.7-3.89-1.36-3.89-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.27 5.69.42.36.78 1.06.78 2.14v3.18c0 .31.21.68.8.56A11.5 11.5 0 0 0 12 .7Z" />
+      </symbol>
+      <symbol id="icon-baidu" viewBox="-19.39 107.99 1063.43 829.89" stroke="none">
+        <path
+          fill="#06a7ff"
+          d="m245.96 421.376a250.71 250.71 0 0 1 -4.097-44.942 268.43 268.43 0 0 1 536.889 0 329.128 329.128 0 0 1 0 44.942 246.613 246.613 0 1 1 -177.806 419.044 61.326 61.326 0 0 1 0-86.557 62.009 62.009 0 0 1 87.21 0 124.018 124.018 0 1 0 4.75-182.613l-6.826 7.51-4.75 4.095-256.854 256.853a246.642 246.642 0 1 1 -178.516-418.332zm0 370.631a124.672 124.672 0 1 0 -86.813-36.494 124.672 124.672 0 0 0 88.177 36.523h-1.365zm262.995-272.497a145.124 145.124 0 1 0 -143.758-143.075 145.806 145.806 0 0 0 145.124 145.095l-1.366-2.048z"
+        />
+        <path
+          fill="#ff436a"
+          d="m655.445 392.078a28.018 28.018 0 0 1 0-7.48 62.009 62.009 0 1 1 124.018 0 35.616 35.616 0 0 1 0 8.163 268.459 268.459 0 0 1 -535.552 0v-8.164a62.009 62.009 0 0 1 124.018 0v7.481a145.806 145.806 0 0 0 289.564 0z"
+        />
+      </symbol>
+      <symbol id="icon-bilibili" viewBox="0 0 24 24" stroke-width="2.5">
+        <path d="M6 2l4 4m8-4-4 4" />
+        <rect x="1.5" y="6" width="21" height="15.5" rx="4.5" />
+        <path d="M8 12v3.5m8-3.5v3.5" />
+      </symbol>
+      <symbol id="icon-external" viewBox="0 0 24 24">
+        <path d="M14 3h7v7m0-7L10 14m0-9H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5" />
+      </symbol>
+      <symbol id="icon-save" viewBox="0 0 24 24">
+        <path d="M4 3h12l5 5v13H3V3zM7 3v6h9V3M7 21v-8h10v8M13 6h.5" />
+      </symbol>
+      <symbol id="icon-message" viewBox="0 0 24 24">
+        <path d="M6 18H5a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3h14a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-7l-6 4zM7 9h10M7 13h6" />
+      </symbol>
+      <symbol id="icon-chevron" viewBox="0 0 24 24">
+        <path d="M9 5l7 7-7 7" />
+      </symbol>
+      <symbol id="icon-pokeball" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="7">
+        <path
+          d="M12 100a88 88 0 0 1 176 0h-60a28 28 0 0 0-56 0Z"
+          fill="currentColor"
+          fill-opacity=".32"
+          stroke="none"
+        />
+        <circle cx="100" cy="100" r="88" />
+        <path d="M12 100h60m56 0h60" />
+        <circle cx="100" cy="100" r="28" />
+        <circle cx="100" cy="100" r="14" fill="currentColor" fill-opacity=".42" stroke-width="4" />
+      </symbol>
+    </defs>
+  </svg>
   <div class="container">
     <a class="brand" href={base} aria-current={!current || current === "index" ? "page" : undefined}>
       <img src={`${base}assets/images/favicon.ico`} width="30" height="30" alt="" />
       <span>{Astro.props.name}</span>
     </a>
     <button type="button" id="menu" aria-label="切换导航条" aria-controls="pg-navbar" aria-expanded="false">
-      <svg viewBox="0 0 24 24">
-        <path d="M3 6h18M3 12h18M3 18h18" />
+      <svg aria-hidden="true">
+        <use href="#icon-menu" />
       </svg>
     </button>
-    <nav id="pg-navbar">
-      {pages.map(([path, label]) => (
-        <a href={`${base}${path}.html`} aria-current={section === path ? "page" : undefined}>
-          <span>{label}</span>
-        </a>
-      ))}
-    </nav>
+    <div class="menu-collapse">
+      <nav id="pg-navbar">
+        {pages.map(([path, label]) => (
+          <a href={`${base}${path}.html`} aria-current={section === path ? "page" : undefined}>
+            <span>{label}</span>
+          </a>
+        ))}
+      </nav>
+    </div>
     <button type="button" id="mode" aria-label="切换深色模式">
-      <svg viewBox="0 0 24 24" class="moon">
-        <path d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z" />
+      <svg class="moon" aria-hidden="true">
+        <use href="#icon-moon" />
       </svg>
-      <svg viewBox="0 0 24 24" class="sun">
-        <circle cx="12" cy="12" r="4" />
-        <path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2" />
+      <svg class="sun" aria-hidden="true">
+        <use href="#icon-sun" />
       </svg>
     </button>
     <a class="repo" aria-label="GitHub 仓库" href="https://github.com/Xzonn/PokemonChineseTranslationRevise/">
-      <svg viewBox="0 0 24 24" fill="currentColor" stroke="none">
-        <g id="github-mark">
-          <path d="M12 .7a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2.14c-3.21.7-3.89-1.36-3.89-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.27 5.69.42.36.78 1.06.78 2.14v3.18c0 .31.21.68.8.56A11.5 11.5 0 0 0 12 .7Z" />
-        </g>
+      <svg aria-hidden="true">
+        <use href="#github-mark" />
       </svg>
     </a>
   </div>

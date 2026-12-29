@@ -74,24 +74,8 @@ const hasToc = toc.length >= 2;
           <h1>{title ?? name}</h1>
           <slot name="actions" />
         </div>
-        <svg
-          class="hero-pokeball"
-          aria-hidden="true"
-          viewBox="0 0 200 200"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="7"
-        >
-          <path
-            d="M12 100a88 88 0 0 1 176 0h-60a28 28 0 0 0-56 0Z"
-            fill="currentColor"
-            fill-opacity=".32"
-            stroke="none"
-          />
-          <circle cx="100" cy="100" r="88" />
-          <path d="M12 100h60m56 0h60" />
-          <circle cx="100" cy="100" r="28" />
-          <circle cx="100" cy="100" r="14" fill="currentColor" fill-opacity=".42" stroke-width="4" />
+        <svg class="hero-pokeball" aria-hidden="true" viewBox="0 0 200 200" fill="none">
+          <use href="#icon-pokeball" />
         </svg>
       </div>
     </div>

@@ -400,14 +400,14 @@ const games = [
     </div>
     <div class="gallery-controls">
       <button type="button" class="previous" aria-controls="screenshots" aria-label="上一页">
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M15 5l-7 7 7 7" />
+        <svg aria-hidden="true">
+          <use href="#icon-chevron" />
         </svg>
       </button>
       <div class="gallery-dots"></div>
       <button type="button" class="next" aria-controls="screenshots" aria-label="下一页">
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M9 5l7 7-7 7" />
+        <svg aria-hidden="true">
+          <use href="#icon-chevron" />
         </svg>
       </button>
     </div>
@@ -558,12 +558,12 @@ const games = [
     let perPage = 0;
     function showPage(index: number) {
       current = index;
-      previous.disabled = index === 0;
-      next.disabled = index === dots.childElementCount - 1;
       Array.from(dots.children).forEach((dot, i) => dot.setAttribute("aria-current", String(i === index)));
     }
     function goTo(index: number) {
-      gallery.scrollTo({ left: index * gallery.clientWidth });
+      const pages = dots.childElementCount;
+      const page = (index + pages) % pages;
+      gallery.scrollTo({ left: page * gallery.clientWidth, behavior: page === index ? "auto" : "instant" });
     }
     previous.onclick = () => goTo(current - 1);
     next.onclick = () => goTo(current + 1);

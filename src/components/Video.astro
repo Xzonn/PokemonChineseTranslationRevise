@@ -17,9 +17,8 @@ if (t) {
 
 <details class="video">
   <summary>
-    <svg viewBox="0 0 24 24" aria-hidden="true">
-      <circle cx="12" cy="12" r="10" />
-      <path d="M10 8l6 4-6 4Z" />
+    <svg aria-hidden="true">
+      <use href="#icon-bilibili" />
     </svg>
     <span>{title}</span>
   </summary>
@@ -30,11 +29,12 @@ if (t) {
       allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
       allowfullscreen
     ></iframe>
-    <p class="caption">
-      <a target="_blank" href={url}>
-        在 Bilibili 观看
-      </a>
-    </p>
+    <a target="_blank" href={url}>
+      <span>在 Bilibili 观看</span>
+      <svg aria-hidden="true">
+        <use href="#icon-external" />
+      </svg>
+    </a>
   </div>
 </details>
 <script>
@@ -57,11 +57,23 @@ if (t) {
   }
   iframe {
     display: block;
-    margin: 0 auto 1rem;
     border-radius: 12px;
     width: 100%;
     height: auto;
     aspect-ratio: 16/9;
     border: 0;
+  }
+  a {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    width: fit-content;
+    min-height: 44px;
+    margin-left: auto;
+    font-size: 0.9rem;
+  }
+  a svg {
+    width: 1em;
+    height: 1em;
   }
 </style>

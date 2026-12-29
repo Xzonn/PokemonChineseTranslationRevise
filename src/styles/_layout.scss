@@ -75,23 +75,22 @@
       display: flex;
       order: 1;
     }
-    nav {
-      display: none;
+    .menu-collapse {
       position: absolute;
       top: 100%;
       right: 12px;
       width: min(320px, 100% - 24px);
       max-height: 75dvh;
-      overflow: auto;
       padding: 12px;
       background: var(--surface);
       border: 1px solid var(--line);
       border-radius: var(--radius);
       box-shadow: 0 18px 56px #06142b24;
-      margin: 0;
     }
-    #menu[aria-expanded="true"] + nav {
+    nav {
       display: block;
+      overflow: auto;
+      margin: 0;
     }
     nav a {
       justify-content: start;
@@ -197,12 +196,18 @@ article > :first-child {
     display: flex;
     width: 100%;
   }
+  .menu-collapse,
   .toc-collapse {
     display: grid;
     grid-template-rows: 0fr;
     visibility: hidden;
     opacity: 0;
+    transition:
+      grid-template-rows 0.24s ease,
+      opacity 0.24s ease,
+      visibility 0.24s;
   }
+  #menu[aria-expanded="true"] + .menu-collapse,
   .toc-toggle[aria-expanded="true"] ~ .toc-collapse {
     grid-template-rows: 1fr;
     visibility: visible;
@@ -261,7 +266,6 @@ article > :first-child {
   }
   .pg-header .brand {
     font-size: 0.94rem;
-    text-wrap: balance;
   }
   .hero {
     flex-direction: column;
@@ -274,7 +278,10 @@ article > :first-child {
     opacity: 0.08;
   }
   .pg-content {
-    margin-block: 1.2rem 3rem;
+    margin-block: 1.2rem;
+  }
+  article > :nth-last-child(1 of :not(script)) {
+    margin-bottom: 0;
   }
 }
 @media print {
