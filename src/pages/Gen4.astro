@@ -4,16 +4,17 @@ import Figure from "../components/Figure.astro";
 import Download from "../components/Download.astro";
 const base = import.meta.env.BASE_URL;
 const artist = "https://tieba.baidu.com/home/main?un=%E5%A4%A7%E7%A5%9E%E4%B8%B6%E6%A9%A1%E7%9A%AE&ie=utf-8";
+const version = "v2.2.1";
 const games = [
-  ["钻石", "6641", "c1d66b8d4fbdbfa57ff4868970fe19d2", "d833434320777e80e70c93d57e058f32"],
-  ["珍珠", "4929", "751d4a0524e4ef38b153ccfb5d21271f", "580177a6997b003a7eb18ac43ecbaefd"],
-  ["白金", "2641", "8271f64f5c7fb299adf937a8be6d8c88", "203b3fe94134406db7681ea51af5fd0f"],
-  ["心金", "4168", "e3f7933aee8cc2694629293f16c1c0a8", "4235f6e2a57e5d48761dd8adf06728b3"],
-  ["魂银", "4169", "a1211b2d44e551197712177e3d50b491", "00fc0be9c07d2790e5b937b527e205ba"],
+  ["钻石", "6641", "c1d66b8d4fbdbfa57ff4868970fe19d2", "f15c546b263ad543add32190b6e888a5"],
+  ["珍珠", "4929", "751d4a0524e4ef38b153ccfb5d21271f", "88c4afd1bbf9e9e9221d6a086611e2e8"],
+  ["白金", "2641", "8271f64f5c7fb299adf937a8be6d8c88", "b5e2478814278dd1b4dacf140d031f04"],
+  ["心金", "4168", "e3f7933aee8cc2694629293f16c1c0a8", "5f14345ac837952971e2bb9ab0213854"],
+  ["魂银", "4169", "a1211b2d44e551197712177e3d50b491", "7e8e1870f073b40cc70400a002859d49"],
 ];
 ---
 
-<Default title="《宝可梦》第四世代汉化补丁" theme="gen4" tags={["v2.1.1"]}>
+<Default title="《宝可梦》第四世代汉化补丁" theme="gen4" tags={[version]}>
   <h2 id="使用方式">使用方式</h2>
   <div class="alert alert-info" role="alert">
     <p>
@@ -43,7 +44,7 @@ const games = [
         <tr>
           <th>游戏</th>
           <th>日版</th>
-          <th>汉化版v2.1.1</th>
+          <th>汉化版{version}</th>
         </tr>
       </thead>
       <tbody>
