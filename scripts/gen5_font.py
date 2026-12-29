@@ -99,7 +99,6 @@ def create_font(original: bytes, characters: list[str], index: int) -> bytes:
   mapping = {code: glyph for code, glyph in mapping.items() if not 0x4E00 <= code < 0xE000}
   mapping[0x2014] = font.characterMap[0x2015]
   widths = font.widthBlocks[0].widths
-  widths[font.characterMap[0x3000]] = CharacterWidth(width, 0, width)
   for offset, character in enumerate(characters):
     if offset < len(slots):
       glyph_index = slots[offset]
