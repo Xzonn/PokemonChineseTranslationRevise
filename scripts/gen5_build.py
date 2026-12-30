@@ -219,6 +219,7 @@ def resource_files(group: str, game: str):
   copies.update(source_files(f"files/{group}/{game}"))
   copies["data/dwc/utility.bin"] = "files/utility-gen-5.bin"
   copies["md5.txt"] = original_path(group, game, "md5.txt")
+  copies["README.md"] = original_path(group, game, "README.md")
   archives = {resource: path for resource, path in original_archives(group, game).items() if resource != "a/0/2/3"}
   for resource in archives:
     copies.pop(f"data/{resource}", None)
