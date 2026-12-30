@@ -4,14 +4,12 @@
 #define MENU 0x1c
 #define LIST 0x54
 #define DATA 0x20
-MenuExtension = 0x021bd920;
 #else
 #define SDK 0
 #define PRINT 0
 #define MENU 0
 #define LIST 0
 #define DATA 0
-MenuExtension = 0x021bd8e0;
 #endif
 
 LinkApplication = 0x021b9440 + DATA;

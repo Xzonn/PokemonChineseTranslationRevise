@@ -163,10 +163,7 @@ def build_memory_link(game, import_text):
   menu = loadOverlayTable(
     table, lambda index, _: read_bytes(original_path("BW", game, f"overlay/overlay_{index:04}.bin")), {88}
   )[88]
-  extension, menu.bssSize, symbols = module(f"{build}/menu.elf")
-  menu.data.extend(bytes(symbols["MenuExtension"] - menu.ramAddress - len(menu.data)))
-  menu.data.extend(extension)
-  menu.ramSize = len(menu.data)
+  _, _, symbols = module(f"asm/BW/pinyin/build/{game}/module.elf")
   for state, name in ((1, "Release"), (4, "InitWait"), (5, "Main")):
     struct.pack_into("<I", menu.data, symbols["MenuTable"] + state * 4 - menu.ramAddress, symbols[f"LinkMenu_{name}"])
   struct.pack_into("<I", menu.data, symbols["MenuTemplate"] + 8 - menu.ramAddress, symbols["LinkMenu_End"])

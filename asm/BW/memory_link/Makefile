@@ -11,7 +11,7 @@ OBJECTS := $(addprefix $(BUILD_DIR)/,application.o transfer_receiver.o transfer_
 -include $(wildcard $(BUILD_DIR)/*.d)
 
 .PHONY: all
-all: $(BUILD_DIR)/menu.elf $(BUILD_DIR)/application.elf
+all: $(BUILD_DIR)/application.elf
 
 $(BUILD_DIR):
 	mkdir -p $@
@@ -21,9 +21,6 @@ $(BUILD_DIR)/%.o: %.c Makefile | $(BUILD_DIR)
 
 $(BUILD_DIR)/symbols.ld: symbols.ld.S Makefile | $(BUILD_DIR)
 	"$(CC)" -E -P -x c -D$(GAME) $< -o $@
-
-$(BUILD_DIR)/menu.elf: $(BUILD_DIR)/menu.o $(BUILD_DIR)/symbols.ld linker.ld
-	"$(CC)" $(CFLAGS) -nostdlib -Wl,-T,$(BUILD_DIR)/symbols.ld -Wl,--defsym=BASE=MenuExtension -Wl,-T,linker.ld $< -lgcc -o $@
 
 $(BUILD_DIR)/application.elf: $(OBJECTS) $(BUILD_DIR)/symbols.ld linker.ld
 	"$(CC)" $(CFLAGS) -nostdlib -Wl,-T,$(BUILD_DIR)/symbols.ld -Wl,--defsym=BASE=LinkApplication -Wl,-T,linker.ld $(OBJECTS) -lc -lgcc -o $@
