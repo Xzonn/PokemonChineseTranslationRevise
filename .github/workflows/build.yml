@@ -12,12 +12,8 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  build-gen5:
-    runs-on: ubuntu-latest
-    container:
-      image: xzonn/devkitarm:20250824
-    env:
-      XZ_PATCH_VERSION: "${{ github.sha }}"
+  build-gen5-fonts:
+    runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -25,6 +21,39 @@ jobs:
           python-version: '3.12'
       - name: Install dependencies
         run: python -m pip install -r requirements.txt
+      - name: Build fonts with SimSun and MS Gothic
+        run: |
+          foreach ($game in 'B', 'W', 'B2', 'W2') {
+            python scripts/gen5_build.py archive $game a/0/2/3
+            if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gen5-fonts
+          path: out/*/data/a/0/2/3
+          if-no-files-found: error
+          retention-days: 1
+
+  build-gen5:
+    needs: build-gen5-fonts
+    runs-on: ubuntu-latest
+    container:
+      image: xzonn/devkitarm:20250824
+    env:
+      XZ_PATCH_VERSION: "${{ github.sha }}"
+      GEN5_PREBUILT_FONTS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: gen5-fonts
+          path: out
+      - uses: astral-sh/setup-uv@v7
+      - name: Install dependencies
+        run: |
+          uv venv --python 3.12
+          uv pip install -r requirements.txt
+          echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
       - name: Black and White
         run: make BW
       - name: Black 2 and White 2

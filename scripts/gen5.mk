@@ -22,9 +22,11 @@ endif
 endif
 export XZ_PATCH_VERSION
 
+ifndef GEN5_PREBUILT_FONTS
 gen5_font_inputs := $(shell "$(PYTHON)" scripts/gen5_build.py font-inputs B)
 ifneq ($(.SHELLSTATUS),0)
 $(error Failed to read font inputs)
+endif
 endif
 endif
 
@@ -65,8 +67,10 @@ temp/gen5/$(1)/resources.stamp: $$(gen5_resource_inputs_$(1)) $$(gen5_common)
 $$(gen5_resources_$(1)): | temp/gen5/$(1)/resources.stamp
 	"$$(PYTHON)" scripts/gen5_build.py resources $(1)
 
+ifndef GEN5_PREBUILT_FONTS
 out/$(1)/data/a/0/2/3: $(call gen5_original,$(1),$(2),data/a/0/2/3) $$(gen5_original_dirs_$(1)) $$(gen5_font_inputs) files/CharTable.txt files/fonts/Zfull-GB.ttf scripts/gen5_font.py scripts/helper.py $$(gen5_common)
 	"$$(PYTHON)" scripts/gen5_build.py archive $(1) a/0/2/3
+endif
 
 out/$(1)/banner.bin: $(call gen5_original,$(1),$(2),banner.bin) $$(gen5_original_dirs_$(1)) out/$(1)/metadata.json $$(gen5_common)
 	"$$(PYTHON)" scripts/gen5_build.py banner $(1)
