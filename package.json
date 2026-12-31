@@ -10,7 +10,6 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@astrojs/sitemap": "^3.7.8",
     "@eslint/js": "^10.0.1",
     "@xzonn/han-css": "^3.3.0",
     "astro": "^7.5.3",
@@ -24,6 +23,7 @@
     "prettier": "^3.10.3",
     "prettier-plugin-astro": "^1.1.2",
     "sass": "^1.109.0",
+    "sitemap": "^10.0.0",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.77.0"
   },

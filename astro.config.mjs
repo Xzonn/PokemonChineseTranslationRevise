@@ -1,11 +1,16 @@
+import { createWriteStream } from "node:fs";
 import { readFile, writeFile } from "node:fs/promises";
+import { pipeline } from "node:stream/promises";
 import { defineConfig } from "astro/config";
-import sitemap from "@astrojs/sitemap";
 import { chromium } from "playwright-core";
+import { SitemapStream } from "sitemap";
+
+const site = "https://xzonn.top";
+const base = "/PokemonChineseTranslationRevise/";
 
 export default defineConfig({
-  site: "https://xzonn.top",
-  base: "/PokemonChineseTranslationRevise/",
+  site,
+  base,
   output: "static",
   build: { format: "file" },
   integrations: [
@@ -42,14 +47,17 @@ export default defineConfig({
         },
       },
     },
-    sitemap({
-      filter: (url) => !/\/(DP|Pt|HGSS)$/.test(new URL(url).pathname),
-      serialize(item) {
-        if (!item.url.endsWith("/")) {
-          item.url = `${item.url}.html`;
-        }
-        return item;
+    {
+      name: "sitemap",
+      hooks: {
+        async "astro:build:done"({ dir, pages }) {
+          const urls = pages
+            .filter(({ pathname }) => !["DP", "Pt", "HGSS"].includes(pathname))
+            .map(({ pathname }) => (pathname ? `${base}${pathname}.html` : base))
+            .sort();
+          await pipeline(urls, new SitemapStream({ hostname: site }), createWriteStream(new URL("sitemap.xml", dir)));
+        },
       },
-    }),
+    },
   ],
 });
