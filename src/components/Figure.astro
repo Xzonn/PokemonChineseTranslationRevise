@@ -5,18 +5,15 @@ interface Props {
   width?: number;
   height?: number;
   link?: string;
-  pixelated?: boolean;
 }
 const { src, alt, width = 256, height = 384, link } = Astro.props;
 const base = import.meta.env.BASE_URL;
-const { pixelated = width === 256 && height === 384 } = Astro.props;
 const Wrapper = link ? "a" : "button";
 ---
 
 <figure>
   <Wrapper href={link && `${base}${link}`} aria-label={link ? undefined : `放大查看${alt ?? "图片"}`}>
     <img
-      class:list={[{ pixelated }]}
       src={`${base}assets/images/${src}`}
       width={width}
       height={height}

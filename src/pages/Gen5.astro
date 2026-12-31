@@ -1,11 +1,244 @@
 ---
 import Video from "../components/Video.astro";
 import Default from "../layouts/Default.astro";
+import Figure from "../components/Figure.astro";
+import Download from "../components/Download.astro";
+const base = import.meta.env.BASE_URL;
+const version = "v1.0.0";
+const games = [
+  ["黑", "5217", "0d4425cdd33437fa360eeade3ae4f292", "66df09e6081bcaaa80c1a4baaf8b8ab7"],
+  ["白", "5216", "d95b0f3172e2f658a2ecbce0fec105bb", "ffa2f7ea95b303a77973bdcfe39322fe"],
+  ["黑２", "6042", "ecc64d4b1d9d9d161d55ecb23db6fa64", "2a6bc689ccf590bdd0d815caed4edbbb"],
+  ["白２", "6043", "fc61fd45eb0684ba715e40351c6d1e5e", "c53b7f09400308878374e35a348becb5"],
+];
 ---
 
 <Default title="《宝可梦》第五世代汉化补丁" theme="gen5">
-  <div class="alert alert-info">
-    <p>尚未发布。</p>
-  </div>
   <Video bvid="BV1aqCGzmE6h" title="开坑说明" />
+  <h2 id="使用方式">使用方式</h2>
+  <div class="alert alert-info" role="alert">
+    <p>
+      下载前请先阅读<a href={base}>首页</a>的说明。
+    </p>
+  </div>
+  <Download
+    github="https://github.com/Xzonn/PokemonChineseTranslationRevise/releases/gen-4/"
+    baidu="https://pan.baidu.com/s/1tLhRCJjMfZJuxZSvD4I1GQ?pwd=pkmn"
+  />
+  <p>
+    请下载压缩包并解压。对于正版卡带，建议使用正版卡带补丁工具
+    <a target="_blank" href="https://github.com/Xzonn/NitroPatcherDS/">
+      NitroPatcher
+    </a>
+    。对于其他场景，请使用
+    <a target="_blank" href="https://xzonn.top/NitroPatcher/">
+      在线工具
+    </a>
+    将补丁应用于日版ROM。
+  </p>
+  <h3 id="MD5校验码">各版本ROM的MD5校验码</h3>
+  <p>链接指向No-Intro网站，不提供ROM下载。</p>
+  <div class="table-scroll checksums">
+    <table class="table">
+      <thead>
+        <tr>
+          <th>游戏</th>
+          <th>日版</th>
+          <th>汉化版{version}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {games.map(([game, id, original, revised]) => (
+          <tr>
+            <td>
+              <a target="_blank" href={`https://datomatic.no-intro.org/index.php?page=show_record&s=28&n=${id}`}>
+                《{game}》
+              </a>
+            </td>
+            <td>
+              <code>{original}</code>
+            </td>
+            <td>
+              <code>{revised}</code>
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <h2 id="更新日志">更新日志</h2>
+  <ul class="timeline">
+    <li>
+      <b class="badge">1.0.0</b> <time>2027-01-01</time>
+      <ul>
+        <li>将游戏内的文本和大部分图片统一为最新官方译名或神奇宝贝百科译名。</li>
+        <li>
+          将《黑／白》的中文标题修改为“精灵宝可梦”（感谢 <strong>大神丶橡皮</strong> 制作）。
+        </li>
+        <li>将游戏中的字库扩充为与第四世代相同的字库范围。</li>
+        <li>
+          支持拼音输入法（基于 <strong>enler</strong> 的NitroKeyboardPlugin制作）。
+        </li>
+        <li>
+          将第四世代联动客户端（宝可梦传送、传送机器）修改为中文，并支持第四世代中文名自动转换（感谢{" "}
+          <strong>卧看微尘</strong>、<strong>enler</strong> 提供思路）。
+        </li>
+        <li>在《黑／白》标题界面增加记忆连接发送入口。</li>
+        <li>将Wi-Fi Connection设置界面修改为中文。该界面仅在DS／DS Lite主机上生效（DSi需要在系统设置中调整）。</li>
+        <li>支持选择写入存档的宝可梦名字为中文还是日文。这仅影响存档，不影响显示。未起昵称的宝可梦均显示中文名。</li>
+        <li>支持拼音排序和拼音首字母选择。</li>
+      </ul>
+    </li>
+  </ul>
+  <h2 id="截图预览">截图预览</h2>
+  <section class="carousel" aria-label="游戏截图" aria-roledescription="轮播">
+    <div class="gallery" id="screenshots">
+      <Figure src="title-B.png" alt="《宝可梦 黑》标题" />
+      <Figure src="title-W.png" alt="《宝可梦 白》标题" />
+      <Figure src="title-B2.png" alt="《宝可梦 黑２》标题" />
+      <Figure src="title-W2.png" alt="《宝可梦 白２》标题" />
+      <Figure src="3cb386c96b7226474d44f4f016af935b.png" alt="宝可梦中心" />
+      <Figure src="c3b5369b803a37ae6d89969cd4d7caf8.png" alt="全国图鉴" />
+      <Figure src="c832473436727ea80229ba4734fa45aa.png" alt="宝可梦能力" />
+      <Figure src="352bcf81c843640b41803ac87501c268.png" alt="包包" />
+      <Figure src="dad166ca93eeb0c062d01539a34c4134.png" alt="拼音输入法" />
+    </div>
+    <div class="gallery-controls">
+      <button type="button" class="previous" aria-controls="screenshots" aria-label="上一页">
+        <svg aria-hidden="true">
+          <use href="#icon-chevron" />
+        </svg>
+      </button>
+      <div class="gallery-dots"></div>
+      <button type="button" class="next" aria-controls="screenshots" aria-label="下一页">
+        <svg aria-hidden="true">
+          <use href="#icon-chevron" />
+        </svg>
+      </button>
+    </div>
+  </section>
+  <h2 id="原汉化组汉化名单">原汉化组汉化名单</h2>
+  <h3 id="黑白汉化名单">《黑／白》ACG汉化组</h3>
+  <p>
+    ACG汉化组发布页面：
+    <a
+      target="_blank"
+      href="https://web.archive.org/web/20110528022107/http://zt.tgbus.com/acghh/Work/2011/05/24/10052225156.shtml"
+    >
+      【ACG】0082-NDS-ACG汉化组作品《口袋妖怪：黑白》汉化版发布
+    </a>
+  </p>
+  <ul class="credits">
+    <li>
+      <strong>破解</strong>
+      <span>awa2004</span>
+    </li>
+    <li>
+      <strong>翻译</strong>
+      <span>Our Story℃，河马，盗版，HJNGS，zionett，嗑药，张扬，狐狐，丁一</span>
+    </li>
+    <li>
+      <strong>校润</strong>
+      <span>weaseltt，狐狐，丁一，Our Story℃</span>
+    </li>
+    <li>
+      <strong>美工</strong>
+      <span>狐狐</span>
+    </li>
+    <li>
+      <strong>测试</strong>
+      <span>Our Story℃，weaseltt，狐狐，丁一</span>
+    </li>
+    <li>
+      <strong>繁体版支援</strong>
+      <span>河马，weaseltt</span>
+    </li>
+    <li>
+      <strong>补丁制作</strong>
+      <span>刘泪</span>
+    </li>
+  </ul>
+  <h3 id="黑２白２汉化名单">《黑２／白２》ACG汉化组·口袋群星SP汉化组</h3>
+  <p>
+    口袋群星SP汉化组发布页面：
+    <a target="_blank" href="https://www.pokeuniv.com/bbs/forum.php/uc_server/thread-3710-1-1.html">
+      口袋群星SP汉化组：《精灵宝可梦 黑白2》汉化版正式发布！
+    </a>
+  </p>
+  <ul class="credits">
+    <li>
+      <strong>破解</strong>
+      <span>猫大头（ACG）、enler</span>
+    </li>
+    <li>
+      <strong>拼音输入法制作</strong>
+      <span>enler、hippopo</span>
+    </li>
+    <li>
+      <strong>剧情翻译</strong>
+      <span>Our story（ACG）</span>
+    </li>
+    <li>
+      <strong>系统翻译</strong>
+      <span>
+        Akirt、小K、yanyan、HJNGS、hippopo、绿叶枫、Our story（ACG）、Wangwxb（ACG）、叶绿くさ（ACG）、宸小缘（ACG）
+      </span>
+    </li>
+    <li>
+      <strong>整理</strong>
+      <span>chobits、Firedom、抹布、Our story（ACG）、宣（ACG）</span>
+    </li>
+    <li>
+      <strong>美工</strong>
+      <span>酷酷的安仔、狐狐（ACG）</span>
+    </li>
+    <li>
+      <strong>测试</strong>
+      <span>Our story（ACG）、小木、抹布、Rai、Firedom、萌主席、M.Q.合金、猫、菜“秒”、revolution、Gota</span>
+    </li>
+  </ul>
+  <script>
+    const gallery = document.querySelector<HTMLElement>("#screenshots")!;
+    const count = gallery.querySelectorAll("figure").length;
+    const dots = document.querySelector<HTMLElement>(".gallery-dots")!;
+    const previous = document.querySelector<HTMLButtonElement>(".carousel .previous")!;
+    const next = document.querySelector<HTMLButtonElement>(".carousel .next")!;
+    let current = 0;
+    let perPage = 0;
+    function showPage(index: number) {
+      current = index;
+      Array.from(dots.children).forEach((dot, i) => dot.setAttribute("aria-current", String(i === index)));
+    }
+    function goTo(index: number) {
+      const pages = dots.childElementCount;
+      const page = (index + pages) % pages;
+      gallery.scrollTo({ left: page * gallery.clientWidth, behavior: page === index ? "auto" : "instant" });
+    }
+    previous.onclick = () => goTo(current - 1);
+    next.onclick = () => goTo(current + 1);
+    gallery.addEventListener("scroll", () => {
+      const index = Math.round(gallery.scrollLeft / gallery.clientWidth);
+      if (index !== current) {
+        showPage(index);
+      }
+    });
+    new ResizeObserver(() => {
+      const size = Number(getComputedStyle(gallery).getPropertyValue("--per-page"));
+      if (size === perPage) {
+        return;
+      }
+      const index = Math.floor((current * perPage) / size);
+      perPage = size;
+      dots.replaceChildren();
+      for (let i = 0; i < Math.ceil(count / size); i++) {
+        const dot = document.createElement("button");
+        dot.type = "button";
+        dot.setAttribute("aria-label", `第 ${i + 1} 页`);
+        dot.onclick = () => goTo(i);
+        dots.append(dot);
+      }
+      showPage(index);
+      gallery.scrollTo({ left: index * gallery.clientWidth, behavior: "instant" });
+    }).observe(gallery);
+  </script>
 </Default>

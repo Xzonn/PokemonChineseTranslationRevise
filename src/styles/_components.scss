@@ -431,9 +431,6 @@ figcaption {
   border-radius: 50%;
   text-align: center;
 }
-.pixelated {
-  image-rendering: pixelated;
-}
 dialog {
   padding: 0;
   border: 0;
@@ -466,9 +463,6 @@ dialog img {
   max-height: 96dvh;
   object-fit: contain;
   box-shadow: 0 16px 48px rgb(0 0 0 / 45%);
-}
-dialog img.pixelated {
-  width: min(512px, 96vw, 64dvh);
 }
 body:has(dialog[open]) {
   overflow: hidden;
@@ -548,7 +542,7 @@ tbody tr:hover {
 }
 .credits > :is(li, p) {
   display: grid;
-  grid-template-columns: 5.5em minmax(0, 1fr);
+  grid-template-columns: 7.5em minmax(0, 1fr);
   gap: 0.65em;
   margin: 0;
   padding: 0.85rem 0;
