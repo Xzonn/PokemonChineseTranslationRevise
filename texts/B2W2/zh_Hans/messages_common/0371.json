@@ -1,0 +1,296 @@
+[
+  {
+    "key": "B2W2_messages_common_0371_0000",
+    "original": "つづきから　はじめる",
+    "translation": "继续游戏",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0371_0001",
+    "original": "さいしょから　はじめる",
+    "translation": "从头开始游戏",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0371_0002",
+    "original": "ふしぎな　おくりもの",
+    "translation": "神秘礼物",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0371_0003",
+    "original": "Ｗｉ－Ｆｉせってい",
+    "translation": "Ｗｉ－Ｆｉ设置",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0371_0004",
+    "original": "バトルたいかい",
+    "translation": "对战大赛",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0371_0005",
+    "original": "ゲームシンクせってい",
+    "translation": "游戏同步设置",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0371_0006",
+    "original": "てんそうマシンを　つかう",
+    "translation": "使用传送机器",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0371_0007",
+    "original": "マイクテスト",
+    "translation": "麦克风测试",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0371_0008",
+    "original": "イッシュリンク",
+    "translation": "合众连接",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0371_0009",
+    "original": "しゅじんこう",
+    "translation": "主人公",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0371_0010",
+    "original": "プレイじかん　[0202,0000]：[0201,0001]",
+    "translation": "游戏时间　[0202,0000]:[0201,0001]",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0371_0011",
+    "original": "ずかん　[0202,0000]ひき",
+    "translation": "图鉴　[0202,0000]只",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0371_0012",
+    "original": "バッジ　[0201,0000]こ",
+    "translation": "徽章　[0201,0000]个",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0371_0013",
+    "original": "[0100,0000]",
+    "translation": "[0100,0000]",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0371_0014",
+    "original": "[0202,0000]：[0201,0001]",
+    "translation": "[0202,0000]：[0201,0001]",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0371_0015",
+    "original": "[0202,0000]ひき",
+    "translation": "[0202,0000]只",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0371_0016",
+    "original": "[0201,0000]こ",
+    "translation": "[0201,0000]个",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0371_0017",
+    "original": "[0105,0000]",
+    "translation": "[0105,0000]",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0371_0018",
+    "original": "レポートじょうほう",
+    "translation": "记录信息",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0371_0019",
+    "original": "キーシステムせってい",
+    "translation": "钥匙系统设定",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0371_0020",
+    "original": "アシストモード",
+    "translation": "助手模式",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0371_0021",
+    "original": "チャレンジモード",
+    "translation": "挑战模式",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0371_0022",
+    "original": "ホワイトフォレスト",
+    "translation": "白森林",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0371_0023",
+    "original": "ブラックシティ",
+    "translation": "黑色市",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0371_0024",
+    "original": "いわやまのま",
+    "translation": "岩山之室",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0371_0025",
+    "original": "くろがねのま",
+    "translation": "黑金之室",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0371_0026",
+    "original": "ひょうざんのま",
+    "translation": "冰山之室",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0371_0027",
+    "original": "ほんたいの　せっていにより\nむせんつうしんが　つかえません\\f\n\nむせんつうしんを　つかうには\nほんたいせっていの　むせんつうしんを\\r\n\nオンにしてください　（５０６９９）",
+    "translation": "由于主机的设定\n而无法使用无线连接。\\f\n\n要使用无线连接的话，\n请在主机里将无线连接\\r\n\n设定为ＯＮ。（５０６９９）",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0371_0028",
+    "original": "ペアレンタルコントロールの\nつうしんせいげん",
+    "translation": "由于家长模式，\n连接受限。",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0371_0029",
+    "original": "イッシュリンクの　キーシステム　で\nモードへんこうの　キーが\\r\n\nそうしん　できるように　なりました\\f\n",
+    "translation": "通过合众连接的钥匙系统，\n用于变更模式的钥匙\\r\n\n已经可以发送了。\\f\n",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0371_0030",
+    "original": "ちゅうい！",
+    "translation": "注意！",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0371_0031",
+    "original": "つうしんを　はじめると\nこのゲームを　さいだいげん　たのしめます\nつねに　つうしんを　おこないますので\nひこうきや　びょういんなど\nむせんつうしんが　きんしの　ばしょでは\nつうしんを　せつだんしてください\nゲームちゅうの　Ｃギアがめんでも\nへんこう　することが　できます",
+    "translation": "开启连接功能，\n就能充分享受本游戏的乐趣。\n连接会始终保持，\n因此在飞机、医院等\n禁止使用无线连接的场所，\n请关闭连接功能。\n也可以在游戏中的Ｃ装置画面\n更改这项设置。",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0371_0032",
+    "original": "ちゅうい！",
+    "translation": "注意！",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0371_0033",
+    "original": "べつの　レポートが　かかれています\nこれから　はじめる　ぼうけんは\nとちゅうで　レポートを\nかくことが　できません！\nそれでも　はじめますか？",
+    "translation": "已经有其他记录了，\n现在开始的冒险，\n中途将无法保存记录，\n是否要继续？",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0371_0034",
+    "original": "Ａボタン　ぼうけんを　はじめる",
+    "translation": "Ａ键　开始冒险",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0371_0035",
+    "original": "Ｂボタン　やめる",
+    "translation": "Ｂ键　取消",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0371_0036",
+    "original": "つうしんを　はじめますか？",
+    "translation": "开始连接吗？",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0371_0037",
+    "original": "Ｃギアの　きのうが\nせいげんされますが　よろしいですか？",
+    "translation": "Ｃ装置的功能会被限制，\n可以吗？",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0371_0038",
+    "original": "レポートの　ないようが\nきえてしまった！",
+    "translation": "记录的内容消失不见了！",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0371_0039",
+    "original": "きえて　しまった　バトルビデオの\nきろくが　あります！",
+    "translation": "残留着已清除的对战视频的记录！",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0371_0040",
+    "original": "Ｃギアの　スキンデータが\nきえてしまった！",
+    "translation": "Ｃ装置的\n皮肤数据消失了！",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0371_0041",
+    "original": "とくべつな　バトルけんていの\nデータが　きえてしまった！",
+    "translation": "特别的对战测试的\n数据消失了！",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0371_0042",
+    "original": "ミュージカルの　えんもくデータが\nきえてしまった！",
+    "translation": "音乐剧的节目数据消失了！",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0371_0043",
+    "original": "ずかんの　スキンデータが\nきえてしまった！",
+    "translation": "图鉴的皮肤数据\n消失了！",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0371_0044",
+    "original": "でんどういりポケモンの\nきろくが　きえてしまった！",
+    "translation": "登入名人堂的宝可梦\n的记录消失了！",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0371_0045",
+    "original": "ふしぎな　おくりものの\nきろくが　きえてしまった！",
+    "translation": "神秘礼物的\n记录消失了！",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0371_0046",
+    "original": "きえてしまった　ポケウッドの\nきろくが　あります！",
+    "translation": "宝可梦好莱坞的部分记录消失了！",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0371_0047",
+    "original": "キーシステムと　おもいでリンクの\nきろくが　きえてしまった！",
+    "translation": "钥匙系统和记忆连接\n的记录消失了！",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0371_0048",
+    "original": "きえて　しまった　ＰＷＴの\nきろくが　あります！",
+    "translation": "ＰＷＴ的部分记录消失了！",
+    "index": 48
+  }
+]

@@ -1,0 +1,806 @@
+[
+  {
+    "key": "B2W2_messages_script_0201_0000",
+    "original": "いやあー　えいがって\nホントに　いいもの　ですねぇ",
+    "translation": "哎呀，电影真的是\n好东西啊。",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_script_0201_0001",
+    "original": "ここにある　ボードには\nポケウッドで　こうかいされた\\r\n\nえいがの　きろくが　のこるのよ！",
+    "translation": "这个板上写有\n在宝可梦好莱坞上映过的\\r\n\n电影的记录！",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_script_0201_0002",
+    "original": "あ！　[0100,0000]さん！\\f\n\nじぶん　[0100,0000]さんの\nさくひんの　だいファンなんすよ！",
+    "translation": "啊！[0100,0000]！\\f\n\n我是[0100,0000]作品的\n大粉丝！",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_script_0201_0003",
+    "original": "いま　こうかいしてる　えいがも\n[0100,0000]さん　じゃないと\\r\n\nありえないっスよ！　さすがっス！",
+    "translation": "目前上映的电影，\n也只有[0100,0000]才能演得出来！\\r\n\n真是厉害啊！",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_script_0201_0004",
+    "original": "やー！　さっきのも　おもしろかった！\\f\n\nやっぱ　[0100,0000]さんの\nえいがって　さいこう　っスよ！",
+    "translation": "呀！刚才的真有意思！\\f\n\n果然[0100,0000]的电影\n是最好的啊！",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_script_0201_0005",
+    "original": "こんかいの　さくひん　なんスけど……\\f\n\n[0100,0000]さんが　でてなきゃ\nみてないかも　しれないっス……",
+    "translation": "这次的作品……\\f\n\n要是没有[0100,0000]的话\n我可能就不会看了……",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_script_0201_0006",
+    "original": "いつも　おつかれさまっス！\nこれ　うけとってくださいよ！",
+    "translation": "一直以来辛苦你了！\n这个还请收下吧！",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_script_0201_0007",
+    "original": "もちものが　いっぱいッスね……",
+    "translation": "你的东西满了啊……",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_script_0201_0008",
+    "original": "[0100,0000]さん ですよね！？\nいつも　おうえん　してます！",
+    "translation": "你是[0100,0000]吧！？\n我一直在支持你的！",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_script_0201_0009",
+    "original": "こんかいの　えいがも　すごかった！！\\f\n\n[0100,0000]さん　って\nやっぱり　てんさい　ですよ！！",
+    "translation": "这次的电影也很厉害！！\\f\n\n[0100,0000]\n果然是天才啊！！",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_script_0201_0010",
+    "original": "こんかいの　さくひんも　サイコー！！\nつぎの　えいがも\\r\n\nたのしみに　まってますね！！",
+    "translation": "这次的作品也很棒！！\n好期待\\r\n\n下一部电影啊！！",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_script_0201_0011",
+    "original": "[0100,0000]さん！！\\f\n\nさくひんは　ともかく　わたしは\n[0100,0000]さんを\\r\n\nおうえん　してますから！",
+    "translation": "[0100,0000]！！\\f\n\n不管作品怎么样，\n我都会永远支持\\r\n\n[0100,0000]的！",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_script_0201_0012",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_script_0201_0013",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_script_0201_0014",
+    "original": "スッゲー！　[0100,0000]さんだ！\nボク　あなたの　ファンなんです！",
+    "translation": "好厉害！[0100,0000]！\n我是你的粉丝！",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_script_0201_0015",
+    "original": "さっきの　えいが　すごかったです！\nまさか　あんなラストに　なるなんて！",
+    "translation": "刚才的电影太厉害了！\n想不到结局会是那样的！",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_script_0201_0016",
+    "original": "さっきの　えいが　よかったです！\n[0100,0000]さん　かがやいてました！",
+    "translation": "刚才的电影太好了！\n[0100,0000]真是光彩夺目啊！",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_script_0201_0017",
+    "original": "さっきの　えいが……\nなんていうか　ぼくは　よかったです！",
+    "translation": "刚才的电影……\n我觉得还行！",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_script_0201_0018",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_script_0201_0019",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_script_0201_0020",
+    "original": "ヒュー！　[0100,0000]　じゃん！\nアンタの　でてる　えいが　って\\r\n\nマジで　イイ　あじ　してるよねー！",
+    "translation": "咻！[0100,0000]！\n有你出场的电影\\r\n\n真的是很有味道啊！",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_script_0201_0021",
+    "original": "さっきの　えいが　ガッツリ　きたわ！\nあんなのアリ？　って　かんじでさ！",
+    "translation": "刚才的电影很刺激！\n有一种这怎么可能！的感觉。",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_script_0201_0022",
+    "original": "いまのも　コッテリな　ストーリーでさ\nまんぷく　しあわせ　って　かんじー！",
+    "translation": "刚才那部的故事\n也是满满的幸福感啊！",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_script_0201_0023",
+    "original": "まー　こんかいの　さくひんは\nノビノビって　かんじ　だけどさー",
+    "translation": "这次的作品\n感觉还有潜力可挖啊。",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_script_0201_0024",
+    "original": "いつも　まんぞくな　えいがを\nみせてくれる　アンタに！　ホラ！",
+    "translation": "为了感谢让我看到\n那么多满足的电影！这个给你！",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_script_0201_0025",
+    "original": "あれー？\nもちものが　いっぱい　じゃーん！",
+    "translation": "哎？\n你的东西满了啊！",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_script_0201_0026",
+    "original": "おわっ！　ち　ちょっと！　あなたはっ！\nあっ　あの　[0100,0000]　だよなっ！？　",
+    "translation": "哇！等一下！你是\n那、那个[0100,0000]吧！？",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_script_0201_0027",
+    "original": "あなたの　こんかいの　さくひんっ！！\nほんかん　グッと　きちゃったの！\n",
+    "translation": "你这次的作品！！\n连本官都被镇住了！\n",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_script_0201_0028",
+    "original": "こんかいのさくひんも　さいこう　ですな！\nほんかん　[0100,0000]に　むちゅう！　",
+    "translation": "这次的作品太棒了！\n本官也被[0100,0000]吸引了！",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_script_0201_0029",
+    "original": "なに！？　こんかいの　さくひんはっ！\\f\n\nあんな　さくひんに　[0100,0000]は\nふさわしくないと　おもうがっ！",
+    "translation": "什么！？这次的作品！\\f\n\n我觉得那样的作品\n不适合[0100,0000]！",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_script_0201_0030",
+    "original": "かんげきの　ほんかんから　コレを！\nワイロではなく　プレゼントをっ！",
+    "translation": "本官送你这个表示感谢！\n不是贿赂，是礼物！",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_script_0201_0031",
+    "original": "なぬっ！？\nもちものが　いっぱい　ですと！？",
+    "translation": "什么！？\n你的东西满了！？",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_script_0201_0032",
+    "original": "[0100,0000]さん　ですよね！？\nいつも　おうえん　してます！",
+    "translation": "你是[0100,0000]吧！？\n我会一直为你加油的！",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_script_0201_0033",
+    "original": "こんかいの　えいがも　すごかった！！\\f\n\n[0100,0000]さん　って\nやっぱり　えんぎのてんさい　ですよ！！",
+    "translation": "这次的电影也很厉害！！\\f\n\n[0100,0000]果然是\n表演的天才啊！！",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_script_0201_0034",
+    "original": "こんかいの　さくひんも　サイコー！！\\f\n\nつぎの　えいがも\nたのしみに　まってますね！！",
+    "translation": "这次的作品也很棒！！\\f\n\n期待下一部\n电影了！！",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_script_0201_0035",
+    "original": "[0100,0000]さん！！\\f\n\nさくひんは　ともかく　わたしは\n[0100,0000]さんを\\r\n\nおうえん　してますから！",
+    "translation": "[0100,0000]！！\\f\n\n不管作品怎么样，\n我都会永远支持\\r\n\n[0100,0000]的！",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_script_0201_0036",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_script_0201_0037",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_script_0201_0038",
+    "original": "わー　ほんものの　[0100,0000]　だー\nなんで　こんなとこ　いるんだー？",
+    "translation": "哇！是真的[0100,0000]啊！\n为什么你会在这种地方？",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_script_0201_0039",
+    "original": "さっきの　えいが　すごかったー\n[0100,0000]は　かっこいいなー",
+    "translation": "刚才的电影太赞了，\n[0100,0000]实在是太帅了！",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_script_0201_0040",
+    "original": "さっきの　えいが　おもしろかったぞー\n[0100,0000]は　おもしろいなー",
+    "translation": "刚才的电影太有意思了，\n[0100,0000]也很有意思啊。",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_script_0201_0041",
+    "original": "さっきの　えいが　よく　わかんないー\n[0100,0000]は　ヘンだなー",
+    "translation": "刚才的电影我看不懂，\n[0100,0000]真是奇怪啊。",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_script_0201_0042",
+    "original": "これ　[0100,0000]に　やるー！\nたいせつに　するんだぞー",
+    "translation": "这个送给[0100,0000]！\n一定要好好保管啊！",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_script_0201_0043",
+    "original": "もー　なんだよー　おまえー\nもちもの　へらしてきてー",
+    "translation": "你搞什么啊，\n东西太多了啦。",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_script_0201_0044",
+    "original": "キャッ！　もしかして　[0100,0000]？\nわたしったら　マジで　ラッキー！！",
+    "translation": "呀！你不会是[0100,0000]吧？\n我可真是走运啊！！",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_script_0201_0045",
+    "original": "さっきの　えいがの　[0100,0000]！\nいままでにないくらい　ステキだった！",
+    "translation": "刚才电影上的[0100,0000]\n简直是空前绝后啊！",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_script_0201_0046",
+    "original": "さっきの　えいがの　[0100,0000]！\nいつもどおり　ステキ　だった！",
+    "translation": "刚才电影上的[0100,0000]\n依旧是那么厉害啊！",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_script_0201_0047",
+    "original": "さっきの　えいがの　[0100,0000]！\nいつもの　ステキさが　なかった！",
+    "translation": "刚才电影上的[0100,0000]\n没了往日的风采！",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_script_0201_0048",
+    "original": "がんばってる　[0100,0000]に\nナースの　さしいれを　あげちゃう！",
+    "translation": "为了一直很努力的[0100,0000]，\n这个送给你！",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_script_0201_0049",
+    "original": "まあ　しょうがないわねー\nもちものが　いっぱいじゃない！",
+    "translation": "没办法啊，\n你的东西已经满了！",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_script_0201_0050",
+    "original": "オマエの　ファンの　ものだ\nあくしゅ　して　くれるよな？",
+    "translation": "我是你的粉丝，\n能和你握个手吗？",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_script_0201_0051",
+    "original": "さっきの　さくひんだが　どうしたら\nあんな　えんぎが　できるんだ？",
+    "translation": "刚才的电影要怎么样\n才能有那样的演技呢？",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_script_0201_0052",
+    "original": "さっきの　さくひん　だがな\nオマエの　えんぎ　なかなかだったな",
+    "translation": "刚才的作品……\n你的表演真的很了得。\n",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_script_0201_0053",
+    "original": "さっきの　さくひんだがな　わるいのは\nカントクだな　これは　まちがいない\n",
+    "translation": "刚才的作品……\n肯定是导演的错。\n",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_script_0201_0054",
+    "original": "わずかながらの　オレの　きもちだ\nえんりょ　しつつ　うけとってくれ",
+    "translation": "这是我的一点心意，\n收下时记得客气一点啊。",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_script_0201_0055",
+    "original": "チッ……　なんてことだ\nもちものが　いっぱいだと？",
+    "translation": "……搞什么啊，\n你的东西满了？",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_script_0201_0056",
+    "original": "[0100,0000]さん　ですよね！？\nいつも　おうえん　してます！",
+    "translation": "你是[0100,0000]吧！？\n我会一直为你加油的！",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_script_0201_0057",
+    "original": "こんかいの　えいがも　すごかった！！\\f\n\n[0100,0000]さん　って\nやっぱり　てんさい　ですよ！！",
+    "translation": "这次的电影也很厉害！！\\f\n\n[0100,0000]\n果然是天才啊！！",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_script_0201_0058",
+    "original": "こんかいの　さくひんも　サイコー！！\\f\n\nつぎの　えいがも\nたのしみに　まってますね！！",
+    "translation": "这次的作品也很棒！！\\f\n\n期待下一部\n电影了！！",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_script_0201_0059",
+    "original": "[0100,0000]さん！！\\f\n\nさくひんは　ともかく　わたしは\n[0100,0000]さんを\\r\n\nおうえん　してますから！",
+    "translation": "[0100,0000]！！\\f\n\n不管作品怎么样，\n我都会永远支持\\r\n\n[0100,0000]的！",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_script_0201_0060",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_script_0201_0061",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_script_0201_0062",
+    "original": "あ　[0100,0000]　だ……\nフーン　ほんものは　いがいに　じみだ",
+    "translation": "啊，[0100,0000]……\n呵，想不到真人比较接地气啊。",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_script_0201_0063",
+    "original": "さっきの　えいが　なかなかだ\nでも　なんつーか　やくしゃ　って\\r\n\nえいがのなかで　みるもん　だな",
+    "translation": "刚才的电影很不错。\n不过怎么说呢……演员，\\r\n\n果然还是在电影里看比较好啊。",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_script_0201_0064",
+    "original": "さっきの　えいがも　マジよかった\nまた　いい　えいが　でろよな",
+    "translation": "刚才的电影真棒，\n希望还会有好电影。",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_script_0201_0065",
+    "original": "さっきの　えいがは　キツかったわ\nまっ　じかいさくに　きたいしてるから",
+    "translation": "刚才的电影不太好看，\n不过，我还是很期待你的下一部作品。",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_script_0201_0066",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_script_0201_0067",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_script_0201_0068",
+    "original": "ははわ……　ス　ス　スターじゃ……\nスターの　[0100,0000]　じゃ……\\f\n\nおお……　なんと　まばゆい……\nかおを　おがませて　くだされ……",
+    "translation": "哇哇……明、明星啊……\n你是明星[0100,0000]吧……\\f\n\n哦哦……太耀眼了……\n让我看看你的脸……",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_script_0201_0069",
+    "original": "なあ　スター　[0100,0000]……\nさっきの　えいがで　おどろきすぎたら\\r\n\nワシ　じいさんが　みえたんじゃ\\r\n\nスターの　さくひんは　さすがですのお",
+    "translation": "明星[0100,0000]……\n刚才的电影太吓人了，\\r\n\n我都看见我爷爷了……\\r\n\n真不愧是明星的作品啊。",
+    "index": 69
+  },
+  {
+    "key": "B2W2_messages_script_0201_0070",
+    "original": "なあ　スター　[0100,0000]……\nさっきの　さくひんで　わらいすぎて\\r\n\nいればが　なくなってしまいましたわ\\r\n\nスターの　さくひんは　こわいですのお",
+    "translation": "明星[0100,0000]……\n刚才的作品太好笑了，\\r\n\n笑得我的假牙都不知道掉到哪里去了。\\r\n\n明星的作品果然很可怕。",
+    "index": 70
+  },
+  {
+    "key": "B2W2_messages_script_0201_0071",
+    "original": "なあ　スター　[0100,0000]……\nさっきの　さくひんが　むずかしくて\\r\n\nぐっすり　ねむれたんですじゃ……\\r\n\nスターの　さくひんは　べんりですのお",
+    "translation": "明星[0100,0000]……\n刚才的作品实在太深奥了，\\r\n\n让我舒舒服服地睡了一觉……\\r\n\n明星的作品还真管用啊。",
+    "index": 71
+  },
+  {
+    "key": "B2W2_messages_script_0201_0072",
+    "original": "スターには　ものたらんかも　しれんが\nこれを　もって　いって　くだされ……",
+    "translation": "这个对明星来讲可能不算什么，\n不过也还请收下吧……",
+    "index": 72
+  },
+  {
+    "key": "B2W2_messages_script_0201_0073",
+    "original": "さすがは　スターじゃ……\nもちものが　いっぱい　じゃ……",
+    "translation": "不愧是明星啊……\n东西都满了……",
+    "index": 73
+  },
+  {
+    "key": "B2W2_messages_script_0201_0074",
+    "original": "スゲー！　[0100,0000]さんだ！\nボク　あなたの　ファンなんです！",
+    "translation": "好厉害！是[0100,0000]！\n我是你的粉丝！",
+    "index": 74
+  },
+  {
+    "key": "B2W2_messages_script_0201_0075",
+    "original": "さっきの　えいが　すごかったです！\nまさか　あんなラストに　なるなんて！",
+    "translation": "刚才的电影太厉害了！\n想不到结局会是那样的！",
+    "index": 75
+  },
+  {
+    "key": "B2W2_messages_script_0201_0076",
+    "original": "さっきの　えいが　よかったです！\n[0100,0000]さん　かがやいてました！",
+    "translation": "刚才的电影太好了！\n[0100,0000]真是光彩夺目啊！",
+    "index": 76
+  },
+  {
+    "key": "B2W2_messages_script_0201_0077",
+    "original": "さっきの　えいが……\nなんていうか　ぼくは　よかったです！",
+    "translation": "刚才的电影……\n我觉得还行！",
+    "index": 77
+  },
+  {
+    "key": "B2W2_messages_script_0201_0078",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 78
+  },
+  {
+    "key": "B2W2_messages_script_0201_0079",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 79
+  },
+  {
+    "key": "B2W2_messages_script_0201_0080",
+    "original": "ちょっと　アンタ　[0100,0000]やろ！？\nウチな　めっちゃ　ファンやねん！",
+    "translation": "你是[0100,0000]吧！？\n我是你的粉丝！",
+    "index": 80
+  },
+  {
+    "key": "B2W2_messages_script_0201_0081",
+    "original": "やー　さっきのも　ゴツかったわー！\nアンタの　えんぎ　キレキレやわ！\n",
+    "translation": "呀，刚才的真是好看！\n你的表演很精彩！",
+    "index": 81
+  },
+  {
+    "key": "B2W2_messages_script_0201_0082",
+    "original": "さっきの　めっちゃ　おもろかったー！\nアンタの　えいが　さいこうや！",
+    "translation": "刚才的真是太有意思了！\n你的电影最棒了！",
+    "index": 82
+  },
+  {
+    "key": "B2W2_messages_script_0201_0083",
+    "original": "さっきの　えいがって　どうなん？\nしょうじき　ウチは　すかんなあ",
+    "translation": "刚才那部电影，你觉得怎么样？\n说实话，我不太喜欢。",
+    "index": 83
+  },
+  {
+    "key": "B2W2_messages_script_0201_0084",
+    "original": "これな　ウチからの　さしいれ！\nさつえいの　あいまに　つかってな！",
+    "translation": "这是我送来的慰问品！\n拍摄休息时用吧！",
+    "index": 84
+  },
+  {
+    "key": "B2W2_messages_script_0201_0085",
+    "original": "え？\nもちものが　いっぱい　なん？",
+    "translation": "哎？\n你的东西满了啊。",
+    "index": 85
+  },
+  {
+    "key": "B2W2_messages_script_0201_0086",
+    "original": "スゲー！　[0100,0000]さんだ！\nボク　あなたの　ファンなんです！",
+    "translation": "好厉害！是[0100,0000]！\n我是你的粉丝！",
+    "index": 86
+  },
+  {
+    "key": "B2W2_messages_script_0201_0087",
+    "original": "さっきの　えいが　すごかったです！\nまさか　あんなラストに　なるなんて！",
+    "translation": "刚才的电影太厉害了！\n想不到结局会是那样的！",
+    "index": 87
+  },
+  {
+    "key": "B2W2_messages_script_0201_0088",
+    "original": "さっきの　えいが　よかったです！\n[0100,0000]さん　かがやいてました！",
+    "translation": "刚才的电影太好了！\n[0100,0000]真是光彩夺目啊！",
+    "index": 88
+  },
+  {
+    "key": "B2W2_messages_script_0201_0089",
+    "original": "さっきの　えいが……\nなんていうか　ぼくは　よかったです！",
+    "translation": "刚才的电影……\n我觉得还行！",
+    "index": 89
+  },
+  {
+    "key": "B2W2_messages_script_0201_0090",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 90
+  },
+  {
+    "key": "B2W2_messages_script_0201_0091",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 91
+  },
+  {
+    "key": "B2W2_messages_script_0201_0092",
+    "original": "[0100,0000]さん　ですよね！？\nいつも　おうえん　してます！",
+    "translation": "你是[0100,0000]吧！？\n我会一直为你加油的！",
+    "index": 92
+  },
+  {
+    "key": "B2W2_messages_script_0201_0093",
+    "original": "こんかいの　えいがも　すごかった！！\\f\n\n[0100,0000]さん　って\nやっぱり　てんさい　ですよ！！",
+    "translation": "这次的电影也很厉害！！\\f\n\n[0100,0000]\n果然是天才啊！！",
+    "index": 93
+  },
+  {
+    "key": "B2W2_messages_script_0201_0094",
+    "original": "こんかいの　さくひんも　サイコー！！\\f\n\nつぎの　えいがも\nたのしみに　まってますね！！",
+    "translation": "这次的作品也很棒！！\\f\n\n期待下一部\n电影了！！",
+    "index": 94
+  },
+  {
+    "key": "B2W2_messages_script_0201_0095",
+    "original": "[0100,0000]さん！！\\f\n\nさくひんは　ともかく　わたしは\n[0100,0000]さんを\\r\n\nおうえん　してますから！",
+    "translation": "[0100,0000]！！\\f\n\n不管作品怎么样，\n我都会永远支持\\r\n\n[0100,0000]的！",
+    "index": 95
+  },
+  {
+    "key": "B2W2_messages_script_0201_0096",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 96
+  },
+  {
+    "key": "B2W2_messages_script_0201_0097",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 97
+  },
+  {
+    "key": "B2W2_messages_script_0201_0098",
+    "original": "あ！　えいがのなかの　ひとだ！\nすごい！　ほんもの　だよね？",
+    "translation": "啊！是电影里的人！\n好厉害！是真人吗？",
+    "index": 98
+  },
+  {
+    "key": "B2W2_messages_script_0201_0099",
+    "original": "さっきの　えいが　すごかったよ！\nぼくも　パパも　ビックリだもん！",
+    "translation": "刚才的电影好厉害！\n我和爸爸都吓了一跳！",
+    "index": 99
+  },
+  {
+    "key": "B2W2_messages_script_0201_0100",
+    "original": "さっきの　えいが　おもしろかった！\nぼくも　ママも　ウットリだもん！",
+    "translation": "刚才的电影太有意思了！\n我和妈妈都陶醉了！",
+    "index": 100
+  },
+  {
+    "key": "B2W2_messages_script_0201_0101",
+    "original": "さっきの　えいが　つまんない！\nかぞくみんなで　ガックリだもん！",
+    "translation": "刚才的电影很无聊！\n大家都很失望！",
+    "index": 101
+  },
+  {
+    "key": "B2W2_messages_script_0201_0102",
+    "original": "ねえねえ　えいがのなかの　ひと！\nこれ　あげるから　つかってよ！",
+    "translation": "电影里的人！\n这个送给你！",
+    "index": 102
+  },
+  {
+    "key": "B2W2_messages_script_0201_0103",
+    "original": "あれ？\nもちものが　いっぱいなの？",
+    "translation": "哎？\n你的东西满了啊。",
+    "index": 103
+  },
+  {
+    "key": "B2W2_messages_script_0201_0104",
+    "original": "[0100,0000]さん　ですよね！？\nいつも　おうえん　してます！",
+    "translation": "你是[0100,0000]吧！？\n我会一直为你加油的！",
+    "index": 104
+  },
+  {
+    "key": "B2W2_messages_script_0201_0105",
+    "original": "こんかいの　えいがも　すごかった！！\\f\n\n[0100,0000]さん　って\nやっぱり　てんさい　ですよ！！",
+    "translation": "这次的电影也很厉害！！\\f\n\n[0100,0000]\n果然是天才啊！！",
+    "index": 105
+  },
+  {
+    "key": "B2W2_messages_script_0201_0106",
+    "original": "こんかいの　さくひんも　サイコー！！\\f\n\nつぎの　えいがも\nたのしみに　まってますね！！",
+    "translation": "这次的作品也很棒！！\\f\n\n期待下一部\n电影了！！",
+    "index": 106
+  },
+  {
+    "key": "B2W2_messages_script_0201_0107",
+    "original": "[0100,0000]さん！！\\f\n\nさくひんは　ともかく　わたしは\n[0100,0000]さんを\\r\n\nおうえん　してますから！",
+    "translation": "[0100,0000]！！\\f\n\n不管作品怎么样，\n我都会永远支持\\r\n\n[0100,0000]的！",
+    "index": 107
+  },
+  {
+    "key": "B2W2_messages_script_0201_0108",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 108
+  },
+  {
+    "key": "B2W2_messages_script_0201_0109",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 109
+  },
+  {
+    "key": "B2W2_messages_script_0201_0110",
+    "original": "あ　[0100,0000]　だ……\nフーン　ほんものは　いがいに　じみだ",
+    "translation": "啊，[0100,0000]……\n呵，想不到真人比较接地气啊。",
+    "index": 110
+  },
+  {
+    "key": "B2W2_messages_script_0201_0111",
+    "original": "さっきの　えいが　なかなかだ\nでも　なんつーか　やくしゃ　って\\r\n\nえいがのなかで　みるもん　だな",
+    "translation": "刚才的电影很不错。\n不过怎么说呢……演员，\\r\n\n果然还是在电影里看比较好啊。",
+    "index": 111
+  },
+  {
+    "key": "B2W2_messages_script_0201_0112",
+    "original": "さっきの　えいがも　マジよかった\nまた　いい　えいが　でろよな",
+    "translation": "刚才的电影真棒，\n希望还会有好电影。",
+    "index": 112
+  },
+  {
+    "key": "B2W2_messages_script_0201_0113",
+    "original": "さっきの　えいがは　キツかったわ\nまっ　じかいさくに　きたいしてるから",
+    "translation": "刚才的电影不太好看，\n不过，我还是很期待你的下一部作品。",
+    "index": 113
+  },
+  {
+    "key": "B2W2_messages_script_0201_0114",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 114
+  },
+  {
+    "key": "B2W2_messages_script_0201_0115",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 115
+  },
+  {
+    "key": "B2W2_messages_script_0201_0116",
+    "original": "[0100,0000]さん　ですよね！？\nいつも　おうえん　してます！",
+    "translation": "你是[0100,0000]吧！？\n我会一直为你加油的！",
+    "index": 116
+  },
+  {
+    "key": "B2W2_messages_script_0201_0117",
+    "original": "こんかいの　えいがも　すごかった！！\\f\n\n[0100,0000]さん　って\nやっぱり　てんさい　ですよ！！",
+    "translation": "这次的电影也很厉害！！\\f\n\n[0100,0000]\n果然是天才啊！！",
+    "index": 117
+  },
+  {
+    "key": "B2W2_messages_script_0201_0118",
+    "original": "こんかいの　さくひんも　サイコー！！\\f\n\nつぎの　えいがも\nたのしみに　まってますね！！",
+    "translation": "这次的作品也很棒！！\\f\n\n期待下一部\n电影了！！",
+    "index": 118
+  },
+  {
+    "key": "B2W2_messages_script_0201_0119",
+    "original": "[0100,0000]さん！！\\f\n\nさくひんは　ともかく　わたしは\n[0100,0000]さんを\\r\n\nおうえん　してますから！",
+    "translation": "[0100,0000]！！\\f\n\n不管作品怎么样，\n我都会永远支持\\r\n\n[0100,0000]的！",
+    "index": 119
+  },
+  {
+    "key": "B2W2_messages_script_0201_0120",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 120
+  },
+  {
+    "key": "B2W2_messages_script_0201_0121",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 121
+  },
+  {
+    "key": "B2W2_messages_script_0201_0122",
+    "original": "うおー！　スターの　[0100,0000]だっ！\nプラズマだん　やめて　よかったぜ！！",
+    "translation": "哇！是明星[0100,0000]啊！\n还好我离开了等离子队！！",
+    "index": 122
+  },
+  {
+    "key": "B2W2_messages_script_0201_0123",
+    "original": "さっきのヤツも　オドロキだぜ！\nあんな　えいがは　みたことねえよ！",
+    "translation": "刚才那电影真是惊人啊！\n我从来没看过这样的！",
+    "index": 123
+  },
+  {
+    "key": "B2W2_messages_script_0201_0124",
+    "original": "さっきのヤツも　ゴキゲンだぜ！\nオマエの　えいがは　ハズレなし！！",
+    "translation": "刚才的电影真是让人兴奋！\n你的电影全是精品啊！！",
+    "index": 124
+  },
+  {
+    "key": "B2W2_messages_script_0201_0125",
+    "original": "さっきのヤツ！　ありゃ　いけねえ！\nオマエが　ぜんぜん　いきてねえよ！",
+    "translation": "刚才的电影！完全不行啊！\n你完全没有拍好啊！",
+    "index": 125
+  },
+  {
+    "key": "B2W2_messages_script_0201_0126",
+    "original": "プラズマだん　だったときの　もんだ！\nいいから　うけとって　くんな！",
+    "translation": "这是我还在等离子队时候的东西！\n收下吧！",
+    "index": 126
+  },
+  {
+    "key": "B2W2_messages_script_0201_0127",
+    "original": "オーイ　オイオイ！\nもちものを　へらしてきて　くれよ！",
+    "translation": "喂！喂喂！\n你的东西太多了啊！",
+    "index": 127
+  },
+  {
+    "key": "B2W2_messages_script_0201_0128",
+    "original": "アタイ　アンタの　ファンなんだ……\nアタイが　ファンだって　いいよね……",
+    "translation": "我是你的粉丝……\n我也可以……当你的粉丝吧……",
+    "index": 128
+  },
+  {
+    "key": "B2W2_messages_script_0201_0129",
+    "original": "いまの　えいが　だけど……\nアンタの　えんぎ　ミラクルね……\\r\n\nさすが　アタイのスター……\\r\n\nえいえんに　おうえん　するから……",
+    "translation": "刚才的电影……\n你的表演真是奇迹……\\r\n\n真不愧是我的明星……\\r\n\n我会永远支持你的……",
+    "index": 129
+  },
+  {
+    "key": "B2W2_messages_script_0201_0130",
+    "original": "いまの　えいが　だけど……\nアンタの　えんぎ　ヤバい……\\r\n\nアタシ　ゾクゾクした……\\r\n\nやっぱり　さいこう　アンタ……",
+    "translation": "刚才的电影……\n你的表演太赞了……\\r\n\n我都起鸡皮疙瘩了……\\r\n\n果然是厉害啊……",
+    "index": 130
+  },
+  {
+    "key": "B2W2_messages_script_0201_0131",
+    "original": "さっきの　えいが　だけど……\nあんな　アンタ　みたくない……\\f\n\n……あれは　だれの　せい？\nアンタの　ジャマする　ヤツは\\r\n\nアタイ　ぶっつぶす　から　いって……",
+    "translation": "刚才的电影……\n我都看不下去……\\f\n\n……这是谁的原因？\n如果有人妨碍你的话\\r\n\n就告诉我，我帮你搞定……",
+    "index": 131
+  },
+  {
+    "key": "B2W2_messages_script_0201_0132",
+    "original": "これを　うけとって……\nアタイだと　おもって……",
+    "translation": "请收下这个……\n把它当作我……",
+    "index": 132
+  },
+  {
+    "key": "B2W2_messages_script_0201_0133",
+    "original": "もちもの　いっぱい……",
+    "translation": "你的东西满了……",
+    "index": 133
+  }
+]

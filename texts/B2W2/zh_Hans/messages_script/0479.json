@@ -1,0 +1,254 @@
+[
+  {
+    "key": "B2W2_messages_script_0479_0000",
+    "original": "[0100,0000]は\nパソコンの　スイッチを　いれた！\\f\n",
+    "translation": "[0100,0000]\n按下了电脑的开关！\\f\n",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_script_0479_0001",
+    "original": "どこの　パソコンに　せつぞくして\nつうしん　しますか？",
+    "translation": "要连接哪台电脑？",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_script_0479_0002",
+    "original": "だれかのパソコン",
+    "translation": "某人的电脑",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_script_0479_0003",
+    "original": "ショウロのパソコン",
+    "translation": "松露的电脑",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_script_0479_0004",
+    "original": "[0100,0000]のパソコン",
+    "translation": "[0100,0000]的电脑",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_script_0479_0005",
+    "original": "はかせのパソコン",
+    "translation": "博士的电脑",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_script_0479_0006",
+    "original": "きろくをみる",
+    "translation": "查看记录",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_script_0479_0007",
+    "original": "ヘルプをみる",
+    "translation": "查看帮助",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_script_0479_0008",
+    "original": "スイッチをきる",
+    "translation": "关闭电源",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_script_0479_0009",
+    "original": "アララギはかせの\nパソコンに　せつぞく　した！\\r\n",
+    "translation": "连接了\n红豆杉博士的电脑！\\f\n",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_script_0479_0010",
+    "original": "でんどういりの\nデータが　こわれています\\f\n\nもういちど　でんどういり　すれば\nだいじょうぶ　です\\f\n",
+    "translation": "登入名人堂的\n数据损坏了。\\f\n如果再次登入名人堂，\n就没有问题了。\\f\n",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_script_0479_0011",
+    "original": "おめでとうございます！\\f\n\nはじめて　クリアした　きねんとして\nかべがみが　ついか　されました！\\f\n",
+    "translation": "恭喜！\\f\n\n作为第一次通关的纪念，\n追加壁纸！\\f\n",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_script_0479_0012",
+    "original": "おめでとうございます！\\f\n\nチャンピオンに　かった　きねんとして\nかべがみが　ついか　されました！\\f\n",
+    "translation": "恭喜！\\f\n\n作为战胜冠军的纪念，\n追加了壁纸！\\f\n",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_script_0479_0013",
+    "original": "おめでとうございます！\\f\n\nキュレムを　つかまえた　きねんとして\nかべがみが　ついか　されました！\\f\n",
+    "translation": "恭喜！\\f\n\n作为成功收服酋雷姆的纪念，\n追加了壁纸！\\f\n",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_script_0479_0014",
+    "original": "ポケモンの　あずかりシステムを\nよびだした！\\f\n",
+    "translation": "调出了宝可梦\n寄放系统！\\f\n",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_script_0479_0015",
+    "original": "ポケモンを　あずける",
+    "translation": "寄放宝可梦",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_script_0479_0016",
+    "original": "ポケモンを　つれていく",
+    "translation": "取出宝可梦",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_script_0479_0017",
+    "original": "ボックスを　せいりする",
+    "translation": "整理盒子",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_script_0479_0018",
+    "original": "もちものを　せいりする",
+    "translation": "整理携带物品",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_script_0479_0019",
+    "original": "さようなら",
+    "translation": "再见",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_script_0479_0020",
+    "original": "バトルボックス",
+    "translation": "对战盒",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_script_0479_0021",
+    "original": "てもちの　ポケモンを\nボックスに　あずけることが　できます",
+    "translation": "把身上的宝可梦存放在盒子里",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_script_0479_0022",
+    "original": "ボックスに　あずけている　ポケモンを\nてもちに　くわえることが　できます",
+    "translation": "把存放在盒子里的宝可梦带在身上",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_script_0479_0023",
+    "original": "ボックスに　あずけている　ポケモンや\nてもちのポケモンを　せいり　できます",
+    "translation": "整理盒子或者身上的宝可梦",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_script_0479_0024",
+    "original": "ポケモンが　もっている\nどうぐを　せいり　できます",
+    "translation": "整理宝可梦带着的道具",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_script_0479_0025",
+    "original": "ポケモンあずかりシステム　への\nつうしんを　せつだん　します",
+    "translation": "切断连接寄存宝可梦的程序",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_script_0479_0026",
+    "original": "てもちとは　べつに　たいせんでつかう\nポケモンを　とうろく　できます",
+    "translation": "可以另行登录用于对战的宝可梦，\n与随身携带的宝可梦分开。",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_script_0479_0027",
+    "original": "[0100,0000]の\nパソコンに　せつぞく　した！\\f\n",
+    "translation": "连接上了[0100,0000]的\n电脑！\\f\n",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_script_0479_0028",
+    "original": "メールボックス",
+    "translation": "邮箱",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_script_0479_0029",
+    "original": "せつぞくを　きる",
+    "translation": "切断连接",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_script_0479_0030",
+    "original": "メールを　２０つう　まで\nほぞん　することが　できます",
+    "translation": "可以保存２０封邮件",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_script_0479_0031",
+    "original": "じぶんのパソコン　への\nつうしんを　せつだん　します",
+    "translation": "切断与电脑的连接",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_script_0479_0032",
+    "original": "はじめてのクリア",
+    "translation": "初次通关",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_script_0479_0033",
+    "original": "でんどういり",
+    "translation": "登入名人堂",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_script_0479_0034",
+    "original": "せつぞくを　きる",
+    "translation": "切断连接",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_script_0479_0035",
+    "original": "きろく　システムに\nせつぞく　した！\\f\n",
+    "translation": "连接到了\n记录系统！\\f\n",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_script_0479_0036",
+    "original": "はじめて　クリアしたときの\nメンバーを　みることが　できます",
+    "translation": "查看第一次通关时的\n成员。",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_script_0479_0037",
+    "original": "でんどういり　したときの\nメンバーを　みることが　できます",
+    "translation": "查看登入名人堂时的\n成员。",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_script_0479_0038",
+    "original": "きろくシステム　への\nつうしんを　せつだん　します",
+    "translation": "切断和记录系统的\n连接。",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_script_0479_0039",
+    "original": "アララギはかせの\nパソコンに　せつぞく　した！\\f\n",
+    "translation": "连接上了\n红豆杉博士的电脑！\\f\n",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_script_0479_0040",
+    "original": "ヘルプ　システムに\nせつぞく　した！\\f\n",
+    "translation": "连接上了\n帮助系统！\\f\n",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_script_0479_0041",
+    "original": "　",
+    "translation": "　",
+    "index": 41
+  }
+]

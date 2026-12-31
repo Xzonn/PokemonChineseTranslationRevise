@@ -1,0 +1,2246 @@
+[
+  {
+    "key": "BW_messages_common_0068_0000",
+    "original": "はなしかけています",
+    "translation": "正在搭话。",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0068_0001",
+    "original": "……だれかが　はなしかけてきました",
+    "translation": "……有人想和您通话。",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0068_0002",
+    "original": "……　……　……どうやら\nとりこみちゅうの　ようだ",
+    "translation": "……　……　……看来\n对方现在很忙。",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0068_0003",
+    "original": "しばらくおまちください……",
+    "translation": "请稍等……",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0068_0004",
+    "original": "あいてとの　かいわが　きれました",
+    "translation": "和对方的通话结束了。",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0068_0005",
+    "original": "あいてに　さきを　こされました",
+    "translation": "被对方抢先了。",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0068_0006",
+    "original": "つうしんが　きれました",
+    "translation": "连接已断开。",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0068_0007",
+    "original": "ー",
+    "translation": "ー",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0068_0008",
+    "original": "ー",
+    "translation": "ー",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0068_0009",
+    "original": "ー",
+    "translation": "ー",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0068_0010",
+    "original": "ー",
+    "translation": "ー",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0068_0011",
+    "original": "ー",
+    "translation": "ー",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0068_0012",
+    "original": "ー",
+    "translation": "ー",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0068_0013",
+    "original": "ー",
+    "translation": "ー",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0068_0014",
+    "original": "ー",
+    "translation": "ー",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0068_0015",
+    "original": "ー",
+    "translation": "ー",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0068_0016",
+    "original": "ー",
+    "translation": "ー",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0068_0017",
+    "original": "ー",
+    "translation": "ー",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0068_0018",
+    "original": "ー",
+    "translation": "ー",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0068_0019",
+    "original": "[0100,0000]『やあ！\nがんばってるかい？",
+    "translation": "[0100,0000]：嗨！\n最近有好好努力吗？",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0068_0020",
+    "original": "[0100,0000]『えへへ！\nがんばってる？",
+    "translation": "[0100,0000]：嘿嘿！\n最近有好好努力吗？",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0068_0021",
+    "original": "ー",
+    "translation": "ー",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0068_0022",
+    "original": "[BD02][0100,0000]が　ミッションたっせい！[BE02,005A]",
+    "translation": "[BD02][0100,0000]完成了任务！[BE02,005A]",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0068_0023",
+    "original": "[BD02]ミッションしっぱい",
+    "translation": "[BD02]任务失败。",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0068_0024",
+    "original": "デルダマを　[0201,0000]こ　てにいれた！[BE02,005A]",
+    "translation": "得到了[0201,0000]个释出之玉！[BE02,005A]",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_common_0068_0025",
+    "original": "[BD02]ミッションたっせい！",
+    "translation": "[BD02]任务完成！",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_common_0068_0026",
+    "original": "ミッションが　はじまるまで\nしばらく　おまちください",
+    "translation": "在任务开始之前，\n请稍等。",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_common_0068_0027",
+    "original": "[BD02]ミッション　スタート！",
+    "translation": "[BD02]任务开始！",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_common_0068_0028",
+    "original": "どうやら　ハイリンクから\n[0100,0000]が\\r\nたすけに　きてくれたようだ\\f\n……おや？\\f\nたすけにきた　[0100,0000]が\nどうぐを　おいていった\\f\n",
+    "translation": "[0100,0000]\n从连入\\r\n过来帮忙了。\\f\n……咦？\\f\n来帮忙的[0100,0000]\n留下了道具。\\f\n",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_common_0068_0029",
+    "original": "ー",
+    "translation": "ー",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_common_0068_0030",
+    "original": "ー",
+    "translation": "ー",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_common_0068_0031",
+    "original": "ー",
+    "translation": "ー",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_common_0068_0032",
+    "original": "ー",
+    "translation": "ー",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_common_0068_0033",
+    "original": "ー",
+    "translation": "ー",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_common_0068_0034",
+    "original": "ー",
+    "translation": "ー",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_common_0068_0035",
+    "original": "ー",
+    "translation": "ー",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_common_0068_0036",
+    "original": "ー",
+    "translation": "ー",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_common_0068_0037",
+    "original": "ー",
+    "translation": "ー",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_common_0068_0038",
+    "original": "ー",
+    "translation": "ー",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_common_0068_0039",
+    "original": "ー",
+    "translation": "ー",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_common_0068_0040",
+    "original": "ー",
+    "translation": "ー",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_common_0068_0041",
+    "original": "ー",
+    "translation": "ー",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_common_0068_0042",
+    "original": "ー",
+    "translation": "ー",
+    "index": 42
+  },
+  {
+    "key": "BW_messages_common_0068_0043",
+    "original": "ミッションさんかを　うけつけています\nかいしまで　しばらく　おまちください",
+    "translation": "正在办理参加任务的手续，\n在开始前，请稍等。",
+    "index": 43
+  },
+  {
+    "key": "BW_messages_common_0068_0044",
+    "original": "[BD02]ミッション　スタート！！",
+    "translation": "[BD02]任务开始！！",
+    "index": 44
+  },
+  {
+    "key": "BW_messages_common_0068_0045",
+    "original": "[BD02]ミッション　たっせい！[BE02,005A]",
+    "translation": "[BD02]任务完成！[BE02,005A]",
+    "index": 45
+  },
+  {
+    "key": "BW_messages_common_0068_0046",
+    "original": "[BD02]ミッション　しっぱい……[BE02,005A]",
+    "translation": "[BD02]任务失败……[BE02,005A]",
+    "index": 46
+  },
+  {
+    "key": "BW_messages_common_0068_0047",
+    "original": "デルダマを　[0201,0000]こ　てにいれた！[BE02,005A]",
+    "translation": "得到了[0201,0000]个释出之玉！[BE02,005A]",
+    "index": 47
+  },
+  {
+    "key": "BW_messages_common_0068_0048",
+    "original": "しあわせが　あつまり　ハイリンクの\n◇ブラックＬｖが　[0202,0000]あがった！[BE02,005A]",
+    "translation": "幸福汇集起来，连入的\n◇黑色Ｌｖ上升了[0202,0000]级！[BE02,005A]",
+    "index": 48
+  },
+  {
+    "key": "BW_messages_common_0068_0049",
+    "original": "しあわせが　あつまり　ハイリンクの\n◆ホワイトＬｖが　[0202,0000]あがった！[BE02,005A]",
+    "translation": "幸福汇集起来，连入的\n◆白色Ｌｖ上升了[0202,0000]级！[BE02,005A]",
+    "index": 49
+  },
+  {
+    "key": "BW_messages_common_0068_0050",
+    "original": "キューン　キューン！\\f\n……おや？\nやってきた　ポケモンが\\r\nとつぜん　ひかりだした！\\f\n",
+    "translation": "啾——啾——！\\f\n……咦？\n过来的宝可梦\\r\n突然开始发光了！\\f\n",
+    "index": 50
+  },
+  {
+    "key": "BW_messages_common_0068_0051",
+    "original": "ギャァーーアアス！\\f\n……おや？\nやってきた　ポケモンが\\r\nとつぜん　ひかりだした！\\f\n",
+    "translation": "嗷——啊！\\f\n……咦？\n过来的宝可梦\\r\n突然开始发光了！\\f\n",
+    "index": 51
+  },
+  {
+    "key": "BW_messages_common_0068_0052",
+    "original": "……　……　……！\\f\n……おや？\nやってきた　ポケモンが\\r\nとつぜん　ひかりだした！\\f\n",
+    "translation": "……　……　……！\\f\n……咦？\n过来的宝可梦\\r\n突然开始发光了！\\f\n",
+    "index": 52
+  },
+  {
+    "key": "BW_messages_common_0068_0053",
+    "original": "ー",
+    "translation": "ー",
+    "index": 53
+  },
+  {
+    "key": "BW_messages_common_0068_0054",
+    "original": "ー",
+    "translation": "ー",
+    "index": 54
+  },
+  {
+    "key": "BW_messages_common_0068_0055",
+    "original": "ー",
+    "translation": "ー",
+    "index": 55
+  },
+  {
+    "key": "BW_messages_common_0068_0056",
+    "original": "ー",
+    "translation": "ー",
+    "index": 56
+  },
+  {
+    "key": "BW_messages_common_0068_0057",
+    "original": "ー",
+    "translation": "ー",
+    "index": 57
+  },
+  {
+    "key": "BW_messages_common_0068_0058",
+    "original": "[0100,0000]『へへ！\nつかまえた！\\f\nそれにしても　こんなところに\nポケモンがいるなんて　めずらしいなぁ\\r\n……あれ？\\f\n[0100,0001]は　ハイルツリーから\nもらった　[011C,0002]を\\r\n[0100,0000]に　つかった！\\f\n",
+    "translation": "[0100,0000]：嘿嘿！\n捉住了！\\f\n不过，这种地方竟然会有\n宝可梦，真是少见啊。\\r\n……咦？\\f\n[0100,0001]把从连入之树\n得到的[011C,0002]\\r\n用在[0100,0000]上了！\\f\n",
+    "index": 58
+  },
+  {
+    "key": "BW_messages_common_0068_0059",
+    "original": "[0100,0000]『よーし！\nつかまえたー！\\f\nそれにしても　こんなところに\nポケモンがいるなんて　めずらしいなぁ\\r\n……あれ？\\f\n[0100,0001]は　ハイルツリーから\nもらった　[011C,0002]を\\r\n[0100,0000]に　つかった！\\f\n",
+    "translation": "[0100,0000]：好！\n捉住了！\\f\n不过，这种地方竟然会有\n宝可梦，真是少见啊。\\r\n……咦？\\f\n[0100,0001]把从连入之树\n得到的[011C,0002]用在\\r\n[0100,0000]上了！\\f\n",
+    "index": 59
+  },
+  {
+    "key": "BW_messages_common_0068_0060",
+    "original": "キューン　キューン！\\f\nなんだか　かまってもらいたい　みたい",
+    "translation": "啾！啾！\\f\n它好像希望有人陪它。",
+    "index": 60
+  },
+  {
+    "key": "BW_messages_common_0068_0061",
+    "original": "フーー！　フーー！\\f\nなんだか　かまってもらいたい　みたい",
+    "translation": "呼！呼！\\f\n它好像希望有人陪它。",
+    "index": 61
+  },
+  {
+    "key": "BW_messages_common_0068_0062",
+    "original": "ギャオ！　ギャオー！\\f\nなんだか　かまってもらいたい　みたい",
+    "translation": "嗷！嗷！\\f\n它好像希望有人陪它。",
+    "index": 62
+  },
+  {
+    "key": "BW_messages_common_0068_0063",
+    "original": "ー",
+    "translation": "ー",
+    "index": 63
+  },
+  {
+    "key": "BW_messages_common_0068_0064",
+    "original": "ー",
+    "translation": "ー",
+    "index": 64
+  },
+  {
+    "key": "BW_messages_common_0068_0065",
+    "original": "ー",
+    "translation": "ー",
+    "index": 65
+  },
+  {
+    "key": "BW_messages_common_0068_0066",
+    "original": "ー",
+    "translation": "ー",
+    "index": 66
+  },
+  {
+    "key": "BW_messages_common_0068_0067",
+    "original": "ー",
+    "translation": "ー",
+    "index": 67
+  },
+  {
+    "key": "BW_messages_common_0068_0068",
+    "original": "[0100,0000]『ん　なんだい？\nかまって　ほしいのかな？",
+    "translation": "[0100,0000]：什么？\n想让人陪吗？",
+    "index": 68
+  },
+  {
+    "key": "BW_messages_common_0068_0069",
+    "original": "[0100,0000]『わー！　めずらしい！\\f\nどうしたのかな？\nかまって　ほしいのかな？",
+    "translation": "[0100,0000]：啊！真难得！\\f\n怎么了？\n想让人陪吗？",
+    "index": 69
+  },
+  {
+    "key": "BW_messages_common_0068_0070",
+    "original": "キュイーン！",
+    "translation": "啾！",
+    "index": 70
+  },
+  {
+    "key": "BW_messages_common_0068_0071",
+    "original": "ギャオーー！　ギャオーーー！",
+    "translation": "嗷——！嗷——！",
+    "index": 71
+  },
+  {
+    "key": "BW_messages_common_0068_0072",
+    "original": "……　……！！",
+    "translation": "……　……！！",
+    "index": 72
+  },
+  {
+    "key": "BW_messages_common_0068_0073",
+    "original": "ー",
+    "translation": "ー",
+    "index": 73
+  },
+  {
+    "key": "BW_messages_common_0068_0074",
+    "original": "ー",
+    "translation": "ー",
+    "index": 74
+  },
+  {
+    "key": "BW_messages_common_0068_0075",
+    "original": "ー",
+    "translation": "ー",
+    "index": 75
+  },
+  {
+    "key": "BW_messages_common_0068_0076",
+    "original": "ー",
+    "translation": "ー",
+    "index": 76
+  },
+  {
+    "key": "BW_messages_common_0068_0077",
+    "original": "ー",
+    "translation": "ー",
+    "index": 77
+  },
+  {
+    "key": "BW_messages_common_0068_0078",
+    "original": "……　……　……\n……　……　……！！\\f\n[0100,0000]『わー！\nこっこれは　すごいパワーだ！\\f\nありがとう！\nすごく　たすかるよ！\\f\n",
+    "translation": "……　……　……\n……　……　……！！\\f\n[0100,0000]：啊！\n这、这力量好强！\\f\n谢谢！\n多亏您帮忙了！\\f\n",
+    "index": 78
+  },
+  {
+    "key": "BW_messages_common_0068_0079",
+    "original": "……　……　……\n……　……　……！！\\f\n[0100,0000]『わー！\nこっこれは　すごいパワーだ！\\f\nありがとう！\nすごく　たすかるよ！\\f\n",
+    "translation": "……　……　……\n……　……　……！！\\f\n[0100,0000]：啊！\n这、这力量好强！\\f\n谢谢！\n多亏您帮忙了！\\f\n",
+    "index": 79
+  },
+  {
+    "key": "BW_messages_common_0068_0080",
+    "original": "キュン！\nキューン！\\r\nあいては　やるきいっぱいだ！",
+    "translation": "啾！\n啾！\\r\n对方干劲十足啊！",
+    "index": 80
+  },
+  {
+    "key": "BW_messages_common_0068_0081",
+    "original": "ギャオ！\nギャオギャオ！\\r\nあいては　やるきいっぱいだ！",
+    "translation": "嗷！\n嗷嗷！\\r\n对方干劲十足啊！",
+    "index": 81
+  },
+  {
+    "key": "BW_messages_common_0068_0082",
+    "original": "……！\n……　……！\\r\nあいては　やるきいっぱいだ！",
+    "translation": "……！\n……　……！\\r\n对方干劲十足啊！",
+    "index": 82
+  },
+  {
+    "key": "BW_messages_common_0068_0083",
+    "original": "ー",
+    "translation": "ー",
+    "index": 83
+  },
+  {
+    "key": "BW_messages_common_0068_0084",
+    "original": "ー",
+    "translation": "ー",
+    "index": 84
+  },
+  {
+    "key": "BW_messages_common_0068_0085",
+    "original": "ー",
+    "translation": "ー",
+    "index": 85
+  },
+  {
+    "key": "BW_messages_common_0068_0086",
+    "original": "ー",
+    "translation": "ー",
+    "index": 86
+  },
+  {
+    "key": "BW_messages_common_0068_0087",
+    "original": "ー",
+    "translation": "ー",
+    "index": 87
+  },
+  {
+    "key": "BW_messages_common_0068_0088",
+    "original": "[0100,0000]『ん　なんだい？\nかまって　ほしいのかな？",
+    "translation": "[0100,0000]：什么？\n想让人陪吗？",
+    "index": 88
+  },
+  {
+    "key": "BW_messages_common_0068_0089",
+    "original": "[0100,0000]『わー！　めずらしい！\\f\nどうしたのかな？\nかまって　ほしいのかな？",
+    "translation": "[0100,0000]：啊！真难得！\\f\n怎么了？\n想让人陪吗？",
+    "index": 89
+  },
+  {
+    "key": "BW_messages_common_0068_0090",
+    "original": "ー",
+    "translation": "ー",
+    "index": 90
+  },
+  {
+    "key": "BW_messages_common_0068_0091",
+    "original": "ー",
+    "translation": "ー",
+    "index": 91
+  },
+  {
+    "key": "BW_messages_common_0068_0092",
+    "original": "ー",
+    "translation": "ー",
+    "index": 92
+  },
+  {
+    "key": "BW_messages_common_0068_0093",
+    "original": "ー",
+    "translation": "ー",
+    "index": 93
+  },
+  {
+    "key": "BW_messages_common_0068_0094",
+    "original": "ー",
+    "translation": "ー",
+    "index": 94
+  },
+  {
+    "key": "BW_messages_common_0068_0095",
+    "original": "ー",
+    "translation": "ー",
+    "index": 95
+  },
+  {
+    "key": "BW_messages_common_0068_0096",
+    "original": "ー",
+    "translation": "ー",
+    "index": 96
+  },
+  {
+    "key": "BW_messages_common_0068_0097",
+    "original": "ー",
+    "translation": "ー",
+    "index": 97
+  },
+  {
+    "key": "BW_messages_common_0068_0098",
+    "original": "[0100,0000]『いけ！\nそこだ！　がんばれ！\\f\n……　……　……どうやら\nたいせんちゅうの　ようだ",
+    "translation": "[0100,0000]：上！\n就是那儿！加油！\\f\n……　……　……看来\n正在进行对战。",
+    "index": 98
+  },
+  {
+    "key": "BW_messages_common_0068_0099",
+    "original": "[0100,0000]『いけ！\nそこよ！　がんばれ！\\f\n……　……　……どうやら\nたいせんちゅうの　ようだ",
+    "translation": "[0100,0000]：上！\n就是那儿！加油！\\f\n……　……　……看来\n正在进行对战。",
+    "index": 99
+  },
+  {
+    "key": "BW_messages_common_0068_0100",
+    "original": "ー",
+    "translation": "ー",
+    "index": 100
+  },
+  {
+    "key": "BW_messages_common_0068_0101",
+    "original": "ー",
+    "translation": "ー",
+    "index": 101
+  },
+  {
+    "key": "BW_messages_common_0068_0102",
+    "original": "ー",
+    "translation": "ー",
+    "index": 102
+  },
+  {
+    "key": "BW_messages_common_0068_0103",
+    "original": "ー",
+    "translation": "ー",
+    "index": 103
+  },
+  {
+    "key": "BW_messages_common_0068_0104",
+    "original": "ー",
+    "translation": "ー",
+    "index": 104
+  },
+  {
+    "key": "BW_messages_common_0068_0105",
+    "original": "キュン！？\nキューン！？\\r\nなんだか　とりこみちゅう　みたい",
+    "translation": "啾！\n啾！\\r\n对方现在好像很忙。",
+    "index": 105
+  },
+  {
+    "key": "BW_messages_common_0068_0106",
+    "original": "ギャオ！？\nギャオギャオ！？\\r\nなんだか　とりこみちゅう　みたい",
+    "translation": "嗷！\n嗷嗷！\\r\n对方现在好像很忙。",
+    "index": 106
+  },
+  {
+    "key": "BW_messages_common_0068_0107",
+    "original": "……！？\n……　……！？\\r\nなんだか　とりこみちゅう　みたい",
+    "translation": "……！？\n……　……！？\\r\n对方现在好像很忙。",
+    "index": 107
+  },
+  {
+    "key": "BW_messages_common_0068_0108",
+    "original": "[0100,0000]『……\n……　……\\r\nとりこみちゅうの　ようだ",
+    "translation": "[0100,0000]：……\n……　……\\r\n对方现在好像很忙。",
+    "index": 108
+  },
+  {
+    "key": "BW_messages_common_0068_0109",
+    "original": "[0100,0000]『……\n……　……\\r\nとりこみちゅうの　ようだ",
+    "translation": "[0100,0000]：……\n……　……\\r\n对方现在好像很忙。",
+    "index": 109
+  },
+  {
+    "key": "BW_messages_common_0068_0110",
+    "original": "キュン！\nキューン！\\r\nあいては　やるきいっぱいだ！",
+    "translation": "啾！\n啾！\\r\n对方干劲十足啊！",
+    "index": 110
+  },
+  {
+    "key": "BW_messages_common_0068_0111",
+    "original": "ギャオ！\nギャオギャオ！\\r\nあいては　やるきいっぱいだ！",
+    "translation": "嗷！\n嗷嗷！\\r\n对方干劲十足啊！",
+    "index": 111
+  },
+  {
+    "key": "BW_messages_common_0068_0112",
+    "original": "……！\n……　……！\\r\nあいては　やるきいっぱいだ！",
+    "translation": "……！\n……　……！\\r\n对方干劲十足啊！",
+    "index": 112
+  },
+  {
+    "key": "BW_messages_common_0068_0113",
+    "original": "[0100,0000]『やあ！\nがんばってるかい？",
+    "translation": "[0100,0000]：嗨！\n最近有好好努力吗？",
+    "index": 113
+  },
+  {
+    "key": "BW_messages_common_0068_0114",
+    "original": "[0100,0000]『えへへ！\nがんばってる？",
+    "translation": "[0100,0000]：嘿嘿！\n最近有好好努力吗？",
+    "index": 114
+  },
+  {
+    "key": "BW_messages_common_0068_0115",
+    "original": "キュン！\nキューン！\\r\nあいては　やるきいっぱいだ！",
+    "translation": "啾！\n啾！\\r\n对方干劲十足啊！",
+    "index": 115
+  },
+  {
+    "key": "BW_messages_common_0068_0116",
+    "original": "ギャオ！\nギャオギャオ！\\r\nあいては　やるきいっぱいだ！",
+    "translation": "嗷！\n嗷嗷！\\r\n对方干劲十足啊！",
+    "index": 116
+  },
+  {
+    "key": "BW_messages_common_0068_0117",
+    "original": "……！\n……　……！\\r\nあいては　やるきいっぱいだ！",
+    "translation": "……！\n……　……！\\r\n对方干劲十足啊！",
+    "index": 117
+  },
+  {
+    "key": "BW_messages_common_0068_0118",
+    "original": "[0100,0000]『やあ！\nがんばってるかい？",
+    "translation": "[0100,0000]：嗨！\n最近有好好努力吗？",
+    "index": 118
+  },
+  {
+    "key": "BW_messages_common_0068_0119",
+    "original": "[0100,0000]『えへへ！\nがんばってる？",
+    "translation": "[0100,0000]：嘿嘿！\n最近有好好努力吗？",
+    "index": 119
+  },
+  {
+    "key": "BW_messages_common_0068_0120",
+    "original": "ー",
+    "translation": "ー",
+    "index": 120
+  },
+  {
+    "key": "BW_messages_common_0068_0121",
+    "original": "ー",
+    "translation": "ー",
+    "index": 121
+  },
+  {
+    "key": "BW_messages_common_0068_0122",
+    "original": "ー",
+    "translation": "ー",
+    "index": 122
+  },
+  {
+    "key": "BW_messages_common_0068_0123",
+    "original": "ー",
+    "translation": "ー",
+    "index": 123
+  },
+  {
+    "key": "BW_messages_common_0068_0124",
+    "original": "ー",
+    "translation": "ー",
+    "index": 124
+  },
+  {
+    "key": "BW_messages_common_0068_0125",
+    "original": "ー",
+    "translation": "ー",
+    "index": 125
+  },
+  {
+    "key": "BW_messages_common_0068_0126",
+    "original": "ー",
+    "translation": "ー",
+    "index": 126
+  },
+  {
+    "key": "BW_messages_common_0068_0127",
+    "original": "ー",
+    "translation": "ー",
+    "index": 127
+  },
+  {
+    "key": "BW_messages_common_0068_0128",
+    "original": "[0100,0000]『……\n……　……　……は！\\f\nい　いま\nぼく　ねてたね……\\f\nそうだ！\nすぐに　でかけなくちゃ！\\r\nおこして　くれて　ありがとうね！\\r\nおれいに　これ　あげるよ\\f\n",
+    "translation": "[0100,0000]：……\n……　……　……啊！\\f\n刚、刚才\n我睡着了……\\f\n对了！\n我必须立刻出门！\\r\n谢谢你叫我起来！\\r\n这是一点心意。\\f\n",
+    "index": 128
+  },
+  {
+    "key": "BW_messages_common_0068_0129",
+    "original": "[0100,0000]『……\n……　……　……は！\\f\nい　いま\nわたし　ねてたわ……\\f\nそうだ！\nすぐに　でかけなくちゃ！\\r\nおこして　くれて　ありがとう！\\r\nおれいに　これ　あげるね\\f\n",
+    "translation": "[0100,0000]：……\n……　……　……啊！\\f\n刚、刚才\n我睡着了……\\f\n对了！\n我必须立刻出门！\\r\n谢谢你叫我起来！\\r\n这是一点心意。\\f\n",
+    "index": 129
+  },
+  {
+    "key": "BW_messages_common_0068_0130",
+    "original": "キューン　キューン！\\f\n……おや？\nやってきた　ポケモンが\\r\nとつぜん　ひかりだした！\\f\n[0100,0000]は　ポケモンから\n[011C,0002]を　もらった！\\f\n",
+    "translation": "啾——啾——！\\f\n……咦？\n过来的宝可梦\\r\n突然开始发光了！\\f\n[0100,0000]从宝可梦那里\n得到了[011C,0002]！\\f\n",
+    "index": 130
+  },
+  {
+    "key": "BW_messages_common_0068_0131",
+    "original": "ギャァーーアアス！\\f\n……おや？\nやってきた　ポケモンが\\r\nとつぜん　ひかりだした！\\f\n[0100,0000]は　ポケモンから\n[011C,0002]を　もらった！\\f\n",
+    "translation": "嗷——啊！\\f\n……咦？\n过来的宝可梦\\r\n突然开始发光了！\\f\n[0100,0000]从宝可梦那里\n得到了[011C,0002]！\\f\n",
+    "index": 131
+  },
+  {
+    "key": "BW_messages_common_0068_0132",
+    "original": "……　……　……！\\f\n……おや？\nやってきた　ポケモンが\\r\nとつぜん　ひかりだした！\\f\n[0100,0000]は　ポケモンから\n[011C,0002]を　もらった！\\f\n",
+    "translation": "……　……　……！\\f\n……咦？\n过来的宝可梦\\r\n突然开始发光了！\\f\n[0100,0000]从宝可梦那里\n得到了[011C,0002]！\\f\n",
+    "index": 132
+  },
+  {
+    "key": "BW_messages_common_0068_0133",
+    "original": "[0100,0000]『こんにちは！\nとつぜんで　びっくりした？\\r\nハイリンクから　あいにきたよ\\f\nぼうけんの　たすけに\nなればと　おもって\\f\nハイリンク　から\nこれを　もって　きたんだ\\r\nうけとってよ！\\f\n……[0100,0000]が\nとつぜん　ひかりだした！\\f\n",
+    "translation": "[0100,0000]：你好！\n我来得突然，吓了你一跳吧？\\r\n我是从连入来见你的！\\f\n这个可能会对\n你的冒险有所帮助，\\f\n从连入　\n把它带过来了。\\r\n收下吧！\\f\n……[0100,0000]\n突然开始发光了！\\f\n",
+    "index": 133
+  },
+  {
+    "key": "BW_messages_common_0068_0134",
+    "original": "[0100,0000]『こんにちは！\nとつぜんで　びっくりした？\\r\nハイリンクから　あいにきたよ\\f\nぼうけんの　たすけに\nなればと　おもって\\f\nハイリンク　から\nこれを　もって　きたよ\\r\nうけとって！\\f\n……[0100,0000]が\nとつぜん　ひかりだした！\\f\n",
+    "translation": "[0100,0000]：你好！\n我来得突然，吓了你一跳吧？\\r\n我是从连入来见你的，\\f\n这个可能会对\n你的冒险有所帮助，\\f\n从连入\n把它带过来了。\\r\n收下吧！\\f\n……[0100,0000]\n突然开始发光了！\\f\n",
+    "index": 134
+  },
+  {
+    "key": "BW_messages_common_0068_0135",
+    "original": "ー",
+    "translation": "ー",
+    "index": 135
+  },
+  {
+    "key": "BW_messages_common_0068_0136",
+    "original": "ー",
+    "translation": "ー",
+    "index": 136
+  },
+  {
+    "key": "BW_messages_common_0068_0137",
+    "original": "ー",
+    "translation": "ー",
+    "index": 137
+  },
+  {
+    "key": "BW_messages_common_0068_0138",
+    "original": "[0100,0000]『やあ！\nこんにちは！\\f\nポケモンや　みんなの　おかげで\nたびも　じゅんちょうだぜ！\\f\n……え？\nぼくに　なにか　くれるの？\\f\n",
+    "translation": "[0100,0000]：嗨！\n你好！\\f\n多亏了宝可梦和大家的帮助，\n旅行很顺利！\\f\n……哎？\n要给我东西吗？\\f\n",
+    "index": 138
+  },
+  {
+    "key": "BW_messages_common_0068_0139",
+    "original": "ありがとう！\nたすかるよ！\\f\n[0100,0001]は　ハイルツリーから\nもらった　[011C,0002]を\\r\n[0100,0000]に　つかった！\\f\n",
+    "translation": "谢谢！\n这对我很有帮助！\\f\n[0100,0001]把从连入之树\n得到的[011C,0002]\\r\n用在[0100,0000]上了！\\f\n",
+    "index": 139
+  },
+  {
+    "key": "BW_messages_common_0068_0140",
+    "original": "[0100,0000]『こんにちは！\nあなたも　たびのとちゅう？\\f\nポケモンや　みんなの　おかげで\nわたしの　たびは　じゅんちょうよ！\\f\n……え？\nわたしに　なにか　くれるの？\\f\n",
+    "translation": "[0100,0000]：你好！\n你也在旅行吗？\\f\n多亏了宝可梦和大家的帮助，\n我的旅行很顺利！\\f\n……哎？\n要给我东西吗？\\f\n",
+    "index": 140
+  },
+  {
+    "key": "BW_messages_common_0068_0141",
+    "original": "ありがとう！\nたすかるよ！\\f\n[0100,0001]は　ハイルツリーから\nもらった　[011C,0002]を\\r\n[0100,0000]に　つかった！\\f\n",
+    "translation": "谢谢！\n这对我很有帮助！\\f\n[0100,0001]把从连入之树\n得到的[011C,0002]\\r\n用在[0100,0000]上了！\\f\n",
+    "index": 141
+  },
+  {
+    "key": "BW_messages_common_0068_0142",
+    "original": "キュン！？\nキューン！？\\f\nいきなり　はなしかけられて\nビックリしてるみたい",
+    "translation": "啾！\n啾！\\f\n突然和他搭话，\n好像把他吓了一跳。",
+    "index": 142
+  },
+  {
+    "key": "BW_messages_common_0068_0143",
+    "original": "ギャ！？\nギャオオ！？\\f\nいきなり　はなしかけられて\nビックリしてるみたい",
+    "translation": "嗷！\n嗷嗷！\\f\n突然和他搭话，\n好像把他吓了一跳。",
+    "index": 143
+  },
+  {
+    "key": "BW_messages_common_0068_0144",
+    "original": "……！？\n……　……！？\\f\nいきなり　はなしかけられて\nビックリしてるみたい",
+    "translation": "……！？\n……　……！？\\f\n突然和他搭话，\n好像把他吓了一跳。",
+    "index": 144
+  },
+  {
+    "key": "BW_messages_common_0068_0145",
+    "original": "[0100,0000]『あ！\nこんにちは！\\f\nハイリンクから　あなたに\nあいにきたよ！\\f\nあなたのために　よういしてきた\nものが　あるので\\r\nちょっと　まっててください\\f\nあとで　わたしから\nはなしかけますので！",
+    "translation": "[0100,0000]：啊！\n你好！\\f\n我是从连入\n来见你的！\\f\n有件特意为你\n准备的东西，\\r\n请稍等。\\f\n之后我会主动\n来找你说话的！",
+    "index": 145
+  },
+  {
+    "key": "BW_messages_common_0068_0146",
+    "original": "[0100,0000]『あ！\nこんにちは！\\f\nハイリンクから　あなたに\nあいにきたよ！\\f\nあなたのために　よういしてきた\nものが　あるので\\r\nちょっと　まっててください\\f\nあとで　わたしから\nはなしかけますので！",
+    "translation": "[0100,0000]：啊！\n你好！\\f\n我是从连入\n来见你的！\\f\n有件特意为你\n准备的东西，\\r\n请稍等。\\f\n之后我会主动\n来找你说话的！",
+    "index": 146
+  },
+  {
+    "key": "BW_messages_common_0068_0147",
+    "original": "ー",
+    "translation": "ー",
+    "index": 147
+  },
+  {
+    "key": "BW_messages_common_0068_0148",
+    "original": "ー",
+    "translation": "ー",
+    "index": 148
+  },
+  {
+    "key": "BW_messages_common_0068_0149",
+    "original": "ー",
+    "translation": "ー",
+    "index": 149
+  },
+  {
+    "key": "BW_messages_common_0068_0150",
+    "original": "[0100,0000]『やあ！\nこんにちは！\\r\nきみも　たびの　とちゅうかな？\\f\nはなしたいことが　あったら\nきがるに　こえを　かけてくれよ！",
+    "translation": "[0100,0000]：嗨！\n你好！\\r\n你也在旅行吗？\\f\n如果有事，别客气，\n直接对我说吧！",
+    "index": 150
+  },
+  {
+    "key": "BW_messages_common_0068_0151",
+    "original": "[0100,0000]『やあ！\nこんにちは！\\r\nあなたも　たびの　とちゅう？\\f\nはなしたいことが　あったら\nきがるに　こえを　かけてね！",
+    "translation": "[0100,0000]：嗨！\n你好！\\r\n你也在旅行吗？\\f\n如果有事，别客气，\n直接对我说吧！",
+    "index": 151
+  },
+  {
+    "key": "BW_messages_common_0068_0152",
+    "original": "キュイーン！",
+    "translation": "啾！",
+    "index": 152
+  },
+  {
+    "key": "BW_messages_common_0068_0153",
+    "original": "ギャオーー！　ギャオーーー！",
+    "translation": "嗷——！嗷——！",
+    "index": 153
+  },
+  {
+    "key": "BW_messages_common_0068_0154",
+    "original": "……　……！！",
+    "translation": "……　……！！",
+    "index": 154
+  },
+  {
+    "key": "BW_messages_common_0068_0155",
+    "original": "[0100,0000]『このパワーが　すこしでも\nたびのやくにたてば　うれしいよ！\\r\nじゃあ　また！",
+    "translation": "[0100,0000]：如果这个力量对你的\n旅行能稍有用处，我就很高兴了！\\r\n再见！",
+    "index": 155
+  },
+  {
+    "key": "BW_messages_common_0068_0156",
+    "original": "[0100,0000]『このパワーが　すこしでも\nたびのやくにたてば　うれしいな！\\r\nじゃあ　また！",
+    "translation": "[0100,0000]：如果这个力量对你的\n旅行能稍有用处，我就很高兴了！\\r\n再见！",
+    "index": 156
+  },
+  {
+    "key": "BW_messages_common_0068_0157",
+    "original": "ー",
+    "translation": "ー",
+    "index": 157
+  },
+  {
+    "key": "BW_messages_common_0068_0158",
+    "original": "ー",
+    "translation": "ー",
+    "index": 158
+  },
+  {
+    "key": "BW_messages_common_0068_0159",
+    "original": "ー",
+    "translation": "ー",
+    "index": 159
+  },
+  {
+    "key": "BW_messages_common_0068_0160",
+    "original": "……　……　……\n……　……　……！！\\f\n[0100,0000]『わー！\nこっこれは　すごいパワーだ！\\f\nありがとう！\nすごく　たすかるよ！\\f\n",
+    "translation": "……　……　……\n……　……　……！！\\f\n[0100,0000]：啊！\n这、这力量好强！\\f\n谢谢！\n多亏您帮忙了！\\f\n",
+    "index": 160
+  },
+  {
+    "key": "BW_messages_common_0068_0161",
+    "original": "……　……　……\n……　……　……！！\\f\n[0100,0000]『わー！\nこっこれは　すごいパワーだ！\\f\nありがとう！\nすごく　たすかるよ！\\f\n",
+    "translation": "……　……　……\n……　……　……！！\\f\n[0100,0000]：啊！\n这、这力量好强！\\f\n谢谢！\n多亏您帮忙了！\\f\n",
+    "index": 161
+  },
+  {
+    "key": "BW_messages_common_0068_0162",
+    "original": "キュン！\nキューン！\\r\nあいては　やるきいっぱいだ！",
+    "translation": "啾！\n啾！\\r\n对方干劲十足啊！",
+    "index": 162
+  },
+  {
+    "key": "BW_messages_common_0068_0163",
+    "original": "ギャオ！\nギャオギャオ！\\r\nあいては　やるきいっぱいだ！",
+    "translation": "嗷！\n嗷嗷！\\r\n对方干劲十足啊！",
+    "index": 163
+  },
+  {
+    "key": "BW_messages_common_0068_0164",
+    "original": "……！\n……　……！\\r\nあいては　やるきいっぱいだ！",
+    "translation": "……！\n……　……！\\r\n对方干劲十足啊！",
+    "index": 164
+  },
+  {
+    "key": "BW_messages_common_0068_0165",
+    "original": "[0100,0000]『やあ！\nがんばってるかい？",
+    "translation": "[0100,0000]：嗨！\n最近有好好努力吗？",
+    "index": 165
+  },
+  {
+    "key": "BW_messages_common_0068_0166",
+    "original": "[0100,0000]『えへへ！\nがんばってる？",
+    "translation": "[0100,0000]：嘿嘿！\n最近有好好努力吗？",
+    "index": 166
+  },
+  {
+    "key": "BW_messages_common_0068_0167",
+    "original": "ー",
+    "translation": "ー",
+    "index": 167
+  },
+  {
+    "key": "BW_messages_common_0068_0168",
+    "original": "ー",
+    "translation": "ー",
+    "index": 168
+  },
+  {
+    "key": "BW_messages_common_0068_0169",
+    "original": "ー",
+    "translation": "ー",
+    "index": 169
+  },
+  {
+    "key": "BW_messages_common_0068_0170",
+    "original": "[0100,0000]『やあ！\nがんばってるかい？",
+    "translation": "[0100,0000]：嗨！\n最近有好好努力吗？",
+    "index": 170
+  },
+  {
+    "key": "BW_messages_common_0068_0171",
+    "original": "[0100,0000]『えへへ！\nがんばってる？",
+    "translation": "[0100,0000]：嘿嘿！\n最近有好好努力吗？",
+    "index": 171
+  },
+  {
+    "key": "BW_messages_common_0068_0172",
+    "original": "ー",
+    "translation": "ー",
+    "index": 172
+  },
+  {
+    "key": "BW_messages_common_0068_0173",
+    "original": "ー",
+    "translation": "ー",
+    "index": 173
+  },
+  {
+    "key": "BW_messages_common_0068_0174",
+    "original": "ー",
+    "translation": "ー",
+    "index": 174
+  },
+  {
+    "key": "BW_messages_common_0068_0175",
+    "original": "[0100,0000]『こんにちは！\nとつぜんで　びっくりした？\\r\nハイリンクから　あいにきたよ\\f\n……いきなり　だけど\nたいせん　しないか？\\f\nたいりょくも　かいふくさせて\nレベル　[0202,0001]フラット\\r\nてもち　２ひきで　たたかおうぜ！",
+    "translation": "[0100,0000]：你好！\n我来得突然，吓了你一跳吧？\\r\n我是从连入来见你的。\\f\n……虽然有些唐突，\n我们来场对战如何？\\f\n在体力全满、\n同为等级[0202,0001]的条件下\\r\n让携带的两只宝可梦打一场吧！",
+    "index": 175
+  },
+  {
+    "key": "BW_messages_common_0068_0176",
+    "original": "[0100,0000]『こんにちは！\nとつぜんで　びっくりした？\\r\nハイリンクから　あいにきたよ\\f\n……いきなり　だけど\nたいせん　しない？\\f\nたいりょくも　かいふくさせて\nレベル　[0202,0001]フラット\\r\nてもち　２ひきで　たたかいましょう！",
+    "translation": "[0100,0000]：你好！\n我来得突然，吓了你一跳吧？\\r\n我是从连入来见你的。\\f\n……虽然有些唐突，\n我们来场对战如何？\\f\n在体力全满、\n同为等级[0202,0001]的条件下\\r\n让携带的两只宝可梦打一场吧！",
+    "index": 176
+  },
+  {
+    "key": "BW_messages_common_0068_0177",
+    "original": "ー",
+    "translation": "ー",
+    "index": 177
+  },
+  {
+    "key": "BW_messages_common_0068_0178",
+    "original": "ー",
+    "translation": "ー",
+    "index": 178
+  },
+  {
+    "key": "BW_messages_common_0068_0179",
+    "original": "ー",
+    "translation": "ー",
+    "index": 179
+  },
+  {
+    "key": "BW_messages_common_0068_0180",
+    "original": "[0100,0000]『やあ！\nこんにちは！\\f\nん？\nてもち　２ひき　レベル　[0202,0001]フラットで\\r\nたいせん　したいの？　ちょっとまってて！",
+    "translation": "[0100,0000]：嗨！\n你好！\\f\n嗯？\n你想在等级同为[0202,0001]的条件下，\\r\n让携带的两只宝可梦打一场？稍等！",
+    "index": 180
+  },
+  {
+    "key": "BW_messages_common_0068_0181",
+    "original": "[0100,0000]『やあ！\nこんにちは！\\f\nん？\nてもち　２ひき　レベル　[0202,0001]フラットで\\r\nたいせん　したいの？　ちょっとまっててね！",
+    "translation": "[0100,0000]：嗨！\n你好！\\f\n嗯？\n你想在等级同为[0202,0001]的条件下，\\r\n让携带的两只宝可梦打一场？稍等！",
+    "index": 181
+  },
+  {
+    "key": "BW_messages_common_0068_0182",
+    "original": "ー",
+    "translation": "ー",
+    "index": 182
+  },
+  {
+    "key": "BW_messages_common_0068_0183",
+    "original": "ー",
+    "translation": "ー",
+    "index": 183
+  },
+  {
+    "key": "BW_messages_common_0068_0184",
+    "original": "ー",
+    "translation": "ー",
+    "index": 184
+  },
+  {
+    "key": "BW_messages_common_0068_0185",
+    "original": "[0100,0000]『こんにちは！\nとつぜんで　びっくりした？\\r\nハイリンクから　あいにきたよ\\f\n……いきなり　だけど\nたいせん　しないか？\\f\nたいりょくも　かいふくさせて\nレベル　[0202,0001]フラット\\r\nてもち　２ひきで　たたかおうぜ！",
+    "translation": "[0100,0000]：你好！\n我来得突然，吓了你一跳吧？\\r\n我是从连入来见你的。\\f\n……虽然有些唐突，\n我们来场对战如何？\\f\n在体力全满、\n同为等级[0202,0001]的条件下\\r\n让携带的两只宝可梦打一场吧！",
+    "index": 185
+  },
+  {
+    "key": "BW_messages_common_0068_0186",
+    "original": "[0100,0000]『こんにちは！\nとつぜんで　びっくりした？\\r\nハイリンクから　あいにきたよ\\f\n……いきなり　だけど\nたいせん　しない？\\f\nたいりょくも　かいふくさせて\nレベル　[0202,0001]フラット\\r\nてもち　２ひきで　たたかいましょう！",
+    "translation": "[0100,0000]：你好！\n我来得突然，吓了你一跳吧？\\r\n我是从连入来见你的。\\f\n……虽然有些唐突，\n我们来场对战如何？\\f\n在体力全满、\n同为等级[0202,0001]的条件下\\r\n让携带的两只宝可梦打一场吧！",
+    "index": 186
+  },
+  {
+    "key": "BW_messages_common_0068_0187",
+    "original": "ー",
+    "translation": "ー",
+    "index": 187
+  },
+  {
+    "key": "BW_messages_common_0068_0188",
+    "original": "ー",
+    "translation": "ー",
+    "index": 188
+  },
+  {
+    "key": "BW_messages_common_0068_0189",
+    "original": "ー",
+    "translation": "ー",
+    "index": 189
+  },
+  {
+    "key": "BW_messages_common_0068_0190",
+    "original": "[0100,0000]『やあ！\nこんにちは！\\f\nん？\nてもち　２ひき　レベル　[0202,0001]フラットで\\r\nたいせん　したいの？　ちょっとまってて！",
+    "translation": "[0100,0000]：嗨！\n你好！\\f\n嗯？\n你想在等级同为[0202,0001]的条件下，\\r\n让携带的两只宝可梦打一场？稍等！",
+    "index": 190
+  },
+  {
+    "key": "BW_messages_common_0068_0191",
+    "original": "[0100,0000]『やあ！\nこんにちは！\\f\nん？\nてもち　２ひき　レベル　[0202,0001]フラットで\\r\nたいせん　したいの？　ちょっとまっててね！",
+    "translation": "[0100,0000]：嗨！\n你好！\\f\n嗯？\n你想在等级同为[0202,0001]的条件下，\\r\n让携带的两只宝可梦打一场？稍等！",
+    "index": 191
+  },
+  {
+    "key": "BW_messages_common_0068_0192",
+    "original": "ー",
+    "translation": "ー",
+    "index": 192
+  },
+  {
+    "key": "BW_messages_common_0068_0193",
+    "original": "ー",
+    "translation": "ー",
+    "index": 193
+  },
+  {
+    "key": "BW_messages_common_0068_0194",
+    "original": "ー",
+    "translation": "ー",
+    "index": 194
+  },
+  {
+    "key": "BW_messages_common_0068_0195",
+    "original": "よし！\nじゃあ　いくぞ！",
+    "translation": "好！\n开始吧！",
+    "index": 195
+  },
+  {
+    "key": "BW_messages_common_0068_0196",
+    "original": "よし！\nじゃあ　いくよ！",
+    "translation": "好！\n开始吧！",
+    "index": 196
+  },
+  {
+    "key": "BW_messages_common_0068_0197",
+    "original": "ー",
+    "translation": "ー",
+    "index": 197
+  },
+  {
+    "key": "BW_messages_common_0068_0198",
+    "original": "ー",
+    "translation": "ー",
+    "index": 198
+  },
+  {
+    "key": "BW_messages_common_0068_0199",
+    "original": "ー",
+    "translation": "ー",
+    "index": 199
+  },
+  {
+    "key": "BW_messages_common_0068_0200",
+    "original": "よし！\nじゃあ　いくぞ！",
+    "translation": "好！\n开始吧！",
+    "index": 200
+  },
+  {
+    "key": "BW_messages_common_0068_0201",
+    "original": "よし！\nじゃあ　いくよ！",
+    "translation": "好！\n开始吧！",
+    "index": 201
+  },
+  {
+    "key": "BW_messages_common_0068_0202",
+    "original": "ー",
+    "translation": "ー",
+    "index": 202
+  },
+  {
+    "key": "BW_messages_common_0068_0203",
+    "original": "ー",
+    "translation": "ー",
+    "index": 203
+  },
+  {
+    "key": "BW_messages_common_0068_0204",
+    "original": "ー",
+    "translation": "ー",
+    "index": 204
+  },
+  {
+    "key": "BW_messages_common_0068_0205",
+    "original": "ふー！\nいいたたかい　だったぜ！\\f\nいきなり　だったけど\nつきあってくれて　ありがとうな！\\r\nじゃあ　またな！",
+    "translation": "呼！\n是场不错的对战！\\f\n非常感谢你\n回应我这么唐突的请求！\\r\n再见！",
+    "index": 205
+  },
+  {
+    "key": "BW_messages_common_0068_0206",
+    "original": "ふー！\nいいたたかい　だった！\\f\nいきなり　だったけど\nつきあってくれて　ありがとうね！\\r\nじゃあ　また！",
+    "translation": "呼！\n是场不错的对战！\\f\n非常感谢你\n回应我这么唐突的请求！\\r\n再见！",
+    "index": 206
+  },
+  {
+    "key": "BW_messages_common_0068_0207",
+    "original": "ー",
+    "translation": "ー",
+    "index": 207
+  },
+  {
+    "key": "BW_messages_common_0068_0208",
+    "original": "ー",
+    "translation": "ー",
+    "index": 208
+  },
+  {
+    "key": "BW_messages_common_0068_0209",
+    "original": "ー",
+    "translation": "ー",
+    "index": 209
+  },
+  {
+    "key": "BW_messages_common_0068_0210",
+    "original": "ふー！\nいいたたかい　だったぜ！\\f\nきみと　たたかえて\nおもしろかったぜ！\\r\nじゃあ　またな！",
+    "translation": "呼！\n是场不错的对战！\\f\n和你对战\n很有趣！\\r\n再见！",
+    "index": 210
+  },
+  {
+    "key": "BW_messages_common_0068_0211",
+    "original": "ふー！\nいいたたかい　だった！\\f\nきみと　たたかえて\nおもしろかったよ！\\r\nじゃあ　また！",
+    "translation": "呼！\n是场不错的对战！\\f\n和你对战\n很有趣！\\r\n再见！",
+    "index": 211
+  },
+  {
+    "key": "BW_messages_common_0068_0212",
+    "original": "ー",
+    "translation": "ー",
+    "index": 212
+  },
+  {
+    "key": "BW_messages_common_0068_0213",
+    "original": "ー",
+    "translation": "ー",
+    "index": 213
+  },
+  {
+    "key": "BW_messages_common_0068_0214",
+    "original": "ー",
+    "translation": "ー",
+    "index": 214
+  },
+  {
+    "key": "BW_messages_common_0068_0215",
+    "original": "そっか！　わかったぜ！\nまたこんど　たたかおうな！",
+    "translation": "这样啊，我知道了！\n我们下次再交手吧！",
+    "index": 215
+  },
+  {
+    "key": "BW_messages_common_0068_0216",
+    "original": "そっか！　わかったよ！\nまたこんど　たたかおうね！",
+    "translation": "这样啊，我知道了！\n我们下次再交手吧！",
+    "index": 216
+  },
+  {
+    "key": "BW_messages_common_0068_0217",
+    "original": "ー",
+    "translation": "ー",
+    "index": 217
+  },
+  {
+    "key": "BW_messages_common_0068_0218",
+    "original": "ー",
+    "translation": "ー",
+    "index": 218
+  },
+  {
+    "key": "BW_messages_common_0068_0219",
+    "original": "ー",
+    "translation": "ー",
+    "index": 219
+  },
+  {
+    "key": "BW_messages_common_0068_0220",
+    "original": "ごめん！　いまちょっと\nじゅんびが　できてないんだ……\\f\nまたこんど　じゅんびが　できたら\nたたかおうぜ！",
+    "translation": "抱歉！现在我\n还没准备好……\\f\n等下次我准备完毕，\n我们再交手吧！",
+    "index": 220
+  },
+  {
+    "key": "BW_messages_common_0068_0221",
+    "original": "ごめん！　いまちょっと\nじゅんびが　できてないの……\\f\nまたこんど　じゅんびが　できたら\nたたかおうね！",
+    "translation": "抱歉！现在我\n还没准备好……\\f\n等下次我准备完毕，\n我们再交手吧！",
+    "index": 221
+  },
+  {
+    "key": "BW_messages_common_0068_0222",
+    "original": "ー",
+    "translation": "ー",
+    "index": 222
+  },
+  {
+    "key": "BW_messages_common_0068_0223",
+    "original": "ー",
+    "translation": "ー",
+    "index": 223
+  },
+  {
+    "key": "BW_messages_common_0068_0224",
+    "original": "ー",
+    "translation": "ー",
+    "index": 224
+  },
+  {
+    "key": "BW_messages_common_0068_0225",
+    "original": "[0100,0000]『やあ！\nがんばってるかい？",
+    "translation": "[0100,0000]：嗨！\n最近有好好努力吗？",
+    "index": 225
+  },
+  {
+    "key": "BW_messages_common_0068_0226",
+    "original": "[0100,0000]『えへへ！\nがんばってる？",
+    "translation": "[0100,0000]：嘿嘿！\n最近有好好努力吗？",
+    "index": 226
+  },
+  {
+    "key": "BW_messages_common_0068_0227",
+    "original": "ー",
+    "translation": "ー",
+    "index": 227
+  },
+  {
+    "key": "BW_messages_common_0068_0228",
+    "original": "ー",
+    "translation": "ー",
+    "index": 228
+  },
+  {
+    "key": "BW_messages_common_0068_0229",
+    "original": "ー",
+    "translation": "ー",
+    "index": 229
+  },
+  {
+    "key": "BW_messages_common_0068_0230",
+    "original": "[0100,0000]『やあ！\nがんばってるかい？",
+    "translation": "[0100,0000]：嗨！\n最近有好好努力吗？",
+    "index": 230
+  },
+  {
+    "key": "BW_messages_common_0068_0231",
+    "original": "[0100,0000]『えへへ！\nがんばってる？",
+    "translation": "[0100,0000]：嘿嘿！\n最近有好好努力吗？",
+    "index": 231
+  },
+  {
+    "key": "BW_messages_common_0068_0232",
+    "original": "ー",
+    "translation": "ー",
+    "index": 232
+  },
+  {
+    "key": "BW_messages_common_0068_0233",
+    "original": "ー",
+    "translation": "ー",
+    "index": 233
+  },
+  {
+    "key": "BW_messages_common_0068_0234",
+    "original": "ー",
+    "translation": "ー",
+    "index": 234
+  },
+  {
+    "key": "BW_messages_common_0068_0235",
+    "original": "ー",
+    "translation": "ー",
+    "index": 235
+  },
+  {
+    "key": "BW_messages_common_0068_0236",
+    "original": "ー",
+    "translation": "ー",
+    "index": 236
+  },
+  {
+    "key": "BW_messages_common_0068_0237",
+    "original": "ー",
+    "translation": "ー",
+    "index": 237
+  },
+  {
+    "key": "BW_messages_common_0068_0238",
+    "original": "ー",
+    "translation": "ー",
+    "index": 238
+  },
+  {
+    "key": "BW_messages_common_0068_0239",
+    "original": "ー",
+    "translation": "ー",
+    "index": 239
+  },
+  {
+    "key": "BW_messages_common_0068_0240",
+    "original": "[0100,0000]『いけっ　そこだ！\nがんばれ！　……\\f\nお！　ありがたい！\nたすけてくれるのか！？\\f\n「せんとう　ＨＰかいふくパワー」を\n[0100,0000]の　ポケモンに　つかった！\\f\n",
+    "translation": "[0100,0000]：上！就是那儿！\n加油！……\\f\n噢！谢谢！\n你是来帮我的吗？\\f\n为[0100,0000]的宝可梦使用了\n“战斗ＨＰ回复能量”！\\f\n",
+    "index": 240
+  },
+  {
+    "key": "BW_messages_common_0068_0241",
+    "original": "[0100,0000]『いけっ　そこよ！\nがんばって！　……\\f\nわ！　ありがとう！\nたすけてくれるの！？\\f\n「せんとう　ＨＰかいふくパワー」を\n[0100,0000]の　ポケモンに　つかった！\\f\n",
+    "translation": "[0100,0000]：上！就是那儿！\n加油！……\\f\n噢！谢谢！\n你是来帮我的吗？\\f\n为[0100,0000]的宝可梦使用了\n“战斗ＨＰ回复能量”！\\f\n",
+    "index": 241
+  },
+  {
+    "key": "BW_messages_common_0068_0242",
+    "original": "ー",
+    "translation": "ー",
+    "index": 242
+  },
+  {
+    "key": "BW_messages_common_0068_0243",
+    "original": "ー",
+    "translation": "ー",
+    "index": 243
+  },
+  {
+    "key": "BW_messages_common_0068_0244",
+    "original": "ー",
+    "translation": "ー",
+    "index": 244
+  },
+  {
+    "key": "BW_messages_common_0068_0245",
+    "original": "ー",
+    "translation": "ー",
+    "index": 245
+  },
+  {
+    "key": "BW_messages_common_0068_0246",
+    "original": "ー",
+    "translation": "ー",
+    "index": 246
+  },
+  {
+    "key": "BW_messages_common_0068_0247",
+    "original": "ー",
+    "translation": "ー",
+    "index": 247
+  },
+  {
+    "key": "BW_messages_common_0068_0248",
+    "original": "ー",
+    "translation": "ー",
+    "index": 248
+  },
+  {
+    "key": "BW_messages_common_0068_0249",
+    "original": "ー",
+    "translation": "ー",
+    "index": 249
+  },
+  {
+    "key": "BW_messages_common_0068_0250",
+    "original": "……　……　……\n……　……　……！！\\f\n[0100,0000]の　ポケモンは\nたいりょくが　かいふくした！\\f\n[0100,0000]『おお！\nありがとうな　たすかったぜ！",
+    "translation": "……　……　……\n……　……　……！！\\f\n[0100,0000]的宝可梦\n体力恢复了！\\f\n[0100,0000]：噢！\n谢谢！得救了！",
+    "index": 250
+  },
+  {
+    "key": "BW_messages_common_0068_0251",
+    "original": "……　……　……\n……　……　……！！\\f\n[0100,0000]の　ポケモンは\nたいりょくが　かいふくした！\\f\n[0100,0000]『やった！\nありがとうね　たすかったよ！",
+    "translation": "……　……　……\n……　……　……！！\\f\n[0100,0000]的宝可梦\n体力恢复了！\\f\n[0100,0000]：太好了！\n谢谢！得救了！",
+    "index": 251
+  },
+  {
+    "key": "BW_messages_common_0068_0252",
+    "original": "ー",
+    "translation": "ー",
+    "index": 252
+  },
+  {
+    "key": "BW_messages_common_0068_0253",
+    "original": "ー",
+    "translation": "ー",
+    "index": 253
+  },
+  {
+    "key": "BW_messages_common_0068_0254",
+    "original": "ー",
+    "translation": "ー",
+    "index": 254
+  },
+  {
+    "key": "BW_messages_common_0068_0255",
+    "original": "[0100,0000]『こんにちは！\nとつぜんで　びっくりした？\\r\nハイリンクから　あいにきたよ\\f\nもし　あぶなくなったら\nすぐ　たすけにいきます！\\f\n……おっと！\nだれかが　わたしを　よんでいる！\\r\nそれじゃあ　また！",
+    "translation": "[0100,0000]：你好！\n突然出现，吓了你一跳吧？\\r\n我是从连入来见你的。\\f\n如果你遇到危险，\n我会马上过来帮忙的！\\f\n……啊！\n有人在叫我！\\r\n再见！",
+    "index": 255
+  },
+  {
+    "key": "BW_messages_common_0068_0256",
+    "original": "[0100,0000]『こんにちは！\nとつぜんで　びっくりした？\\r\nハイリンクから　あいにきたよ\\f\nもし　あぶなくなったら\nすぐに　たすけにいきますね！\\f\n……やや！\nだれかが　わたしを　よんでるわ！\\r\nそれじゃあ　また！",
+    "translation": "[0100,0000]：你好！\n突然出现，吓了你一跳吧？\\r\n我是从连入来见你的。\\f\n如果你遇到危险，\n我会马上过来帮忙的！\\f\n……啊！\n有人在叫我！\\r\n再见！",
+    "index": 256
+  },
+  {
+    "key": "BW_messages_common_0068_0257",
+    "original": "ー",
+    "translation": "ー",
+    "index": 257
+  },
+  {
+    "key": "BW_messages_common_0068_0258",
+    "original": "ー",
+    "translation": "ー",
+    "index": 258
+  },
+  {
+    "key": "BW_messages_common_0068_0259",
+    "original": "ー",
+    "translation": "ー",
+    "index": 259
+  },
+  {
+    "key": "BW_messages_common_0068_0260",
+    "original": "[0100,0000]『やあ！\nこんにちは！\\f\nちかくに　いてくれると\nなんだか　たのもしいぜ！\\f\n……あれ？\nどこか　いっちゃうの？\\f\nなんだか　たいへんそうだね！\nまた　どこかで！",
+    "translation": "[0100,0000]：嗨！\n你好！\\f\n有你在身边，\n感觉真可靠啊！\\f\n……咦？\n你要去哪儿？\\f\n好像很忙的样子！\n有机会再见吧！",
+    "index": 260
+  },
+  {
+    "key": "BW_messages_common_0068_0261",
+    "original": "[0100,0000]『えへへ！\nこんにちは！\\f\nちかくに　いてくれると\nなんだが　ほっとするね！\\f\n……あれ？\nもう　どこか　いっちゃうの？\\f\nなんだか　たいへんそうですね\nまた　あいましょう！",
+    "translation": "[0100,0000]：嘿嘿！\n你好！\\f\n在你身边\n好像很有安全感！\\f\n……咦？\n你要去哪儿？\\f\n好像很忙的样子！\n有机会再见吧！",
+    "index": 261
+  },
+  {
+    "key": "BW_messages_common_0068_0262",
+    "original": "ー",
+    "translation": "ー",
+    "index": 262
+  },
+  {
+    "key": "BW_messages_common_0068_0263",
+    "original": "ー",
+    "translation": "ー",
+    "index": 263
+  },
+  {
+    "key": "BW_messages_common_0068_0264",
+    "original": "ー",
+    "translation": "ー",
+    "index": 264
+  },
+  {
+    "key": "BW_messages_common_0068_0265",
+    "original": "[0100,0000]『こんにちは！\nとつぜんで　びっくりした？\\r\nハイリンクから　あいにきたよ\\f\nもし　あぶなくなったら\nすぐに　たすけにいきます！\\f\nぜひ　あんしんして　ポケモンと\nたたかって　ください！",
+    "translation": "[0100,0000]：你好！\n突然出现，吓了你一跳吧？\\r\n我是从连入来见你的。\\f\n如果你遇到危险，\n我会马上过来帮忙的！\\f\n请放心和宝可梦\n对战吧！",
+    "index": 265
+  },
+  {
+    "key": "BW_messages_common_0068_0266",
+    "original": "[0100,0000]『こんにちは！\nとつぜんで　びっくりした？\\r\nハイリンクから　あいにきたよ\\f\nもし　あぶなくなったら\nすぐに　たすけにいきますね！\\f\nぜひ　あんしんして　ポケモンと\nたたかって　くださいませ！",
+    "translation": "[0100,0000]：你好！\n突然出现，吓了你一跳吧？\\r\n我是从连入来见你的。\\f\n如果你遇到危险，\n我会马上过来帮忙的！\\f\n请放心和宝可梦\n对战吧！",
+    "index": 266
+  },
+  {
+    "key": "BW_messages_common_0068_0267",
+    "original": "ー",
+    "translation": "ー",
+    "index": 267
+  },
+  {
+    "key": "BW_messages_common_0068_0268",
+    "original": "ー",
+    "translation": "ー",
+    "index": 268
+  },
+  {
+    "key": "BW_messages_common_0068_0269",
+    "original": "ー",
+    "translation": "ー",
+    "index": 269
+  },
+  {
+    "key": "BW_messages_common_0068_0270",
+    "original": "[0100,0000]『あ！\nこんにちは！\\f\nちかくに　いてくれると\nなんだか　たのもしいぜ！",
+    "translation": "[0100,0000]：啊！\n你好！\\f\n有你在身边，\n感觉真可靠啊！",
+    "index": 270
+  },
+  {
+    "key": "BW_messages_common_0068_0271",
+    "original": "[0100,0000]『えへへ！\nこんにちは！\\f\nちかくに　いてくれると\nなんだが　ほっとするね！",
+    "translation": "[0100,0000]：嘿嘿！\n你好！\\f\n在你身边\n好像很有安全感！",
+    "index": 271
+  },
+  {
+    "key": "BW_messages_common_0068_0272",
+    "original": "ー",
+    "translation": "ー",
+    "index": 272
+  },
+  {
+    "key": "BW_messages_common_0068_0273",
+    "original": "ー",
+    "translation": "ー",
+    "index": 273
+  },
+  {
+    "key": "BW_messages_common_0068_0274",
+    "original": "ー",
+    "translation": "ー",
+    "index": 274
+  },
+  {
+    "key": "BW_messages_common_0068_0275",
+    "original": "[0100,0000]『やあ！\nがんばってるかい？",
+    "translation": "[0100,0000]：嗨！\n最近有好好努力吗？",
+    "index": 275
+  },
+  {
+    "key": "BW_messages_common_0068_0276",
+    "original": "[0100,0000]『えへへ！\nがんばってる？",
+    "translation": "[0100,0000]：嘿嘿！\n最近有好好努力吗？",
+    "index": 276
+  },
+  {
+    "key": "BW_messages_common_0068_0277",
+    "original": "ー",
+    "translation": "ー",
+    "index": 277
+  },
+  {
+    "key": "BW_messages_common_0068_0278",
+    "original": "ー",
+    "translation": "ー",
+    "index": 278
+  },
+  {
+    "key": "BW_messages_common_0068_0279",
+    "original": "ー",
+    "translation": "ー",
+    "index": 279
+  },
+  {
+    "key": "BW_messages_common_0068_0280",
+    "original": "[0100,0000]『やあ！\nがんばってるかい？",
+    "translation": "[0100,0000]：嗨！\n最近有好好努力吗？",
+    "index": 280
+  },
+  {
+    "key": "BW_messages_common_0068_0281",
+    "original": "[0100,0000]『えへへ！\nがんばってる？",
+    "translation": "[0100,0000]：嘿嘿！\n最近有好好努力吗？",
+    "index": 281
+  },
+  {
+    "key": "BW_messages_common_0068_0282",
+    "original": "キュン！\nキューン！\\r\nなにかを　さがしてるみたい",
+    "translation": "啾！\n啾！\\r\n他好像在找什么东西。",
+    "index": 282
+  },
+  {
+    "key": "BW_messages_common_0068_0283",
+    "original": "ギャオ！\nギャオギャオ！\\r\nなにかを　さがしてるみたい",
+    "translation": "嗷！\n嗷嗷！\\r\n他好像在找什么东西。",
+    "index": 283
+  },
+  {
+    "key": "BW_messages_common_0068_0284",
+    "original": "……！\n……　……！\\r\nなにかを　さがしてるみたい",
+    "translation": "……！\n……　……！\\r\n他好像在找什么东西。",
+    "index": 284
+  },
+  {
+    "key": "BW_messages_common_0068_0285",
+    "original": "[0100,0000]『うわあ！\nみつかっちゃった！\\r\nに　にげろ！",
+    "translation": "[0100,0000]：哇！\n被发现了！\\r\n快、快逃！",
+    "index": 285
+  },
+  {
+    "key": "BW_messages_common_0068_0286",
+    "original": "[0100,0000]『うわあ！\nみつかっちゃった！\\r\nに　にげろ！",
+    "translation": "[0100,0000]：哇！\n被发现了！\\r\n快、快逃！",
+    "index": 286
+  },
+  {
+    "key": "BW_messages_common_0068_0287",
+    "original": "キュン！\nキューン！\\r\nポケモンを　つかまえた！\\f\n……びっくりしたのか\nにげだして　しまった",
+    "translation": "啾！\n啾！\\r\n捉到了宝可梦！\\f\n……被吓到了吗？\n逃走了。",
+    "index": 287
+  },
+  {
+    "key": "BW_messages_common_0068_0288",
+    "original": "ギャオ！\nギャオギャオ！\\r\nあいてを　つかまえた！\\f\n……びっくりしたのか\nにげだして　しまった",
+    "translation": "嗷！\n嗷嗷！\\r\n捉住了对方！\\f\n……被吓到了吗？\n逃走了。",
+    "index": 288
+  },
+  {
+    "key": "BW_messages_common_0068_0289",
+    "original": "……！\n……　……！\\r\nあいてを　つかまえた！\\f\n……びっくりしたのか\nにげだして　しまった",
+    "translation": "……！\n……　……！\\r\n捉住了对方！\\f\n……被吓到了吗？\n逃走了。",
+    "index": 289
+  },
+  {
+    "key": "BW_messages_common_0068_0290",
+    "original": "[0100,0000]『ん？\nこんなところに　ポケモンが！\\r\nめずらしいなぁ！\\r\nなんか　さがしてるの？",
+    "translation": "[0100,0000]：嗯？\n这种地方竟然会有宝可梦，\\r\n真是少见啊！\\r\n你在找什么东西吗？",
+    "index": 290
+  },
+  {
+    "key": "BW_messages_common_0068_0291",
+    "original": "[0100,0000]『わ？\nこんなところに　ポケモン！\\r\nめずらしいなぁ！\\r\nなんか　さがしてるのかな？",
+    "translation": "[0100,0000]：啊？\n这种地方竟然会有宝可梦，\\r\n真是少见啊！\\r\n他在找什么东西吗？",
+    "index": 291
+  },
+  {
+    "key": "BW_messages_common_0068_0292",
+    "original": "キュン！\nキューン！\\r\nポケモンを　つかまえた！\\f\n……びっくりしたのか\nにげだして　しまった",
+    "translation": "啾！\n啾！\\r\n捉到了宝可梦！\\f\n……被吓到了吗？\n逃走了。",
+    "index": 292
+  },
+  {
+    "key": "BW_messages_common_0068_0293",
+    "original": "ギャオ！\nギャオギャオ！\\r\nポケモンを　つかまえた！\\f\n……びっくりしたのか\nにげだして　しまった",
+    "translation": "嗷！\n嗷嗷！\\r\n捉到了宝可梦！\\f\n……被吓到了吗？\n逃走了。",
+    "index": 293
+  },
+  {
+    "key": "BW_messages_common_0068_0294",
+    "original": "……！\n……　……！\\r\nポケモンを　つかまえた！\\f\n……びっくりしたのか\nにげだして　しまった",
+    "translation": "……！\n……　……！\\r\n捉到了宝可梦！\\f\n……被吓到了吗？\n逃走了。",
+    "index": 294
+  },
+  {
+    "key": "BW_messages_common_0068_0295",
+    "original": "[0100,0000]『うわあ！\nつかまっちゃった！\\r\nに　にげろ！",
+    "translation": "[0100,0000]：哇！\n被抓到了！\\r\n快、快逃！",
+    "index": 295
+  },
+  {
+    "key": "BW_messages_common_0068_0296",
+    "original": "[0100,0000]『うわあ！\nつかまっちゃった！\\r\nに　にげろ！",
+    "translation": "[0100,0000]：哇！\n被抓到了！\\r\n快、快逃！",
+    "index": 296
+  },
+  {
+    "key": "BW_messages_common_0068_0297",
+    "original": "キュン！\nキューン！\\r\nあいてに　つかまってしまった！",
+    "translation": "啾！\n啾！\\r\n被对方抓到了！",
+    "index": 297
+  },
+  {
+    "key": "BW_messages_common_0068_0298",
+    "original": "ギャオ！\nギャオギャオ！\\r\nあいてに　つかまってしまった！",
+    "translation": "嗷！\n嗷嗷！\\r\n被对方抓到了！",
+    "index": 298
+  },
+  {
+    "key": "BW_messages_common_0068_0299",
+    "original": "……！\n……　……！\\r\nあいてに　つかまってしまった！",
+    "translation": "……！\n……　……！\\r\n被对方抓到了！",
+    "index": 299
+  },
+  {
+    "key": "BW_messages_common_0068_0300",
+    "original": "[0100,0000]『あはは！\nつかまえちゃったぜ！\\r\nあ！　にげないでよ！",
+    "translation": "[0100,0000]：哈哈！\n捉住了！\\r\n啊！别跑！",
+    "index": 300
+  },
+  {
+    "key": "BW_messages_common_0068_0301",
+    "original": "[0100,0000]『えへへ！\nつかまえちゃった！\\r\nあ！　にげないで！",
+    "translation": "[0100,0000]：嘿嘿！\n捉住了！\\r\n啊！别跑！",
+    "index": 301
+  },
+  {
+    "key": "BW_messages_common_0068_0302",
+    "original": "ー",
+    "translation": "ー",
+    "index": 302
+  },
+  {
+    "key": "BW_messages_common_0068_0303",
+    "original": "ー",
+    "translation": "ー",
+    "index": 303
+  },
+  {
+    "key": "BW_messages_common_0068_0304",
+    "original": "ー",
+    "translation": "ー",
+    "index": 304
+  },
+  {
+    "key": "BW_messages_common_0068_0305",
+    "original": "ー",
+    "translation": "ー",
+    "index": 305
+  },
+  {
+    "key": "BW_messages_common_0068_0306",
+    "original": "ー",
+    "translation": "ー",
+    "index": 306
+  },
+  {
+    "key": "BW_messages_common_0068_0307",
+    "original": "もくてきちに　たどりついた！\\f\n……　……　……\n……ガサガサッ！\\f\n[0100,0000]は\nもってきた　[0109,0001]を\\r\nみつけたひとが　びっくりするように\\r\nメモと　いっしょに　かくした！",
+    "translation": "到达了目的地！\\f\n……　……　……\n……沙沙沙！\\f\n[0100,0000]把带来的\n[0109,0001]与便签一起藏好了！\\r\n希望能让发现的人\\r\n大吃一惊！",
+    "index": 307
+  },
+  {
+    "key": "BW_messages_common_0068_0308",
+    "original": "もくてきちに　たどりついた！\\f\n……　……　……\n……ガサガサッ！\\f\n[0100,0000]は\nもってきた　[0109,0001]を\\r\nみつけたひとが　びっくりするように\\r\nメモと　いっしょに　かくした！",
+    "translation": "到达了目的地！\\f\n……　……　……\n……沙沙沙！\\f\n[0100,0000]把带来的\n[0109,0001]与便签一起藏好了！\\r\n希望能让发现的人\\r\n大吃一惊！",
+    "index": 308
+  },
+  {
+    "key": "BW_messages_common_0068_0309",
+    "original": "もくてきちに　たどりついた！\\f\n……　……　……\n……ガサガサッ！\\f\n[0100,0000]は\nもってきた　[0109,0001]を\\r\nみつけたひとが　びっくりするように\\r\nメモと　いっしょに　かくした！",
+    "translation": "到达了目的地！\\f\n……　……　……\n……沙沙沙！\\f\n[0100,0000]把带来的\n[0109,0001]与便签一起藏好了！\\r\n希望能让发现的人\\r\n大吃一惊！",
+    "index": 309
+  },
+  {
+    "key": "BW_messages_common_0068_0310",
+    "original": "もくてきちに　たどりついた！\\f\n……　……　……\n……ガサガサッ！\\f\n[0100,0000]は\nもってきた　[0109,0001]を\\r\nみつけたひとが　びっくりするように\\r\nメモと　いっしょに　かくした！",
+    "translation": "到达了目的地！\\f\n……　……　……\n……沙沙沙！\\f\n[0100,0000]把带来的\n[0109,0001]与便签一起藏好了！\\r\n希望能让发现的人\\r\n大吃一惊！",
+    "index": 310
+  },
+  {
+    "key": "BW_messages_common_0068_0311",
+    "original": "もくてきちに　たどりついた！\\f\n……　……　……\n……ガサガサッ！\\f\n[0100,0000]は\nもってきた　[0109,0001]を\\r\nみつけたひとが　びっくりするように\\r\nメモと　いっしょに　かくした！",
+    "translation": "到达了目的地！\\f\n……　……　……\n……沙沙沙！\\f\n[0100,0000]把带来的\n[0109,0001]与便签一起藏好了！\\r\n希望能让发现的人\\r\n大吃一惊！",
+    "index": 311
+  },
+  {
+    "key": "BW_messages_common_0068_0312",
+    "original": "ー",
+    "translation": "ー",
+    "index": 312
+  },
+  {
+    "key": "BW_messages_common_0068_0313",
+    "original": "ー",
+    "translation": "ー",
+    "index": 313
+  },
+  {
+    "key": "BW_messages_common_0068_0314",
+    "original": "ー",
+    "translation": "ー",
+    "index": 314
+  },
+  {
+    "key": "BW_messages_common_0068_0315",
+    "original": "[0100,0000]『こんにちは！\nとつぜんで　びっくりした？\\r\nハイリンクから　あいにきたよ\\f\nさて！　とつぜんですが\nたびのとちゅうの　ブレイクタイム！\\f\n……ただいま　ですね\nフレンドリィショップ　キャンペーンで\\r\n[0109,0001]を！\\r\nなんと！\\f\n",
+    "translation": "[0100,0000]：你好！\n突然出现，吓了你一跳吧？\\r\n我是从连入来见你的。\\f\n虽然很突然，\n旅途中的休息时间到了！\\f\n……现在友好商店\n正在举办活动，\\r\n[0109,0001]！\\r\n竟然只要！\\f\n",
+    "index": 315
+  },
+  {
+    "key": "BW_messages_common_0068_0316",
+    "original": "とくべつかかく　[0204,0002]円で！\nはんばい　しております！\\f\nこんな　チャンス\nめったに　ありません！\\f\n[0109,0001]を\n[0204,0002]円で　いかがでしょうか？",
+    "translation": "特价$[0204,0002]！\n就能买到！\\f\n这种机会\n极其罕有！\\f\n[0109,0001]只要\n$[0204,0002]！您要买吗？",
+    "index": 316
+  },
+  {
+    "key": "BW_messages_common_0068_0317",
+    "original": "[0100,0000]『こんにちは！\nとつぜんで　びっくりした？\\r\nハイリンクから　あいにきたよ\\f\nさて！　とつぜんですが\nたびのとちゅうの　ブレイクタイム！\\f\nいま　フレンドリィショップ\nキャンペーンを　やってて　ですね\\r\n[0109,0001]を！\\r\nなんとー！\\f\n",
+    "translation": "[0100,0000]：你好！\n我来得突然，吓了你一跳吧？\\r\n我是从连入来见你的。\\f\n虽然很突然，\n旅途中的休息时间到了！\\f\n……现在友好商店\n正在举办活动，\\r\n[0109,0001]！\\r\n竟然只要！\\f\n",
+    "index": 317
+  },
+  {
+    "key": "BW_messages_common_0068_0318",
+    "original": "とくべつかかく　[0204,0002]円で！\nはんばい　しております！\\f\nこんな　チャンス\nめったに　ありませんよ！\\f\n[0109,0001]を\n[0204,0002]円で　いかがでしょうか？",
+    "translation": "特价$[0204,0002]！\n就能买到！\\f\n这种机会\n极其罕有！\\f\n[0109,0001]只要\n$[0204,0002]！您要买吗？",
+    "index": 318
+  },
+  {
+    "key": "BW_messages_common_0068_0319",
+    "original": "ー",
+    "translation": "ー",
+    "index": 319
+  },
+  {
+    "key": "BW_messages_common_0068_0320",
+    "original": "ー",
+    "translation": "ー",
+    "index": 320
+  },
+  {
+    "key": "BW_messages_common_0068_0321",
+    "original": "ー",
+    "translation": "ー",
+    "index": 321
+  },
+  {
+    "key": "BW_messages_common_0068_0322",
+    "original": "[0100,0000]『こんにちは！\\f\nえ！？　なに？\n[0109,0001]を　[0204,0002]円で\\r\nうってくれるの？\\f\nどうしようかな？\nうーん……",
+    "translation": "[0100,0000]：你好！\\f\n哎？什么？\n要把[0109,0001]以$[0204,0002]\\r\n卖给我吗？\\f\n怎么办呢？\n唔……",
+    "index": 322
+  },
+  {
+    "key": "BW_messages_common_0068_0323",
+    "original": "[0100,0000]『こんにちは！\\f\nえ！？　なに？\n[0109,0001]を　[0204,0002]円で\\r\nうってくれるの？\\f\nどうしよう？\nうーん……",
+    "translation": "[0100,0000]：你好！\\f\n哎？什么？\n把[0109,0001]以[0204,0002]元\\r\n卖给我吗？\\f\n怎么办呢？\n唔……",
+    "index": 323
+  },
+  {
+    "key": "BW_messages_common_0068_0324",
+    "original": "ー",
+    "translation": "ー",
+    "index": 324
+  },
+  {
+    "key": "BW_messages_common_0068_0325",
+    "original": "ー",
+    "translation": "ー",
+    "index": 325
+  },
+  {
+    "key": "BW_messages_common_0068_0326",
+    "original": "ー",
+    "translation": "ー",
+    "index": 326
+  },
+  {
+    "key": "BW_messages_common_0068_0327",
+    "original": "ありがとうございます！　では\n[0109,0001]を　おわたしします！\\f\n[0100,0003]は　[0109,0001]を\nてにいれた！\\f\nそれではまた　たびのどこかで\nおあいしましょう！",
+    "translation": "谢谢！请收下\n[0109,0001]！\\f\n[0100,0003]得到了\n[0109,0001]！\\f\n期望我们在旅途中\n能再次相逢！",
+    "index": 327
+  },
+  {
+    "key": "BW_messages_common_0068_0328",
+    "original": "ありがとうございます！　では\n[0109,0001]を　おわたしします！\\f\n[0100,0003]は　[0109,0001]を\nてにいれた！\\f\nそれではまた　たびのどこかで\nおあいしましょう！",
+    "translation": "谢谢！请收下\n[0109,0001]！\\f\n[0100,0003]得到了\n[0109,0001]！\\f\n期望我们在旅途中\n能再次相逢！",
+    "index": 328
+  },
+  {
+    "key": "BW_messages_common_0068_0329",
+    "original": "ー",
+    "translation": "ー",
+    "index": 329
+  },
+  {
+    "key": "BW_messages_common_0068_0330",
+    "original": "ー",
+    "translation": "ー",
+    "index": 330
+  },
+  {
+    "key": "BW_messages_common_0068_0331",
+    "original": "ー",
+    "translation": "ー",
+    "index": 331
+  },
+  {
+    "key": "BW_messages_common_0068_0332",
+    "original": "きめた！\n[0109,0001]を　１つください！\\f\n[0100,0000]は　[0109,0001]を\nてにいれた！\\f\n[0100,0000]『おおー！\nなんだか　とくしちゃったぜ！\\r\nありがとうな！",
+    "translation": "决定了！\n请给我１个[0109,0001]！\\f\n[0100,0000]得到了\n[0109,0001]！\\f\n[0100,0000]：噢噢！\n赚到了！\\r\n谢谢！",
+    "index": 332
+  },
+  {
+    "key": "BW_messages_common_0068_0333",
+    "original": "よーし！\n[0109,0001]を　１つください！\\f\n[0100,0000]は　[0109,0001]を\nてにいれた！\\f\n[0100,0000]『やったー！\nなんだか　とくしちゃった　きぶん！\\r\nありがとうね！",
+    "translation": "好嘞！\n请给我１个[0109,0001]！\\f\n[0100,0000]得到了\n[0109,0001]！\\f\n[0100,0000]：真棒！\n好像赚到了！\\r\n谢谢！",
+    "index": 333
+  },
+  {
+    "key": "BW_messages_common_0068_0334",
+    "original": "ー",
+    "translation": "ー",
+    "index": 334
+  },
+  {
+    "key": "BW_messages_common_0068_0335",
+    "original": "ー",
+    "translation": "ー",
+    "index": 335
+  },
+  {
+    "key": "BW_messages_common_0068_0336",
+    "original": "ー",
+    "translation": "ー",
+    "index": 336
+  },
+  {
+    "key": "BW_messages_common_0068_0337",
+    "original": "そうですか！\nわかりました！\\f\nそれではまた　たびのどこかで\nおあいしましょう！",
+    "translation": "这样啊！\n我知道了！\\f\n期待我们在旅途中\n再次相逢！",
+    "index": 337
+  },
+  {
+    "key": "BW_messages_common_0068_0338",
+    "original": "そうですか！\nわかりました！\\f\nそれではまた　たびのどこかで\nおあいしましょう！",
+    "translation": "这样啊！\n我知道了！\\f\n期待我们在旅途中\n再次相逢！",
+    "index": 338
+  },
+  {
+    "key": "BW_messages_common_0068_0339",
+    "original": "ー",
+    "translation": "ー",
+    "index": 339
+  },
+  {
+    "key": "BW_messages_common_0068_0340",
+    "original": "ー",
+    "translation": "ー",
+    "index": 340
+  },
+  {
+    "key": "BW_messages_common_0068_0341",
+    "original": "ー",
+    "translation": "ー",
+    "index": 341
+  },
+  {
+    "key": "BW_messages_common_0068_0342",
+    "original": "うーん……\nやっぱり　かうのは　やめようかな？\\f\nごめんね　またこんど\nいいものがあったら　おしえてくれよ！",
+    "translation": "唔……\n我还是不买了。\\f\n抱歉，下次如果还有好东西，\n一定要告诉我啊！",
+    "index": 342
+  },
+  {
+    "key": "BW_messages_common_0068_0343",
+    "original": "えーと……\nやっぱり　かうのは　やめとこうかな？\\f\nごめんなさい　またこんど\nいいものがあったら　おしえてね！",
+    "translation": "唔……\n我还是不买了。\\f\n抱歉，下次如果还有好东西，\n一定要告诉我啊！",
+    "index": 343
+  },
+  {
+    "key": "BW_messages_common_0068_0344",
+    "original": "ー",
+    "translation": "ー",
+    "index": 344
+  },
+  {
+    "key": "BW_messages_common_0068_0345",
+    "original": "ー",
+    "translation": "ー",
+    "index": 345
+  },
+  {
+    "key": "BW_messages_common_0068_0346",
+    "original": "ー",
+    "translation": "ー",
+    "index": 346
+  },
+  {
+    "key": "BW_messages_common_0068_0347",
+    "original": "……あれ？\nおかねが　たりないみたいですね\\r\nまた　こんど　ということで！\\f\nそれではまた　たびのどこかで\nおあいしましょう！",
+    "translation": "……咦？\n您的现金不够啊。\\r\n请下次再来吧！\\f\n期望我们在旅途中\n能再次相逢！",
+    "index": 347
+  },
+  {
+    "key": "BW_messages_common_0068_0348",
+    "original": "……あれれ？\nおかねが　たりないみたいですね\\r\nまた　こんど　ということで！\\f\nそれではまた　たびのどこかで\nおあいしましょう！",
+    "translation": "……咦？\n您的现金不够啊。\\r\n请下次再来吧！\\f\n期望我们在旅途中\n能再次相逢！",
+    "index": 348
+  },
+  {
+    "key": "BW_messages_common_0068_0349",
+    "original": "ー",
+    "translation": "ー",
+    "index": 349
+  },
+  {
+    "key": "BW_messages_common_0068_0350",
+    "original": "ー",
+    "translation": "ー",
+    "index": 350
+  },
+  {
+    "key": "BW_messages_common_0068_0351",
+    "original": "ー",
+    "translation": "ー",
+    "index": 351
+  },
+  {
+    "key": "BW_messages_common_0068_0352",
+    "original": "あ！　ごめん……\nいま　かおうと　おもったんだけど\\r\nおかねが　たりなかった……\\f\nこんど　かうから\nまた　きてくれよ！",
+    "translation": "啊！抱歉……\n本想现在就买，\\r\n可是手中的现金不够……\\f\n下次我会买的，\n一定要再来啊！",
+    "index": 352
+  },
+  {
+    "key": "BW_messages_common_0068_0353",
+    "original": "あ！　ごめんなさい……\nいま　かおうと　おもったんだけど\\r\nおかねが　たりなかったよ……\\f\nまたこんど　かうので\nぜったいに　きてください！",
+    "translation": "啊！抱歉……\n本想现在就买，\\r\n可是手中的现金不够……\\f\n下次我会买的，\n一定要再来啊！",
+    "index": 353
+  },
+  {
+    "key": "BW_messages_common_0068_0354",
+    "original": "ー",
+    "translation": "ー",
+    "index": 354
+  },
+  {
+    "key": "BW_messages_common_0068_0355",
+    "original": "ー",
+    "translation": "ー",
+    "index": 355
+  },
+  {
+    "key": "BW_messages_common_0068_0356",
+    "original": "ー",
+    "translation": "ー",
+    "index": 356
+  },
+  {
+    "key": "BW_messages_common_0068_0357",
+    "original": "……あれ？\nバッグが　いっぱい　みたいですね\\r\nまた　こんど　ということで！\\f\nそれではまた　たびのどこかで\nおあいしましょう！",
+    "translation": "……咦？\n您的包包已经满了。\\r\n请下次再来吧！\\f\n期望我们在旅途中\n能再次相逢！",
+    "index": 357
+  },
+  {
+    "key": "BW_messages_common_0068_0358",
+    "original": "……あれれ？\nおかねが　たりないみたいですね\\r\nまた　こんど　ということで！\\f\nそれではまた　たびのどこかで\nおあいしましょう！",
+    "translation": "……咦？\n您的现金不够啊。\\r\n请下次再来吧！\\f\n期望我们在旅途中\n能再次相逢！",
+    "index": 358
+  },
+  {
+    "key": "BW_messages_common_0068_0359",
+    "original": "ー",
+    "translation": "ー",
+    "index": 359
+  },
+  {
+    "key": "BW_messages_common_0068_0360",
+    "original": "ー",
+    "translation": "ー",
+    "index": 360
+  },
+  {
+    "key": "BW_messages_common_0068_0361",
+    "original": "ー",
+    "translation": "ー",
+    "index": 361
+  },
+  {
+    "key": "BW_messages_common_0068_0362",
+    "original": "あ！　ごめん……\nいま　かおうと　おもったんだけど\\r\nもう　バッグが　いっぱいだった……\\f\nまたこんど　べつのものを\nうりにきてくれよ！",
+    "translation": "啊！抱歉……\n本想现在就买，\\r\n但是包包已经满了……\\f\n下次再有别的好东西，\n请来找我吧！",
+    "index": 362
+  },
+  {
+    "key": "BW_messages_common_0068_0363",
+    "original": "あ！　ごめんなさい……\nいま　かおうと　おもったんだけど\\r\nもう　バッグが　いっぱいだったよ……\\f\nもっと　いいものが　あったら\nこんどこそ　かいたいです！",
+    "translation": "啊！抱歉……\n本想现在就买，\\r\n但是包包已经满了……\\f\n如果有更好的东西，\n下次我一定会买的！",
+    "index": 363
+  },
+  {
+    "key": "BW_messages_common_0068_0364",
+    "original": "ー",
+    "translation": "ー",
+    "index": 364
+  },
+  {
+    "key": "BW_messages_common_0068_0365",
+    "original": "ー",
+    "translation": "ー",
+    "index": 365
+  },
+  {
+    "key": "BW_messages_common_0068_0366",
+    "original": "ー",
+    "translation": "ー",
+    "index": 366
+  },
+  {
+    "key": "BW_messages_common_0068_0367",
+    "original": "[0100,0000]『やあ！\nがんばってるかい？",
+    "translation": "[0100,0000]：嗨！\n最近有好好努力吗？",
+    "index": 367
+  },
+  {
+    "key": "BW_messages_common_0068_0368",
+    "original": "[0100,0000]『えへへ！\nがんばってる？",
+    "translation": "[0100,0000]：嘿嘿！\n最近有好好努力吗？",
+    "index": 368
+  },
+  {
+    "key": "BW_messages_common_0068_0369",
+    "original": "ー",
+    "translation": "ー",
+    "index": 369
+  },
+  {
+    "key": "BW_messages_common_0068_0370",
+    "original": "ー",
+    "translation": "ー",
+    "index": 370
+  },
+  {
+    "key": "BW_messages_common_0068_0371",
+    "original": "ー",
+    "translation": "ー",
+    "index": 371
+  },
+  {
+    "key": "BW_messages_common_0068_0372",
+    "original": "[0100,0000]『やあ！\nがんばってるかい？",
+    "translation": "[0100,0000]：嗨！\n最近有好好努力吗？",
+    "index": 372
+  },
+  {
+    "key": "BW_messages_common_0068_0373",
+    "original": "[0100,0000]『えへへ！\nがんばってる？",
+    "translation": "[0100,0000]：嘿嘿！\n最近有好好努力吗？",
+    "index": 373
+  }
+]

@@ -1,0 +1,4016 @@
+[
+  {
+    "key": "BW_messages_common_0080_0000",
+    "original": "ふしぎな　おくりもの　へ　ようこそ！",
+    "translation": "欢迎来到神秘礼物！",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0080_0001",
+    "original": "おくりものの　うけとりかたを\nえらんで　ください",
+    "translation": "请选择礼物的接收方法。",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0080_0002",
+    "original": "ＤＳワイヤレスつうしん　を\nかいし　します",
+    "translation": "开始进行ＤＳ无线连接。",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0080_0003",
+    "original": "おくりものを　さがしています\nしばらく　おまち　ください……",
+    "translation": "正在搜寻礼物……\n请稍等片刻。",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0080_0004",
+    "original": "この　おくりものを\nじゅしん　しますか？",
+    "translation": "要接收这个\n礼物吗？",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0080_0005",
+    "original": "ほかの　おくりものを　さがしますか？",
+    "translation": "要搜索其他的礼物吗？",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0080_0006",
+    "original": "もうしこみを　しました\nしばらく　おまち　ください……",
+    "translation": "已发出申请……\n请稍等片刻。",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0080_0007",
+    "original": "おくりものを　じゅしんちゅう　です\nでんげんを　きらないで　ください……",
+    "translation": "正在接收礼物……\n请勿切断电源。",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0080_0008",
+    "original": "おくりものを　うけとりました！\\f\nフレンドリィ　ショップ　で\nはいたついん　から　うけとってね！",
+    "translation": "收下了礼物！\\f\n去友好商店的快递员\n拿取吧！",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0080_0009",
+    "original": "この　おくりものは\nほかの　ひとからの　おすそわけ　です\\f\nこの　おくりものを　うけとっても\nともだちに　くばることは　できません\\f\nこの　おくりものを\nうけとりますか？",
+    "translation": "这个礼物是\n从别人那里转移过来的。\\f\n即使收下了礼物，\n也是不能再送给朋友的。\\f\n要接收这个礼物吗？",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0080_0010",
+    "original": "ふしぎなカードが\n１まいも　ありません",
+    "translation": "神秘卡片\n１张也没有。",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0080_0011",
+    "original": "ポケモンレンジャー\nマナフィのタマゴ　じゅしん",
+    "translation": "宝可梦巡护员\n玛纳霏的蛋连接。",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0080_0012",
+    "original": "おくりものを　うけとる",
+    "translation": "接收礼物",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0080_0013",
+    "original": "カードを　みる",
+    "translation": "查看卡片",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0080_0014",
+    "original": "やめる",
+    "translation": "退出",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0080_0015",
+    "original": "ともだちから　うけとる",
+    "translation": "从朋友那接收",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0080_0016",
+    "original": "Ｗｉ－Ｆｉで　うけとる",
+    "translation": "通过Ｗｉ－Ｆｉ接收",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0080_0017",
+    "original": "もどる",
+    "translation": "返回",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0080_0018",
+    "original": "はい",
+    "translation": "是",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0080_0019",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0080_0020",
+    "original": "ワイヤレスで　うけとる",
+    "translation": "通过无线接收",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0080_0021",
+    "original": "はいたついんが　もっている\nおくりものが　いっぱい　です！\\f\nフレンドリィショップに　いって\nおくりもの　を　うけとって　ください",
+    "translation": "快递员持有很多礼物哦！\\f\n去友好商店那里\n接收礼物吧。",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0080_0022",
+    "original": "この　おくりもの　は\nいちど　うけとったことが　あるので\\r\nうけとることが　できません！",
+    "translation": "因为已经接收过这个礼物\n一次了。\\r\n不能接收！",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0080_0023",
+    "original": "おくりものが\nみつかりません　でした",
+    "translation": "找不到礼物了",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0080_0024",
+    "original": "もうしこみが　きょひ　されました",
+    "translation": "申请被拒绝了。",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_common_0080_0025",
+    "original": "ふしぎなカードが　いっぱい　です！\\f\nおくりものを\nうけとることが　できません！",
+    "translation": "神秘卡片已经满了！\\f\n不能再接收礼物了！",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_common_0080_0026",
+    "original": "おくりものを　うけとるのに\nしっぱい　しました\\f\nＡボタンを　おすと\nタイトルに　もどります",
+    "translation": "接收礼物失败了。\\f\n按Ａ键可返回菜单。",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_common_0080_0027",
+    "original": "おくりものを　みつけましたが\nこの　バージョンでは\\r\nうけとることが　できません\\r\nＡボタンで　メニューに　もどります",
+    "translation": "发现了礼物，\n但是这个版本不能\\r\n接收。\\r\n按Ａ键返回菜单。",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_common_0080_0028",
+    "original": "おすそわけ　してくれる　ひと　との\nつうしんが　せつだん　されました",
+    "translation": "和送你礼物的人之间的\n连接切断了。",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_common_0080_0029",
+    "original": "ポケモンレンジャーと\nせつぞく　しています",
+    "translation": "正在连接\n宝可梦巡护员。",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_common_0080_0030",
+    "original": "Ａボタンを　おして　ください",
+    "translation": "请按Ａ键。",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_common_0080_0031",
+    "original": "レポートを　かいています\nしばらく　おまち　ください",
+    "translation": "正在写入记录……\n请稍等片刻。",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_common_0080_0032",
+    "original": "タマゴを　てんそうちゅう　です",
+    "translation": "正在转送蛋。",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_common_0080_0033",
+    "original": "タマゴの　じゅしんに\nしっぱい　しました",
+    "translation": "蛋的接收\n失败了。",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_common_0080_0034",
+    "original": "ポケモンレンジャーの　がめんを\nタッチしてください",
+    "translation": "请点击宝可梦巡护员的画面。",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_common_0080_0035",
+    "original": "ポケモンレンジャーの\nじゅんび　まち　です",
+    "translation": "正在等待宝可梦巡护员的准备。",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_common_0080_0036",
+    "original": "ふしぎなカード",
+    "translation": "神秘卡片",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_common_0080_0037",
+    "original": "フレンドリィショップ　に　いる\nはいたついん　から　うけとってね",
+    "translation": "从友好商店的\n快递员那里接收啊。",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_common_0080_0038",
+    "original": "この　おくりものは\nすでに　うけとりました",
+    "translation": "这赠品已经收下了。",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_common_0080_0039",
+    "original": "この　カードには\nおくりものが　ありません",
+    "translation": "这卡片没有礼物。",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_common_0080_0040",
+    "original": "もらったひづけ",
+    "translation": "获得日期",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_common_0080_0041",
+    "original": "この　おくりものは　[0134,0000]かい\nともだちに　くばることが　できます",
+    "translation": "这赠品可以送[0134,0000]次给朋友。",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_common_0080_0042",
+    "original": "せつめいを　よむ",
+    "translation": "阅读说明",
+    "index": 42
+  },
+  {
+    "key": "BW_messages_common_0080_0043",
+    "original": "おすそわけ",
+    "translation": "赠出",
+    "index": 43
+  },
+  {
+    "key": "BW_messages_common_0080_0044",
+    "original": "すてる",
+    "translation": "丢弃",
+    "index": 44
+  },
+  {
+    "key": "BW_messages_common_0080_0045",
+    "original": "やめる",
+    "translation": "退出",
+    "index": 45
+  },
+  {
+    "key": "BW_messages_common_0080_0046",
+    "original": "おすそわけを　しますか？",
+    "translation": "要赠送吗？",
+    "index": 46
+  },
+  {
+    "key": "BW_messages_common_0080_0047",
+    "original": "はい",
+    "translation": "是",
+    "index": 47
+  },
+  {
+    "key": "BW_messages_common_0080_0048",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 48
+  },
+  {
+    "key": "BW_messages_common_0080_0049",
+    "original": "[0135,0000]／[0133,0001]／[0133,0002]",
+    "translation": "[0135,0000]／[0133,0001]／[0133,0002]",
+    "index": 49
+  },
+  {
+    "key": "BW_messages_common_0080_0050",
+    "original": "この　カードを　どうしますか？",
+    "translation": "这卡片怎么用？",
+    "index": 50
+  },
+  {
+    "key": "BW_messages_common_0080_0051",
+    "original": "この　おくりものは　なんどでも\nともだちに　くばることが　できます",
+    "translation": "这礼物可以无数次地\n送给朋友。",
+    "index": 51
+  },
+  {
+    "key": "BW_messages_common_0080_0052",
+    "original": "ともだちはいしん　うけつけちゅう",
+    "translation": "朋友正在接受中。",
+    "index": 52
+  },
+  {
+    "key": "BW_messages_common_0080_0053",
+    "original": "[0103,0000]",
+    "translation": "[0103,0000]",
+    "index": 53
+  },
+  {
+    "key": "BW_messages_common_0080_0054",
+    "original": "ＩＤＮｏ．[0136,0000]",
+    "translation": "ＩＤＮｏ． [0136,0000]",
+    "index": 54
+  },
+  {
+    "key": "BW_messages_common_0080_0055",
+    "original": "げんざいの\nエントリー",
+    "translation": "现在的\n参赛者",
+    "index": 55
+  },
+  {
+    "key": "BW_messages_common_0080_0056",
+    "original": "[FF00,0001][0132,0000][FF00,0000]／４",
+    "translation": "[FF00,0001][0132,0000][FF00,0000]／ ４",
+    "index": 56
+  },
+  {
+    "key": "BW_messages_common_0080_0057",
+    "original": "くばる",
+    "translation": "分配",
+    "index": 57
+  },
+  {
+    "key": "BW_messages_common_0080_0058",
+    "original": "やめる",
+    "translation": "退出",
+    "index": 58
+  },
+  {
+    "key": "BW_messages_common_0080_0059",
+    "original": "おすそわけを　しています……\nでんげんを　きらないで　ください",
+    "translation": "正在进行分发……\n请勿切断电源。",
+    "index": 59
+  },
+  {
+    "key": "BW_messages_common_0080_0060",
+    "original": "おすそわけ　が　ぶじに\nしゅうりょう　しました！",
+    "translation": "赠送活动完成了！",
+    "index": 60
+  },
+  {
+    "key": "BW_messages_common_0080_0061",
+    "original": "この　カードを　すてますか？",
+    "translation": "要舍弃这卡片吗？",
+    "index": 61
+  },
+  {
+    "key": "BW_messages_common_0080_0062",
+    "original": "おくりものを　うけとってませんが\nこの　カードを　すてますか？",
+    "translation": "没有接收赠品，\n要舍弃这卡片吗？",
+    "index": 62
+  },
+  {
+    "key": "BW_messages_common_0080_0063",
+    "original": "カードを　すてています……\nでんげんを　きらないで　ください",
+    "translation": "正在扔掉卡片……\n请勿切断电源。",
+    "index": 63
+  },
+  {
+    "key": "BW_messages_common_0080_0064",
+    "original": "はい",
+    "translation": "是",
+    "index": 64
+  },
+  {
+    "key": "BW_messages_common_0080_0065",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 65
+  },
+  {
+    "key": "BW_messages_common_0080_0066",
+    "original": "[FF00,0003][0103,0000][FF00,0002]　[FF00,0000]ＩＤＮｏ．[0136,0001]",
+    "translation": "[FF00,0003][0103,0000][FF00,0002][FF00,0000]ＩＤＮｏ．[0136,0001]",
+    "index": 66
+  },
+  {
+    "key": "BW_messages_common_0080_0067",
+    "original": "ＩＤＮｏ．[0136,0001]",
+    "translation": "ＩＤＮｏ． [0136,0001]",
+    "index": 67
+  },
+  {
+    "key": "BW_messages_common_0080_0068",
+    "original": "もうしこみナンバー",
+    "translation": "申请号码",
+    "index": 68
+  },
+  {
+    "key": "BW_messages_common_0080_0069",
+    "original": "[0135,0000]ー[0135,0001]",
+    "translation": "[0135,0000]ー[0135,0001]",
+    "index": 69
+  },
+  {
+    "key": "BW_messages_common_0080_0070",
+    "original": "ポケモンレンジャーの　もうしこみを\nうけつけちゅう　です",
+    "translation": "正在接受宝可梦巡护员的申请。",
+    "index": 70
+  },
+  {
+    "key": "BW_messages_common_0080_0071",
+    "original": "ポケモンレンジャー　からの\nてんそうを　まっています",
+    "translation": "正在等待来自宝可梦巡护员的传送。",
+    "index": 71
+  },
+  {
+    "key": "BW_messages_common_0080_0072",
+    "original": "マナフィのタマゴを　うけとっています\nでんげんを　きらないで　ください",
+    "translation": "正在接收玛纳霏的蛋。\n请勿切断电源。",
+    "index": 72
+  },
+  {
+    "key": "BW_messages_common_0080_0073",
+    "original": "てんそうが　しゅうりょう　しました\nＡボタンで　タイトルに　もどります",
+    "translation": "传送结束了。\n按Ａ键返回菜单。",
+    "index": 73
+  },
+  {
+    "key": "BW_messages_common_0080_0074",
+    "original": "ポケモンレンジャーとの　つうしんが\nせつだん　されました",
+    "translation": "和宝可梦巡护员的连接切断了。",
+    "index": 74
+  },
+  {
+    "key": "BW_messages_common_0080_0075",
+    "original": "フィオレちほう　から　おくられてきた\nマナフィのタマゴ　だ！",
+    "translation": "是从菲蕾地区送过来的\n玛纳霏的蛋啊！",
+    "index": 75
+  },
+  {
+    "key": "BW_messages_common_0080_0076",
+    "original": "マナフィのタマゴ",
+    "translation": "玛纳霏的蛋",
+    "index": 76
+  },
+  {
+    "key": "BW_messages_common_0080_0077",
+    "original": "ＤＳワイヤレスつうしん　を\nかいし　します",
+    "translation": "开始进行ＤＳ无线连接。",
+    "index": 77
+  },
+  {
+    "key": "BW_messages_common_0080_0078",
+    "original": "Ｗｉ－Ｆｉコネクション　に\nせつぞく　しますか？",
+    "translation": "要进行Ｗｉ－Ｆｉ连接吗？",
+    "index": 78
+  },
+  {
+    "key": "BW_messages_common_0080_0079",
+    "original": "ふしぎな　おくりもの　へ　ようこそ！",
+    "translation": "欢迎来到神秘礼物！",
+    "index": 79
+  },
+  {
+    "key": "BW_messages_common_0080_0080",
+    "original": "おくりものを　うけとる",
+    "translation": "接收礼物",
+    "index": 80
+  },
+  {
+    "key": "BW_messages_common_0080_0081",
+    "original": "カードアルバムを　みる",
+    "translation": "查看卡册",
+    "index": 81
+  },
+  {
+    "key": "BW_messages_common_0080_0082",
+    "original": "やめる",
+    "translation": "退出",
+    "index": 82
+  },
+  {
+    "key": "BW_messages_common_0080_0083",
+    "original": "ふしぎな　おくりものを　うけとるため\nつうしんを　かいしします\\r\n\nよろしいですか？",
+    "translation": "为了接收神秘礼物，\n将开始进行连接。\\r\n\n可以吗？",
+    "index": 83
+  },
+  {
+    "key": "BW_messages_common_0080_0084",
+    "original": "はい",
+    "translation": "是",
+    "index": 84
+  },
+  {
+    "key": "BW_messages_common_0080_0085",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 85
+  },
+  {
+    "key": "BW_messages_common_0080_0086",
+    "original": "おくりものの　うけとりかたを\nえらんで　ください",
+    "translation": "请选择礼物的接收方法。",
+    "index": 86
+  },
+  {
+    "key": "BW_messages_common_0080_0087",
+    "original": "ワイヤレスで　うけとる",
+    "translation": "通过无线接收",
+    "index": 87
+  },
+  {
+    "key": "BW_messages_common_0080_0088",
+    "original": "Ｗｉ－Ｆｉで　うけとる",
+    "translation": "通过Ｗｉ－Ｆｉ接收",
+    "index": 88
+  },
+  {
+    "key": "BW_messages_common_0080_0089",
+    "original": "せきがいせんで　うけとる",
+    "translation": "通过红外线接收",
+    "index": 89
+  },
+  {
+    "key": "BW_messages_common_0080_0090",
+    "original": "もどる",
+    "translation": "返回",
+    "index": 90
+  },
+  {
+    "key": "BW_messages_common_0080_0091",
+    "original": "おくりものの　うけとりかたを\nえらんで　ください",
+    "translation": "请选择礼物的接收方法。",
+    "index": 91
+  },
+  {
+    "key": "BW_messages_common_0080_0092",
+    "original": "いらないカードを　１まい　えらんで\nすててください",
+    "translation": "请选择１张不要的卡片，并扔掉。",
+    "index": 92
+  },
+  {
+    "key": "BW_messages_common_0080_0093",
+    "original": "カードを　すてないと\nおくりものを　もらえません\\r\n\nよろしいですか？",
+    "translation": "如果不扔掉卡片，\n就不能得到礼物。\\r\n\n可以吗？",
+    "index": 93
+  },
+  {
+    "key": "BW_messages_common_0080_0094",
+    "original": "はい",
+    "translation": "是",
+    "index": 94
+  },
+  {
+    "key": "BW_messages_common_0080_0095",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 95
+  },
+  {
+    "key": "BW_messages_common_0080_0096",
+    "original": "ＤＳワイヤレスつうしん　を\nかいし　します",
+    "translation": "开始进行ＤＳ无线连接。",
+    "index": 96
+  },
+  {
+    "key": "BW_messages_common_0080_0097",
+    "original": "はい",
+    "translation": "是",
+    "index": 97
+  },
+  {
+    "key": "BW_messages_common_0080_0098",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 98
+  },
+  {
+    "key": "BW_messages_common_0080_0099",
+    "original": "Ｗｉ－Ｆｉコネクション　に\nせつぞく　しますか？",
+    "translation": "要进行Ｗｉ－Ｆｉ连接吗？",
+    "index": 99
+  },
+  {
+    "key": "BW_messages_common_0080_0100",
+    "original": "はい",
+    "translation": "是",
+    "index": 100
+  },
+  {
+    "key": "BW_messages_common_0080_0101",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 101
+  },
+  {
+    "key": "BW_messages_common_0080_0102",
+    "original": "せきがいせん　つうしんを\nかいし　します\\f\n\nじぶんと　あいての\nＤＳカードを　むきあわせて\\r\n\nＡボタンを　おしてください\\f\n",
+    "translation": "开始红外线连接。\\f\n请将自己和对方的\nＤＳ卡带对准后，\\r\n按下Ａ键。\\f\n",
+    "index": 102
+  },
+  {
+    "key": "BW_messages_common_0080_0103",
+    "original": "はい",
+    "translation": "是",
+    "index": 103
+  },
+  {
+    "key": "BW_messages_common_0080_0104",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 104
+  },
+  {
+    "key": "BW_messages_common_0080_0105",
+    "original": "おくりものを　さがしています\nしばらく　おまちください……",
+    "translation": "正在搜寻礼物……\n请稍等片刻。",
+    "index": 105
+  },
+  {
+    "key": "BW_messages_common_0080_0106",
+    "original": "うけとる　おくりものを\nえらんで　ください",
+    "translation": "请选择要接收的礼物。",
+    "index": 106
+  },
+  {
+    "key": "BW_messages_common_0080_0107",
+    "original": "おくりものの　うけとりを\nやめますか？",
+    "translation": "要取消接收吗？",
+    "index": 107
+  },
+  {
+    "key": "BW_messages_common_0080_0108",
+    "original": "はい",
+    "translation": "是",
+    "index": 108
+  },
+  {
+    "key": "BW_messages_common_0080_0109",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 109
+  },
+  {
+    "key": "BW_messages_common_0080_0110",
+    "original": "この　おくりものを\nうけとりますか？",
+    "translation": "要接收此礼物吗？",
+    "index": 110
+  },
+  {
+    "key": "BW_messages_common_0080_0111",
+    "original": "はい",
+    "translation": "是",
+    "index": 111
+  },
+  {
+    "key": "BW_messages_common_0080_0112",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 112
+  },
+  {
+    "key": "BW_messages_common_0080_0113",
+    "original": "おくりものを　うけとっています\nでんげんを　きらないで　ください……",
+    "translation": "正在接收礼物……\n请勿切断电源。",
+    "index": 113
+  },
+  {
+    "key": "BW_messages_common_0080_0114",
+    "original": "おくりものを　うけとりました！\\f\n\nポケモンセンターにいる\nはいたついん　から　うけとってね！\\f\n",
+    "translation": "已接收礼物！\\f\n\n请从宝可梦中心的\n快递员那里接收礼物吧！\\f\n",
+    "index": 114
+  },
+  {
+    "key": "BW_messages_common_0080_0115",
+    "original": "アルバムを　ほぞん　しています……\nでんげんを　きらないで　ください",
+    "translation": "正在保存卡册……\n请勿切断电源。",
+    "index": 115
+  },
+  {
+    "key": "BW_messages_common_0080_0116",
+    "original": "ふしぎなカードを　どうしますか？",
+    "translation": "要拿神秘卡片做什么？",
+    "index": 116
+  },
+  {
+    "key": "BW_messages_common_0080_0117",
+    "original": "いれかえる",
+    "translation": "替换",
+    "index": 117
+  },
+  {
+    "key": "BW_messages_common_0080_0118",
+    "original": "すてる",
+    "translation": "丢弃",
+    "index": 118
+  },
+  {
+    "key": "BW_messages_common_0080_0119",
+    "original": "もどる",
+    "translation": "返回",
+    "index": 119
+  },
+  {
+    "key": "BW_messages_common_0080_0120",
+    "original": "おくりものを　もらっていないので\nすてることは　できません！\\f\n\nポケモンセンターに　いる\nはいたついんから　もらってください\\f\n",
+    "translation": "尚未接收礼物，\n因此无法丢弃卡片！\\f\n\n请从宝可梦中心的\n快递员那里接收礼物。\\f\n",
+    "index": 120
+  },
+  {
+    "key": "BW_messages_common_0080_0121",
+    "original": "カードを　すてました\\f\n",
+    "translation": "扔掉了卡片。\\f\n",
+    "index": 121
+  },
+  {
+    "key": "BW_messages_common_0080_0122",
+    "original": "いれかえるカードを　えらんでください",
+    "translation": "请选择要调换的卡片。",
+    "index": 122
+  },
+  {
+    "key": "BW_messages_common_0080_0123",
+    "original": "この カードを　すてても\nよろしいですか？",
+    "translation": "扔掉此卡片，可以吗？",
+    "index": 123
+  },
+  {
+    "key": "BW_messages_common_0080_0124",
+    "original": "はい",
+    "translation": "是",
+    "index": 124
+  },
+  {
+    "key": "BW_messages_common_0080_0125",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 125
+  },
+  {
+    "key": "BW_messages_common_0080_0126",
+    "original": "どの　せつめいを　ききますか？",
+    "translation": "您想听哪部分的说明呢？",
+    "index": 126
+  },
+  {
+    "key": "BW_messages_common_0080_0127",
+    "original": "ふしぎな　おくりもの　について",
+    "translation": "关于神秘礼物",
+    "index": 127
+  },
+  {
+    "key": "BW_messages_common_0080_0128",
+    "original": "カードアルバム　について",
+    "translation": "关于卡册",
+    "index": 128
+  },
+  {
+    "key": "BW_messages_common_0080_0129",
+    "original": "アルバムが　いっぱいのとき",
+    "translation": "卡册已满时",
+    "index": 129
+  },
+  {
+    "key": "BW_messages_common_0080_0130",
+    "original": "もどる",
+    "translation": "返回",
+    "index": 130
+  },
+  {
+    "key": "BW_messages_common_0080_0131",
+    "original": "せつめいを　きく",
+    "translation": "听说明",
+    "index": 131
+  },
+  {
+    "key": "BW_messages_common_0080_0132",
+    "original": "ふしぎな　おくりもの　では\nつうしんを　つかって\\r\n\nすてきな　おくりものが　うけとれます\\f\n\nおくりものを　うけとれたら\nぼうけんを　かいし　して\\r\n\nポケモンセンターに　いる\\r\n\nはいたついんから　もらってください\\f\n",
+    "translation": "在神秘礼物中，\n通过连接功能\\r\n\n可以接收很棒的礼物。\\f\n\n接收礼物后，\n请开始冒险，\\r\n\n从宝可梦中心的\\r\n\n快递员那里接收礼物。\\f\n",
+    "index": 132
+  },
+  {
+    "key": "BW_messages_common_0080_0133",
+    "original": "ふしぎな　おくりものを　うけとると\nカードアルバムに\\r\n\nふしぎなカードが　かざられます\\f\n\nふしぎなカードを　みると\nはいたついんから\\r\n\nおくりものを　うけとったか　どうかの\\r\n\nかくにんが　できます\\f\n\nまだ　もらっていない　おくりものは\nうけとりに　いきましょう\\f\n\nなお　アルバムに　ほぞん　できる\nかずには　かぎりが　あります\\f\n\nぼうけんを　はじめていて\nポケモンレポートが　あるときは\\r\n\n１２まい　まで　ほぞん　できます\\f\n\nぼうけんを　はじめるまえで\nポケモンレポートが　ないときは\\r\n\n３まい　まで　ほぞん　できます\\f\n\nカードが　いっぱいになると　あらたに\nおくりものを　うけとれなく　なるので\\r\n\nアルバムを　せいり　してください\\f\n",
+    "translation": "当接收到神秘礼物后，\n会有神秘卡片\\r\n\n展示在卡册里。\\f\n\n查看神秘卡片，\n就可以确认是否\\r\n\n已经从快递员那里\\r\n\n领取了礼物。\\f\n\n还没有领取的礼物，\n就去领取吧。\\f\n\n另外，卡册中可以保存的\n卡片数量有限。\\f\n\n已经开始冒险，\n并且有宝可梦记录时，\\r\n\n最多可以保存１２张。\\f\n\n尚未开始冒险，\n没有宝可梦记录时，\\r\n\n最多可以保存３张。\\f\n\n卡片已满时，\n将无法接收新的礼物，\\r\n\n请整理卡册。\\f\n",
+    "index": 133
+  },
+  {
+    "key": "BW_messages_common_0080_0134",
+    "original": "カードアルバムが　いっぱいに　なると\nおくりものが　うけとれなく　なります\\f\n\nあらたに　おくりものを\nうけとりたい　ときは\\f\n\nはいたついんから　うけとっている\nふしぎなカードを　えらび　Ａボタンを\\r\n\nおして　せいり　してください\\f\n\nアルバムに　ある　すべての\nおくりものを　もらっていないときは\\f\n\nぼうけんを　さいかいして\nポケモンセンターに　いる\\r\n\nはいたついんから　うけとってください\\f\n",
+    "translation": "卡册已满时，\n将无法接收礼物。\\f\n\n想要接收\n新的礼物时，\\f\n\n请选择已经从快递员那里\n领取过礼物的神秘卡片，按Ａ键\\r\n\n进行整理。\\f\n\n如果卡册中所有的\n礼物都还没有领取，\\f\n\n请继续冒险，\n从宝可梦中心的\\r\n\n快递员那里接收礼物。\\f\n",
+    "index": 134
+  },
+  {
+    "key": "BW_messages_common_0080_0135",
+    "original": "ふしぎな　おくりものを　うけとると\nカードアルバムに\\r\n\nふしぎなカードが　かざられます\\f\n\nふしぎなカードを　みると\nはいたついんから\\r\n\nおくりものを　うけとったか　どうかの\\r\n\nかくにんが　できます\\f\n\nまだ　もらっていない　おくりものは\nうけとりに　いきましょう\\f\n\nなお　アルバムに　ほぞん　できる\nかずには　かぎりが　あります\\f\n\nぼうけんを　はじめている　ばあいは\n１２まい　まで\\f\n\nぼうけんを　はじめていない　ばあいは\n３まい　までです\\f\n\nカードが　いっぱいになると　あらたに\nおくりものを　うけとれなく　なるので\\r\n\nアルバムを　せいり　してください\\f\n",
+    "translation": "当接收到神秘礼物后，\n会有神秘卡片\\r\n\n展示在卡册里。\\f\n\n查看神秘卡片，\n就可以确认是否\\r\n\n已经从快递员那里\\r\n\n领取了礼物。\\f\n\n还没有领取的礼物，\n就去领取吧。\\f\n\n另外，卡册中可以保存的\n卡片数量有限。\\f\n\n已经开始冒险时，\n最多可以保存１２张。\\f\n\n尚未开始冒险时，\n最多可以保存３张。\\f\n\n卡片已满时，\n将无法接收新的礼物，\\r\n\n请整理卡册。\\f\n",
+    "index": 135
+  },
+  {
+    "key": "BW_messages_common_0080_0136",
+    "original": "つうしん　たいきちゅう　です\nしばらく　おまちください……",
+    "translation": "正在等待连接……\n请稍等片刻。",
+    "index": 136
+  },
+  {
+    "key": "BW_messages_common_0080_0137",
+    "original": "はいたついんが　もっている\nおくりものが　いっぱい　です！\\f\n\nぼうけんを　さいかいして\nポケモンセンターに　いる\\r\n\nはいたついんから\\r\n\nおくりものを　うけとってください\\f\n",
+    "translation": "快递员持有的\n礼物已满！\\f\n\n请继续冒险，\n从宝可梦中心的\\r\n\n快递员那里\\r\n\n接收礼物。\\f\n",
+    "index": 137
+  },
+  {
+    "key": "BW_messages_common_0080_0138",
+    "original": "この　おくりものは\nいちど　うけとったことが　あるので\\r\n\nうけとることが　できません！\\f\n",
+    "translation": "因为已经接收过这个礼物\n一次了。\\r\n不能接收！\\f\n",
+    "index": 138
+  },
+  {
+    "key": "BW_messages_common_0080_0139",
+    "original": "おくりもの　が\nみつかりません　でした\\f\n",
+    "translation": "找不到礼物了\\f\n",
+    "index": 139
+  },
+  {
+    "key": "BW_messages_common_0080_0140",
+    "original": "もうしこみ　が　きょひ　されました\\f\n",
+    "translation": "申请被拒绝了。\\f\n",
+    "index": 140
+  },
+  {
+    "key": "BW_messages_common_0080_0141",
+    "original": "ふしぎなカードが　いっぱい　です！\\f\n\nおくりものを\nうけとることが　できません！\\f\n\nふしぎなカードを\nせいり　しますか？",
+    "translation": "神秘卡片已满！\\f\n\n无法接收礼物！\\f\n\n要整理神秘卡片吗？",
+    "index": 141
+  },
+  {
+    "key": "BW_messages_common_0080_0142",
+    "original": "はい",
+    "translation": "是",
+    "index": 142
+  },
+  {
+    "key": "BW_messages_common_0080_0143",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 143
+  },
+  {
+    "key": "BW_messages_common_0080_0144",
+    "original": "おくりものを　うけとるのに\nしっぱい　しました\\f\n",
+    "translation": "接收礼物失败。\\f\n",
+    "index": 144
+  },
+  {
+    "key": "BW_messages_common_0080_0145",
+    "original": "おくりものを　みつけましたが\nこの　バージョンでは\\r\n\nうけとることが　できません\\f\n",
+    "translation": "已找到礼物，\n但当前版本\\r\n\n无法接收。\\f\n",
+    "index": 145
+  },
+  {
+    "key": "BW_messages_common_0080_0146",
+    "original": "ゲームを　はじめて　いないので\nこれ　いじょうは　うけとれません\\r\n\nぼうけんを　スタートしましょう！\\f\n",
+    "translation": "还未开始游戏，\n无法获取更多的礼物。\\r\n\n快点开始游戏吧！\\f\n",
+    "index": 146
+  },
+  {
+    "key": "BW_messages_common_0080_0147",
+    "original": "カードアルバム",
+    "translation": "卡册",
+    "index": 147
+  },
+  {
+    "key": "BW_messages_common_0080_0148",
+    "original": "Ａ：せいりする",
+    "translation": "Ａ：整理",
+    "index": 148
+  },
+  {
+    "key": "BW_messages_common_0080_0149",
+    "original": "やめる",
+    "translation": "退出",
+    "index": 149
+  },
+  {
+    "key": "BW_messages_common_0080_0150",
+    "original": "[0201,0000]／[0201,0001]",
+    "translation": "[0201,0000]／[0201,0001]",
+    "index": 150
+  },
+  {
+    "key": "BW_messages_common_0080_0151",
+    "original": "[BD03,0000][0203,0000].[0201,0001].[0201,0002]",
+    "translation": "[BD03,0000][0203,0000].[0201,0001].[0201,0002]",
+    "index": 151
+  },
+  {
+    "key": "BW_messages_common_0080_0152",
+    "original": "ふしぎなカード",
+    "translation": "神秘卡片",
+    "index": 152
+  },
+  {
+    "key": "BW_messages_common_0080_0153",
+    "original": "もらったひづけ",
+    "translation": "获得日期",
+    "index": 153
+  },
+  {
+    "key": "BW_messages_common_0080_0154",
+    "original": "[0203,0000].[0201,0001].[0201,0002]",
+    "translation": "[0203,0000].[0201,0001].[0201,0002]",
+    "index": 154
+  },
+  {
+    "key": "BW_messages_common_0080_0155",
+    "original": "Ａ：おわる",
+    "translation": "Ａ：结束",
+    "index": 155
+  },
+  {
+    "key": "BW_messages_common_0080_0156",
+    "original": "　",
+    "translation": "　",
+    "index": 156
+  },
+  {
+    "key": "BW_messages_common_0080_0157",
+    "original": "ポケモンえいがを　みにきてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来观看\n宝可梦电影！\n请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 157
+  },
+  {
+    "key": "BW_messages_common_0080_0158",
+    "original": "ポケモンえいが２０１０を　\nみにきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\n观看宝可梦电影２０１０！\n请从宝可梦中心的快递员\n那里接收礼物吧！\n",
+    "index": 158
+  },
+  {
+    "key": "BW_messages_common_0080_0159",
+    "original": "ポケモンえいが２０１１を　\nみにきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\n观看宝可梦电影２０１１！\n请从宝可梦中心的快递员\n那里接收礼物吧！\n",
+    "index": 159
+  },
+  {
+    "key": "BW_messages_common_0080_0160",
+    "original": "ポケモンえいが２０１２を　\nみにきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\n观看宝可梦电影２０１２！\n请从宝可梦中心的快递员\n那里接收礼物吧！\n",
+    "index": 160
+  },
+  {
+    "key": "BW_messages_common_0080_0161",
+    "original": "ポケモンえいが２０１３を　\nみにきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\n观看宝可梦电影２０１３！\n请从宝可梦中心的快递员\n那里接收礼物吧！\n",
+    "index": 161
+  },
+  {
+    "key": "BW_messages_common_0080_0162",
+    "original": "ポケモンえいが２０１４を　\nみにきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\n观看宝可梦电影２０１４！\n请从宝可梦中心的快递员\n那里接收礼物吧！\n",
+    "index": 162
+  },
+  {
+    "key": "BW_messages_common_0080_0163",
+    "original": "ポケモンえいが２０１５を　\nみにきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\n观看宝可梦电影２０１５！\n请从宝可梦中心的快递员\n那里接收礼物吧！\n",
+    "index": 163
+  },
+  {
+    "key": "BW_messages_common_0080_0164",
+    "original": "ポケモンえいが２０１６を　\nみにきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\n观看宝可梦电影２０１６！\n请从宝可梦中心的快递员\n那里接收礼物吧！\n",
+    "index": 164
+  },
+  {
+    "key": "BW_messages_common_0080_0165",
+    "original": "ポケモンえいが２０１７を　\nみにきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\n观看宝可梦电影２０１７！\n请从宝可梦中心的快递员\n那里接收礼物吧！\n",
+    "index": 165
+  },
+  {
+    "key": "BW_messages_common_0080_0166",
+    "original": "ポケモンえいが２０１８を　\nみにきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\n观看宝可梦电影２０１８！\n请从宝可梦中心的快递员\n那里接收礼物吧！\n",
+    "index": 166
+  },
+  {
+    "key": "BW_messages_common_0080_0167",
+    "original": "ポケモンえいが２０１９を　\nみにきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\n观看宝可梦电影２０１９！\n请从宝可梦中心的快递员\n那里接收礼物吧！\n",
+    "index": 167
+  },
+  {
+    "key": "BW_messages_common_0080_0168",
+    "original": "ポケモンえいが２０２０を　\nみにきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\n观看宝可梦电影２０２０！\n请从宝可梦中心的快递员\n那里接收礼物吧！\n",
+    "index": 168
+  },
+  {
+    "key": "BW_messages_common_0080_0169",
+    "original": "ポケモンセンターに　きてくれて\nありがとう！\nおくりものは　ゲームのなかの\nはいたついんから　うけとってね！",
+    "translation": "感谢前来宝可梦中心！\n请从游戏中的\n快递员那里接收礼物吧！",
+    "index": 169
+  },
+  {
+    "key": "BW_messages_common_0080_0170",
+    "original": "ポケモンセンタートウキョーに　\nきてくれて　ありがとう！\nおくりものは　ゲームのなかの\nはいたついんから　うけとってね！",
+    "translation": "感谢前来东京\n宝可梦中心！\n请从游戏中的快递员\n那里接收礼物吧！",
+    "index": 170
+  },
+  {
+    "key": "BW_messages_common_0080_0171",
+    "original": "ポケモンセンターオーサカに　\nきてくれて　ありがとう！\nおくりものは　ゲームのなかの\nはいたついんから　うけとってね！",
+    "translation": "感谢前来大阪宝可梦中心！\n请从游戏中的\n快递员那里接收礼物吧！",
+    "index": 171
+  },
+  {
+    "key": "BW_messages_common_0080_0172",
+    "original": "ポケモンセンターフクオカに　\nきてくれて　ありがとう！\nおくりものは　ゲームのなかの\nはいたついんから　うけとってね！",
+    "translation": "感谢前来福冈宝可梦中心！\n请从游戏中的\n快递员那里接收礼物吧！",
+    "index": 172
+  },
+  {
+    "key": "BW_messages_common_0080_0173",
+    "original": "ポケモンセンターナゴヤに　\nきてくれて　ありがとう！\nおくりものは　ゲームのなかの\nはいたついんから　うけとってね！",
+    "translation": "感谢前来名古屋宝可梦中心！\n请从游戏中的\n快递员那里接收礼物吧！",
+    "index": 173
+  },
+  {
+    "key": "BW_messages_common_0080_0174",
+    "original": "ポケモンセンターサッポロに　\nきてくれて　ありがとう！\nおくりものは　ゲームのなかの\nはいたついんから　うけとってね！",
+    "translation": "感谢前来札幌宝可梦中心！\n请从游戏中的\n快递员那里接收礼物吧！",
+    "index": 174
+  },
+  {
+    "key": "BW_messages_common_0080_0175",
+    "original": "ポケモンセンターヨコハマに　\nきてくれて　ありがとう！\nおくりものは　ゲームのなかの\nはいたついんから　うけとってね！",
+    "translation": "感谢前来横滨宝可梦中心！\n请从游戏中的\n快递员那里接收礼物吧！",
+    "index": 175
+  },
+  {
+    "key": "BW_messages_common_0080_0176",
+    "original": "ポケモンワールドチャンピオンシップスに\nさんかしてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢参加Pokémon World Championships\n（宝可梦世界锦标赛）！\n请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 176
+  },
+  {
+    "key": "BW_messages_common_0080_0177",
+    "original": "ＷＣＳ２０１０に　さんかしてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢参加\nＷＣＳ２０１０！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 177
+  },
+  {
+    "key": "BW_messages_common_0080_0178",
+    "original": "ＷＣＳ２０１１に　さんかしてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢参加\nＷＣＳ２０１１！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 178
+  },
+  {
+    "key": "BW_messages_common_0080_0179",
+    "original": "ＷＣＳ２０１２に　さんかしてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢参加\nＷＣＳ２０１２！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 179
+  },
+  {
+    "key": "BW_messages_common_0080_0180",
+    "original": "ＷＣＳ２０１３に　さんかしてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢参加\nＷＣＳ２０１３！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 180
+  },
+  {
+    "key": "BW_messages_common_0080_0181",
+    "original": "ＷＣＳ２０１４に　さんかしてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢参加\nＷＣＳ２０１４！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 181
+  },
+  {
+    "key": "BW_messages_common_0080_0182",
+    "original": "ＷＣＳ２０１５に　さんかしてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢参加\nＷＣＳ２０１５！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 182
+  },
+  {
+    "key": "BW_messages_common_0080_0183",
+    "original": "ＷＣＳ２０１６に　さんかしてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢参加\nＷＣＳ２０１６！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 183
+  },
+  {
+    "key": "BW_messages_common_0080_0184",
+    "original": "ＷＣＳ２０１７に　さんかしてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢参加\nＷＣＳ２０１７！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 184
+  },
+  {
+    "key": "BW_messages_common_0080_0185",
+    "original": "ＷＣＳ２０１８に　さんかしてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢参加\nＷＣＳ２０１８！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 185
+  },
+  {
+    "key": "BW_messages_common_0080_0186",
+    "original": "ＷＣＳ２０１９に　さんかしてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢参加\nＷＣＳ２０１９！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 186
+  },
+  {
+    "key": "BW_messages_common_0080_0187",
+    "original": "ＷＣＳ２０２０に　さんかしてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢参加\nＷＣＳ２０２０！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 187
+  },
+  {
+    "key": "BW_messages_common_0080_0188",
+    "original": "Ｗｏｒｌｄｓに　きてくれて　\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\nＷｏｒｌｄｓ！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 188
+  },
+  {
+    "key": "BW_messages_common_0080_0189",
+    "original": "Ｗｏｒｌｄｓ２０１０に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\nＷｏｒｌｄｓ２０１０！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 189
+  },
+  {
+    "key": "BW_messages_common_0080_0190",
+    "original": "Ｗｏｒｌｄｓ２０１１に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\nＷｏｒｌｄｓ２０１１！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 190
+  },
+  {
+    "key": "BW_messages_common_0080_0191",
+    "original": "Ｗｏｒｌｄｓ２０１２に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\nＷｏｒｌｄｓ２０１２！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 191
+  },
+  {
+    "key": "BW_messages_common_0080_0192",
+    "original": "Ｗｏｒｌｄｓ２０１３に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\nＷｏｒｌｄｓ２０１３！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 192
+  },
+  {
+    "key": "BW_messages_common_0080_0193",
+    "original": "Ｗｏｒｌｄｓ２０１４に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\nＷｏｒｌｄｓ２０１４！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 193
+  },
+  {
+    "key": "BW_messages_common_0080_0194",
+    "original": "Ｗｏｒｌｄｓ２０１５に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\nＷｏｒｌｄｓ２０１５！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 194
+  },
+  {
+    "key": "BW_messages_common_0080_0195",
+    "original": "Ｗｏｒｌｄｓ２０１６に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\nＷｏｒｌｄｓ２０１６！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 195
+  },
+  {
+    "key": "BW_messages_common_0080_0196",
+    "original": "Ｗｏｒｌｄｓ２０１７に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\nＷｏｒｌｄｓ２０１７！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 196
+  },
+  {
+    "key": "BW_messages_common_0080_0197",
+    "original": "Ｗｏｒｌｄｓ２０１８に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\nＷｏｒｌｄｓ２０１８！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 197
+  },
+  {
+    "key": "BW_messages_common_0080_0198",
+    "original": "Ｗｏｒｌｄｓ２０１９に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\nＷｏｒｌｄｓ２０１９！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 198
+  },
+  {
+    "key": "BW_messages_common_0080_0199",
+    "original": "Ｗｏｒｌｄｓ２０２０に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\nＷｏｒｌｄｓ２０２０！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 199
+  },
+  {
+    "key": "BW_messages_common_0080_0200",
+    "original": "Ｖｉｄｅｏ Ｇａｍｅ Ｅｖｅｎｔに\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\nＶｉｄｅｏ Ｇａｍｅ Ｅｖｅｎｔ！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 200
+  },
+  {
+    "key": "BW_messages_common_0080_0201",
+    "original": "Ｖｉｄｅｏ Ｇａｍｅ Ｅｖｅｎｔ\n２０１０に　きてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来Ｖｉｄｅｏ Ｇａｍｅ\nＥｖｅｎｔ ２０１０！\n请从宝可梦中心的快递员\n那里接收礼物吧！\n",
+    "index": 201
+  },
+  {
+    "key": "BW_messages_common_0080_0202",
+    "original": "Ｖｉｄｅｏ Ｇａｍｅ Ｅｖｅｎｔ\n２０１１に　きてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来Ｖｉｄｅｏ Ｇａｍｅ\nＥｖｅｎｔ ２０１１！\n请从宝可梦中心的快递员\n那里接收礼物吧！\n",
+    "index": 202
+  },
+  {
+    "key": "BW_messages_common_0080_0203",
+    "original": "Ｖｉｄｅｏ Ｇａｍｅ Ｅｖｅｎｔ\n２０１２に　きてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来Ｖｉｄｅｏ Ｇａｍｅ\nＥｖｅｎｔ ２０１２！\n请从宝可梦中心的快递员\n那里接收礼物吧！\n",
+    "index": 203
+  },
+  {
+    "key": "BW_messages_common_0080_0204",
+    "original": "Ｖｉｄｅｏ Ｇａｍｅ Ｅｖｅｎｔ\n２０１３に　きてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来Ｖｉｄｅｏ Ｇａｍｅ\nＥｖｅｎｔ ２０１３！\n请从宝可梦中心的快递员\n那里接收礼物吧！\n",
+    "index": 204
+  },
+  {
+    "key": "BW_messages_common_0080_0205",
+    "original": "Ｖｉｄｅｏ Ｇａｍｅ Ｅｖｅｎｔ\n２０１４に　きてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来Ｖｉｄｅｏ Ｇａｍｅ\nＥｖｅｎｔ ２０１４！\n请从宝可梦中心的快递员\n那里接收礼物吧！\n",
+    "index": 205
+  },
+  {
+    "key": "BW_messages_common_0080_0206",
+    "original": "Ｖｉｄｅｏ Ｇａｍｅ Ｅｖｅｎｔ\n２０１５に　きてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来Ｖｉｄｅｏ Ｇａｍｅ\nＥｖｅｎｔ ２０１５！\n请从宝可梦中心的快递员\n那里接收礼物吧！\n",
+    "index": 206
+  },
+  {
+    "key": "BW_messages_common_0080_0207",
+    "original": "Ｖｉｄｅｏ Ｇａｍｅ Ｅｖｅｎｔ\n２０１６に　きてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来Ｖｉｄｅｏ Ｇａｍｅ\nＥｖｅｎｔ ２０１６！\n请从宝可梦中心的快递员\n那里接收礼物吧！\n",
+    "index": 207
+  },
+  {
+    "key": "BW_messages_common_0080_0208",
+    "original": "Ｖｉｄｅｏ Ｇａｍｅ Ｅｖｅｎｔ\n２０１７に　きてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来Ｖｉｄｅｏ Ｇａｍｅ\nＥｖｅｎｔ ２０１７！\n请从宝可梦中心的快递员\n那里接收礼物吧！\n",
+    "index": 208
+  },
+  {
+    "key": "BW_messages_common_0080_0209",
+    "original": "Ｖｉｄｅｏ Ｇａｍｅ Ｅｖｅｎｔ\n２０１８に　きてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来Ｖｉｄｅｏ Ｇａｍｅ\nＥｖｅｎｔ ２０１８！\n请从宝可梦中心的快递员\n那里接收礼物吧！\n",
+    "index": 209
+  },
+  {
+    "key": "BW_messages_common_0080_0210",
+    "original": "Ｖｉｄｅｏ Ｇａｍｅ Ｅｖｅｎｔ\n２０１９に　きてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来Ｖｉｄｅｏ Ｇａｍｅ\nＥｖｅｎｔ ２０１９！\n请从宝可梦中心的快递员\n那里接收礼物吧！\n",
+    "index": 210
+  },
+  {
+    "key": "BW_messages_common_0080_0211",
+    "original": "Ｖｉｄｅｏ Ｇａｍｅ Ｅｖｅｎｔ\n２０２０に　きてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来Ｖｉｄｅｏ Ｇａｍｅ\nＥｖｅｎｔ ２０２０！\n请从宝可梦中心的快递员\n那里接收礼物吧！\n",
+    "index": 211
+  },
+  {
+    "key": "BW_messages_common_0080_0212",
+    "original": "ＶＧＣ２０１０に　さんかしてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢参加\nＶＧＣ２０１０！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 212
+  },
+  {
+    "key": "BW_messages_common_0080_0213",
+    "original": "ＶＧＣ２０１１に　さんかしてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢参加\nＶＧＣ２０１１！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 213
+  },
+  {
+    "key": "BW_messages_common_0080_0214",
+    "original": "ＶＧＣ２０１２に　さんかしてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢参加\nＶＧＣ２０１２！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 214
+  },
+  {
+    "key": "BW_messages_common_0080_0215",
+    "original": "ＶＧＣ２０１３に　さんかしてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢参加\nＶＧＣ２０１３！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 215
+  },
+  {
+    "key": "BW_messages_common_0080_0216",
+    "original": "ＶＧＣ２０１４に　さんかしてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢参加\nＶＧＣ２０１４！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 216
+  },
+  {
+    "key": "BW_messages_common_0080_0217",
+    "original": "ＶＧＣ２０１５に　さんかしてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢参加\nＶＧＣ２０１５！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 217
+  },
+  {
+    "key": "BW_messages_common_0080_0218",
+    "original": "ＶＧＣ２０１６に　さんかしてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢参加\nＶＧＣ２０１６！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 218
+  },
+  {
+    "key": "BW_messages_common_0080_0219",
+    "original": "ＶＧＣ２０１７に　さんかしてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢参加\nＶＧＣ２０１７！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 219
+  },
+  {
+    "key": "BW_messages_common_0080_0220",
+    "original": "ＶＧＣ２０１８に　さんかしてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢参加\nＶＧＣ２０１８！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 220
+  },
+  {
+    "key": "BW_messages_common_0080_0221",
+    "original": "ＶＧＣ２０１９に　さんかしてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢参加\nＶＧＣ２０１９！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 221
+  },
+  {
+    "key": "BW_messages_common_0080_0222",
+    "original": "ＶＧＣ２０２０に　さんかしてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢参加\nＶＧＣ２０２０！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 222
+  },
+  {
+    "key": "BW_messages_common_0080_0223",
+    "original": "イベントに　きてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢您光临本次活动！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 223
+  },
+  {
+    "key": "BW_messages_common_0080_0224",
+    "original": "ポケモンの　イベントに　きてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！！\n",
+    "translation": "感谢前来参加宝可梦的活动！\n请从宝可梦中心的\n快递员那里接收礼物吧！！",
+    "index": 224
+  },
+  {
+    "key": "BW_messages_common_0080_0225",
+    "original": "ポケモンを　あそんでくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "感谢游玩宝可梦！\n请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 225
+  },
+  {
+    "key": "BW_messages_common_0080_0226",
+    "original": "おみせに　きてくれて　ありがとう！ \nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "感谢来店！\n请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 226
+  },
+  {
+    "key": "BW_messages_common_0080_0227",
+    "original": "バトルたいかいに　さんかしてくれて　\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！！\n",
+    "translation": "感谢参加对战大赛！\n请从宝可梦中心的\n快递员那里接收礼物吧！！",
+    "index": 227
+  },
+  {
+    "key": "BW_messages_common_0080_0228",
+    "original": "ゲームイベントに　さんかしてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！！\n",
+    "translation": "感谢参加游戏活动！\n请从宝可梦中心的\n快递员那里接收礼物吧！！",
+    "index": 228
+  },
+  {
+    "key": "BW_messages_common_0080_0229",
+    "original": "ゲームイベントからの　プレゼント！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！！\n",
+    "translation": "来自游戏活动的礼物！\n请从宝可梦中心的\n快递员那里接收礼物吧！！",
+    "index": 229
+  },
+  {
+    "key": "BW_messages_common_0080_0230",
+    "original": "ポケモンだいすきクラブからの\nプレゼント！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！！\n",
+    "translation": "来自宝可梦发烧友俱乐部的礼物！\n请从宝可梦中心的\n快递员那里接收礼物吧！！",
+    "index": 230
+  },
+  {
+    "key": "BW_messages_common_0080_0231",
+    "original": "ポケモンサンデーを　みてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！！\n",
+    "translation": "感谢您观看宝可梦星期天！\n请从宝可梦中心的\n快递员那里接收礼物吧！！\n",
+    "index": 231
+  },
+  {
+    "key": "BW_messages_common_0080_0232",
+    "original": "ポケモンサンデーからの\nプレゼント！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！！\n",
+    "translation": "宝可梦星期天的礼物！\n请从宝可梦中心的\n快递员那里接收礼物吧！！\n",
+    "index": 232
+  },
+  {
+    "key": "BW_messages_common_0080_0233",
+    "original": "チャレンジひろばに　さんかしてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！！\n",
+    "translation": "感谢您参与挑战广场！\n请从宝可梦中心的\n快递员那里接收礼物吧！！\n",
+    "index": 233
+  },
+  {
+    "key": "BW_messages_common_0080_0234",
+    "original": "チャレンジひろばからの　プレゼント！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！！\n",
+    "translation": "挑战广场的礼物！\n请从宝可梦中心的\n快递员那里接收礼物吧！！\n",
+    "index": 234
+  },
+  {
+    "key": "BW_messages_common_0080_0235",
+    "original": "バトルチャレンジに　さんかしてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！！\n",
+    "translation": "感谢您参与对战挑战！\n请从宝可梦中心的\n快递员那里接收礼物吧！！\n",
+    "index": 235
+  },
+  {
+    "key": "BW_messages_common_0080_0236",
+    "original": "バトルチャレンジからの　プレゼント！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！！\n",
+    "translation": "对战挑战的礼物！\n请从宝可梦中心的\n快递员那里接收礼物吧！！\n",
+    "index": 236
+  },
+  {
+    "key": "BW_messages_common_0080_0237",
+    "original": "トレーナーズコートに　さんかしてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！！\n",
+    "translation": "感谢您参与训练家场地！\n请从宝可梦中心的\n快递员那里接收礼物吧！！\n",
+    "index": 237
+  },
+  {
+    "key": "BW_messages_common_0080_0238",
+    "original": "トレーナーズコートからの　プレゼント！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！！\n",
+    "translation": "训练家场地的礼物！\n请从宝可梦中心的\n快递员那里接收礼物吧！！\n",
+    "index": 238
+  },
+  {
+    "key": "BW_messages_common_0080_0239",
+    "original": "バトルツアーに　さんかしてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！！\n",
+    "translation": "感谢您参与对战巡回！\n请从宝可梦中心的\n快递员那里接收礼物吧！！\n",
+    "index": 239
+  },
+  {
+    "key": "BW_messages_common_0080_0240",
+    "original": "バトルツアーからの　プレゼント！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！！\n",
+    "translation": "对战巡回的礼物！\n请从宝可梦中心的\n快递员那里接收礼物吧！！\n",
+    "index": 240
+  },
+  {
+    "key": "BW_messages_common_0080_0241",
+    "original": "ポケモンの　コンサートに　きてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！！\n",
+    "translation": "感谢前来宝可梦音乐会！\n请从宝可梦中心的\n快递员那里接收礼物吧！！",
+    "index": 241
+  },
+  {
+    "key": "BW_messages_common_0080_0242",
+    "original": "ポケモンの　アニメを　みてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！！\n",
+    "translation": "感谢观看宝可梦动画片！\n请从宝可梦中心的\n快递员那里接收礼物吧！！",
+    "index": 242
+  },
+  {
+    "key": "BW_messages_common_0080_0243",
+    "original": "Ｗｉ－Ｆｉコネクションを　\nあそんでくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "感谢您使用Ｗｉ－Ｆｉ连接！\n请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 243
+  },
+  {
+    "key": "BW_messages_common_0080_0244",
+    "original": "ダウンロード　してくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "感谢下载！\n请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 244
+  },
+  {
+    "key": "BW_messages_common_0080_0245",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 245
+  },
+  {
+    "key": "BW_messages_common_0080_0246",
+    "original": "ポケモンレンジャーを　あそんでくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "感谢游玩《宝可梦巡护员》！\n请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 246
+  },
+  {
+    "key": "BW_messages_common_0080_0247",
+    "original": "レンジャーユニオンから\nポケモンほごの　いらいが　きたぞ！\nポケモンは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "巡护员联盟发来了\n保护宝可梦的委托！\n请从宝可梦中心的\n快递员那里接收宝可梦吧！",
+    "index": 247
+  },
+  {
+    "key": "BW_messages_common_0080_0248",
+    "original": "レンジャーユニオンから\nタマゴほごの　いらいが　きたぞ！\nタマゴは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "巡护员联盟发来了\n保护蛋的委托！\n请从宝可梦中心的\n快递员那里接收蛋吧！",
+    "index": 248
+  },
+  {
+    "key": "BW_messages_common_0080_0249",
+    "original": "ポケモンドリームワールドを　\nあそんでくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "感谢您使用\n宝可梦梦境世界！\n请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 249
+  },
+  {
+    "key": "BW_messages_common_0080_0250",
+    "original": "ポケモンドリームワールドからの　\nプレゼント！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "宝可梦梦境世界的礼物！\n请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 250
+  },
+  {
+    "key": "BW_messages_common_0080_0251",
+    "original": "ＰＤＷを　あそんでくれて　\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "感谢您使用ＰＤＷ！\n请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 251
+  },
+  {
+    "key": "BW_messages_common_0080_0252",
+    "original": "ＰＤＷからの　プレゼント！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "是ＰＤＷ送来的礼物！\n请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 252
+  },
+  {
+    "key": "BW_messages_common_0080_0253",
+    "original": "ポケモンイベント２０１０に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来参加\n宝可梦活动２０１０！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 253
+  },
+  {
+    "key": "BW_messages_common_0080_0254",
+    "original": "ポケモンイベント２０１１に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来参加\n宝可梦活动２０１１！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 254
+  },
+  {
+    "key": "BW_messages_common_0080_0255",
+    "original": "ポケモンイベント２０１２に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来参加\n宝可梦活动２０１２！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 255
+  },
+  {
+    "key": "BW_messages_common_0080_0256",
+    "original": "ポケモンイベント２０１３に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来参加\n宝可梦活动２０１３！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 256
+  },
+  {
+    "key": "BW_messages_common_0080_0257",
+    "original": "ポケモンイベント２０１４に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来参加\n宝可梦活动２０１４！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 257
+  },
+  {
+    "key": "BW_messages_common_0080_0258",
+    "original": "ポケモンイベント２０１５に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来参加\n宝可梦活动２０１５！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 258
+  },
+  {
+    "key": "BW_messages_common_0080_0259",
+    "original": "ポケモンイベント２０１６に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来参加\n宝可梦活动２０１６！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 259
+  },
+  {
+    "key": "BW_messages_common_0080_0260",
+    "original": "ポケモンイベント２０１７に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来参加\n宝可梦活动２０１７！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 260
+  },
+  {
+    "key": "BW_messages_common_0080_0261",
+    "original": "ポケモンイベント２０１８に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来参加\n宝可梦活动２０１８！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 261
+  },
+  {
+    "key": "BW_messages_common_0080_0262",
+    "original": "ポケモンイベント２０１９に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来参加\n宝可梦活动２０１９！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 262
+  },
+  {
+    "key": "BW_messages_common_0080_0263",
+    "original": "ポケモンイベント２０２０に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来参加\n宝可梦活动２０２０！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 263
+  },
+  {
+    "key": "BW_messages_common_0080_0264",
+    "original": "ポケモンフェスタに　きてくれて　\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来参加宝可梦庆典！\n请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 264
+  },
+  {
+    "key": "BW_messages_common_0080_0265",
+    "original": "ポケモンフェスタ２０１０に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来参加\n宝可梦庆典２０１０！\n请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 265
+  },
+  {
+    "key": "BW_messages_common_0080_0266",
+    "original": "ポケモンフェスタ２０１１に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来参加\n宝可梦庆典２０１１！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 266
+  },
+  {
+    "key": "BW_messages_common_0080_0267",
+    "original": "ポケモンフェスタ２０１２に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来参加\n宝可梦庆典２０１２！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 267
+  },
+  {
+    "key": "BW_messages_common_0080_0268",
+    "original": "ポケモンフェスタ２０１３に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来参加\n宝可梦庆典２０１３！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 268
+  },
+  {
+    "key": "BW_messages_common_0080_0269",
+    "original": "ポケモンフェスタ２０１４に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来参加\n宝可梦庆典２０１４！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 269
+  },
+  {
+    "key": "BW_messages_common_0080_0270",
+    "original": "ポケモンフェスタ２０１５に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来参加\n宝可梦庆典２０１５！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 270
+  },
+  {
+    "key": "BW_messages_common_0080_0271",
+    "original": "ポケモンフェスタ２０１６に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来参加\n宝可梦庆典２０１６！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 271
+  },
+  {
+    "key": "BW_messages_common_0080_0272",
+    "original": "ポケモンフェスタ２０１７に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来参加\n宝可梦庆典２０１７！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 272
+  },
+  {
+    "key": "BW_messages_common_0080_0273",
+    "original": "ポケモンフェスタ２０１８に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来参加\n宝可梦庆典２０１８！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 273
+  },
+  {
+    "key": "BW_messages_common_0080_0274",
+    "original": "ポケモンフェスタ２０１９に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来参加\n宝可梦庆典２０１９！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 274
+  },
+  {
+    "key": "BW_messages_common_0080_0275",
+    "original": "ポケモンフェスタ２０２０に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来参加\n宝可梦庆典２０２０！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 275
+  },
+  {
+    "key": "BW_messages_common_0080_0276",
+    "original": "ポケパークに　きてくれて　\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来宝可公园！\n请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 276
+  },
+  {
+    "key": "BW_messages_common_0080_0277",
+    "original": "ポケパークからの　プレゼント！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！！\n",
+    "translation": "来自宝可公园的礼物！\n请从宝可梦中心的\n快递员那里接收礼物吧！！",
+    "index": 277
+  },
+  {
+    "key": "BW_messages_common_0080_0278",
+    "original": "ポケパーク２０１０に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\n宝可公园２０１０！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 278
+  },
+  {
+    "key": "BW_messages_common_0080_0279",
+    "original": "ポケパーク２０１１に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\n宝可公园２０１１！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 279
+  },
+  {
+    "key": "BW_messages_common_0080_0280",
+    "original": "ポケパーク２０１２に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\n宝可公园２０１２！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 280
+  },
+  {
+    "key": "BW_messages_common_0080_0281",
+    "original": "ポケパーク２０１３に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\n宝可公园２０１３！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 281
+  },
+  {
+    "key": "BW_messages_common_0080_0282",
+    "original": "ポケパーク２０１４に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\n宝可公园２０１４！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 282
+  },
+  {
+    "key": "BW_messages_common_0080_0283",
+    "original": "ポケパーク２０１５に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\n宝可公园２０１５！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 283
+  },
+  {
+    "key": "BW_messages_common_0080_0284",
+    "original": "ポケパーク２０１６に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\n宝可公园２０１６！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 284
+  },
+  {
+    "key": "BW_messages_common_0080_0285",
+    "original": "ポケパーク２０１７に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\n宝可公园２０１７！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 285
+  },
+  {
+    "key": "BW_messages_common_0080_0286",
+    "original": "ポケパーク２０１８に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\n宝可公园２０１８！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 286
+  },
+  {
+    "key": "BW_messages_common_0080_0287",
+    "original": "ポケパーク２０１９に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\n宝可公园２０１９！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 287
+  },
+  {
+    "key": "BW_messages_common_0080_0288",
+    "original": "ポケパーク２０２０に　\nきてくれて　ありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！\n",
+    "translation": "感谢前来\n宝可公园２０２０！\n请从宝可梦中心的\n快递员那里接收礼物吧！\n",
+    "index": 288
+  },
+  {
+    "key": "BW_messages_common_0080_0289",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 289
+  },
+  {
+    "key": "BW_messages_common_0080_0290",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 290
+  },
+  {
+    "key": "BW_messages_common_0080_0291",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 291
+  },
+  {
+    "key": "BW_messages_common_0080_0292",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 292
+  },
+  {
+    "key": "BW_messages_common_0080_0293",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 293
+  },
+  {
+    "key": "BW_messages_common_0080_0294",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 294
+  },
+  {
+    "key": "BW_messages_common_0080_0295",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 295
+  },
+  {
+    "key": "BW_messages_common_0080_0296",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 296
+  },
+  {
+    "key": "BW_messages_common_0080_0297",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 297
+  },
+  {
+    "key": "BW_messages_common_0080_0298",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 298
+  },
+  {
+    "key": "BW_messages_common_0080_0299",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 299
+  },
+  {
+    "key": "BW_messages_common_0080_0300",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 300
+  },
+  {
+    "key": "BW_messages_common_0080_0301",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 301
+  },
+  {
+    "key": "BW_messages_common_0080_0302",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 302
+  },
+  {
+    "key": "BW_messages_common_0080_0303",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 303
+  },
+  {
+    "key": "BW_messages_common_0080_0304",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 304
+  },
+  {
+    "key": "BW_messages_common_0080_0305",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 305
+  },
+  {
+    "key": "BW_messages_common_0080_0306",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 306
+  },
+  {
+    "key": "BW_messages_common_0080_0307",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 307
+  },
+  {
+    "key": "BW_messages_common_0080_0308",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 308
+  },
+  {
+    "key": "BW_messages_common_0080_0309",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 309
+  },
+  {
+    "key": "BW_messages_common_0080_0310",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 310
+  },
+  {
+    "key": "BW_messages_common_0080_0311",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 311
+  },
+  {
+    "key": "BW_messages_common_0080_0312",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 312
+  },
+  {
+    "key": "BW_messages_common_0080_0313",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 313
+  },
+  {
+    "key": "BW_messages_common_0080_0314",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 314
+  },
+  {
+    "key": "BW_messages_common_0080_0315",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 315
+  },
+  {
+    "key": "BW_messages_common_0080_0316",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 316
+  },
+  {
+    "key": "BW_messages_common_0080_0317",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 317
+  },
+  {
+    "key": "BW_messages_common_0080_0318",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 318
+  },
+  {
+    "key": "BW_messages_common_0080_0319",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 319
+  },
+  {
+    "key": "BW_messages_common_0080_0320",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 320
+  },
+  {
+    "key": "BW_messages_common_0080_0321",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 321
+  },
+  {
+    "key": "BW_messages_common_0080_0322",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 322
+  },
+  {
+    "key": "BW_messages_common_0080_0323",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 323
+  },
+  {
+    "key": "BW_messages_common_0080_0324",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 324
+  },
+  {
+    "key": "BW_messages_common_0080_0325",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 325
+  },
+  {
+    "key": "BW_messages_common_0080_0326",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 326
+  },
+  {
+    "key": "BW_messages_common_0080_0327",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 327
+  },
+  {
+    "key": "BW_messages_common_0080_0328",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 328
+  },
+  {
+    "key": "BW_messages_common_0080_0329",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 329
+  },
+  {
+    "key": "BW_messages_common_0080_0330",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 330
+  },
+  {
+    "key": "BW_messages_common_0080_0331",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 331
+  },
+  {
+    "key": "BW_messages_common_0080_0332",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 332
+  },
+  {
+    "key": "BW_messages_common_0080_0333",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 333
+  },
+  {
+    "key": "BW_messages_common_0080_0334",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 334
+  },
+  {
+    "key": "BW_messages_common_0080_0335",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 335
+  },
+  {
+    "key": "BW_messages_common_0080_0336",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 336
+  },
+  {
+    "key": "BW_messages_common_0080_0337",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 337
+  },
+  {
+    "key": "BW_messages_common_0080_0338",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 338
+  },
+  {
+    "key": "BW_messages_common_0080_0339",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 339
+  },
+  {
+    "key": "BW_messages_common_0080_0340",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 340
+  },
+  {
+    "key": "BW_messages_common_0080_0341",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 341
+  },
+  {
+    "key": "BW_messages_common_0080_0342",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 342
+  },
+  {
+    "key": "BW_messages_common_0080_0343",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 343
+  },
+  {
+    "key": "BW_messages_common_0080_0344",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 344
+  },
+  {
+    "key": "BW_messages_common_0080_0345",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 345
+  },
+  {
+    "key": "BW_messages_common_0080_0346",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 346
+  },
+  {
+    "key": "BW_messages_common_0080_0347",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 347
+  },
+  {
+    "key": "BW_messages_common_0080_0348",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 348
+  },
+  {
+    "key": "BW_messages_common_0080_0349",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 349
+  },
+  {
+    "key": "BW_messages_common_0080_0350",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 350
+  },
+  {
+    "key": "BW_messages_common_0080_0351",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 351
+  },
+  {
+    "key": "BW_messages_common_0080_0352",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 352
+  },
+  {
+    "key": "BW_messages_common_0080_0353",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 353
+  },
+  {
+    "key": "BW_messages_common_0080_0354",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 354
+  },
+  {
+    "key": "BW_messages_common_0080_0355",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 355
+  },
+  {
+    "key": "BW_messages_common_0080_0356",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 356
+  },
+  {
+    "key": "BW_messages_common_0080_0357",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 357
+  },
+  {
+    "key": "BW_messages_common_0080_0358",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 358
+  },
+  {
+    "key": "BW_messages_common_0080_0359",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 359
+  },
+  {
+    "key": "BW_messages_common_0080_0360",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 360
+  },
+  {
+    "key": "BW_messages_common_0080_0361",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 361
+  },
+  {
+    "key": "BW_messages_common_0080_0362",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 362
+  },
+  {
+    "key": "BW_messages_common_0080_0363",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 363
+  },
+  {
+    "key": "BW_messages_common_0080_0364",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 364
+  },
+  {
+    "key": "BW_messages_common_0080_0365",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 365
+  },
+  {
+    "key": "BW_messages_common_0080_0366",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 366
+  },
+  {
+    "key": "BW_messages_common_0080_0367",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 367
+  },
+  {
+    "key": "BW_messages_common_0080_0368",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 368
+  },
+  {
+    "key": "BW_messages_common_0080_0369",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 369
+  },
+  {
+    "key": "BW_messages_common_0080_0370",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 370
+  },
+  {
+    "key": "BW_messages_common_0080_0371",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 371
+  },
+  {
+    "key": "BW_messages_common_0080_0372",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 372
+  },
+  {
+    "key": "BW_messages_common_0080_0373",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 373
+  },
+  {
+    "key": "BW_messages_common_0080_0374",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 374
+  },
+  {
+    "key": "BW_messages_common_0080_0375",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 375
+  },
+  {
+    "key": "BW_messages_common_0080_0376",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 376
+  },
+  {
+    "key": "BW_messages_common_0080_0377",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 377
+  },
+  {
+    "key": "BW_messages_common_0080_0378",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 378
+  },
+  {
+    "key": "BW_messages_common_0080_0379",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 379
+  },
+  {
+    "key": "BW_messages_common_0080_0380",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 380
+  },
+  {
+    "key": "BW_messages_common_0080_0381",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 381
+  },
+  {
+    "key": "BW_messages_common_0080_0382",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 382
+  },
+  {
+    "key": "BW_messages_common_0080_0383",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 383
+  },
+  {
+    "key": "BW_messages_common_0080_0384",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 384
+  },
+  {
+    "key": "BW_messages_common_0080_0385",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 385
+  },
+  {
+    "key": "BW_messages_common_0080_0386",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 386
+  },
+  {
+    "key": "BW_messages_common_0080_0387",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 387
+  },
+  {
+    "key": "BW_messages_common_0080_0388",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 388
+  },
+  {
+    "key": "BW_messages_common_0080_0389",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 389
+  },
+  {
+    "key": "BW_messages_common_0080_0390",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 390
+  },
+  {
+    "key": "BW_messages_common_0080_0391",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 391
+  },
+  {
+    "key": "BW_messages_common_0080_0392",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 392
+  },
+  {
+    "key": "BW_messages_common_0080_0393",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 393
+  },
+  {
+    "key": "BW_messages_common_0080_0394",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 394
+  },
+  {
+    "key": "BW_messages_common_0080_0395",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 395
+  },
+  {
+    "key": "BW_messages_common_0080_0396",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 396
+  },
+  {
+    "key": "BW_messages_common_0080_0397",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 397
+  },
+  {
+    "key": "BW_messages_common_0080_0398",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 398
+  },
+  {
+    "key": "BW_messages_common_0080_0399",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 399
+  },
+  {
+    "key": "BW_messages_common_0080_0400",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 400
+  },
+  {
+    "key": "BW_messages_common_0080_0401",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 401
+  },
+  {
+    "key": "BW_messages_common_0080_0402",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 402
+  },
+  {
+    "key": "BW_messages_common_0080_0403",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 403
+  },
+  {
+    "key": "BW_messages_common_0080_0404",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 404
+  },
+  {
+    "key": "BW_messages_common_0080_0405",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 405
+  },
+  {
+    "key": "BW_messages_common_0080_0406",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 406
+  },
+  {
+    "key": "BW_messages_common_0080_0407",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 407
+  },
+  {
+    "key": "BW_messages_common_0080_0408",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 408
+  },
+  {
+    "key": "BW_messages_common_0080_0409",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 409
+  },
+  {
+    "key": "BW_messages_common_0080_0410",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 410
+  },
+  {
+    "key": "BW_messages_common_0080_0411",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 411
+  },
+  {
+    "key": "BW_messages_common_0080_0412",
+    "original": "おくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！",
+    "translation": "请从宝可梦中心的\n快递员那里接收礼物吧！",
+    "index": 412
+  },
+  {
+    "key": "BW_messages_common_0080_0413",
+    "original": "ポケモンえいがを\nみにきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来观看\n宝可梦电影！\n您已从快递员那里\n接收了此礼物！",
+    "index": 413
+  },
+  {
+    "key": "BW_messages_common_0080_0414",
+    "original": "ポケモンえいが２０１０を　\nみにきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来观看\n宝可梦电影２０１０！\n您已从快递员那里\n接收了此礼物！",
+    "index": 414
+  },
+  {
+    "key": "BW_messages_common_0080_0415",
+    "original": "ポケモンえいが２０１１を　\nみにきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来观看\n宝可梦电影２０１１！\n您已从快递员那里\n接收了此礼物！",
+    "index": 415
+  },
+  {
+    "key": "BW_messages_common_0080_0416",
+    "original": "ポケモンえいが２０１２を　\nみにきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来观看\n宝可梦电影２０１２！\n您已从快递员那里\n接收了此礼物！",
+    "index": 416
+  },
+  {
+    "key": "BW_messages_common_0080_0417",
+    "original": "ポケモンえいが２０１３を　\nみにきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来观看\n宝可梦电影２０１３！\n您已从快递员那里\n接收了此礼物！",
+    "index": 417
+  },
+  {
+    "key": "BW_messages_common_0080_0418",
+    "original": "ポケモンえいが２０１４を　\nみにきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来观看\n宝可梦电影２０１４！\n您已从快递员那里\n接收了此礼物！",
+    "index": 418
+  },
+  {
+    "key": "BW_messages_common_0080_0419",
+    "original": "ポケモンえいが２０１５を　\nみにきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来观看\n宝可梦电影２０１５！\n您已从快递员那里\n接收了此礼物！",
+    "index": 419
+  },
+  {
+    "key": "BW_messages_common_0080_0420",
+    "original": "ポケモンえいが２０１６を　\nみにきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来观看\n宝可梦电影２０１６！\n您已从快递员那里\n接收了此礼物！",
+    "index": 420
+  },
+  {
+    "key": "BW_messages_common_0080_0421",
+    "original": "ポケモンえいが２０１７を　\nみにきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来观看\n宝可梦电影２０１７！\n您已从快递员那里\n接收了此礼物！",
+    "index": 421
+  },
+  {
+    "key": "BW_messages_common_0080_0422",
+    "original": "ポケモンえいが２０１８を　\nみにきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来观看\n宝可梦电影２０１８！\n您已从快递员那里\n接收了此礼物！",
+    "index": 422
+  },
+  {
+    "key": "BW_messages_common_0080_0423",
+    "original": "ポケモンえいが２０１９を　\nみにきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来观看\n宝可梦电影２０１９！\n您已从快递员那里\n接收了此礼物！",
+    "index": 423
+  },
+  {
+    "key": "BW_messages_common_0080_0424",
+    "original": "ポケモンえいが２０２０を　\nみにきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来观看\n宝可梦电影２０２０！\n您已从快递员那里\n接收了此礼物！",
+    "index": 424
+  },
+  {
+    "key": "BW_messages_common_0080_0425",
+    "original": "ポケモンセンターに\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来宝可梦中心！\n您已从快递员那里\n接收了此礼物！",
+    "index": 425
+  },
+  {
+    "key": "BW_messages_common_0080_0426",
+    "original": "ポケモンセンタートウキョーに　\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来东京宝可梦中心！\n您已从快递员那里\n接收了此礼物！",
+    "index": 426
+  },
+  {
+    "key": "BW_messages_common_0080_0427",
+    "original": "ポケモンセンターオーサカに　\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来大阪宝可梦中心！\n您已从快递员那里\n接收了此礼物！",
+    "index": 427
+  },
+  {
+    "key": "BW_messages_common_0080_0428",
+    "original": "ポケモンセンターフクオカに　\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来福冈宝可梦中心！\n您已从快递员那里\n接收了此礼物！",
+    "index": 428
+  },
+  {
+    "key": "BW_messages_common_0080_0429",
+    "original": "ポケモンセンターナゴヤに　\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来名古屋宝可梦中心！\n您已从快递员那里\n接收了此礼物！",
+    "index": 429
+  },
+  {
+    "key": "BW_messages_common_0080_0430",
+    "original": "ポケモンセンターサッポロに　\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来札幌宝可梦中心！\n您已从快递员那里\n接收了此礼物！",
+    "index": 430
+  },
+  {
+    "key": "BW_messages_common_0080_0431",
+    "original": "ポケモンセンターヨコハマに　\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来横滨宝可梦中心！\n您已从快递员那里\n接收了此礼物！",
+    "index": 431
+  },
+  {
+    "key": "BW_messages_common_0080_0432",
+    "original": "ポケモンワールドチャンピオンシップス\nにさんかしてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢参加Pokémon World Championships\n（宝可梦世界锦标赛）！\n您已从快递员那里\n接收了此礼物！",
+    "index": 432
+  },
+  {
+    "key": "BW_messages_common_0080_0433",
+    "original": "ＷＣＳ２０１０に　さんかしてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢参加\nＷＣＳ２０１０！\n您已从快递员那里\n接收了此礼物！",
+    "index": 433
+  },
+  {
+    "key": "BW_messages_common_0080_0434",
+    "original": "ＷＣＳ２０１１に　さんかしてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢参加\nＷＣＳ２０１１！\n您已从快递员那里\n接收了此礼物！",
+    "index": 434
+  },
+  {
+    "key": "BW_messages_common_0080_0435",
+    "original": "ＷＣＳ２０１２に　さんかしてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢参加\nＷＣＳ２０１２！\n您已从快递员那里\n接收了此礼物！",
+    "index": 435
+  },
+  {
+    "key": "BW_messages_common_0080_0436",
+    "original": "ＷＣＳ２０１３に　さんかしてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢参加\nＷＣＳ２０１３！\n您已从快递员那里\n接收了此礼物！",
+    "index": 436
+  },
+  {
+    "key": "BW_messages_common_0080_0437",
+    "original": "ＷＣＳ２０１４に　さんかしてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢参加\nＷＣＳ２０１４！\n您已从快递员那里\n接收了此礼物！",
+    "index": 437
+  },
+  {
+    "key": "BW_messages_common_0080_0438",
+    "original": "ＷＣＳ２０１５に　さんかしてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢参加\nＷＣＳ２０１５！\n您已从快递员那里\n接收了此礼物！",
+    "index": 438
+  },
+  {
+    "key": "BW_messages_common_0080_0439",
+    "original": "ＷＣＳ２０１６に　さんかしてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢参加\nＷＣＳ２０１６！\n您已从快递员那里\n接收了此礼物！",
+    "index": 439
+  },
+  {
+    "key": "BW_messages_common_0080_0440",
+    "original": "ＷＣＳ２０１７に　さんかしてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢参加\nＷＣＳ２０１７！\n您已从快递员那里\n接收了此礼物！",
+    "index": 440
+  },
+  {
+    "key": "BW_messages_common_0080_0441",
+    "original": "ＷＣＳ２０１８に　さんかしてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢参加\nＷＣＳ２０１８！\n您已从快递员那里\n接收了此礼物！",
+    "index": 441
+  },
+  {
+    "key": "BW_messages_common_0080_0442",
+    "original": "ＷＣＳ２０１９に　さんかしてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢参加\nＷＣＳ２０１９！\n您已从快递员那里\n接收了此礼物！",
+    "index": 442
+  },
+  {
+    "key": "BW_messages_common_0080_0443",
+    "original": "ＷＣＳ２０２０に　さんかしてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢参加\nＷＣＳ２０２０！\n您已从快递员那里\n接收了此礼物！",
+    "index": 443
+  },
+  {
+    "key": "BW_messages_common_0080_0444",
+    "original": "Ｗｏｒｌｄｓに　きてくれて　\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来Ｗｏｒｌｄｓ！\n您已从快递员那里\n接收了此礼物！",
+    "index": 444
+  },
+  {
+    "key": "BW_messages_common_0080_0445",
+    "original": "Ｗｏｒｌｄｓ２０１０に　\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来\nＷｏｒｌｄｓ２０１０！\n您已从快递员那里\n接收了此礼物！",
+    "index": 445
+  },
+  {
+    "key": "BW_messages_common_0080_0446",
+    "original": "Ｗｏｒｌｄｓ２０１１に　\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来\nＷｏｒｌｄｓ２０１１！\n您已从快递员那里\n接收了此礼物！",
+    "index": 446
+  },
+  {
+    "key": "BW_messages_common_0080_0447",
+    "original": "Ｗｏｒｌｄｓ２０１２に　\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来\nＷｏｒｌｄｓ２０１２！\n您已从快递员那里\n接收了此礼物！",
+    "index": 447
+  },
+  {
+    "key": "BW_messages_common_0080_0448",
+    "original": "Ｗｏｒｌｄｓ２０１３に　\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来\nＷｏｒｌｄｓ２０１３！\n您已从快递员那里\n接收了此礼物！",
+    "index": 448
+  },
+  {
+    "key": "BW_messages_common_0080_0449",
+    "original": "Ｗｏｒｌｄｓ２０１４に　\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来\nＷｏｒｌｄｓ２０１４！\n您已从快递员那里\n接收了此礼物！",
+    "index": 449
+  },
+  {
+    "key": "BW_messages_common_0080_0450",
+    "original": "Ｗｏｒｌｄｓ２０１５に　\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来\nＷｏｒｌｄｓ２０１５！\n您已从快递员那里\n接收了此礼物！",
+    "index": 450
+  },
+  {
+    "key": "BW_messages_common_0080_0451",
+    "original": "Ｗｏｒｌｄｓ２０１６に　\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来\nＷｏｒｌｄｓ２０１６！\n您已从快递员那里\n接收了此礼物！",
+    "index": 451
+  },
+  {
+    "key": "BW_messages_common_0080_0452",
+    "original": "Ｗｏｒｌｄｓ２０１７に　\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来\nＷｏｒｌｄｓ２０１７！\n您已从快递员那里\n接收了此礼物！",
+    "index": 452
+  },
+  {
+    "key": "BW_messages_common_0080_0453",
+    "original": "Ｗｏｒｌｄｓ２０１８に　\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来\nＷｏｒｌｄｓ２０１８！\n您已从快递员那里\n接收了此礼物！",
+    "index": 453
+  },
+  {
+    "key": "BW_messages_common_0080_0454",
+    "original": "Ｗｏｒｌｄｓ２０１９に　\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来\nＷｏｒｌｄｓ２０１９！\n您已从快递员那里\n接收了此礼物！",
+    "index": 454
+  },
+  {
+    "key": "BW_messages_common_0080_0455",
+    "original": "Ｗｏｒｌｄｓ２０２０に　\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来\nＷｏｒｌｄｓ２０２０！\n您已从快递员那里\n接收了此礼物！",
+    "index": 455
+  },
+  {
+    "key": "BW_messages_common_0080_0456",
+    "original": "Ｖｉｄｅｏ Ｇａｍｅ Ｅｖｅｎｔに\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来\nＶｉｄｅｏ Ｇａｍｅ Ｅｖｅｎｔ！\n您已从快递员那里\n接收了此礼物！",
+    "index": 456
+  },
+  {
+    "key": "BW_messages_common_0080_0457",
+    "original": "Ｖｉｄｅｏ Ｇａｍｅ Ｅｖｅｎｔ\n２０１０に　きてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来Ｖｉｄｅｏ Ｇａｍｅ\nＥｖｅｎｔ ２０１０！\n您已从快递员那里\n接收了此礼物！",
+    "index": 457
+  },
+  {
+    "key": "BW_messages_common_0080_0458",
+    "original": "Ｖｉｄｅｏ Ｇａｍｅ Ｅｖｅｎｔ\n２０１１に　きてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来Ｖｉｄｅｏ Ｇａｍｅ\nＥｖｅｎｔ ２０１１！\n您已从快递员那里\n接收了此礼物！",
+    "index": 458
+  },
+  {
+    "key": "BW_messages_common_0080_0459",
+    "original": "Ｖｉｄｅｏ Ｇａｍｅ Ｅｖｅｎｔ\n２０１２に　きてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来Ｖｉｄｅｏ Ｇａｍｅ\nＥｖｅｎｔ ２０１２！\n您已从快递员那里\n接收了此礼物！",
+    "index": 459
+  },
+  {
+    "key": "BW_messages_common_0080_0460",
+    "original": "Ｖｉｄｅｏ Ｇａｍｅ Ｅｖｅｎｔ\n２０１３に　きてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来Ｖｉｄｅｏ Ｇａｍｅ\nＥｖｅｎｔ ２０１３！\n您已从快递员那里\n接收了此礼物！",
+    "index": 460
+  },
+  {
+    "key": "BW_messages_common_0080_0461",
+    "original": "Ｖｉｄｅｏ Ｇａｍｅ Ｅｖｅｎｔ\n２０１４に　きてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来Ｖｉｄｅｏ Ｇａｍｅ\nＥｖｅｎｔ ２０１４！\n您已从快递员那里\n接收了此礼物！",
+    "index": 461
+  },
+  {
+    "key": "BW_messages_common_0080_0462",
+    "original": "Ｖｉｄｅｏ Ｇａｍｅ Ｅｖｅｎｔ\n２０１５に　きてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来Ｖｉｄｅｏ Ｇａｍｅ\nＥｖｅｎｔ ２０１５！\n您已从快递员那里\n接收了此礼物！",
+    "index": 462
+  },
+  {
+    "key": "BW_messages_common_0080_0463",
+    "original": "Ｖｉｄｅｏ Ｇａｍｅ Ｅｖｅｎｔ\n２０１６に　きてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来Ｖｉｄｅｏ Ｇａｍｅ\nＥｖｅｎｔ ２０１６！\n您已从快递员那里\n接收了此礼物！",
+    "index": 463
+  },
+  {
+    "key": "BW_messages_common_0080_0464",
+    "original": "Ｖｉｄｅｏ Ｇａｍｅ Ｅｖｅｎｔ\n２０１７に　きてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来Ｖｉｄｅｏ Ｇａｍｅ\nＥｖｅｎｔ ２０１７！\n您已从快递员那里\n接收了此礼物！",
+    "index": 464
+  },
+  {
+    "key": "BW_messages_common_0080_0465",
+    "original": "Ｖｉｄｅｏ Ｇａｍｅ Ｅｖｅｎｔ\n２０１８に　きてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来Ｖｉｄｅｏ Ｇａｍｅ\nＥｖｅｎｔ ２０１８！\n您已从快递员那里\n接收了此礼物！",
+    "index": 465
+  },
+  {
+    "key": "BW_messages_common_0080_0466",
+    "original": "Ｖｉｄｅｏ Ｇａｍｅ Ｅｖｅｎｔ\n２０１９に　きてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来Ｖｉｄｅｏ Ｇａｍｅ\nＥｖｅｎｔ ２０１９！\n您已从快递员那里\n接收了此礼物！",
+    "index": 466
+  },
+  {
+    "key": "BW_messages_common_0080_0467",
+    "original": "Ｖｉｄｅｏ Ｇａｍｅ Ｅｖｅｎｔ\n２０２０に　きてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来Ｖｉｄｅｏ Ｇａｍｅ\nＥｖｅｎｔ ２０２０！\n您已从快递员那里\n接收了此礼物！",
+    "index": 467
+  },
+  {
+    "key": "BW_messages_common_0080_0468",
+    "original": "ＶＧＣ２０１０に　さんかしてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢参加\nＶＧＣ２０１０！\n您已从快递员那里\n接收了此礼物！",
+    "index": 468
+  },
+  {
+    "key": "BW_messages_common_0080_0469",
+    "original": "ＶＧＣ２０１１に　さんかしてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢参加\nＶＧＣ２０１１！\n您已从快递员那里\n接收了此礼物！",
+    "index": 469
+  },
+  {
+    "key": "BW_messages_common_0080_0470",
+    "original": "ＶＧＣ２０１２に　さんかしてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢参加\nＶＧＣ２０１２！\n您已从快递员那里\n接收了此礼物！",
+    "index": 470
+  },
+  {
+    "key": "BW_messages_common_0080_0471",
+    "original": "ＶＧＣ２０１３に　さんかしてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢参加\nＶＧＣ２０１３！\n您已从快递员那里\n接收了此礼物！",
+    "index": 471
+  },
+  {
+    "key": "BW_messages_common_0080_0472",
+    "original": "ＶＧＣ２０１４に　さんかしてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢参加\nＶＧＣ２０１４！\n您已从快递员那里\n接收了此礼物！",
+    "index": 472
+  },
+  {
+    "key": "BW_messages_common_0080_0473",
+    "original": "ＶＧＣ２０１５に　さんかしてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢参加\nＶＧＣ２０１５！\n您已从快递员那里\n接收了此礼物！",
+    "index": 473
+  },
+  {
+    "key": "BW_messages_common_0080_0474",
+    "original": "ＶＧＣ２０１６に　さんかしてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢参加\nＶＧＣ２０１６！\n您已从快递员那里\n接收了此礼物！",
+    "index": 474
+  },
+  {
+    "key": "BW_messages_common_0080_0475",
+    "original": "ＶＧＣ２０１７に　さんかしてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢参加\nＶＧＣ２０１７！\n您已从快递员那里\n接收了此礼物！",
+    "index": 475
+  },
+  {
+    "key": "BW_messages_common_0080_0476",
+    "original": "ＶＧＣ２０１８に　さんかしてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢参加\nＶＧＣ２０１８！\n您已从快递员那里\n接收了此礼物！",
+    "index": 476
+  },
+  {
+    "key": "BW_messages_common_0080_0477",
+    "original": "ＶＧＣ２０１９に　さんかしてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢参加\nＶＧＣ２０１９！\n您已从快递员那里\n接收了此礼物！",
+    "index": 477
+  },
+  {
+    "key": "BW_messages_common_0080_0478",
+    "original": "ＶＧＣ２０２０に　さんかしてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢参加\nＶＧＣ２０２０！\n您已从快递员那里\n接收了此礼物！",
+    "index": 478
+  },
+  {
+    "key": "BW_messages_common_0080_0479",
+    "original": "イベントに　きてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢您光临活动！\n您已从快递员那里\n接收了此礼物！",
+    "index": 479
+  },
+  {
+    "key": "BW_messages_common_0080_0480",
+    "original": "ポケモンの　イベントに　きてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来参加宝可梦的活动！\n您已从快递员那里\n接收了此礼物！",
+    "index": 480
+  },
+  {
+    "key": "BW_messages_common_0080_0481",
+    "original": "ポケモンを　あそんでくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢游玩宝可梦！\n您已从快递员那里\n接收了此礼物！",
+    "index": 481
+  },
+  {
+    "key": "BW_messages_common_0080_0482",
+    "original": "おみせに　きてくれて　ありがとう！ \nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢来店！\n您已从快递员那里\n接收了此礼物！",
+    "index": 482
+  },
+  {
+    "key": "BW_messages_common_0080_0483",
+    "original": "バトルたいかいに　さんかしてくれて　\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢参加对战大赛！\n您已从快递员那里\n接收了此礼物！",
+    "index": 483
+  },
+  {
+    "key": "BW_messages_common_0080_0484",
+    "original": "ゲームイベントに　さんかしてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢参加游戏活动！\n您已从快递员那里\n接收了此礼物！",
+    "index": 484
+  },
+  {
+    "key": "BW_messages_common_0080_0485",
+    "original": "ゲームイベントからの　プレゼント！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！！\n",
+    "translation": "来自游戏活动的礼物！\n请从宝可梦中心的\n快递员那里接收礼物吧！！",
+    "index": 485
+  },
+  {
+    "key": "BW_messages_common_0080_0486",
+    "original": "ポケモンだいすきクラブからの\nプレゼント！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "来自宝可梦发烧友俱乐部的礼物！\n您已从快递员那里\n接收了此礼物！",
+    "index": 486
+  },
+  {
+    "key": "BW_messages_common_0080_0487",
+    "original": "ポケモンサンデーを　みてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！！\n",
+    "translation": "感谢您观看宝可梦星期天！\n请从宝可梦中心的\n快递员那里接收礼物吧！！\n",
+    "index": 487
+  },
+  {
+    "key": "BW_messages_common_0080_0488",
+    "original": "ポケモンサンデーからの\nプレゼント！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！！\n",
+    "translation": "宝可梦星期天的礼物！\n请从宝可梦中心的\n快递员那里接收礼物吧！！\n",
+    "index": 488
+  },
+  {
+    "key": "BW_messages_common_0080_0489",
+    "original": "チャレンジひろばに　さんかしてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢您参与挑战广场！\n您已从快递员那里\n接收了此礼物！",
+    "index": 489
+  },
+  {
+    "key": "BW_messages_common_0080_0490",
+    "original": "チャレンジひろばからの　プレゼント！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！！\n",
+    "translation": "挑战广场的礼物！\n请从宝可梦中心的\n快递员那里接收礼物吧！！\n",
+    "index": 490
+  },
+  {
+    "key": "BW_messages_common_0080_0491",
+    "original": "バトルチャレンジに　さんかしてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢您参与对战挑战！\n您已从快递员那里\n接收了此礼物！",
+    "index": 491
+  },
+  {
+    "key": "BW_messages_common_0080_0492",
+    "original": "バトルチャレンジからの　プレゼント！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！！\n",
+    "translation": "对战挑战的礼物！\n请从宝可梦中心的\n快递员那里接收礼物吧！！\n",
+    "index": 492
+  },
+  {
+    "key": "BW_messages_common_0080_0493",
+    "original": "トレーナーズコートに　さんかしてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢您参与训练家场地！\n您已从快递员那里\n接收了此礼物！",
+    "index": 493
+  },
+  {
+    "key": "BW_messages_common_0080_0494",
+    "original": "トレーナーズコートからの　プレゼント！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！！\n",
+    "translation": "训练家场地的礼物！\n请从宝可梦中心的\n快递员那里接收礼物吧！！\n",
+    "index": 494
+  },
+  {
+    "key": "BW_messages_common_0080_0495",
+    "original": "バトルツアーに　さんかしてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢您参与对战巡回！\n您已从快递员那里\n接收了此礼物！",
+    "index": 495
+  },
+  {
+    "key": "BW_messages_common_0080_0496",
+    "original": "バトルツアーからの　プレゼント！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！！\n",
+    "translation": "对战巡回的礼物！\n请从宝可梦中心的\n快递员那里接收礼物吧！！\n",
+    "index": 496
+  },
+  {
+    "key": "BW_messages_common_0080_0497",
+    "original": "ポケモンの　コンサートに　きてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来宝可梦音乐会！\n您已从快递员那里\n接收了此礼物！",
+    "index": 497
+  },
+  {
+    "key": "BW_messages_common_0080_0498",
+    "original": "ポケモンの　アニメを　みてくれて\nありがとう！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！！\n",
+    "translation": "感谢观看宝可梦动画片！\n请从宝可梦中心的\n快递员那里接收礼物吧！！",
+    "index": 498
+  },
+  {
+    "key": "BW_messages_common_0080_0499",
+    "original": "Ｗｉ－Ｆｉコネクションを　\nあそんでくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢您使用Ｗｉ－Ｆｉ连接！\n您已从快递员那里\n接收了此礼物！",
+    "index": 499
+  },
+  {
+    "key": "BW_messages_common_0080_0500",
+    "original": "ダウンロード　してくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢下载！\n您已从快递员那里\n接收了此礼物！",
+    "index": 500
+  },
+  {
+    "key": "BW_messages_common_0080_0501",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 501
+  },
+  {
+    "key": "BW_messages_common_0080_0502",
+    "original": "ポケモンレンジャーを　あそんでくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢游玩《宝可梦巡护员》！\n您已从快递员那里\n接收了此礼物！",
+    "index": 502
+  },
+  {
+    "key": "BW_messages_common_0080_0503",
+    "original": "レンジャーユニオンから\nポケモンほごの　いらいが　きたぞ！\nポケモンは　はいたついんが\nおわたししました！",
+    "translation": "巡护员联盟发来了\n保护宝可梦的委托！\n您已从快递员那里\n领取了宝可梦！",
+    "index": 503
+  },
+  {
+    "key": "BW_messages_common_0080_0504",
+    "original": "レンジャーユニオンから\nタマゴほごの　いらいが　きたぞ！\nタマゴは　はいたついんが\nおわたししました！",
+    "translation": "巡护员联盟发来了\n保护蛋的委托！\n您已从快递员那里\n接收了蛋！",
+    "index": 504
+  },
+  {
+    "key": "BW_messages_common_0080_0505",
+    "original": "ポケモンドリームワールドを　\nあそんでくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢您游玩宝可梦梦境世界！\n您已从快递员那里\n接收了此礼物！",
+    "index": 505
+  },
+  {
+    "key": "BW_messages_common_0080_0506",
+    "original": "ポケモンドリームワールドからの　\nプレゼント！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "宝可梦梦境世界的礼物！\n您已从快递员那里\n接收了此礼物！",
+    "index": 506
+  },
+  {
+    "key": "BW_messages_common_0080_0507",
+    "original": "ＰＤＷを　あそんでくれて　\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢您游玩ＰＤＷ！\n您已从快递员那里\n接收了此礼物！",
+    "index": 507
+  },
+  {
+    "key": "BW_messages_common_0080_0508",
+    "original": "ＰＤＷからの　プレゼント！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "ＰＤＷ的礼物！\n您已从快递员那里\n接收了此礼物！",
+    "index": 508
+  },
+  {
+    "key": "BW_messages_common_0080_0509",
+    "original": "ポケモンイベント２０１０に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来参加\n宝可梦活动２０１０！\n您已从快递员那里\n接收了此礼物！",
+    "index": 509
+  },
+  {
+    "key": "BW_messages_common_0080_0510",
+    "original": "ポケモンイベント２０１１に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来参加\n宝可梦活动２０１１！\n您已从快递员那里\n接收了此礼物！",
+    "index": 510
+  },
+  {
+    "key": "BW_messages_common_0080_0511",
+    "original": "ポケモンイベント２０１２に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来参加\n宝可梦活动２０１２！\n您已从快递员那里\n接收了此礼物！",
+    "index": 511
+  },
+  {
+    "key": "BW_messages_common_0080_0512",
+    "original": "ポケモンイベント２０１３に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来参加\n宝可梦活动２０１３！\n您已从快递员那里\n接收了此礼物！",
+    "index": 512
+  },
+  {
+    "key": "BW_messages_common_0080_0513",
+    "original": "ポケモンイベント２０１４に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来参加\n宝可梦活动２０１４！\n您已从快递员那里\n接收了此礼物！",
+    "index": 513
+  },
+  {
+    "key": "BW_messages_common_0080_0514",
+    "original": "ポケモンイベント２０１５に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来参加\n宝可梦活动２０１５！\n您已从快递员那里\n接收了此礼物！",
+    "index": 514
+  },
+  {
+    "key": "BW_messages_common_0080_0515",
+    "original": "ポケモンイベント２０１６に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来参加\n宝可梦活动２０１６！\n您已从快递员那里\n接收了此礼物！",
+    "index": 515
+  },
+  {
+    "key": "BW_messages_common_0080_0516",
+    "original": "ポケモンイベント２０１７に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来参加\n宝可梦活动２０１７！\n您已从快递员那里\n接收了此礼物！",
+    "index": 516
+  },
+  {
+    "key": "BW_messages_common_0080_0517",
+    "original": "ポケモンイベント２０１８に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来参加\n宝可梦活动２０１８！\n您已从快递员那里\n接收了此礼物！",
+    "index": 517
+  },
+  {
+    "key": "BW_messages_common_0080_0518",
+    "original": "ポケモンイベント２０１９に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来参加\n宝可梦活动２０１９！\n您已从快递员那里\n接收了此礼物！",
+    "index": 518
+  },
+  {
+    "key": "BW_messages_common_0080_0519",
+    "original": "ポケモンイベント２０２０に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来参加\n宝可梦活动２０２０！\n您已从快递员那里\n接收了此礼物！",
+    "index": 519
+  },
+  {
+    "key": "BW_messages_common_0080_0520",
+    "original": "ポケモンフェスタに　きてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来参加宝可梦庆典！\n您已从快递员那里\n接收了此礼物！",
+    "index": 520
+  },
+  {
+    "key": "BW_messages_common_0080_0521",
+    "original": "ポケモンフェスタ２０１０に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来参加\n宝可梦庆典２０１０！\n您已从快递员那里\n接收了此礼物！",
+    "index": 521
+  },
+  {
+    "key": "BW_messages_common_0080_0522",
+    "original": "ポケモンフェスタ２０１１に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来参加\n宝可梦庆典２０１１！\n您已从快递员那里\n接收了此礼物！",
+    "index": 522
+  },
+  {
+    "key": "BW_messages_common_0080_0523",
+    "original": "ポケモンフェスタ２０１２に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来参加\n宝可梦庆典２０１２！\n您已从快递员那里\n接收了此礼物！",
+    "index": 523
+  },
+  {
+    "key": "BW_messages_common_0080_0524",
+    "original": "ポケモンフェスタ２０１３に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来参加\n宝可梦庆典２０１３！\n您已从快递员那里\n接收了此礼物！",
+    "index": 524
+  },
+  {
+    "key": "BW_messages_common_0080_0525",
+    "original": "ポケモンフェスタ２０１４に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来参加\n宝可梦庆典２０１４！\n您已从快递员那里\n接收了此礼物！",
+    "index": 525
+  },
+  {
+    "key": "BW_messages_common_0080_0526",
+    "original": "ポケモンフェスタ２０１５に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来参加\n宝可梦庆典２０１５！\n您已从快递员那里\n接收了此礼物！",
+    "index": 526
+  },
+  {
+    "key": "BW_messages_common_0080_0527",
+    "original": "ポケモンフェスタ２０１６に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来参加\n宝可梦庆典２０１６！\n您已从快递员那里\n接收了此礼物！",
+    "index": 527
+  },
+  {
+    "key": "BW_messages_common_0080_0528",
+    "original": "ポケモンフェスタ２０１７に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来参加\n宝可梦庆典２０１７！\n您已从快递员那里\n接收了此礼物！",
+    "index": 528
+  },
+  {
+    "key": "BW_messages_common_0080_0529",
+    "original": "ポケモンフェスタ２０１８に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来参加\n宝可梦庆典２０１８！\n您已从快递员那里\n接收了此礼物！",
+    "index": 529
+  },
+  {
+    "key": "BW_messages_common_0080_0530",
+    "original": "ポケモンフェスタ２０１９に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来参加\n宝可梦庆典２０１９！\n您已从快递员那里\n接收了此礼物！",
+    "index": 530
+  },
+  {
+    "key": "BW_messages_common_0080_0531",
+    "original": "ポケモンフェスタ２０２０に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来参加\n宝可梦庆典２０２０！\n您已从快递员那里\n接收了此礼物！",
+    "index": 531
+  },
+  {
+    "key": "BW_messages_common_0080_0532",
+    "original": "ポケパークに　きてくれて\nありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来宝可公园！\n您已从快递员那里\n接收了此礼物！",
+    "index": 532
+  },
+  {
+    "key": "BW_messages_common_0080_0533",
+    "original": "ポケパークからの　プレゼント！\nおくりものは　ポケモンセンターにいる\nはいたついんから　うけとってね！！\n",
+    "translation": "来自宝可公园的礼物！\n请从宝可梦中心的\n快递员那里接收礼物吧！！",
+    "index": 533
+  },
+  {
+    "key": "BW_messages_common_0080_0534",
+    "original": "ポケパーク２０１０に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来宝可公园２０１０！\n您已从快递员那里\n接收了此礼物！",
+    "index": 534
+  },
+  {
+    "key": "BW_messages_common_0080_0535",
+    "original": "ポケパーク２０１１に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来宝可公园２０１１！\n您已从快递员那里\n接收了此礼物！",
+    "index": 535
+  },
+  {
+    "key": "BW_messages_common_0080_0536",
+    "original": "ポケパーク２０１２に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来宝可公园２０１２！\n您已从快递员那里\n接收了此礼物！",
+    "index": 536
+  },
+  {
+    "key": "BW_messages_common_0080_0537",
+    "original": "ポケパーク２０１３に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来宝可公园２０１３！\n您已从快递员那里\n接收了此礼物！",
+    "index": 537
+  },
+  {
+    "key": "BW_messages_common_0080_0538",
+    "original": "ポケパーク２０１４に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来宝可公园２０１４！\n您已从快递员那里\n接收了此礼物！",
+    "index": 538
+  },
+  {
+    "key": "BW_messages_common_0080_0539",
+    "original": "ポケパーク２０１５に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来宝可公园２０１５！\n您已从快递员那里\n接收了此礼物！",
+    "index": 539
+  },
+  {
+    "key": "BW_messages_common_0080_0540",
+    "original": "ポケパーク２０１６に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来宝可公园２０１６！\n您已从快递员那里\n接收了此礼物！",
+    "index": 540
+  },
+  {
+    "key": "BW_messages_common_0080_0541",
+    "original": "ポケパーク２０１７に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来宝可公园２０１７！\n您已从快递员那里\n接收了此礼物！",
+    "index": 541
+  },
+  {
+    "key": "BW_messages_common_0080_0542",
+    "original": "ポケパーク２０１８に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来宝可公园２０１８！\n您已从快递员那里\n接收了此礼物！",
+    "index": 542
+  },
+  {
+    "key": "BW_messages_common_0080_0543",
+    "original": "ポケパーク２０１９に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来宝可公园２０１９！\n您已从快递员那里\n接收了此礼物！",
+    "index": 543
+  },
+  {
+    "key": "BW_messages_common_0080_0544",
+    "original": "ポケパーク２０２０に\nきてくれて　ありがとう！\nこの　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "感谢前来宝可公园２０２０！\n您已从快递员那里\n接收了此礼物！",
+    "index": 544
+  },
+  {
+    "key": "BW_messages_common_0080_0545",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 545
+  },
+  {
+    "key": "BW_messages_common_0080_0546",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 546
+  },
+  {
+    "key": "BW_messages_common_0080_0547",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 547
+  },
+  {
+    "key": "BW_messages_common_0080_0548",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 548
+  },
+  {
+    "key": "BW_messages_common_0080_0549",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 549
+  },
+  {
+    "key": "BW_messages_common_0080_0550",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 550
+  },
+  {
+    "key": "BW_messages_common_0080_0551",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 551
+  },
+  {
+    "key": "BW_messages_common_0080_0552",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 552
+  },
+  {
+    "key": "BW_messages_common_0080_0553",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 553
+  },
+  {
+    "key": "BW_messages_common_0080_0554",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 554
+  },
+  {
+    "key": "BW_messages_common_0080_0555",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 555
+  },
+  {
+    "key": "BW_messages_common_0080_0556",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 556
+  },
+  {
+    "key": "BW_messages_common_0080_0557",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 557
+  },
+  {
+    "key": "BW_messages_common_0080_0558",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 558
+  },
+  {
+    "key": "BW_messages_common_0080_0559",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 559
+  },
+  {
+    "key": "BW_messages_common_0080_0560",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 560
+  },
+  {
+    "key": "BW_messages_common_0080_0561",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 561
+  },
+  {
+    "key": "BW_messages_common_0080_0562",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 562
+  },
+  {
+    "key": "BW_messages_common_0080_0563",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 563
+  },
+  {
+    "key": "BW_messages_common_0080_0564",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 564
+  },
+  {
+    "key": "BW_messages_common_0080_0565",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 565
+  },
+  {
+    "key": "BW_messages_common_0080_0566",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 566
+  },
+  {
+    "key": "BW_messages_common_0080_0567",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 567
+  },
+  {
+    "key": "BW_messages_common_0080_0568",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 568
+  },
+  {
+    "key": "BW_messages_common_0080_0569",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 569
+  },
+  {
+    "key": "BW_messages_common_0080_0570",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 570
+  },
+  {
+    "key": "BW_messages_common_0080_0571",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 571
+  },
+  {
+    "key": "BW_messages_common_0080_0572",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 572
+  },
+  {
+    "key": "BW_messages_common_0080_0573",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 573
+  },
+  {
+    "key": "BW_messages_common_0080_0574",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 574
+  },
+  {
+    "key": "BW_messages_common_0080_0575",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 575
+  },
+  {
+    "key": "BW_messages_common_0080_0576",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 576
+  },
+  {
+    "key": "BW_messages_common_0080_0577",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 577
+  },
+  {
+    "key": "BW_messages_common_0080_0578",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 578
+  },
+  {
+    "key": "BW_messages_common_0080_0579",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 579
+  },
+  {
+    "key": "BW_messages_common_0080_0580",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 580
+  },
+  {
+    "key": "BW_messages_common_0080_0581",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 581
+  },
+  {
+    "key": "BW_messages_common_0080_0582",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 582
+  },
+  {
+    "key": "BW_messages_common_0080_0583",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 583
+  },
+  {
+    "key": "BW_messages_common_0080_0584",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 584
+  },
+  {
+    "key": "BW_messages_common_0080_0585",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 585
+  },
+  {
+    "key": "BW_messages_common_0080_0586",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 586
+  },
+  {
+    "key": "BW_messages_common_0080_0587",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 587
+  },
+  {
+    "key": "BW_messages_common_0080_0588",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 588
+  },
+  {
+    "key": "BW_messages_common_0080_0589",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 589
+  },
+  {
+    "key": "BW_messages_common_0080_0590",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 590
+  },
+  {
+    "key": "BW_messages_common_0080_0591",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 591
+  },
+  {
+    "key": "BW_messages_common_0080_0592",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 592
+  },
+  {
+    "key": "BW_messages_common_0080_0593",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 593
+  },
+  {
+    "key": "BW_messages_common_0080_0594",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 594
+  },
+  {
+    "key": "BW_messages_common_0080_0595",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 595
+  },
+  {
+    "key": "BW_messages_common_0080_0596",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 596
+  },
+  {
+    "key": "BW_messages_common_0080_0597",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 597
+  },
+  {
+    "key": "BW_messages_common_0080_0598",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 598
+  },
+  {
+    "key": "BW_messages_common_0080_0599",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 599
+  },
+  {
+    "key": "BW_messages_common_0080_0600",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 600
+  },
+  {
+    "key": "BW_messages_common_0080_0601",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 601
+  },
+  {
+    "key": "BW_messages_common_0080_0602",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 602
+  },
+  {
+    "key": "BW_messages_common_0080_0603",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 603
+  },
+  {
+    "key": "BW_messages_common_0080_0604",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 604
+  },
+  {
+    "key": "BW_messages_common_0080_0605",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 605
+  },
+  {
+    "key": "BW_messages_common_0080_0606",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 606
+  },
+  {
+    "key": "BW_messages_common_0080_0607",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 607
+  },
+  {
+    "key": "BW_messages_common_0080_0608",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 608
+  },
+  {
+    "key": "BW_messages_common_0080_0609",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 609
+  },
+  {
+    "key": "BW_messages_common_0080_0610",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 610
+  },
+  {
+    "key": "BW_messages_common_0080_0611",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 611
+  },
+  {
+    "key": "BW_messages_common_0080_0612",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 612
+  },
+  {
+    "key": "BW_messages_common_0080_0613",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 613
+  },
+  {
+    "key": "BW_messages_common_0080_0614",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 614
+  },
+  {
+    "key": "BW_messages_common_0080_0615",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 615
+  },
+  {
+    "key": "BW_messages_common_0080_0616",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 616
+  },
+  {
+    "key": "BW_messages_common_0080_0617",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 617
+  },
+  {
+    "key": "BW_messages_common_0080_0618",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 618
+  },
+  {
+    "key": "BW_messages_common_0080_0619",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 619
+  },
+  {
+    "key": "BW_messages_common_0080_0620",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 620
+  },
+  {
+    "key": "BW_messages_common_0080_0621",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 621
+  },
+  {
+    "key": "BW_messages_common_0080_0622",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 622
+  },
+  {
+    "key": "BW_messages_common_0080_0623",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 623
+  },
+  {
+    "key": "BW_messages_common_0080_0624",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 624
+  },
+  {
+    "key": "BW_messages_common_0080_0625",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 625
+  },
+  {
+    "key": "BW_messages_common_0080_0626",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 626
+  },
+  {
+    "key": "BW_messages_common_0080_0627",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 627
+  },
+  {
+    "key": "BW_messages_common_0080_0628",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 628
+  },
+  {
+    "key": "BW_messages_common_0080_0629",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 629
+  },
+  {
+    "key": "BW_messages_common_0080_0630",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 630
+  },
+  {
+    "key": "BW_messages_common_0080_0631",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 631
+  },
+  {
+    "key": "BW_messages_common_0080_0632",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 632
+  },
+  {
+    "key": "BW_messages_common_0080_0633",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 633
+  },
+  {
+    "key": "BW_messages_common_0080_0634",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 634
+  },
+  {
+    "key": "BW_messages_common_0080_0635",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 635
+  },
+  {
+    "key": "BW_messages_common_0080_0636",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 636
+  },
+  {
+    "key": "BW_messages_common_0080_0637",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 637
+  },
+  {
+    "key": "BW_messages_common_0080_0638",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 638
+  },
+  {
+    "key": "BW_messages_common_0080_0639",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 639
+  },
+  {
+    "key": "BW_messages_common_0080_0640",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 640
+  },
+  {
+    "key": "BW_messages_common_0080_0641",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 641
+  },
+  {
+    "key": "BW_messages_common_0080_0642",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 642
+  },
+  {
+    "key": "BW_messages_common_0080_0643",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 643
+  },
+  {
+    "key": "BW_messages_common_0080_0644",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 644
+  },
+  {
+    "key": "BW_messages_common_0080_0645",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 645
+  },
+  {
+    "key": "BW_messages_common_0080_0646",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 646
+  },
+  {
+    "key": "BW_messages_common_0080_0647",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 647
+  },
+  {
+    "key": "BW_messages_common_0080_0648",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 648
+  },
+  {
+    "key": "BW_messages_common_0080_0649",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 649
+  },
+  {
+    "key": "BW_messages_common_0080_0650",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 650
+  },
+  {
+    "key": "BW_messages_common_0080_0651",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 651
+  },
+  {
+    "key": "BW_messages_common_0080_0652",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 652
+  },
+  {
+    "key": "BW_messages_common_0080_0653",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 653
+  },
+  {
+    "key": "BW_messages_common_0080_0654",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 654
+  },
+  {
+    "key": "BW_messages_common_0080_0655",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 655
+  },
+  {
+    "key": "BW_messages_common_0080_0656",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 656
+  },
+  {
+    "key": "BW_messages_common_0080_0657",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 657
+  },
+  {
+    "key": "BW_messages_common_0080_0658",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 658
+  },
+  {
+    "key": "BW_messages_common_0080_0659",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 659
+  },
+  {
+    "key": "BW_messages_common_0080_0660",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 660
+  },
+  {
+    "key": "BW_messages_common_0080_0661",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 661
+  },
+  {
+    "key": "BW_messages_common_0080_0662",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 662
+  },
+  {
+    "key": "BW_messages_common_0080_0663",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 663
+  },
+  {
+    "key": "BW_messages_common_0080_0664",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 664
+  },
+  {
+    "key": "BW_messages_common_0080_0665",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 665
+  },
+  {
+    "key": "BW_messages_common_0080_0666",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 666
+  },
+  {
+    "key": "BW_messages_common_0080_0667",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 667
+  },
+  {
+    "key": "BW_messages_common_0080_0668",
+    "original": "この　おくりものは　はいたついんが\nおわたししました！",
+    "translation": "您已从快递员那里\n接收了此礼物！",
+    "index": 668
+  }
+]

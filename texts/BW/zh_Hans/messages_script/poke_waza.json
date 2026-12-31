@@ -1,0 +1,332 @@
+[
+  {
+    "key": "BW_messages_script_0346_0000",
+    "original": "えーと……\nわしは　だれ　じゃったっけっか？\\f\n……　……　……\n……　……　……\\f\nおお　そうじゃ！\nわしは　わすれジイさん　じゃ！\\f\n",
+    "translation": "那个……\n俺是谁来着？\\f\n………………\n………………\\f\n哦哦，对了！\n俺是遗忘爷爷哩！\\f\n",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_script_0346_0001",
+    "original": "おぬし　ポケモンの　わざを\nわすれさせに　きたのじゃな？",
+    "translation": "你是来让宝可梦忘记招式的呐？",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_script_0346_0002",
+    "original": "どの　ポケモンに　するのじゃ？\\f\n",
+    "translation": "要选哪只宝可梦哩？\\f\n",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_script_0346_0003",
+    "original": "わざを　わすれさせたく　なったら\nわしのことを　おもいだすのじゃぞ！",
+    "translation": "想要忘记招式，就想起俺来吧！",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_script_0346_0004",
+    "original": "なぬ？　そのポケモンは　ひとつしか\nわざを　おぼえておらんよ？\\f\n",
+    "translation": "啥？这只宝可梦仅学习了\n一个招式哟？\\f\n",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_script_0346_0005",
+    "original": "なぬ？　それは　タマゴ　じゃからな\nなにも　わざを　おぼえておらんよ……\\f\n",
+    "translation": "啥？那是蛋呐。什么\n招式都学不会哟……\\f\n",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_script_0346_0006",
+    "original": "ふむ……　そして\nどの　わざを　わすれさせるのじゃ？\\f\n",
+    "translation": "呼唔……那个，想要\n忘掉哪个招式哩？\\f\n",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_script_0346_0007",
+    "original": "[0107,0000]を\nわすれさせて　よいのじゃな？",
+    "translation": "是要忘记\n“[0107,0000]”呐？",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_script_0346_0008",
+    "original": "だいせいこう　じゃ！\\f\nおぬしの　ポケモンは\n[0107,0000]を　わすれおったぞ！",
+    "translation": "大功告成哩！\\f\n你的宝可梦忘记了\n[0107,0000]！",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_script_0346_0009",
+    "original": "[0102,0000]に\nどの　わざを　おぼえさせる？",
+    "translation": "让[0102,0000]学习\n哪个招式？",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_script_0346_0010",
+    "original": "[0107,0001]　を\nおぼえさせますか？",
+    "translation": "学习[0107,0001]\n这个招式吗？",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_script_0346_0011",
+    "original": "[0102,0000]に　わざを\nおぼえさせるのを　あきらめますか？",
+    "translation": "要放弃让[0102,0000]学习招式吗？",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_script_0346_0012",
+    "original": "[0102,0000]は　あたらしく\n[0107,0001]を　おぼえた！",
+    "translation": "[0102,0000]\n学会了[0107,0001]！",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_script_0346_0013",
+    "original": "[0102,0000]は　あたらしく\n[0107,0001]を　おぼえたい……\\f\nしかし　[0102,0000]は　わざを　４つ\nおぼえるので　せいいっぱいだ！\\f\n[0107,0001]の　かわりに\nほかの　わざを　わすれさせますか？",
+    "translation": "[0102,0000]想要学习\n[0107,0001]……\\f\n可是，[0102,0000]\n已经学会了４个招式！\\f\n为了学习[0107,0001]，\n要忘记其他的招式吗？",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_script_0346_0014",
+    "original": "１[BE02,0014]　２の[BE02,0014]…[BE02,0014]…[BE02,0014]　ポカン！[BE05,0003][BE05,0005]\\f\n[0102,0000]は　[0107,0001]の\nつかいかたを　きれいにわすれた！\\f\nそして……！\\f\n",
+    "translation": "１[BE02,0014]、２[BE02,0014]…[BE02,0014]…[BE02,0014]空！[BE05,0003][BE05,0005]\\f\n[0102,0000]把[0107,0001]的\n使用方法忘得干干净净了！\\f\n于是……！\\f\n",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_script_0346_0015",
+    "original": "[0102,0000]は　あたらしく\n[0107,0001]を　おぼえた！\\f\n",
+    "translation": "[0102,0000]学会了\n[0107,0001]！\\f\n",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_script_0346_0016",
+    "original": "それでは……　[0107,0001]を\nおぼえるのを　あきらめますか？",
+    "translation": "那么……要放弃学习\n[0107,0001]吗？",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_script_0346_0017",
+    "original": "[0102,0000]は　[0107,0001]を\nおぼえずに　おわった！\\f\n",
+    "translation": "[0102,0000]没有学习\n[0107,0001]就结束了！\\f\n",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_script_0346_0018",
+    "original": "[0100,0002]は　おれいに\nハートのウロコを　１まい　あげた！\\f\n",
+    "translation": "[0100,0002]作为谢礼\n送出了一枚心之鳞片！\\f\n",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_script_0346_0019",
+    "original": "[0107,0000]を\nわすれさせて　よろしいですね？",
+    "translation": "确定要忘记\n[0107,0000]吗？",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_script_0346_0020",
+    "original": "[0102,0000]に\nどの　わざを　おもいださせる？\\f\n",
+    "translation": "让[0102,0000]回忆\n起哪个招式？\\f\n",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_script_0346_0021",
+    "original": "[0107,0001]　を\nおもいだしますか？",
+    "translation": "要回忆起\n[0107,0001]吗？",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_script_0346_0022",
+    "original": "[0102,0000]に　わざを\nおもいださせるのを　あきらめますか？",
+    "translation": "要放弃让[0102,0000]\n回忆起招式吗？",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_script_0346_0023",
+    "original": "[0102,0000]は　わすれていた\n[0107,0001]を　おもいだした！\\f\n",
+    "translation": "[0102,0000]将已经遗忘的招式\n[0107,0001]回忆起来了！\\f\n",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_script_0346_0024",
+    "original": "[0102,0000]は\n[0107,0001]を　おもいだしたい…\\f\nしかし　[0102,0000]は　わざを　４つ\nおぼえるので　せいいっぱいだ！\\f\n[0107,0001]の　かわりに\nほかの　わざを　わすれさせますか？",
+    "translation": "[0102,0000]想要回忆起\n[0107,0001]……\\f\n可是，[0102,0000]最多\n只能学会４个招式！\\f\n为了回忆起[0107,0001]，\n要忘记其他的招式吗？",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_script_0346_0025",
+    "original": "１[BE02,0014]　２の[BE02,0014]…[BE02,0014]…[BE02,0014]　ポカン！[BE05,0003][BE05,0005]\\f\n[0102,0000]は　[0107,0001]の\nつかいかたを　きれいにわすれた！\\f\nそして……！\\f\n",
+    "translation": "１[BE02,0014]、２[BE02,0014]…[BE02,0014]…[BE02,0014]空！[BE05,0003][BE05,0005]\\f\n[0102,0000]把[0107,0001]的\n使用方法忘得干干净净了！\\f\n于是……！\\f\n",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_script_0346_0026",
+    "original": "[0102,0000]は　わすれていた\n[0107,0001]を　おもいだした！\\f\n",
+    "translation": "[0102,0000]将已经遗忘的招式\n[0107,0001]回忆起来了！\\f\n",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_script_0346_0027",
+    "original": "それでは……　[0107,0001]を\nおもいだすのを　あきらめますか？",
+    "translation": "那么……要放弃\n回忆[0107,0001]吗？",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_script_0346_0028",
+    "original": "[0102,0000]は　[0107,0001]を\nおもいださずに　おわった！\\f\n",
+    "translation": "[0102,0000]没有\n回忆[0107,0001]！\\f\n",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_script_0346_0029",
+    "original": "[0100,0000]は　おれいに\nハートのウロコを　１まい　あげた！",
+    "translation": "[0100,0000]作为谢礼\n送出了一枚心之鳞片！",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_script_0346_0030",
+    "original": "[0107,0000]を\nわすれさせて　よろしいですね？",
+    "translation": "确定要忘记\n[0107,0000]吗？",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_script_0346_0031",
+    "original": "みんな　あたしの　ことを　\nメモリアルガール　と　よぶの\\f\nポケモンが　せいちょうして　おぼえる\nわざを　すべて　しっていてね\\f\nその　わざを　ポケモンに\nおもいださせることが　できるのよ！\\f\nハートのウロコと　いう\nどうぐを　くれたら　あなたの\\r\nポケモンに　わざを　おもいださせるわ\\f\n",
+    "translation": "大家都叫我\n回忆女孩。\\f\n我知道宝可梦在成长的\n过程中学会的所有招式。\\f\n还能让宝可梦\n回忆起那个招式！\\f\n只要你给我一种叫\n心之鳞片的道具，\\r\n我就让宝可梦回忆招式。\\f\n",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_script_0346_0032",
+    "original": "わざを　おもいださせますか？",
+    "translation": "要让宝可梦回忆起招式吗？",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_script_0346_0033",
+    "original": "どの　ポケモンにしますか？\\f\n",
+    "translation": "要选择哪只宝可梦？\\f\n",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_script_0346_0034",
+    "original": "ポケモンに　おもいださせたい\nわざが　あったら\\r\nハートのウロコを　もってきてね！",
+    "translation": "如果有想让宝可梦回忆\n起来的招式的话\\r\n就带着心之鳞片来吧！",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_script_0346_0035",
+    "original": "タマゴですよ",
+    "translation": "这是蛋呀。",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_script_0346_0036",
+    "original": "わすれている　わざは　ありませんよ",
+    "translation": "没有忘记的招式。",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_script_0346_0037",
+    "original": "ぶんるい",
+    "translation": "分类",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_script_0346_0038",
+    "original": "いりょく",
+    "translation": "威力",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_script_0346_0039",
+    "original": "めいちゅう",
+    "translation": "命中",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_script_0346_0040",
+    "original": "PP",
+    "translation": "PP",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_script_0346_0041",
+    "original": "たたかうわざ",
+    "translation": "战斗招式",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_script_0346_0042",
+    "original": "アピールポイント",
+    "translation": "魅力点数",
+    "index": 42
+  },
+  {
+    "key": "BW_messages_script_0346_0043",
+    "original": "コンテストわざ",
+    "translation": "华丽大赛招式",
+    "index": 43
+  },
+  {
+    "key": "BW_messages_script_0346_0044",
+    "original": "[0202,0000]",
+    "translation": "[0202,0000]",
+    "index": 44
+  },
+  {
+    "key": "BW_messages_script_0346_0045",
+    "original": "[0202,0000]",
+    "translation": "[0202,0000]",
+    "index": 45
+  },
+  {
+    "key": "BW_messages_script_0346_0046",
+    "original": "[0201,0000]/[0201,0001]",
+    "translation": "[0201,0000]/[0201,0001]",
+    "index": 46
+  },
+  {
+    "key": "BW_messages_script_0346_0047",
+    "original": "やめる",
+    "translation": "退出",
+    "index": 47
+  },
+  {
+    "key": "BW_messages_script_0346_0048",
+    "original": "ーーー",
+    "translation": "ーーー",
+    "index": 48
+  },
+  {
+    "key": "BW_messages_script_0346_0049",
+    "original": "もどる",
+    "translation": "返回",
+    "index": 49
+  },
+  {
+    "key": "BW_messages_script_0346_0050",
+    "original": "おぼえる",
+    "translation": "学会",
+    "index": 50
+  },
+  {
+    "key": "BW_messages_script_0346_0051",
+    "original": "どのわざを　おぼえさせる？",
+    "translation": "要学哪个招式？",
+    "index": 51
+  },
+  {
+    "key": "BW_messages_script_0346_0052",
+    "original": "[0102,0000]",
+    "translation": "[0102,0000]",
+    "index": 52
+  },
+  {
+    "key": "BW_messages_script_0346_0053",
+    "original": "Ｌｖ．[0202,0000]",
+    "translation": "Ｌｖ．[0202,0000]",
+    "index": 53
+  },
+  {
+    "key": "BW_messages_script_0346_0054",
+    "original": "おぼえている　わざ",
+    "translation": "学会的招式",
+    "index": 54
+  }
+]

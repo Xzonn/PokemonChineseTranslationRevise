@@ -1,0 +1,128 @@
+[
+  {
+    "key": "BW_messages_common_0042_0000",
+    "original": "[0100,0000]",
+    "translation": "[0100,0000]",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0042_0001",
+    "original": "ＩＤ[0204,0000]",
+    "translation": "ＩＤ[0204,0000]",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0042_0002",
+    "original": "メンバーが　そろったら\nＡボタン：すすむ　Ｂボタン：やめる",
+    "translation": "メンバーが　そろったら\nＡボタン：すすむ　Ｂボタン：やめる",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0042_0003",
+    "original": "この　メンバーで　よろしいですか？",
+    "translation": "この　メンバーで　よろしいですか？",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0042_0004",
+    "original": "ぐるぐる交換を\n中止しますか？",
+    "translation": "ぐるぐる交換を\n中止しますか？",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0042_0005",
+    "original": "それでは　ぐるぐる交換を\n中止します",
+    "translation": "それでは　ぐるぐる交換を\n中止します",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0042_0006",
+    "original": "都合が　悪くなってしまった\nメンバーが　います",
+    "translation": "都合が　悪くなってしまった\nメンバーが　います",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0042_0007",
+    "original": "メンバーが　いなくなりました\nぐるぐる交換を　中止します",
+    "translation": "メンバーが　いなくなりました\nぐるぐる交換を　中止します",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0042_0008",
+    "original": "そのまま　お待ちください\nＢボタン：やめる",
+    "translation": "そのまま　お待ちください\nＢボタン：やめる",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0042_0009",
+    "original": "都合のつかない　メンバーがいたので\nぐるぐる交換を　中止します",
+    "translation": "都合のつかない　メンバーがいたので\nぐるぐる交換を　中止します",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0042_0010",
+    "original": "ぐるぐる交換を　やめますか？",
+    "translation": "ぐるぐる交換を　やめますか？",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0042_0011",
+    "original": "それでは　ぐるぐる交換を\n中止します",
+    "translation": "それでは　ぐるぐる交換を\n中止します",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0042_0012",
+    "original": "レコードを　混ぜています\n電源を　切らないで　ください！",
+    "translation": "レコードを　混ぜています\n電源を　切らないで　ください！",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0042_0013",
+    "original": "ぐるぐる交換が　終わりました！\nユニオンルームへ　移動します",
+    "translation": "ぐるぐる交換が　終わりました！\nユニオンルームへ　移動します",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0042_0014",
+    "original": "リーダーが　やめると　解散に\nなりますが　よろしいですか？",
+    "translation": "リーダーが　やめると　解散に\nなりますが　よろしいですか？",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0042_0015",
+    "original": "[0100,0000]さんが　帰りました",
+    "translation": "[0100,0000]さんが　帰りました",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0042_0016",
+    "original": "リーダーの　[0102,0000]さんが\n抜けたので　解散します",
+    "translation": "リーダーの　[0102,0000]さんが\n抜けたので　解散します",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0042_0017",
+    "original": "ぐるぐる交換　募集中！",
+    "translation": "ぐるぐる交換　募集中！",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0042_0018",
+    "original": "ぐるぐる交換中！",
+    "translation": "ぐるぐる交換中！",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0042_0019",
+    "original": "はい",
+    "translation": "はい",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0042_0020",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 20
+  }
+]

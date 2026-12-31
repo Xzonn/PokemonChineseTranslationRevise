@@ -1,0 +1,170 @@
+[
+  {
+    "key": "BW_messages_common_0139_0000",
+    "original": "ことばを　えらんでね！",
+    "translation": "请选择要说的话！",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0139_0001",
+    "original": "たいせんまえの　ことばを　かんがえよう",
+    "translation": "请考虑开战前的话。",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0139_0002",
+    "original": "かったときの　きめゼリフを　かんがえよう",
+    "translation": "请选择胜利时说的话。",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0139_0003",
+    "original": "まけたときの　いいわけを　かんがえよう",
+    "translation": "请选择失败时的理由。",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0139_0004",
+    "original": "はやっている　ものは？",
+    "translation": "最近在流行的是什么？",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0139_0005",
+    "original": "ユニオンあいさつを　かんがえよう",
+    "translation": "请考虑在联机时打招呼时说的话。",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0139_0006",
+    "original": "これで　いいですか？",
+    "translation": "这样可以吗？",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0139_0007",
+    "original": "なにか　ことばを　いれてください！",
+    "translation": "请输入要说的话！",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0139_0008",
+    "original": "なにも　しないで　やめますか？",
+    "translation": "确定什么都不做就结束吗？",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0139_0009",
+    "original": "はい",
+    "translation": "是",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0139_0010",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0139_0011",
+    "original": "グループ\nモード",
+    "translation": "分类模式",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0139_0012",
+    "original": "あいうえお\nモード",
+    "translation": "拼音模式",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0139_0013",
+    "original": "つかう",
+    "translation": "使用",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0139_0014",
+    "original": "けってい",
+    "translation": "确定",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0139_0015",
+    "original": "やめる",
+    "translation": "退出",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0139_0016",
+    "original": "へんしゅう",
+    "translation": "编辑",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0139_0017",
+    "original": "あたらしく　メッセージを　ついかする",
+    "translation": "添加新信息",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0139_0018",
+    "original": "えらぶ",
+    "translation": "选择",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0139_0019",
+    "original": "けす",
+    "translation": "删除",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0139_0020",
+    "original": "やめる",
+    "translation": "退出",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0139_0021",
+    "original": "メッセージとうろくリスト：\nつかいたい　メッセージを\nえらんで　ください！",
+    "translation": "信息登记列表：\n请选择\n想要使用的信息！",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0139_0022",
+    "original": "メッセージの　しゅるいや\nことばをいれる　ばしょを\nえらんで　ください！",
+    "translation": "请选择\n信息的种类\n或输入文字的地方！",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0139_0023",
+    "original": "ことばをいれる　ばしょを\nえらんで　ください！",
+    "translation": "请选择\n输入文字的地方！！",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0139_0024",
+    "original": "グループモード：\nグループの　なかから\nことばを　えらんで　ください！",
+    "translation": "分组模式：\n请从分组中\n选择词语！",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_common_0139_0025",
+    "original": "あいうえおモード：\nもじを　えらんでいって\nことばを　しぼりこんでください！",
+    "translation": "拼音模式：\n请输入拼音首字母\n来寻找自己想要说的话！",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_common_0139_0026",
+    "original": "あいうえおモード：\nしぼりこんだ　なかから\nことばを　えらんで　ください！",
+    "translation": "拼音模式：\n请从找到的对话中\n选择自己想要说的！",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_common_0139_0027",
+    "original": "グループモード：\nきめた　ばしょに　あてはまる\nグループを　えらんで　ください",
+    "translation": "分组模式：\n请选择适用于\n指定位置的分组。",
+    "index": 27
+  }
+]

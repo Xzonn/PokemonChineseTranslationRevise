@@ -1,0 +1,134 @@
+[
+  {
+    "key": "B2W2_messages_common_0078_0000",
+    "original": "メダルかくとくすう　もくひょう",
+    "translation": "奖牌获得数目标",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0078_0001",
+    "original": "かくとくした　メダル",
+    "translation": "获得的奖牌",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0078_0002",
+    "original": "もっている　ヒントメダル",
+    "translation": "拥有的提示奖牌",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0078_0003",
+    "original": "[BD03,0018][0202,0000]",
+    "translation": "[BD03,0018][0202,0000]",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0078_0004",
+    "original": "[BD03,0018][0202,0000]／[0202,0001]",
+    "translation": "[BD03,0018][0202,0000]／[0202,0001]",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0078_0005",
+    "original": "このメダルを　イチオシに　とうろくし\nほかの　プレイヤーに　こうかいします",
+    "translation": "将这个奖牌登录至推荐，\n向其他玩家公开。",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0078_0006",
+    "original": "イチオシとうろくを\nかいじょ　しました",
+    "translation": "已经解除\n推荐登录。",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0078_0007",
+    "original": "ヒントメダルは　イチオシに\nとうろく　できません！",
+    "translation": "提示奖牌\n无法登录到推荐！",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0078_0008",
+    "original": "ひょうじの　しかたを\nどのように　かえますか？",
+    "translation": "要如何改变\n显示方式？",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0078_0009",
+    "original": "いちらんモード",
+    "translation": "一览模式",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0078_0010",
+    "original": "いちれつモード",
+    "translation": "单列模式",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0078_0011",
+    "original": "メダルだけみる",
+    "translation": "只查看奖牌",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0078_0012",
+    "original": "ヒントだけみる",
+    "translation": "只查看提示",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0078_0013",
+    "original": "しゅるいべつ",
+    "translation": "按类别",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0078_0014",
+    "original": "なまえじゅん",
+    "translation": "名称排序",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0078_0015",
+    "original": "あたらしいもの",
+    "translation": "最新获得",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0078_0016",
+    "original": "もとにもどす",
+    "translation": "复原",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0078_0017",
+    "original": "やめる",
+    "translation": "退出",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0078_0018",
+    "original": "[BD03,0018]かくとくした　ひづけ",
+    "translation": "[BD03,0018]获得日期",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0078_0019",
+    "original": "[BD03,0018]もらった　ひづけ",
+    "translation": "[BD03,0018]得到日期",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0078_0020",
+    "original": "[BD03,0018]２０[0201,0000]年　[0201,0001]月　[0201,0002]日",
+    "translation": "[BD03,0018]２０[0201,0000]年　[0201,0001]月　[0201,0002]日",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0078_0021",
+    "original": "メダルボックスに\nせつめいしょが　はさまっていた\\f\n\nメダルボックス　きのう　せつめい\\f\n\nメダルに　カーソルを　あわせて\nＡボタンを　おすか\\r\n\nみぎはしの　しかくを　タッチすると\\f\n\nその　メダルを\nイチオシメダルに　とうろくします\\f\n\nイチオシメダルは　つうしんで\nほかの　プレイヤーに　みせられます\\f\n\nまた　ＳＴＡＲＴボタンを　おすか\nひだりしたの　ボタンを　タッチすると\\r\n\nメダルの　ひょうじを　かえられます",
+    "translation": "奖牌盒里\n夹有说明书。\\f\n\n奖牌盒功能说明\\f\n\n将光标移动到奖牌上，\n按Ａ键，\\r\n\n或者触摸右端的方框，\\f\n\n便可以将这枚奖牌\n登录为推荐奖牌。\\f\n\n推荐奖牌可以通过连接\n展示给其他玩家。\\f\n\n另外，按ＳＴＡＲＴ键，\n或者触摸左下方的按钮，\\r\n\n可以改变奖牌的显示方式。",
+    "index": 21
+  }
+]

@@ -1,0 +1,488 @@
+[
+  {
+    "key": "B2W2_messages_common_0011_0000",
+    "original": "[0201,0000]にん",
+    "translation": "[0201,0000]人",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0011_0001",
+    "original": "ごうけい[0204,0000]にん",
+    "translation": "合计[0204,0000]人",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0011_0002",
+    "original": "だれにおれいをする？",
+    "translation": "要向谁致谢？",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0011_0003",
+    "original": "[0100,0000]さんに\nおれいを　しました！",
+    "translation": "向[0100,0000]致谢了！",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0011_0004",
+    "original": "[0100,0000]さんが　はつどうした\n[0110,0001]を\nつかいますか？",
+    "translation": "要使用[0100,0000]发动的\n[0110,0001]吗？",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0011_0005",
+    "original": "とくしゅデルパワー　はつどう！！\n[0110,0001]を\nつかいますか？",
+    "translation": "特殊释出之力发动！！\n要使用[0110,0001]吗？",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0011_0006",
+    "original": "[0110,0001]を\nつかいました！",
+    "translation": "使用了\n[0110,0001]！",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0011_0007",
+    "original": "『[011C,0000]』と\nはつげんしました！",
+    "translation": "说了\n“[011C,0000]”！",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0011_0008",
+    "original": "フェスミッション\n「[0140,0001]」に\nさんか　しますか？",
+    "translation": "要参加庆典任务\n“[0140,0001]”吗？",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0011_0009",
+    "original": "とくべつな　フェスミッション\n「[0140,0001]」に\nさんか　しますか？",
+    "translation": "要参加特殊庆典任务\n“[0140,0001]”吗？",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0011_0010",
+    "original": "ほうしゅう　[BD03,0008][0109,0003][0203,0004]こ",
+    "translation": "报酬　[BD03,0008][0109,0003][0203,0004]个",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0011_0011",
+    "original": "じぶんのスコア",
+    "translation": "自己的得分",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0011_0012",
+    "original": "ごうけい",
+    "translation": "总计",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0011_0013",
+    "original": "[0204,0000]",
+    "translation": "[0204,0000]",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0011_0014",
+    "original": "のこりじかん",
+    "translation": "剩余时间",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0011_0015",
+    "original": "[0201,0000]:[0201,0001]",
+    "translation": "[0201,0000]:[0201,0001]",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0011_0016",
+    "original": "かくにん",
+    "translation": "确认",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0011_0017",
+    "original": "はい",
+    "translation": "是",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0011_0018",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0011_0019",
+    "original": "かくにん",
+    "translation": "确认",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0011_0020",
+    "original": "とじる",
+    "translation": "关闭",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0011_0021",
+    "original": "げんき？",
+    "translation": "你最近好吗？",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0011_0022",
+    "original": "『[0100,0000]』さんが\nちかくに　います",
+    "translation": "“[0100,0000]”\n就在附近。",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0011_0023",
+    "original": "[0100,0000]さんが\nやせいの　[0101,0001]との\nせんとうを　かいし　しました！",
+    "translation": "[0100,0000]和\n野生的[0101,0001]的\n战斗开始了！",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0011_0024",
+    "original": "[0100,0000]さんが\nやせいの　[0101,0001]との\nせんとうに　しょうり　しました！",
+    "translation": "[0100,0000]打败了\n野生的[0101,0001]！",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0011_0025",
+    "original": "[0100,0000]さんが\nとくべつな　ポケモンとの\nせんとうを　かいし　しました！",
+    "translation": "[0100,0000]和\n特殊的宝可梦的\n战斗开始了！",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0011_0026",
+    "original": "[0100,0000]さんが\nとくべつな　ポケモンとの\nせんとうに　しょうり　しました！",
+    "translation": "[0100,0000]打败了\n特殊的宝可梦！",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0011_0027",
+    "original": "[0100,0000]さんが\n[010E,0001]の　[0100,0002]との\nたいせんを　かいし　しました！",
+    "translation": "[0100,0000]和\n[010E,0001][0100,0002]的\n对战开始了！",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0011_0028",
+    "original": "[0100,0000]さんが\n[010E,0001]の　[0100,0002]との\nたいせんに　しょうり　しました！",
+    "translation": "[0100,0000]打败了\n[010E,0001][0100,0002]！",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0011_0029",
+    "original": "[0100,0000]さんが\nジムリーダーとの\nたいせんを　かいし　しました！",
+    "translation": "[0100,0000]和\n道馆馆主的对战开始了！",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0011_0030",
+    "original": "[0100,0000]さんが\nジムリーダーとの\nたいせんに　しょうり　しました！",
+    "translation": "[0100,0000]打败了\n道馆馆主！",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0011_0031",
+    "original": "[0100,0000]さんが\nとくべつな　トレーナーとの\nたいせんを　かいし　しました！",
+    "translation": "[0100,0000]和\n特别的训练家的\n对战开始了！",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0011_0032",
+    "original": "[0100,0000]さんが\nとくべつな　トレーナーとの\nたいせんに　しょうり　しました！",
+    "translation": "[0100,0000]打败了\n特别的训练家！",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0011_0033",
+    "original": "[0100,0000]さんが\nとくべつな　トレーナーとの\nたいせんを　かいし　しました！",
+    "translation": "[0100,0000]和\n特别的训练家的\n对战开始了！",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0011_0034",
+    "original": "[0100,0000]さんが\nとくべつな　トレーナーとの\nたいせんに　しょうり　しました！",
+    "translation": "[0100,0000]打败了\n特别的训练家！",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0011_0035",
+    "original": "[0100,0000]さんが\nやせいの　[0101,0001]を\nつかまえました！",
+    "translation": "[0100,0000]抓到了\n野生的[0101,0001]！",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0011_0036",
+    "original": "[0100,0000]さんが\nとくべつな　ポケモンを\nつかまえました！",
+    "translation": "[0100,0000]抓到了\n特别的宝可梦！",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0011_0037",
+    "original": "[0100,0000]さんの\n[0102,0002]の\nレベルが　あがりました！",
+    "translation": "[0100,0000]的\n[0102,0002]升级了！",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0011_0038",
+    "original": "[0100,0000]さんの\n[0102,0002]が　しんかして\n[0101,0001]に　なりました！",
+    "translation": "[0100,0000]的\n[0102,0002]进化成了\n[0101,0001]！",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0011_0039",
+    "original": "アクションIDと並びを同一にするための\nダミーメッセージです",
+    "translation": "这是为了使排列顺序\n与Action ID一致的占位信息。",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0011_0040",
+    "original": "[0100,0000]さんが\n[0109,0001]を\nみつけました！",
+    "translation": "[0100,0000]找到了\n[0109,0001]！",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0011_0041",
+    "original": "[0100,0000]さんの\nプレイじかんが　[0202,0001]じかんを\nこえました！",
+    "translation": "[0100,0000]的\n游戏时间超过了[0202,0001]小时！",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0011_0042",
+    "original": "[0100,0000]さんの\nポケモンずかんが　かんせい　しました！",
+    "translation": "[0100,0000]的\n宝可梦图鉴完成了！",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0011_0043",
+    "original": "[0100,0000]さんの\nおれいかいすうが　[0202,0001]かいを\nこえました！",
+    "translation": "[0100,0000]的\n致谢次数超过了[0202,0001]次！",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0011_0044",
+    "original": "[0100,0000]さんが\nユニオンルームの　うけつけにいます",
+    "translation": "[0100,0000]在\n联盟交谊厅的接待处。",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0011_0045",
+    "original": "[0100,0000]さんから\nかんしゃ　されました！",
+    "translation": "[0100,0000]\n对你表示感谢！",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0011_0046",
+    "original": "げんざい　[0101,0001]を\nはいしんちゅう　です！",
+    "translation": "[0101,0001]正在发布中！",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0011_0047",
+    "original": "げんざい　[0109,0001]を\nはいしんちゅう　です！",
+    "translation": "[0109,0001]正在发布中！",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0011_0048",
+    "original": "げんざい　ふしぎな　おくりものを\nはいしんちゅう　です！",
+    "translation": "现在正在发布神秘礼物！",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0011_0049",
+    "original": "[0100,0000]さんの\n[0102,0002]の　こうげきが\nきゅうしょに　あたりました！",
+    "translation": "[0100,0000]的\n[0102,0002]的攻击\n击中了要害！",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0011_0050",
+    "original": "[0100,0000]さんの\n[0102,0002]が　こうげきを\nきゅうしょに　うけました！",
+    "translation": "[0100,0000]的\n[0102,0002]\n被击中了要害！",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0011_0051",
+    "original": "[0100,0000]さんは\nせんとうから　にげだしました！",
+    "translation": "[0100,0000]\n从战斗中逃走了！",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_common_0011_0052",
+    "original": "[0100,0000]さんの\n[0102,0002]の　ＨＰが\nのこりすくない　じょうたいです！",
+    "translation": "[0100,0000]的\n[0102,0002]的ＨＰ\n所剩无几！",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_common_0011_0053",
+    "original": "[0100,0000]さんの\n[0102,0002]の　ＰＰが\nのこりすくない　じょうたいです！",
+    "translation": "[0100,0000]的\n[0102,0002]的ＰＰ\n所剩无几！",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_common_0011_0054",
+    "original": "[0100,0000]さんの\n[0102,0002]が\nひんしの　じょうたいです！",
+    "translation": "[0100,0000]的\n[0102,0002]\n处于昏厥状态！",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_common_0011_0055",
+    "original": "[0100,0000]さんの\n[0102,0002]が\nじょうたいいじょうです！",
+    "translation": "[0100,0000]的\n[0102,0002]\n状态异常！",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_common_0011_0056",
+    "original": "[0100,0000]さんが\n[0109,0001]を\nつかっています",
+    "translation": "[0100,0000]正在使用\n[0109,0001]。",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_common_0011_0057",
+    "original": "[0100,0000]さんが\n[0107,0001]を\nつかっています",
+    "translation": "[0100,0000]正在使用\n[0107,0001]。",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_common_0011_0058",
+    "original": "[0100,0000]さんは\nタマゴを　うけとりました",
+    "translation": "[0100,0000]\n获得了蛋。",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_common_0011_0059",
+    "original": "[0100,0000]さんの　タマゴから\n[0101,0001]が　うまれました！",
+    "translation": "[0100,0000]的蛋里\n孵出了[0101,0001]！",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_common_0011_0060",
+    "original": "[0100,0000]さんは\nかいものちゅうです",
+    "translation": "[0100,0000]\n正在购物。",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_common_0011_0061",
+    "original": "[0100,0000]さんは\nバトルサブウェイに\nちょうせんちゅうです",
+    "translation": "[0100,0000]\n正在挑战对战地铁。",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_common_0011_0062",
+    "original": "[0100,0000]さんは\nバトルサブウェイで\n[0200,0001]れんしょうちゅうです！",
+    "translation": "[0100,0000]在\n对战地铁中\n[0200,0001]连胜！",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_common_0011_0063",
+    "original": "[0100,0000]さんは\nバトルサブウェイで\nトロフィーを　てにいれました！",
+    "translation": "[0100,0000]\n在对战地铁中\n得到了奖杯！",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_common_0011_0064",
+    "original": "[0100,0000]さんは\nトライアルハウスに\nちょうせんしました",
+    "translation": "[0100,0000]\n挑战了试炼屋。",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_common_0011_0065",
+    "original": "[0100,0000]さんは\nトライアルハウスで\n[013D,0001]に　にんていされました！",
+    "translation": "[0100,0000]\n在试炼屋\n被认定为[013D,0001]！",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_common_0011_0066",
+    "original": "[0100,0000]さんは\nかんらんしゃに　のりました",
+    "translation": "[0100,0000]\n乘坐了摩天轮。",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_common_0011_0067",
+    "original": "[0100,0000]さんは\nポケシフターに　はいりました",
+    "translation": "[0100,0000]\n进入了宝可梦传送。",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_common_0011_0068",
+    "original": "[0100,0000]さんの\n[0102,0002]は　ミュージカルに\nちょうせんちゅうです",
+    "translation": "[0100,0000]的[0102,0002]\n正在挑战音乐剧。",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_common_0011_0069",
+    "original": "[0100,0000]さんは　うけとった\n[0110,0001]を\nつかいました！",
+    "translation": "[0100,0000]使用了得到的\n[0110,0001]！",
+    "index": 69
+  },
+  {
+    "key": "B2W2_messages_common_0011_0070",
+    "original": "[0100,0000]さんが\n『[011C,0001]』と\nはつげんしました",
+    "translation": "[0100,0000]说了\n“[011C,0001]”。",
+    "index": 70
+  },
+  {
+    "key": "B2W2_messages_common_0011_0071",
+    "original": "アクションIDと並びを同一にするための\nダミーメッセージです",
+    "translation": "这是为了使排列顺序\n与Action ID一致的占位信息。",
+    "index": 71
+  },
+  {
+    "key": "B2W2_messages_common_0011_0072",
+    "original": "[0100,0000]さんは\n[013F,0001]\nを　ポケウッドで　さつえいちゅうです",
+    "translation": "[0100,0000]正在\n宝可梦好莱坞里拍摄\n[013F,0001]。",
+    "index": 72
+  },
+  {
+    "key": "B2W2_messages_common_0011_0073",
+    "original": "[0100,0000]さんは\n[013F,0001]\nを　ポケウッドで　かんしょうちゅうです",
+    "translation": "[0100,0000]正在\n宝可梦好莱坞里观看\n[013F,0001]。",
+    "index": 73
+  },
+  {
+    "key": "B2W2_messages_common_0011_0074",
+    "original": "[0100,0000]さんは\n[013B,0001]に\nちょうせんちゅうです",
+    "translation": "[0100,0000]\n正在挑战\n[013B,0001]。",
+    "index": 74
+  },
+  {
+    "key": "B2W2_messages_common_0011_0075",
+    "original": "[0100,0000]さんは\n[013B,0001]で\n[0200,0002]かいせんを　とっぱしました",
+    "translation": "[0100,0000]在\n[013B,0001]中\n通过了第[0200,0002]轮比赛。",
+    "index": 75
+  },
+  {
+    "key": "B2W2_messages_common_0011_0076",
+    "original": "[0100,0000]さんは\n[013B,0001]で\n[0200,0002]かいせんで　はいたいしました",
+    "translation": "[0100,0000]在\n[013B,0001]的\n第[0200,0002]轮被淘汰。",
+    "index": 76
+  },
+  {
+    "key": "B2W2_messages_common_0011_0077",
+    "original": "[0100,0000]さんは\n[013B,0001]で\nゆうしょう　しました！",
+    "translation": "[0100,0000]在\n[013B,0001]\n获得了优胜！",
+    "index": 77
+  },
+  {
+    "key": "B2W2_messages_common_0011_0078",
+    "original": "[0100,0000]さんは\nジョインアベニューで\nかいものを　しています",
+    "translation": "[0100,0000]\n正在汇合大道\n购物中。",
+    "index": 78
+  },
+  {
+    "key": "B2W2_messages_common_0011_0079",
+    "original": "[0100,0000]さんは\n[0105,0001]の　エリア[0201,0002]に\nちょうせんちゅうです",
+    "translation": "[0100,0000]正在挑战\n[0105,0001]的\n区域[0201,0002]。",
+    "index": 79
+  },
+  {
+    "key": "B2W2_messages_common_0011_0080",
+    "original": "[0100,0000]さんは\n[0105,0001]の　エリア[0201,0002]を\nクリアしました！",
+    "translation": "[0100,0000]通过了\n[0105,0001]的\n区域[0201,0002]！",
+    "index": 80
+  }
+]

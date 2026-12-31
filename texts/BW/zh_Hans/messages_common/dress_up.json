@@ -1,0 +1,44 @@
+[
+  {
+    "key": "BW_messages_common_0033_0000",
+    "original": "[0102,0000]を　グッズで\nドレスアップ　しましょう！",
+    "translation": "用饰品为[0102,0000]\n打扮吧！",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0033_0001",
+    "original": "ドレスアップは\nこれで　よろしいですか？",
+    "translation": "装饰成这个样子\n可以吗？",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0033_0002",
+    "original": "ほかの　さんかしゃの\nドレスアップを まっています",
+    "translation": "正在等待\n其他参加者完成装扮。",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0033_0003",
+    "original": "[010A,0000]\n[0131,0001]に　にあう　グッズです",
+    "translation": "[010A,0000]是\n适合[0131,0001]的饰品。",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0033_0004",
+    "original": "[0131,0000]に　にあう　グッズを\nせんとうに　ならびかえました",
+    "translation": "已将适合[0131,0000]的饰品\n排到列表最前面。",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0033_0005",
+    "original": "グッズの　ならびの　じゅんばんを\nもとに　もどしました",
+    "translation": "将饰品的排序\n恢复到最初状态。",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0033_0006",
+    "original": "リストから　グッズを　ひきだして\nポケモンに　つけることが　できます",
+    "translation": "从列表中拖出饰品，\n就能给宝可梦穿戴了。",
+    "index": 6
+  }
+]

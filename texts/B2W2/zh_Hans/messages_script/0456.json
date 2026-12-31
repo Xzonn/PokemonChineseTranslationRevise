@@ -1,0 +1,32 @@
+[
+  {
+    "key": "B2W2_messages_script_0456_0000",
+    "original": "[BE09,0001]ここが　もくてきの　ばしょ……\nさあ　すすみたまえ[BE09,0000]\\f\n",
+    "translation": "[BE09,0001]这里就是目的地了……\n前进吧。[BE09,0000]\\f\n",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_script_0456_0001",
+    "original": "[BE09,0001]おくに　すすんでほしい[BE09,0000]\\f\n",
+    "translation": "[BE09,0001]去里面吧。[BE09,0000]\\f\n",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_script_0456_0002",
+    "original": "[BE09,0001]もうしわけないが……\nその　わざは　やめてくれないか[BE09,0000]",
+    "translation": "[BE09,0001]非常抱歉……\n能别用这个招式吗？[BE09,0000]",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_script_0456_0003",
+    "original": "[BE09,0001]もうしわけないが……\nその　どうぐは　つかわないでほしい[BE09,0000]",
+    "translation": "[BE09,0001]非常抱歉……\n请别用这个道具。[BE09,0000]",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_script_0456_0004",
+    "original": "[BE09,0001]ボクは……　ダレにも\nみえない　ものが　みたいんだ[BE09,0000]",
+    "translation": "[BE09,0001]我想……看到\n谁都看不到的东西。[BE09,0000]",
+    "index": 4
+  }
+]

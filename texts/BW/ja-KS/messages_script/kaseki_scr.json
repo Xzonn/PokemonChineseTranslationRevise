@@ -1,0 +1,134 @@
+[
+  {
+    "key": "BW_messages_script_0285_0000",
+    "original": "わたし　ここで　ポケモンの\nカセキの　研究を　しています\\f\n",
+    "translation": "わたし　ここで　ポケモンの\nカセキの　研究を　しています\\f\n",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_script_0285_0001",
+    "original": "あなた　カセキ　持っていますね\nポケモンに　戻しますか？",
+    "translation": "あなた　カセキ　持っていますね\nポケモンに　戻しますか？",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_script_0285_0002",
+    "original": "どの　カセキを\nポケモンに　復元しますか？",
+    "translation": "どの　カセキを\nポケモンに　復元しますか？",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_script_0285_0003",
+    "original": "わかりました！\\f\n\nその　[0109,0000]を\nポケモンに　戻しますね！\\f\n",
+    "translation": "わかりました！\\f\n\nその　[0109,0000]を\nポケモンに　戻しますね！\\f\n",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_script_0285_0004",
+    "original": "カセキを　復元しないのですね\nわかりました！",
+    "translation": "カセキを　復元しないのですね\nわかりました！",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_script_0285_0005",
+    "original": "いま　カセキを\nポケモンに　復元　しています！",
+    "translation": "いま　カセキを\nポケモンに　復元　しています！",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_script_0285_0006",
+    "original": "あなたから　お預かりした　カセキは\nポケモンに　戻りました！！\\f\nこれが　[0101,0000]ですよ！\n大事に　してあげて　ください\\f\n",
+    "translation": "あなたから　お預かりした　カセキは\nポケモンに　戻りました！！\\f\nこれが　[0101,0000]ですよ！\n大事に　してあげて　ください\\f\n",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_script_0285_0007",
+    "original": "[0100,0000]は\n[0101,0001]を　手に入れた！",
+    "translation": "[0100,0000]は\n[0101,0001]を　手に入れた！",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_script_0285_0008",
+    "original": "手に入れた　[0101,0000]に\nニックネームを　つけますか？",
+    "translation": "手に入れた　[0101,0000]に\nニックネームを　つけますか？",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_script_0285_0009",
+    "original": "と　思いましたが\nポケモンが　一杯ですね\\f\n大切に　預かっておくので\nまた　取りに　来てくださいね！",
+    "translation": "と　思いましたが\nポケモンが　一杯ですね\\f\n大切に　預かっておくので\nまた　取りに　来てくださいね！",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_script_0285_0010",
+    "original": "カセキを　持っていたら\nここに　来てくださいね！",
+    "translation": "カセキを　持っていたら\nここに　来てくださいね！",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_script_0285_0011",
+    "original": "[0109,0000]",
+    "translation": "[0109,0000]",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_script_0285_0012",
+    "original": "[0109,0001]",
+    "translation": "[0109,0001]",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_script_0285_0013",
+    "original": "ねっこのカセキ",
+    "translation": "ねっこのカセキ",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_script_0285_0014",
+    "original": "ツメのカセキ",
+    "translation": "ツメのカセキ",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_script_0285_0015",
+    "original": "かいのカセキ",
+    "translation": "かいのカセキ",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_script_0285_0016",
+    "original": "こうらのカセキ",
+    "translation": "こうらのカセキ",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_script_0285_0017",
+    "original": "ひみつのコハク",
+    "translation": "ひみつのコハク",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_script_0285_0018",
+    "original": "たてのカセキ",
+    "translation": "たてのカセキ",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_script_0285_0019",
+    "original": "ずがいのカセキ",
+    "translation": "ずがいのカセキ",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_script_0285_0020",
+    "original": "やめる",
+    "translation": "やめる",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_script_0285_0021",
+    "original": "カ……　カセキの\n復元は　お待ちください……",
+    "translation": "カ……　カセキの\n復元は　お待ちください……",
+    "index": 21
+  }
+]

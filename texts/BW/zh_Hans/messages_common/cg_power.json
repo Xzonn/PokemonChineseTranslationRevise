@@ -1,0 +1,44 @@
+[
+  {
+    "key": "BW_messages_common_0023_0000",
+    "original": "Ｃギアの　でんげんを　いれて\nつうしんを　はじめますか？",
+    "translation": "要打开Ｃ装置，\n开始连接吗？",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0023_0001",
+    "original": "オンのときは　ＤＳの　ふたを　とじても\nスリープ　じょうたいに　なりません\nのこりでんちに　ごちゅうい　ください",
+    "translation": "ＯＮ的时候，\n即使闭上ＤＳ的盖子\n也无法使其进入睡眠状态。\n请注意剩余电量。",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0023_0002",
+    "original": "Ｃギアの　でんげんを　きって\nつうしんを　せつだん　しますか？",
+    "translation": "要关闭Ｃ装置的电源，\n断开连接吗？",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0023_0003",
+    "original": "[FF00,0001]ちゅうい！[FF00,0000]\nひこうきや　びょういんなど\nむせんつうしんを　きんしに　している\nばしょでは　Ｃギアの　でんげんをきって\nつうしんを　せつだん　してください",
+    "translation": "[FF00,0001]注意！[FF00,0000]\n在飞机上或医院里等\n禁止使用无线连接的场所，\n请切断Ｃ装置的电源，\n断开连接。",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0023_0004",
+    "original": "Ｃギアの　でんげんを　オンにできません\nほんたいの　むせんつうしんが\nオフに　なっています\nほんたいせっていで　むせんつうしんを\nオンに　してください　（５０６９９）",
+    "translation": "Ｃ装置的电源不能打开。\n主机的无线连接关闭了。\n请在主机设置中将无线连接打开。（５０６９９）",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0023_0005",
+    "original": "はい",
+    "translation": "是",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0023_0006",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 6
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "key": "BW_messages_common_0036_0000",
+    "original": "でんどういり　おめでとう！",
+    "translation": "恭喜登入名人堂！",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0036_0001",
+    "original": "おしまい",
+    "translation": "结束",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0036_0002",
+    "original": "ゲームクリア　おめでとう！",
+    "translation": "恭喜游戏通关！",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0036_0003",
+    "original": "ポケモンレポートに　かきこんでいます\nでんげんを　きらないで　ください",
+    "translation": "正在写入宝可梦记录……\n请勿切断电源。",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0036_0004",
+    "original": "[0100,0000]は\nレポートに　しっかり　かきのこした！",
+    "translation": "[0100,0000]\n完好地写下了记录！",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0036_0005",
+    "original": "レポートが　かけませんでした",
+    "translation": "记录写入失败！",
+    "index": 5
+  }
+]

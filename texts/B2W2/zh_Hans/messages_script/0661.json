@@ -1,0 +1,308 @@
+[
+  {
+    "key": "B2W2_messages_script_0661_0000",
+    "original": "バトルけんていで　あなたの\nバトルを　しんだん　しちゃいますよ！\\f\n\nいかが　いたしましょう？",
+    "translation": "通过对战测试\n来评估你的对战表现！\\f\n\n你想选择哪一项？",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_script_0661_0001",
+    "original": "ししょう！！　バトルけんていに　\nチャレンジ　しちゃう？",
+    "translation": "师父！要挑战\n对战测试吗？",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_script_0661_0002",
+    "original": "ごめんなさい……\\f\n\nあなたに　バトルけんていは\nまだ　はやい　かも\\f\n\nすべてのことを　おわらせて\nもっと　つよくなってから\\r\n\nまた　きてちょーだい",
+    "translation": "抱歉……\\f\n\n你要做对战测试\n好像太早了。\\f\n\n等你完成所有的事，\n变得更强之后\\r\n\n再来吧。",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_script_0661_0003",
+    "original": "じゃ　またこんど",
+    "translation": "那么，请下次再来。",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_script_0661_0004",
+    "original": "シングルと　ダブル\nどっちに　チャレンジしちゃう？",
+    "translation": "你要挑战\n单打对战还是双打对战？",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_script_0661_0005",
+    "original": "じゃ　さっそく　はじめましょう\\f\n\n１ど　チャレンジすると　５せん\nれんぞくで　やすみなく　たたかうことに\\r\n\nなるので　きをつけて　くださいね\\f\n\nそれでは　さんかする　ポケモンを\nえらんで　ちょーだいな\\f\n",
+    "translation": "那么马上开始吧。\\f\n\n一次挑战需要\n连续对战５场，\\r\n\n中途无法休息，请注意哦。\\f\n\n那么请选择要\n参加的宝可梦。\\f\n",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_script_0661_0006",
+    "original": "レポートに　かきこんでいます\nでんげんを　きらないでください",
+    "translation": "正在写入记录……\n请勿切断电源。",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_script_0661_0007",
+    "original": "では　バトルけんてい　はじめるよ！\nなかに　どうぞー！\\f\n",
+    "translation": "那么对战测试开始！\n请吧！\\f\n",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_script_0661_0008",
+    "original": "おつかれさま！\\f\n\nでは　さっそく　バトルけんていの\nけっかを　おつたえしますよ\\f\n\nあなたの　けんていけっかは……\\f\n",
+    "translation": "辛苦了！\\f\n\n那么马上公布\n对战测试结果。\\f\n\n您的测试结果是……\\f\n",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_script_0661_0009",
+    "original": "なんと　マスターランク！！！\nすばらしい！　でしに　してくださいな",
+    "translation": "大师级！！\n太棒了！请收我为徒吧。",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_script_0661_0010",
+    "original": "けっかは　エリートランク！！\nともだちに　じまん　できるかも！",
+    "translation": "精英级！！\n能跟朋友吹嘘去了！",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_script_0661_0011",
+    "original": "けっかは　ハイパーランク！\nいろいろ　けんきゅう　してますね？",
+    "translation": "超高级！\n一定做了不少研究吧？",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_script_0661_0012",
+    "original": "けっかは　スーパーランクですよ\nなかなか　おつよい　ですね",
+    "translation": "超级级别，\n您相当厉害呢。",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_script_0661_0013",
+    "original": "けっかは　ノーマルランクですよ\nふつーの　つよさ　ですかね",
+    "translation": "普通级别。\n一般般吧。",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_script_0661_0014",
+    "original": "けっかは　ノービスランクですよ\nもうすこし　がんばって　くださいな",
+    "translation": "结果为初学级别，\n请再努力一点哦。",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_script_0661_0015",
+    "original": "けっかは　ビギナーランクですよ\nまずは　きそから　おぼえては？",
+    "translation": "结果为入门级别，\n首先要从基础开始学习。",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_script_0661_0016",
+    "original": "まってましたよ！\\f\n\nダウンロードした　シングルバトルの\nけんていに　チャレンジ　しちゃう？",
+    "translation": "我等你很久了！\\f\n\n要挑战下载下来的\n单打对战测试吗？",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_script_0661_0017",
+    "original": "とくべつな　バトルけんていを\nダウンロード　しちゃう？",
+    "translation": "要下载特殊的\n对战测试吗？",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_script_0661_0018",
+    "original": "ダウンロードする　ものが\nみあたらない　ですね……\\f\n\nどうする？",
+    "translation": "没有找到\n下载的资料……\\f\n\n怎么办？",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_script_0661_0019",
+    "original": "とくべつな　シングルバトルの\nバトルけんていを　ダウンロードしました！\\f\n\nチャレンジは　いちどきりなので\nでんげんを　とちゅうで　きらずに\\r\n\nさいごまで　たたかってくださいな\\f\n",
+    "translation": "特殊的单打对战测试\n下载完成了！\\f\n\n挑战只有一次机会，\n途中请不要切断电源，\\r\n\n一直战斗到最后。\\f\n",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_script_0661_0020",
+    "original": "とくべつな　ダブルバトルの\nバトルけんていを　ダウンロードしました！\\f\n\nチャレンジは　いちどきり　なので\nでんげんを　とちゅうで　きらずに\\r\n\nさいごまで　たたかってくださいな\\f\n",
+    "translation": "特殊的双打对战测试\n下载完成了！\\f\n\n挑战只有一次机会，\n途中请不要切断电源，\\r\n\n一直战斗到最后。\\f\n",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_script_0661_0021",
+    "original": "すぐに　チャレンジする？",
+    "translation": "要马上开始挑战吗？",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_script_0661_0022",
+    "original": "じゃ　また　あとで\nまってますよ！",
+    "translation": "那么，下次再来挑战，\n我等着你哦！",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_script_0661_0023",
+    "original": "バトルけんてい　では\nシングルなら　ポケモン　３ひき\\r\n\nダブルなら　ポケモン　４ひきで\\r\n\nたたかいに　さんかします\\f\n\nさんかさせる　ポケモンは　すべて\nちがう　ポケモンで　なくてはならず\\f\n\nもたせる　どうぐも　すべてちがう\nどうぐで　なくては　なりません\\f\n\nまた　この　しせつでは\nポケモンは　すべて\\f\n\nレベル５０の　ポケモン　となって\nたたかうことに　なります\\f\n\n５にんのトレーナーと　れんぞくで\nたたかって　その　けっかから\\r\n\nバトルけんていの　しんだんを\\r\n\nおこなっちゃいますよ！\\f\n\nいかが　いたしましょう？",
+    "translation": "对战测试中，\n单打使用３只宝可梦，\\r\n\n双打使用４只宝可梦\\r\n\n参加对战。\\f\n\n参加的宝可梦\n必须属于不同的种类。\\f\n\n携带的道具\n也必须各不相同。\\f\n\n此外，在这个设施里，\n所有宝可梦，\\f\n\n都会以５０级的状态\n参加对战。\\f\n\n与５位训练家连续对战后，\n我们将根据对战结果\\r\n\n对你的对战表现\\r\n\n进行鉴定！\\f\n\n你想选择哪一项？",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_script_0661_0024",
+    "original": "つぎは　[0200,0000]にんめ　ですよ\nがんばってください！\\f\n",
+    "translation": "接下来是第[0200,0000]个人哦，\n请加油！\\f\n",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_script_0661_0025",
+    "original": "まってましたよ！\\f\n\nダウンロードした　ダブルバトルの\nけんていに　チャレンジ　しちゃう？",
+    "translation": "等你好久了！\\f\n\n要来挑战下载的\n双打对战测试吗？",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_script_0661_0026",
+    "original": "げんざい　はいしんされている\nバトルけんていは　すでに\\r\n\nチャレンジ　されているようです\\f\n\nいかが　いたしましょう？",
+    "translation": "现在发布的\n对战测试\\r\n\n你似乎已经挑战过了。\\f\n\n你想选择哪一项？",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_script_0661_0027",
+    "original": "げんざい　ひょうじする　\nけんていけっかが　ありません",
+    "translation": "目前没有\n能显示的鉴定结果。",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_script_0661_0028",
+    "original": "どちらの　けんていけっかを\nみますか？",
+    "translation": "要查看哪个\n鉴定结果？",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_script_0661_0029",
+    "original": "つうしんちゅうです　でんげんをきらずに\nおまちください…　Ｂボタンでキャンセル",
+    "translation": "正在连接，请不要切断电源，\n请稍等……Ｂ键取消",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_script_0661_0030",
+    "original": "チャレンジする",
+    "translation": "挑战",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_script_0661_0031",
+    "original": "せつめいをきく",
+    "translation": "听说明",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_script_0661_0032",
+    "original": "やめる",
+    "translation": "退出",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_script_0661_0033",
+    "original": "シングル",
+    "translation": "单打",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_script_0661_0034",
+    "original": "ダブル",
+    "translation": "双打",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_script_0661_0035",
+    "original": "ダウンロード",
+    "translation": "下载",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_script_0661_0036",
+    "original": "つうじょう",
+    "translation": "一般",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_script_0661_0037",
+    "original": "とくべつ",
+    "translation": "特别",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_script_0661_0038",
+    "original": "シングルバトル",
+    "translation": "单打对战",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_script_0661_0039",
+    "original": "ダブルバトル",
+    "translation": "双打对战",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_script_0661_0040",
+    "original": "けんてい　けっか",
+    "translation": "鉴定结果",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_script_0661_0041",
+    "original": "ポイント",
+    "translation": "点数",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_script_0661_0042",
+    "original": "[0203,0000]",
+    "translation": "[0203,0000]",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_script_0661_0043",
+    "original": "ビギナーランク",
+    "translation": "入门级别",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_script_0661_0044",
+    "original": "ノービスランク",
+    "translation": "初学级别",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_script_0661_0045",
+    "original": "ノーマルランク",
+    "translation": "普通级",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_script_0661_0046",
+    "original": "スーパーランク",
+    "translation": "超级级别",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_script_0661_0047",
+    "original": "ハイパーランク",
+    "translation": "高级级别",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_script_0661_0048",
+    "original": "エリートランク",
+    "translation": "精英级别",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_script_0661_0049",
+    "original": "マスターランク",
+    "translation": "大师级",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_script_0661_0050",
+    "original": "ダウンロードを　キャンセルしました！",
+    "translation": "已取消下载！",
+    "index": 50
+  }
+]

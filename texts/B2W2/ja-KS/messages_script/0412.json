@@ -1,0 +1,110 @@
+[
+  {
+    "key": "B2W2_messages_script_0412_0000",
+    "original": "ミッションを　開始します\nしばらく　お待ちください……",
+    "translation": "ミッションを　開始します\nしばらく　お待ちください……",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_script_0412_0001",
+    "original": "フェスミッション　終了！\\f\n",
+    "translation": "フェスミッション　終了！\\f\n",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_script_0412_0002",
+    "original": "フェスミッションの　内容を\n確認します\\f\n",
+    "translation": "フェスミッションの　内容を\n確認します\\f\n",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_script_0412_0003",
+    "original": "フェスミッションを\nリタイアしました\\f\n",
+    "translation": "フェスミッションを\nリタイアしました\\f\n",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_script_0412_0004",
+    "original": "通信が　切断されたので\nフェスミッションを　終了します\\f\n",
+    "translation": "通信が　切断されたので\nフェスミッションを　終了します\\f\n",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_script_0412_0005",
+    "original": "参加に　失敗しました\\f\n\n残り時間が　少ないと\n参加できないことが　あります",
+    "translation": "参加に　失敗しました\\f\n\n残り時間が　少ないと\n参加できないことが　あります",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_script_0412_0006",
+    "original": "参加できない　ミッションでした\\f\n\n残り時間が　少ないと\n参加できないことが　あります",
+    "translation": "参加できない　ミッションでした\\f\n\n残り時間が　少ないと\n参加できないことが　あります",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_script_0412_0007",
+    "original": "この　ミッションには\nまだ　参加できません\\f\n\n冒険を　進めることで\n遊べる　ミッションが　増えます！",
+    "translation": "この　ミッションには\nまだ　参加できません\\f\n\n冒険を　進めることで\n遊べる　ミッションが　増えます！",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_script_0412_0008",
+    "original": "[BD02]「[0140,0000]」",
+    "translation": "[BD02]「[0140,0000]」",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_script_0412_0009",
+    "original": "報酬　[BD03,0010][0109,0000][0203,0001]個",
+    "translation": "報酬　[BD03,0010][0109,0000][0203,0001]個",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_script_0412_0010",
+    "original": "報酬　[BD03,0010][0109,0000][0203,0001]個～",
+    "translation": "報酬　[BD03,0010][0109,0000][0203,0001]個～",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_script_0412_0011",
+    "original": "残り時間　[BD03,0010][0203,0002]分[0201,0003]秒",
+    "translation": "残り時間　[BD03,0010][0203,0002]分[0201,0003]秒",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_script_0412_0012",
+    "original": "残り時間　[BD03,0010][0201,0003]秒",
+    "translation": "残り時間　[BD03,0010][0201,0003]秒",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_script_0412_0013",
+    "original": "クリア目標[BD03,0010][0203,0004]",
+    "translation": "クリア目標[BD03,0010][0203,0004]",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_script_0412_0014",
+    "original": "クリア目標[BD03,0010][0203,0004]人",
+    "translation": "クリア目標[BD03,0010][0203,0004]人",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_script_0412_0015",
+    "original": "クリア目標[BD03,0010][0203,0004]匹",
+    "translation": "クリア目標[BD03,0010][0203,0004]匹",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_script_0412_0016",
+    "original": "クリア目標[BD03,0010][0203,0004]個",
+    "translation": "クリア目標[BD03,0010][0203,0004]個",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_script_0412_0017",
+    "original": "クリア目標[BD03,0010][0203,0004]回",
+    "translation": "クリア目標[BD03,0010][0203,0004]回",
+    "index": 17
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "key": "BW_messages_script_0423_0000",
+    "original": "ようこそ！\nお買い物　ですね？",
+    "translation": "ようこそ！\nお買い物　ですね？",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_script_0423_0001",
+    "original": "また　どうぞ！",
+    "translation": "また　どうぞ！",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_script_0423_0002",
+    "original": "その他に　私どもで\n何か　お力に　なれることは？",
+    "translation": "その他に　私どもで\n何か　お力に　なれることは？",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_script_0423_0003",
+    "original": "お金が　たりないですよ！\\f\n",
+    "translation": "お金が　たりないですよ！\\f\n",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_script_0423_0004",
+    "original": "[0109,0000]を\nいくつ　お買い上げに　なりますか？",
+    "translation": "[0109,0000]を\nいくつ　お買い上げに　なりますか？",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_script_0423_0005",
+    "original": "[0109,0000]　ですね\n[0201,0001]コで　[0206,0002]円に　なりますが？",
+    "translation": "[0109,0000]　ですね\n[0201,0001]コで　[0206,0002]円に　なりますが？",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_script_0423_0006",
+    "original": "[0109,0000]　ですね\n[0203,0002]ＢＰに　なりますが？",
+    "translation": "[0109,0000]　ですね\n[0203,0002]ＢＰに　なりますが？",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_script_0423_0007",
+    "original": "ＮＯ．[0201,0000]「[0107,0001]」ですね\n[0204,0002]円に　なりますが？",
+    "translation": "ＮＯ．[0201,0000]「[0107,0001]」ですね\n[0204,0002]円に　なりますが？",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_script_0423_0008",
+    "original": "ＮＯ．[0201,0000]「[0107,0001]」ですね\n[0203,0002]ＢＰに　なりますが？",
+    "translation": "ＮＯ．[0201,0000]「[0107,0001]」ですね\n[0203,0002]ＢＰに　なりますが？",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_script_0423_0009",
+    "original": "はい　どうぞ\nまいど　ありがとう　ございます[BE05,0001]\\f\n[0109,0000]を\n[0112,0001]ポケットに　しまった\\f\n",
+    "translation": "はい　どうぞ\nまいど　ありがとう　ございます[BE05,0001]\\f\n[0109,0000]を\n[0112,0001]ポケットに　しまった\\f\n",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_script_0423_0010",
+    "original": "それ以上\n持ちきれないですよ！\\f\n",
+    "translation": "それ以上\n持ちきれないですよ！\\f\n",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_script_0423_0011",
+    "original": "やめる",
+    "translation": "やめる",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_script_0423_0012",
+    "original": "[0204,0001]円",
+    "translation": "[0204,0001]円",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_script_0423_0013",
+    "original": "[0201,0001]ＢＰ",
+    "translation": "[0201,0001]ＢＰ",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_script_0423_0014",
+    "original": "ーーー",
+    "translation": "ーーー",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_script_0423_0015",
+    "original": "プレミアボール　１コ\nおまけ　しておきますね！\\f\n",
+    "translation": "プレミアボール　１コ\nおまけ　しておきますね！\\f\n",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_script_0423_0016",
+    "original": "ＢＰが　たりないですよ！\\f\n",
+    "translation": "ＢＰが　たりないですよ！\\f\n",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_script_0423_0017",
+    "original": "買いにきた",
+    "translation": "買いにきた",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_script_0423_0018",
+    "original": "売りにきた",
+    "translation": "売りにきた",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_script_0423_0019",
+    "original": "なんでも　ないです",
+    "translation": "なんでも　ないです",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_script_0423_0020",
+    "original": "おこづかい",
+    "translation": "おこづかい",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_script_0423_0021",
+    "original": "[0206,0000]円",
+    "translation": "[0206,0000]円",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_script_0423_0022",
+    "original": "[0203,0000]ＢＰ",
+    "translation": "[0203,0000]ＢＰ",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_script_0423_0023",
+    "original": "もってるかず　[0202,0000]コ",
+    "translation": "もってるかず　[0202,0000]コ",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_script_0423_0024",
+    "original": "ｘ[0201,0000]",
+    "translation": "ｘ[0201,0000]",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_script_0423_0025",
+    "original": "[0206,0000]円",
+    "translation": "[0206,0000]円",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_script_0423_0026",
+    "original": "[0205,0000]ＢＰ",
+    "translation": "[0205,0000]ＢＰ",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_script_0423_0027",
+    "original": "はい",
+    "translation": "はい",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_script_0423_0028",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_script_0423_0029",
+    "original": "[0107,0001]",
+    "translation": "[0107,0001]",
+    "index": 29
+  }
+]

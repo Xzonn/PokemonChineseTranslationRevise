@@ -1,0 +1,542 @@
+[
+  {
+    "key": "BW_messages_script_0021_0000",
+    "original": "チェレン『ついてきなよ\\f\n",
+    "translation": "チェレン『ついてきなよ\\f\n",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_script_0021_0001",
+    "original": "このまま　まっすぐ　進めば\nポケモンセンター\\f\nあと……\nよければ　これを　使いなよ\\f\n",
+    "translation": "このまま　まっすぐ　進めば\nポケモンセンター\\f\nあと……\nよければ　これを　使いなよ\\f\n",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_script_0021_0002",
+    "original": "チェレン『カゴのみを　ポケモンに\n持たせておけば　眠らされても\\r\nポケモンは　回復して　目覚める\\f\nついでに　アドバイス\\f\nシッポウシティの　ジムリーダーは\nノーマルタイプの　使い手\\f\nかくとうタイプの　ポケモンが　いると\nかなり　有利かもね\\f\n",
+    "translation": "チェレン『カゴのみを　ポケモンに\n持たせておけば　眠らされても\\r\nポケモンは　回復して　目覚める\\f\nついでに　アドバイス\\f\nシッポウシティの　ジムリーダーは\nノーマルタイプの　使い手\\f\nかくとうタイプの　ポケモンが　いると\nかなり　有利かもね\\f\n",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_script_0021_0003",
+    "original": "Ｎ『[BE09,0001]ボクは……　ダレにも\nみえない　ものが　みたいんだ\\f\nボールの　中の\nポケモンたちの　理想\\f\nトレーナーという\n在り方の　真実\\f\nそして　ポケモンが\n完全となった　未来……\\f\nキミも　みたいだろう？[BE09,0000]",
+    "translation": "Ｎ『[BE09,0001]ボクは……　ダレにも\nみえない　ものが　みたいんだ\\f\nボールの　中の\nポケモンたちの　理想\\f\nトレーナーという\n在り方の　真実\\f\nそして　ポケモンが\n完全となった　未来……\\f\nキミも　みたいだろう？[BE09,0000]",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_script_0021_0004",
+    "original": "Ｎ『[BE09,0001]そうかい\\f\nでは　ボクと\nボクの　トモダチで\\r\n未来を　みることが　できるか\\r\nキミで　確かめさせて　もらうよ[BE09,0000]\\f\n",
+    "translation": "Ｎ『[BE09,0001]そうかい\\f\nでは　ボクと\nボクの　トモダチで\\r\n未来を　みることが　できるか\\r\nキミで　確かめさせて　もらうよ[BE09,0000]\\f\n",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_script_0021_0005",
+    "original": "Ｎ『[BE09,0001]……ふうん\n期待はずれ　だな\\f\nそれよりも　ボクと\nボクの　トモダチで\\r\n未来を　みることが　できるか\\r\nキミで　確かめさせて　もらうよ[BE09,0000]\\f\n",
+    "translation": "Ｎ『[BE09,0001]……ふうん\n期待はずれ　だな\\f\nそれよりも　ボクと\nボクの　トモダチで\\r\n未来を　みることが　できるか\\r\nキミで　確かめさせて　もらうよ[BE09,0000]\\f\n",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_script_0021_0006",
+    "original": "Ｎ『[BE09,0001]今の　ボクの　トモダチとでは\nすべての　ポケモンを　救いだせない……\\f\n世界を　変えるための\n数式は　解けない……\\f\nボクには　力が　必要だ……\nだれもが　納得する　力……[BE09,0000]\\f\n",
+    "translation": "Ｎ『[BE09,0001]今の　ボクの　トモダチとでは\nすべての　ポケモンを　救いだせない……\\f\n世界を　変えるための\n数式は　解けない……\\f\nボクには　力が　必要だ……\nだれもが　納得する　力……[BE09,0000]\\f\n",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_script_0021_0007",
+    "original": "no data",
+    "translation": "no data",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_script_0021_0008",
+    "original": "……必要な\n力は　わかっている\\f\n……英雄と　ともに\nこの　イッシュ地方を　建国した\\r\n伝説の　ポケモン　レシラム！\\f\nボクは　英雄になり\nキミと　トモダチに　なる！\\f\n",
+    "translation": "……必要な\n力は　わかっている\\f\n……英雄と　ともに\nこの　イッシュ地方を　建国した\\r\n伝説の　ポケモン　レシラム！\\f\nボクは　英雄になり\nキミと　トモダチに　なる！\\f\n",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_script_0021_0009",
+    "original": "……必要な\n力は　わかっている\\f\n……英雄と　ともに\nこの　イッシュ地方を　建国した\\r\n伝説の　ポケモン　ゼクロム！\\f\nボクは　英雄になり\nキミと　トモダチに　なる！\\f\n",
+    "translation": "……必要な\n力は　わかっている\\f\n……英雄と　ともに\nこの　イッシュ地方を　建国した\\r\n伝説の　ポケモン　ゼクロム！\\f\nボクは　英雄になり\nキミと　トモダチに　なる！\\f\n",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_script_0021_0010",
+    "original": "？？？『やあ　アロエねえさん\nなにか　いいカセキは　みつかったかい？\\f\n",
+    "translation": "？？？『やあ　アロエねえさん\nなにか　いいカセキは　みつかったかい？\\f\n",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_script_0021_0011",
+    "original": "アロエ『アンタ　また\n創作に　行き詰まったのかい？\\f\n",
+    "translation": "アロエ『アンタ　また\n創作に　行き詰まったのかい？\\f\n",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_script_0021_0012",
+    "original": "[0100,0000]！\\f\nこいつさ　こうみえても\nヒウンジムの　ジムリーダーで\\r\nアーティって　いうんだよ！\\f\n",
+    "translation": "[0100,0000]！\\f\nこいつさ　こうみえても\nヒウンジムの　ジムリーダーで\\r\nアーティって　いうんだよ！\\f\n",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_script_0021_0013",
+    "original": "アーティ『……んうん？\nなんとなく　気分転換　かな？\\f\nでさ　なんとなく　大変そうだけど\nひょっとして　なんか　ありまして？\\f\n",
+    "translation": "アーティ『……んうん？\nなんとなく　気分転換　かな？\\f\nでさ　なんとなく　大変そうだけど\nひょっとして　なんか　ありまして？\\f\n",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_script_0021_0014",
+    "original": "アロエ『そうなんだよ！！\n展示品を　持って行かれてさ！\\f\n",
+    "translation": "アロエ『そうなんだよ！！\n展示品を　持って行かれてさ！\\f\n",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_script_0021_0015",
+    "original": "ベル『ねえねえ　[0100,0000]\nみんな　集まって　どうしたの？\\f\n",
+    "translation": "ベル『ねえねえ　[0100,0000]\nみんな　集まって　どうしたの？\\f\n",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_script_0021_0016",
+    "original": "チェレン『……[0100,0000]\nなにか　問題でも？\\f\n",
+    "translation": "チェレン『……[0100,0000]\nなにか　問題でも？\\f\n",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_script_0021_0017",
+    "original": "アロエ『なんだいなんだい？\nこの子達は……？\\r\nアンタの　友達かい？\\f\n……　……　……\n……　……　……\\f\nベルに　チェレン……\nなるほど　トレーナーなんだね！\\f\nそれなら　手分けするよ\nあたしゃ　こっちね\\f\n",
+    "translation": "アロエ『なんだいなんだい？\nこの子達は……？\\r\nアンタの　友達かい？\\f\n……　……　……\n……　……　……\\f\nベルに　チェレン……\nなるほど　トレーナーなんだね！\\f\nそれなら　手分けするよ\nあたしゃ　こっちね\\f\n",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_script_0021_0018",
+    "original": "そして　アンタたち！\\f\nチェレンと　ベルは\n博物館に　残ってちょうだい！\\f\n",
+    "translation": "そして　アンタたち！\\f\nチェレンと　ベルは\n博物館に　残ってちょうだい！\\f\n",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_script_0021_0019",
+    "original": "で　アーティと　[0100,0000]は\nヤグルマの森を　探しておくれよ！\\f\nいい？　アーティ\nアンタが　案内してやんな\\f\nじゃ　頼んだよ！\\f\n",
+    "translation": "で　アーティと　[0100,0000]は\nヤグルマの森を　探しておくれよ！\\f\nいい？　アーティ\nアンタが　案内してやんな\\f\nじゃ　頼んだよ！\\f\n",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_script_0021_0020",
+    "original": "アーティ『さてさて……\nきみ……　[0100,0000]くんだっけ？　\\f\nじゃあ　行こうか\nドロボウ退治　とやらにさ\\f\n",
+    "translation": "アーティ『さてさて……\nきみ……　[0100,0000]くんだっけ？　\\f\nじゃあ　行こうか\nドロボウ退治　とやらにさ\\f\n",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_script_0021_0021",
+    "original": "アーティ『さてさて……\nきみ……　[0100,0000]さんだっけ？\\f\nじゃあ　行こうか\nドロボウ退治　とやらにさ\\f\n",
+    "translation": "アーティ『さてさて……\nきみ……　[0100,0000]さんだっけ？\\f\nじゃあ　行こうか\nドロボウ退治　とやらにさ\\f\n",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_script_0021_0022",
+    "original": "ベル『あっ　[0100,0000]\nこれを　持って行ってよ！\\f\nマコモさんから　預かってたの\nダウジングマシン！\\f\n",
+    "translation": "ベル『あっ　[0100,0000]\nこれを　持って行ってよ！\\f\nマコモさんから　預かってたの\nダウジングマシン！\\f\n",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_script_0021_0023",
+    "original": "ダウジングマシンを　使うと\n目には見えないけれど　隠れている\\r\n道具の　場所が　わかるんだって！\\f\n",
+    "translation": "ダウジングマシンを　使うと\n目には見えないけれど　隠れている\\r\n道具の　場所が　わかるんだって！\\f\n",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_script_0021_0024",
+    "original": "チェレン『事情が　わからないけれど\n博物館を　守れば　いいんだね？\\f\n",
+    "translation": "チェレン『事情が　わからないけれど\n博物館を　守れば　いいんだね？\\f\n",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_script_0021_0025",
+    "original": "ベル『あっ　あたしも！\\f\n",
+    "translation": "ベル『あっ　あたしも！\\f\n",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_script_0021_0026",
+    "original": "アロエ『こっちの　ほうには\nプラズマ団　いないみたいだけど\\r\nここを　動くわけにも　いかないし\\f\nアンタ……　ヤグルマの森を\nしっかり　探しておくれよ！",
+    "translation": "アロエ『こっちの　ほうには\nプラズマ団　いないみたいだけど\\r\nここを　動くわけにも　いかないし\\f\nアンタ……　ヤグルマの森を\nしっかり　探しておくれよ！",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_script_0021_0027",
+    "original": "だれも　使っていない　古びた\n衣服の　工場や　倉庫を\\f\n希望にあふれた　若い人たちが\nアトリエとして　使いだしたの\\f\nそれが　芸術の街と　呼ばれる\nシッポウシティの　始まりね",
+    "translation": "だれも　使っていない　古びた\n衣服の　工場や　倉庫を\\f\n希望にあふれた　若い人たちが\nアトリエとして　使いだしたの\\f\nそれが　芸術の街と　呼ばれる\nシッポウシティの　始まりね",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_script_0021_0028",
+    "original": "この倉庫……\n中で　いいもの　売ってるぜ",
+    "translation": "この倉庫……\n中で　いいもの　売ってるぜ",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_script_0021_0029",
+    "original": "ただの　倉庫だったのに\nこんなに　人気が　でるなんて……\\r\nおばさん　価値観が　揺らいじゃうわ",
+    "translation": "ただの　倉庫だったのに\nこんなに　人気が　でるなんて……\\r\nおばさん　価値観が　揺らいじゃうわ",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_script_0021_0030",
+    "original": "シッポウシティは　オシャレ度が\n高くて　あこがれの　街なの！\\f\nほどよく　地味なのも\nかえって　かっこいいんだよね",
+    "translation": "シッポウシティは　オシャレ度が\n高くて　あこがれの　街なの！\\f\nほどよく　地味なのも\nかえって　かっこいいんだよね",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_script_0021_0031",
+    "original": "アコーディオンの　音色　どうですか？",
+    "translation": "アコーディオンの　音色　どうですか？",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_script_0021_0032",
+    "original": "ここは　シッポウシティ\nシッポウは　七つの　宝物",
+    "translation": "ここは　シッポウシティ\nシッポウは　七つの　宝物",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_script_0021_0033",
+    "original": "カフェ　ソーコ\n水曜日は　おいしいサービス！",
+    "translation": "カフェ　ソーコ\n水曜日は　おいしいサービス！",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_script_0021_0034",
+    "original": "シッポウシティ　ポケモンジム\nリーダー　アロエ\\r\n\nナチュラル　ボーン　ママ",
+    "translation": "シッポウシティ　ポケモンジム\nリーダー　アロエ\\r\n\nナチュラル　ボーン　ママ",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_script_0021_0035",
+    "original": "アララギ『……アデクさんから\n話は　うかがったわ\\f\n[0100,0000]\n大変な　ことに\\r\n巻き込まれちゃったのね……\\f\n",
+    "translation": "アララギ『……アデクさんから\n話は　うかがったわ\\f\n[0100,0000]\n大変な　ことに\\r\n巻き込まれちゃったのね……\\f\n",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_script_0021_0036",
+    "original": "アロエ『これ　かい？\\f\n",
+    "translation": "アロエ『これ　かい？\\f\n",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_script_0021_0037",
+    "original": "ベル『それって……\\f\nリゾートデザートで　みつかった\nふるいいし　じゃあ\\f\n",
+    "translation": "ベル『それって……\\f\nリゾートデザートで　みつかった\nふるいいし　じゃあ\\f\n",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_script_0021_0038",
+    "original": "アロエ『ああ　そうだけど\n本当に　ドラゴンポケモン　かい？\\f\n",
+    "translation": "アロエ『ああ　そうだけど\n本当に　ドラゴンポケモン　かい？\\f\n",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_script_0021_0039",
+    "original": "アララギパパ『うむ……\\f\nリュウラセンの塔を\n調査したところ\\f\nこの　ダークストーンと\n同じ　時代を　示す\\r\n成分が　含まれていたんだよ\\f\n",
+    "translation": "アララギパパ『うむ……\\f\nリュウラセンの塔を\n調査したところ\\f\nこの　ダークストーンと\n同じ　時代を　示す\\r\n成分が　含まれていたんだよ\\f\n",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_script_0021_0040",
+    "original": "アララギパパ『うむ……！\\f\nリュウラセンの塔を\n調査したところ\\f\nこの　ライトストーンと\n同じ　時代を　示す\\r\n成分が　含まれていたんだよ\\f\n",
+    "translation": "アララギパパ『うむ……！\\f\nリュウラセンの塔を\n調査したところ\\f\nこの　ライトストーンと\n同じ　時代を　示す\\r\n成分が　含まれていたんだよ\\f\n",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_script_0021_0041",
+    "original": "アララギ『……ということを\nわたしが　調べたのね\\f\n",
+    "translation": "アララギ『……ということを\nわたしが　調べたのね\\f\n",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_script_0021_0042",
+    "original": "アロエ『さすがだね\\f\n",
+    "translation": "アロエ『さすがだね\\f\n",
+    "index": 42
+  },
+  {
+    "key": "BW_messages_script_0021_0043",
+    "original": "ベル『それにしてもお\\f\nあのとき　プラズマ団が\nその　ふるいいし　に\\r\nきづかなくて　よかったですねえ\\f\n",
+    "translation": "ベル『それにしてもお\\f\nあのとき　プラズマ団が\nその　ふるいいし　に\\r\nきづかなくて　よかったですねえ\\f\n",
+    "index": 43
+  },
+  {
+    "key": "BW_messages_script_0021_0044",
+    "original": "アロエ『そうだね\\f\nいま　考えると　あいつら\n伝説の　ドラゴンポケモンを\\r\n復活させる　つもりで\\f\nドラゴンのホネを\n奪おうと　したんだね\\f\n",
+    "translation": "アロエ『そうだね\\f\nいま　考えると　あいつら\n伝説の　ドラゴンポケモンを\\r\n復活させる　つもりで\\f\nドラゴンのホネを\n奪おうと　したんだね\\f\n",
+    "index": 44
+  },
+  {
+    "key": "BW_messages_script_0021_0045",
+    "original": "じゃあ\n[0100,0000]　これを……\\f\n",
+    "translation": "じゃあ\n[0100,0000]　これを……\\f\n",
+    "index": 45
+  },
+  {
+    "key": "BW_messages_script_0021_0046",
+    "original": "アデク『ちょっと　待つんだ\n[0100,0000]！\\f\n",
+    "translation": "アデク『ちょっと　待つんだ\n[0100,0000]！\\f\n",
+    "index": 46
+  },
+  {
+    "key": "BW_messages_script_0021_0047",
+    "original": "その　ダークストーンを\n手にする　ということは\\r\nわしに　なにか　あったとき\\f\nＮと　戦うと　いうことだぞ\nそれで　いいのか？",
+    "translation": "その　ダークストーンを\n手にする　ということは\\r\nわしに　なにか　あったとき\\f\nＮと　戦うと　いうことだぞ\nそれで　いいのか？",
+    "index": 47
+  },
+  {
+    "key": "BW_messages_script_0021_0048",
+    "original": "その　ライトストーンを\n手にする　ということは\\r\nわしに　なにか　あったとき\\f\nＮと　戦うと　いうことだぞ\nそれで　いいんだな？",
+    "translation": "その　ライトストーンを\n手にする　ということは\\r\nわしに　なにか　あったとき\\f\nＮと　戦うと　いうことだぞ\nそれで　いいんだな？",
+    "index": 48
+  },
+  {
+    "key": "BW_messages_script_0021_0049",
+    "original": "アデク『……いまのが\nおまえの　覚悟なんだな\\f\nわかった\nこころして　受け取れい\\f\n",
+    "translation": "アデク『……いまのが\nおまえの　覚悟なんだな\\f\nわかった\nこころして　受け取れい\\f\n",
+    "index": 49
+  },
+  {
+    "key": "BW_messages_script_0021_0050",
+    "original": "アデク『では\nＮの　望む　世界……\\f\nポケモンと　トレーナーとが\n切り離される　世界を　待つのか？",
+    "translation": "アデク『では\nＮの　望む　世界……\\f\nポケモンと　トレーナーとが\n切り離される　世界を　待つのか？",
+    "index": 50
+  },
+  {
+    "key": "BW_messages_script_0021_0051",
+    "original": "アデク『それでも……\nそれでもだ！　頼む！\\f\nいざ！　というときの　ため\nストーンを　受け取ってくれい！",
+    "translation": "アデク『それでも……\nそれでもだ！　頼む！\\f\nいざ！　というときの　ため\nストーンを　受け取ってくれい！",
+    "index": 51
+  },
+  {
+    "key": "BW_messages_script_0021_0052",
+    "original": "アデク『……すまぬ\n押しつける　形に　なって\\f\nみんなと　ポケモンが\n共に　暮らせる　世界……\\r\nいざ　というときは　守ってくれ！\\f\n",
+    "translation": "アデク『……すまぬ\n押しつける　形に　なって\\f\nみんなと　ポケモンが\n共に　暮らせる　世界……\\r\nいざ　というときは　守ってくれ！\\f\n",
+    "index": 52
+  },
+  {
+    "key": "BW_messages_script_0021_0053",
+    "original": "アロエ『……そうか\\f\nこの　ダークストーンは\nいざ　というときに\\f\nあたしらと　ポケモンたちの\n理想の　未来を　守るんだね\\f\n[0100,0000]\n大事に　しておくれよ\\f\n",
+    "translation": "アロエ『……そうか\\f\nこの　ダークストーンは\nいざ　というときに\\f\nあたしらと　ポケモンたちの\n理想の　未来を　守るんだね\\f\n[0100,0000]\n大事に　しておくれよ\\f\n",
+    "index": 53
+  },
+  {
+    "key": "BW_messages_script_0021_0054",
+    "original": "アロエ『……そうか\\f\nこの　ライトストーンは\nいざ　というときに\\f\nあたしらと　ポケモンたちの\n真実の　未来を　守るんだね\\f\n[0100,0000]\n大事に　しておくれよ\\f\n",
+    "translation": "アロエ『……そうか\\f\nこの　ライトストーンは\nいざ　というときに\\f\nあたしらと　ポケモンたちの\n真実の　未来を　守るんだね\\f\n[0100,0000]\n大事に　しておくれよ\\f\n",
+    "index": 54
+  },
+  {
+    "key": "BW_messages_script_0021_0055",
+    "original": "アララギパパ『……\\f\nで　どうすれば\nストーンから　ドラゴンポケモンが\\r\n目覚めると　いうのかね？",
+    "translation": "アララギパパ『……\\f\nで　どうすれば\nストーンから　ドラゴンポケモンが\\r\n目覚めると　いうのかね？",
+    "index": 55
+  },
+  {
+    "key": "BW_messages_script_0021_0056",
+    "original": "あっ？",
+    "translation": "あっ？",
+    "index": 56
+  },
+  {
+    "key": "BW_messages_script_0021_0057",
+    "original": "……",
+    "translation": "……",
+    "index": 57
+  },
+  {
+    "key": "BW_messages_script_0021_0058",
+    "original": "えーと",
+    "translation": "えーと",
+    "index": 58
+  },
+  {
+    "key": "BW_messages_script_0021_0059",
+    "original": "アロエ『そうだよ！\nあいつらが　いるじゃないか\\f\n",
+    "translation": "アロエ『そうだよ！\nあいつらが　いるじゃないか\\f\n",
+    "index": 59
+  },
+  {
+    "key": "BW_messages_script_0021_0060",
+    "original": "アデク『そうか\nあいつらが　おったな\\f\n",
+    "translation": "アデク『そうか\nあいつらが　おったな\\f\n",
+    "index": 60
+  },
+  {
+    "key": "BW_messages_script_0021_0061",
+    "original": "[0100,0000]！\nソウリュウシティに　向かうぞ\\f\nあの街の　ジムリーダーは\nドラゴンポケモンの　使い手\\r\nなにか　知っているかも　しれぬ\\f\n先に行って　待っておるぞ！\nではな！\\f\n",
+    "translation": "[0100,0000]！\nソウリュウシティに　向かうぞ\\f\nあの街の　ジムリーダーは\nドラゴンポケモンの　使い手\\r\nなにか　知っているかも　しれぬ\\f\n先に行って　待っておるぞ！\nではな！\\f\n",
+    "index": 61
+  },
+  {
+    "key": "BW_messages_script_0021_0062",
+    "original": "アララギ『そっか！\\f\nソウリュウの　アイリスちゃん　なら\nなにか　知っているかも！\\f\n",
+    "translation": "アララギ『そっか！\\f\nソウリュウの　アイリスちゃん　なら\nなにか　知っているかも！\\f\n",
+    "index": 62
+  },
+  {
+    "key": "BW_messages_script_0021_0063",
+    "original": "アララギ『そっか！\\f\nソウリュウの　シャガさん　なら\nなにか　ご存じかも！\\f\n",
+    "translation": "アララギ『そっか！\\f\nソウリュウの　シャガさん　なら\nなにか　ご存じかも！\\f\n",
+    "index": 63
+  },
+  {
+    "key": "BW_messages_script_0021_0064",
+    "original": "アララギパパ『[0100,0000]よ\\f\nおまえさんの　すぐ　隣には\nいつも　ポケモンが　いること\\r\n忘れるんじゃ　ないよ\\f\n",
+    "translation": "アララギパパ『[0100,0000]よ\\f\nおまえさんの　すぐ　隣には\nいつも　ポケモンが　いること\\r\n忘れるんじゃ　ないよ\\f\n",
+    "index": 64
+  },
+  {
+    "key": "BW_messages_script_0021_0065",
+    "original": "アララギ『ドラゴンポケモンが\nどのような　存在なのか\\f\n目覚めさせる　方法が　あるのか\n調べるため　わたしたちは\\r\n研究所に　戻るわね……\\f\n",
+    "translation": "アララギ『ドラゴンポケモンが\nどのような　存在なのか\\f\n目覚めさせる　方法が　あるのか\n調べるため　わたしたちは\\r\n研究所に　戻るわね……\\f\n",
+    "index": 65
+  },
+  {
+    "key": "BW_messages_script_0021_0066",
+    "original": "アロエ『安心しな！\\f\nアンタに　なにか　あれば\nあたしたちが　駆けつけるからさ！\\f\n",
+    "translation": "アロエ『安心しな！\\f\nアンタに　なにか　あれば\nあたしたちが　駆けつけるからさ！\\f\n",
+    "index": 66
+  },
+  {
+    "key": "BW_messages_script_0021_0067",
+    "original": "アロエ『安心しな！\\f\nアンタに　なにか　あれば\nあたしたちが　駆けつけるからさ！",
+    "translation": "アロエ『安心しな！\\f\nアンタに　なにか　あれば\nあたしたちが　駆けつけるからさ！",
+    "index": 67
+  },
+  {
+    "key": "BW_messages_script_0021_0068",
+    "original": "ベル『……なんだか\n大変そう　ってことしか\\r\nわからなかったんだけどお\\f\n……[0100,0000]\nソウリュウシティは　わかる？\\f\nセッカシティから\nシリンダーブリッジを　渡った\\r\n先に　あるんだって\\f\nいまの　説明で\nよく　わからなかったら\\r\nタウンマップを　みてね……\\f\n",
+    "translation": "ベル『……なんだか\n大変そう　ってことしか\\r\nわからなかったんだけどお\\f\n……[0100,0000]\nソウリュウシティは　わかる？\\f\nセッカシティから\nシリンダーブリッジを　渡った\\r\n先に　あるんだって\\f\nいまの　説明で\nよく　わからなかったら\\r\nタウンマップを　みてね……\\f\n",
+    "index": 68
+  },
+  {
+    "key": "BW_messages_script_0021_0069",
+    "original": "ベル『……なんだか\n大変そう　ってことしか\\r\nわからなかったんだけどお\\f\n……[0100,0000]\nソウリュウシティは　わかる？\\f\nセッカシティから\nシリンダーブリッジを　渡った\\r\n先に　あるんだって\\f\nいまの　説明で\nよく　わからなかったら\\r\nタウンマップを　みてね……",
+    "translation": "ベル『……なんだか\n大変そう　ってことしか\\r\nわからなかったんだけどお\\f\n……[0100,0000]\nソウリュウシティは　わかる？\\f\nセッカシティから\nシリンダーブリッジを　渡った\\r\n先に　あるんだって\\f\nいまの　説明で\nよく　わからなかったら\\r\nタウンマップを　みてね……",
+    "index": 69
+  },
+  {
+    "key": "BW_messages_script_0021_0070",
+    "original": "no data",
+    "translation": "no data",
+    "index": 70
+  },
+  {
+    "key": "BW_messages_script_0021_0071",
+    "original": "no data",
+    "translation": "no data",
+    "index": 71
+  },
+  {
+    "key": "BW_messages_script_0021_0072",
+    "original": "no data",
+    "translation": "no data",
+    "index": 72
+  },
+  {
+    "key": "BW_messages_script_0021_0073",
+    "original": "no data",
+    "translation": "no data",
+    "index": 73
+  },
+  {
+    "key": "BW_messages_script_0021_0074",
+    "original": "no data",
+    "translation": "no data",
+    "index": 74
+  },
+  {
+    "key": "BW_messages_script_0021_0075",
+    "original": "no data",
+    "translation": "no data",
+    "index": 75
+  },
+  {
+    "key": "BW_messages_script_0021_0076",
+    "original": "no data",
+    "translation": "no data",
+    "index": 76
+  },
+  {
+    "key": "BW_messages_script_0021_0077",
+    "original": "no data",
+    "translation": "no data",
+    "index": 77
+  },
+  {
+    "key": "BW_messages_script_0021_0078",
+    "original": "no data",
+    "translation": "no data",
+    "index": 78
+  },
+  {
+    "key": "BW_messages_script_0021_0079",
+    "original": "no data",
+    "translation": "no data",
+    "index": 79
+  },
+  {
+    "key": "BW_messages_script_0021_0080",
+    "original": "no data",
+    "translation": "no data",
+    "index": 80
+  },
+  {
+    "key": "BW_messages_script_0021_0081",
+    "original": "no data",
+    "translation": "no data",
+    "index": 81
+  },
+  {
+    "key": "BW_messages_script_0021_0082",
+    "original": "no data",
+    "translation": "no data",
+    "index": 82
+  },
+  {
+    "key": "BW_messages_script_0021_0083",
+    "original": "no data",
+    "translation": "no data",
+    "index": 83
+  },
+  {
+    "key": "BW_messages_script_0021_0084",
+    "original": "no data",
+    "translation": "no data",
+    "index": 84
+  },
+  {
+    "key": "BW_messages_script_0021_0085",
+    "original": "no data",
+    "translation": "no data",
+    "index": 85
+  },
+  {
+    "key": "BW_messages_script_0021_0086",
+    "original": "no data",
+    "translation": "no data",
+    "index": 86
+  },
+  {
+    "key": "BW_messages_script_0021_0087",
+    "original": "no data",
+    "translation": "no data",
+    "index": 87
+  },
+  {
+    "key": "BW_messages_script_0021_0088",
+    "original": "no data",
+    "translation": "no data",
+    "index": 88
+  },
+  {
+    "key": "BW_messages_script_0021_0089",
+    "original": "no data",
+    "translation": "no data",
+    "index": 89
+  }
+]

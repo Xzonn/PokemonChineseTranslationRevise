@@ -1,0 +1,944 @@
+[
+  {
+    "key": "B2W2_messages_script_0670_0000",
+    "original": "no data",
+    "translation": "no data",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_script_0670_0001",
+    "original": "no data",
+    "translation": "no data",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_script_0670_0002",
+    "original": "no data",
+    "translation": "no data",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_script_0670_0003",
+    "original": "no data",
+    "translation": "no data",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_script_0670_0004",
+    "original": "ヒロコ『ポワ～ン……\\f\n\nあっ！　すいません　ひなたぼっこ\nしてて　つい　ポワポワしてました\\f\n\nん～　いいてんき　ですね！\nここで　いっしょに　ポワりませんか？",
+    "translation": "洋子：噗哇……\\f\n\n啊！对不起，我晒着太阳，\n整个人就懒散起来了。\\f\n\n唔！真是好天气啊！\n你要不要也一起来？",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_script_0670_0005",
+    "original": "ヒロコ『わわっ！　みました！？\nずーっと　しょうひんが　かわってなかった\\r\n\nあの　ぐうたらショップに\\r\n\nしんしょうひんが　ならんだんです！\\f\n\nうーん……\nあめでも　ふらなきゃ　いいんですけど",
+    "translation": "洋子：哇哇！看到了吗！？\n那家懒得换商品的商店，\\r\n\n居然在货架上\\r\n\n摆出新商品了！\\f\n\n唔……\n希望别因此下大雨啊。",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_script_0670_0006",
+    "original": "ヒロコ『ポケモンが　あそんでいるのを\nあさから　ボーっと　ながめていたら\\r\n\nしあわせな　きぶんに　なってきました\\f\n\nあしたも　こんなふうに\nきもちのいい　ひだと　いいですね！",
+    "translation": "洋子：我从早上就一直\n呆呆地看着宝可梦们玩。\\r\n\n感觉非常幸福。\\f\n\n希望明天的天气\n也会这么好！",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_script_0670_0007",
+    "original": "no data",
+    "translation": "no data",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_script_0670_0008",
+    "original": "no data",
+    "translation": "no data",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_script_0670_0009",
+    "original": "no data",
+    "translation": "no data",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_script_0670_0010",
+    "original": "no data",
+    "translation": "no data",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_script_0670_0011",
+    "original": "no data",
+    "translation": "no data",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_script_0670_0012",
+    "original": "no data",
+    "translation": "no data",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_script_0670_0013",
+    "original": "no data",
+    "translation": "no data",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_script_0670_0014",
+    "original": "no data",
+    "translation": "no data",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_script_0670_0015",
+    "original": "no data",
+    "translation": "no data",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_script_0670_0016",
+    "original": "マサオ『おれの　にいちゃんは\nショップで　はたらいてるんだけど\\f\n\nめんどうくさがって　なかなか\nしんせいひんを　ならべないのさ\\f\n\nどうくつ　たんけんでも　しながら\nきながに　まっておくれよ",
+    "translation": "正雄：我哥哥是在\n商店里工作的。\\f\n\n但因为嫌麻烦，\n一直没有进新商品。\\f\n\n还是一边探索洞穴，\n一边耐心等待吧。",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_script_0670_0017",
+    "original": "マサオ『すーっごい　ひさしぶりに！\nにいちゃんが　はたらくショップに\\r\n\nしんせいひんが　ならんだんだよ！\\f\n\nおれの　にいちゃんは　やればできる\nにいちゃん　なんだー！",
+    "translation": "正雄：隔了好久好久，\n哥哥工作的商店\\r\n\n终于摆出新商品了！\\f\n\n我哥哥只要肯干，\n还是很有本事的！",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_script_0670_0018",
+    "original": "マサオ『にいちゃんが　さいきん\nめちゃくちゃ　やるきなんだー！\\f\n\nはたらいてる　ショップにも　ガンガン\nしんせいひん　ならべたりしてさー！\\f\n\nしろのじゅどうを　せいはした\n[0100,0000]　って　トレーナーに\\r\n\nしげき　されたんだって！",
+    "translation": "正雄：哥哥最近\n非常有干劲！\\f\n\n他工作的商店也不断有\n新商品进来！\\f\n\n好像是被称霸了\n白色树洞的一个叫[0100,0000]的\\r\n\n训练家给刺激到了！",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_script_0670_0019",
+    "original": "no data",
+    "translation": "no data",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_script_0670_0020",
+    "original": "no data",
+    "translation": "no data",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_script_0670_0021",
+    "original": "no data",
+    "translation": "no data",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_script_0670_0022",
+    "original": "no data",
+    "translation": "no data",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_script_0670_0023",
+    "original": "no data",
+    "translation": "no data",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_script_0670_0024",
+    "original": "タクマ『さいきん　イッシュのなんかん\nしろのじゅどうで\\r\n\nすごうでトレーナーが　つぎつぎと\\r\n\nたおされているんだって\\f\n\nどうやら　[0100,0000]という　なまえの\nトレーナーが　やったらしい\\f\n\n……まさか　きみじゃないよね？\nいつか　てあわせ　ねがいたいなぁ",
+    "translation": "拓马：最近，在合众的难关\n白色树洞里，\\r\n\n接连有强大的训练家\\r\n\n被击败了。\\f\n\n好像是一个叫[0100,0000]的\n训练家做到的。\\f\n\n……不会就是你吧？\n真想哪天和你较量一下。",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_script_0670_0025",
+    "original": "タクマ『きみが　[0100,0000]　か！\nしろのじゅどうを　せいはしたんだろ？\\f\n\nすごいなぁ　おれなんて\nずっと　さいしょのエリアで\\r\n\nくせん　してるんだよ……\\f\n\nこんど　コツを　おしえてよ！",
+    "translation": "拓马：你就是[0100,0000]吗！\n你称霸了白色树洞啊！\\f\n\n好厉害啊，我一直还在\n第一区域苦战呢……\\f\n\n下次你要告诉我诀窍啊！",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_script_0670_0026",
+    "original": "no data",
+    "translation": "no data",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_script_0670_0027",
+    "original": "no data",
+    "translation": "no data",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_script_0670_0028",
+    "original": "no data",
+    "translation": "no data",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_script_0670_0029",
+    "original": "no data",
+    "translation": "no data",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_script_0670_0030",
+    "original": "no data",
+    "translation": "no data",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_script_0670_0031",
+    "original": "no data",
+    "translation": "no data",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_script_0670_0032",
+    "original": "no data",
+    "translation": "no data",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_script_0670_0033",
+    "original": "no data",
+    "translation": "no data",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_script_0670_0034",
+    "original": "no data",
+    "translation": "no data",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_script_0670_0035",
+    "original": "no data",
+    "translation": "no data",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_script_0670_0036",
+    "original": "no data",
+    "translation": "no data",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_script_0670_0037",
+    "original": "no data",
+    "translation": "no data",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_script_0670_0038",
+    "original": "no data",
+    "translation": "no data",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_script_0670_0039",
+    "original": "no data",
+    "translation": "no data",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_script_0670_0040",
+    "original": "no data",
+    "translation": "no data",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_script_0670_0041",
+    "original": "no data",
+    "translation": "no data",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_script_0670_0042",
+    "original": "no data",
+    "translation": "no data",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_script_0670_0043",
+    "original": "no data",
+    "translation": "no data",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_script_0670_0044",
+    "original": "no data",
+    "translation": "no data",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_script_0670_0045",
+    "original": "no data",
+    "translation": "no data",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_script_0670_0046",
+    "original": "no data",
+    "translation": "no data",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_script_0670_0047",
+    "original": "no data",
+    "translation": "no data",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_script_0670_0048",
+    "original": "カルロス『ホワイトフォレストじゃ\nみんなで　あつめた　きのみを\\r\n\nみんなで　わけあうんだ\\f\n\nおとしよりの　ぶんだけ　ちょっと\nおおめに　ひろってきたよ",
+    "translation": "卡尔洛斯：白森林会将\n大家收集到的树果\\r\n\n再分给大家。\\f\n\n为了老年人，\n我稍微多捡了一些。",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_script_0670_0049",
+    "original": "カルロス『まいにち　ここで\nきのみを　たべて　くらしているとさ\\f\n\nたまに　とかいの　しげきてきな\nたべものが　こいしくなるんだ\\f\n\n……ひさしぶりに　たべあるきの\nたびにでも　でようかなー？",
+    "translation": "卡尔洛斯：每天在这里\n吃着树果过日子，\\f\n\n偶尔也会想念大城市里\n那些风味刺激的食物。\\f\n\n……好久没出门了，\n要不要来一趟美食之旅呢？",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_script_0670_0050",
+    "original": "カルロス『たびの　じゅんびをしようと\nショップに　いってみたら\\r\n\nかなり　しなぞろえが　よくなってたよ\\f\n\nでさ　ショップの　にいちゃんが\n[0100,0000]に　まけてられないって\\r\n\nいってたけど　どういう　いみだろ？",
+    "translation": "卡尔洛斯：我想为旅行做准备，\n就去了一趟商店，\\r\n\n发现那里的商品种类丰富多了。\\f\n\n那个商店的小哥说\n不能输给[0100,0000]，\\r\n\n是什么意思？",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_script_0670_0051",
+    "original": "no data",
+    "translation": "no data",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_script_0670_0052",
+    "original": "no data",
+    "translation": "no data",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_script_0670_0053",
+    "original": "no data",
+    "translation": "no data",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_script_0670_0054",
+    "original": "no data",
+    "translation": "no data",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_script_0670_0055",
+    "original": "no data",
+    "translation": "no data",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_script_0670_0056",
+    "original": "no data",
+    "translation": "no data",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_script_0670_0057",
+    "original": "no data",
+    "translation": "no data",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_script_0670_0058",
+    "original": "no data",
+    "translation": "no data",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_script_0670_0059",
+    "original": "no data",
+    "translation": "no data",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_script_0670_0060",
+    "original": "no data",
+    "translation": "no data",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_script_0670_0061",
+    "original": "no data",
+    "translation": "no data",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_script_0670_0062",
+    "original": "no data",
+    "translation": "no data",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_script_0670_0063",
+    "original": "no data",
+    "translation": "no data",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_script_0670_0064",
+    "original": "no data",
+    "translation": "no data",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_script_0670_0065",
+    "original": "no data",
+    "translation": "no data",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_script_0670_0066",
+    "original": "no data",
+    "translation": "no data",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_script_0670_0067",
+    "original": "no data",
+    "translation": "no data",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_script_0670_0068",
+    "original": "ガクト『しんせいなる　しろのたいじゅに\nとつぜん　ほらあなが　できた！\\f\n\nちょうさいんや　トレーナーが\nたくさん　きているみたいだけど\\f\n\nじもとみんの　われわれが　いちばんに\nさいかそうに　いくぞ！",
+    "translation": "乐斗：神圣的白色大树\n突然出现了洞穴！\\f\n\n好像来了很多\n调查员和训练家，\\f\n\n但我们这些本地人，\n一定要最先到达最底层！",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_script_0670_0069",
+    "original": "ガクト『おお！　[0100,0000]！\\f\n\nはなしには　きいてるよ\nどうくつの　だいぶ　ふかいところまで\\r\n\nもぐったみたいだな！\\f\n\nはやくも　あきらめぎみの　わしに\nかわって　さいかそうまで　いってくれ！",
+    "translation": "乐斗：哦哦！[0100,0000]！\\f\n\n我听说了，\n你好像去到白色树洞\\r\n\n很深处了啊！\\f\n\n你代替我这个很快就放弃了的人，\n去最下层看看吧！",
+    "index": 69
+  },
+  {
+    "key": "B2W2_messages_script_0670_0070",
+    "original": "ガクト『もりの　みんなを\nだいひょうして　[0100,0000]　の\\r\n\nしろのじゅどう　せいはを\\r\n\nいわわせて　もらうよ！\\f\n\nおめでとう！\nほんとうに　よく　がんばったね！",
+    "translation": "乐斗：我代表森林里的\n所有人向[0100,0000]\\r\n\n称霸白色树洞表示祝贺！\\f\n\n恭喜！\n你真的很了不起！",
+    "index": 70
+  },
+  {
+    "key": "B2W2_messages_script_0670_0071",
+    "original": "no data",
+    "translation": "no data",
+    "index": 71
+  },
+  {
+    "key": "B2W2_messages_script_0670_0072",
+    "original": "no data",
+    "translation": "no data",
+    "index": 72
+  },
+  {
+    "key": "B2W2_messages_script_0670_0073",
+    "original": "no data",
+    "translation": "no data",
+    "index": 73
+  },
+  {
+    "key": "B2W2_messages_script_0670_0074",
+    "original": "no data",
+    "translation": "no data",
+    "index": 74
+  },
+  {
+    "key": "B2W2_messages_script_0670_0075",
+    "original": "no data",
+    "translation": "no data",
+    "index": 75
+  },
+  {
+    "key": "B2W2_messages_script_0670_0076",
+    "original": "ミホ『わーん　たいくつー！\\f\n\nこっちに　きたばかりなんだけど\nさっそく　なにもない　せいかつに\\r\n\nたえられなくなってきたの！\\f\n\nチョー　ネオンが　こいしいよー！",
+    "translation": "美穗：啊！好无聊！\\f\n\n虽然才刚刚来这里，\n但是我已经无法忍受\\r\n\n什么都没有的生活了！\\f\n\n好怀念霓虹灯啊！",
+    "index": 76
+  },
+  {
+    "key": "B2W2_messages_script_0670_0077",
+    "original": "ミホ『こっちに　ひっこしてきたら\nおはだが　つるつるに　なったの！\\f\n\nとれたての　きのみを\nまいにち　たべている　おかげかな？\\f\n\nだいしぜんって　すごいね！\nだいしぜん　ばんざーい！！",
+    "translation": "美穗：搬到这里来之后\n我的皮肤变好了！\\f\n\n是因为每天都吃\n树果的关系吗？\\f\n\n大自然真厉害！\n大自然万岁！！",
+    "index": 77
+  },
+  {
+    "key": "B2W2_messages_script_0670_0078",
+    "original": "ミホ『のはらに　ねっころがるとか\nぼんやりと　もりのむこうに\\r\n\nおちていく　たいようを　みているとか\\f\n\nそういう　なんでもないことが\nここでは　さいこうに　たのしいって\\r\n\nもりのひとたちが　おしえてくれたの！",
+    "translation": "美穗：在原野上躺着，\n或者呆呆地看着太阳\\r\n\n沉入森林的另一边……\\f\n\n森林里的人们告诉我，\n这些平凡的小事，\\r\n\n在这里就是最棒的乐趣！",
+    "index": 78
+  },
+  {
+    "key": "B2W2_messages_script_0670_0079",
+    "original": "no data",
+    "translation": "no data",
+    "index": 79
+  },
+  {
+    "key": "B2W2_messages_script_0670_0080",
+    "original": "no data",
+    "translation": "no data",
+    "index": 80
+  },
+  {
+    "key": "B2W2_messages_script_0670_0081",
+    "original": "no data",
+    "translation": "no data",
+    "index": 81
+  },
+  {
+    "key": "B2W2_messages_script_0670_0082",
+    "original": "no data",
+    "translation": "no data",
+    "index": 82
+  },
+  {
+    "key": "B2W2_messages_script_0670_0083",
+    "original": "no data",
+    "translation": "no data",
+    "index": 83
+  },
+  {
+    "key": "B2W2_messages_script_0670_0084",
+    "original": "no data",
+    "translation": "no data",
+    "index": 84
+  },
+  {
+    "key": "B2W2_messages_script_0670_0085",
+    "original": "no data",
+    "translation": "no data",
+    "index": 85
+  },
+  {
+    "key": "B2W2_messages_script_0670_0086",
+    "original": "no data",
+    "translation": "no data",
+    "index": 86
+  },
+  {
+    "key": "B2W2_messages_script_0670_0087",
+    "original": "no data",
+    "translation": "no data",
+    "index": 87
+  },
+  {
+    "key": "B2W2_messages_script_0670_0088",
+    "original": "no data",
+    "translation": "no data",
+    "index": 88
+  },
+  {
+    "key": "B2W2_messages_script_0670_0089",
+    "original": "no data",
+    "translation": "no data",
+    "index": 89
+  },
+  {
+    "key": "B2W2_messages_script_0670_0090",
+    "original": "no data",
+    "translation": "no data",
+    "index": 90
+  },
+  {
+    "key": "B2W2_messages_script_0670_0091",
+    "original": "no data",
+    "translation": "no data",
+    "index": 91
+  },
+  {
+    "key": "B2W2_messages_script_0670_0092",
+    "original": "no data",
+    "translation": "no data",
+    "index": 92
+  },
+  {
+    "key": "B2W2_messages_script_0670_0093",
+    "original": "no data",
+    "translation": "no data",
+    "index": 93
+  },
+  {
+    "key": "B2W2_messages_script_0670_0094",
+    "original": "no data",
+    "translation": "no data",
+    "index": 94
+  },
+  {
+    "key": "B2W2_messages_script_0670_0095",
+    "original": "no data",
+    "translation": "no data",
+    "index": 95
+  },
+  {
+    "key": "B2W2_messages_script_0670_0096",
+    "original": "no data",
+    "translation": "no data",
+    "index": 96
+  },
+  {
+    "key": "B2W2_messages_script_0670_0097",
+    "original": "no data",
+    "translation": "no data",
+    "index": 97
+  },
+  {
+    "key": "B2W2_messages_script_0670_0098",
+    "original": "no data",
+    "translation": "no data",
+    "index": 98
+  },
+  {
+    "key": "B2W2_messages_script_0670_0099",
+    "original": "no data",
+    "translation": "no data",
+    "index": 99
+  },
+  {
+    "key": "B2W2_messages_script_0670_0100",
+    "original": "no data",
+    "translation": "no data",
+    "index": 100
+  },
+  {
+    "key": "B2W2_messages_script_0670_0101",
+    "original": "no data",
+    "translation": "no data",
+    "index": 101
+  },
+  {
+    "key": "B2W2_messages_script_0670_0102",
+    "original": "no data",
+    "translation": "no data",
+    "index": 102
+  },
+  {
+    "key": "B2W2_messages_script_0670_0103",
+    "original": "no data",
+    "translation": "no data",
+    "index": 103
+  },
+  {
+    "key": "B2W2_messages_script_0670_0104",
+    "original": "ローザ『まずい……　まずいわ……\nまいにち　ひるね　ばかりしていたら\\r\n\nうでが　すっごい　にぶっちゃった！\\f\n\nよーっし！　しろのじゅどう　で\nしゅぎょうを　やりなおすわよ！",
+    "translation": "罗萨：糟糕……糟糕……\n每天都睡午觉，\\r\n\n我退步了很多！\\f\n\n好！去白色树洞\n重新修炼吧！",
+    "index": 104
+  },
+  {
+    "key": "B2W2_messages_script_0670_0105",
+    "original": "ローザ『わたしも　しろのたいじゅに\nちょうせん　してるんだけどさ\\f\n\nあそこって　なんか\nへんな　トレーナーばかりいるよね\\f\n\nまー　みんな　じつりょくは\nそうとうな　もんだけどさ！",
+    "translation": "罗萨：我也在挑战\n白色大树。\\f\n\n那里的都是\n奇怪的训练家。\\f\n\n不过大家确实是\n都很强啊！",
+    "index": 105
+  },
+  {
+    "key": "B2W2_messages_script_0670_0106",
+    "original": "ローザ『しょしんに　かえって\nしろのじゅどうで　しゅぎょうしたらね\\f\n\nかけだしのころに　かんじた\nポケモンしょうぶの　たのしさを\\r\n\nおもいだしたわ！\\f\n\n[0100,0000]　は　あそこで　なにか\nたいせつなものを　みつけられた？",
+    "translation": "罗萨：我找回了最初的心情，\n在白色树洞重新修行。\\f\n\n想起了刚当上训练家时，\n从宝可梦对战中感受到的\\r\n\n那份纯粹的乐趣！\\f\n\n[0100,0000]在那里有\n找到什么重要的东西吗？",
+    "index": 106
+  },
+  {
+    "key": "B2W2_messages_script_0670_0107",
+    "original": "no data",
+    "translation": "no data",
+    "index": 107
+  },
+  {
+    "key": "B2W2_messages_script_0670_0108",
+    "original": "no data",
+    "translation": "no data",
+    "index": 108
+  },
+  {
+    "key": "B2W2_messages_script_0670_0109",
+    "original": "no data",
+    "translation": "no data",
+    "index": 109
+  },
+  {
+    "key": "B2W2_messages_script_0670_0110",
+    "original": "no data",
+    "translation": "no data",
+    "index": 110
+  },
+  {
+    "key": "B2W2_messages_script_0670_0111",
+    "original": "no data",
+    "translation": "no data",
+    "index": 111
+  },
+  {
+    "key": "B2W2_messages_script_0670_0112",
+    "original": "no data",
+    "translation": "no data",
+    "index": 112
+  },
+  {
+    "key": "B2W2_messages_script_0670_0113",
+    "original": "no data",
+    "translation": "no data",
+    "index": 113
+  },
+  {
+    "key": "B2W2_messages_script_0670_0114",
+    "original": "no data",
+    "translation": "no data",
+    "index": 114
+  },
+  {
+    "key": "B2W2_messages_script_0670_0115",
+    "original": "no data",
+    "translation": "no data",
+    "index": 115
+  },
+  {
+    "key": "B2W2_messages_script_0670_0116",
+    "original": "グレース『あなたが　[0100,0000]　ね！\\f\n\nまごが　すごいトレーナーが\nもりにきた　なんてさわいでるから\\r\n\nついつい　みにきちゃった！\\f\n\nこわもての　ひとかと　おもったら\nみためは　ずいぶん　かわいいのね！",
+    "translation": "格雷斯：你是[0100,0000]吧！\\f\n\n我孙子吵着说有一个很\n厉害的训练家来森林里了，\\r\n\n我忍不住就过来看了！\\f\n\n本来以为会是长相凶悍的人，\n没想到你看起来这么可爱啊！",
+    "index": 116
+  },
+  {
+    "key": "B2W2_messages_script_0670_0117",
+    "original": "no data",
+    "translation": "no data",
+    "index": 117
+  },
+  {
+    "key": "B2W2_messages_script_0670_0118",
+    "original": "no data",
+    "translation": "no data",
+    "index": 118
+  },
+  {
+    "key": "B2W2_messages_script_0670_0119",
+    "original": "no data",
+    "translation": "no data",
+    "index": 119
+  },
+  {
+    "key": "B2W2_messages_script_0670_0120",
+    "original": "むわ～ん",
+    "translation": "唔哇！",
+    "index": 120
+  },
+  {
+    "key": "B2W2_messages_script_0670_0121",
+    "original": "きゅ？",
+    "translation": "啾？",
+    "index": 121
+  },
+  {
+    "key": "B2W2_messages_script_0670_0122",
+    "original": "チュルチュル",
+    "translation": "啾噜啾噜！",
+    "index": 122
+  },
+  {
+    "key": "B2W2_messages_script_0670_0123",
+    "original": "ポロロン",
+    "translation": "啵隆隆",
+    "index": 123
+  },
+  {
+    "key": "B2W2_messages_script_0670_0124",
+    "original": "ふしゅー！",
+    "translation": "呼咻！",
+    "index": 124
+  },
+  {
+    "key": "B2W2_messages_script_0670_0125",
+    "original": "ぐろごろ～",
+    "translation": "咕罗咯罗！",
+    "index": 125
+  },
+  {
+    "key": "B2W2_messages_script_0670_0126",
+    "original": "ここは　ホワイトフォレスト\nいいかえれば　しろい　もり",
+    "translation": "这里是白森林。\n即是纯白的森林。",
+    "index": 126
+  },
+  {
+    "key": "B2W2_messages_script_0670_0127",
+    "original": "しょうばいはんじょう！\\f\n\nホワイトフォレストの　めいてんと\nいえば　この　おみせ！\\f\n\nきょうは　とくべつに\n[0109,0000]を　[0204,0001]円で！\\r\n\nいかがですか？",
+    "translation": "生意兴隆！\\f\n\n本店是白森林的\n名店！\\f\n\n今天\n[0109,0000]只要$[0204,0001]！\\r\n\n怎么样？",
+    "index": 127
+  },
+  {
+    "key": "B2W2_messages_script_0670_0128",
+    "original": "しょうばいはんじょう！\\f\n\nホワイトフォレストの　めいてんと\nいえば　この　おみせ！\\f\n\nきょうは　とくべつに\n[0109,0000]を　[0204,0001]円で！\\r\n\nいかがですか？",
+    "translation": "生意兴隆！\\f\n\n本店是白森林的\n名店！\\f\n\n今天\n[0109,0000]只要$[0204,0001]！\\r\n\n怎么样？",
+    "index": 128
+  },
+  {
+    "key": "B2W2_messages_script_0670_0129",
+    "original": "はい　どうぞ！\nおきゃくさん　いい　かいものしたね！\\f\n",
+    "translation": "那么请收下！\n你淘到好东西了啊！\\f\n",
+    "index": 129
+  },
+  {
+    "key": "B2W2_messages_script_0670_0130",
+    "original": "おっと！\nバッグが　いっぱいだぞ！",
+    "translation": "啊！\n你的包包满了啊！",
+    "index": 130
+  },
+  {
+    "key": "B2W2_messages_script_0670_0131",
+    "original": "おいおい！\nおかねが　たりないぞ！",
+    "translation": "喂喂！\n你的钱不够啊！",
+    "index": 131
+  },
+  {
+    "key": "B2W2_messages_script_0670_0132",
+    "original": "また　きてくれよ！\nひんしつには　じしんが　あるからさ！",
+    "translation": "下次再来吧！\n我对商品的品质很有信心！",
+    "index": 132
+  },
+  {
+    "key": "B2W2_messages_script_0670_0133",
+    "original": "おっと　すまない\nきょうは　うりきれだ\\r\n\nまた　べつのひに　きてくれよ",
+    "translation": "啊，抱歉，\n今天的已经卖完了。\\r\n\n改天再来吧。",
+    "index": 133
+  },
+  {
+    "key": "B2W2_messages_script_0670_0134",
+    "original": "せんきゃくばんらい！\\f\n\nホワイトフォレストの　ほんけと\nいえば　この　おみせ！\\f\n\nきょうは　とくべつに\n[0109,0000]を　[0204,0001]円で！\\r\n\nいかがですか？",
+    "translation": "千客万来！\\f\n\n要说白森林的正宗店铺，\n那就是本店！\\f\n\n今天特价，\n[0109,0000]只要$[0204,0001]！\\r\n\n怎么样？",
+    "index": 134
+  },
+  {
+    "key": "B2W2_messages_script_0670_0135",
+    "original": "せんきゃくばんらい！\\f\n\nホワイトフォレストの　ほんけと\nいえば　この　おみせ！\\f\n\nきょうは　とくべつに\n[0109,0000]を　[0204,0001]円で！\\r\n\nいかがですか？",
+    "translation": "千客万来！\\f\n\n要说白森林的正宗店铺，\n那就是本店！\\f\n\n今天特价，\n[0109,0000]只要$[0204,0001]！\\r\n\n怎么样？",
+    "index": 135
+  },
+  {
+    "key": "B2W2_messages_script_0670_0136",
+    "original": "はい　どうぞ！\nおきゃくさん　いい　かいものしたね！\\f\n",
+    "translation": "那么请收下！\n你淘到好东西了啊！\\f\n",
+    "index": 136
+  },
+  {
+    "key": "B2W2_messages_script_0670_0137",
+    "original": "おっと！\nバッグが　いっぱいだぞ！",
+    "translation": "啊！\n你的包包满了啊！",
+    "index": 137
+  },
+  {
+    "key": "B2W2_messages_script_0670_0138",
+    "original": "おいおい！\nおかねが　たりないぞ！",
+    "translation": "喂喂！\n你的钱不够啊！",
+    "index": 138
+  },
+  {
+    "key": "B2W2_messages_script_0670_0139",
+    "original": "また　きてくれよ！\nひんしつには　じしんが　あるからさ！",
+    "translation": "下次再来吧！\n我对商品的品质很有信心！",
+    "index": 139
+  },
+  {
+    "key": "B2W2_messages_script_0670_0140",
+    "original": "おっと　すまない\nきょうは　うりきれだ\\r\n\nまた　べつのひに　きてくれよ",
+    "translation": "啊，抱歉，\n今天的已经卖完了。\\r\n\n改天再来吧。",
+    "index": 140
+  },
+  {
+    "key": "B2W2_messages_script_0670_0141",
+    "original": "はくりたばい！\\f\n\nホワイトフォレストの　がんそと\nいえば　この　おみせ！\\f\n\nきょうは　とくべつに\n[0109,0000]を　[0204,0001]円で！\\r\n\nいかがですか？",
+    "translation": "薄利多销！\\f\n\n要说白森林最早的店铺，\n那就是本店！\\f\n\n今天特价，\n[0109,0000]只要$[0204,0001]！\\r\n\n怎么样？",
+    "index": 141
+  },
+  {
+    "key": "B2W2_messages_script_0670_0142",
+    "original": "はくりたばい！\\f\n\nホワイトフォレストの　がんそと\nいえば　この　おみせ！\\f\n\nきょうは　とくべつに\n[0109,0000]を　[0204,0001]円で！\\r\n\nいかがですか？",
+    "translation": "薄利多销！\\f\n\n要说白森林最早的店铺，\n那就是本店！\\f\n\n今天特价，\n[0109,0000]只要$[0204,0001]！\\r\n\n怎么样？",
+    "index": 142
+  },
+  {
+    "key": "B2W2_messages_script_0670_0143",
+    "original": "はい　どうぞ！\nおきゃくさん　いい　かいものしたね！\\f\n",
+    "translation": "那么请收下！\n你淘到好东西了啊！\\f\n",
+    "index": 143
+  },
+  {
+    "key": "B2W2_messages_script_0670_0144",
+    "original": "おっと！\nバッグが　いっぱいだぞ！",
+    "translation": "啊！\n你的包包满了啊！",
+    "index": 144
+  },
+  {
+    "key": "B2W2_messages_script_0670_0145",
+    "original": "おいおい！\nおかねが　たりないぞ！",
+    "translation": "喂喂！\n你的钱不够啊！",
+    "index": 145
+  },
+  {
+    "key": "B2W2_messages_script_0670_0146",
+    "original": "また　きてくれよ！\nひんしつには　じしんが　あるからさ！",
+    "translation": "下次再来吧！\n我对商品的品质很有信心！",
+    "index": 146
+  },
+  {
+    "key": "B2W2_messages_script_0670_0147",
+    "original": "おっと　すまない\nきょうは　うりきれだ\\r\n\nまた　べつのひに　きてくれよ",
+    "translation": "啊，抱歉，\n今天的已经卖完了。\\r\n\n改天再来吧。",
+    "index": 147
+  },
+  {
+    "key": "B2W2_messages_script_0670_0148",
+    "original": "りえきかんげん！\\f\n\nホワイトフォレストの　しにせと\nいえば　この　おみせ！\\f\n\nきょうは　とくべつに\n[0109,0000]を　[0204,0001]円で！\\r\n\nいかがですか？",
+    "translation": "让利于民！\\f\n\n要说白森林的老字号，\n那就是本店！\\f\n\n今天特价，\n[0109,0000]只要$[0204,0001]！\\r\n\n怎么样？",
+    "index": 148
+  },
+  {
+    "key": "B2W2_messages_script_0670_0149",
+    "original": "りえきかんげん！\\f\n\nホワイトフォレストの　しにせと\nいえば　この　おみせ！\\f\n\nきょうは　とくべつに\n[0109,0000]を　[0204,0001]円で！\\r\n\nいかがですか？",
+    "translation": "让利于民！\\f\n\n要说白森林的老字号，\n那就是本店！\\f\n\n今天特价，\n[0109,0000]只要$[0204,0001]！\\r\n\n怎么样？",
+    "index": 149
+  },
+  {
+    "key": "B2W2_messages_script_0670_0150",
+    "original": "はい　どうぞ！\nおきゃくさん　いい　かいものしたね！\\f\n",
+    "translation": "那么请收下！\n你淘到好东西了啊！\\f\n",
+    "index": 150
+  },
+  {
+    "key": "B2W2_messages_script_0670_0151",
+    "original": "おっと！\nバッグが　いっぱいだぞ！",
+    "translation": "啊！\n你的包包满了啊！",
+    "index": 151
+  },
+  {
+    "key": "B2W2_messages_script_0670_0152",
+    "original": "おいおい！\nおかねが　たりないぞ！",
+    "translation": "喂喂！\n你的钱不够啊！",
+    "index": 152
+  },
+  {
+    "key": "B2W2_messages_script_0670_0153",
+    "original": "また　きてくれよ！\nひんしつには　じしんが　あるからさ！",
+    "translation": "下次再来吧！\n我对商品的品质很有信心！",
+    "index": 153
+  },
+  {
+    "key": "B2W2_messages_script_0670_0154",
+    "original": "おっと　すまない\nきょうは　うりきれだ\\r\n\nまた　べつのひに　きてくれよ",
+    "translation": "啊，抱歉，\n今天的已经卖完了。\\r\n\n改天再来吧。",
+    "index": 154
+  },
+  {
+    "key": "B2W2_messages_script_0670_0155",
+    "original": "かう",
+    "translation": "购买",
+    "index": 155
+  },
+  {
+    "key": "B2W2_messages_script_0670_0156",
+    "original": "いらない",
+    "translation": "不需要",
+    "index": 156
+  }
+]

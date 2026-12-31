@@ -1,0 +1,86 @@
+[
+  {
+    "key": "B2W2_messages_common_0077_0000",
+    "original": "ロードちゅう……\nしばらく　おまちください",
+    "translation": "载入中……\n请稍候",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0077_0001",
+    "original": "ただしい　ソフトが　ささっていません\nでんげんをきり　ただしい　ソフトを\nさしてから　てんそうマシンを\nきどうしなおして　ください",
+    "translation": "没有插入正确的游戏卡。\n请关闭电源，\n插入正确的游戏卡后，\n重新启动传送机器。\\f\n",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0077_0002",
+    "original": "レポートに　かきこんでいます\nでんげんを　きらないでください",
+    "translation": "正在写入记录……\n请勿切断电源。",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0077_0003",
+    "original": "レポートに　かきこみました[BE02,003C]",
+    "translation": "记录保存完毕。[BE02,003C]",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0077_0004",
+    "original": "てんそうマシンを　しゅうりょうします\nでんげんを　きって\nしゅうりょうしてください",
+    "translation": "即将退出传送机器。\n请关闭电源，\n结束游戏。",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0077_0005",
+    "original": "データの　よみこみに\nしっぱい　しました\nてんそうマシンを　しゅうりょうします",
+    "translation": "读取数据失败。\n即将退出传送机器。",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0077_0006",
+    "original": "もう１つの　ＤＳの\nせつぞくに　しっぱい　しました\\f\n",
+    "translation": "与另一台ＤＳ\n连接失败。\\f\n",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0077_0007",
+    "original": "データの　かきこみに\nしっぱい　しました\\r\n\nてんそうマシンを　しゅうりょうします\\f\n",
+    "translation": "数据写入失败。\n即将退出传送机器。\\f\n",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0077_0008",
+    "original": "てんそうマシンが　きどうしています！\nポケモンを　さがしていますので\nこのまま　しばらく　おまちください",
+    "translation": "传送机器正在运行！\n正在搜索宝可梦，\n请稍候。",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0077_0009",
+    "original": "レポートを　よみこむことが\nできませんでした\nレポートが　かかれていないか\nこわれている　かのうせいがあります",
+    "translation": "无法读入记录。\n\n可能没有写入记录，\n或者记录已损坏。\\f\n",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0077_0010",
+    "original": "ただしい　ソフトが　ささっていません\nでんげんをきり　ただしい　ソフトを\nさしてから　てんそうマシンを\nきどうしなおして　ください",
+    "translation": "没有插入正确的游戏卡。\n请关闭电源，\n插入正确的游戏卡后，\n重新启动传送机器。\\f\n",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0077_0011",
+    "original": "はい",
+    "translation": "是",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0077_0012",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0077_0013",
+    "original": "デバッグROM\nDP　Y\nPT　X\nGS　A",
+    "translation": "调试ROM\nDP　Y\nPT　X\nGS　A",
+    "index": 13
+  }
+]

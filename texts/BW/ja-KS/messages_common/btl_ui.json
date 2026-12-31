@@ -1,0 +1,110 @@
+[
+  {
+    "key": "BW_messages_common_0018_0000",
+    "original": "戦う",
+    "translation": "戦う",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0018_0001",
+    "original": "逃げる",
+    "translation": "逃げる",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0018_0002",
+    "original": "ポケモン",
+    "translation": "ポケモン",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0018_0003",
+    "original": "道具",
+    "translation": "道具",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0018_0004",
+    "original": "戻る",
+    "translation": "戻る",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0018_0005",
+    "original": "次の　ポケモンを　使う",
+    "translation": "次の　ポケモンを　使う",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0018_0006",
+    "original": "ポケモンを　入れ替える",
+    "translation": "ポケモンを　入れ替える",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0018_0007",
+    "original": "そのまま　戦う",
+    "translation": "そのまま　戦う",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0018_0008",
+    "original": "はい",
+    "translation": "はい",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0018_0009",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0018_0010",
+    "original": "[0107,0000]\n　　[0201,0001]/[0201,0002]",
+    "translation": "[0107,0000]\n　　[0201,0001]/[0201,0002]",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0018_0011",
+    "original": "[0102,0000]\n[0202,0001]/[0202,0002]",
+    "translation": "[0102,0000]\n[0202,0001]/[0202,0002]",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0018_0012",
+    "original": "[0102,0000]は　もう\n戦う力が残っていない！",
+    "translation": "[0102,0000]は　もう\n戦う力が残っていない！",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0018_0013",
+    "original": "[0102,0000]は\nすでに　戦闘に出ています！",
+    "translation": "[0102,0000]は\nすでに　戦闘に出ています！",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0018_0014",
+    "original": "[0102,0000]は　もう　選んだよ！",
+    "translation": "[0102,0000]は　もう　選んだよ！",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0018_0015",
+    "original": "通信待機中…",
+    "translation": "通信待機中…",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0018_0016",
+    "original": "Ｈ　Ｐ[BD05,003C]＋[0201,0000]\nこうげき[BD05,003C]＋[0201,0001]\nぼうぎょ[BD05,003C]＋[0201,0002]\nとくこう[BD05,003C]＋[0201,0003]\nとくぼう[BD05,003C]＋[0201,0004]\nすばやさ[BD05,003C]＋[0201,0005]",
+    "translation": "Ｈ　Ｐ[BD05,003C]＋[0201,0000]\nこうげき[BD05,003C]＋[0201,0001]\nぼうぎょ[BD05,003C]＋[0201,0002]\nとくこう[BD05,003C]＋[0201,0003]\nとくぼう[BD05,003C]＋[0201,0004]\nすばやさ[BD05,003C]＋[0201,0005]",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0018_0017",
+    "original": "Ｈ　Ｐ[BD03,0000][0202,0000]\nこうげき[BD03,0000][0202,0001]\nぼうぎょ[BD03,0000][0202,0002]\nとくこう[BD03,0000][0202,0003]\nとくぼう[BD03,0000][0202,0004]\nすばやさ[BD03,0000][0202,0005]",
+    "translation": "Ｈ　Ｐ[BD03,0000][0202,0000]\nこうげき[BD03,0000][0202,0001]\nぼうぎょ[BD03,0000][0202,0002]\nとくこう[BD03,0000][0202,0003]\nとくぼう[BD03,0000][0202,0004]\nすばやさ[BD03,0000][0202,0005]",
+    "index": 17
+  }
+]

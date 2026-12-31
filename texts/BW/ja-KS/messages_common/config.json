@@ -1,0 +1,224 @@
+[
+  {
+    "key": "BW_messages_common_0030_0000",
+    "original": "設定を　変える",
+    "translation": "設定を　変える",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0030_0001",
+    "original": "話の速さ",
+    "translation": "話の速さ",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0030_0002",
+    "original": "戦闘アニメ",
+    "translation": "戦闘アニメ",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0030_0003",
+    "original": "試合のルール",
+    "translation": "試合のルール",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0030_0004",
+    "original": "サウンド",
+    "translation": "サウンド",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0030_0005",
+    "original": "文字モード",
+    "translation": "文字モード",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0030_0006",
+    "original": "無線",
+    "translation": "無線",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0030_0007",
+    "original": "ＩＲの　レポート",
+    "translation": "ＩＲの　レポート",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0030_0008",
+    "original": "決定",
+    "translation": "決定",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0030_0009",
+    "original": "やめる",
+    "translation": "やめる",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0030_0010",
+    "original": "遅い",
+    "translation": "遅い",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0030_0011",
+    "original": "普通",
+    "translation": "普通",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0030_0012",
+    "original": "速い",
+    "translation": "速い",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0030_0013",
+    "original": "みる",
+    "translation": "みる",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0030_0014",
+    "original": "みない",
+    "translation": "みない",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0030_0015",
+    "original": "いれかえ",
+    "translation": "いれかえ",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0030_0016",
+    "original": "かちぬき",
+    "translation": "かちぬき",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0030_0017",
+    "original": "ステレオ",
+    "translation": "ステレオ",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0030_0018",
+    "original": "モノラル",
+    "translation": "モノラル",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0030_0019",
+    "original": "ひらがな",
+    "translation": "ひらがな",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0030_0020",
+    "original": "漢字",
+    "translation": "漢字",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0030_0021",
+    "original": "オン",
+    "translation": "オン",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0030_0022",
+    "original": "オフ",
+    "translation": "オフ",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0030_0023",
+    "original": "書く",
+    "translation": "書く",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0030_0024",
+    "original": "書かない",
+    "translation": "書かない",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_common_0030_0025",
+    "original": "メッセージの　表示速度を\n３種類から　選べます",
+    "translation": "メッセージの　表示速度を\n３種類から　選べます",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_common_0030_0026",
+    "original": "戦闘のとき　ポケモンの　技の\nアニメを　みるかどうか　選べます",
+    "translation": "戦闘のとき　ポケモンの　技の\nアニメを　みるかどうか　選べます",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_common_0030_0027",
+    "original": "勝負の　ルールを\n選ぶことが　できます",
+    "translation": "勝負の　ルールを\n選ぶことが　できます",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_common_0030_0028",
+    "original": "ゲームの　音を\n選ぶことが　できます",
+    "translation": "ゲームの　音を\n選ぶことが　できます",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_common_0030_0029",
+    "original": "文字の　表示を\n切り替えることが　できます",
+    "translation": "文字の　表示を\n切り替えることが　できます",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_common_0030_0030",
+    "original": "常時　無線で　通信するか\nＯＮ／ＯＦＦが　選べます",
+    "translation": "常時　無線で　通信するか\nＯＮ／ＯＦＦが　選べます",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_common_0030_0031",
+    "original": "Ｃ－ＧＥＡＲの　赤外線通信　前に\nレポートを　書くかどうか　選べます",
+    "translation": "Ｃ－ＧＥＡＲの　赤外線通信　前に\nレポートを　書くかどうか　選べます",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_common_0030_0032",
+    "original": "べつの　レポートが　書かれているので\n変更　できません\\f\n",
+    "translation": "べつの　レポートが　書かれているので\n変更　できません\\f\n",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_common_0030_0033",
+    "original": "選んだ　設定に　変更しますか？",
+    "translation": "選んだ　設定に　変更しますか？",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_common_0030_0034",
+    "original": "はい",
+    "translation": "はい",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_common_0030_0035",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_common_0030_0036",
+    "original": "ダミーメッセージ",
+    "translation": "ダミーメッセージ",
+    "index": 36
+  }
+]

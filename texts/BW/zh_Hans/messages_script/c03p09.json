@@ -1,0 +1,242 @@
+[
+  {
+    "key": "BW_messages_script_0038_0000",
+    "original": "いよいよ　たべられる！\nならんだかいが　あったぜ！\\f\n",
+    "translation": "终于能吃到了！\n排了这么久终于到我了！\\f\n",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_script_0038_0001",
+    "original": "これを　あじわいたくて　はるばる\nカラクサタウンから　きちゃいました！\\f\n",
+    "translation": "我一直想吃这个，\n所以特地从很远的唐草镇过来了！\\f\n",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_script_0038_0002",
+    "original": "ここのー　スィーツー！\nチョーにんき　なんだよー！！\\f\n",
+    "translation": "这里的甜点！\n超级受欢迎哦！！\\f\n",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_script_0038_0003",
+    "original": "さすが　わだいの　おみせ！\nこんなに　こんでるなんて　すごい！\\f\n",
+    "translation": "不愧是热门店啊！\n人这么多，太厉害了！\\f\n",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_script_0038_0004",
+    "original": "うん？　ここでは\nいま　ヒウンシティで　わだいの\\r\nスィーツを　かうことが　できるんだよ\\f\nきみも　かうために　ならぶかい？",
+    "translation": "诶？在这里可以买到\n现在在飞云市\\r\n为人称道的甜点哦！\\f\n你也要排队购买吗？",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_script_0038_0005",
+    "original": "そうかー\nけっこう　ならぶぞー！\\f\nでも　ぜったい　おいしいから\nならぶ　かちは　ある！\\f\n",
+    "translation": "这样啊，\n要排很久的哦！\\f\n不过绝对有排队的价值哦，\n因为太好吃了！\\f\n",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_script_0038_0006",
+    "original": "そうかー　こんでるしな\\f\nでも　ここだけの　はなし\nきょうは　すいてるほう　なんだよ\\r\nいつもは　もう　うりきれ　なんだ\\f\n",
+    "translation": "人确实很多啊！\\f\n不过偷偷告诉你，\n今天啊人算少的了，\\r\n平时这时候早就卖完了。\\f\n",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_script_0038_0007",
+    "original": "うん？　ここでは\nいま　ヒウンシティで　わだいの\\r\nスィーツを　かうことが　できるんだよ\\f\nでも　きょうは　もう\nぼくで　うりきれ　みたいだ\\f\n",
+    "translation": "唔？这里就是\n可以买到飞云市\\r\n热门甜点的地方哦！\\f\n不过今天好像卖到我，\n就要卖完了。\\f\n",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_script_0038_0008",
+    "original": "うん？　ここでは\nいま　ヒウンシティで　わだいの\\r\nスィーツを　かうことが　できるんだよ\\f\nでも　きょうは　もう\nぼくで　うりきれ　みたいだ……\\r\nまた　べつのひに　きてごらんよ\\f\n",
+    "translation": "唔？这里就是\n可以买到飞云市\\r\n热门甜点的地方哦！\\f\n不过今天好像卖到我，\n就要卖完了。\\r\n请改天再来吧！\\f\n",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_script_0038_0009",
+    "original": "ヒウンシティめいぶつ\nヒウンアイスに　なりまーす\\f\n１こ　１００円　です\nおかいあげに　なりますか？",
+    "translation": "飞云市名产——\n飞云冰淇淋——\\f\n一个$１００，\n您要买吗？",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_script_0038_0010",
+    "original": "ええっ　ほんとうに　かわないんですか？\nそろそろ　うりきれちゃいますよ？",
+    "translation": "诶，真的不买吗？\n马上要卖完了哦？",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_script_0038_0011",
+    "original": "ありがとう　ございます！\\f\nこのキュートな　いろと\nナイーブな　あじが　いいんです！\\f\n",
+    "translation": "谢谢惠顾！\\f\n这可爱的颜色和细腻的口味，\n太棒了！\\f\n",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_script_0038_0012",
+    "original": "ありがとう　ございます！\\f\n……あれ　あれれ？\nおかねが　たりないみたいですね\\r\nまた　きてくださいませ\\f\n",
+    "translation": "谢谢惠顾！\\f\n哎呀，哎呀呀……？\n你的钱好像不够呢，\\r\n请下次再来吧。\\f\n",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_script_0038_0013",
+    "original": "ありがとう　ございます！\\f\n……あれ　あれれ？\nバッグが　いっぱいみたいですね\\r\nまた　きてくださいませ\\f\n",
+    "translation": "谢谢惠顾！\\f\n哎呀，哎呀呀……？\n你的包包好像满了呢，\\r\n请下次再来吧。\\f\n",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_script_0038_0014",
+    "original": "せっかく　ならんでくれたのに……\nあのう　また　きてくださいね！\\f\n",
+    "translation": "排了那么久……\n下次再来吧！\\f\n",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_script_0038_0015",
+    "original": "ここでは　ヒウンシティめいぶつの\nヒウンアイスを　うっていまーす！\\f\nでも　オーナーの　かんがえで\nふゆは　おやすみ　なんです……\\r\nあたたかくなったら　またきてください！",
+    "translation": "这里出售飞云市名产——\n飞云冰淇淋！\\f\n但是因为老板的意思，\n我们冬天不营业……\\r\n请天气暖和了再来吧！",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_script_0038_0016",
+    "original": "かう",
+    "translation": "购买",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_script_0038_0017",
+    "original": "やめる",
+    "translation": "退出",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_script_0038_0018",
+    "original": "アトリエ　ヒウン",
+    "translation": "飞云画廊",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_script_0038_0019",
+    "original": "ヒウンめいぶつ　ヒウンアイス\nふゆは　さむいので　おやすみ",
+    "translation": "飞云名产　飞云冰淇淋\n因为冬季寒冷，所以暂停出售。",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_script_0038_0020",
+    "original": "no data",
+    "translation": "no data",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_script_0038_0021",
+    "original": "no data",
+    "translation": "no data",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_script_0038_0022",
+    "original": "no data",
+    "translation": "no data",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_script_0038_0023",
+    "original": "no data",
+    "translation": "no data",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_script_0038_0024",
+    "original": "no data",
+    "translation": "no data",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_script_0038_0025",
+    "original": "no data",
+    "translation": "no data",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_script_0038_0026",
+    "original": "no data",
+    "translation": "no data",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_script_0038_0027",
+    "original": "no data",
+    "translation": "no data",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_script_0038_0028",
+    "original": "no data",
+    "translation": "no data",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_script_0038_0029",
+    "original": "no data",
+    "translation": "no data",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_script_0038_0030",
+    "original": "no data",
+    "translation": "no data",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_script_0038_0031",
+    "original": "no data",
+    "translation": "no data",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_script_0038_0032",
+    "original": "no data",
+    "translation": "no data",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_script_0038_0033",
+    "original": "no data",
+    "translation": "no data",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_script_0038_0034",
+    "original": "no data",
+    "translation": "no data",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_script_0038_0035",
+    "original": "no data",
+    "translation": "no data",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_script_0038_0036",
+    "original": "no data",
+    "translation": "no data",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_script_0038_0037",
+    "original": "no data",
+    "translation": "no data",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_script_0038_0038",
+    "original": "no data",
+    "translation": "no data",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_script_0038_0039",
+    "original": "no data",
+    "translation": "no data",
+    "index": 39
+  }
+]

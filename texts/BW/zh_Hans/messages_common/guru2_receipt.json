@@ -1,0 +1,128 @@
+[
+  {
+    "key": "BW_messages_common_0042_0000",
+    "original": "[0100,0000]",
+    "translation": "[0100,0000]",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0042_0001",
+    "original": "ＩＤ[0204,0000]",
+    "translation": "ＩＤ[0204,0000]",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0042_0002",
+    "original": "メンバーが　そろったら\nＡボタン：すすむ　Ｂボタン：やめる",
+    "translation": "如果所有人都到了，\nＡ键：继续　Ｂ键：取消",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0042_0003",
+    "original": "この　メンバーで　よろしいですか？",
+    "translation": "确定以当前成员开始吗？",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0042_0004",
+    "original": "ぐるぐるこうかんを\nちゅうし　しますか？",
+    "translation": "交换要中止吗？",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0042_0005",
+    "original": "それでは　ぐるぐるこうかんを\nちゅうし　します",
+    "translation": "那么，交换中止。",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0042_0006",
+    "original": "つごうが　わるくなってしまった\nメンバーが　います",
+    "translation": "有成员不便进行记录混合。",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0042_0007",
+    "original": "メンバーが　いなくなりました\nぐるぐるこうかんを　ちゅうし　します",
+    "translation": "成员消失，\n交换中止。",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0042_0008",
+    "original": "そのまま　おまちください\nＢボタン：やめる",
+    "translation": "请稍等片刻。\nＢ键：取消",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0042_0009",
+    "original": "つごうのつかない　メンバーがいたので\nぐるぐるこうかんを　ちゅうし　します",
+    "translation": "有成员无法参加，\n转圈圈交换中止。",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0042_0010",
+    "original": "ぐるぐるこうかんを　やめますか？",
+    "translation": "放弃交换吗？",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0042_0011",
+    "original": "それでは　ぐるぐるこうかんを\nちゅうし　します",
+    "translation": "那么，交换中止。",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0042_0012",
+    "original": "レコードを　まぜています\nでんげんを　きらないで　ください！",
+    "translation": "正在混合记录，\n请勿切断电源！",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0042_0013",
+    "original": "ぐるぐるこうかんが　おわりました！\nユニオンルームへ　いどうします",
+    "translation": "交换结束！\n转移到联盟交谊厅。",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0042_0014",
+    "original": "リーダーが　やめると　かいさんに\nなりますが　よろしいですか？",
+    "translation": "组长如果退出，群组将会解散。\n确定要退出吗？",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0042_0015",
+    "original": "[0100,0000]さんが　かえりました",
+    "translation": "[0100,0000]离开了。",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0042_0016",
+    "original": "リーダーの　[0102,0000]さんが\nぬけたので　かいさん　します",
+    "translation": "因为队长[0102,0000]\n先离开了，因此队伍解散了。",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0042_0017",
+    "original": "ぐるぐるこうかん　ぼしゅうちゅう！",
+    "translation": "正在寻找交换的伙伴！",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0042_0018",
+    "original": "ぐるぐるこうかんちゅう！",
+    "translation": "正在进行转圈圈交换！",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0042_0019",
+    "original": "はい",
+    "translation": "是",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0042_0020",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 20
+  }
+]

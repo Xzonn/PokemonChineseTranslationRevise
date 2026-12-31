@@ -1,0 +1,248 @@
+[
+  {
+    "key": "BW_messages_script_0314_0000",
+    "original": "[0100,0000]は\nパソコンの　スイッチを　いれた！\\f\n",
+    "translation": "[0100,0000]は\nパソコンの　スイッチを　いれた！\\f\n",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_script_0314_0001",
+    "original": "どこの　パソコンに　接続して\n通信しますか？",
+    "translation": "どこの　パソコンに　接続して\n通信しますか？",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_script_0314_0002",
+    "original": "だれかのパソコン",
+    "translation": "だれかのパソコン",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_script_0314_0003",
+    "original": "ショウロのパソコン",
+    "translation": "ショウロのパソコン",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_script_0314_0004",
+    "original": "[0100,0000]のパソコン",
+    "translation": "[0100,0000]のパソコン",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_script_0314_0005",
+    "original": "博士のパソコン",
+    "translation": "博士のパソコン",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_script_0314_0006",
+    "original": "記録をみる",
+    "translation": "記録をみる",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_script_0314_0007",
+    "original": "ヘルプをみる",
+    "translation": "ヘルプをみる",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_script_0314_0008",
+    "original": "スイッチをきる",
+    "translation": "スイッチをきる",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_script_0314_0009",
+    "original": "アララギ博士の\nパソコンに　接続した！\\r\n",
+    "translation": "アララギ博士の\nパソコンに　接続した！\\r\n",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_script_0314_0010",
+    "original": "殿堂入りの\nデータが　壊れています\\f\n\nもう一度　殿堂入り　すれば\n大丈夫　です\\f\n",
+    "translation": "殿堂入りの\nデータが　壊れています\\f\n\nもう一度　殿堂入り　すれば\n大丈夫　です\\f\n",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_script_0314_0011",
+    "original": "おめでとうございます！\\f\n\n初めて　クリアした　記念として\n壁紙が　追加されました！\\f\n",
+    "translation": "おめでとうございます！\\f\n\n初めて　クリアした　記念として\n壁紙が　追加されました！\\f\n",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_script_0314_0012",
+    "original": "おめでとうございます！\\f\n\nチャンピオンに勝った　記念として\n壁紙が　追加されました！\\f\n",
+    "translation": "おめでとうございます！\\f\n\nチャンピオンに勝った　記念として\n壁紙が　追加されました！\\f\n",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_script_0314_0013",
+    "original": "ポケモンの　預かりシステムを\nよびだした！\\f\n",
+    "translation": "ポケモンの　預かりシステムを\nよびだした！\\f\n",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_script_0314_0014",
+    "original": "ポケモンを　預ける",
+    "translation": "ポケモンを　預ける",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_script_0314_0015",
+    "original": "ポケモンを　連れていく",
+    "translation": "ポケモンを　連れていく",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_script_0314_0016",
+    "original": "ボックスを　整理する",
+    "translation": "ボックスを　整理する",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_script_0314_0017",
+    "original": "持ち物を　整理する",
+    "translation": "持ち物を　整理する",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_script_0314_0018",
+    "original": "さようなら",
+    "translation": "さようなら",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_script_0314_0019",
+    "original": "バトルボックス",
+    "translation": "バトルボックス",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_script_0314_0020",
+    "original": "手持ちの　ポケモンを\nボックスに　預けることが　できます",
+    "translation": "手持ちの　ポケモンを\nボックスに　預けることが　できます",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_script_0314_0021",
+    "original": "ボックスに　預けている　ポケモンを\n手持ちに　くわえることが　できます",
+    "translation": "ボックスに　預けている　ポケモンを\n手持ちに　くわえることが　できます",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_script_0314_0022",
+    "original": "ボックスに　預けている　ポケモンや\n手持ちのポケモンを　整理できます",
+    "translation": "ボックスに　預けている　ポケモンや\n手持ちのポケモンを　整理できます",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_script_0314_0023",
+    "original": "ポケモンが　持っている\n道具を　整理できます",
+    "translation": "ポケモンが　持っている\n道具を　整理できます",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_script_0314_0024",
+    "original": "ポケモン預かりシステム　への\n通信を　切断します",
+    "translation": "ポケモン預かりシステム　への\n通信を　切断します",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_script_0314_0025",
+    "original": "手持ちとは　別に　対戦で使う\nポケモンを　登録できます",
+    "translation": "手持ちとは　別に　対戦で使う\nポケモンを　登録できます",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_script_0314_0026",
+    "original": "[0100,0000]の\nパソコンに　接続した！\\f\n",
+    "translation": "[0100,0000]の\nパソコンに　接続した！\\f\n",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_script_0314_0027",
+    "original": "メールボックス",
+    "translation": "メールボックス",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_script_0314_0028",
+    "original": "接続を　きる",
+    "translation": "接続を　きる",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_script_0314_0029",
+    "original": "メールを　２０通　まで\n保存することが　できます",
+    "translation": "メールを　２０通　まで\n保存することが　できます",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_script_0314_0030",
+    "original": "じぶんのパソコン　への\n通信を　切断します",
+    "translation": "じぶんのパソコン　への\n通信を　切断します",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_script_0314_0031",
+    "original": "初めてのクリア",
+    "translation": "初めてのクリア",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_script_0314_0032",
+    "original": "殿堂入り",
+    "translation": "殿堂入り",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_script_0314_0033",
+    "original": "接続を　きる",
+    "translation": "接続を　きる",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_script_0314_0034",
+    "original": "記録システムに\n接続した！\\f\n",
+    "translation": "記録システムに\n接続した！\\f\n",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_script_0314_0035",
+    "original": "初めて　クリア　したときの\nメンバーを　みることが　できます",
+    "translation": "初めて　クリア　したときの\nメンバーを　みることが　できます",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_script_0314_0036",
+    "original": "殿堂入り　したときの\nメンバーを　みることが　できます",
+    "translation": "殿堂入り　したときの\nメンバーを　みることが　できます",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_script_0314_0037",
+    "original": "記録システム　への\n通信を　切断します",
+    "translation": "記録システム　への\n通信を　切断します",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_script_0314_0038",
+    "original": "アララギ博士の\nパソコンに　接続した！\\f\n",
+    "translation": "アララギ博士の\nパソコンに　接続した！\\f\n",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_script_0314_0039",
+    "original": "ヘルプ　システムに\n接続した！\\f\n",
+    "translation": "ヘルプ　システムに\n接続した！\\f\n",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_script_0314_0040",
+    "original": "　",
+    "translation": "　",
+    "index": 40
+  }
+]

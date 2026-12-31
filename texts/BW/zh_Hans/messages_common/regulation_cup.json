@@ -1,0 +1,44 @@
+[
+  {
+    "key": "BW_messages_common_0166_0000",
+    "original": "シングルバトル",
+    "translation": "单打对战",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0166_0001",
+    "original": "ダブルバトル",
+    "translation": "双打对战",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0166_0002",
+    "original": "トリプルバトル",
+    "translation": "三打对战",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0166_0003",
+    "original": "ローテーションバトル",
+    "translation": "转盘对战",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0166_0004",
+    "original": "マルチバトル",
+    "translation": "多人对战",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0166_0005",
+    "original": "シューターバトル",
+    "translation": "发射器对战",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0166_0006",
+    "original": "デバッグバトル",
+    "translation": "调试对战",
+    "index": 6
+  }
+]

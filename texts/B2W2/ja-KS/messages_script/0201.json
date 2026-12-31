@@ -1,0 +1,806 @@
+[
+  {
+    "key": "B2W2_messages_script_0201_0000",
+    "original": "いやあー　映画って\nホントに　いいもの　ですねぇ",
+    "translation": "いやあー　映画って\nホントに　いいもの　ですねぇ",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_script_0201_0001",
+    "original": "ここにある　ボードには\nポケウッドで　公開された\\r\n\n映画の　記録が　残るのよ！",
+    "translation": "ここにある　ボードには\nポケウッドで　公開された\\r\n\n映画の　記録が　残るのよ！",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_script_0201_0002",
+    "original": "あ！　[0100,0000]さん！\\f\n\n自分　[0100,0000]さんの\n作品の　大ファンなんすよ！",
+    "translation": "あ！　[0100,0000]さん！\\f\n\n自分　[0100,0000]さんの\n作品の　大ファンなんすよ！",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_script_0201_0003",
+    "original": "今　公開してる　映画も\n[0100,0000]さん　じゃないと\\r\n\nありえないっスよ！　さすがっス！",
+    "translation": "今　公開してる　映画も\n[0100,0000]さん　じゃないと\\r\n\nありえないっスよ！　さすがっス！",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_script_0201_0004",
+    "original": "やー！　さっきのも　面白かった！\\f\n\nやっぱ　[0100,0000]さんの\n映画って　最高っスよ！",
+    "translation": "やー！　さっきのも　面白かった！\\f\n\nやっぱ　[0100,0000]さんの\n映画って　最高っスよ！",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_script_0201_0005",
+    "original": "今回の　作品なんスけど……\\f\n\n[0100,0000]さんが　でてなきゃ\n観てないかも　しれないっス……",
+    "translation": "今回の　作品なんスけど……\\f\n\n[0100,0000]さんが　でてなきゃ\n観てないかも　しれないっス……",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_script_0201_0006",
+    "original": "いつも　おつかれさまっス！\nこれ　受け取ってくださいよ！",
+    "translation": "いつも　おつかれさまっス！\nこれ　受け取ってくださいよ！",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_script_0201_0007",
+    "original": "もちものが　いっぱいッスね……",
+    "translation": "もちものが　いっぱいッスね……",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_script_0201_0008",
+    "original": "[0100,0000]さん　ですよね！？\nいつも　応援してます！",
+    "translation": "[0100,0000]さん　ですよね！？\nいつも　応援してます！",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_script_0201_0009",
+    "original": "今回の　映画も　すごかった！！\\f\n\n[0100,0000]さん　って\nやっぱり　天才　ですよ！！",
+    "translation": "今回の　映画も　すごかった！！\\f\n\n[0100,0000]さん　って\nやっぱり　天才　ですよ！！",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_script_0201_0010",
+    "original": "今回の　作品も　サイコー！！\n次の　映画も\\r\n\n楽しみに　待ってますね！！",
+    "translation": "今回の　作品も　サイコー！！\n次の　映画も\\r\n\n楽しみに　待ってますね！！",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_script_0201_0011",
+    "original": "[0100,0000]さん！！\\f\n\n作品は　ともかく　私は\n[0100,0000]さんを\\r\n\n応援　してますから！",
+    "translation": "[0100,0000]さん！！\\f\n\n作品は　ともかく　私は\n[0100,0000]さんを\\r\n\n応援　してますから！",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_script_0201_0012",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_script_0201_0013",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_script_0201_0014",
+    "original": "スッゲー！　[0100,0000]さんだ！\nボク　あなたの　ファンなんです！",
+    "translation": "スッゲー！　[0100,0000]さんだ！\nボク　あなたの　ファンなんです！",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_script_0201_0015",
+    "original": "さっきの　映画　すごかったです！\nまさか　あんなラストに　なるなんて！",
+    "translation": "さっきの　映画　すごかったです！\nまさか　あんなラストに　なるなんて！",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_script_0201_0016",
+    "original": "さっきの　映画　良かったです！\n[0100,0000]さん　かがやいてました！",
+    "translation": "さっきの　映画　良かったです！\n[0100,0000]さん　かがやいてました！",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_script_0201_0017",
+    "original": "さっきの　映画……\n何ていうか　僕は　良かったです！",
+    "translation": "さっきの　映画……\n何ていうか　僕は　良かったです！",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_script_0201_0018",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_script_0201_0019",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_script_0201_0020",
+    "original": "ヒュー！　[0100,0000]　じゃん！\nアンタの　でてる　映画　って\\r\n\nマジで　イイ　味　してるよねー！",
+    "translation": "ヒュー！　[0100,0000]　じゃん！\nアンタの　でてる　映画　って\\r\n\nマジで　イイ　味　してるよねー！",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_script_0201_0021",
+    "original": "さっきの　映画　ガッツリ　きたわ！\nあんなのアリ？　って　感じでさ！",
+    "translation": "さっきの　映画　ガッツリ　きたわ！\nあんなのアリ？　って　感じでさ！",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_script_0201_0022",
+    "original": "今のも　コッテリな　ストーリーでさ\n満腹　幸せ　って　感じー！",
+    "translation": "今のも　コッテリな　ストーリーでさ\n満腹　幸せ　って　感じー！",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_script_0201_0023",
+    "original": "まー　今回の　作品は\nノビノビって　感じ　だけどさー",
+    "translation": "まー　今回の　作品は\nノビノビって　感じ　だけどさー",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_script_0201_0024",
+    "original": "いつも　満足な　映画を\nみせてくれる　アンタに！　ホラ！",
+    "translation": "いつも　満足な　映画を\nみせてくれる　アンタに！　ホラ！",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_script_0201_0025",
+    "original": "あれー？\nもちものが　いっぱい　じゃーん！",
+    "translation": "あれー？\nもちものが　いっぱい　じゃーん！",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_script_0201_0026",
+    "original": "おわっ！　ち　ちょっと！　あなたはっ！\nあっ　あの　[0100,0000]　だよなっ！？　",
+    "translation": "おわっ！　ち　ちょっと！　あなたはっ！\nあっ　あの　[0100,0000]　だよなっ！？　",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_script_0201_0027",
+    "original": "あなたの　今回の　作品っ！！\n本官　グッと　きちゃったの！\n",
+    "translation": "あなたの　今回の　作品っ！！\n本官　グッと　きちゃったの！\n",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_script_0201_0028",
+    "original": "今回の作品も　最高ですな！\n本官　[0100,0000]に　夢中！　",
+    "translation": "今回の作品も　最高ですな！\n本官　[0100,0000]に　夢中！　",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_script_0201_0029",
+    "original": "何！？　今回の　作品はっ！\\f\n\nあんな　作品に　[0100,0000]は\nふさわしくないと　思うがっ！",
+    "translation": "何！？　今回の　作品はっ！\\f\n\nあんな　作品に　[0100,0000]は\nふさわしくないと　思うがっ！",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_script_0201_0030",
+    "original": "感激の　本官から　コレを！\nワイロではなく　プレゼントをっ！",
+    "translation": "感激の　本官から　コレを！\nワイロではなく　プレゼントをっ！",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_script_0201_0031",
+    "original": "なぬっ！？\nもちものが　いっぱい　ですと！？",
+    "translation": "なぬっ！？\nもちものが　いっぱい　ですと！？",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_script_0201_0032",
+    "original": "[0100,0000]さん　ですよね！？\nいつも　応援　してます！",
+    "translation": "[0100,0000]さん　ですよね！？\nいつも　応援　してます！",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_script_0201_0033",
+    "original": "今回の　映画も　すごかった！！\\f\n\n[0100,0000]さん　って\nやっぱり　演技の天才　ですよ！！",
+    "translation": "今回の　映画も　すごかった！！\\f\n\n[0100,0000]さん　って\nやっぱり　演技の天才　ですよ！！",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_script_0201_0034",
+    "original": "今回の　作品も　サイコー！！\\f\n\n次の　映画も\n楽しみに　待ってますね！！",
+    "translation": "今回の　作品も　サイコー！！\\f\n\n次の　映画も\n楽しみに　待ってますね！！",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_script_0201_0035",
+    "original": "[0100,0000]さん！！\\f\n\n作品は　ともかく　私は\n[0100,0000]さんを\\r\n\n応援　してますから！",
+    "translation": "[0100,0000]さん！！\\f\n\n作品は　ともかく　私は\n[0100,0000]さんを\\r\n\n応援　してますから！",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_script_0201_0036",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_script_0201_0037",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_script_0201_0038",
+    "original": "わー　ほんものの　[0100,0000]　だー\nなんで　こんなとこ　いるんだー？",
+    "translation": "わー　ほんものの　[0100,0000]　だー\nなんで　こんなとこ　いるんだー？",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_script_0201_0039",
+    "original": "さっきの　えいが　すごかったー\n[0100,0000]は　かっこいいなー",
+    "translation": "さっきの　えいが　すごかったー\n[0100,0000]は　かっこいいなー",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_script_0201_0040",
+    "original": "さっきの　えいが　おもしろかったぞー\n[0100,0000]は　おもしろいなー",
+    "translation": "さっきの　えいが　おもしろかったぞー\n[0100,0000]は　おもしろいなー",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_script_0201_0041",
+    "original": "さっきの　えいが　よく　わかんないー\n[0100,0000]は　ヘンだなー",
+    "translation": "さっきの　えいが　よく　わかんないー\n[0100,0000]は　ヘンだなー",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_script_0201_0042",
+    "original": "これ　[0100,0000]に　やるー！\nたいせつに　するんだぞー",
+    "translation": "これ　[0100,0000]に　やるー！\nたいせつに　するんだぞー",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_script_0201_0043",
+    "original": "もー　なんだよー　おまえー\nもちもの　へらしてきてー",
+    "translation": "もー　なんだよー　おまえー\nもちもの　へらしてきてー",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_script_0201_0044",
+    "original": "キャッ！　もしかして　[0100,0000]？\n私ったら　マジで　ラッキー！！",
+    "translation": "キャッ！　もしかして　[0100,0000]？\n私ったら　マジで　ラッキー！！",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_script_0201_0045",
+    "original": "さっきの　映画の　[0100,0000]！\n今までにないくらい　ステキだった！",
+    "translation": "さっきの　映画の　[0100,0000]！\n今までにないくらい　ステキだった！",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_script_0201_0046",
+    "original": "さっきの　映画の　[0100,0000]！\nいつも通り　ステキ　だった！",
+    "translation": "さっきの　映画の　[0100,0000]！\nいつも通り　ステキ　だった！",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_script_0201_0047",
+    "original": "さっきの　映画の　[0100,0000]！\nいつもの　ステキさが　なかった！",
+    "translation": "さっきの　映画の　[0100,0000]！\nいつもの　ステキさが　なかった！",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_script_0201_0048",
+    "original": "がんばってる　[0100,0000]に\nナースの　差し入れを　あげちゃう！",
+    "translation": "がんばってる　[0100,0000]に\nナースの　差し入れを　あげちゃう！",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_script_0201_0049",
+    "original": "まあ　しょうがないわねー\nもちものが　いっぱいじゃない！",
+    "translation": "まあ　しょうがないわねー\nもちものが　いっぱいじゃない！",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_script_0201_0050",
+    "original": "オマエの　ファンの　ものだ\n握手して　くれるよな？",
+    "translation": "オマエの　ファンの　ものだ\n握手して　くれるよな？",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_script_0201_0051",
+    "original": "さっきの　作品だが　どうしたら\nあんな　演技が　できるんだ？",
+    "translation": "さっきの　作品だが　どうしたら\nあんな　演技が　できるんだ？",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_script_0201_0052",
+    "original": "さっきの　作品だがな\nオマエの　演技は　なかなかだったな\n",
+    "translation": "さっきの　作品だがな\nオマエの　演技は　なかなかだったな\n",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_script_0201_0053",
+    "original": "さっきの　作品だがな　悪いのは\nカントクだな　これは　間違いない\n",
+    "translation": "さっきの　作品だがな　悪いのは\nカントクだな　これは　間違いない\n",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_script_0201_0054",
+    "original": "わずかながらの　オレの　気持ちだ\n遠慮しつつ　受け取ってくれ",
+    "translation": "わずかながらの　オレの　気持ちだ\n遠慮しつつ　受け取ってくれ",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_script_0201_0055",
+    "original": "チッ……　なんてことだ\nもちものが　いっぱいだと？",
+    "translation": "チッ……　なんてことだ\nもちものが　いっぱいだと？",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_script_0201_0056",
+    "original": "[0100,0000]さん　ですよね！？\nいつも　応援　してます！",
+    "translation": "[0100,0000]さん　ですよね！？\nいつも　応援　してます！",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_script_0201_0057",
+    "original": "今回の　映画も　すごかった！！\\f\n\n[0100,0000]さん　って\nやっぱり　天才　ですよ！！",
+    "translation": "今回の　映画も　すごかった！！\\f\n\n[0100,0000]さん　って\nやっぱり　天才　ですよ！！",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_script_0201_0058",
+    "original": "今回の　作品も　サイコー！！\\f\n\n次の　映画も\n楽しみに　待ってますね！！",
+    "translation": "今回の　作品も　サイコー！！\\f\n\n次の　映画も\n楽しみに　待ってますね！！",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_script_0201_0059",
+    "original": "[0100,0000]さん！！\\f\n\n作品は　ともかく　私は\n[0100,0000]さんを\\r\n\n応援　してますから！",
+    "translation": "[0100,0000]さん！！\\f\n\n作品は　ともかく　私は\n[0100,0000]さんを\\r\n\n応援　してますから！",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_script_0201_0060",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_script_0201_0061",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_script_0201_0062",
+    "original": "あ　[0100,0000]　だ……\nフーン　本物は　意外に　地味だ",
+    "translation": "あ　[0100,0000]　だ……\nフーン　本物は　意外に　地味だ",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_script_0201_0063",
+    "original": "さっきの　映画　なかなかだ\nでも　何つーか　役者って\\r\n\n映画の中で　みるもん　だな",
+    "translation": "さっきの　映画　なかなかだ\nでも　何つーか　役者って\\r\n\n映画の中で　みるもん　だな",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_script_0201_0064",
+    "original": "さっきの　映画も　マジよかった\nまた　いい　映画　出ろよな",
+    "translation": "さっきの　映画も　マジよかった\nまた　いい　映画　出ろよな",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_script_0201_0065",
+    "original": "さっきの　映画は　キツかったわ\nまっ　次回作に　期待してるから",
+    "translation": "さっきの　映画は　キツかったわ\nまっ　次回作に　期待してるから",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_script_0201_0066",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_script_0201_0067",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_script_0201_0068",
+    "original": "はわわ……　ス　ス　スターじゃ……\nスターの　[0100,0000]　じゃ……\\f\n\nおお……　なんと　まばゆい……\n顔を　おがませて　くだされ……",
+    "translation": "はわわ……　ス　ス　スターじゃ……\nスターの　[0100,0000]　じゃ……\\f\n\nおお……　なんと　まばゆい……\n顔を　おがませて　くだされ……",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_script_0201_0069",
+    "original": "なあ　スター　[0100,0000]……\nさっきの　作品で　驚きすぎたら\\r\n\nワシ　じいさんが　みえたんじゃ\\r\n\nスターの　作品は　さすがですのお",
+    "translation": "なあ　スター　[0100,0000]……\nさっきの　作品で　驚きすぎたら\\r\n\nワシ　じいさんが　みえたんじゃ\\r\n\nスターの　作品は　さすがですのお",
+    "index": 69
+  },
+  {
+    "key": "B2W2_messages_script_0201_0070",
+    "original": "なあ　スター　[0100,0000]……\nさっきの　作品で　笑いすぎて\\r\n\n入れ歯が　なくなってしまいましたわ\\r\n\nスターの　作品は　怖いですのお",
+    "translation": "なあ　スター　[0100,0000]……\nさっきの　作品で　笑いすぎて\\r\n\n入れ歯が　なくなってしまいましたわ\\r\n\nスターの　作品は　怖いですのお",
+    "index": 70
+  },
+  {
+    "key": "B2W2_messages_script_0201_0071",
+    "original": "なあ　スター　[0100,0000]……\nさっきの　作品が　難しくて\\r\n\nぐっすり　眠れたんですじゃ……\\r\n\nスターの　作品は　便利ですのお",
+    "translation": "なあ　スター　[0100,0000]……\nさっきの　作品が　難しくて\\r\n\nぐっすり　眠れたんですじゃ……\\r\n\nスターの　作品は　便利ですのお",
+    "index": 71
+  },
+  {
+    "key": "B2W2_messages_script_0201_0072",
+    "original": "スターには　物足らんかも　しれんが\nこれを　持って行って　くだされ……",
+    "translation": "スターには　物足らんかも　しれんが\nこれを　持って行って　くだされ……",
+    "index": 72
+  },
+  {
+    "key": "B2W2_messages_script_0201_0073",
+    "original": "さすがは　スターじゃ……\nもちものが　いっぱい　じゃ……",
+    "translation": "さすがは　スターじゃ……\nもちものが　いっぱい　じゃ……",
+    "index": 73
+  },
+  {
+    "key": "B2W2_messages_script_0201_0074",
+    "original": "スゲー！　[0100,0000]さんだ！\nボク　あなたの　ファンなんです！",
+    "translation": "スゲー！　[0100,0000]さんだ！\nボク　あなたの　ファンなんです！",
+    "index": 74
+  },
+  {
+    "key": "B2W2_messages_script_0201_0075",
+    "original": "さっきの　映画　すごかったです！\nまさか　あんなラストに　なるなんて！",
+    "translation": "さっきの　映画　すごかったです！\nまさか　あんなラストに　なるなんて！",
+    "index": 75
+  },
+  {
+    "key": "B2W2_messages_script_0201_0076",
+    "original": "さっきの　映画　良かったです！\n[0100,0000]さん　かがやいてました！",
+    "translation": "さっきの　映画　良かったです！\n[0100,0000]さん　かがやいてました！",
+    "index": 76
+  },
+  {
+    "key": "B2W2_messages_script_0201_0077",
+    "original": "さっきの　映画……\n何ていうか　僕は　良かったです！",
+    "translation": "さっきの　映画……\n何ていうか　僕は　良かったです！",
+    "index": 77
+  },
+  {
+    "key": "B2W2_messages_script_0201_0078",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 78
+  },
+  {
+    "key": "B2W2_messages_script_0201_0079",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 79
+  },
+  {
+    "key": "B2W2_messages_script_0201_0080",
+    "original": "ちょっと　アンタ　[0100,0000]やろ！？\nウチな　めっちゃ　ファンやねん！",
+    "translation": "ちょっと　アンタ　[0100,0000]やろ！？\nウチな　めっちゃ　ファンやねん！",
+    "index": 80
+  },
+  {
+    "key": "B2W2_messages_script_0201_0081",
+    "original": "やー　さっきのも　ゴツかったわー！\nアンタの　演技　キレキレやわ！",
+    "translation": "やー　さっきのも　ゴツかったわー！\nアンタの　演技　キレキレやわ！",
+    "index": 81
+  },
+  {
+    "key": "B2W2_messages_script_0201_0082",
+    "original": "さっきの　めっちゃ　おもろかったー！\nアンタの　映画　最高や！",
+    "translation": "さっきの　めっちゃ　おもろかったー！\nアンタの　映画　最高や！",
+    "index": 82
+  },
+  {
+    "key": "B2W2_messages_script_0201_0083",
+    "original": "さっきの　映画って　どうなん？\nしょうじき　ウチは　好かんなあ",
+    "translation": "さっきの　映画って　どうなん？\nしょうじき　ウチは　好かんなあ",
+    "index": 83
+  },
+  {
+    "key": "B2W2_messages_script_0201_0084",
+    "original": "これな　ウチからの　差し入れ！\n撮影の　合間に　使ってな！",
+    "translation": "これな　ウチからの　差し入れ！\n撮影の　合間に　使ってな！",
+    "index": 84
+  },
+  {
+    "key": "B2W2_messages_script_0201_0085",
+    "original": "え？\nもちものが　いっぱい　なん？",
+    "translation": "え？\nもちものが　いっぱい　なん？",
+    "index": 85
+  },
+  {
+    "key": "B2W2_messages_script_0201_0086",
+    "original": "スゲー！　[0100,0000]さんだ！\nボク　あなたの　ファンなんです！",
+    "translation": "スゲー！　[0100,0000]さんだ！\nボク　あなたの　ファンなんです！",
+    "index": 86
+  },
+  {
+    "key": "B2W2_messages_script_0201_0087",
+    "original": "さっきの　映画　すごかったです！\nまさか　あんなラストに　なるなんて！",
+    "translation": "さっきの　映画　すごかったです！\nまさか　あんなラストに　なるなんて！",
+    "index": 87
+  },
+  {
+    "key": "B2W2_messages_script_0201_0088",
+    "original": "さっきの　映画　良かったです！\n[0100,0000]さん　かがやいてました！",
+    "translation": "さっきの　映画　良かったです！\n[0100,0000]さん　かがやいてました！",
+    "index": 88
+  },
+  {
+    "key": "B2W2_messages_script_0201_0089",
+    "original": "さっきの　映画……\n何ていうか　僕は　良かったです！",
+    "translation": "さっきの　映画……\n何ていうか　僕は　良かったです！",
+    "index": 89
+  },
+  {
+    "key": "B2W2_messages_script_0201_0090",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 90
+  },
+  {
+    "key": "B2W2_messages_script_0201_0091",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 91
+  },
+  {
+    "key": "B2W2_messages_script_0201_0092",
+    "original": "[0100,0000]さん　ですよね！？\nいつも　応援してます！",
+    "translation": "[0100,0000]さん　ですよね！？\nいつも　応援してます！",
+    "index": 92
+  },
+  {
+    "key": "B2W2_messages_script_0201_0093",
+    "original": "今回の　映画も　すごかった！！\\f\n\n[0100,0000]さん　って\nやっぱり　天才　ですよ！！",
+    "translation": "今回の　映画も　すごかった！！\\f\n\n[0100,0000]さん　って\nやっぱり　天才　ですよ！！",
+    "index": 93
+  },
+  {
+    "key": "B2W2_messages_script_0201_0094",
+    "original": "今回の　作品も　サイコー！！\\f\n\n次の　映画も\n楽しみに　待ってますね！！",
+    "translation": "今回の　作品も　サイコー！！\\f\n\n次の　映画も\n楽しみに　待ってますね！！",
+    "index": 94
+  },
+  {
+    "key": "B2W2_messages_script_0201_0095",
+    "original": "[0100,0000]さん！！\\f\n\n作品は　ともかく　私は\n[0100,0000]さんを\\r\n\n応援　してますから！",
+    "translation": "[0100,0000]さん！！\\f\n\n作品は　ともかく　私は\n[0100,0000]さんを\\r\n\n応援　してますから！",
+    "index": 95
+  },
+  {
+    "key": "B2W2_messages_script_0201_0096",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 96
+  },
+  {
+    "key": "B2W2_messages_script_0201_0097",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 97
+  },
+  {
+    "key": "B2W2_messages_script_0201_0098",
+    "original": "あ！　えいがのなかの　ひとだ！\nすごい！　ほんもの　だよね？",
+    "translation": "あ！　えいがのなかの　ひとだ！\nすごい！　ほんもの　だよね？",
+    "index": 98
+  },
+  {
+    "key": "B2W2_messages_script_0201_0099",
+    "original": "さっきの　えいが　すごかったよ！\nぼくも　パパも　ビックリだもん！",
+    "translation": "さっきの　えいが　すごかったよ！\nぼくも　パパも　ビックリだもん！",
+    "index": 99
+  },
+  {
+    "key": "B2W2_messages_script_0201_0100",
+    "original": "さっきの　えいが　おもしろかった！\nぼくも　ママも　ウットリだもん！",
+    "translation": "さっきの　えいが　おもしろかった！\nぼくも　ママも　ウットリだもん！",
+    "index": 100
+  },
+  {
+    "key": "B2W2_messages_script_0201_0101",
+    "original": "さっきの　えいが　つまんない！\nかぞくみんなで　ガックリだもん！",
+    "translation": "さっきの　えいが　つまんない！\nかぞくみんなで　ガックリだもん！",
+    "index": 101
+  },
+  {
+    "key": "B2W2_messages_script_0201_0102",
+    "original": "ねえねえ　えいがのなかの　ひと！\nこれ　あげるから　つかってよ！",
+    "translation": "ねえねえ　えいがのなかの　ひと！\nこれ　あげるから　つかってよ！",
+    "index": 102
+  },
+  {
+    "key": "B2W2_messages_script_0201_0103",
+    "original": "あれ？\nもちものが　いっぱいなの？",
+    "translation": "あれ？\nもちものが　いっぱいなの？",
+    "index": 103
+  },
+  {
+    "key": "B2W2_messages_script_0201_0104",
+    "original": "[0100,0000]さん　ですよね！？\nいつも　応援してます！",
+    "translation": "[0100,0000]さん　ですよね！？\nいつも　応援してます！",
+    "index": 104
+  },
+  {
+    "key": "B2W2_messages_script_0201_0105",
+    "original": "今回の　映画も　すごかった！！\\f\n\n[0100,0000]さん　って\nやっぱり　天才　ですよ！！",
+    "translation": "今回の　映画も　すごかった！！\\f\n\n[0100,0000]さん　って\nやっぱり　天才　ですよ！！",
+    "index": 105
+  },
+  {
+    "key": "B2W2_messages_script_0201_0106",
+    "original": "今回の　作品も　サイコー！！\\f\n\n次の　映画も\n楽しみに　待ってますね！！",
+    "translation": "今回の　作品も　サイコー！！\\f\n\n次の　映画も\n楽しみに　待ってますね！！",
+    "index": 106
+  },
+  {
+    "key": "B2W2_messages_script_0201_0107",
+    "original": "[0100,0000]さん！！\\f\n\n作品は　ともかく　私は\n[0100,0000]さんを\\r\n\n応援　してますから！",
+    "translation": "[0100,0000]さん！！\\f\n\n作品は　ともかく　私は\n[0100,0000]さんを\\r\n\n応援　してますから！",
+    "index": 107
+  },
+  {
+    "key": "B2W2_messages_script_0201_0108",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 108
+  },
+  {
+    "key": "B2W2_messages_script_0201_0109",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 109
+  },
+  {
+    "key": "B2W2_messages_script_0201_0110",
+    "original": "あ　[0100,0000]　だ……\nフーン　本物は　意外に　地味だ",
+    "translation": "あ　[0100,0000]　だ……\nフーン　本物は　意外に　地味だ",
+    "index": 110
+  },
+  {
+    "key": "B2W2_messages_script_0201_0111",
+    "original": "さっきの　映画　なかなかだ\nでも　何つーか　役者って\\r\n\n映画の中で　みるもん　だな",
+    "translation": "さっきの　映画　なかなかだ\nでも　何つーか　役者って\\r\n\n映画の中で　みるもん　だな",
+    "index": 111
+  },
+  {
+    "key": "B2W2_messages_script_0201_0112",
+    "original": "さっきの　映画も　マジよかった\nまた　いい　映画　出ろよな",
+    "translation": "さっきの　映画も　マジよかった\nまた　いい　映画　出ろよな",
+    "index": 112
+  },
+  {
+    "key": "B2W2_messages_script_0201_0113",
+    "original": "さっきの　映画は　キツかったわ\nまっ　次回作に　期待してるから",
+    "translation": "さっきの　映画は　キツかったわ\nまっ　次回作に　期待してるから",
+    "index": 113
+  },
+  {
+    "key": "B2W2_messages_script_0201_0114",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 114
+  },
+  {
+    "key": "B2W2_messages_script_0201_0115",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 115
+  },
+  {
+    "key": "B2W2_messages_script_0201_0116",
+    "original": "[0100,0000]さん　ですよね！？\nいつも　応援　してます！",
+    "translation": "[0100,0000]さん　ですよね！？\nいつも　応援　してます！",
+    "index": 116
+  },
+  {
+    "key": "B2W2_messages_script_0201_0117",
+    "original": "今回の　映画も　すごかった！！\\f\n\n[0100,0000]さん　って\nやっぱり　天才　ですよ！！",
+    "translation": "今回の　映画も　すごかった！！\\f\n\n[0100,0000]さん　って\nやっぱり　天才　ですよ！！",
+    "index": 117
+  },
+  {
+    "key": "B2W2_messages_script_0201_0118",
+    "original": "今回の　作品も　サイコー！！\\f\n\n次の　映画も\n楽しみに　待ってますね！！",
+    "translation": "今回の　作品も　サイコー！！\\f\n\n次の　映画も\n楽しみに　待ってますね！！",
+    "index": 118
+  },
+  {
+    "key": "B2W2_messages_script_0201_0119",
+    "original": "[0100,0000]さん！！\\f\n\n作品は　ともかく　私は\n[0100,0000]さんを\\r\n\n応援　してますから！",
+    "translation": "[0100,0000]さん！！\\f\n\n作品は　ともかく　私は\n[0100,0000]さんを\\r\n\n応援　してますから！",
+    "index": 119
+  },
+  {
+    "key": "B2W2_messages_script_0201_0120",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 120
+  },
+  {
+    "key": "B2W2_messages_script_0201_0121",
+    "original": "NO DATA",
+    "translation": "NO DATA",
+    "index": 121
+  },
+  {
+    "key": "B2W2_messages_script_0201_0122",
+    "original": "うおー！　スターの　[0100,0000]だっ！\nプラズマ団　やめて　よかったぜ！！",
+    "translation": "うおー！　スターの　[0100,0000]だっ！\nプラズマ団　やめて　よかったぜ！！",
+    "index": 122
+  },
+  {
+    "key": "B2W2_messages_script_0201_0123",
+    "original": "さっきのヤツも　オドロキだぜ！\nあんな　映画は　観たことねえよ！",
+    "translation": "さっきのヤツも　オドロキだぜ！\nあんな　映画は　観たことねえよ！",
+    "index": 123
+  },
+  {
+    "key": "B2W2_messages_script_0201_0124",
+    "original": "さっきのヤツも　ゴキゲンだぜ！\nオマエの　映画は　ハズレなし！！",
+    "translation": "さっきのヤツも　ゴキゲンだぜ！\nオマエの　映画は　ハズレなし！！",
+    "index": 124
+  },
+  {
+    "key": "B2W2_messages_script_0201_0125",
+    "original": "さっきのヤツ！　ありゃ　いけねえ！\nオマエが　ぜんぜん　活きてねえよ！",
+    "translation": "さっきのヤツ！　ありゃ　いけねえ！\nオマエが　ぜんぜん　活きてねえよ！",
+    "index": 125
+  },
+  {
+    "key": "B2W2_messages_script_0201_0126",
+    "original": "プラズマ団だったときの　もんだ！\nいいから　受け取って　くんな！",
+    "translation": "プラズマ団だったときの　もんだ！\nいいから　受け取って　くんな！",
+    "index": 126
+  },
+  {
+    "key": "B2W2_messages_script_0201_0127",
+    "original": "オーイ　オイオイ！\nもちものを　減らしてきて　くれよ！",
+    "translation": "オーイ　オイオイ！\nもちものを　減らしてきて　くれよ！",
+    "index": 127
+  },
+  {
+    "key": "B2W2_messages_script_0201_0128",
+    "original": "アタイ　アンタの　ファンなんだ……\nアタイが　ファンだって　いいよね……",
+    "translation": "アタイ　アンタの　ファンなんだ……\nアタイが　ファンだって　いいよね……",
+    "index": 128
+  },
+  {
+    "key": "B2W2_messages_script_0201_0129",
+    "original": "今の　映画だけど……\nアンタの　演技　ミラクルね……\\r\n\nさすが　アタイのスター……\\r\n\n永遠に　応援するから……",
+    "translation": "今の　映画だけど……\nアンタの　演技　ミラクルね……\\r\n\nさすが　アタイのスター……\\r\n\n永遠に　応援するから……",
+    "index": 129
+  },
+  {
+    "key": "B2W2_messages_script_0201_0130",
+    "original": "今の　映画だけど……\nアンタの　演技　ヤバい……\\r\n\nアタシ　ゾクゾクした……\\r\n\nやっぱり　最高　アンタ……",
+    "translation": "今の　映画だけど……\nアンタの　演技　ヤバい……\\r\n\nアタシ　ゾクゾクした……\\r\n\nやっぱり　最高　アンタ……",
+    "index": 130
+  },
+  {
+    "key": "B2W2_messages_script_0201_0131",
+    "original": "さっきの　映画だけど……\nあんな　アンタ　みたくない……\\f\n\n……あれは　だれの　せい？\nアンタの　ジャマする　ヤツは\\r\n\nアタイ　ぶっつぶす　から　言って……",
+    "translation": "さっきの　映画だけど……\nあんな　アンタ　みたくない……\\f\n\n……あれは　だれの　せい？\nアンタの　ジャマする　ヤツは\\r\n\nアタイ　ぶっつぶす　から　言って……",
+    "index": 131
+  },
+  {
+    "key": "B2W2_messages_script_0201_0132",
+    "original": "これを　受け取って……\nアタイだと　思って……",
+    "translation": "これを　受け取って……\nアタイだと　思って……",
+    "index": 132
+  },
+  {
+    "key": "B2W2_messages_script_0201_0133",
+    "original": "もちもの　いっぱい……",
+    "translation": "もちもの　いっぱい……",
+    "index": 133
+  }
+]

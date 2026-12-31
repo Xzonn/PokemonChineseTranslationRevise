@@ -1,0 +1,302 @@
+[
+  {
+    "key": "BW_messages_common_0039_0000",
+    "original": "ゲームシンク",
+    "translation": "游戏同步",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0039_0001",
+    "original": "Ｗｉ－Ｆｉせってい",
+    "translation": "Ｗｉ－Ｆｉ设置",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0039_0002",
+    "original": "もどる",
+    "translation": "返回",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0039_0003",
+    "original": "ここまでの　かつやくを\nポケモンレポートに　かきこみますか？",
+    "translation": "要将目前为止的冒险\n保存到记录吗？",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0039_0004",
+    "original": "はい",
+    "translation": "是",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0039_0005",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0039_0006",
+    "original": "ポケモンレポートに　かきこんでいます\nでんげんを　きらないでください",
+    "translation": "正在写入宝可梦记录……\n请勿切断电源。",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0039_0007",
+    "original": "Ｗｉ－Ｆｉせっていを　おこないますか？\n（Ｗｉ－Ｆｉつうしんを　おこないます）",
+    "translation": "是否进行Ｗｉ－Ｆｉ设置？\n（进行Ｗｉ－Ｆｉ连接）",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0039_0008",
+    "original": "ねかしつけている　ところです\nしばらく　おまちください",
+    "translation": "正在使其入睡，\n请稍候。",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0039_0009",
+    "original": "ゲームシンクが　かんりょう　しました",
+    "translation": "游戏同步完成。",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0039_0010",
+    "original": "ポケモンを\nおこして　よろしいですか？",
+    "translation": "要唤醒宝可梦吗？",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0039_0011",
+    "original": "ポケモンを　おこしています",
+    "translation": "正在唤醒宝可梦。",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0039_0012",
+    "original": "[0102,0000]が　めをさました！",
+    "translation": "[0102,0000]醒过来了！",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0039_0013",
+    "original": "しばらく　おまちください",
+    "translation": "请稍等。",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0039_0014",
+    "original": "[0102,0000]は\nスヤスヤ　ねむりはじめた！",
+    "translation": "[0102,0000]\n睡着了！",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0039_0015",
+    "original": "[0102,0000]が　めをさました！",
+    "translation": "[0102,0000]醒过来了！",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0039_0016",
+    "original": "ゲームシンクの　エネルギーぎれです\nじゅうでんまで　１にち　かかります",
+    "translation": "游戏同步的能量用尽了，\n需要一天时间充电。",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0039_0017",
+    "original": "まだ　ゆめを　みていないみたい",
+    "translation": "好像还没有做梦。",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0039_0018",
+    "original": "ポケモンを　おこしますか？",
+    "translation": "要唤醒宝可梦吗？",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0039_0019",
+    "original": "ボックスに　ねむらせる\nポケモンが　いません",
+    "translation": "盒子中没有\n可以入睡的宝可梦。",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0039_0020",
+    "original": "いまは　ゆめを　みているようだ",
+    "translation": "现在似乎正在做梦。",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0039_0021",
+    "original": "ぜんかいの　ゆめのカケラを\nうけとっていません！\\f\nポケモンを　おこして　あたらしい\nゆめのカケラが　くると\\f\nぜんかいの　ゆめのカケラは\nきえてしまいます\\f\nポケモンを\nおこしても　よろしいですか？",
+    "translation": "没有获取\n上次的梦境碎片！\\f\n若唤醒宝可梦，\n新的梦境碎片会使\\r\n上次的梦境碎片消失。\\f\n需要唤醒\n宝可梦吗？",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0039_0022",
+    "original": "[0102,0000]は\nレベルが[0201,0001]アップしました",
+    "translation": "[0102,0000]的\n等级提升了[0201,0001]级。",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0039_0023",
+    "original": "Ｃギアのスキンがかわりました\nミュージカルのえんもくがかわりました\nずかんのスキンがかわりました",
+    "translation": "Ｃ装置的皮肤改变了。\n音乐剧的演出节目改变了。\n图鉴的皮肤改变了。",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0039_0024",
+    "original": "Ｃギアのスキンがかわりました",
+    "translation": "Ｃ装置的皮肤改变了。",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_common_0039_0025",
+    "original": "ミュージカルのえんもくがかわりました",
+    "translation": "音乐剧的演出节目改变了。",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_common_0039_0026",
+    "original": "ずかんのスキンがかわりました",
+    "translation": "图鉴的皮肤改变了。",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_common_0039_0027",
+    "original": "Ｃギアのスキンがかわりました\nミュージカルのえんもくがかわりました",
+    "translation": "Ｃ装置的皮肤改变了。\n音乐剧的演出节目改变了。",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_common_0039_0028",
+    "original": "ミュージカルのえんもくがかわりました\nずかんのスキンがかわりました",
+    "translation": "音乐剧的演出节目改变了。\n图鉴的皮肤改变了。",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_common_0039_0029",
+    "original": "Ｃギアのスキンがかわりました\nずかんのスキンがかわりました",
+    "translation": "Ｃ装置的皮肤改变了。\n图鉴的皮肤改变了。",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_common_0039_0030",
+    "original": "サーバーでエラーが　はっせいしました\nもういちど　おためしください\nもんだいが　かいけつしないばあいは\nとりあつかいせつめいしょの\nこまったときは…　を　ごらんください\n（エラーコード：１３２０１）",
+    "translation": "服务器发生了错误，\n请再试一次。\n若问题没有解决，\n请参考说明书中\n“遇到困难时”部分。\n（错误代码：１３２０１）",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_common_0039_0031",
+    "original": "サーバーでエラーが　はっせいしました\nもういちど　おためしください\nもんだいが　かいけつしないばあいは\nとりあつかいせつめいしょの\nこまったときは…　を　ごらんください\n（エラーコード：１３２０２）",
+    "translation": "服务器发生了错误，\n请再试一次。\n若问题没有解决，\n请参考说明书中\n“遇到困难时”部分。\n（错误代码：１３２０２）",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_common_0039_0032",
+    "original": "つうしんでエラーが　はっせいしました\nもういちど　おためしください\nもんだいが　かいけつしないばあいは\nとりあつかいせつめいしょの\nこまったときは…　を　ごらんください\n（エラーコード：１３２０３）",
+    "translation": "发生了连接错误，\n请再试一次。\n若问题没有解决，\n请参考说明书中\n“遇到困难时”部分。\n（错误代码：１３２０３）",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_common_0039_0033",
+    "original": "つうしんでエラーが　はっせいしました\nもういちど　おためしください\nもんだいが　かいけつしないばあいは\nとりあつかいせつめいしょの\nこまったときは…　を　ごらんください\n（エラーコード：１３２０４）",
+    "translation": "发生了连接错误，\n请再试一次。\n若问题没有解决，\n请参考说明书中\n“遇到困难时”部分。\n（错误代码：１３２０４）",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_common_0039_0034",
+    "original": "サーバーでエラーが　はっせいしました\nもういちど　おためしください\nもんだいが　かいけつしないばあいは\nとりあつかいせつめいしょの\nこまったときは…　を　ごらんください\n（エラーコード：１３２０５）",
+    "translation": "服务器发生了错误，\n请再试一次。\n若问题没有解决，\n请参考说明书中\n“遇到困难时”部分。\n（错误代码：１３２０５）",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_common_0039_0035",
+    "original": "ごりようの　サービスは\nしゅうりょう　いたしました\n（エラーコード：１３２０６）",
+    "translation": "您所使用的服务已经终止。\n（错误代码：１３２０６）",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_common_0039_0036",
+    "original": "つうしんでエラーが　はっせいしました\nもういちど　おためしください\nもんだいが　かいけつしないばあいは\nとりあつかいせつめいしょの\nこまったときは…　を　ごらんください\n（エラーコード：１３２０７）",
+    "translation": "发生了连接错误，\n请再试一次。\n若问题没有解决，\n请参考说明书中\n“遇到困难时”部分。\n（错误代码：１３２０７）",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_common_0039_0037",
+    "original": "サーバーでエラーが　はっせいしました\nもういちど　おためしください\nもんだいが　かいけつしないばあいは\nとりあつかいせつめいしょの\nこまったときは…　を　ごらんください\n（エラーコード：１３２０８）",
+    "translation": "服务器发生了错误，\n请再试一次。\n若问题没有解决，\n请参考说明书中\n“遇到困难时”部分。\n（错误代码：１３２０８）",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_common_0039_0038",
+    "original": "つうしんでエラーが　はっせいしました\nもういちど　おためしください\nもんだいが　かいけつしないばあいは\nとりあつかいせつめいしょの\nこまったときは…　を　ごらんください\n（エラーコード：１３２０９）",
+    "translation": "发生了连接错误，\n请再试一次。\n若问题没有解决，\n请参考说明书中\n“遇到困难时”部分。\n（错误代码：１３２０９）",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_common_0039_0039",
+    "original": "サーバーでエラーが　はっせいしました\nもういちど　おためしください\nもんだいが　かいけつしないばあいは\nとりあつかいせつめいしょの\nこまったときは…　を　ごらんください\n（エラーコード：１３２１０）",
+    "translation": "服务器发生了错误，\n请再试一次。\n若问题没有解决，\n请参考说明书中\n“遇到困难时”部分。\n（错误代码：１３２１０）",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_common_0039_0040",
+    "original": "サーバーが　こんざつ　しています\nせつぞく　に　しっぱいしました\nじかんを　おいて　さいど\nおためしください\n（エラーコード：１３２１１）",
+    "translation": "由于服务器拥堵，\n连接失败。\n请过一段时间后\n再试一次。\n（错误代码：１３２１１）",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_common_0039_0041",
+    "original": "サーバーは　げんざい\nメンテナンスちゅうです\nメンテナンスの　しょうさいは\nポケモングローバルリンクの\nウェブサイトをごらんください\nhttp://www.pokemon-gl.com/\n（エラーコード：１３２１２）",
+    "translation": "服务器正在维护中。\n关于维护的详细信息，\n请查阅宝可梦全球连接的网站：\nhttp://www.pokemon-gl.com/\n（错误代码：１３２１２）",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_common_0039_0042",
+    "original": "ねかしつけた　ポケモンのゆめを\nインターネットで\nあそぶことが　できます！",
+    "translation": "可以通过网络进入睡着的宝可梦的\n梦境之中进行游戏！",
+    "index": 42
+  },
+  {
+    "key": "BW_messages_common_0039_0043",
+    "original": "ポケモンのゆめを　あそぶには\nゲームシンクせっていが\nひつようです",
+    "translation": "若想在宝可梦的梦境中进行游戏\n需要对游戏同步进行设置。",
+    "index": 43
+  },
+  {
+    "key": "BW_messages_common_0039_0044",
+    "original": "ゲームシンクせっていに\nついて　くわしくは\nせつめいしょを　ごらんください",
+    "translation": "关于游戏同步设置的详情，\n请阅读说明书。",
+    "index": 44
+  },
+  {
+    "key": "BW_messages_common_0039_0045",
+    "original": "[0102,0000]が　めをさました！",
+    "translation": "[0102,0000]醒过来了！",
+    "index": 45
+  },
+  {
+    "key": "BW_messages_common_0039_0046",
+    "original": "すでに　べつの　ポケモンレポートが\nかかれていますので\\r\nレポートが　かけません！\\f\nくわしくは\nとりあつかいせつめいしょを\\r\nごらんください",
+    "translation": "已经存在其它的\n宝可梦记录，\\r\n无法进行记录！\\f\n详细情况\n请阅读说明书。",
+    "index": 46
+  },
+  {
+    "key": "BW_messages_common_0039_0047",
+    "original": "ゲームシンクＩＤコードを\nはっこうしました\n\nうえのゲームシンクＩＤコード　は\nゲームかいしじの　タイトルメニュー\nゲームシンクせっていから\nみなおすことが　できます\\f\n",
+    "translation": "已发行游戏同步ＩＤ代码。\n\n以上的游戏同步ＩＤ代码\n可在游戏开始时标题画面中的\n游戏同步设置中\n重新查看。\\f\n",
+    "index": 47
+  },
+  {
+    "key": "BW_messages_common_0039_0048",
+    "original": "ポケモングローバルリンクの\nホームページで　せっていを\nおこなうと　よりゲームシンクを\nおたのしみいただくことが　できます\nhttp://www.pokemon-gl.com/\nくわしくは　とりあつかい\nせつめいしょを　ごらんください",
+    "translation": "在宝可梦全球连接的\n主页设置后，\n可以进一步享受\n游戏同步的乐趣。\nhttp://www.pokemon-gl.com/\n详细情况\n请阅读说明书。",
+    "index": 48
+  },
+  {
+    "key": "BW_messages_common_0039_0049",
+    "original": "ボックスのなかが　いっぱいです！\\f\nボックスの　ポケモンを　１ぴき\nへらさないと　おこすことができません",
+    "translation": "盒子已经装满了！\\f\n如果不将盒子里的宝可梦\n至少移走１只，就无法唤醒。",
+    "index": 49
+  }
+]

@@ -1,0 +1,368 @@
+[
+  {
+    "key": "B2W2_messages_common_0003_0000",
+    "original": "いまの　しょうぶを\nバトルビデオに　きろく　しますか？",
+    "translation": "いまの　しょうぶを\nバトルビデオに　きろく　しますか？",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0003_0001",
+    "original": "はい",
+    "translation": "はい",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0003_0002",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0003_0003",
+    "original": "いまの　しょうぶの　きろくは\nのこりませんが　よろしいですか？",
+    "translation": "いまの　しょうぶの　きろくは\nのこりませんが　よろしいですか？",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0003_0004",
+    "original": "はい",
+    "translation": "はい",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0003_0005",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0003_0006",
+    "original": "ぜんかいの　バトルビデオを　けして\nうわがき　しても　よろしいですか？",
+    "translation": "ぜんかいの　バトルビデオを　けして\nうわがき　しても　よろしいですか？",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0003_0007",
+    "original": "はい",
+    "translation": "はい",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0003_0008",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0003_0009",
+    "original": "バトルビデオに　きろくちゅう　です！\nでんげんを　きらないでください",
+    "translation": "バトルビデオに　きろくちゅう　です！\nでんげんを　きらないでください",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0003_0010",
+    "original": "たたかいが　きろく　されました！",
+    "translation": "たたかいが　きろく　されました！",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0003_0011",
+    "original": "ふぐあいにより\nきろく　できませんでした",
+    "translation": "ふぐあいにより\nきろく　できませんでした",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0003_0012",
+    "original": "あいてを　まっています\nしばらく　おまち　ください！",
+    "translation": "あいてを　まっています\nしばらく　おまち　ください！",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0003_0013",
+    "original": "この　あいてとは　ろくが　できません\nしばらく　おまち　ください！",
+    "translation": "この　あいてとは　ろくが　できません\nしばらく　おまち　ください！",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0003_0014",
+    "original": "この　あいてとは　ろくが　できません",
+    "translation": "この　あいてとは　ろくが　できません",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0003_0015",
+    "original": "この　しょうぶは　ろくが　できません",
+    "translation": "この　しょうぶは　ろくが　できません",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0003_0016",
+    "original": "ＳＥＬＥＣＴ　ＴＩＭＥ",
+    "translation": "ＳＥＬＥＣＴ　ＴＩＭＥ",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0003_0017",
+    "original": "[0201,0000]:[0201,0001]",
+    "translation": "[0201,0000]:[0201,0001]",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0003_0018",
+    "original": "[0201,0001]",
+    "translation": "[0201,0001]",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0003_0019",
+    "original": "ぜんかいの　きろく",
+    "translation": "ぜんかいの　きろく",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0003_0020",
+    "original": "コロシアム　シングル\nせいげんなし",
+    "translation": "コロシアム　シングル\nせいげんなし",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0003_0021",
+    "original": "コロシアム　シングル\nフラット",
+    "translation": "コロシアム　シングル\nフラット",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0003_0022",
+    "original": "コロシアム　シングル\nせいげんなし シューターあり",
+    "translation": "コロシアム　シングル\nせいげんなし シューターあり",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0003_0023",
+    "original": "コロシアム　シングル\nフラット　シューターあり",
+    "translation": "コロシアム　シングル\nフラット　シューターあり",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0003_0024",
+    "original": "コロシアム　ダブル\nせいげんなし",
+    "translation": "コロシアム　ダブル\nせいげんなし",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0003_0025",
+    "original": "コロシアム　ダブル\nフラット",
+    "translation": "コロシアム　ダブル\nフラット",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0003_0026",
+    "original": "コロシアム　ダブル\nせいげんなし シューターあり",
+    "translation": "コロシアム　ダブル\nせいげんなし シューターあり",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0003_0027",
+    "original": "コロシアム　ダブル\nフラット　シューターあり",
+    "translation": "コロシアム　ダブル\nフラット　シューターあり",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0003_0028",
+    "original": "コロシアム　トリプル\nせいげんなし",
+    "translation": "コロシアム　トリプル\nせいげんなし",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0003_0029",
+    "original": "コロシアム　トリプル\nフラット",
+    "translation": "コロシアム　トリプル\nフラット",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0003_0030",
+    "original": "コロシアム　トリプル\nせいげんなし シューターあり",
+    "translation": "コロシアム　トリプル\nせいげんなし シューターあり",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0003_0031",
+    "original": "コロシアム　トリプル\nフラット　シューターあり",
+    "translation": "コロシアム　トリプル\nフラット　シューターあり",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0003_0032",
+    "original": "コロシアム　ローテーション\nせいげんなし",
+    "translation": "コロシアム　ローテーション\nせいげんなし",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0003_0033",
+    "original": "コロシアム　ローテーション\nフラット",
+    "translation": "コロシアム　ローテーション\nフラット",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0003_0034",
+    "original": "コロシアム　ローテーション\nせいげんなし シューターあり",
+    "translation": "コロシアム　ローテーション\nせいげんなし シューターあり",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0003_0035",
+    "original": "コロシアム　ローテーション\nフラット　シューターあり",
+    "translation": "コロシアム　ローテーション\nフラット　シューターあり",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0003_0036",
+    "original": "コロシアム　マルチ\nせいげんなし",
+    "translation": "コロシアム　マルチ\nせいげんなし",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0003_0037",
+    "original": "コロシアム　マルチ\nフラット",
+    "translation": "コロシアム　マルチ\nフラット",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0003_0038",
+    "original": "コロシアム　マルチ\nせいげんなし シューターあり",
+    "translation": "コロシアム　マルチ\nせいげんなし シューターあり",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0003_0039",
+    "original": "コロシアム　マルチ\nフラット　シューターあり",
+    "translation": "コロシアム　マルチ\nフラット　シューターあり",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0003_0040",
+    "original": "バトルサブウェイ\nシングル",
+    "translation": "バトルサブウェイ\nシングル",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0003_0041",
+    "original": "バトルサブウェイ\nダブル",
+    "translation": "バトルサブウェイ\nダブル",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0003_0042",
+    "original": "バトルサブウェイ\nマルチ",
+    "translation": "バトルサブウェイ\nマルチ",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0003_0043",
+    "original": "ランダムマッチ　フリー\nシングル",
+    "translation": "ランダムマッチ　フリー\nシングル",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0003_0044",
+    "original": "ランダムマッチ　フリー\nダブル",
+    "translation": "ランダムマッチ　フリー\nダブル",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0003_0045",
+    "original": "ランダムマッチ　フリー\nトリプル",
+    "translation": "ランダムマッチ　フリー\nトリプル",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0003_0046",
+    "original": "ランダムマッチ　フリー\nローテーション",
+    "translation": "ランダムマッチ　フリー\nローテーション",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0003_0047",
+    "original": "ランダムマッチ　フリー\nシューターバトル",
+    "translation": "ランダムマッチ　フリー\nシューターバトル",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0003_0048",
+    "original": "ランダムマッチ　レーティング\nシングル",
+    "translation": "ランダムマッチ　レーティング\nシングル",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0003_0049",
+    "original": "ランダムマッチ　レーティング\nダブル",
+    "translation": "ランダムマッチ　レーティング\nダブル",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0003_0050",
+    "original": "ランダムマッチ　レーティング\nトリプル",
+    "translation": "ランダムマッチ　レーティング\nトリプル",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0003_0051",
+    "original": "ランダムマッチ　レーティング\nローテーション",
+    "translation": "ランダムマッチ　レーティング\nローテーション",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_common_0003_0052",
+    "original": "ランダムマッチ　レーティング\nシューターバトル",
+    "translation": "ランダムマッチ　レーティング\nシューターバトル",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_common_0003_0053",
+    "original": "たいかい　シングル\nシューターなし",
+    "translation": "たいかい　シングル\nシューターなし",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_common_0003_0054",
+    "original": "たいかい　シングル\nシューターあり",
+    "translation": "たいかい　シングル\nシューターあり",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_common_0003_0055",
+    "original": "たいかい　ダブル\nシューターなし",
+    "translation": "たいかい　ダブル\nシューターなし",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_common_0003_0056",
+    "original": "たいかい　ダブル\nシューターあり",
+    "translation": "たいかい　ダブル\nシューターあり",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_common_0003_0057",
+    "original": "たいかい　トリプル\nシューターなし",
+    "translation": "たいかい　トリプル\nシューターなし",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_common_0003_0058",
+    "original": "たいかい　トリプル\nシューターあり",
+    "translation": "たいかい　トリプル\nシューターあり",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_common_0003_0059",
+    "original": "たいかい　ローテーション\nシューターなし",
+    "translation": "たいかい　ローテーション\nシューターなし",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_common_0003_0060",
+    "original": "たいかい　ローテーション\nシューターあり",
+    "translation": "たいかい　ローテーション\nシューターあり",
+    "index": 60
+  }
+]

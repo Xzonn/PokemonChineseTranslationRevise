@@ -1,0 +1,3836 @@
+[
+  {
+    "key": "B2W2_messages_common_0064_0000",
+    "original": "なし",
+    "translation": "无",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0064_0001",
+    "original": "マスターボール",
+    "translation": "大师球",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0064_0002",
+    "original": "ハイパーボール",
+    "translation": "高级球",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0064_0003",
+    "original": "スーパーボール",
+    "translation": "超级球",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0064_0004",
+    "original": "モンスターボール",
+    "translation": "精灵球",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0064_0005",
+    "original": "サファリボール",
+    "translation": "狩猎球",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0064_0006",
+    "original": "ネットボール",
+    "translation": "捕网球",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0064_0007",
+    "original": "ダイブボール",
+    "translation": "潜水球",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0064_0008",
+    "original": "ネストボール",
+    "translation": "巢穴球",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0064_0009",
+    "original": "リピートボール",
+    "translation": "重复球",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0064_0010",
+    "original": "タイマーボール",
+    "translation": "计时球",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0064_0011",
+    "original": "ゴージャスボール",
+    "translation": "豪华球",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0064_0012",
+    "original": "プレミアボール",
+    "translation": "纪念球",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0064_0013",
+    "original": "ダークボール",
+    "translation": "黑暗球",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0064_0014",
+    "original": "ヒールボール",
+    "translation": "治愈球",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0064_0015",
+    "original": "クイックボール",
+    "translation": "先机球",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0064_0016",
+    "original": "プレシャスボール",
+    "translation": "贵重球",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0064_0017",
+    "original": "キズぐすり",
+    "translation": "伤药",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0064_0018",
+    "original": "どくけし",
+    "translation": "解毒药",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0064_0019",
+    "original": "やけどなおし",
+    "translation": "灼伤药",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0064_0020",
+    "original": "こおりなおし",
+    "translation": "解冻药",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0064_0021",
+    "original": "ねむけざまし",
+    "translation": "解眠药",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0064_0022",
+    "original": "まひなおし",
+    "translation": "解麻药",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0064_0023",
+    "original": "かいふくのくすり",
+    "translation": "全复药",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0064_0024",
+    "original": "まんたんのくすり",
+    "translation": "全满药",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0064_0025",
+    "original": "すごいキズぐすり",
+    "translation": "厉害伤药",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0064_0026",
+    "original": "いいキズぐすり",
+    "translation": "好伤药",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0064_0027",
+    "original": "なんでもなおし",
+    "translation": "万灵药",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0064_0028",
+    "original": "げんきのかけら",
+    "translation": "活力碎片",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0064_0029",
+    "original": "げんきのかたまり",
+    "translation": "活力块",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0064_0030",
+    "original": "おいしいみず",
+    "translation": "美味之水",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0064_0031",
+    "original": "サイコソーダ",
+    "translation": "劲爽汽水",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0064_0032",
+    "original": "ミックスオレ",
+    "translation": "果汁牛奶",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0064_0033",
+    "original": "モーモーミルク",
+    "translation": "哞哞鲜奶",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0064_0034",
+    "original": "ちからのこな",
+    "translation": "元气粉",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0064_0035",
+    "original": "ちからのねっこ",
+    "translation": "元气根",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0064_0036",
+    "original": "ばんのうごな",
+    "translation": "万能粉",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0064_0037",
+    "original": "ふっかつそう",
+    "translation": "复活草",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0064_0038",
+    "original": "ピーピーエイド",
+    "translation": "ＰＰ单项小补剂",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0064_0039",
+    "original": "ピーピーリカバー",
+    "translation": "ＰＰ单项全补剂",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0064_0040",
+    "original": "ピーピーエイダー",
+    "translation": "ＰＰ多项小补剂",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0064_0041",
+    "original": "ピーピーマックス",
+    "translation": "ＰＰ多项全补剂",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0064_0042",
+    "original": "フエンせんべい",
+    "translation": "釜炎仙贝",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0064_0043",
+    "original": "きのみジュース",
+    "translation": "树果汁",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0064_0044",
+    "original": "せいなるはい",
+    "translation": "圣灰",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0064_0045",
+    "original": "マックスアップ",
+    "translation": "ＨＰ增强剂",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0064_0046",
+    "original": "タウリン",
+    "translation": "攻击增强剂",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0064_0047",
+    "original": "ブロムヘキシン",
+    "translation": "防御增强剂",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0064_0048",
+    "original": "インドメタシン",
+    "translation": "速度增强剂",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0064_0049",
+    "original": "リゾチウム",
+    "translation": "特攻增强剂",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0064_0050",
+    "original": "ふしぎなアメ",
+    "translation": "神奇糖果",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0064_0051",
+    "original": "ポイントアップ",
+    "translation": "ＰＰ提升剂",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_common_0064_0052",
+    "original": "キトサン",
+    "translation": "特防增强剂",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_common_0064_0053",
+    "original": "ポイントマックス",
+    "translation": "ＰＰ极限提升剂",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_common_0064_0054",
+    "original": "もりのヨウカン",
+    "translation": "森之羊羹",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_common_0064_0055",
+    "original": "エフェクトガード",
+    "translation": "能力防守",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_common_0064_0056",
+    "original": "クリティカット",
+    "translation": "要害攻击",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_common_0064_0057",
+    "original": "プラスパワー",
+    "translation": "力量强化",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_common_0064_0058",
+    "original": "ディフェンダー",
+    "translation": "防御强化",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_common_0064_0059",
+    "original": "スピーダー",
+    "translation": "速度强化",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_common_0064_0060",
+    "original": "ヨクアタール",
+    "translation": "命中强化",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_common_0064_0061",
+    "original": "スペシャルアップ",
+    "translation": "特攻强化",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_common_0064_0062",
+    "original": "スペシャルガード",
+    "translation": "特防强化",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_common_0064_0063",
+    "original": "ピッピにんぎょう",
+    "translation": "皮皮玩偶",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_common_0064_0064",
+    "original": "エネコのシッポ",
+    "translation": "向尾喵的尾巴",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_common_0064_0065",
+    "original": "あおいビードロ",
+    "translation": "蓝色玻璃哨",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_common_0064_0066",
+    "original": "きいろビードロ",
+    "translation": "黄色玻璃哨",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_common_0064_0067",
+    "original": "あかいビードロ",
+    "translation": "红色玻璃哨",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_common_0064_0068",
+    "original": "くろいビードロ",
+    "translation": "黑色玻璃哨",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_common_0064_0069",
+    "original": "しろいビードロ",
+    "translation": "白色玻璃哨",
+    "index": 69
+  },
+  {
+    "key": "B2W2_messages_common_0064_0070",
+    "original": "あさせのしお",
+    "translation": "浅滩海盐",
+    "index": 70
+  },
+  {
+    "key": "B2W2_messages_common_0064_0071",
+    "original": "あさせのかいがら",
+    "translation": "浅滩贝壳",
+    "index": 71
+  },
+  {
+    "key": "B2W2_messages_common_0064_0072",
+    "original": "あかいかけら",
+    "translation": "红色碎片",
+    "index": 72
+  },
+  {
+    "key": "B2W2_messages_common_0064_0073",
+    "original": "あおいかけら",
+    "translation": "蓝色碎片",
+    "index": 73
+  },
+  {
+    "key": "B2W2_messages_common_0064_0074",
+    "original": "きいろいかけら",
+    "translation": "黄色碎片",
+    "index": 74
+  },
+  {
+    "key": "B2W2_messages_common_0064_0075",
+    "original": "みどりのかけら",
+    "translation": "绿色碎片",
+    "index": 75
+  },
+  {
+    "key": "B2W2_messages_common_0064_0076",
+    "original": "シルバースプレー",
+    "translation": "白银喷雾",
+    "index": 76
+  },
+  {
+    "key": "B2W2_messages_common_0064_0077",
+    "original": "ゴールドスプレー",
+    "translation": "黄金喷雾",
+    "index": 77
+  },
+  {
+    "key": "B2W2_messages_common_0064_0078",
+    "original": "あなぬけのヒモ",
+    "translation": "离洞绳",
+    "index": 78
+  },
+  {
+    "key": "B2W2_messages_common_0064_0079",
+    "original": "むしよけスプレー",
+    "translation": "除虫喷雾",
+    "index": 79
+  },
+  {
+    "key": "B2W2_messages_common_0064_0080",
+    "original": "たいようのいし",
+    "translation": "日之石",
+    "index": 80
+  },
+  {
+    "key": "B2W2_messages_common_0064_0081",
+    "original": "つきのいし",
+    "translation": "月之石",
+    "index": 81
+  },
+  {
+    "key": "B2W2_messages_common_0064_0082",
+    "original": "ほのおのいし",
+    "translation": "火之石",
+    "index": 82
+  },
+  {
+    "key": "B2W2_messages_common_0064_0083",
+    "original": "かみなりのいし",
+    "translation": "雷之石",
+    "index": 83
+  },
+  {
+    "key": "B2W2_messages_common_0064_0084",
+    "original": "みずのいし",
+    "translation": "水之石",
+    "index": 84
+  },
+  {
+    "key": "B2W2_messages_common_0064_0085",
+    "original": "リーフのいし",
+    "translation": "叶之石",
+    "index": 85
+  },
+  {
+    "key": "B2W2_messages_common_0064_0086",
+    "original": "ちいさなキノコ",
+    "translation": "小蘑菇",
+    "index": 86
+  },
+  {
+    "key": "B2W2_messages_common_0064_0087",
+    "original": "おおきなキノコ",
+    "translation": "大蘑菇",
+    "index": 87
+  },
+  {
+    "key": "B2W2_messages_common_0064_0088",
+    "original": "しんじゅ",
+    "translation": "珍珠",
+    "index": 88
+  },
+  {
+    "key": "B2W2_messages_common_0064_0089",
+    "original": "おおきなしんじゅ",
+    "translation": "大珍珠",
+    "index": 89
+  },
+  {
+    "key": "B2W2_messages_common_0064_0090",
+    "original": "ほしのすな",
+    "translation": "星星沙子",
+    "index": 90
+  },
+  {
+    "key": "B2W2_messages_common_0064_0091",
+    "original": "ほしのかけら",
+    "translation": "星星碎片",
+    "index": 91
+  },
+  {
+    "key": "B2W2_messages_common_0064_0092",
+    "original": "きんのたま",
+    "translation": "金珠",
+    "index": 92
+  },
+  {
+    "key": "B2W2_messages_common_0064_0093",
+    "original": "ハートのウロコ",
+    "translation": "心之鳞片",
+    "index": 93
+  },
+  {
+    "key": "B2W2_messages_common_0064_0094",
+    "original": "あまいミツ",
+    "translation": "甜甜蜜",
+    "index": 94
+  },
+  {
+    "key": "B2W2_messages_common_0064_0095",
+    "original": "すくすくこやし",
+    "translation": "速速肥",
+    "index": 95
+  },
+  {
+    "key": "B2W2_messages_common_0064_0096",
+    "original": "じめじめこやし",
+    "translation": "湿湿肥",
+    "index": 96
+  },
+  {
+    "key": "B2W2_messages_common_0064_0097",
+    "original": "ながながこやし",
+    "translation": "久久肥",
+    "index": 97
+  },
+  {
+    "key": "B2W2_messages_common_0064_0098",
+    "original": "ねばねばこやし",
+    "translation": "粘粘肥",
+    "index": 98
+  },
+  {
+    "key": "B2W2_messages_common_0064_0099",
+    "original": "ねっこのカセキ",
+    "translation": "根状化石",
+    "index": 99
+  },
+  {
+    "key": "B2W2_messages_common_0064_0100",
+    "original": "ツメのカセキ",
+    "translation": "爪子化石",
+    "index": 100
+  },
+  {
+    "key": "B2W2_messages_common_0064_0101",
+    "original": "かいのカセキ",
+    "translation": "贝壳化石",
+    "index": 101
+  },
+  {
+    "key": "B2W2_messages_common_0064_0102",
+    "original": "こうらのカセキ",
+    "translation": "甲壳化石",
+    "index": 102
+  },
+  {
+    "key": "B2W2_messages_common_0064_0103",
+    "original": "ひみつのコハク",
+    "translation": "秘密琥珀",
+    "index": 103
+  },
+  {
+    "key": "B2W2_messages_common_0064_0104",
+    "original": "たてのカセキ",
+    "translation": "盾甲化石",
+    "index": 104
+  },
+  {
+    "key": "B2W2_messages_common_0064_0105",
+    "original": "ずがいのカセキ",
+    "translation": "头盖化石",
+    "index": 105
+  },
+  {
+    "key": "B2W2_messages_common_0064_0106",
+    "original": "きちょうなホネ",
+    "translation": "贵重骨头",
+    "index": 106
+  },
+  {
+    "key": "B2W2_messages_common_0064_0107",
+    "original": "ひかりのいし",
+    "translation": "光之石",
+    "index": 107
+  },
+  {
+    "key": "B2W2_messages_common_0064_0108",
+    "original": "やみのいし",
+    "translation": "暗之石",
+    "index": 108
+  },
+  {
+    "key": "B2W2_messages_common_0064_0109",
+    "original": "めざめいし",
+    "translation": "觉醒之石",
+    "index": 109
+  },
+  {
+    "key": "B2W2_messages_common_0064_0110",
+    "original": "まんまるいし",
+    "translation": "浑圆之石",
+    "index": 110
+  },
+  {
+    "key": "B2W2_messages_common_0064_0111",
+    "original": "かなめいし",
+    "translation": "楔石",
+    "index": 111
+  },
+  {
+    "key": "B2W2_messages_common_0064_0112",
+    "original": "はっきんだま",
+    "translation": "白金宝珠",
+    "index": 112
+  },
+  {
+    "key": "B2W2_messages_common_0064_0113",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 113
+  },
+  {
+    "key": "B2W2_messages_common_0064_0114",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 114
+  },
+  {
+    "key": "B2W2_messages_common_0064_0115",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 115
+  },
+  {
+    "key": "B2W2_messages_common_0064_0116",
+    "original": "アクアカセット",
+    "translation": "水流卡带",
+    "index": 116
+  },
+  {
+    "key": "B2W2_messages_common_0064_0117",
+    "original": "イナズマカセット",
+    "translation": "闪电卡带",
+    "index": 117
+  },
+  {
+    "key": "B2W2_messages_common_0064_0118",
+    "original": "ブレイズカセット",
+    "translation": "火焰卡带",
+    "index": 118
+  },
+  {
+    "key": "B2W2_messages_common_0064_0119",
+    "original": "フリーズカセット",
+    "translation": "冰冻卡带",
+    "index": 119
+  },
+  {
+    "key": "B2W2_messages_common_0064_0120",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 120
+  },
+  {
+    "key": "B2W2_messages_common_0064_0121",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 121
+  },
+  {
+    "key": "B2W2_messages_common_0064_0122",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 122
+  },
+  {
+    "key": "B2W2_messages_common_0064_0123",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 123
+  },
+  {
+    "key": "B2W2_messages_common_0064_0124",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 124
+  },
+  {
+    "key": "B2W2_messages_common_0064_0125",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 125
+  },
+  {
+    "key": "B2W2_messages_common_0064_0126",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 126
+  },
+  {
+    "key": "B2W2_messages_common_0064_0127",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 127
+  },
+  {
+    "key": "B2W2_messages_common_0064_0128",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 128
+  },
+  {
+    "key": "B2W2_messages_common_0064_0129",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 129
+  },
+  {
+    "key": "B2W2_messages_common_0064_0130",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 130
+  },
+  {
+    "key": "B2W2_messages_common_0064_0131",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 131
+  },
+  {
+    "key": "B2W2_messages_common_0064_0132",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 132
+  },
+  {
+    "key": "B2W2_messages_common_0064_0133",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 133
+  },
+  {
+    "key": "B2W2_messages_common_0064_0134",
+    "original": "ハートスイーツ",
+    "translation": "心形甜点",
+    "index": 134
+  },
+  {
+    "key": "B2W2_messages_common_0064_0135",
+    "original": "こんごうだま",
+    "translation": "金刚宝珠",
+    "index": 135
+  },
+  {
+    "key": "B2W2_messages_common_0064_0136",
+    "original": "しらたま",
+    "translation": "白玉宝珠",
+    "index": 136
+  },
+  {
+    "key": "B2W2_messages_common_0064_0137",
+    "original": "はじめてメール",
+    "translation": "初次邮件",
+    "index": 137
+  },
+  {
+    "key": "B2W2_messages_common_0064_0138",
+    "original": "だいすきメール",
+    "translation": "喜爱邮件",
+    "index": 138
+  },
+  {
+    "key": "B2W2_messages_common_0064_0139",
+    "original": "おさそいメール",
+    "translation": "邀请邮件",
+    "index": 139
+  },
+  {
+    "key": "B2W2_messages_common_0064_0140",
+    "original": "かんしゃメール",
+    "translation": "感谢邮件",
+    "index": 140
+  },
+  {
+    "key": "B2W2_messages_common_0064_0141",
+    "original": "しつもんメール",
+    "translation": "询问邮件",
+    "index": 141
+  },
+  {
+    "key": "B2W2_messages_common_0064_0142",
+    "original": "おすすめメール",
+    "translation": "推荐邮件",
+    "index": 142
+  },
+  {
+    "key": "B2W2_messages_common_0064_0143",
+    "original": "おかえしメール",
+    "translation": "回复邮件",
+    "index": 143
+  },
+  {
+    "key": "B2W2_messages_common_0064_0144",
+    "original": "ブリッジメールＳ",
+    "translation": "桥梁邮件Ｓ",
+    "index": 144
+  },
+  {
+    "key": "B2W2_messages_common_0064_0145",
+    "original": "ブリッジメールＨ",
+    "translation": "桥梁邮件Ｈ",
+    "index": 145
+  },
+  {
+    "key": "B2W2_messages_common_0064_0146",
+    "original": "ブリッジメールＣ",
+    "translation": "桥梁邮件Ｃ",
+    "index": 146
+  },
+  {
+    "key": "B2W2_messages_common_0064_0147",
+    "original": "ブリッジメールＶ",
+    "translation": "桥梁邮件Ｖ",
+    "index": 147
+  },
+  {
+    "key": "B2W2_messages_common_0064_0148",
+    "original": "ブリッジメールＷ",
+    "translation": "桥梁邮件Ｗ",
+    "index": 148
+  },
+  {
+    "key": "B2W2_messages_common_0064_0149",
+    "original": "クラボのみ",
+    "translation": "樱子果",
+    "index": 149
+  },
+  {
+    "key": "B2W2_messages_common_0064_0150",
+    "original": "カゴのみ",
+    "translation": "零余果",
+    "index": 150
+  },
+  {
+    "key": "B2W2_messages_common_0064_0151",
+    "original": "モモンのみ",
+    "translation": "桃桃果",
+    "index": 151
+  },
+  {
+    "key": "B2W2_messages_common_0064_0152",
+    "original": "チーゴのみ",
+    "translation": "莓莓果",
+    "index": 152
+  },
+  {
+    "key": "B2W2_messages_common_0064_0153",
+    "original": "ナナシのみ",
+    "translation": "利木果",
+    "index": 153
+  },
+  {
+    "key": "B2W2_messages_common_0064_0154",
+    "original": "ヒメリのみ",
+    "translation": "苹野果",
+    "index": 154
+  },
+  {
+    "key": "B2W2_messages_common_0064_0155",
+    "original": "オレンのみ",
+    "translation": "橙橙果",
+    "index": 155
+  },
+  {
+    "key": "B2W2_messages_common_0064_0156",
+    "original": "キーのみ",
+    "translation": "柿仔果",
+    "index": 156
+  },
+  {
+    "key": "B2W2_messages_common_0064_0157",
+    "original": "ラムのみ",
+    "translation": "木子果",
+    "index": 157
+  },
+  {
+    "key": "B2W2_messages_common_0064_0158",
+    "original": "オボンのみ",
+    "translation": "文柚果",
+    "index": 158
+  },
+  {
+    "key": "B2W2_messages_common_0064_0159",
+    "original": "フィラのみ",
+    "translation": "勿花果",
+    "index": 159
+  },
+  {
+    "key": "B2W2_messages_common_0064_0160",
+    "original": "ウイのみ",
+    "translation": "异奇果",
+    "index": 160
+  },
+  {
+    "key": "B2W2_messages_common_0064_0161",
+    "original": "マゴのみ",
+    "translation": "芒芒果",
+    "index": 161
+  },
+  {
+    "key": "B2W2_messages_common_0064_0162",
+    "original": "バンジのみ",
+    "translation": "乐芭果",
+    "index": 162
+  },
+  {
+    "key": "B2W2_messages_common_0064_0163",
+    "original": "イアのみ",
+    "translation": "芭亚果",
+    "index": 163
+  },
+  {
+    "key": "B2W2_messages_common_0064_0164",
+    "original": "ズリのみ",
+    "translation": "蔓莓果",
+    "index": 164
+  },
+  {
+    "key": "B2W2_messages_common_0064_0165",
+    "original": "ブリーのみ",
+    "translation": "墨莓果",
+    "index": 165
+  },
+  {
+    "key": "B2W2_messages_common_0064_0166",
+    "original": "ナナのみ",
+    "translation": "蕉香果",
+    "index": 166
+  },
+  {
+    "key": "B2W2_messages_common_0064_0167",
+    "original": "セシナのみ",
+    "translation": "西梨果",
+    "index": 167
+  },
+  {
+    "key": "B2W2_messages_common_0064_0168",
+    "original": "パイルのみ",
+    "translation": "凰梨果",
+    "index": 168
+  },
+  {
+    "key": "B2W2_messages_common_0064_0169",
+    "original": "ザロクのみ",
+    "translation": "榴石果",
+    "index": 169
+  },
+  {
+    "key": "B2W2_messages_common_0064_0170",
+    "original": "ネコブのみ",
+    "translation": "藻根果",
+    "index": 170
+  },
+  {
+    "key": "B2W2_messages_common_0064_0171",
+    "original": "タポルのみ",
+    "translation": "比巴果",
+    "index": 171
+  },
+  {
+    "key": "B2W2_messages_common_0064_0172",
+    "original": "ロメのみ",
+    "translation": "哈密果",
+    "index": 172
+  },
+  {
+    "key": "B2W2_messages_common_0064_0173",
+    "original": "ウブのみ",
+    "translation": "萄葡果",
+    "index": 173
+  },
+  {
+    "key": "B2W2_messages_common_0064_0174",
+    "original": "マトマのみ",
+    "translation": "茄番果",
+    "index": 174
+  },
+  {
+    "key": "B2W2_messages_common_0064_0175",
+    "original": "モコシのみ",
+    "translation": "玉黍果",
+    "index": 175
+  },
+  {
+    "key": "B2W2_messages_common_0064_0176",
+    "original": "ゴスのみ",
+    "translation": "岳竹果",
+    "index": 176
+  },
+  {
+    "key": "B2W2_messages_common_0064_0177",
+    "original": "ラブタのみ",
+    "translation": "茸丹果",
+    "index": 177
+  },
+  {
+    "key": "B2W2_messages_common_0064_0178",
+    "original": "ノメルのみ",
+    "translation": "檬柠果",
+    "index": 178
+  },
+  {
+    "key": "B2W2_messages_common_0064_0179",
+    "original": "ノワキのみ",
+    "translation": "刺角果",
+    "index": 179
+  },
+  {
+    "key": "B2W2_messages_common_0064_0180",
+    "original": "シーヤのみ",
+    "translation": "椰木果",
+    "index": 180
+  },
+  {
+    "key": "B2W2_messages_common_0064_0181",
+    "original": "カイスのみ",
+    "translation": "瓜西果",
+    "index": 181
+  },
+  {
+    "key": "B2W2_messages_common_0064_0182",
+    "original": "ドリのみ",
+    "translation": "金枕果",
+    "index": 182
+  },
+  {
+    "key": "B2W2_messages_common_0064_0183",
+    "original": "ベリブのみ",
+    "translation": "靛莓果",
+    "index": 183
+  },
+  {
+    "key": "B2W2_messages_common_0064_0184",
+    "original": "オッカのみ",
+    "translation": "巧可果",
+    "index": 184
+  },
+  {
+    "key": "B2W2_messages_common_0064_0185",
+    "original": "イトケのみ",
+    "translation": "千香果",
+    "index": 185
+  },
+  {
+    "key": "B2W2_messages_common_0064_0186",
+    "original": "ソクノのみ",
+    "translation": "烛木果",
+    "index": 186
+  },
+  {
+    "key": "B2W2_messages_common_0064_0187",
+    "original": "リンドのみ",
+    "translation": "罗子果",
+    "index": 187
+  },
+  {
+    "key": "B2W2_messages_common_0064_0188",
+    "original": "ヤチェのみ",
+    "translation": "番荔果",
+    "index": 188
+  },
+  {
+    "key": "B2W2_messages_common_0064_0189",
+    "original": "ヨプのみ",
+    "translation": "莲蒲果",
+    "index": 189
+  },
+  {
+    "key": "B2W2_messages_common_0064_0190",
+    "original": "ビアーのみ",
+    "translation": "通通果",
+    "index": 190
+  },
+  {
+    "key": "B2W2_messages_common_0064_0191",
+    "original": "シュカのみ",
+    "translation": "腰木果",
+    "index": 191
+  },
+  {
+    "key": "B2W2_messages_common_0064_0192",
+    "original": "バコウのみ",
+    "translation": "棱瓜果",
+    "index": 192
+  },
+  {
+    "key": "B2W2_messages_common_0064_0193",
+    "original": "ウタンのみ",
+    "translation": "福禄果",
+    "index": 193
+  },
+  {
+    "key": "B2W2_messages_common_0064_0194",
+    "original": "タンガのみ",
+    "translation": "扁樱果",
+    "index": 194
+  },
+  {
+    "key": "B2W2_messages_common_0064_0195",
+    "original": "ヨロギのみ",
+    "translation": "草蚕果",
+    "index": 195
+  },
+  {
+    "key": "B2W2_messages_common_0064_0196",
+    "original": "カシブのみ",
+    "translation": "佛柑果",
+    "index": 196
+  },
+  {
+    "key": "B2W2_messages_common_0064_0197",
+    "original": "ハバンのみ",
+    "translation": "莓榴果",
+    "index": 197
+  },
+  {
+    "key": "B2W2_messages_common_0064_0198",
+    "original": "ナモのみ",
+    "translation": "刺耳果",
+    "index": 198
+  },
+  {
+    "key": "B2W2_messages_common_0064_0199",
+    "original": "リリバのみ",
+    "translation": "霹霹果",
+    "index": 199
+  },
+  {
+    "key": "B2W2_messages_common_0064_0200",
+    "original": "ホズのみ",
+    "translation": "灯浆果",
+    "index": 200
+  },
+  {
+    "key": "B2W2_messages_common_0064_0201",
+    "original": "チイラのみ",
+    "translation": "枝荔果",
+    "index": 201
+  },
+  {
+    "key": "B2W2_messages_common_0064_0202",
+    "original": "リュガのみ",
+    "translation": "龙睛果",
+    "index": 202
+  },
+  {
+    "key": "B2W2_messages_common_0064_0203",
+    "original": "カムラのみ",
+    "translation": "沙鳞果",
+    "index": 203
+  },
+  {
+    "key": "B2W2_messages_common_0064_0204",
+    "original": "ヤタピのみ",
+    "translation": "龙火果",
+    "index": 204
+  },
+  {
+    "key": "B2W2_messages_common_0064_0205",
+    "original": "ズアのみ",
+    "translation": "杏仔果",
+    "index": 205
+  },
+  {
+    "key": "B2W2_messages_common_0064_0206",
+    "original": "サンのみ",
+    "translation": "兰萨果",
+    "index": 206
+  },
+  {
+    "key": "B2W2_messages_common_0064_0207",
+    "original": "スターのみ",
+    "translation": "星桃果",
+    "index": 207
+  },
+  {
+    "key": "B2W2_messages_common_0064_0208",
+    "original": "ナゾのみ",
+    "translation": "谜芝果",
+    "index": 208
+  },
+  {
+    "key": "B2W2_messages_common_0064_0209",
+    "original": "ミクルのみ",
+    "translation": "奇秘果",
+    "index": 209
+  },
+  {
+    "key": "B2W2_messages_common_0064_0210",
+    "original": "イバンのみ",
+    "translation": "释陀果",
+    "index": 210
+  },
+  {
+    "key": "B2W2_messages_common_0064_0211",
+    "original": "ジャポのみ",
+    "translation": "嘉珍果",
+    "index": 211
+  },
+  {
+    "key": "B2W2_messages_common_0064_0212",
+    "original": "レンブのみ",
+    "translation": "雾莲果",
+    "index": 212
+  },
+  {
+    "key": "B2W2_messages_common_0064_0213",
+    "original": "ひかりのこな",
+    "translation": "光粉",
+    "index": 213
+  },
+  {
+    "key": "B2W2_messages_common_0064_0214",
+    "original": "しろいハーブ",
+    "translation": "白色香草",
+    "index": 214
+  },
+  {
+    "key": "B2W2_messages_common_0064_0215",
+    "original": "きょうせいギプス",
+    "translation": "强制锻炼器",
+    "index": 215
+  },
+  {
+    "key": "B2W2_messages_common_0064_0216",
+    "original": "がくしゅうそうち",
+    "translation": "学习装置",
+    "index": 216
+  },
+  {
+    "key": "B2W2_messages_common_0064_0217",
+    "original": "せんせいのツメ",
+    "translation": "先制之爪",
+    "index": 217
+  },
+  {
+    "key": "B2W2_messages_common_0064_0218",
+    "original": "やすらぎのすず",
+    "translation": "安抚之铃",
+    "index": 218
+  },
+  {
+    "key": "B2W2_messages_common_0064_0219",
+    "original": "メンタルハーブ",
+    "translation": "心灵香草",
+    "index": 219
+  },
+  {
+    "key": "B2W2_messages_common_0064_0220",
+    "original": "こだわりハチマキ",
+    "translation": "讲究头带",
+    "index": 220
+  },
+  {
+    "key": "B2W2_messages_common_0064_0221",
+    "original": "おうじゃのしるし",
+    "translation": "王者之证",
+    "index": 221
+  },
+  {
+    "key": "B2W2_messages_common_0064_0222",
+    "original": "ぎんのこな",
+    "translation": "银粉",
+    "index": 222
+  },
+  {
+    "key": "B2W2_messages_common_0064_0223",
+    "original": "おまもりこばん",
+    "translation": "护符金币",
+    "index": 223
+  },
+  {
+    "key": "B2W2_messages_common_0064_0224",
+    "original": "きよめのおふだ",
+    "translation": "洁净之符",
+    "index": 224
+  },
+  {
+    "key": "B2W2_messages_common_0064_0225",
+    "original": "こころのしずく",
+    "translation": "心之水滴",
+    "index": 225
+  },
+  {
+    "key": "B2W2_messages_common_0064_0226",
+    "original": "しんかいのキバ",
+    "translation": "深海之牙",
+    "index": 226
+  },
+  {
+    "key": "B2W2_messages_common_0064_0227",
+    "original": "しんかいのウロコ",
+    "translation": "深海鳞片",
+    "index": 227
+  },
+  {
+    "key": "B2W2_messages_common_0064_0228",
+    "original": "けむりだま",
+    "translation": "烟雾球",
+    "index": 228
+  },
+  {
+    "key": "B2W2_messages_common_0064_0229",
+    "original": "かわらずのいし",
+    "translation": "不变之石",
+    "index": 229
+  },
+  {
+    "key": "B2W2_messages_common_0064_0230",
+    "original": "きあいのハチマキ",
+    "translation": "气势头带",
+    "index": 230
+  },
+  {
+    "key": "B2W2_messages_common_0064_0231",
+    "original": "しあわせタマゴ",
+    "translation": "幸运蛋",
+    "index": 231
+  },
+  {
+    "key": "B2W2_messages_common_0064_0232",
+    "original": "ピントレンズ",
+    "translation": "焦点镜",
+    "index": 232
+  },
+  {
+    "key": "B2W2_messages_common_0064_0233",
+    "original": "メタルコート",
+    "translation": "金属膜",
+    "index": 233
+  },
+  {
+    "key": "B2W2_messages_common_0064_0234",
+    "original": "たべのこし",
+    "translation": "吃剩的东西",
+    "index": 234
+  },
+  {
+    "key": "B2W2_messages_common_0064_0235",
+    "original": "りゅうのウロコ",
+    "translation": "龙之鳞片",
+    "index": 235
+  },
+  {
+    "key": "B2W2_messages_common_0064_0236",
+    "original": "でんきだま",
+    "translation": "电气球",
+    "index": 236
+  },
+  {
+    "key": "B2W2_messages_common_0064_0237",
+    "original": "やわらかいすな",
+    "translation": "柔软沙子",
+    "index": 237
+  },
+  {
+    "key": "B2W2_messages_common_0064_0238",
+    "original": "かたいいし",
+    "translation": "硬石头",
+    "index": 238
+  },
+  {
+    "key": "B2W2_messages_common_0064_0239",
+    "original": "きせきのタネ",
+    "translation": "奇迹种子",
+    "index": 239
+  },
+  {
+    "key": "B2W2_messages_common_0064_0240",
+    "original": "くろいメガネ",
+    "translation": "黑色眼镜",
+    "index": 240
+  },
+  {
+    "key": "B2W2_messages_common_0064_0241",
+    "original": "くろおび",
+    "translation": "黑带",
+    "index": 241
+  },
+  {
+    "key": "B2W2_messages_common_0064_0242",
+    "original": "じしゃく",
+    "translation": "磁铁",
+    "index": 242
+  },
+  {
+    "key": "B2W2_messages_common_0064_0243",
+    "original": "しんぴのしずく",
+    "translation": "神秘水滴",
+    "index": 243
+  },
+  {
+    "key": "B2W2_messages_common_0064_0244",
+    "original": "するどいくちばし",
+    "translation": "锐利鸟嘴",
+    "index": 244
+  },
+  {
+    "key": "B2W2_messages_common_0064_0245",
+    "original": "どくバリ",
+    "translation": "毒针",
+    "index": 245
+  },
+  {
+    "key": "B2W2_messages_common_0064_0246",
+    "original": "とけないこおり",
+    "translation": "不融冰",
+    "index": 246
+  },
+  {
+    "key": "B2W2_messages_common_0064_0247",
+    "original": "のろいのおふだ",
+    "translation": "咒术之符",
+    "index": 247
+  },
+  {
+    "key": "B2W2_messages_common_0064_0248",
+    "original": "まがったスプーン",
+    "translation": "弯曲的汤匙",
+    "index": 248
+  },
+  {
+    "key": "B2W2_messages_common_0064_0249",
+    "original": "もくたん",
+    "translation": "木炭",
+    "index": 249
+  },
+  {
+    "key": "B2W2_messages_common_0064_0250",
+    "original": "りゅうのキバ",
+    "translation": "龙之牙",
+    "index": 250
+  },
+  {
+    "key": "B2W2_messages_common_0064_0251",
+    "original": "シルクのスカーフ",
+    "translation": "丝绸围巾",
+    "index": 251
+  },
+  {
+    "key": "B2W2_messages_common_0064_0252",
+    "original": "アップグレード",
+    "translation": "升级数据",
+    "index": 252
+  },
+  {
+    "key": "B2W2_messages_common_0064_0253",
+    "original": "かいがらのすず",
+    "translation": "贝壳之铃",
+    "index": 253
+  },
+  {
+    "key": "B2W2_messages_common_0064_0254",
+    "original": "うしおのおこう",
+    "translation": "海潮薰香",
+    "index": 254
+  },
+  {
+    "key": "B2W2_messages_common_0064_0255",
+    "original": "のんきのおこう",
+    "translation": "悠闲薰香",
+    "index": 255
+  },
+  {
+    "key": "B2W2_messages_common_0064_0256",
+    "original": "ラッキーパンチ",
+    "translation": "吉利拳",
+    "index": 256
+  },
+  {
+    "key": "B2W2_messages_common_0064_0257",
+    "original": "メタルパウダー",
+    "translation": "金属粉",
+    "index": 257
+  },
+  {
+    "key": "B2W2_messages_common_0064_0258",
+    "original": "ふといホネ",
+    "translation": "粗骨头",
+    "index": 258
+  },
+  {
+    "key": "B2W2_messages_common_0064_0259",
+    "original": "ながねぎ",
+    "translation": "大葱",
+    "index": 259
+  },
+  {
+    "key": "B2W2_messages_common_0064_0260",
+    "original": "あかいバンダナ",
+    "translation": "红色头巾",
+    "index": 260
+  },
+  {
+    "key": "B2W2_messages_common_0064_0261",
+    "original": "あおいバンダナ",
+    "translation": "蓝色头巾",
+    "index": 261
+  },
+  {
+    "key": "B2W2_messages_common_0064_0262",
+    "original": "ピンクのバンダナ",
+    "translation": "粉红头巾",
+    "index": 262
+  },
+  {
+    "key": "B2W2_messages_common_0064_0263",
+    "original": "みどりのバンダナ",
+    "translation": "绿色头巾",
+    "index": 263
+  },
+  {
+    "key": "B2W2_messages_common_0064_0264",
+    "original": "きいろのバンダナ",
+    "translation": "黄色头巾",
+    "index": 264
+  },
+  {
+    "key": "B2W2_messages_common_0064_0265",
+    "original": "こうかくレンズ",
+    "translation": "广角镜",
+    "index": 265
+  },
+  {
+    "key": "B2W2_messages_common_0064_0266",
+    "original": "ちからのハチマキ",
+    "translation": "力量头带",
+    "index": 266
+  },
+  {
+    "key": "B2W2_messages_common_0064_0267",
+    "original": "ものしりメガネ",
+    "translation": "博识眼镜",
+    "index": 267
+  },
+  {
+    "key": "B2W2_messages_common_0064_0268",
+    "original": "たつじんのおび",
+    "translation": "达人带",
+    "index": 268
+  },
+  {
+    "key": "B2W2_messages_common_0064_0269",
+    "original": "ひかりのねんど",
+    "translation": "光之黏土",
+    "index": 269
+  },
+  {
+    "key": "B2W2_messages_common_0064_0270",
+    "original": "いのちのたま",
+    "translation": "生命宝珠",
+    "index": 270
+  },
+  {
+    "key": "B2W2_messages_common_0064_0271",
+    "original": "パワフルハーブ",
+    "translation": "强力香草",
+    "index": 271
+  },
+  {
+    "key": "B2W2_messages_common_0064_0272",
+    "original": "どくどくだま",
+    "translation": "剧毒宝珠",
+    "index": 272
+  },
+  {
+    "key": "B2W2_messages_common_0064_0273",
+    "original": "かえんだま",
+    "translation": "火焰宝珠",
+    "index": 273
+  },
+  {
+    "key": "B2W2_messages_common_0064_0274",
+    "original": "スピードパウダー",
+    "translation": "速度粉",
+    "index": 274
+  },
+  {
+    "key": "B2W2_messages_common_0064_0275",
+    "original": "きあいのタスキ",
+    "translation": "气势披带",
+    "index": 275
+  },
+  {
+    "key": "B2W2_messages_common_0064_0276",
+    "original": "フォーカスレンズ",
+    "translation": "对焦镜",
+    "index": 276
+  },
+  {
+    "key": "B2W2_messages_common_0064_0277",
+    "original": "メトロノーム",
+    "translation": "节拍器",
+    "index": 277
+  },
+  {
+    "key": "B2W2_messages_common_0064_0278",
+    "original": "くろいてっきゅう",
+    "translation": "黑色铁球",
+    "index": 278
+  },
+  {
+    "key": "B2W2_messages_common_0064_0279",
+    "original": "こうこうのしっぽ",
+    "translation": "后攻之尾",
+    "index": 279
+  },
+  {
+    "key": "B2W2_messages_common_0064_0280",
+    "original": "あかいいと",
+    "translation": "红线",
+    "index": 280
+  },
+  {
+    "key": "B2W2_messages_common_0064_0281",
+    "original": "くろいヘドロ",
+    "translation": "黑色污泥",
+    "index": 281
+  },
+  {
+    "key": "B2W2_messages_common_0064_0282",
+    "original": "つめたいいわ",
+    "translation": "冰冷岩石",
+    "index": 282
+  },
+  {
+    "key": "B2W2_messages_common_0064_0283",
+    "original": "さらさらいわ",
+    "translation": "沙沙岩石",
+    "index": 283
+  },
+  {
+    "key": "B2W2_messages_common_0064_0284",
+    "original": "あついいわ",
+    "translation": "炽热岩石",
+    "index": 284
+  },
+  {
+    "key": "B2W2_messages_common_0064_0285",
+    "original": "しめったいわ",
+    "translation": "潮湿岩石",
+    "index": 285
+  },
+  {
+    "key": "B2W2_messages_common_0064_0286",
+    "original": "ねばりのかぎづめ",
+    "translation": "紧缠钩爪",
+    "index": 286
+  },
+  {
+    "key": "B2W2_messages_common_0064_0287",
+    "original": "こだわりスカーフ",
+    "translation": "讲究围巾",
+    "index": 287
+  },
+  {
+    "key": "B2W2_messages_common_0064_0288",
+    "original": "くっつきバリ",
+    "translation": "附着针",
+    "index": 288
+  },
+  {
+    "key": "B2W2_messages_common_0064_0289",
+    "original": "パワーリスト",
+    "translation": "力量护腕",
+    "index": 289
+  },
+  {
+    "key": "B2W2_messages_common_0064_0290",
+    "original": "パワーベルト",
+    "translation": "力量腰带",
+    "index": 290
+  },
+  {
+    "key": "B2W2_messages_common_0064_0291",
+    "original": "パワーレンズ",
+    "translation": "力量镜",
+    "index": 291
+  },
+  {
+    "key": "B2W2_messages_common_0064_0292",
+    "original": "パワーバンド",
+    "translation": "力量束带",
+    "index": 292
+  },
+  {
+    "key": "B2W2_messages_common_0064_0293",
+    "original": "パワーアンクル",
+    "translation": "力量护踝",
+    "index": 293
+  },
+  {
+    "key": "B2W2_messages_common_0064_0294",
+    "original": "パワーウエイト",
+    "translation": "力量负重",
+    "index": 294
+  },
+  {
+    "key": "B2W2_messages_common_0064_0295",
+    "original": "きれいなぬけがら",
+    "translation": "美丽空壳",
+    "index": 295
+  },
+  {
+    "key": "B2W2_messages_common_0064_0296",
+    "original": "おおきなねっこ",
+    "translation": "大根茎",
+    "index": 296
+  },
+  {
+    "key": "B2W2_messages_common_0064_0297",
+    "original": "こだわりメガネ",
+    "translation": "讲究眼镜",
+    "index": 297
+  },
+  {
+    "key": "B2W2_messages_common_0064_0298",
+    "original": "ひのたまプレート",
+    "translation": "火球石板",
+    "index": 298
+  },
+  {
+    "key": "B2W2_messages_common_0064_0299",
+    "original": "しずくプレート",
+    "translation": "水滴石板",
+    "index": 299
+  },
+  {
+    "key": "B2W2_messages_common_0064_0300",
+    "original": "いかずちプレート",
+    "translation": "雷电石板",
+    "index": 300
+  },
+  {
+    "key": "B2W2_messages_common_0064_0301",
+    "original": "みどりのプレート",
+    "translation": "碧绿石板",
+    "index": 301
+  },
+  {
+    "key": "B2W2_messages_common_0064_0302",
+    "original": "つららのプレート",
+    "translation": "冰柱石板",
+    "index": 302
+  },
+  {
+    "key": "B2W2_messages_common_0064_0303",
+    "original": "こぶしのプレート",
+    "translation": "拳头石板",
+    "index": 303
+  },
+  {
+    "key": "B2W2_messages_common_0064_0304",
+    "original": "もうどくプレート",
+    "translation": "剧毒石板",
+    "index": 304
+  },
+  {
+    "key": "B2W2_messages_common_0064_0305",
+    "original": "だいちのプレート",
+    "translation": "大地石板",
+    "index": 305
+  },
+  {
+    "key": "B2W2_messages_common_0064_0306",
+    "original": "あおぞらプレート",
+    "translation": "蓝天石板",
+    "index": 306
+  },
+  {
+    "key": "B2W2_messages_common_0064_0307",
+    "original": "ふしぎのプレート",
+    "translation": "神奇石板",
+    "index": 307
+  },
+  {
+    "key": "B2W2_messages_common_0064_0308",
+    "original": "たまむしプレート",
+    "translation": "玉虫石板",
+    "index": 308
+  },
+  {
+    "key": "B2W2_messages_common_0064_0309",
+    "original": "がんせきプレート",
+    "translation": "岩石石板",
+    "index": 309
+  },
+  {
+    "key": "B2W2_messages_common_0064_0310",
+    "original": "もののけプレート",
+    "translation": "妖怪石板",
+    "index": 310
+  },
+  {
+    "key": "B2W2_messages_common_0064_0311",
+    "original": "りゅうのプレート",
+    "translation": "龙之石板",
+    "index": 311
+  },
+  {
+    "key": "B2W2_messages_common_0064_0312",
+    "original": "こわもてプレート",
+    "translation": "恶颜石板",
+    "index": 312
+  },
+  {
+    "key": "B2W2_messages_common_0064_0313",
+    "original": "こうてつプレート",
+    "translation": "钢铁石板",
+    "index": 313
+  },
+  {
+    "key": "B2W2_messages_common_0064_0314",
+    "original": "あやしいおこう",
+    "translation": "奇异薰香",
+    "index": 314
+  },
+  {
+    "key": "B2W2_messages_common_0064_0315",
+    "original": "がんせきおこう",
+    "translation": "岩石薰香",
+    "index": 315
+  },
+  {
+    "key": "B2W2_messages_common_0064_0316",
+    "original": "まんぷくおこう",
+    "translation": "饱腹薰香",
+    "index": 316
+  },
+  {
+    "key": "B2W2_messages_common_0064_0317",
+    "original": "さざなみのおこう",
+    "translation": "涟漪薰香",
+    "index": 317
+  },
+  {
+    "key": "B2W2_messages_common_0064_0318",
+    "original": "おはなのおこう",
+    "translation": "花朵薰香",
+    "index": 318
+  },
+  {
+    "key": "B2W2_messages_common_0064_0319",
+    "original": "こううんのおこう",
+    "translation": "幸运薰香",
+    "index": 319
+  },
+  {
+    "key": "B2W2_messages_common_0064_0320",
+    "original": "きよめのおこう",
+    "translation": "洁净薰香",
+    "index": 320
+  },
+  {
+    "key": "B2W2_messages_common_0064_0321",
+    "original": "プロテクター",
+    "translation": "护具",
+    "index": 321
+  },
+  {
+    "key": "B2W2_messages_common_0064_0322",
+    "original": "エレキブースター",
+    "translation": "电力增幅器",
+    "index": 322
+  },
+  {
+    "key": "B2W2_messages_common_0064_0323",
+    "original": "マグマブースター",
+    "translation": "熔岩增幅器",
+    "index": 323
+  },
+  {
+    "key": "B2W2_messages_common_0064_0324",
+    "original": "あやしいパッチ",
+    "translation": "可疑补丁",
+    "index": 324
+  },
+  {
+    "key": "B2W2_messages_common_0064_0325",
+    "original": "れいかいのぬの",
+    "translation": "灵界之布",
+    "index": 325
+  },
+  {
+    "key": "B2W2_messages_common_0064_0326",
+    "original": "するどいツメ",
+    "translation": "锐利之爪",
+    "index": 326
+  },
+  {
+    "key": "B2W2_messages_common_0064_0327",
+    "original": "するどいキバ",
+    "translation": "锐利之牙",
+    "index": 327
+  },
+  {
+    "key": "B2W2_messages_common_0064_0328",
+    "original": "わざマシン０１",
+    "translation": "招式学习器０１",
+    "index": 328
+  },
+  {
+    "key": "B2W2_messages_common_0064_0329",
+    "original": "わざマシン０２",
+    "translation": "招式学习器０２",
+    "index": 329
+  },
+  {
+    "key": "B2W2_messages_common_0064_0330",
+    "original": "わざマシン０３",
+    "translation": "招式学习器０３",
+    "index": 330
+  },
+  {
+    "key": "B2W2_messages_common_0064_0331",
+    "original": "わざマシン０４",
+    "translation": "招式学习器０４",
+    "index": 331
+  },
+  {
+    "key": "B2W2_messages_common_0064_0332",
+    "original": "わざマシン０５",
+    "translation": "招式学习器０５",
+    "index": 332
+  },
+  {
+    "key": "B2W2_messages_common_0064_0333",
+    "original": "わざマシン０６",
+    "translation": "招式学习器０６",
+    "index": 333
+  },
+  {
+    "key": "B2W2_messages_common_0064_0334",
+    "original": "わざマシン０７",
+    "translation": "招式学习器０７",
+    "index": 334
+  },
+  {
+    "key": "B2W2_messages_common_0064_0335",
+    "original": "わざマシン０８",
+    "translation": "招式学习器０８",
+    "index": 335
+  },
+  {
+    "key": "B2W2_messages_common_0064_0336",
+    "original": "わざマシン０９",
+    "translation": "招式学习器０９",
+    "index": 336
+  },
+  {
+    "key": "B2W2_messages_common_0064_0337",
+    "original": "わざマシン１０",
+    "translation": "招式学习器１０",
+    "index": 337
+  },
+  {
+    "key": "B2W2_messages_common_0064_0338",
+    "original": "わざマシン１１",
+    "translation": "招式学习器１１",
+    "index": 338
+  },
+  {
+    "key": "B2W2_messages_common_0064_0339",
+    "original": "わざマシン１２",
+    "translation": "招式学习器１２",
+    "index": 339
+  },
+  {
+    "key": "B2W2_messages_common_0064_0340",
+    "original": "わざマシン１３",
+    "translation": "招式学习器１３",
+    "index": 340
+  },
+  {
+    "key": "B2W2_messages_common_0064_0341",
+    "original": "わざマシン１４",
+    "translation": "招式学习器１４",
+    "index": 341
+  },
+  {
+    "key": "B2W2_messages_common_0064_0342",
+    "original": "わざマシン１５",
+    "translation": "招式学习器１５",
+    "index": 342
+  },
+  {
+    "key": "B2W2_messages_common_0064_0343",
+    "original": "わざマシン１６",
+    "translation": "招式学习器１６",
+    "index": 343
+  },
+  {
+    "key": "B2W2_messages_common_0064_0344",
+    "original": "わざマシン１７",
+    "translation": "招式学习器１７",
+    "index": 344
+  },
+  {
+    "key": "B2W2_messages_common_0064_0345",
+    "original": "わざマシン１８",
+    "translation": "招式学习器１８",
+    "index": 345
+  },
+  {
+    "key": "B2W2_messages_common_0064_0346",
+    "original": "わざマシン１９",
+    "translation": "招式学习器１９",
+    "index": 346
+  },
+  {
+    "key": "B2W2_messages_common_0064_0347",
+    "original": "わざマシン２０",
+    "translation": "招式学习器２０",
+    "index": 347
+  },
+  {
+    "key": "B2W2_messages_common_0064_0348",
+    "original": "わざマシン２１",
+    "translation": "招式学习器２１",
+    "index": 348
+  },
+  {
+    "key": "B2W2_messages_common_0064_0349",
+    "original": "わざマシン２２",
+    "translation": "招式学习器２２",
+    "index": 349
+  },
+  {
+    "key": "B2W2_messages_common_0064_0350",
+    "original": "わざマシン２３",
+    "translation": "招式学习器２３",
+    "index": 350
+  },
+  {
+    "key": "B2W2_messages_common_0064_0351",
+    "original": "わざマシン２４",
+    "translation": "招式学习器２４",
+    "index": 351
+  },
+  {
+    "key": "B2W2_messages_common_0064_0352",
+    "original": "わざマシン２５",
+    "translation": "招式学习器２５",
+    "index": 352
+  },
+  {
+    "key": "B2W2_messages_common_0064_0353",
+    "original": "わざマシン２６",
+    "translation": "招式学习器２６",
+    "index": 353
+  },
+  {
+    "key": "B2W2_messages_common_0064_0354",
+    "original": "わざマシン２７",
+    "translation": "招式学习器２７",
+    "index": 354
+  },
+  {
+    "key": "B2W2_messages_common_0064_0355",
+    "original": "わざマシン２８",
+    "translation": "招式学习器２８",
+    "index": 355
+  },
+  {
+    "key": "B2W2_messages_common_0064_0356",
+    "original": "わざマシン２９",
+    "translation": "招式学习器２９",
+    "index": 356
+  },
+  {
+    "key": "B2W2_messages_common_0064_0357",
+    "original": "わざマシン３０",
+    "translation": "招式学习器３０",
+    "index": 357
+  },
+  {
+    "key": "B2W2_messages_common_0064_0358",
+    "original": "わざマシン３１",
+    "translation": "招式学习器３１",
+    "index": 358
+  },
+  {
+    "key": "B2W2_messages_common_0064_0359",
+    "original": "わざマシン３２",
+    "translation": "招式学习器３２",
+    "index": 359
+  },
+  {
+    "key": "B2W2_messages_common_0064_0360",
+    "original": "わざマシン３３",
+    "translation": "招式学习器３３",
+    "index": 360
+  },
+  {
+    "key": "B2W2_messages_common_0064_0361",
+    "original": "わざマシン３４",
+    "translation": "招式学习器３４",
+    "index": 361
+  },
+  {
+    "key": "B2W2_messages_common_0064_0362",
+    "original": "わざマシン３５",
+    "translation": "招式学习器３５",
+    "index": 362
+  },
+  {
+    "key": "B2W2_messages_common_0064_0363",
+    "original": "わざマシン３６",
+    "translation": "招式学习器３６",
+    "index": 363
+  },
+  {
+    "key": "B2W2_messages_common_0064_0364",
+    "original": "わざマシン３７",
+    "translation": "招式学习器３７",
+    "index": 364
+  },
+  {
+    "key": "B2W2_messages_common_0064_0365",
+    "original": "わざマシン３８",
+    "translation": "招式学习器３８",
+    "index": 365
+  },
+  {
+    "key": "B2W2_messages_common_0064_0366",
+    "original": "わざマシン３９",
+    "translation": "招式学习器３９",
+    "index": 366
+  },
+  {
+    "key": "B2W2_messages_common_0064_0367",
+    "original": "わざマシン４０",
+    "translation": "招式学习器４０",
+    "index": 367
+  },
+  {
+    "key": "B2W2_messages_common_0064_0368",
+    "original": "わざマシン４１",
+    "translation": "招式学习器４１",
+    "index": 368
+  },
+  {
+    "key": "B2W2_messages_common_0064_0369",
+    "original": "わざマシン４２",
+    "translation": "招式学习器４２",
+    "index": 369
+  },
+  {
+    "key": "B2W2_messages_common_0064_0370",
+    "original": "わざマシン４３",
+    "translation": "招式学习器４３",
+    "index": 370
+  },
+  {
+    "key": "B2W2_messages_common_0064_0371",
+    "original": "わざマシン４４",
+    "translation": "招式学习器４４",
+    "index": 371
+  },
+  {
+    "key": "B2W2_messages_common_0064_0372",
+    "original": "わざマシン４５",
+    "translation": "招式学习器４５",
+    "index": 372
+  },
+  {
+    "key": "B2W2_messages_common_0064_0373",
+    "original": "わざマシン４６",
+    "translation": "招式学习器４６",
+    "index": 373
+  },
+  {
+    "key": "B2W2_messages_common_0064_0374",
+    "original": "わざマシン４７",
+    "translation": "招式学习器４７",
+    "index": 374
+  },
+  {
+    "key": "B2W2_messages_common_0064_0375",
+    "original": "わざマシン４８",
+    "translation": "招式学习器４８",
+    "index": 375
+  },
+  {
+    "key": "B2W2_messages_common_0064_0376",
+    "original": "わざマシン４９",
+    "translation": "招式学习器４９",
+    "index": 376
+  },
+  {
+    "key": "B2W2_messages_common_0064_0377",
+    "original": "わざマシン５０",
+    "translation": "招式学习器５０",
+    "index": 377
+  },
+  {
+    "key": "B2W2_messages_common_0064_0378",
+    "original": "わざマシン５１",
+    "translation": "招式学习器５１",
+    "index": 378
+  },
+  {
+    "key": "B2W2_messages_common_0064_0379",
+    "original": "わざマシン５２",
+    "translation": "招式学习器５２",
+    "index": 379
+  },
+  {
+    "key": "B2W2_messages_common_0064_0380",
+    "original": "わざマシン５３",
+    "translation": "招式学习器５３",
+    "index": 380
+  },
+  {
+    "key": "B2W2_messages_common_0064_0381",
+    "original": "わざマシン５４",
+    "translation": "招式学习器５４",
+    "index": 381
+  },
+  {
+    "key": "B2W2_messages_common_0064_0382",
+    "original": "わざマシン５５",
+    "translation": "招式学习器５５",
+    "index": 382
+  },
+  {
+    "key": "B2W2_messages_common_0064_0383",
+    "original": "わざマシン５６",
+    "translation": "招式学习器５６",
+    "index": 383
+  },
+  {
+    "key": "B2W2_messages_common_0064_0384",
+    "original": "わざマシン５７",
+    "translation": "招式学习器５７",
+    "index": 384
+  },
+  {
+    "key": "B2W2_messages_common_0064_0385",
+    "original": "わざマシン５８",
+    "translation": "招式学习器５８",
+    "index": 385
+  },
+  {
+    "key": "B2W2_messages_common_0064_0386",
+    "original": "わざマシン５９",
+    "translation": "招式学习器５９",
+    "index": 386
+  },
+  {
+    "key": "B2W2_messages_common_0064_0387",
+    "original": "わざマシン６０",
+    "translation": "招式学习器６０",
+    "index": 387
+  },
+  {
+    "key": "B2W2_messages_common_0064_0388",
+    "original": "わざマシン６１",
+    "translation": "招式学习器６１",
+    "index": 388
+  },
+  {
+    "key": "B2W2_messages_common_0064_0389",
+    "original": "わざマシン６２",
+    "translation": "招式学习器６２",
+    "index": 389
+  },
+  {
+    "key": "B2W2_messages_common_0064_0390",
+    "original": "わざマシン６３",
+    "translation": "招式学习器６３",
+    "index": 390
+  },
+  {
+    "key": "B2W2_messages_common_0064_0391",
+    "original": "わざマシン６４",
+    "translation": "招式学习器６４",
+    "index": 391
+  },
+  {
+    "key": "B2W2_messages_common_0064_0392",
+    "original": "わざマシン６５",
+    "translation": "招式学习器６５",
+    "index": 392
+  },
+  {
+    "key": "B2W2_messages_common_0064_0393",
+    "original": "わざマシン６６",
+    "translation": "招式学习器６６",
+    "index": 393
+  },
+  {
+    "key": "B2W2_messages_common_0064_0394",
+    "original": "わざマシン６７",
+    "translation": "招式学习器６７",
+    "index": 394
+  },
+  {
+    "key": "B2W2_messages_common_0064_0395",
+    "original": "わざマシン６８",
+    "translation": "招式学习器６８",
+    "index": 395
+  },
+  {
+    "key": "B2W2_messages_common_0064_0396",
+    "original": "わざマシン６９",
+    "translation": "招式学习器６９",
+    "index": 396
+  },
+  {
+    "key": "B2W2_messages_common_0064_0397",
+    "original": "わざマシン７０",
+    "translation": "招式学习器７０",
+    "index": 397
+  },
+  {
+    "key": "B2W2_messages_common_0064_0398",
+    "original": "わざマシン７１",
+    "translation": "招式学习器７１",
+    "index": 398
+  },
+  {
+    "key": "B2W2_messages_common_0064_0399",
+    "original": "わざマシン７２",
+    "translation": "招式学习器７２",
+    "index": 399
+  },
+  {
+    "key": "B2W2_messages_common_0064_0400",
+    "original": "わざマシン７３",
+    "translation": "招式学习器７３",
+    "index": 400
+  },
+  {
+    "key": "B2W2_messages_common_0064_0401",
+    "original": "わざマシン７４",
+    "translation": "招式学习器７４",
+    "index": 401
+  },
+  {
+    "key": "B2W2_messages_common_0064_0402",
+    "original": "わざマシン７５",
+    "translation": "招式学习器７５",
+    "index": 402
+  },
+  {
+    "key": "B2W2_messages_common_0064_0403",
+    "original": "わざマシン７６",
+    "translation": "招式学习器７６",
+    "index": 403
+  },
+  {
+    "key": "B2W2_messages_common_0064_0404",
+    "original": "わざマシン７７",
+    "translation": "招式学习器７７",
+    "index": 404
+  },
+  {
+    "key": "B2W2_messages_common_0064_0405",
+    "original": "わざマシン７８",
+    "translation": "招式学习器７８",
+    "index": 405
+  },
+  {
+    "key": "B2W2_messages_common_0064_0406",
+    "original": "わざマシン７９",
+    "translation": "招式学习器７９",
+    "index": 406
+  },
+  {
+    "key": "B2W2_messages_common_0064_0407",
+    "original": "わざマシン８０",
+    "translation": "招式学习器８０",
+    "index": 407
+  },
+  {
+    "key": "B2W2_messages_common_0064_0408",
+    "original": "わざマシン８１",
+    "translation": "招式学习器８１",
+    "index": 408
+  },
+  {
+    "key": "B2W2_messages_common_0064_0409",
+    "original": "わざマシン８２",
+    "translation": "招式学习器８２",
+    "index": 409
+  },
+  {
+    "key": "B2W2_messages_common_0064_0410",
+    "original": "わざマシン８３",
+    "translation": "招式学习器８３",
+    "index": 410
+  },
+  {
+    "key": "B2W2_messages_common_0064_0411",
+    "original": "わざマシン８４",
+    "translation": "招式学习器８４",
+    "index": 411
+  },
+  {
+    "key": "B2W2_messages_common_0064_0412",
+    "original": "わざマシン８５",
+    "translation": "招式学习器８５",
+    "index": 412
+  },
+  {
+    "key": "B2W2_messages_common_0064_0413",
+    "original": "わざマシン８６",
+    "translation": "招式学习器８６",
+    "index": 413
+  },
+  {
+    "key": "B2W2_messages_common_0064_0414",
+    "original": "わざマシン８７",
+    "translation": "招式学习器８７",
+    "index": 414
+  },
+  {
+    "key": "B2W2_messages_common_0064_0415",
+    "original": "わざマシン８８",
+    "translation": "招式学习器８８",
+    "index": 415
+  },
+  {
+    "key": "B2W2_messages_common_0064_0416",
+    "original": "わざマシン８９",
+    "translation": "招式学习器８９",
+    "index": 416
+  },
+  {
+    "key": "B2W2_messages_common_0064_0417",
+    "original": "わざマシン９０",
+    "translation": "招式学习器９０",
+    "index": 417
+  },
+  {
+    "key": "B2W2_messages_common_0064_0418",
+    "original": "わざマシン９１",
+    "translation": "招式学习器９１",
+    "index": 418
+  },
+  {
+    "key": "B2W2_messages_common_0064_0419",
+    "original": "わざマシン９２",
+    "translation": "招式学习器９２",
+    "index": 419
+  },
+  {
+    "key": "B2W2_messages_common_0064_0420",
+    "original": "ひでんマシン０１",
+    "translation": "秘传学习器０１",
+    "index": 420
+  },
+  {
+    "key": "B2W2_messages_common_0064_0421",
+    "original": "ひでんマシン０２",
+    "translation": "秘传学习器０２",
+    "index": 421
+  },
+  {
+    "key": "B2W2_messages_common_0064_0422",
+    "original": "ひでんマシン０３",
+    "translation": "秘传学习器０３",
+    "index": 422
+  },
+  {
+    "key": "B2W2_messages_common_0064_0423",
+    "original": "ひでんマシン０４",
+    "translation": "秘传学习器０４",
+    "index": 423
+  },
+  {
+    "key": "B2W2_messages_common_0064_0424",
+    "original": "ひでんマシン０５",
+    "translation": "秘传学习器０５",
+    "index": 424
+  },
+  {
+    "key": "B2W2_messages_common_0064_0425",
+    "original": "ひでんマシン０６",
+    "translation": "秘传学习器０６",
+    "index": 425
+  },
+  {
+    "key": "B2W2_messages_common_0064_0426",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 426
+  },
+  {
+    "key": "B2W2_messages_common_0064_0427",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 427
+  },
+  {
+    "key": "B2W2_messages_common_0064_0428",
+    "original": "たんけんセット",
+    "translation": "探险套装",
+    "index": 428
+  },
+  {
+    "key": "B2W2_messages_common_0064_0429",
+    "original": "たからぶくろ",
+    "translation": "宝物袋",
+    "index": 429
+  },
+  {
+    "key": "B2W2_messages_common_0064_0430",
+    "original": "ルールブック",
+    "translation": "规则书",
+    "index": 430
+  },
+  {
+    "key": "B2W2_messages_common_0064_0431",
+    "original": "ポケトレ",
+    "translation": "宝可追踪",
+    "index": 431
+  },
+  {
+    "key": "B2W2_messages_common_0064_0432",
+    "original": "ポイントカード",
+    "translation": "点数卡",
+    "index": 432
+  },
+  {
+    "key": "B2W2_messages_common_0064_0433",
+    "original": "ぼうけんノート",
+    "translation": "冒险笔记",
+    "index": 433
+  },
+  {
+    "key": "B2W2_messages_common_0064_0434",
+    "original": "シールいれ",
+    "translation": "贴纸盒",
+    "index": 434
+  },
+  {
+    "key": "B2W2_messages_common_0064_0435",
+    "original": "アクセサリーいれ",
+    "translation": "饰品盒",
+    "index": 435
+  },
+  {
+    "key": "B2W2_messages_common_0064_0436",
+    "original": "シールぶくろ",
+    "translation": "贴纸袋",
+    "index": 436
+  },
+  {
+    "key": "B2W2_messages_common_0064_0437",
+    "original": "ともだちてちょう",
+    "translation": "朋友手册",
+    "index": 437
+  },
+  {
+    "key": "B2W2_messages_common_0064_0438",
+    "original": "はつでんしょキー",
+    "translation": "发电厂钥匙",
+    "index": 438
+  },
+  {
+    "key": "B2W2_messages_common_0064_0439",
+    "original": "こだいのおまもり",
+    "translation": "古代护符",
+    "index": 439
+  },
+  {
+    "key": "B2W2_messages_common_0064_0440",
+    "original": "ギンガだんのカギ",
+    "translation": "银河队钥匙",
+    "index": 440
+  },
+  {
+    "key": "B2W2_messages_common_0064_0441",
+    "original": "あかいくさり",
+    "translation": "红色锁链",
+    "index": 441
+  },
+  {
+    "key": "B2W2_messages_common_0064_0442",
+    "original": "タウンマップ",
+    "translation": "城镇地图",
+    "index": 442
+  },
+  {
+    "key": "B2W2_messages_common_0064_0443",
+    "original": "バトルサーチャー",
+    "translation": "对战搜寻器",
+    "index": 443
+  },
+  {
+    "key": "B2W2_messages_common_0064_0444",
+    "original": "コインケース",
+    "translation": "代币盒",
+    "index": 444
+  },
+  {
+    "key": "B2W2_messages_common_0064_0445",
+    "original": "ボロのつりざお",
+    "translation": "破旧钓竿",
+    "index": 445
+  },
+  {
+    "key": "B2W2_messages_common_0064_0446",
+    "original": "いいつりざお",
+    "translation": "好钓竿",
+    "index": 446
+  },
+  {
+    "key": "B2W2_messages_common_0064_0447",
+    "original": "すごいつりざお",
+    "translation": "厉害钓竿",
+    "index": 447
+  },
+  {
+    "key": "B2W2_messages_common_0064_0448",
+    "original": "コダックじょうろ",
+    "translation": "可达鸭喷壶",
+    "index": 448
+  },
+  {
+    "key": "B2W2_messages_common_0064_0449",
+    "original": "ポフィンケース",
+    "translation": "宝芬盒",
+    "index": 449
+  },
+  {
+    "key": "B2W2_messages_common_0064_0450",
+    "original": "じてんしゃ",
+    "translation": "自行车",
+    "index": 450
+  },
+  {
+    "key": "B2W2_messages_common_0064_0451",
+    "original": "ルームキー",
+    "translation": "房间钥匙",
+    "index": 451
+  },
+  {
+    "key": "B2W2_messages_common_0064_0452",
+    "original": "オーキドのてがみ",
+    "translation": "大木的信",
+    "index": 452
+  },
+  {
+    "key": "B2W2_messages_common_0064_0453",
+    "original": "みかづきのはね",
+    "translation": "新月之羽",
+    "index": 453
+  },
+  {
+    "key": "B2W2_messages_common_0064_0454",
+    "original": "メンバーズカード",
+    "translation": "会员卡",
+    "index": 454
+  },
+  {
+    "key": "B2W2_messages_common_0064_0455",
+    "original": "てんかいのふえ",
+    "translation": "天界之笛",
+    "index": 455
+  },
+  {
+    "key": "B2W2_messages_common_0064_0456",
+    "original": "ふねのチケット",
+    "translation": "船票",
+    "index": 456
+  },
+  {
+    "key": "B2W2_messages_common_0064_0457",
+    "original": "コンテストパス",
+    "translation": "华丽大赛参加证",
+    "index": 457
+  },
+  {
+    "key": "B2W2_messages_common_0064_0458",
+    "original": "かざんのおきいし",
+    "translation": "火山镇石",
+    "index": 458
+  },
+  {
+    "key": "B2W2_messages_common_0064_0459",
+    "original": "おとどけもの",
+    "translation": "包裹",
+    "index": 459
+  },
+  {
+    "key": "B2W2_messages_common_0064_0460",
+    "original": "ひきかえけん１",
+    "translation": "兑换券１",
+    "index": 460
+  },
+  {
+    "key": "B2W2_messages_common_0064_0461",
+    "original": "ひきかえけん２",
+    "translation": "兑换券２",
+    "index": 461
+  },
+  {
+    "key": "B2W2_messages_common_0064_0462",
+    "original": "ひきかえけん３",
+    "translation": "兑换券３",
+    "index": 462
+  },
+  {
+    "key": "B2W2_messages_common_0064_0463",
+    "original": "そうこのカギ",
+    "translation": "仓库钥匙",
+    "index": 463
+  },
+  {
+    "key": "B2W2_messages_common_0064_0464",
+    "original": "ひでんのくすり",
+    "translation": "秘传之药",
+    "index": 464
+  },
+  {
+    "key": "B2W2_messages_common_0064_0465",
+    "original": "バトルレコーダー",
+    "translation": "对战记录器",
+    "index": 465
+  },
+  {
+    "key": "B2W2_messages_common_0064_0466",
+    "original": "グラシデアのはな",
+    "translation": "葛拉西蒂亚花",
+    "index": 466
+  },
+  {
+    "key": "B2W2_messages_common_0064_0467",
+    "original": "ひみつのカギ",
+    "translation": "秘密钥匙",
+    "index": 467
+  },
+  {
+    "key": "B2W2_messages_common_0064_0468",
+    "original": "ぼんぐりケース",
+    "translation": "球果盒",
+    "index": 468
+  },
+  {
+    "key": "B2W2_messages_common_0064_0469",
+    "original": "アンノーンノート",
+    "translation": "未知图腾笔记",
+    "index": 469
+  },
+  {
+    "key": "B2W2_messages_common_0064_0470",
+    "original": "きのみプランター",
+    "translation": "树果种植盆",
+    "index": 470
+  },
+  {
+    "key": "B2W2_messages_common_0064_0471",
+    "original": "ダウジングマシン",
+    "translation": "探宝器",
+    "index": 471
+  },
+  {
+    "key": "B2W2_messages_common_0064_0472",
+    "original": "ブルーカード",
+    "translation": "蓝卡",
+    "index": 472
+  },
+  {
+    "key": "B2W2_messages_common_0064_0473",
+    "original": "おいしいシッポ",
+    "translation": "美味尾巴",
+    "index": 473
+  },
+  {
+    "key": "B2W2_messages_common_0064_0474",
+    "original": "とうめいなスズ",
+    "translation": "透明铃铛",
+    "index": 474
+  },
+  {
+    "key": "B2W2_messages_common_0064_0475",
+    "original": "カードキー",
+    "translation": "钥匙卡",
+    "index": 475
+  },
+  {
+    "key": "B2W2_messages_common_0064_0476",
+    "original": "ちかのかぎ",
+    "translation": "地下钥匙",
+    "index": 476
+  },
+  {
+    "key": "B2W2_messages_common_0064_0477",
+    "original": "ゼニガメじょうろ",
+    "translation": "杰尼龟喷壶",
+    "index": 477
+  },
+  {
+    "key": "B2W2_messages_common_0064_0478",
+    "original": "あかいウロコ",
+    "translation": "红色鳞片",
+    "index": 478
+  },
+  {
+    "key": "B2W2_messages_common_0064_0479",
+    "original": "おとしもの",
+    "translation": "遗失物",
+    "index": 479
+  },
+  {
+    "key": "B2W2_messages_common_0064_0480",
+    "original": "リニアパス",
+    "translation": "磁浮列车自由票",
+    "index": 480
+  },
+  {
+    "key": "B2W2_messages_common_0064_0481",
+    "original": "きかいのぶひん",
+    "translation": "机械零件",
+    "index": 481
+  },
+  {
+    "key": "B2W2_messages_common_0064_0482",
+    "original": "ぎんいろのはね",
+    "translation": "银色之羽",
+    "index": 482
+  },
+  {
+    "key": "B2W2_messages_common_0064_0483",
+    "original": "にじいろのはね",
+    "translation": "虹色之羽",
+    "index": 483
+  },
+  {
+    "key": "B2W2_messages_common_0064_0484",
+    "original": "ふしぎなタマゴ",
+    "translation": "神奇蛋",
+    "index": 484
+  },
+  {
+    "key": "B2W2_messages_common_0064_0485",
+    "original": "あかぼんぐり",
+    "translation": "红球果",
+    "index": 485
+  },
+  {
+    "key": "B2W2_messages_common_0064_0486",
+    "original": "あおぼんぐり",
+    "translation": "蓝球果",
+    "index": 486
+  },
+  {
+    "key": "B2W2_messages_common_0064_0487",
+    "original": "きぼんぐり",
+    "translation": "黄球果",
+    "index": 487
+  },
+  {
+    "key": "B2W2_messages_common_0064_0488",
+    "original": "みどぼんぐり",
+    "translation": "绿球果",
+    "index": 488
+  },
+  {
+    "key": "B2W2_messages_common_0064_0489",
+    "original": "ももぼんぐり",
+    "translation": "粉球果",
+    "index": 489
+  },
+  {
+    "key": "B2W2_messages_common_0064_0490",
+    "original": "しろぼんぐり",
+    "translation": "白球果",
+    "index": 490
+  },
+  {
+    "key": "B2W2_messages_common_0064_0491",
+    "original": "くろぼんぐり",
+    "translation": "黑球果",
+    "index": 491
+  },
+  {
+    "key": "B2W2_messages_common_0064_0492",
+    "original": "スピードボール",
+    "translation": "速度球",
+    "index": 492
+  },
+  {
+    "key": "B2W2_messages_common_0064_0493",
+    "original": "レベルボール",
+    "translation": "等级球",
+    "index": 493
+  },
+  {
+    "key": "B2W2_messages_common_0064_0494",
+    "original": "ルアーボール",
+    "translation": "诱饵球",
+    "index": 494
+  },
+  {
+    "key": "B2W2_messages_common_0064_0495",
+    "original": "ヘビーボール",
+    "translation": "沉重球",
+    "index": 495
+  },
+  {
+    "key": "B2W2_messages_common_0064_0496",
+    "original": "ラブラブボール",
+    "translation": "甜蜜球",
+    "index": 496
+  },
+  {
+    "key": "B2W2_messages_common_0064_0497",
+    "original": "フレンドボール",
+    "translation": "友友球",
+    "index": 497
+  },
+  {
+    "key": "B2W2_messages_common_0064_0498",
+    "original": "ムーンボール",
+    "translation": "月亮球",
+    "index": 498
+  },
+  {
+    "key": "B2W2_messages_common_0064_0499",
+    "original": "コンペボール",
+    "translation": "竞赛球",
+    "index": 499
+  },
+  {
+    "key": "B2W2_messages_common_0064_0500",
+    "original": "パークボール",
+    "translation": "公园球",
+    "index": 500
+  },
+  {
+    "key": "B2W2_messages_common_0064_0501",
+    "original": "フォトアルバム",
+    "translation": "相册",
+    "index": 501
+  },
+  {
+    "key": "B2W2_messages_common_0064_0502",
+    "original": "ＧＢプレイヤー",
+    "translation": "ＧＢ播放器",
+    "index": 502
+  },
+  {
+    "key": "B2W2_messages_common_0064_0503",
+    "original": "うみなりのスズ",
+    "translation": "海声铃铛",
+    "index": 503
+  },
+  {
+    "key": "B2W2_messages_common_0064_0504",
+    "original": "いかりまんじゅう",
+    "translation": "愤怒馒头",
+    "index": 504
+  },
+  {
+    "key": "B2W2_messages_common_0064_0505",
+    "original": "データカード０１",
+    "translation": "数据卡０１",
+    "index": 505
+  },
+  {
+    "key": "B2W2_messages_common_0064_0506",
+    "original": "データカード０２",
+    "translation": "数据卡０２",
+    "index": 506
+  },
+  {
+    "key": "B2W2_messages_common_0064_0507",
+    "original": "データカード０３",
+    "translation": "数据卡０３",
+    "index": 507
+  },
+  {
+    "key": "B2W2_messages_common_0064_0508",
+    "original": "データカード０４",
+    "translation": "数据卡０４",
+    "index": 508
+  },
+  {
+    "key": "B2W2_messages_common_0064_0509",
+    "original": "データカード０５",
+    "translation": "数据卡０５",
+    "index": 509
+  },
+  {
+    "key": "B2W2_messages_common_0064_0510",
+    "original": "データカード０６",
+    "translation": "数据卡０６",
+    "index": 510
+  },
+  {
+    "key": "B2W2_messages_common_0064_0511",
+    "original": "データカード０７",
+    "translation": "数据卡０７",
+    "index": 511
+  },
+  {
+    "key": "B2W2_messages_common_0064_0512",
+    "original": "データカード０８",
+    "translation": "数据卡０８",
+    "index": 512
+  },
+  {
+    "key": "B2W2_messages_common_0064_0513",
+    "original": "データカード０９",
+    "translation": "数据卡０９",
+    "index": 513
+  },
+  {
+    "key": "B2W2_messages_common_0064_0514",
+    "original": "データカード１０",
+    "translation": "数据卡１０",
+    "index": 514
+  },
+  {
+    "key": "B2W2_messages_common_0064_0515",
+    "original": "データカード１１",
+    "translation": "数据卡１１",
+    "index": 515
+  },
+  {
+    "key": "B2W2_messages_common_0064_0516",
+    "original": "データカード１２",
+    "translation": "数据卡１２",
+    "index": 516
+  },
+  {
+    "key": "B2W2_messages_common_0064_0517",
+    "original": "データカード１３",
+    "translation": "数据卡１３",
+    "index": 517
+  },
+  {
+    "key": "B2W2_messages_common_0064_0518",
+    "original": "データカード１４",
+    "translation": "数据卡１４",
+    "index": 518
+  },
+  {
+    "key": "B2W2_messages_common_0064_0519",
+    "original": "データカード１５",
+    "translation": "数据卡１５",
+    "index": 519
+  },
+  {
+    "key": "B2W2_messages_common_0064_0520",
+    "original": "データカード１６",
+    "translation": "数据卡１６",
+    "index": 520
+  },
+  {
+    "key": "B2W2_messages_common_0064_0521",
+    "original": "データカード１７",
+    "translation": "数据卡１７",
+    "index": 521
+  },
+  {
+    "key": "B2W2_messages_common_0064_0522",
+    "original": "データカード１８",
+    "translation": "数据卡１８",
+    "index": 522
+  },
+  {
+    "key": "B2W2_messages_common_0064_0523",
+    "original": "データカード１９",
+    "translation": "数据卡１９",
+    "index": 523
+  },
+  {
+    "key": "B2W2_messages_common_0064_0524",
+    "original": "データカード２０",
+    "translation": "数据卡２０",
+    "index": 524
+  },
+  {
+    "key": "B2W2_messages_common_0064_0525",
+    "original": "データカード２１",
+    "translation": "数据卡２１",
+    "index": 525
+  },
+  {
+    "key": "B2W2_messages_common_0064_0526",
+    "original": "データカード２２",
+    "translation": "数据卡２２",
+    "index": 526
+  },
+  {
+    "key": "B2W2_messages_common_0064_0527",
+    "original": "データカード２３",
+    "translation": "数据卡２３",
+    "index": 527
+  },
+  {
+    "key": "B2W2_messages_common_0064_0528",
+    "original": "データカード２４",
+    "translation": "数据卡２４",
+    "index": 528
+  },
+  {
+    "key": "B2W2_messages_common_0064_0529",
+    "original": "データカード２５",
+    "translation": "数据卡２５",
+    "index": 529
+  },
+  {
+    "key": "B2W2_messages_common_0064_0530",
+    "original": "データカード２６",
+    "translation": "数据卡２６",
+    "index": 530
+  },
+  {
+    "key": "B2W2_messages_common_0064_0531",
+    "original": "データカード２７",
+    "translation": "数据卡２７",
+    "index": 531
+  },
+  {
+    "key": "B2W2_messages_common_0064_0532",
+    "original": "もえぎいろのたま",
+    "translation": "草绿色宝珠",
+    "index": 532
+  },
+  {
+    "key": "B2W2_messages_common_0064_0533",
+    "original": "ロックカプセル",
+    "translation": "上锁的容器",
+    "index": 533
+  },
+  {
+    "key": "B2W2_messages_common_0064_0534",
+    "original": "べにいろのたま",
+    "translation": "朱红色宝珠",
+    "index": 534
+  },
+  {
+    "key": "B2W2_messages_common_0064_0535",
+    "original": "あいいろのたま",
+    "translation": "靛蓝色宝珠",
+    "index": 535
+  },
+  {
+    "key": "B2W2_messages_common_0064_0536",
+    "original": "なぞのすいしょう",
+    "translation": "谜之水晶",
+    "index": 536
+  },
+  {
+    "key": "B2W2_messages_common_0064_0537",
+    "original": "きれいなウロコ",
+    "translation": "美丽鳞片",
+    "index": 537
+  },
+  {
+    "key": "B2W2_messages_common_0064_0538",
+    "original": "しんかのきせき",
+    "translation": "进化奇石",
+    "index": 538
+  },
+  {
+    "key": "B2W2_messages_common_0064_0539",
+    "original": "かるいし",
+    "translation": "轻石",
+    "index": 539
+  },
+  {
+    "key": "B2W2_messages_common_0064_0540",
+    "original": "ゴツゴツメット",
+    "translation": "凸凸头盔",
+    "index": 540
+  },
+  {
+    "key": "B2W2_messages_common_0064_0541",
+    "original": "ふうせん",
+    "translation": "气球",
+    "index": 541
+  },
+  {
+    "key": "B2W2_messages_common_0064_0542",
+    "original": "レッドカード",
+    "translation": "红牌",
+    "index": 542
+  },
+  {
+    "key": "B2W2_messages_common_0064_0543",
+    "original": "ねらいのまと",
+    "translation": "标靶",
+    "index": 543
+  },
+  {
+    "key": "B2W2_messages_common_0064_0544",
+    "original": "しめつけバンド",
+    "translation": "紧绑束带",
+    "index": 544
+  },
+  {
+    "key": "B2W2_messages_common_0064_0545",
+    "original": "きゅうこん",
+    "translation": "球根",
+    "index": 545
+  },
+  {
+    "key": "B2W2_messages_common_0064_0546",
+    "original": "じゅうでんち",
+    "translation": "充电电池",
+    "index": 546
+  },
+  {
+    "key": "B2W2_messages_common_0064_0547",
+    "original": "だっしゅつボタン",
+    "translation": "逃脱按键",
+    "index": 547
+  },
+  {
+    "key": "B2W2_messages_common_0064_0548",
+    "original": "ほのおのジュエル",
+    "translation": "火之宝石",
+    "index": 548
+  },
+  {
+    "key": "B2W2_messages_common_0064_0549",
+    "original": "みずのジュエル",
+    "translation": "水之宝石",
+    "index": 549
+  },
+  {
+    "key": "B2W2_messages_common_0064_0550",
+    "original": "でんきのジュエル",
+    "translation": "电之宝石",
+    "index": 550
+  },
+  {
+    "key": "B2W2_messages_common_0064_0551",
+    "original": "くさのジュエル",
+    "translation": "草之宝石",
+    "index": 551
+  },
+  {
+    "key": "B2W2_messages_common_0064_0552",
+    "original": "こおりのジュエル",
+    "translation": "冰之宝石",
+    "index": 552
+  },
+  {
+    "key": "B2W2_messages_common_0064_0553",
+    "original": "かくとうジュエル",
+    "translation": "格斗宝石",
+    "index": 553
+  },
+  {
+    "key": "B2W2_messages_common_0064_0554",
+    "original": "どくのジュエル",
+    "translation": "毒之宝石",
+    "index": 554
+  },
+  {
+    "key": "B2W2_messages_common_0064_0555",
+    "original": "じめんのジュエル",
+    "translation": "地面宝石",
+    "index": 555
+  },
+  {
+    "key": "B2W2_messages_common_0064_0556",
+    "original": "ひこうのジュエル",
+    "translation": "飞行宝石",
+    "index": 556
+  },
+  {
+    "key": "B2W2_messages_common_0064_0557",
+    "original": "エスパージュエル",
+    "translation": "超能力宝石",
+    "index": 557
+  },
+  {
+    "key": "B2W2_messages_common_0064_0558",
+    "original": "むしのジュエル",
+    "translation": "虫之宝石",
+    "index": 558
+  },
+  {
+    "key": "B2W2_messages_common_0064_0559",
+    "original": "いわのジュエル",
+    "translation": "岩石宝石",
+    "index": 559
+  },
+  {
+    "key": "B2W2_messages_common_0064_0560",
+    "original": "ゴーストジュエル",
+    "translation": "幽灵宝石",
+    "index": 560
+  },
+  {
+    "key": "B2W2_messages_common_0064_0561",
+    "original": "ドラゴンジュエル",
+    "translation": "龙之宝石",
+    "index": 561
+  },
+  {
+    "key": "B2W2_messages_common_0064_0562",
+    "original": "あくのジュエル",
+    "translation": "恶之宝石",
+    "index": 562
+  },
+  {
+    "key": "B2W2_messages_common_0064_0563",
+    "original": "はがねのジュエル",
+    "translation": "钢之宝石",
+    "index": 563
+  },
+  {
+    "key": "B2W2_messages_common_0064_0564",
+    "original": "ノーマルジュエル",
+    "translation": "一般宝石",
+    "index": 564
+  },
+  {
+    "key": "B2W2_messages_common_0064_0565",
+    "original": "たいりょくのハネ",
+    "translation": "体力之羽",
+    "index": 565
+  },
+  {
+    "key": "B2W2_messages_common_0064_0566",
+    "original": "きんりょくのハネ",
+    "translation": "肌力之羽",
+    "index": 566
+  },
+  {
+    "key": "B2W2_messages_common_0064_0567",
+    "original": "ていこうのハネ",
+    "translation": "抵抗之羽",
+    "index": 567
+  },
+  {
+    "key": "B2W2_messages_common_0064_0568",
+    "original": "ちりょくのハネ",
+    "translation": "智力之羽",
+    "index": 568
+  },
+  {
+    "key": "B2W2_messages_common_0064_0569",
+    "original": "せいしんのハネ",
+    "translation": "精神之羽",
+    "index": 569
+  },
+  {
+    "key": "B2W2_messages_common_0064_0570",
+    "original": "しゅんぱつのハネ",
+    "translation": "瞬发之羽",
+    "index": 570
+  },
+  {
+    "key": "B2W2_messages_common_0064_0571",
+    "original": "きれいなハネ",
+    "translation": "美丽之羽",
+    "index": 571
+  },
+  {
+    "key": "B2W2_messages_common_0064_0572",
+    "original": "ふたのカセキ",
+    "translation": "背盖化石",
+    "index": 572
+  },
+  {
+    "key": "B2W2_messages_common_0064_0573",
+    "original": "はねのカセキ",
+    "translation": "羽毛化石",
+    "index": 573
+  },
+  {
+    "key": "B2W2_messages_common_0064_0574",
+    "original": "リバティチケット",
+    "translation": "自由船票",
+    "index": 574
+  },
+  {
+    "key": "B2W2_messages_common_0064_0575",
+    "original": "デルダマ",
+    "translation": "释出之玉",
+    "index": 575
+  },
+  {
+    "key": "B2W2_messages_common_0064_0576",
+    "original": "ドリームボール",
+    "translation": "梦境球",
+    "index": 576
+  },
+  {
+    "key": "B2W2_messages_common_0064_0577",
+    "original": "ポケじゃらし",
+    "translation": "宝可尾草",
+    "index": 577
+  },
+  {
+    "key": "B2W2_messages_common_0064_0578",
+    "original": "グッズケース",
+    "translation": "物品箱",
+    "index": 578
+  },
+  {
+    "key": "B2W2_messages_common_0064_0579",
+    "original": "ドラゴンのホネ",
+    "translation": "龙之骨",
+    "index": 579
+  },
+  {
+    "key": "B2W2_messages_common_0064_0580",
+    "original": "かおるキノコ",
+    "translation": "芳香蘑菇",
+    "index": 580
+  },
+  {
+    "key": "B2W2_messages_common_0064_0581",
+    "original": "でかいきんのたま",
+    "translation": "巨大金珠",
+    "index": 581
+  },
+  {
+    "key": "B2W2_messages_common_0064_0582",
+    "original": "おだんごしんじゅ",
+    "translation": "丸子珍珠",
+    "index": 582
+  },
+  {
+    "key": "B2W2_messages_common_0064_0583",
+    "original": "すいせいのかけら",
+    "translation": "彗星碎片",
+    "index": 583
+  },
+  {
+    "key": "B2W2_messages_common_0064_0584",
+    "original": "こだいのどうか",
+    "translation": "古代铜币",
+    "index": 584
+  },
+  {
+    "key": "B2W2_messages_common_0064_0585",
+    "original": "こだいのぎんか",
+    "translation": "古代银币",
+    "index": 585
+  },
+  {
+    "key": "B2W2_messages_common_0064_0586",
+    "original": "こだいのきんか",
+    "translation": "古代金币",
+    "index": 586
+  },
+  {
+    "key": "B2W2_messages_common_0064_0587",
+    "original": "こだいのツボ",
+    "translation": "古代之壶",
+    "index": 587
+  },
+  {
+    "key": "B2W2_messages_common_0064_0588",
+    "original": "こだいのうでわ",
+    "translation": "古代手镯",
+    "index": 588
+  },
+  {
+    "key": "B2W2_messages_common_0064_0589",
+    "original": "こだいのせきぞう",
+    "translation": "古代石像",
+    "index": 589
+  },
+  {
+    "key": "B2W2_messages_common_0064_0590",
+    "original": "こだいのおうかん",
+    "translation": "古代王冠",
+    "index": 590
+  },
+  {
+    "key": "B2W2_messages_common_0064_0591",
+    "original": "ヒウンアイス",
+    "translation": "飞云冰淇淋",
+    "index": 591
+  },
+  {
+    "key": "B2W2_messages_common_0064_0592",
+    "original": "クリティカット２",
+    "translation": "要害攻击２",
+    "index": 592
+  },
+  {
+    "key": "B2W2_messages_common_0064_0593",
+    "original": "スピーダー２",
+    "translation": "速度强化２",
+    "index": 593
+  },
+  {
+    "key": "B2W2_messages_common_0064_0594",
+    "original": "ＳＰアップ２",
+    "translation": "特攻强化２",
+    "index": 594
+  },
+  {
+    "key": "B2W2_messages_common_0064_0595",
+    "original": "ＳＰガード２",
+    "translation": "特防强化２",
+    "index": 595
+  },
+  {
+    "key": "B2W2_messages_common_0064_0596",
+    "original": "ディフェンダー２",
+    "translation": "防御强化２",
+    "index": 596
+  },
+  {
+    "key": "B2W2_messages_common_0064_0597",
+    "original": "プラスパワー２",
+    "translation": "力量强化２",
+    "index": 597
+  },
+  {
+    "key": "B2W2_messages_common_0064_0598",
+    "original": "ヨクアタール２",
+    "translation": "命中强化２",
+    "index": 598
+  },
+  {
+    "key": "B2W2_messages_common_0064_0599",
+    "original": "スピーダー３",
+    "translation": "速度强化３",
+    "index": 599
+  },
+  {
+    "key": "B2W2_messages_common_0064_0600",
+    "original": "ＳＰアップ３",
+    "translation": "特攻强化３",
+    "index": 600
+  },
+  {
+    "key": "B2W2_messages_common_0064_0601",
+    "original": "ＳＰガード３",
+    "translation": "特防强化３",
+    "index": 601
+  },
+  {
+    "key": "B2W2_messages_common_0064_0602",
+    "original": "ディフェンダー３",
+    "translation": "防御强化３",
+    "index": 602
+  },
+  {
+    "key": "B2W2_messages_common_0064_0603",
+    "original": "プラスパワー３",
+    "translation": "力量强化３",
+    "index": 603
+  },
+  {
+    "key": "B2W2_messages_common_0064_0604",
+    "original": "ヨクアタール３",
+    "translation": "命中强化３",
+    "index": 604
+  },
+  {
+    "key": "B2W2_messages_common_0064_0605",
+    "original": "スピーダー６",
+    "translation": "速度强化６",
+    "index": 605
+  },
+  {
+    "key": "B2W2_messages_common_0064_0606",
+    "original": "ＳＰアップ６",
+    "translation": "特攻强化６",
+    "index": 606
+  },
+  {
+    "key": "B2W2_messages_common_0064_0607",
+    "original": "ＳＰガード６",
+    "translation": "特防强化６",
+    "index": 607
+  },
+  {
+    "key": "B2W2_messages_common_0064_0608",
+    "original": "ディフェンダー６",
+    "translation": "防御强化６",
+    "index": 608
+  },
+  {
+    "key": "B2W2_messages_common_0064_0609",
+    "original": "プラスパワー６",
+    "translation": "力量强化６",
+    "index": 609
+  },
+  {
+    "key": "B2W2_messages_common_0064_0610",
+    "original": "ヨクアタール６",
+    "translation": "命中强化６",
+    "index": 610
+  },
+  {
+    "key": "B2W2_messages_common_0064_0611",
+    "original": "スキルコール",
+    "translation": "？？？",
+    "index": 611
+  },
+  {
+    "key": "B2W2_messages_common_0064_0612",
+    "original": "アイテムドロップ",
+    "translation": "？？？",
+    "index": 612
+  },
+  {
+    "key": "B2W2_messages_common_0064_0613",
+    "original": "アイテムコール",
+    "translation": "？？？",
+    "index": 613
+  },
+  {
+    "key": "B2W2_messages_common_0064_0614",
+    "original": "フラットコール",
+    "translation": "？？？",
+    "index": 614
+  },
+  {
+    "key": "B2W2_messages_common_0064_0615",
+    "original": "クリティカット３",
+    "translation": "要害攻击３",
+    "index": 615
+  },
+  {
+    "key": "B2W2_messages_common_0064_0616",
+    "original": "ライトストーン",
+    "translation": "光明石",
+    "index": 616
+  },
+  {
+    "key": "B2W2_messages_common_0064_0617",
+    "original": "ダークストーン",
+    "translation": "黑暗石",
+    "index": 617
+  },
+  {
+    "key": "B2W2_messages_common_0064_0618",
+    "original": "わざマシン９３",
+    "translation": "招式学习器９３",
+    "index": 618
+  },
+  {
+    "key": "B2W2_messages_common_0064_0619",
+    "original": "わざマシン９４",
+    "translation": "招式学习器９４",
+    "index": 619
+  },
+  {
+    "key": "B2W2_messages_common_0064_0620",
+    "original": "わざマシン９５",
+    "translation": "招式学习器９５",
+    "index": 620
+  },
+  {
+    "key": "B2W2_messages_common_0064_0621",
+    "original": "ライブキャスター",
+    "translation": "即时通讯器",
+    "index": 621
+  },
+  {
+    "key": "B2W2_messages_common_0064_0622",
+    "original": "ゴッドストーン",
+    "translation": "神石",
+    "index": 622
+  },
+  {
+    "key": "B2W2_messages_common_0064_0623",
+    "original": "はいたつぶつ１",
+    "translation": "配送物品１",
+    "index": 623
+  },
+  {
+    "key": "B2W2_messages_common_0064_0624",
+    "original": "はいたつぶつ２",
+    "translation": "配送物品２",
+    "index": 624
+  },
+  {
+    "key": "B2W2_messages_common_0064_0625",
+    "original": "はいたつぶつ３",
+    "translation": "配送物品３",
+    "index": 625
+  },
+  {
+    "key": "B2W2_messages_common_0064_0626",
+    "original": "ライブキャスター",
+    "translation": "即时通讯器",
+    "index": 626
+  },
+  {
+    "key": "B2W2_messages_common_0064_0627",
+    "original": "メダルボックス",
+    "translation": "奖牌盒",
+    "index": 627
+  },
+  {
+    "key": "B2W2_messages_common_0064_0628",
+    "original": "いでんしのくさび",
+    "translation": "基因之楔",
+    "index": 628
+  },
+  {
+    "key": "B2W2_messages_common_0064_0629",
+    "original": "いでんしのくさび",
+    "translation": "基因之楔",
+    "index": 629
+  },
+  {
+    "key": "B2W2_messages_common_0064_0630",
+    "original": "きょかしょう",
+    "translation": "许可证",
+    "index": 630
+  },
+  {
+    "key": "B2W2_messages_common_0064_0631",
+    "original": "まるいおまもり",
+    "translation": "圆形护符",
+    "index": 631
+  },
+  {
+    "key": "B2W2_messages_common_0064_0632",
+    "original": "ひかるおまもり",
+    "translation": "闪耀护符",
+    "index": 632
+  },
+  {
+    "key": "B2W2_messages_common_0064_0633",
+    "original": "プラズマカード",
+    "translation": "等离子卡",
+    "index": 633
+  },
+  {
+    "key": "B2W2_messages_common_0064_0634",
+    "original": "よごれたハンカチ",
+    "translation": "脏手帕",
+    "index": 634
+  },
+  {
+    "key": "B2W2_messages_common_0064_0635",
+    "original": "アクロママシーン",
+    "translation": "阿克罗玛机器",
+    "index": 635
+  },
+  {
+    "key": "B2W2_messages_common_0064_0636",
+    "original": "わすれもの",
+    "translation": "遗忘物",
+    "index": 636
+  },
+  {
+    "key": "B2W2_messages_common_0064_0637",
+    "original": "わすれもの",
+    "translation": "遗忘物",
+    "index": 637
+  },
+  {
+    "key": "B2W2_messages_common_0064_0638",
+    "original": "うつしかがみ",
+    "translation": "现形镜",
+    "index": 638
+  }
+]

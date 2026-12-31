@@ -1,0 +1,200 @@
+[
+  {
+    "key": "BW_messages_common_0044_0000",
+    "original": "ゲームで　つかう　もじは\nひらがな・カタカナに　しますか？\\r\nそれとも　漢字に　しますか？\\f\n",
+    "translation": "游戏中的宝可梦名字要使用\n中文还是日文？\\f\n",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0044_0001",
+    "original": "かな",
+    "translation": "中文",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0044_0002",
+    "original": "漢字",
+    "translation": "日文",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0044_0003",
+    "original": "それでは　ゲームで　つかう　もじは\nひらがな・カタカナに　します\\f\n",
+    "translation": "在游戏中将使用\n中文宝可梦名字。\\f\n",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0044_0004",
+    "original": "no data",
+    "translation": "在游戏中将使用\n日文宝可梦名字。\\f\n",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0044_0005",
+    "original": "セーブデータを　さくせい　しています\nしばらく　おまちください",
+    "translation": "正在创建存档，\n请稍等。",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0044_0006",
+    "original": "ハーイ！\\f\nポケットモンスターの　せかいへ\nようこそ！\\f\n",
+    "translation": "Ｈｉ！\\f\n欢迎来到\n宝可梦的世界！\\f\n",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0044_0007",
+    "original": "わたしの　なまえは\nアララギと　いいます\\f\nみんなからは\nポケモンはかせ　と　よばれているわ\\f\n",
+    "translation": "我的名字是\n红豆杉。\\f\n大家都称呼我为\n宝可梦博士。\\f\n",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0044_0008",
+    "original": "そう！　この　せかいには\nポケットモンスター\\f\nちぢめて「ポケモン」とよばれる\nふしぎな　いきものが\\r\nいたる　ところに　いるの！\\f\n",
+    "translation": "没错！这个世界上到处都\n生活着名为宝可梦的\\r\n不可思议的生物，\\r\n它们生活在世界各地！\\f\n",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0044_0009",
+    "original": "ふしぎな　ちからを　ひめている\nポケモンは　すがたかたちも\\r\nくらしている　ばしょも　さまざま\\f\nそんな　ポケモンたちと\nわたしたち　にんげんは\\r\nなかよく　くらしているの！\\f\nいっしょに　いることで\nおたがい　みたされたり\\f\nちからを　あわせ　たすけあい　\nたいへんな　しごとを　こなしたり\\f\nなかでも　にんき　なのは\nポケモンどうしを　たたかわせて\\r\nきずなを　ふかめる　ことね\\f\nで　わたしは　ポケモンたちを\nけんきゅう　している　ってわけ\\f\n",
+    "translation": "拥有不可思议能力的\n宝可梦，其外形和\\r\n栖息地都各色各样。\\f\n我们人类\n和宝可梦\\r\n相亲相爱，共同生活！\\f\n在这样的生活里，\n慰藉彼此的心灵。\\f\n互相帮助，\n完成艰难的任务。\\f\n而其中最受欢迎的，\n就是宝可梦对战了。\\r\n通过对战，可以加深彼此的羁绊。\\f\n而我的工作，\n就是研究这些宝可梦。\\f\n",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0044_0010",
+    "original": "さて　わたしの　はなしは\nこれぐらいに　して……\\f\nあなたのことを　おしえてくれるかな\\f\n",
+    "translation": "自我介绍\n就到此为止了……\\f\n那么，能说下你的情况吗？\\f\n",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0044_0011",
+    "original": "あなたは　おとこのこ？\nそれとも　おんなのこ？\\f\n",
+    "translation": "你是男孩？\n还是女孩？\\f\n",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0044_0012",
+    "original": "おとこのこ　なのね？\\f\n",
+    "translation": "男孩吗？\\f\n",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0044_0013",
+    "original": "おんなのこ　なのね？\\f\n",
+    "translation": "女孩吗？\\f\n",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0044_0014",
+    "original": "おとこのこ",
+    "translation": "男孩",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0044_0015",
+    "original": "おんなのこ",
+    "translation": "女孩",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0044_0016",
+    "original": "なまえも　しりたいな\\f\nあなたの　なまえを　おしえて！\\f\n",
+    "translation": "还不知道你的名字呢。\\f\n请问你的名字是？\\f\n",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0044_0017",
+    "original": "[0100,0000]くん　でいい？\\f\n",
+    "translation": "[0100,0000]，是吗？\\f\n",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0044_0018",
+    "original": "[0100,0000]さん　であってる？\\f\n",
+    "translation": "[0100,0000]，是吗？\\f\n",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0044_0019",
+    "original": "はい",
+    "translation": "是",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0044_0020",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0044_0021",
+    "original": "[0100,0000]と　いう　なまえ！\nすごく　ステキ　だよね！\\f\n",
+    "translation": "[0100,0000]这个名字！\n太棒了！\\f\n",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0044_0022",
+    "original": "それでは　あなたと　いつも\nいっしょに　いる　おともだちを\\r\nあらためて　しょうかい　するわね\\f\n",
+    "translation": "那么，我来重新介绍一下\n总是和你在一起的\\r\n好朋友吧。\\f\n",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0044_0023",
+    "original": "こちらの　おとこのこは　チェレン\\f\nきむずかしい　ところも　あるけれど\nまっすぐな　おとこのこ\\f\n",
+    "translation": "这个男孩叫黑连，\\f\n虽然有时性格会有点别扭，\n却是个很正直的男生。\\f\n",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0044_0024",
+    "original": "こちらの　おんなのこは　ベル\\f\nちょっと　マイペース　だけど\nがんばりやの　おんなのこ\\f\n",
+    "translation": "这个女孩叫白露，\\f\n虽然有点我行我素，\n却是个非常努力的女生。\\f\n",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_common_0044_0025",
+    "original": "これから　あなたたち　３にんを\nみこんで　だいじな　だいじな\\r\nポケモンを　プレゼントします\\f\n",
+    "translation": "因为信任你们３个人，\n我会送给你们非常非常珍贵的宝可梦\\r\n作为礼物。\\f\n",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_common_0044_0026",
+    "original": "[0100,0000]！！\\f\nたびの　パートナーとなる\nポケモンを　えらんだ　そのときから\\f\nあなただけの\nたびものがたりが　はじまります\\f\nこの　たびで　あなたは\nかずおおくの　ポケモン\\r\nいろんな　かんがえの　ひとと\\r\nであい　ふれあうでしょう！\\f\nその　さまざまな　であいから\nあなただけの　たいせつな　ものを\\r\nぜひ　みつけてほしい……\\f\nそう！　たくさんの　ひとびとや\nポケモンと　ふれあい\\r\nじぶんじしんを　せいちょう　させる\\f\nそれが　この　ぼうけんの\nもっとも　おおきな　もくてきです\\f\nそれでは　いきましょう！\nポケットモンスターの　せかいへ！\\f\n",
+    "translation": "[0100,0000]！！\\f\n从选择宝可梦\n成为旅行伙伴的时候，\\r\n只属于你的冒险便开始了。\\f\n在这次旅途中，\n你会接触到很多宝可梦，\\r\n和有各种想法的人\\r\n接触、邂逅！\\f\n希望你能在各种邂逅中，\n找到属于你的\\r\n重要的东西……\\f\n没错！与许多人\n和宝可梦相互交流，\\r\n让自己不断成长。\\f\n这就是这次冒险\n最重要的目的。\\f\n那么，就向着\n宝可梦的世界进发吧！\\f\n",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_common_0044_0027",
+    "original": "ちょっと　まってね……！\nいま　いろいろ　じゅんび　してるから",
+    "translation": "请稍微等一下……！\n我正在做准备。",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_common_0044_0028",
+    "original": "よーし！\nこれで　オーケーと！\\f\n",
+    "translation": "好了！\n这样就没问题了！\\f\n",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_common_0044_0029",
+    "original": "ちゅうい！\nべつの　ポケモンレポートが　かかれて　いますので\nこれから　はじめる　ぼうけんは\nとちゅうで　レポートを　かくことができません\nそれでも　よろしいですか？",
+    "translation": "注意！\n因为写入过其他的宝可梦记录，\n接下来的冒险\n将不能在中途保存。这样做\n可以吗？",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_common_0044_0030",
+    "original": "ぼうけんを　はじめる",
+    "translation": "开始冒险",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_common_0044_0031",
+    "original": "メニューに　もどる",
+    "translation": "返回菜单",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_common_0044_0032",
+    "original": "デモをとばす？",
+    "translation": "是否跳过动画？",
+    "index": 32
+  }
+]

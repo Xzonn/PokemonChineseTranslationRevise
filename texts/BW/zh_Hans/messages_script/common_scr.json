@@ -1,0 +1,164 @@
+[
+  {
+    "key": "BW_messages_script_0158_0000",
+    "original": "テストメッセージです",
+    "translation": "这是测试用的文本。",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_script_0158_0001",
+    "original": "[0205,0002]円",
+    "translation": "$[0205,0002]",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_script_0158_0002",
+    "original": "ここまでの　かつやくを\nポケモンレポートに　かきこみますか？",
+    "translation": "要将目前为止的冒险\n保存到记录吗？",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_script_0158_0003",
+    "original": "まえに　かかれた　レポートに\nうえから　かいても　いいですか？",
+    "translation": "覆盖以前保存的记录进度，\n可以吗？",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_script_0158_0004",
+    "original": "ポケモンレポートに　かきこんでいます\nでんげんを　きらないでください",
+    "translation": "正在写入宝可梦记录……\n请勿切断电源。",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_script_0158_0005",
+    "original": "[0103,0000]は\nレポートに　しっかり　かきのこした！",
+    "translation": "[0103,0000]\n完好地写下了记录！",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_script_0158_0006",
+    "original": "ちゅうい！！\\f\n『つづきから　はじめる』で\nぼうけん　していた\\r\nレポートが　かかれています！\\f\nそちらで　プレイしていた　ぼうけんや\nすべての　ポケモン　どうぐ　などが\\r\nきえてしまいます……\\f\nほんとうに\nうえから　かいても　いいですか？",
+    "translation": "注意！！\\f\n有通过“继续游戏”\n进行冒险的\\r\n记录存在！\\f\n那些冒险的记录\n和所有的宝可梦以及道具\\r\n都将消失……\\f\n确定要\n覆盖吗？",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_script_0158_0007",
+    "original": "レポートが　かけませんでした\\f\n",
+    "translation": "记录写入失败！\\f\n",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_script_0158_0008",
+    "original": "すでに　べつの　ポケモンレポートが\nかかれていますので\\r\nレポートが　かけません！\\f\nくわしくは\nとりあつかいせつめいしょを\\r\nごらんください",
+    "translation": "已经存在其它的\n宝可梦记录，\\r\n无法进行记录！\\f\n详细情况\n请阅读说明书。",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_script_0158_0009",
+    "original": "すでに　べつの　ポケモンレポートが\nかかれていますので\\r\nレポートが　かけません！\\f\nくわしくは\nとりあつかいせつめいしょを\\r\nごらんください\\f\n",
+    "translation": "已经有其他的\n宝可梦记录存在了。\\r\n无法保存！\\f\n详细的请\n阅读使用\\r\n说明书。\\f\n",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_script_0158_0010",
+    "original": "レポートに　たくさん　かきこんでいます\nでんげんを　きらないでください",
+    "translation": "正在写入大量记录……\n请勿切断电源。",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_script_0158_0011",
+    "original": "セーブデータ　書き込み中　１",
+    "translation": "写入存档中　１",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_script_0158_0012",
+    "original": "セーブデータ　書き込み中　２",
+    "translation": "写入存档中　２",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_script_0158_0013",
+    "original": "セーブデータ　書き込み中　３",
+    "translation": "写入存档中　３",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_script_0158_0014",
+    "original": "しんにゅう　しているときや\nしんにゅう　されているときは\\r\nレポートが　かけません！",
+    "translation": "正在入侵或者\n被入侵的时候\\r\n无法保存！",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_script_0158_0015",
+    "original": "だれかと　せつぞくちゅうの　ようですが\nせつだんして　よろしいですか？",
+    "translation": "好像正在和别人连接，\n要切断吗？",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_script_0158_0016",
+    "original": "つうしんを　せつだん　します\nしばらく　おまちください",
+    "translation": "切断通信，\n请稍等。",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_script_0158_0017",
+    "original": "おかあさん『[0100,0000]！\nおかえりなさい\\f\n\nたいへん　だったわね\\f\n\nすこし　やすんで　いったら\nどうかしら……？\\f\n\n……　……　……\n……　……　……",
+    "translation": "妈妈：[0100,0000]！\n你回来啦。\\f\n\n看起来很累了啊。\\f\n\n稍微\n休息一下吧……？\\f\n\n………………\n………………",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_script_0158_0018",
+    "original": "おかあさん『あらあら！\nあなたも　ポケモンも\\r\n\nげんき　いっぱいね！\\f\n\nそうだ！　さっき\nはかせから　きいたんだけど……\\f\n\nポケモンの　たいりょく\nえっと　ＨＰが　なくなってきたら\\f\n\nこまめに　ポケモンセンターで\nかいふく　させるか\\f\n\nとおくに　ぼうけん　するときは\nフレンドリィショップで\\r\n\nキズぐすりを　かっておくのが\\r\n\nきほん　らしいわよ\\f\n\nそれじゃ　おうえん　しているわ！\\f\n\nきを　つけて！\nいってらっしゃい！",
+    "translation": "妈妈：啊！\n你和你的宝可梦都精神满满的了！\\f\n\n对了！我刚才\n听博士说……\\f\n\n宝可梦的体力，\n也就是ＨＰ减少时，\\f\n\n要经常到宝可梦中心\n恢复一下，\\f\n\n或者要去远方冒险时，\n先在友好商店\\r\n\n买一些伤药备着，\\r\n\n这些都是最基本的哦。\\f\n\n我会为你加油的！\\f\n\n要小心啊！\n一路顺风！",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_script_0158_0019",
+    "original": "まずは　ポケモンを\nかいふく　させましょう",
+    "translation": "先让宝可梦回复一下吧！",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_script_0158_0020",
+    "original": "ポケモンの　たいりょく　ＨＰが\nなくなってきたら\\r\n\nこまめに　ここに　きてくださいね\\f\n\nすこしでも　とおいところへ\nおでかけに　なるときは\\f\n\nフレンドリィショップで\nキズぐすりを　かっておくのが\\r\n\nおすすめです\\f\n\nそれでは　がんばってください！",
+    "translation": "宝可梦的体力，\n也就是ＨＰ变少了的话，\\r\n请随时来这里回复吧。\\f\n只要是去稍远一些的地方\n我推荐在出发之前，\\f\n到友好商店\n买上一些伤药\\r\n做好准备。\\f\n那么，请加油吧！",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_script_0158_0021",
+    "original": "みんな　げんきに　なりましたよ！\\f\n\nそれでは　がんばってください！",
+    "translation": "大家都变得精力充沛了哦！\\f\n\n那么，请加油吧！",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_script_0158_0022",
+    "original": "ほんたいの　むせんつうしんが\nオフに　なっています\\f\nほんたいせっていで　むせんつうしんを\nオンに　してください　（５０６９９）\\f\n",
+    "translation": "主机的无线连接\n没有打开。\\f\n请将主机的无线连接\n打开（５０６９９）\\f\n",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_script_0158_0023",
+    "original": "ほんたいの　むせんつうしんが\nオフに　なっています\\f\nほんたいせっていで　むせんつうしんを\nオンに　してください　（５０６９９）",
+    "translation": "主机的无线连接\n没有打开。\\f\n请将主机的无线连接\n打开（５０６９９）",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_script_0158_0024",
+    "original": "アララギの　ことば……\n[0100,0000]！　こういう　ものには\\r\nつかいどきが　あるのよ",
+    "translation": "红豆杉博士说过……\n[0100,0000]！这种东西\\r\n是要看场合来用的啊！",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_script_0158_0025",
+    "original": "ここでは　おりられない！",
+    "translation": "这里无法下车！",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_script_0158_0026",
+    "original": "リボンを　もっている　ポケモンが\nてもちに　いません",
+    "translation": "手上没有带奖章的\n宝可梦。",
+    "index": 26
+  }
+]

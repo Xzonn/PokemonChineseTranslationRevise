@@ -1,0 +1,350 @@
+[
+  {
+    "key": "B2W2_messages_script_0667_0000",
+    "original": "だい１かいせんッ！\n[0100,0000]　VS　[0100,0001]\\f\n",
+    "translation": "第１战！\n[0100,0000]　VS　[0100,0001]\\f\n",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_script_0667_0001",
+    "original": "だい２かいせんッ！！\n[0100,0000]　VS　[0100,0001]\\f\n",
+    "translation": "第２战！！\n[0100,0000]　VS　[0100,0001]\\f\n",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_script_0667_0002",
+    "original": "けっしょうせんッー！！\n[0100,0000]　VS　[0100,0001]\\f\n",
+    "translation": "决战！！\n[0100,0000]　VS　[0100,0001]\\f\n",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_script_0667_0003",
+    "original": "[013B,0000]\nけっしょうせん！\\r\n\nたいせんあいて　にゅうじょうッ！\\f\n",
+    "translation": "[013B,0000]\n决战！\\r\n\n对战对手入场！\\f\n",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_script_0667_0004",
+    "original": "ゆうしょう　は……！\\f\n",
+    "translation": "冠军是……\\f\n",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_script_0667_0005",
+    "original": "いよいよ　かいまく！\nホドモエトーナメント！！\\f\n\nはつちょうせん！\n[0100,0001]　にゅうじょうッ！\\f\n",
+    "translation": "终于开幕了！\n帆巴锦标赛！！\\f\n\n首次参赛！\n[0100,0001]入场！\\f\n",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_script_0667_0006",
+    "original": "だい１かいせん！　かったのは！\n[0100,0000]　だーッ！！\\f\n",
+    "translation": "第１战胜利的是！\n[0100,0000]！！\\f\n",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_script_0667_0007",
+    "original": "だい２かいせんを　せいしたのは\n[0100,0000]　だーッ！\\f\n",
+    "translation": "第２战胜利的是！\n[0100,0000]！！\\f\n",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_script_0667_0008",
+    "original": "ほかの　たいせんけっか　は\nどうなって　いるでしょうかァ？\\f\n\nそれでは　みなさまァ！\nビジョンを　ごらんくださいッ！\\f\n",
+    "translation": "其他的对战结果\n如何呢？\\f\n\n那么各位！\n请看影像吧！\\f\n",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_script_0667_0009",
+    "original": "[0100,0000]　だーッ！！",
+    "translation": "[0100,0000]！！",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_script_0667_0010",
+    "original": "[013B,0000]！\nこれにて　しゅうりょうゥ！！\\r\n\nつぎの　たいかいも　ヨロシクゥ！！\\f\n",
+    "translation": "[013B,0000]！\n比赛结束！！\\r\n\n敬请期待下次大赛！！\\f\n",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_script_0667_0011",
+    "original": "キャー！",
+    "translation": "呀！",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_script_0667_0012",
+    "original": "がんばれ！",
+    "translation": "加油！",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_script_0667_0013",
+    "original": "[0100,0000]！",
+    "translation": "[0100,0000]！",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_script_0667_0014",
+    "original": "いけ！",
+    "translation": "上吧！",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_script_0667_0015",
+    "original": "ウオー！",
+    "translation": "哇哦！",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_script_0667_0016",
+    "original": "ゴーゴー！",
+    "translation": "冲啊！",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_script_0667_0017",
+    "original": "きたー！",
+    "translation": "来啦～！",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_script_0667_0018",
+    "original": "ぶっとばせ！",
+    "translation": "击飞他！",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_script_0667_0019",
+    "original": "やっちゃって！",
+    "translation": "干掉他！",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_script_0667_0020",
+    "original": "イエーイ！",
+    "translation": "耶——！",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_script_0667_0021",
+    "original": "キャアッ！！",
+    "translation": "呀！！",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_script_0667_0022",
+    "original": "がんばれー！",
+    "translation": "加油啊～！",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_script_0667_0023",
+    "original": "[0100,0000]！！",
+    "translation": "[0100,0000]！！",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_script_0667_0024",
+    "original": "おねがいッ！",
+    "translation": "拜托了！",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_script_0667_0025",
+    "original": "ファイト！！",
+    "translation": "加油！！",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_script_0667_0026",
+    "original": "ゴーゴー！！",
+    "translation": "冲啊冲啊！！",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_script_0667_0027",
+    "original": "きたー！！",
+    "translation": "来了！！",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_script_0667_0028",
+    "original": "ぶっとばせえ！",
+    "translation": "击飞他！",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_script_0667_0029",
+    "original": "ヒューヒュー",
+    "translation": "咻咻咻！",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_script_0667_0030",
+    "original": "イエーイ！！",
+    "translation": "耶！！",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_script_0667_0031",
+    "original": "この　たたかいに　かてば\nポケモンワールドトーナメント\\r\n\nはじめての　ゆうしょうッ！\\r\n\n[0100,0000]の　にゅうじょう　だッ！！\\f\n",
+    "translation": "只要赢下这场比赛，\n就能在宝可梦世界锦标赛\\r\n\n获得自己的首次冠军！\\r\n\n[0100,0000]入场！！\\f\n",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_script_0667_0032",
+    "original": "トーナメントに　さんかする\nトレーナーを　わけるもの……　それは\\r\n\nゆうしょうを　しっているか　いないか\\f\n\nその　ゆうしょうを　しっている\n[0100,0000]　にゅうじょうッ！！\\f\n",
+    "translation": "参加锦标赛的训练家\n有一个区别……\\r\n\n那就是有没有尝过夺冠的滋味！\\f\n\n曾经夺得冠军的\n[0100,0000]入场！！\\f\n",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_script_0667_0033",
+    "original": "ちからの　かぎり　たたかえッ！\\f\n\nそして　のぞむ　しょうりを\nてにいれろ！　[0100,0000]！！\\f\n",
+    "translation": "竭尽全力对战吧！\\f\n\n然后夺取你渴望的\n胜利吧！[0100,0000]！！\\f\n",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_script_0667_0034",
+    "original": "ゆうしょうを　くりかえし\nさいきん　ホドモエあたりで\\r\n\nウワサの　ポケモントレーナー！\\r\n\n[0100,0000]が　きたーッ！！\\f\n",
+    "translation": "屡次夺得冠军，\n最近在帆巴市附近\\r\n\n已经成为话题的宝可梦训练家！\\r\n\n[0100,0000]来了！！\\f\n",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_script_0667_0035",
+    "original": "この　ポケモントレーナーの\nゆうしょうかいすうを　かぞえるには\\r\n\nりょうてが　ひつようッ！\\f\n\nどこかしら　ふうかくが　でてきたか！？\nカモンッ！　[0100,0000]！！\\f\n",
+    "translation": "这个宝可梦训练家的\n夺冠次数要用\\r\n\n两只手才数得过来了！\\f\n\n是不是已经颇有王者风范了！？\n来吧！[0100,0000]！！\\f\n",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_script_0667_0036",
+    "original": "この　トレーナーが\nトーナメントに　さんか　するだけで\\r\n\nかんきゃくたちが　さわぎだすッ！\\f\n\nそのなも　[0100,0000]！\nいま　どうどう　とうじょうーッ！！\\f\n",
+    "translation": "只要这个训练家\n参加锦标赛，\\r\n\n观众们就会沸腾！\\f\n\n这就是[0100,0000]！\n华丽亮相！！\\f\n",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_script_0667_0037",
+    "original": "かぜを　ふかせろ！\nせんぷうを　まきおこせ！\\f\n\nトーナメントの　もうしご！\n[0100,0000]！　たいふうの　めとなれ！\\f\n",
+    "translation": "风吹起来吧！\n旋风卷起来吧！\\f\n\n锦标赛之子！\n[0100,0000]！成为台风眼吧！\\f\n",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_script_0667_0038",
+    "original": "かずおおくの　しょうりを　あじわい\nあまたの　はいぼくを　みてきた……\\f\n\nそんな　トレーナーの　こころに\nきょらいする　おもいは　なにか？\\r\n\n[0100,0000]の　にゅうじょう　だ！！\\f\n",
+    "translation": "尝过很多次胜利，\n也遇到过很多次败北……\\f\n\n这样的训练家的\n心境到底是如何的呢？\\r\n\n[0100,0000]入场！！\\f\n",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_script_0667_0039",
+    "original": "つみかさねた　ゆうしょうかいすう\n１００かい　いじょう！\\f\n\nだが　すうじでは　あらわせない……\nほんとうの　つよさを　もとめッ\\f\n\n[0100,0000]\nいま　ここに　まいおりたーッ！！\\f\n",
+    "translation": "累计夺冠次数\n已经达到１００次以上！\\f\n\n追求数字所无法表示的……\n真正的强大！！\\f\n\n[0100,0000]，\n现在降临于此！！\\f\n",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_script_0667_0040",
+    "original": "それでは　ほかの　たいせんけっかを\nビジョンにて　ごかくにん　くださいッ！\\f\n",
+    "translation": "那么，请通过大屏幕\n查看其他的对战结果吧！\\f\n",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_script_0667_0041",
+    "original": "これが　じつりょく　なのか？\nのこった　ポケモンは　[0200,0000]ひきッ！\\r\n\nみごとな　しょうり　ですっ！！\\f\n",
+    "translation": "这就是实力吗？\n剩下的宝可梦还有[0200,0000]只！\\r\n\n非常精彩的胜利！！\\f\n",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_script_0667_0042",
+    "original": "げきせんが　よそうされる\nこの　トーナメントでッ！\\f\n\nまさか　まさかの\nかんぜんしょうり！！　グレイトォ！！\\f\n",
+    "translation": "在这场预计会\n激战连连的锦标赛中！\\f\n\n居然，居然是\n完全胜利！！太棒了！！\\f\n",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_script_0667_0043",
+    "original": "じぶんの　パートナーである\nポケモンは　どんな　つよさ？\\f\n\nミックストーナメント！\nさっそく　レッツ　ミックス！！\\f\n",
+    "translation": "自己的搭档\n宝可梦有多强呢？\\f\n\n混合锦标赛！\n马上开始吧！！\\f\n",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_script_0667_0044",
+    "original": "[0100,0000]が　えらんだ\nポケモンは　[0101,0001]です\\f\n",
+    "translation": "[0100,0000]选择的\n宝可梦是[0101,0001]。\\f\n",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_script_0667_0045",
+    "original": "あいての　てもちポケモンから\n１ぴき　えらんでください",
+    "translation": "请从对方的宝可梦中\n选择一只。",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_script_0667_0046",
+    "original": "[0101,0000]で\nよろしいですね？",
+    "translation": "确定是\n[0101,0000]吗？",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_script_0667_0047",
+    "original": "[0100,0000]の\nてもちポケモンは\\f\n\n[0101,0001]　[0101,0002]　[0101,0003]\n[0101,0004]　[0101,0005]　[0101,0006]\\f\n",
+    "translation": "[0100,0000]\n手上的宝可梦是：\\f\n\n[0101,0001]、[0101,0002]、[0101,0003]、\n[0101,0004]、[0101,0005]、[0101,0006]。\\f\n",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_script_0667_0048",
+    "original": "[0100,0000]の\nてもちポケモンは\\f\n\n[0101,0001]　[0101,0002]\n[0101,0003]　[0101,0004]\\f\n",
+    "translation": "[0100,0000]\n手上的宝可梦是：\\f\n\n[0101,0001]、[0101,0002]、\n[0101,0003]、[0101,0004]。\\f\n",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_script_0667_0049",
+    "original": "[0100,0000]の\nてもちポケモンは\\f\n\n[0101,0001]　[0101,0002]\\f\n",
+    "translation": "[0100,0000]\n手上的宝可梦是：\\f\n\n[0101,0001]、[0101,0002]。\\f\n",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_script_0667_0050",
+    "original": "それでは　ミックス　かいし！\\f\n",
+    "translation": "那么开始混合！\\f\n",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_script_0667_0051",
+    "original": "[0100,0000]の　[0101,0001]と\n[0100,0002]の　[0101,0003]を\\r\n\nこうかん　しました\\f\n",
+    "translation": "[0100,0000]的[0101,0001]和\n[0100,0002]的[0101,0003]\\r\n\n交换了。\\f\n",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_script_0667_0052",
+    "original": "それでは　つづけて\n２ひきめの　ミックスです！\\f\n",
+    "translation": "那么继续\n第２只的混合！\\f\n",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_script_0667_0053",
+    "original": "その　ポケモンは\nすでに　えらんでいます\\f\n",
+    "translation": "这只宝可梦\n已经选择了。\\f\n",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_script_0667_0054",
+    "original": "[0101,0000]",
+    "translation": "[0101,0000]",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_script_0667_0055",
+    "original": "[BD00,0004,0000,0002][0101,0000][BD01]",
+    "translation": "[BD00,0004,0000,0002][0101,0000][BD01]",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_script_0667_0056",
+    "original": "[0101,0000]！",
+    "translation": "[0101,0000]！",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_script_0667_0057",
+    "original": "おおーっと\nのこった　ポケモンは　[0200,0000]ひき！\\f\n\nそれでも　かったのは\nじつりょくと　いえるのかあ！？\\f\n",
+    "translation": "啊，\n剩下的宝可梦是[0200,0000]只！\\f\n\n即便如此还是赢了，\n这就是实力吗！？\\f\n",
+    "index": 57
+  }
+]

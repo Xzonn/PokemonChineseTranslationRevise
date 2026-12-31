@@ -1,0 +1,3698 @@
+[
+  {
+    "key": "BW_messages_common_0190_0000",
+    "original": "ー",
+    "translation": "ー",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0190_0001",
+    "original": "ケンタ",
+    "translation": "健太",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0190_0002",
+    "original": "マリ",
+    "translation": "玛莉",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0190_0003",
+    "original": "アル",
+    "translation": "阿尔",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0190_0004",
+    "original": "サワコ",
+    "translation": "佐和子",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0190_0005",
+    "original": "エレナ",
+    "translation": "艾莲娜",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0190_0006",
+    "original": "ダン",
+    "translation": "丹",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0190_0007",
+    "original": "ゴロウ",
+    "translation": "五郎",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0190_0008",
+    "original": "エリ",
+    "translation": "爱理",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0190_0009",
+    "original": "ミキヤ",
+    "translation": "三树也",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0190_0010",
+    "original": "チハル",
+    "translation": "千春",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0190_0011",
+    "original": "ポッド",
+    "translation": "伯特",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0190_0012",
+    "original": "デント",
+    "translation": "天桐",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0190_0013",
+    "original": "コーン",
+    "translation": "寇恩",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0190_0014",
+    "original": "アキホ",
+    "translation": "秋穗",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0190_0015",
+    "original": "マツリ",
+    "translation": "茉莉",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0190_0016",
+    "original": "ウシオ",
+    "translation": "潮",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0190_0017",
+    "original": "ミノル",
+    "translation": "实",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0190_0018",
+    "original": "クミとルミ",
+    "translation": "久美和留美",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0190_0019",
+    "original": "ユウリ",
+    "translation": "友里",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0190_0020",
+    "original": "トモミ",
+    "translation": "友美",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0190_0021",
+    "original": "アロエ",
+    "translation": "芦荟",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0190_0022",
+    "original": "アーティ",
+    "translation": "亚堤",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0190_0023",
+    "original": "カミツレ",
+    "translation": "小菊儿",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0190_0024",
+    "original": "ヤーコン",
+    "translation": "菊老大",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_common_0190_0025",
+    "original": "フウロ",
+    "translation": "风露",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_common_0190_0026",
+    "original": "モリト",
+    "translation": "森户",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_common_0190_0027",
+    "original": "ヤスコ",
+    "translation": "恬心",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_common_0190_0028",
+    "original": "ミゲル",
+    "translation": "米格尔",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_common_0190_0029",
+    "original": "キリ",
+    "translation": "绮莉",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_common_0190_0030",
+    "original": "オサム",
+    "translation": "研武",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_common_0190_0031",
+    "original": "ミリー",
+    "translation": "米莉",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_common_0190_0032",
+    "original": "マヨとマヤ",
+    "translation": "玛雅和玛优",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_common_0190_0033",
+    "original": "カツミ",
+    "translation": "胜海",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_common_0190_0034",
+    "original": "カナ",
+    "translation": "嘉娜",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_common_0190_0035",
+    "original": "スコット",
+    "translation": "斯考特",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_common_0190_0036",
+    "original": "テツゾウ",
+    "translation": "铁藏",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_common_0190_0037",
+    "original": "ザック",
+    "translation": "扎克",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_common_0190_0038",
+    "original": "イワオ",
+    "translation": "严雄",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_common_0190_0039",
+    "original": "クニユキ",
+    "translation": "邦之",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_common_0190_0040",
+    "original": "アユミ",
+    "translation": "亚由美",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_common_0190_0041",
+    "original": "トシヒロ",
+    "translation": "敏弘",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_common_0190_0042",
+    "original": "ノリマサ",
+    "translation": "典正",
+    "index": 42
+  },
+  {
+    "key": "BW_messages_common_0190_0043",
+    "original": "アネット",
+    "translation": "安妮特",
+    "index": 43
+  },
+  {
+    "key": "BW_messages_common_0190_0044",
+    "original": "マイケル",
+    "translation": "迈克",
+    "index": 44
+  },
+  {
+    "key": "BW_messages_common_0190_0045",
+    "original": "チヒロ",
+    "translation": "千寻",
+    "index": 45
+  },
+  {
+    "key": "BW_messages_common_0190_0046",
+    "original": "ジョージ",
+    "translation": "乔治",
+    "index": 46
+  },
+  {
+    "key": "BW_messages_common_0190_0047",
+    "original": "タクヤ",
+    "translation": "拓哉",
+    "index": 47
+  },
+  {
+    "key": "BW_messages_common_0190_0048",
+    "original": "ポール",
+    "translation": "保罗",
+    "index": 48
+  },
+  {
+    "key": "BW_messages_common_0190_0049",
+    "original": "ジョナサン",
+    "translation": "乔纳森",
+    "index": 49
+  },
+  {
+    "key": "BW_messages_common_0190_0050",
+    "original": "マリカ",
+    "translation": "真理香",
+    "index": 50
+  },
+  {
+    "key": "BW_messages_common_0190_0051",
+    "original": "サイト",
+    "translation": "才人",
+    "index": 51
+  },
+  {
+    "key": "BW_messages_common_0190_0052",
+    "original": "イノリ",
+    "translation": "祈梨",
+    "index": 52
+  },
+  {
+    "key": "BW_messages_common_0190_0053",
+    "original": "チェレン",
+    "translation": "黑连",
+    "index": 53
+  },
+  {
+    "key": "BW_messages_common_0190_0054",
+    "original": "チェレン",
+    "translation": "黑连",
+    "index": 54
+  },
+  {
+    "key": "BW_messages_common_0190_0055",
+    "original": "チェレン",
+    "translation": "黑连",
+    "index": 55
+  },
+  {
+    "key": "BW_messages_common_0190_0056",
+    "original": "チェレン",
+    "translation": "黑连",
+    "index": 56
+  },
+  {
+    "key": "BW_messages_common_0190_0057",
+    "original": "チェレン",
+    "translation": "黑连",
+    "index": 57
+  },
+  {
+    "key": "BW_messages_common_0190_0058",
+    "original": "チェレン",
+    "translation": "黑连",
+    "index": 58
+  },
+  {
+    "key": "BW_messages_common_0190_0059",
+    "original": "ベル",
+    "translation": "白露",
+    "index": 59
+  },
+  {
+    "key": "BW_messages_common_0190_0060",
+    "original": "ベル",
+    "translation": "白露",
+    "index": 60
+  },
+  {
+    "key": "BW_messages_common_0190_0061",
+    "original": "ベル",
+    "translation": "白露",
+    "index": 61
+  },
+  {
+    "key": "BW_messages_common_0190_0062",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 62
+  },
+  {
+    "key": "BW_messages_common_0190_0063",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 63
+  },
+  {
+    "key": "BW_messages_common_0190_0064",
+    "original": "Ｎ",
+    "translation": "Ｎ",
+    "index": 64
+  },
+  {
+    "key": "BW_messages_common_0190_0065",
+    "original": "Ｎ",
+    "translation": "Ｎ",
+    "index": 65
+  },
+  {
+    "key": "BW_messages_common_0190_0066",
+    "original": "トモヒコ",
+    "translation": "智彦",
+    "index": 66
+  },
+  {
+    "key": "BW_messages_common_0190_0067",
+    "original": "ロラン",
+    "translation": "罗兰",
+    "index": 67
+  },
+  {
+    "key": "BW_messages_common_0190_0068",
+    "original": "アヤノ",
+    "translation": "绫野",
+    "index": 68
+  },
+  {
+    "key": "BW_messages_common_0190_0069",
+    "original": "コレット",
+    "translation": "柯蕾特",
+    "index": 69
+  },
+  {
+    "key": "BW_messages_common_0190_0070",
+    "original": "ソウイチ",
+    "translation": "苍一",
+    "index": 70
+  },
+  {
+    "key": "BW_messages_common_0190_0071",
+    "original": "ヨシアキ",
+    "translation": "良明",
+    "index": 71
+  },
+  {
+    "key": "BW_messages_common_0190_0072",
+    "original": "カツジ",
+    "translation": "胜治",
+    "index": 72
+  },
+  {
+    "key": "BW_messages_common_0190_0073",
+    "original": "ゲンタ",
+    "translation": "源太",
+    "index": 73
+  },
+  {
+    "key": "BW_messages_common_0190_0074",
+    "original": "エイサク",
+    "translation": "荣作",
+    "index": 74
+  },
+  {
+    "key": "BW_messages_common_0190_0075",
+    "original": "ライアン",
+    "translation": "雷恩",
+    "index": 75
+  },
+  {
+    "key": "BW_messages_common_0190_0076",
+    "original": "ノリヒロ",
+    "translation": "典弘",
+    "index": 76
+  },
+  {
+    "key": "BW_messages_common_0190_0077",
+    "original": "エディ",
+    "translation": "艾迪",
+    "index": 77
+  },
+  {
+    "key": "BW_messages_common_0190_0078",
+    "original": "マシュー",
+    "translation": "马修",
+    "index": 78
+  },
+  {
+    "key": "BW_messages_common_0190_0079",
+    "original": "●",
+    "translation": "●",
+    "index": 79
+  },
+  {
+    "key": "BW_messages_common_0190_0080",
+    "original": "●",
+    "translation": "●",
+    "index": 80
+  },
+  {
+    "key": "BW_messages_common_0190_0081",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 81
+  },
+  {
+    "key": "BW_messages_common_0190_0082",
+    "original": "ボビー",
+    "translation": "鲍比",
+    "index": 82
+  },
+  {
+    "key": "BW_messages_common_0190_0083",
+    "original": "ジョン",
+    "translation": "约翰",
+    "index": 83
+  },
+  {
+    "key": "BW_messages_common_0190_0084",
+    "original": "シュウヘイ",
+    "translation": "纯平",
+    "index": 84
+  },
+  {
+    "key": "BW_messages_common_0190_0085",
+    "original": "タカヒロ",
+    "translation": "高弘",
+    "index": 85
+  },
+  {
+    "key": "BW_messages_common_0190_0086",
+    "original": "ヨシオ",
+    "translation": "义雄",
+    "index": 86
+  },
+  {
+    "key": "BW_messages_common_0190_0087",
+    "original": "ノリコ",
+    "translation": "纪子",
+    "index": 87
+  },
+  {
+    "key": "BW_messages_common_0190_0088",
+    "original": "サトミ",
+    "translation": "聪美",
+    "index": 88
+  },
+  {
+    "key": "BW_messages_common_0190_0089",
+    "original": "Ｎ",
+    "translation": "Ｎ",
+    "index": 89
+  },
+  {
+    "key": "BW_messages_common_0190_0090",
+    "original": "チェレン",
+    "translation": "黑连",
+    "index": 90
+  },
+  {
+    "key": "BW_messages_common_0190_0091",
+    "original": "チェレン",
+    "translation": "黑连",
+    "index": 91
+  },
+  {
+    "key": "BW_messages_common_0190_0092",
+    "original": "チェレン",
+    "translation": "黑连",
+    "index": 92
+  },
+  {
+    "key": "BW_messages_common_0190_0093",
+    "original": "ミチコ",
+    "translation": "美知子",
+    "index": 93
+  },
+  {
+    "key": "BW_messages_common_0190_0094",
+    "original": "モモコ",
+    "translation": "桃子",
+    "index": 94
+  },
+  {
+    "key": "BW_messages_common_0190_0095",
+    "original": "エツコ",
+    "translation": "悦子",
+    "index": 95
+  },
+  {
+    "key": "BW_messages_common_0190_0096",
+    "original": "チアキ",
+    "translation": "千秋",
+    "index": 96
+  },
+  {
+    "key": "BW_messages_common_0190_0097",
+    "original": "テルミ",
+    "translation": "辉实",
+    "index": 97
+  },
+  {
+    "key": "BW_messages_common_0190_0098",
+    "original": "ミサト",
+    "translation": "美里",
+    "index": 98
+  },
+  {
+    "key": "BW_messages_common_0190_0099",
+    "original": "アサミ",
+    "translation": "麻美",
+    "index": 99
+  },
+  {
+    "key": "BW_messages_common_0190_0100",
+    "original": "ステラ",
+    "translation": "思蒂拉",
+    "index": 100
+  },
+  {
+    "key": "BW_messages_common_0190_0101",
+    "original": "サヤ",
+    "translation": "沙耶",
+    "index": 101
+  },
+  {
+    "key": "BW_messages_common_0190_0102",
+    "original": "ヒトミ",
+    "translation": "瞳",
+    "index": 102
+  },
+  {
+    "key": "BW_messages_common_0190_0103",
+    "original": "ヨハン",
+    "translation": "约翰",
+    "index": 103
+  },
+  {
+    "key": "BW_messages_common_0190_0104",
+    "original": "ナオト",
+    "translation": "直人",
+    "index": 104
+  },
+  {
+    "key": "BW_messages_common_0190_0105",
+    "original": "タクミ",
+    "translation": "拓海",
+    "index": 105
+  },
+  {
+    "key": "BW_messages_common_0190_0106",
+    "original": "リュウヘイ",
+    "translation": "龙平",
+    "index": 106
+  },
+  {
+    "key": "BW_messages_common_0190_0107",
+    "original": "キミコ",
+    "translation": "纪美子",
+    "index": 107
+  },
+  {
+    "key": "BW_messages_common_0190_0108",
+    "original": "ヨシヒコ",
+    "translation": "佳彦",
+    "index": 108
+  },
+  {
+    "key": "BW_messages_common_0190_0109",
+    "original": "ツヨシ",
+    "translation": "毅",
+    "index": 109
+  },
+  {
+    "key": "BW_messages_common_0190_0110",
+    "original": "テッペイ",
+    "translation": "铁平",
+    "index": 110
+  },
+  {
+    "key": "BW_messages_common_0190_0111",
+    "original": "ケンタロウ",
+    "translation": "健太郎",
+    "index": 111
+  },
+  {
+    "key": "BW_messages_common_0190_0112",
+    "original": "アキヒト",
+    "translation": "秋人",
+    "index": 112
+  },
+  {
+    "key": "BW_messages_common_0190_0113",
+    "original": "ナオユキ",
+    "translation": "尚行",
+    "index": 113
+  },
+  {
+    "key": "BW_messages_common_0190_0114",
+    "original": "スティーブ",
+    "translation": "史蒂夫",
+    "index": 114
+  },
+  {
+    "key": "BW_messages_common_0190_0115",
+    "original": "トモフミ",
+    "translation": "朋史",
+    "index": 115
+  },
+  {
+    "key": "BW_messages_common_0190_0116",
+    "original": "アカリ",
+    "translation": "明莉",
+    "index": 116
+  },
+  {
+    "key": "BW_messages_common_0190_0117",
+    "original": "ナオコ",
+    "translation": "奈绪子",
+    "index": 117
+  },
+  {
+    "key": "BW_messages_common_0190_0118",
+    "original": "ユウマ",
+    "translation": "幽真",
+    "index": 118
+  },
+  {
+    "key": "BW_messages_common_0190_0119",
+    "original": "レイジ",
+    "translation": "礼二",
+    "index": 119
+  },
+  {
+    "key": "BW_messages_common_0190_0120",
+    "original": "サイコ",
+    "translation": "菁莘",
+    "index": 120
+  },
+  {
+    "key": "BW_messages_common_0190_0121",
+    "original": "リン",
+    "translation": "琳恩",
+    "index": 121
+  },
+  {
+    "key": "BW_messages_common_0190_0122",
+    "original": "ロブ",
+    "translation": "罗伯特",
+    "index": 122
+  },
+  {
+    "key": "BW_messages_common_0190_0123",
+    "original": "リイチ",
+    "translation": "瑞驰",
+    "index": 123
+  },
+  {
+    "key": "BW_messages_common_0190_0124",
+    "original": "タイゾウ",
+    "translation": "泰宗",
+    "index": 124
+  },
+  {
+    "key": "BW_messages_common_0190_0125",
+    "original": "クリフ",
+    "translation": "悬崖",
+    "index": 125
+  },
+  {
+    "key": "BW_messages_common_0190_0126",
+    "original": "●",
+    "translation": "●",
+    "index": 126
+  },
+  {
+    "key": "BW_messages_common_0190_0127",
+    "original": "ムネノリ",
+    "translation": "宗仙",
+    "index": 127
+  },
+  {
+    "key": "BW_messages_common_0190_0128",
+    "original": "テツハル",
+    "translation": "哲遥",
+    "index": 128
+  },
+  {
+    "key": "BW_messages_common_0190_0129",
+    "original": "トニー",
+    "translation": "托尼",
+    "index": 129
+  },
+  {
+    "key": "BW_messages_common_0190_0130",
+    "original": "ロベルト",
+    "translation": "罗伯特",
+    "index": 130
+  },
+  {
+    "key": "BW_messages_common_0190_0131",
+    "original": "ハチク",
+    "translation": "哈奇库",
+    "index": 131
+  },
+  {
+    "key": "BW_messages_common_0190_0132",
+    "original": "アイリス",
+    "translation": "艾莉丝",
+    "index": 132
+  },
+  {
+    "key": "BW_messages_common_0190_0133",
+    "original": "シャガ",
+    "translation": "夏卡",
+    "index": 133
+  },
+  {
+    "key": "BW_messages_common_0190_0134",
+    "original": "エイキチ",
+    "translation": "永吉",
+    "index": 134
+  },
+  {
+    "key": "BW_messages_common_0190_0135",
+    "original": "リュウジ",
+    "translation": "良治",
+    "index": 135
+  },
+  {
+    "key": "BW_messages_common_0190_0136",
+    "original": "テツヤ",
+    "translation": "铁哉",
+    "index": 136
+  },
+  {
+    "key": "BW_messages_common_0190_0137",
+    "original": "シンノスケ",
+    "translation": "新之助",
+    "index": 137
+  },
+  {
+    "key": "BW_messages_common_0190_0138",
+    "original": "ケンジロウ",
+    "translation": "健仲",
+    "index": 138
+  },
+  {
+    "key": "BW_messages_common_0190_0139",
+    "original": "テイコ",
+    "translation": "黛珂",
+    "index": 139
+  },
+  {
+    "key": "BW_messages_common_0190_0140",
+    "original": "シンゴ",
+    "translation": "真悟",
+    "index": 140
+  },
+  {
+    "key": "BW_messages_common_0190_0141",
+    "original": "コウヘイ",
+    "translation": "孝平",
+    "index": 141
+  },
+  {
+    "key": "BW_messages_common_0190_0142",
+    "original": "アキラ",
+    "translation": "明",
+    "index": 142
+  },
+  {
+    "key": "BW_messages_common_0190_0143",
+    "original": "トモキ",
+    "translation": "友树",
+    "index": 143
+  },
+  {
+    "key": "BW_messages_common_0190_0144",
+    "original": "レツジ",
+    "translation": "列志",
+    "index": 144
+  },
+  {
+    "key": "BW_messages_common_0190_0145",
+    "original": "ケイタ",
+    "translation": "庆泰",
+    "index": 145
+  },
+  {
+    "key": "BW_messages_common_0190_0146",
+    "original": "ショウタ",
+    "translation": "翔太",
+    "index": 146
+  },
+  {
+    "key": "BW_messages_common_0190_0147",
+    "original": "カズキ",
+    "translation": "和树",
+    "index": 147
+  },
+  {
+    "key": "BW_messages_common_0190_0148",
+    "original": "トモヒロ",
+    "translation": "智弘",
+    "index": 148
+  },
+  {
+    "key": "BW_messages_common_0190_0149",
+    "original": "カズトモ",
+    "translation": "一知",
+    "index": 149
+  },
+  {
+    "key": "BW_messages_common_0190_0150",
+    "original": "ケンイチ",
+    "translation": "健一",
+    "index": 150
+  },
+  {
+    "key": "BW_messages_common_0190_0151",
+    "original": "ヒロカズ",
+    "translation": "敦和",
+    "index": 151
+  },
+  {
+    "key": "BW_messages_common_0190_0152",
+    "original": "サチコ",
+    "translation": "幸红",
+    "index": 152
+  },
+  {
+    "key": "BW_messages_common_0190_0153",
+    "original": "ススム",
+    "translation": "进",
+    "index": 153
+  },
+  {
+    "key": "BW_messages_common_0190_0154",
+    "original": "ミキヒロ",
+    "translation": "干宏",
+    "index": 154
+  },
+  {
+    "key": "BW_messages_common_0190_0155",
+    "original": "トモコ",
+    "translation": "智子",
+    "index": 155
+  },
+  {
+    "key": "BW_messages_common_0190_0156",
+    "original": "アンナ",
+    "translation": "安娜",
+    "index": 156
+  },
+  {
+    "key": "BW_messages_common_0190_0157",
+    "original": "ジムとサブ",
+    "translation": "吉姆和萨布",
+    "index": 157
+  },
+  {
+    "key": "BW_messages_common_0190_0158",
+    "original": "エイミ",
+    "translation": "瑛美",
+    "index": 158
+  },
+  {
+    "key": "BW_messages_common_0190_0159",
+    "original": "マコト",
+    "translation": "雅琴",
+    "index": 159
+  },
+  {
+    "key": "BW_messages_common_0190_0160",
+    "original": "リ",
+    "translation": "李儿",
+    "index": 160
+  },
+  {
+    "key": "BW_messages_common_0190_0161",
+    "original": "ミナコ",
+    "translation": "美奈子",
+    "index": 161
+  },
+  {
+    "key": "BW_messages_common_0190_0162",
+    "original": "シズエ",
+    "translation": "静江",
+    "index": 162
+  },
+  {
+    "key": "BW_messages_common_0190_0163",
+    "original": "クニミ",
+    "translation": "国美",
+    "index": 163
+  },
+  {
+    "key": "BW_messages_common_0190_0164",
+    "original": "ミユキ",
+    "translation": "美雪",
+    "index": 164
+  },
+  {
+    "key": "BW_messages_common_0190_0165",
+    "original": "カツノリ",
+    "translation": "胜典",
+    "index": 165
+  },
+  {
+    "key": "BW_messages_common_0190_0166",
+    "original": "ヒロノブ",
+    "translation": "广宣",
+    "index": 166
+  },
+  {
+    "key": "BW_messages_common_0190_0167",
+    "original": "カズヤ",
+    "translation": "和也",
+    "index": 167
+  },
+  {
+    "key": "BW_messages_common_0190_0168",
+    "original": "マサシ",
+    "translation": "正志",
+    "index": 168
+  },
+  {
+    "key": "BW_messages_common_0190_0169",
+    "original": "リョウタ",
+    "translation": "良田",
+    "index": 169
+  },
+  {
+    "key": "BW_messages_common_0190_0170",
+    "original": "コウイチ",
+    "translation": "浩一",
+    "index": 170
+  },
+  {
+    "key": "BW_messages_common_0190_0171",
+    "original": "アツヤ",
+    "translation": "敦也",
+    "index": 171
+  },
+  {
+    "key": "BW_messages_common_0190_0172",
+    "original": "タカとシゲ",
+    "translation": "乔和志",
+    "index": 172
+  },
+  {
+    "key": "BW_messages_common_0190_0173",
+    "original": "ヒロとシン",
+    "translation": "广和信",
+    "index": 173
+  },
+  {
+    "key": "BW_messages_common_0190_0174",
+    "original": "タクとヤス",
+    "translation": "拓和易",
+    "index": 174
+  },
+  {
+    "key": "BW_messages_common_0190_0175",
+    "original": "マナとサエ",
+    "translation": "玛娜和沙绘",
+    "index": 175
+  },
+  {
+    "key": "BW_messages_common_0190_0176",
+    "original": "アミとユキ",
+    "translation": "亚美和由纪",
+    "index": 176
+  },
+  {
+    "key": "BW_messages_common_0190_0177",
+    "original": "ボブ",
+    "translation": "鲍勃",
+    "index": 177
+  },
+  {
+    "key": "BW_messages_common_0190_0178",
+    "original": "チェスター",
+    "translation": "贾斯特",
+    "index": 178
+  },
+  {
+    "key": "BW_messages_common_0190_0179",
+    "original": "キヨミ",
+    "translation": "圣美",
+    "index": 179
+  },
+  {
+    "key": "BW_messages_common_0190_0180",
+    "original": "フィリップ",
+    "translation": "飞利浦",
+    "index": 180
+  },
+  {
+    "key": "BW_messages_common_0190_0181",
+    "original": "キョウジ",
+    "translation": "恭治",
+    "index": 181
+  },
+  {
+    "key": "BW_messages_common_0190_0182",
+    "original": "ユタカ",
+    "translation": "裕",
+    "index": 182
+  },
+  {
+    "key": "BW_messages_common_0190_0183",
+    "original": "シンヤ",
+    "translation": "信也",
+    "index": 183
+  },
+  {
+    "key": "BW_messages_common_0190_0184",
+    "original": "アキト",
+    "translation": "明人",
+    "index": 184
+  },
+  {
+    "key": "BW_messages_common_0190_0185",
+    "original": "アラン",
+    "translation": "艾岚",
+    "index": 185
+  },
+  {
+    "key": "BW_messages_common_0190_0186",
+    "original": "シズカ",
+    "translation": "静香",
+    "index": 186
+  },
+  {
+    "key": "BW_messages_common_0190_0187",
+    "original": "シノブ",
+    "translation": "忍",
+    "index": 187
+  },
+  {
+    "key": "BW_messages_common_0190_0188",
+    "original": "アニー",
+    "translation": "安妮",
+    "index": 188
+  },
+  {
+    "key": "BW_messages_common_0190_0189",
+    "original": "マキコ",
+    "translation": "牧子",
+    "index": 189
+  },
+  {
+    "key": "BW_messages_common_0190_0190",
+    "original": "シホ",
+    "translation": "紫穗",
+    "index": 190
+  },
+  {
+    "key": "BW_messages_common_0190_0191",
+    "original": "アレックス",
+    "translation": "阿历克斯",
+    "index": 191
+  },
+  {
+    "key": "BW_messages_common_0190_0192",
+    "original": "ランディ",
+    "translation": "兰迪",
+    "index": 192
+  },
+  {
+    "key": "BW_messages_common_0190_0193",
+    "original": "カツヒコ",
+    "translation": "克彦",
+    "index": 193
+  },
+  {
+    "key": "BW_messages_common_0190_0194",
+    "original": "ガク",
+    "translation": "岳",
+    "index": 194
+  },
+  {
+    "key": "BW_messages_common_0190_0195",
+    "original": "ノボル",
+    "translation": "望峰",
+    "index": 195
+  },
+  {
+    "key": "BW_messages_common_0190_0196",
+    "original": "ジャック",
+    "translation": "杰克",
+    "index": 196
+  },
+  {
+    "key": "BW_messages_common_0190_0197",
+    "original": "●",
+    "translation": "●",
+    "index": 197
+  },
+  {
+    "key": "BW_messages_common_0190_0198",
+    "original": "ヨウスケ",
+    "translation": "洋介",
+    "index": 198
+  },
+  {
+    "key": "BW_messages_common_0190_0199",
+    "original": "ケリー",
+    "translation": "克里",
+    "index": 199
+  },
+  {
+    "key": "BW_messages_common_0190_0200",
+    "original": "リック",
+    "translation": "理克",
+    "index": 200
+  },
+  {
+    "key": "BW_messages_common_0190_0201",
+    "original": "カンキチ",
+    "translation": "勘吉",
+    "index": 201
+  },
+  {
+    "key": "BW_messages_common_0190_0202",
+    "original": "ギンジ",
+    "translation": "银次",
+    "index": 202
+  },
+  {
+    "key": "BW_messages_common_0190_0203",
+    "original": "タモツ",
+    "translation": "保津",
+    "index": 203
+  },
+  {
+    "key": "BW_messages_common_0190_0204",
+    "original": "●",
+    "translation": "●",
+    "index": 204
+  },
+  {
+    "key": "BW_messages_common_0190_0205",
+    "original": "マリナ",
+    "translation": "玛丽娜",
+    "index": 205
+  },
+  {
+    "key": "BW_messages_common_0190_0206",
+    "original": "ヒロト",
+    "translation": "海翔",
+    "index": 206
+  },
+  {
+    "key": "BW_messages_common_0190_0207",
+    "original": "トモ",
+    "translation": "杜若",
+    "index": 207
+  },
+  {
+    "key": "BW_messages_common_0190_0208",
+    "original": "ヒロキ",
+    "translation": "鸿辉",
+    "index": 208
+  },
+  {
+    "key": "BW_messages_common_0190_0209",
+    "original": "ハヅキ",
+    "translation": "羽月",
+    "index": 209
+  },
+  {
+    "key": "BW_messages_common_0190_0210",
+    "original": "ミツヨ",
+    "translation": "满妤",
+    "index": 210
+  },
+  {
+    "key": "BW_messages_common_0190_0211",
+    "original": "ロバート",
+    "translation": "罗伯特",
+    "index": 211
+  },
+  {
+    "key": "BW_messages_common_0190_0212",
+    "original": "サツキ",
+    "translation": "五月",
+    "index": 212
+  },
+  {
+    "key": "BW_messages_common_0190_0213",
+    "original": "ミキコ",
+    "translation": "美季子",
+    "index": 213
+  },
+  {
+    "key": "BW_messages_common_0190_0214",
+    "original": "ヒカル",
+    "translation": "光流",
+    "index": 214
+  },
+  {
+    "key": "BW_messages_common_0190_0215",
+    "original": "タイキ",
+    "translation": "大气",
+    "index": 215
+  },
+  {
+    "key": "BW_messages_common_0190_0216",
+    "original": "ケンスケ",
+    "translation": "健介",
+    "index": 216
+  },
+  {
+    "key": "BW_messages_common_0190_0217",
+    "original": "タダシ",
+    "translation": "忠志",
+    "index": 217
+  },
+  {
+    "key": "BW_messages_common_0190_0218",
+    "original": "Ｎ",
+    "translation": "Ｎ",
+    "index": 218
+  },
+  {
+    "key": "BW_messages_common_0190_0219",
+    "original": "●",
+    "translation": "●",
+    "index": 219
+  },
+  {
+    "key": "BW_messages_common_0190_0220",
+    "original": "●",
+    "translation": "●",
+    "index": 220
+  },
+  {
+    "key": "BW_messages_common_0190_0221",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 221
+  },
+  {
+    "key": "BW_messages_common_0190_0222",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 222
+  },
+  {
+    "key": "BW_messages_common_0190_0223",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 223
+  },
+  {
+    "key": "BW_messages_common_0190_0224",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 224
+  },
+  {
+    "key": "BW_messages_common_0190_0225",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 225
+  },
+  {
+    "key": "BW_messages_common_0190_0226",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 226
+  },
+  {
+    "key": "BW_messages_common_0190_0227",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 227
+  },
+  {
+    "key": "BW_messages_common_0190_0228",
+    "original": "シキミ",
+    "translation": "婉龙",
+    "index": 228
+  },
+  {
+    "key": "BW_messages_common_0190_0229",
+    "original": "レンブ",
+    "translation": "连武",
+    "index": 229
+  },
+  {
+    "key": "BW_messages_common_0190_0230",
+    "original": "ギーマ",
+    "translation": "越橘",
+    "index": 230
+  },
+  {
+    "key": "BW_messages_common_0190_0231",
+    "original": "カトレア",
+    "translation": "嘉德丽雅",
+    "index": 231
+  },
+  {
+    "key": "BW_messages_common_0190_0232",
+    "original": "ゲーチス",
+    "translation": "魁奇思",
+    "index": 232
+  },
+  {
+    "key": "BW_messages_common_0190_0233",
+    "original": "ロウ",
+    "translation": "朗宇",
+    "index": 233
+  },
+  {
+    "key": "BW_messages_common_0190_0234",
+    "original": "シュン",
+    "translation": "光瞬",
+    "index": 234
+  },
+  {
+    "key": "BW_messages_common_0190_0235",
+    "original": "ノゾミ",
+    "translation": "希珍",
+    "index": 235
+  },
+  {
+    "key": "BW_messages_common_0190_0236",
+    "original": "ユウサク",
+    "translation": "约瑟",
+    "index": 236
+  },
+  {
+    "key": "BW_messages_common_0190_0237",
+    "original": "マサユキ",
+    "translation": "昌征",
+    "index": 237
+  },
+  {
+    "key": "BW_messages_common_0190_0238",
+    "original": "カオリ",
+    "translation": "馨仪",
+    "index": 238
+  },
+  {
+    "key": "BW_messages_common_0190_0239",
+    "original": "リサ",
+    "translation": "丽莎",
+    "index": 239
+  },
+  {
+    "key": "BW_messages_common_0190_0240",
+    "original": "ナガアキ",
+    "translation": "永昭",
+    "index": 240
+  },
+  {
+    "key": "BW_messages_common_0190_0241",
+    "original": "モトキ",
+    "translation": "茂秋",
+    "index": 241
+  },
+  {
+    "key": "BW_messages_common_0190_0242",
+    "original": "タカシ",
+    "translation": "隆骏",
+    "index": 242
+  },
+  {
+    "key": "BW_messages_common_0190_0243",
+    "original": "ジロウ",
+    "translation": "峙朗",
+    "index": 243
+  },
+  {
+    "key": "BW_messages_common_0190_0244",
+    "original": "サヤカ",
+    "translation": "清华",
+    "index": 244
+  },
+  {
+    "key": "BW_messages_common_0190_0245",
+    "original": "アスカ",
+    "translation": "明日香",
+    "index": 245
+  },
+  {
+    "key": "BW_messages_common_0190_0246",
+    "original": "ケイゴ",
+    "translation": "启悟",
+    "index": 246
+  },
+  {
+    "key": "BW_messages_common_0190_0247",
+    "original": "デビッド",
+    "translation": "大卫",
+    "index": 247
+  },
+  {
+    "key": "BW_messages_common_0190_0248",
+    "original": "リキヤ",
+    "translation": "力源",
+    "index": 248
+  },
+  {
+    "key": "BW_messages_common_0190_0249",
+    "original": "テルユキ",
+    "translation": "照幸",
+    "index": 249
+  },
+  {
+    "key": "BW_messages_common_0190_0250",
+    "original": "タツマ",
+    "translation": "辰玮",
+    "index": 250
+  },
+  {
+    "key": "BW_messages_common_0190_0251",
+    "original": "チサト",
+    "translation": "芝慧",
+    "index": 251
+  },
+  {
+    "key": "BW_messages_common_0190_0252",
+    "original": "トウシ",
+    "translation": "湛世",
+    "index": 252
+  },
+  {
+    "key": "BW_messages_common_0190_0253",
+    "original": "ミスズ",
+    "translation": "美铃",
+    "index": 253
+  },
+  {
+    "key": "BW_messages_common_0190_0254",
+    "original": "シャオ",
+    "translation": "晓娥",
+    "index": 254
+  },
+  {
+    "key": "BW_messages_common_0190_0255",
+    "original": "タカフミ",
+    "translation": "嵩文",
+    "index": 255
+  },
+  {
+    "key": "BW_messages_common_0190_0256",
+    "original": "タカアキ",
+    "translation": "嵩明",
+    "index": 256
+  },
+  {
+    "key": "BW_messages_common_0190_0257",
+    "original": "ロン",
+    "translation": "龙",
+    "index": 257
+  },
+  {
+    "key": "BW_messages_common_0190_0258",
+    "original": "マリア",
+    "translation": "真理亚",
+    "index": 258
+  },
+  {
+    "key": "BW_messages_common_0190_0259",
+    "original": "タイガ",
+    "translation": "大河",
+    "index": 259
+  },
+  {
+    "key": "BW_messages_common_0190_0260",
+    "original": "ユリア",
+    "translation": "尤莉娅",
+    "index": 260
+  },
+  {
+    "key": "BW_messages_common_0190_0261",
+    "original": "メグミ",
+    "translation": "惠欣",
+    "index": 261
+  },
+  {
+    "key": "BW_messages_common_0190_0262",
+    "original": "テリー",
+    "translation": "泰瑞",
+    "index": 262
+  },
+  {
+    "key": "BW_messages_common_0190_0263",
+    "original": "スズネ",
+    "translation": "铃音",
+    "index": 263
+  },
+  {
+    "key": "BW_messages_common_0190_0264",
+    "original": "レイコ",
+    "translation": "礼慈",
+    "index": 264
+  },
+  {
+    "key": "BW_messages_common_0190_0265",
+    "original": "マドカ",
+    "translation": "圆香",
+    "index": 265
+  },
+  {
+    "key": "BW_messages_common_0190_0266",
+    "original": "クレア",
+    "translation": "克蕾尔",
+    "index": 266
+  },
+  {
+    "key": "BW_messages_common_0190_0267",
+    "original": "ユウカ",
+    "translation": "优佳",
+    "index": 267
+  },
+  {
+    "key": "BW_messages_common_0190_0268",
+    "original": "●",
+    "translation": "●",
+    "index": 268
+  },
+  {
+    "key": "BW_messages_common_0190_0269",
+    "original": "スグル",
+    "translation": "杰伟",
+    "index": 269
+  },
+  {
+    "key": "BW_messages_common_0190_0270",
+    "original": "ユウジ",
+    "translation": "祐仁",
+    "index": 270
+  },
+  {
+    "key": "BW_messages_common_0190_0271",
+    "original": "エイジ",
+    "translation": "英志",
+    "index": 271
+  },
+  {
+    "key": "BW_messages_common_0190_0272",
+    "original": "ケント",
+    "translation": "肯特",
+    "index": 272
+  },
+  {
+    "key": "BW_messages_common_0190_0273",
+    "original": "●",
+    "translation": "●",
+    "index": 273
+  },
+  {
+    "key": "BW_messages_common_0190_0274",
+    "original": "ユウゴ",
+    "translation": "犹戈",
+    "index": 274
+  },
+  {
+    "key": "BW_messages_common_0190_0275",
+    "original": "キム",
+    "translation": "金姆",
+    "index": 275
+  },
+  {
+    "key": "BW_messages_common_0190_0276",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 276
+  },
+  {
+    "key": "BW_messages_common_0190_0277",
+    "original": "●",
+    "translation": "●",
+    "index": 277
+  },
+  {
+    "key": "BW_messages_common_0190_0278",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 278
+  },
+  {
+    "key": "BW_messages_common_0190_0279",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 279
+  },
+  {
+    "key": "BW_messages_common_0190_0280",
+    "original": "●",
+    "translation": "●",
+    "index": 280
+  },
+  {
+    "key": "BW_messages_common_0190_0281",
+    "original": "ナツキ",
+    "translation": "夏纪",
+    "index": 281
+  },
+  {
+    "key": "BW_messages_common_0190_0282",
+    "original": "●",
+    "translation": "●",
+    "index": 282
+  },
+  {
+    "key": "BW_messages_common_0190_0283",
+    "original": "●",
+    "translation": "●",
+    "index": 283
+  },
+  {
+    "key": "BW_messages_common_0190_0284",
+    "original": "フユタ",
+    "translation": "冬田",
+    "index": 284
+  },
+  {
+    "key": "BW_messages_common_0190_0285",
+    "original": "ミハル",
+    "translation": "美春",
+    "index": 285
+  },
+  {
+    "key": "BW_messages_common_0190_0286",
+    "original": "●",
+    "translation": "●",
+    "index": 286
+  },
+  {
+    "key": "BW_messages_common_0190_0287",
+    "original": "チェレン",
+    "translation": "黑连",
+    "index": 287
+  },
+  {
+    "key": "BW_messages_common_0190_0288",
+    "original": "チェレン",
+    "translation": "黑连",
+    "index": 288
+  },
+  {
+    "key": "BW_messages_common_0190_0289",
+    "original": "チェレン",
+    "translation": "黑连",
+    "index": 289
+  },
+  {
+    "key": "BW_messages_common_0190_0290",
+    "original": "キーン",
+    "translation": "基恩",
+    "index": 290
+  },
+  {
+    "key": "BW_messages_common_0190_0291",
+    "original": "ガンスケ",
+    "translation": "顽辅",
+    "index": 291
+  },
+  {
+    "key": "BW_messages_common_0190_0292",
+    "original": "ミズホ",
+    "translation": "瑞穗",
+    "index": 292
+  },
+  {
+    "key": "BW_messages_common_0190_0293",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 293
+  },
+  {
+    "key": "BW_messages_common_0190_0294",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 294
+  },
+  {
+    "key": "BW_messages_common_0190_0295",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 295
+  },
+  {
+    "key": "BW_messages_common_0190_0296",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 296
+  },
+  {
+    "key": "BW_messages_common_0190_0297",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 297
+  },
+  {
+    "key": "BW_messages_common_0190_0298",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 298
+  },
+  {
+    "key": "BW_messages_common_0190_0299",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 299
+  },
+  {
+    "key": "BW_messages_common_0190_0300",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 300
+  },
+  {
+    "key": "BW_messages_common_0190_0301",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 301
+  },
+  {
+    "key": "BW_messages_common_0190_0302",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 302
+  },
+  {
+    "key": "BW_messages_common_0190_0303",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 303
+  },
+  {
+    "key": "BW_messages_common_0190_0304",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 304
+  },
+  {
+    "key": "BW_messages_common_0190_0305",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 305
+  },
+  {
+    "key": "BW_messages_common_0190_0306",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 306
+  },
+  {
+    "key": "BW_messages_common_0190_0307",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 307
+  },
+  {
+    "key": "BW_messages_common_0190_0308",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 308
+  },
+  {
+    "key": "BW_messages_common_0190_0309",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 309
+  },
+  {
+    "key": "BW_messages_common_0190_0310",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 310
+  },
+  {
+    "key": "BW_messages_common_0190_0311",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 311
+  },
+  {
+    "key": "BW_messages_common_0190_0312",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 312
+  },
+  {
+    "key": "BW_messages_common_0190_0313",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 313
+  },
+  {
+    "key": "BW_messages_common_0190_0314",
+    "original": "マリー",
+    "translation": "玛丽",
+    "index": 314
+  },
+  {
+    "key": "BW_messages_common_0190_0315",
+    "original": "エレナ",
+    "translation": "艾莲娜",
+    "index": 315
+  },
+  {
+    "key": "BW_messages_common_0190_0316",
+    "original": "エレナ",
+    "translation": "艾莲娜",
+    "index": 316
+  },
+  {
+    "key": "BW_messages_common_0190_0317",
+    "original": "エレナ",
+    "translation": "艾莲娜",
+    "index": 317
+  },
+  {
+    "key": "BW_messages_common_0190_0318",
+    "original": "アネット",
+    "translation": "安妮特",
+    "index": 318
+  },
+  {
+    "key": "BW_messages_common_0190_0319",
+    "original": "ジェームス",
+    "translation": "詹姆斯",
+    "index": 319
+  },
+  {
+    "key": "BW_messages_common_0190_0320",
+    "original": "アレックス",
+    "translation": "阿历克斯",
+    "index": 320
+  },
+  {
+    "key": "BW_messages_common_0190_0321",
+    "original": "アレックス",
+    "translation": "阿历克斯",
+    "index": 321
+  },
+  {
+    "key": "BW_messages_common_0190_0322",
+    "original": "アレックス",
+    "translation": "阿历克斯",
+    "index": 322
+  },
+  {
+    "key": "BW_messages_common_0190_0323",
+    "original": "ランディ",
+    "translation": "兰迪",
+    "index": 323
+  },
+  {
+    "key": "BW_messages_common_0190_0324",
+    "original": "マルコ",
+    "translation": "马可",
+    "index": 324
+  },
+  {
+    "key": "BW_messages_common_0190_0325",
+    "original": "トニー",
+    "translation": "托尼",
+    "index": 325
+  },
+  {
+    "key": "BW_messages_common_0190_0326",
+    "original": "トニー",
+    "translation": "托尼",
+    "index": 326
+  },
+  {
+    "key": "BW_messages_common_0190_0327",
+    "original": "トニー",
+    "translation": "托尼",
+    "index": 327
+  },
+  {
+    "key": "BW_messages_common_0190_0328",
+    "original": "ロベルト",
+    "translation": "罗伯特",
+    "index": 328
+  },
+  {
+    "key": "BW_messages_common_0190_0329",
+    "original": "ダイスケ",
+    "translation": "大介",
+    "index": 329
+  },
+  {
+    "key": "BW_messages_common_0190_0330",
+    "original": "ダン",
+    "translation": "丹",
+    "index": 330
+  },
+  {
+    "key": "BW_messages_common_0190_0331",
+    "original": "ダン",
+    "translation": "丹",
+    "index": 331
+  },
+  {
+    "key": "BW_messages_common_0190_0332",
+    "original": "ダン",
+    "translation": "丹",
+    "index": 332
+  },
+  {
+    "key": "BW_messages_common_0190_0333",
+    "original": "ボブ",
+    "translation": "鲍勃",
+    "index": 333
+  },
+  {
+    "key": "BW_messages_common_0190_0334",
+    "original": "マイク",
+    "translation": "麦克",
+    "index": 334
+  },
+  {
+    "key": "BW_messages_common_0190_0335",
+    "original": "ボビー",
+    "translation": "鲍比",
+    "index": 335
+  },
+  {
+    "key": "BW_messages_common_0190_0336",
+    "original": "ボビー",
+    "translation": "鲍比",
+    "index": 336
+  },
+  {
+    "key": "BW_messages_common_0190_0337",
+    "original": "ボビー",
+    "translation": "鲍比",
+    "index": 337
+  },
+  {
+    "key": "BW_messages_common_0190_0338",
+    "original": "ジョン",
+    "translation": "约翰",
+    "index": 338
+  },
+  {
+    "key": "BW_messages_common_0190_0339",
+    "original": "タカとシゲ",
+    "translation": "乔和志",
+    "index": 339
+  },
+  {
+    "key": "BW_messages_common_0190_0340",
+    "original": "タカとシゲ",
+    "translation": "乔和志",
+    "index": 340
+  },
+  {
+    "key": "BW_messages_common_0190_0341",
+    "original": "ヒロとシン",
+    "translation": "广和信",
+    "index": 341
+  },
+  {
+    "key": "BW_messages_common_0190_0342",
+    "original": "ヒロとシン",
+    "translation": "广和信",
+    "index": 342
+  },
+  {
+    "key": "BW_messages_common_0190_0343",
+    "original": "タクとヤス",
+    "translation": "拓和易",
+    "index": 343
+  },
+  {
+    "key": "BW_messages_common_0190_0344",
+    "original": "タクとヤス",
+    "translation": "拓和易",
+    "index": 344
+  },
+  {
+    "key": "BW_messages_common_0190_0345",
+    "original": "タツとマサ",
+    "translation": "达和真麻",
+    "index": 345
+  },
+  {
+    "key": "BW_messages_common_0190_0346",
+    "original": "カツとゴウ",
+    "translation": "胜和豪",
+    "index": 346
+  },
+  {
+    "key": "BW_messages_common_0190_0347",
+    "original": "マナとサエ",
+    "translation": "玛娜和沙绘",
+    "index": 347
+  },
+  {
+    "key": "BW_messages_common_0190_0348",
+    "original": "マナとサエ",
+    "translation": "玛娜和沙绘",
+    "index": 348
+  },
+  {
+    "key": "BW_messages_common_0190_0349",
+    "original": "アミとユキ",
+    "translation": "亚美和由纪",
+    "index": 349
+  },
+  {
+    "key": "BW_messages_common_0190_0350",
+    "original": "アミとユキ",
+    "translation": "亚美和由纪",
+    "index": 350
+  },
+  {
+    "key": "BW_messages_common_0190_0351",
+    "original": "カホとマコ",
+    "translation": "嘉穗和真子",
+    "index": 351
+  },
+  {
+    "key": "BW_messages_common_0190_0352",
+    "original": "アイとソラ",
+    "translation": "蓝和空",
+    "index": 352
+  },
+  {
+    "key": "BW_messages_common_0190_0353",
+    "original": "ミクとサエ",
+    "translation": "美久和沙江",
+    "index": 353
+  },
+  {
+    "key": "BW_messages_common_0190_0354",
+    "original": "リカ",
+    "translation": "梨华",
+    "index": 354
+  },
+  {
+    "key": "BW_messages_common_0190_0355",
+    "original": "マナブ",
+    "translation": "学武",
+    "index": 355
+  },
+  {
+    "key": "BW_messages_common_0190_0356",
+    "original": "コズエ",
+    "translation": "梢",
+    "index": 356
+  },
+  {
+    "key": "BW_messages_common_0190_0357",
+    "original": "ルーシー",
+    "translation": "露西",
+    "index": 357
+  },
+  {
+    "key": "BW_messages_common_0190_0358",
+    "original": "タツヤ",
+    "translation": "达也",
+    "index": 358
+  },
+  {
+    "key": "BW_messages_common_0190_0359",
+    "original": "アレン",
+    "translation": "艾伦",
+    "index": 359
+  },
+  {
+    "key": "BW_messages_common_0190_0360",
+    "original": "サユリ",
+    "translation": "小百合",
+    "index": 360
+  },
+  {
+    "key": "BW_messages_common_0190_0361",
+    "original": "ヒロユキ",
+    "translation": "浩之",
+    "index": 361
+  },
+  {
+    "key": "BW_messages_common_0190_0362",
+    "original": "イクエ",
+    "translation": "郁惠",
+    "index": 362
+  },
+  {
+    "key": "BW_messages_common_0190_0363",
+    "original": "ヒサシ",
+    "translation": "永志",
+    "index": 363
+  },
+  {
+    "key": "BW_messages_common_0190_0364",
+    "original": "ナナ",
+    "translation": "娜娜",
+    "index": 364
+  },
+  {
+    "key": "BW_messages_common_0190_0365",
+    "original": "ヨシノリ",
+    "translation": "义则",
+    "index": 365
+  },
+  {
+    "key": "BW_messages_common_0190_0366",
+    "original": "イクミ",
+    "translation": "育美",
+    "index": 366
+  },
+  {
+    "key": "BW_messages_common_0190_0367",
+    "original": "ソフィ",
+    "translation": "苏菲",
+    "index": 367
+  },
+  {
+    "key": "BW_messages_common_0190_0368",
+    "original": "アンソニー",
+    "translation": "安东尼",
+    "index": 368
+  },
+  {
+    "key": "BW_messages_common_0190_0369",
+    "original": "エミリア",
+    "translation": "艾米莉亚",
+    "index": 369
+  },
+  {
+    "key": "BW_messages_common_0190_0370",
+    "original": "マサオミ",
+    "translation": "雅臣",
+    "index": 370
+  },
+  {
+    "key": "BW_messages_common_0190_0371",
+    "original": "フミヒト",
+    "translation": "文仁",
+    "index": 371
+  },
+  {
+    "key": "BW_messages_common_0190_0372",
+    "original": "ユウキ",
+    "translation": "雪辉",
+    "index": 372
+  },
+  {
+    "key": "BW_messages_common_0190_0373",
+    "original": "ヒロシ",
+    "translation": "宏之",
+    "index": 373
+  },
+  {
+    "key": "BW_messages_common_0190_0374",
+    "original": "ケサコ",
+    "translation": "今朝子",
+    "index": 374
+  },
+  {
+    "key": "BW_messages_common_0190_0375",
+    "original": "マサフミ",
+    "translation": "正文",
+    "index": 375
+  },
+  {
+    "key": "BW_messages_common_0190_0376",
+    "original": "コウジ",
+    "translation": "浩二",
+    "index": 376
+  },
+  {
+    "key": "BW_messages_common_0190_0377",
+    "original": "ユリエ",
+    "translation": "百合惠",
+    "index": 377
+  },
+  {
+    "key": "BW_messages_common_0190_0378",
+    "original": "ナナコ",
+    "translation": "奈奈子",
+    "index": 378
+  },
+  {
+    "key": "BW_messages_common_0190_0379",
+    "original": "トシオ",
+    "translation": "俊夫",
+    "index": 379
+  },
+  {
+    "key": "BW_messages_common_0190_0380",
+    "original": "アツコ",
+    "translation": "淳子",
+    "index": 380
+  },
+  {
+    "key": "BW_messages_common_0190_0381",
+    "original": "ノブシゲ",
+    "translation": "宣成",
+    "index": 381
+  },
+  {
+    "key": "BW_messages_common_0190_0382",
+    "original": "パティ",
+    "translation": "帕蒂",
+    "index": 382
+  },
+  {
+    "key": "BW_messages_common_0190_0383",
+    "original": "ヒロム",
+    "translation": "宏武",
+    "index": 383
+  },
+  {
+    "key": "BW_messages_common_0190_0384",
+    "original": "リョウイチ",
+    "translation": "亮一",
+    "index": 384
+  },
+  {
+    "key": "BW_messages_common_0190_0385",
+    "original": "フミエ",
+    "translation": "雪绘",
+    "index": 385
+  },
+  {
+    "key": "BW_messages_common_0190_0386",
+    "original": "ツカサ",
+    "translation": "司",
+    "index": 386
+  },
+  {
+    "key": "BW_messages_common_0190_0387",
+    "original": "ヤヨイ",
+    "translation": "弥生",
+    "index": 387
+  },
+  {
+    "key": "BW_messages_common_0190_0388",
+    "original": "カズマサ",
+    "translation": "和政",
+    "index": 388
+  },
+  {
+    "key": "BW_messages_common_0190_0389",
+    "original": "エイタロウ",
+    "translation": "伊太郎",
+    "index": 389
+  },
+  {
+    "key": "BW_messages_common_0190_0390",
+    "original": "レイカ",
+    "translation": "丽华",
+    "index": 390
+  },
+  {
+    "key": "BW_messages_common_0190_0391",
+    "original": "デヴィッド",
+    "translation": "大卫",
+    "index": 391
+  },
+  {
+    "key": "BW_messages_common_0190_0392",
+    "original": "ショウイチ",
+    "translation": "翔一",
+    "index": 392
+  },
+  {
+    "key": "BW_messages_common_0190_0393",
+    "original": "チャーリー",
+    "translation": "查理",
+    "index": 393
+  },
+  {
+    "key": "BW_messages_common_0190_0394",
+    "original": "ピエール",
+    "translation": "皮埃尔",
+    "index": 394
+  },
+  {
+    "key": "BW_messages_common_0190_0395",
+    "original": "ジェフ",
+    "translation": "杰夫",
+    "index": 395
+  },
+  {
+    "key": "BW_messages_common_0190_0396",
+    "original": "アリカ",
+    "translation": "有佳",
+    "index": 396
+  },
+  {
+    "key": "BW_messages_common_0190_0397",
+    "original": "ヒヅキ",
+    "translation": "妃月",
+    "index": 397
+  },
+  {
+    "key": "BW_messages_common_0190_0398",
+    "original": "ダイサク",
+    "translation": "太作",
+    "index": 398
+  },
+  {
+    "key": "BW_messages_common_0190_0399",
+    "original": "マユコ",
+    "translation": "真由子",
+    "index": 399
+  },
+  {
+    "key": "BW_messages_common_0190_0400",
+    "original": "モトヤス",
+    "translation": "元靖",
+    "index": 400
+  },
+  {
+    "key": "BW_messages_common_0190_0401",
+    "original": "ユウミ",
+    "translation": "友美",
+    "index": 401
+  },
+  {
+    "key": "BW_messages_common_0190_0402",
+    "original": "トモヤ",
+    "translation": "友也",
+    "index": 402
+  },
+  {
+    "key": "BW_messages_common_0190_0403",
+    "original": "チェレン",
+    "translation": "黑连",
+    "index": 403
+  },
+  {
+    "key": "BW_messages_common_0190_0404",
+    "original": "チェレン",
+    "translation": "黑连",
+    "index": 404
+  },
+  {
+    "key": "BW_messages_common_0190_0405",
+    "original": "チェレン",
+    "translation": "黑连",
+    "index": 405
+  },
+  {
+    "key": "BW_messages_common_0190_0406",
+    "original": "ノボリ",
+    "translation": "北尚",
+    "index": 406
+  },
+  {
+    "key": "BW_messages_common_0190_0407",
+    "original": "アデク",
+    "translation": "阿戴克",
+    "index": 407
+  },
+  {
+    "key": "BW_messages_common_0190_0408",
+    "original": "ハヤタ",
+    "translation": "隼太",
+    "index": 408
+  },
+  {
+    "key": "BW_messages_common_0190_0409",
+    "original": "フウカ",
+    "translation": "风香",
+    "index": 409
+  },
+  {
+    "key": "BW_messages_common_0190_0410",
+    "original": "ショウコ",
+    "translation": "翔子",
+    "index": 410
+  },
+  {
+    "key": "BW_messages_common_0190_0411",
+    "original": "ユウスケ",
+    "translation": "雄亮",
+    "index": 411
+  },
+  {
+    "key": "BW_messages_common_0190_0412",
+    "original": "ダニエル",
+    "translation": "丹尼尔",
+    "index": 412
+  },
+  {
+    "key": "BW_messages_common_0190_0413",
+    "original": "ヨウヘイ",
+    "translation": "洋平",
+    "index": 413
+  },
+  {
+    "key": "BW_messages_common_0190_0414",
+    "original": "テツジ",
+    "translation": "哲司",
+    "index": 414
+  },
+  {
+    "key": "BW_messages_common_0190_0415",
+    "original": "ケンキチ",
+    "translation": "健吉",
+    "index": 415
+  },
+  {
+    "key": "BW_messages_common_0190_0416",
+    "original": "モトフミ",
+    "translation": "基文",
+    "index": 416
+  },
+  {
+    "key": "BW_messages_common_0190_0417",
+    "original": "サエコ",
+    "translation": "佐枝子",
+    "index": 417
+  },
+  {
+    "key": "BW_messages_common_0190_0418",
+    "original": "チャン",
+    "translation": "张",
+    "index": 418
+  },
+  {
+    "key": "BW_messages_common_0190_0419",
+    "original": "ガクジ",
+    "translation": "学司",
+    "index": 419
+  },
+  {
+    "key": "BW_messages_common_0190_0420",
+    "original": "シンペイ",
+    "translation": "慎平",
+    "index": 420
+  },
+  {
+    "key": "BW_messages_common_0190_0421",
+    "original": "ヤスオ",
+    "translation": "康夫",
+    "index": 421
+  },
+  {
+    "key": "BW_messages_common_0190_0422",
+    "original": "ミライ",
+    "translation": "未来",
+    "index": 422
+  },
+  {
+    "key": "BW_messages_common_0190_0423",
+    "original": "タツミ",
+    "translation": "辰巳",
+    "index": 423
+  },
+  {
+    "key": "BW_messages_common_0190_0424",
+    "original": "ノゾム",
+    "translation": "希望",
+    "index": 424
+  },
+  {
+    "key": "BW_messages_common_0190_0425",
+    "original": "ヤン",
+    "translation": "扬恩",
+    "index": 425
+  },
+  {
+    "key": "BW_messages_common_0190_0426",
+    "original": "トシエ",
+    "translation": "淑英",
+    "index": 426
+  },
+  {
+    "key": "BW_messages_common_0190_0427",
+    "original": "ジェム",
+    "translation": "杰姆",
+    "index": 427
+  },
+  {
+    "key": "BW_messages_common_0190_0428",
+    "original": "アン",
+    "translation": "安",
+    "index": 428
+  },
+  {
+    "key": "BW_messages_common_0190_0429",
+    "original": "アキヒロ",
+    "translation": "彰浩",
+    "index": 429
+  },
+  {
+    "key": "BW_messages_common_0190_0430",
+    "original": "タカト",
+    "translation": "启仁",
+    "index": 430
+  },
+  {
+    "key": "BW_messages_common_0190_0431",
+    "original": "リョウスケ",
+    "translation": "良辅",
+    "index": 431
+  },
+  {
+    "key": "BW_messages_common_0190_0432",
+    "original": "タツヒコ",
+    "translation": "达彦",
+    "index": 432
+  },
+  {
+    "key": "BW_messages_common_0190_0433",
+    "original": "モリヒデ",
+    "translation": "盛荣",
+    "index": 433
+  },
+  {
+    "key": "BW_messages_common_0190_0434",
+    "original": "コウタロウ",
+    "translation": "孝太郎",
+    "index": 434
+  },
+  {
+    "key": "BW_messages_common_0190_0435",
+    "original": "ヤスト",
+    "translation": "靖仁",
+    "index": 435
+  },
+  {
+    "key": "BW_messages_common_0190_0436",
+    "original": "シゲヒロ",
+    "translation": "滋洋",
+    "index": 436
+  },
+  {
+    "key": "BW_messages_common_0190_0437",
+    "original": "コマキ",
+    "translation": "小牧",
+    "index": 437
+  },
+  {
+    "key": "BW_messages_common_0190_0438",
+    "original": "メイ",
+    "translation": "梅",
+    "index": 438
+  },
+  {
+    "key": "BW_messages_common_0190_0439",
+    "original": "クミコ",
+    "translation": "久美子",
+    "index": 439
+  },
+  {
+    "key": "BW_messages_common_0190_0440",
+    "original": "タカオ",
+    "translation": "高尾",
+    "index": 440
+  },
+  {
+    "key": "BW_messages_common_0190_0441",
+    "original": "ヒロフミ",
+    "translation": "博文",
+    "index": 441
+  },
+  {
+    "key": "BW_messages_common_0190_0442",
+    "original": "ピーター",
+    "translation": "彼得",
+    "index": 442
+  },
+  {
+    "key": "BW_messages_common_0190_0443",
+    "original": "アキヒコ",
+    "translation": "明彦",
+    "index": 443
+  },
+  {
+    "key": "BW_messages_common_0190_0444",
+    "original": "ナツミ",
+    "translation": "夏美",
+    "index": 444
+  },
+  {
+    "key": "BW_messages_common_0190_0445",
+    "original": "キョウコ",
+    "translation": "京子",
+    "index": 445
+  },
+  {
+    "key": "BW_messages_common_0190_0446",
+    "original": "ヒトハ",
+    "translation": "一羽",
+    "index": 446
+  },
+  {
+    "key": "BW_messages_common_0190_0447",
+    "original": "ユウコ",
+    "translation": "优子",
+    "index": 447
+  },
+  {
+    "key": "BW_messages_common_0190_0448",
+    "original": "ハルとチカ",
+    "translation": "春和知香",
+    "index": 448
+  },
+  {
+    "key": "BW_messages_common_0190_0449",
+    "original": "エナとリナ",
+    "translation": "依娜和俐娜",
+    "index": 449
+  },
+  {
+    "key": "BW_messages_common_0190_0450",
+    "original": "ゲンヤ",
+    "translation": "原野",
+    "index": 450
+  },
+  {
+    "key": "BW_messages_common_0190_0451",
+    "original": "タクジ",
+    "translation": "拓司",
+    "index": 451
+  },
+  {
+    "key": "BW_messages_common_0190_0452",
+    "original": "マイコ",
+    "translation": "舞子",
+    "index": 452
+  },
+  {
+    "key": "BW_messages_common_0190_0453",
+    "original": "ユリカ",
+    "translation": "由梨香",
+    "index": 453
+  },
+  {
+    "key": "BW_messages_common_0190_0454",
+    "original": "シェリー",
+    "translation": "雪莉",
+    "index": 454
+  },
+  {
+    "key": "BW_messages_common_0190_0455",
+    "original": "ユウタ",
+    "translation": "裕太",
+    "index": 455
+  },
+  {
+    "key": "BW_messages_common_0190_0456",
+    "original": "マモル",
+    "translation": "守",
+    "index": 456
+  },
+  {
+    "key": "BW_messages_common_0190_0457",
+    "original": "アキ",
+    "translation": "秋璃",
+    "index": 457
+  },
+  {
+    "key": "BW_messages_common_0190_0458",
+    "original": "ノブカツ",
+    "translation": "展胜",
+    "index": 458
+  },
+  {
+    "key": "BW_messages_common_0190_0459",
+    "original": "ヒロタカ",
+    "translation": "广隆",
+    "index": 459
+  },
+  {
+    "key": "BW_messages_common_0190_0460",
+    "original": "ケイスケ",
+    "translation": "庆介",
+    "index": 460
+  },
+  {
+    "key": "BW_messages_common_0190_0461",
+    "original": "サトコ",
+    "translation": "慧子",
+    "index": 461
+  },
+  {
+    "key": "BW_messages_common_0190_0462",
+    "original": "ユミコ",
+    "translation": "由美子",
+    "index": 462
+  },
+  {
+    "key": "BW_messages_common_0190_0463",
+    "original": "レナ",
+    "translation": "玲奈",
+    "index": 463
+  },
+  {
+    "key": "BW_messages_common_0190_0464",
+    "original": "ジュンイチ",
+    "translation": "润一",
+    "index": 464
+  },
+  {
+    "key": "BW_messages_common_0190_0465",
+    "original": "シオリ",
+    "translation": "诗织",
+    "index": 465
+  },
+  {
+    "key": "BW_messages_common_0190_0466",
+    "original": "ヒトシ",
+    "translation": "仁嗣",
+    "index": 466
+  },
+  {
+    "key": "BW_messages_common_0190_0467",
+    "original": "タクマ",
+    "translation": "拓马",
+    "index": 467
+  },
+  {
+    "key": "BW_messages_common_0190_0468",
+    "original": "サトル",
+    "translation": "悟聪",
+    "index": 468
+  },
+  {
+    "key": "BW_messages_common_0190_0469",
+    "original": "カズホ",
+    "translation": "一穗",
+    "index": 469
+  },
+  {
+    "key": "BW_messages_common_0190_0470",
+    "original": "トモタカ",
+    "translation": "智隆",
+    "index": 470
+  },
+  {
+    "key": "BW_messages_common_0190_0471",
+    "original": "ヒロノリ",
+    "translation": "裕典",
+    "index": 471
+  },
+  {
+    "key": "BW_messages_common_0190_0472",
+    "original": "ツネカズ",
+    "translation": "常一",
+    "index": 472
+  },
+  {
+    "key": "BW_messages_common_0190_0473",
+    "original": "シュウサク",
+    "translation": "秀作",
+    "index": 473
+  },
+  {
+    "key": "BW_messages_common_0190_0474",
+    "original": "ヒロコ",
+    "translation": "裕子",
+    "index": 474
+  },
+  {
+    "key": "BW_messages_common_0190_0475",
+    "original": "タクロウ",
+    "translation": "卓郎",
+    "index": 475
+  },
+  {
+    "key": "BW_messages_common_0190_0476",
+    "original": "マサオ",
+    "translation": "正雄",
+    "index": 476
+  },
+  {
+    "key": "BW_messages_common_0190_0477",
+    "original": "ヒロミ",
+    "translation": "博美",
+    "index": 477
+  },
+  {
+    "key": "BW_messages_common_0190_0478",
+    "original": "エミ",
+    "translation": "咏美",
+    "index": 478
+  },
+  {
+    "key": "BW_messages_common_0190_0479",
+    "original": "カルロス",
+    "translation": "卡罗斯",
+    "index": 479
+  },
+  {
+    "key": "BW_messages_common_0190_0480",
+    "original": "ヒロアキ",
+    "translation": "裕章",
+    "index": 480
+  },
+  {
+    "key": "BW_messages_common_0190_0481",
+    "original": "カレン",
+    "translation": "华莲",
+    "index": 481
+  },
+  {
+    "key": "BW_messages_common_0190_0482",
+    "original": "ローザ",
+    "translation": "萝莎",
+    "index": 482
+  },
+  {
+    "key": "BW_messages_common_0190_0483",
+    "original": "ケン",
+    "translation": "阿健",
+    "index": 483
+  },
+  {
+    "key": "BW_messages_common_0190_0484",
+    "original": "ミキ",
+    "translation": "美纪",
+    "index": 484
+  },
+  {
+    "key": "BW_messages_common_0190_0485",
+    "original": "ガクト",
+    "translation": "岳人",
+    "index": 485
+  },
+  {
+    "key": "BW_messages_common_0190_0486",
+    "original": "エリザ",
+    "translation": "艾丽莎",
+    "index": 486
+  },
+  {
+    "key": "BW_messages_common_0190_0487",
+    "original": "ソウスケ",
+    "translation": "宗佑",
+    "index": 487
+  },
+  {
+    "key": "BW_messages_common_0190_0488",
+    "original": "グレース",
+    "translation": "葛雷丝",
+    "index": 488
+  },
+  {
+    "key": "BW_messages_common_0190_0489",
+    "original": "ミホ",
+    "translation": "美穗",
+    "index": 489
+  },
+  {
+    "key": "BW_messages_common_0190_0490",
+    "original": "トシノブ",
+    "translation": "稔展",
+    "index": 490
+  },
+  {
+    "key": "BW_messages_common_0190_0491",
+    "original": "ベル",
+    "translation": "白露",
+    "index": 491
+  },
+  {
+    "key": "BW_messages_common_0190_0492",
+    "original": "ベル",
+    "translation": "白露",
+    "index": 492
+  },
+  {
+    "key": "BW_messages_common_0190_0493",
+    "original": "ベル",
+    "translation": "白露",
+    "index": 493
+  },
+  {
+    "key": "BW_messages_common_0190_0494",
+    "original": "ベル",
+    "translation": "白露",
+    "index": 494
+  },
+  {
+    "key": "BW_messages_common_0190_0495",
+    "original": "ベル",
+    "translation": "白露",
+    "index": 495
+  },
+  {
+    "key": "BW_messages_common_0190_0496",
+    "original": "ベル",
+    "translation": "白露",
+    "index": 496
+  },
+  {
+    "key": "BW_messages_common_0190_0497",
+    "original": "●",
+    "translation": "●",
+    "index": 497
+  },
+  {
+    "key": "BW_messages_common_0190_0498",
+    "original": "ベル",
+    "translation": "白露",
+    "index": 498
+  },
+  {
+    "key": "BW_messages_common_0190_0499",
+    "original": "ベル",
+    "translation": "白露",
+    "index": 499
+  },
+  {
+    "key": "BW_messages_common_0190_0500",
+    "original": "ベル",
+    "translation": "白露",
+    "index": 500
+  },
+  {
+    "key": "BW_messages_common_0190_0501",
+    "original": "コトノ",
+    "translation": "琴乃",
+    "index": 501
+  },
+  {
+    "key": "BW_messages_common_0190_0502",
+    "original": "オウチ",
+    "translation": "应智",
+    "index": 502
+  },
+  {
+    "key": "BW_messages_common_0190_0503",
+    "original": "パット",
+    "translation": "派特",
+    "index": 503
+  },
+  {
+    "key": "BW_messages_common_0190_0504",
+    "original": "ショウヘイ",
+    "translation": "胜平",
+    "index": 504
+  },
+  {
+    "key": "BW_messages_common_0190_0505",
+    "original": "コハル",
+    "translation": "小春",
+    "index": 505
+  },
+  {
+    "key": "BW_messages_common_0190_0506",
+    "original": "チャールズ",
+    "translation": "查尔斯",
+    "index": 506
+  },
+  {
+    "key": "BW_messages_common_0190_0507",
+    "original": "ベル",
+    "translation": "白露",
+    "index": 507
+  },
+  {
+    "key": "BW_messages_common_0190_0508",
+    "original": "ベル",
+    "translation": "白露",
+    "index": 508
+  },
+  {
+    "key": "BW_messages_common_0190_0509",
+    "original": "ベル",
+    "translation": "白露",
+    "index": 509
+  },
+  {
+    "key": "BW_messages_common_0190_0510",
+    "original": "●",
+    "translation": "●",
+    "index": 510
+  },
+  {
+    "key": "BW_messages_common_0190_0511",
+    "original": "●",
+    "translation": "●",
+    "index": 511
+  },
+  {
+    "key": "BW_messages_common_0190_0512",
+    "original": "●",
+    "translation": "●",
+    "index": 512
+  },
+  {
+    "key": "BW_messages_common_0190_0513",
+    "original": "エリナ",
+    "translation": "悦琳",
+    "index": 513
+  },
+  {
+    "key": "BW_messages_common_0190_0514",
+    "original": "エツヤ",
+    "translation": "越扬",
+    "index": 514
+  },
+  {
+    "key": "BW_messages_common_0190_0515",
+    "original": "ナオキ",
+    "translation": "尚晖",
+    "index": 515
+  },
+  {
+    "key": "BW_messages_common_0190_0516",
+    "original": "アヤ",
+    "translation": "彩绫",
+    "index": 516
+  },
+  {
+    "key": "BW_messages_common_0190_0517",
+    "original": "アヤ",
+    "translation": "彩绫",
+    "index": 517
+  },
+  {
+    "key": "BW_messages_common_0190_0518",
+    "original": "キャロル",
+    "translation": "凯柔",
+    "index": 518
+  },
+  {
+    "key": "BW_messages_common_0190_0519",
+    "original": "ユウキ",
+    "translation": "裕贵",
+    "index": 519
+  },
+  {
+    "key": "BW_messages_common_0190_0520",
+    "original": "ドレイク",
+    "translation": "德雷克",
+    "index": 520
+  },
+  {
+    "key": "BW_messages_common_0190_0521",
+    "original": "●",
+    "translation": "●",
+    "index": 521
+  },
+  {
+    "key": "BW_messages_common_0190_0522",
+    "original": "●",
+    "translation": "●",
+    "index": 522
+  },
+  {
+    "key": "BW_messages_common_0190_0523",
+    "original": "トリッシュ",
+    "translation": "崔西",
+    "index": 523
+  },
+  {
+    "key": "BW_messages_common_0190_0524",
+    "original": "クアドナ",
+    "translation": "库阿多娜",
+    "index": 524
+  },
+  {
+    "key": "BW_messages_common_0190_0525",
+    "original": "ジリオン",
+    "translation": "吉利翁",
+    "index": 525
+  },
+  {
+    "key": "BW_messages_common_0190_0526",
+    "original": "ケンジ",
+    "translation": "研二",
+    "index": 526
+  },
+  {
+    "key": "BW_messages_common_0190_0527",
+    "original": "●",
+    "translation": "●",
+    "index": 527
+  },
+  {
+    "key": "BW_messages_common_0190_0528",
+    "original": "ノブヒコ",
+    "translation": "信彦",
+    "index": 528
+  },
+  {
+    "key": "BW_messages_common_0190_0529",
+    "original": "シンジ",
+    "translation": "真嗣",
+    "index": 529
+  },
+  {
+    "key": "BW_messages_common_0190_0530",
+    "original": "ユカリ",
+    "translation": "由佳里",
+    "index": 530
+  },
+  {
+    "key": "BW_messages_common_0190_0531",
+    "original": "ジュン",
+    "translation": "纯",
+    "index": 531
+  },
+  {
+    "key": "BW_messages_common_0190_0532",
+    "original": "クロード",
+    "translation": "克劳德",
+    "index": 532
+  },
+  {
+    "key": "BW_messages_common_0190_0533",
+    "original": "シュンスケ",
+    "translation": "俊介",
+    "index": 533
+  },
+  {
+    "key": "BW_messages_common_0190_0534",
+    "original": "●",
+    "translation": "●",
+    "index": 534
+  },
+  {
+    "key": "BW_messages_common_0190_0535",
+    "original": "ナツミ",
+    "translation": "夏实",
+    "index": 535
+  },
+  {
+    "key": "BW_messages_common_0190_0536",
+    "original": "フユカ",
+    "translation": "冬华",
+    "index": 536
+  },
+  {
+    "key": "BW_messages_common_0190_0537",
+    "original": "ハルオ",
+    "translation": "春雄",
+    "index": 537
+  },
+  {
+    "key": "BW_messages_common_0190_0538",
+    "original": "アキラ",
+    "translation": "秋良",
+    "index": 538
+  },
+  {
+    "key": "BW_messages_common_0190_0539",
+    "original": "チェレン",
+    "translation": "黑连",
+    "index": 539
+  },
+  {
+    "key": "BW_messages_common_0190_0540",
+    "original": "チェレン",
+    "translation": "黑连",
+    "index": 540
+  },
+  {
+    "key": "BW_messages_common_0190_0541",
+    "original": "チェレン",
+    "translation": "黑连",
+    "index": 541
+  },
+  {
+    "key": "BW_messages_common_0190_0542",
+    "original": "モリモト",
+    "translation": "森本",
+    "index": 542
+  },
+  {
+    "key": "BW_messages_common_0190_0543",
+    "original": "ユキコ",
+    "translation": "雪瑚",
+    "index": 543
+  },
+  {
+    "key": "BW_messages_common_0190_0544",
+    "original": "モーガン",
+    "translation": "摩根",
+    "index": 544
+  },
+  {
+    "key": "BW_messages_common_0190_0545",
+    "original": "ヒデアキ",
+    "translation": "英明",
+    "index": 545
+  },
+  {
+    "key": "BW_messages_common_0190_0546",
+    "original": "マサミ",
+    "translation": "雅美",
+    "index": 546
+  },
+  {
+    "key": "BW_messages_common_0190_0547",
+    "original": "スーザン",
+    "translation": "苏珊",
+    "index": 547
+  },
+  {
+    "key": "BW_messages_common_0190_0548",
+    "original": "マイル",
+    "translation": "迈尔",
+    "index": 548
+  },
+  {
+    "key": "BW_messages_common_0190_0549",
+    "original": "ミレーヌ",
+    "translation": "米莲奈",
+    "index": 549
+  },
+  {
+    "key": "BW_messages_common_0190_0550",
+    "original": "シンイチ",
+    "translation": "震毅",
+    "index": 550
+  },
+  {
+    "key": "BW_messages_common_0190_0551",
+    "original": "ヨシエ",
+    "translation": "良惠",
+    "index": 551
+  },
+  {
+    "key": "BW_messages_common_0190_0552",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 552
+  },
+  {
+    "key": "BW_messages_common_0190_0553",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 553
+  },
+  {
+    "key": "BW_messages_common_0190_0554",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 554
+  },
+  {
+    "key": "BW_messages_common_0190_0555",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 555
+  },
+  {
+    "key": "BW_messages_common_0190_0556",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 556
+  },
+  {
+    "key": "BW_messages_common_0190_0557",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 557
+  },
+  {
+    "key": "BW_messages_common_0190_0558",
+    "original": "●",
+    "translation": "●",
+    "index": 558
+  },
+  {
+    "key": "BW_messages_common_0190_0559",
+    "original": "●",
+    "translation": "●",
+    "index": 559
+  },
+  {
+    "key": "BW_messages_common_0190_0560",
+    "original": "●",
+    "translation": "●",
+    "index": 560
+  },
+  {
+    "key": "BW_messages_common_0190_0561",
+    "original": "●",
+    "translation": "●",
+    "index": 561
+  },
+  {
+    "key": "BW_messages_common_0190_0562",
+    "original": "●",
+    "translation": "●",
+    "index": 562
+  },
+  {
+    "key": "BW_messages_common_0190_0563",
+    "original": "シキミ",
+    "translation": "婉龙",
+    "index": 563
+  },
+  {
+    "key": "BW_messages_common_0190_0564",
+    "original": "レンブ",
+    "translation": "连武",
+    "index": 564
+  },
+  {
+    "key": "BW_messages_common_0190_0565",
+    "original": "ギーマ",
+    "translation": "越橘",
+    "index": 565
+  },
+  {
+    "key": "BW_messages_common_0190_0566",
+    "original": "カトレア",
+    "translation": "嘉德丽雅",
+    "index": 566
+  },
+  {
+    "key": "BW_messages_common_0190_0567",
+    "original": "シロナ",
+    "translation": "竹兰",
+    "index": 567
+  },
+  {
+    "key": "BW_messages_common_0190_0568",
+    "original": "シゲキ",
+    "translation": "滋祺",
+    "index": 568
+  },
+  {
+    "key": "BW_messages_common_0190_0569",
+    "original": "エイスケ",
+    "translation": "永杰",
+    "index": 569
+  },
+  {
+    "key": "BW_messages_common_0190_0570",
+    "original": "ヨウタ",
+    "translation": "洋泰",
+    "index": 570
+  },
+  {
+    "key": "BW_messages_common_0190_0571",
+    "original": "ナツキ",
+    "translation": "夏津",
+    "index": 571
+  },
+  {
+    "key": "BW_messages_common_0190_0572",
+    "original": "ルイ",
+    "translation": "露怡",
+    "index": 572
+  },
+  {
+    "key": "BW_messages_common_0190_0573",
+    "original": "ミチル",
+    "translation": "满盈",
+    "index": 573
+  },
+  {
+    "key": "BW_messages_common_0190_0574",
+    "original": "マキ",
+    "translation": "真希",
+    "index": 574
+  },
+  {
+    "key": "BW_messages_common_0190_0575",
+    "original": "コウタ",
+    "translation": "耕太",
+    "index": 575
+  },
+  {
+    "key": "BW_messages_common_0190_0576",
+    "original": "ヤスヒロ",
+    "translation": "靖弘",
+    "index": 576
+  },
+  {
+    "key": "BW_messages_common_0190_0577",
+    "original": "ノドカ",
+    "translation": "和佳",
+    "index": 577
+  },
+  {
+    "key": "BW_messages_common_0190_0578",
+    "original": "トオル",
+    "translation": "阿通",
+    "index": 578
+  },
+  {
+    "key": "BW_messages_common_0190_0579",
+    "original": "マリコ",
+    "translation": "真理子",
+    "index": 579
+  },
+  {
+    "key": "BW_messages_common_0190_0580",
+    "original": "チエ",
+    "translation": "千惠",
+    "index": 580
+  },
+  {
+    "key": "BW_messages_common_0190_0581",
+    "original": "チセ",
+    "translation": "知世",
+    "index": 581
+  },
+  {
+    "key": "BW_messages_common_0190_0582",
+    "original": "ミドリ",
+    "translation": "美鸟",
+    "index": 582
+  },
+  {
+    "key": "BW_messages_common_0190_0583",
+    "original": "ハリー",
+    "translation": "哈利",
+    "index": 583
+  },
+  {
+    "key": "BW_messages_common_0190_0584",
+    "original": "トシユキ",
+    "translation": "敏行",
+    "index": 584
+  },
+  {
+    "key": "BW_messages_common_0190_0585",
+    "original": "カナコ",
+    "translation": "加奈子",
+    "index": 585
+  },
+  {
+    "key": "BW_messages_common_0190_0586",
+    "original": "Ｎ",
+    "translation": "Ｎ",
+    "index": 586
+  },
+  {
+    "key": "BW_messages_common_0190_0587",
+    "original": "Ｎ",
+    "translation": "Ｎ",
+    "index": 587
+  },
+  {
+    "key": "BW_messages_common_0190_0588",
+    "original": "チェレン",
+    "translation": "黑连",
+    "index": 588
+  },
+  {
+    "key": "BW_messages_common_0190_0589",
+    "original": "チェレン",
+    "translation": "黑连",
+    "index": 589
+  },
+  {
+    "key": "BW_messages_common_0190_0590",
+    "original": "チェレン",
+    "translation": "黑连",
+    "index": 590
+  },
+  {
+    "key": "BW_messages_common_0190_0591",
+    "original": "チェレン",
+    "translation": "黑连",
+    "index": 591
+  },
+  {
+    "key": "BW_messages_common_0190_0592",
+    "original": "チェレン",
+    "translation": "黑连",
+    "index": 592
+  },
+  {
+    "key": "BW_messages_common_0190_0593",
+    "original": "チェレン",
+    "translation": "黑连",
+    "index": 593
+  },
+  {
+    "key": "BW_messages_common_0190_0594",
+    "original": "ベル",
+    "translation": "白露",
+    "index": 594
+  },
+  {
+    "key": "BW_messages_common_0190_0595",
+    "original": "ベル",
+    "translation": "白露",
+    "index": 595
+  },
+  {
+    "key": "BW_messages_common_0190_0596",
+    "original": "ベル",
+    "translation": "白露",
+    "index": 596
+  },
+  {
+    "key": "BW_messages_common_0190_0597",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 597
+  },
+  {
+    "key": "BW_messages_common_0190_0598",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 598
+  },
+  {
+    "key": "BW_messages_common_0190_0599",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 599
+  },
+  {
+    "key": "BW_messages_common_0190_0600",
+    "original": "ミッキー",
+    "translation": "米奇",
+    "index": 600
+  },
+  {
+    "key": "BW_messages_common_0190_0601",
+    "original": "レイモンド",
+    "translation": "雷蒙德",
+    "index": 601
+  },
+  {
+    "key": "BW_messages_common_0190_0602",
+    "original": "エドモンド",
+    "translation": "埃德蒙德",
+    "index": 602
+  },
+  {
+    "key": "BW_messages_common_0190_0603",
+    "original": "チャールズ",
+    "translation": "查尔斯",
+    "index": 603
+  },
+  {
+    "key": "BW_messages_common_0190_0604",
+    "original": "エリナ",
+    "translation": "悦琳",
+    "index": 604
+  },
+  {
+    "key": "BW_messages_common_0190_0605",
+    "original": "エツヤ",
+    "translation": "越扬",
+    "index": 605
+  },
+  {
+    "key": "BW_messages_common_0190_0606",
+    "original": "ユウイチ",
+    "translation": "祐一",
+    "index": 606
+  },
+  {
+    "key": "BW_messages_common_0190_0607",
+    "original": "ユウイチ",
+    "translation": "祐一",
+    "index": 607
+  },
+  {
+    "key": "BW_messages_common_0190_0608",
+    "original": "ナオ",
+    "translation": "奈绪",
+    "index": 608
+  },
+  {
+    "key": "BW_messages_common_0190_0609",
+    "original": "ナオ",
+    "translation": "奈绪",
+    "index": 609
+  },
+  {
+    "key": "BW_messages_common_0190_0610",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 610
+  },
+  {
+    "key": "BW_messages_common_0190_0611",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 611
+  },
+  {
+    "key": "BW_messages_common_0190_0612",
+    "original": "したっぱ",
+    "translation": "手下",
+    "index": 612
+  },
+  {
+    "key": "BW_messages_common_0190_0613",
+    "original": "タツロウ",
+    "translation": "达伦",
+    "index": 613
+  },
+  {
+    "key": "BW_messages_common_0190_0614",
+    "original": "クダリ",
+    "translation": "南厦",
+    "index": 614
+  },
+  {
+    "key": "BW_messages_common_0190_0615",
+    "original": "ジョニー",
+    "translation": "强尼",
+    "index": 615
+  }
+]

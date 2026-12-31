@@ -1,0 +1,1508 @@
+[
+  {
+    "key": "BW_messages_common_0208_0000",
+    "original": "ＧＴＳへ　ようこそ！",
+    "translation": "ＧＴＳへ　ようこそ！",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0208_0001",
+    "original": "あずけていた　ポケモンの\nこうかんが　せいりつ　しました！",
+    "translation": "あずけていた　ポケモンの\nこうかんが　せいりつ　しました！",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0208_0002",
+    "original": "[0102,0000]は\nこうかん　されませんでした\\f\n",
+    "translation": "[0102,0000]は\nこうかん　されませんでした\\f\n",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0208_0003",
+    "original": "[0102,0000]は\nにげてしまった　みたい……\\f\n",
+    "translation": "[0102,0000]は\nにげてしまった　みたい……\\f\n",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0208_0004",
+    "original": "おさがし　ですか？　おあずけ　ですか？",
+    "translation": "おさがし　ですか？　おあずけ　ですか？",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0208_0005",
+    "original": "[0102,0000]を　どうしますか？",
+    "translation": "[0102,0000]を　どうしますか？",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0208_0006",
+    "original": "[0102,0000]を　ひきとりますか？",
+    "translation": "[0102,0000]を　ひきとりますか？",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0208_0007",
+    "original": "Ｗｉ－Ｆｉコネクション　から\nせつだん　しても　よろしいですか？",
+    "translation": "Ｗｉ－Ｆｉコネクション　から\nせつだん　しても　よろしいですか？",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0208_0008",
+    "original": "どんな　ポケモンを　さがしますか？",
+    "translation": "どんな　ポケモンを　さがしますか？",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0208_0009",
+    "original": "ほしい　ポケモンを　えらんでください",
+    "translation": "ほしい　ポケモンを　えらんでください",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0208_0010",
+    "original": "せいべつを　えらんでください",
+    "translation": "せいべつを　えらんでください",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0208_0011",
+    "original": "ポケモンのレベルを　きめてください",
+    "translation": "ポケモンのレベルを　きめてください",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0208_0012",
+    "original": "さがすポケモンを　えらんでください！",
+    "translation": "さがすポケモンを　えらんでください！",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0208_0013",
+    "original": "ポケモンを　さがしています……",
+    "translation": "ポケモンを　さがしています……",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0208_0014",
+    "original": "みつかりませんでした！",
+    "translation": "みつかりませんでした！",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0208_0015",
+    "original": "さがすのを　やめますか？",
+    "translation": "さがすのを　やめますか？",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0208_0016",
+    "original": "このトレーナーの　ポケモンと\nこうかん　しますか？",
+    "translation": "このトレーナーの　ポケモンと\nこうかん　しますか？",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0208_0017",
+    "original": "かわりのポケモンを　えらんでください",
+    "translation": "かわりのポケモンを　えらんでください",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0208_0018",
+    "original": "[0102,0000]を　どうしますか？",
+    "translation": "[0102,0000]を　どうしますか？",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0208_0019",
+    "original": "すでに　こうかん　されちゃった……",
+    "translation": "すでに　こうかん　されちゃった……",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0208_0020",
+    "original": "していのポケモンと　ちがいますよ！",
+    "translation": "していのポケモンと　ちがいますよ！",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0208_0021",
+    "original": "あずけるポケモンを　えらんでください",
+    "translation": "あずけるポケモンを　えらんでください",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0208_0022",
+    "original": "[0102,0000]を　あずけますか？",
+    "translation": "[0102,0000]を　あずけますか？",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0208_0023",
+    "original": "この　じょうけんで　よろしいですか？",
+    "translation": "この　じょうけんで　よろしいですか？",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0208_0024",
+    "original": "ＧＴＳの　じょうたいを\nかくにんちゅう　です……",
+    "translation": "ＧＴＳの　じょうたいを\nかくにんちゅう　です……",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_common_0208_0025",
+    "original": "ボールカプセルが　はずれますが\nよろしい　ですか？",
+    "translation": "ボールカプセルが　はずれますが\nよろしい　ですか？",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_common_0208_0026",
+    "original": "このポケモンを　こうかんに\nだすことは　できません！\\f\n",
+    "translation": "このポケモンを　こうかんに\nだすことは　できません！\\f\n",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_common_0208_0027",
+    "original": "このポケモンを　こうかんに\nだすことは　できません！（１３２６６）\\f\n",
+    "translation": "このポケモンを　こうかんに\nだすことは　できません！（１３２６６）\\f\n",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_common_0208_0028",
+    "original": "このポケモンを　こうかんに\nだすことは　できません！（１３２６７）\\f\n",
+    "translation": "このポケモンを　こうかんに\nだすことは　できません！（１３２６７）\\f\n",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_common_0208_0029",
+    "original": "このポケモンを　こうかんに\nだすことは　できません！（１３２６８）\\f\n",
+    "translation": "このポケモンを　こうかんに\nだすことは　できません！（１３２６８）\\f\n",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_common_0208_0030",
+    "original": "このポケモンを　こうかんに\nだすことは　できません！（１３２６９）\\f\n",
+    "translation": "このポケモンを　こうかんに\nだすことは　できません！（１３２６９）\\f\n",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_common_0208_0031",
+    "original": "このポケモンを　こうかんに\nだすことは　できません！（１３２７０）\\f\n",
+    "translation": "このポケモンを　こうかんに\nだすことは　できません！（１３２７０）\\f\n",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_common_0208_0032",
+    "original": "このポケモンを　こうかんに\nだすことは　できません！（１３２７１）\\f\n",
+    "translation": "このポケモンを　こうかんに\nだすことは　できません！（１３２７１）\\f\n",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_common_0208_0033",
+    "original": "タマゴを　こうかんに\nだすことは　できません！\\f\n",
+    "translation": "タマゴを　こうかんに\nだすことは　できません！\\f\n",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_common_0208_0034",
+    "original": "てもちが　いっぱいで　ポケモンを\nうけとることが　できません！\\f\n",
+    "translation": "てもちが　いっぱいで　ポケモンを\nうけとることが　できません！\\f\n",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_common_0208_0035",
+    "original": "ボックスが　いっぱいで　ポケモンを\nうけとることが　できません！\\f\n",
+    "translation": "ボックスが　いっぱいで　ポケモンを\nうけとることが　できません！\\f\n",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_common_0208_0036",
+    "original": "こうかん　あいてが　みつかりました！",
+    "translation": "こうかん　あいてが　みつかりました！",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_common_0208_0037",
+    "original": "Ｗｉ－Ｆｉコネクションに　せつぞく",
+    "translation": "Ｗｉ－Ｆｉコネクションに　せつぞく",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_common_0208_0038",
+    "original": "『えらぶ』で　あいてを　きめてください",
+    "translation": "『えらぶ』で　あいてを　きめてください",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_common_0208_0039",
+    "original": "じょうけんを　かえて　ください",
+    "translation": "じょうけんを　かえて　ください",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_common_0208_0040",
+    "original": "しばらく　じかんを　おいてください",
+    "translation": "しばらく　じかんを　おいてください",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_common_0208_0041",
+    "original": "てもちがいっぱいで　メールをもってる\nポケモンを　うけとれません！\\f\n",
+    "translation": "てもちがいっぱいで　メールをもってる\nポケモンを　うけとれません！\\f\n",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_common_0208_0042",
+    "original": "てもちが　いっぱいで　うけとれません",
+    "translation": "てもちが　いっぱいで　うけとれません",
+    "index": 42
+  },
+  {
+    "key": "BW_messages_common_0208_0043",
+    "original": "とくべつな　リボンが　ついているので\nこうかんに　だすことは　できません！\\f\n",
+    "translation": "とくべつな　リボンが　ついているので\nこうかんに　だすことは　できません！\\f\n",
+    "index": 43
+  },
+  {
+    "key": "BW_messages_common_0208_0044",
+    "original": "ＧＴＳの　かくにんに　しっぱいしました",
+    "translation": "ＧＴＳの　かくにんに　しっぱいしました",
+    "index": 44
+  },
+  {
+    "key": "BW_messages_common_0208_0045",
+    "original": "[BD02]グローバル　トレード　システム",
+    "translation": "[BD02]グローバル　トレード　システム",
+    "index": 45
+  },
+  {
+    "key": "BW_messages_common_0208_0046",
+    "original": "[BD02]ようすを　みる",
+    "translation": "[BD02]ようすを　みる",
+    "index": 46
+  },
+  {
+    "key": "BW_messages_common_0208_0047",
+    "original": "[BD02]ポケモンを　あずける",
+    "translation": "[BD02]ポケモンを　あずける",
+    "index": 47
+  },
+  {
+    "key": "BW_messages_common_0208_0048",
+    "original": "[BD02]ポケモンを　さがす",
+    "translation": "[BD02]ポケモンを　さがす",
+    "index": 48
+  },
+  {
+    "key": "BW_messages_common_0208_0049",
+    "original": "[BD02]しゅうりょう　する",
+    "translation": "[BD02]しゅうりょう　する",
+    "index": 49
+  },
+  {
+    "key": "BW_messages_common_0208_0050",
+    "original": "[0102,0000]",
+    "translation": "[0102,0000]",
+    "index": 50
+  },
+  {
+    "key": "BW_messages_common_0208_0051",
+    "original": "[0101,0001]",
+    "translation": "[0101,0001]",
+    "index": 51
+  },
+  {
+    "key": "BW_messages_common_0208_0052",
+    "original": "Ｌｖ．[0202,0002]",
+    "translation": "Ｌｖ．[0202,0002]",
+    "index": 52
+  },
+  {
+    "key": "BW_messages_common_0208_0053",
+    "original": "もちもの",
+    "translation": "もちもの",
+    "index": 53
+  },
+  {
+    "key": "BW_messages_common_0208_0054",
+    "original": "[0109,0003]",
+    "translation": "[0109,0003]",
+    "index": 54
+  },
+  {
+    "key": "BW_messages_common_0208_0055",
+    "original": "あずけたひと",
+    "translation": "あずけたひと",
+    "index": 55
+  },
+  {
+    "key": "BW_messages_common_0208_0056",
+    "original": "[0100,0004]",
+    "translation": "[0100,0004]",
+    "index": 56
+  },
+  {
+    "key": "BW_messages_common_0208_0057",
+    "original": "ほしいポケモン",
+    "translation": "ほしいポケモン",
+    "index": 57
+  },
+  {
+    "key": "BW_messages_common_0208_0058",
+    "original": "[0101,0005]",
+    "translation": "[0101,0005]",
+    "index": 58
+  },
+  {
+    "key": "BW_messages_common_0208_0059",
+    "original": "Ｌｖ.[0202,0006]いじょう",
+    "translation": "Ｌｖ.[0202,0006]いじょう",
+    "index": 59
+  },
+  {
+    "key": "BW_messages_common_0208_0060",
+    "original": "Ｌｖ.していなし",
+    "translation": "Ｌｖ.していなし",
+    "index": 60
+  },
+  {
+    "key": "BW_messages_common_0208_0061",
+    "original": "ひきとる",
+    "translation": "ひきとる",
+    "index": 61
+  },
+  {
+    "key": "BW_messages_common_0208_0062",
+    "original": "そのまま",
+    "translation": "そのまま",
+    "index": 62
+  },
+  {
+    "key": "BW_messages_common_0208_0063",
+    "original": "はい",
+    "translation": "はい",
+    "index": 63
+  },
+  {
+    "key": "BW_messages_common_0208_0064",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 64
+  },
+  {
+    "key": "BW_messages_common_0208_0065",
+    "original": "なまえ",
+    "translation": "なまえ",
+    "index": 65
+  },
+  {
+    "key": "BW_messages_common_0208_0066",
+    "original": "ポケモンを　さがす",
+    "translation": "ポケモンを　さがす",
+    "index": 66
+  },
+  {
+    "key": "BW_messages_common_0208_0067",
+    "original": "ポケモン",
+    "translation": "ポケモン",
+    "index": 67
+  },
+  {
+    "key": "BW_messages_common_0208_0068",
+    "original": "[0101,0000]",
+    "translation": "[0101,0000]",
+    "index": 68
+  },
+  {
+    "key": "BW_messages_common_0208_0069",
+    "original": "せいべつ",
+    "translation": "せいべつ",
+    "index": 69
+  },
+  {
+    "key": "BW_messages_common_0208_0070",
+    "original": "[0128,0001]",
+    "translation": "[0128,0001]",
+    "index": 70
+  },
+  {
+    "key": "BW_messages_common_0208_0071",
+    "original": "レベル",
+    "translation": "レベル",
+    "index": 71
+  },
+  {
+    "key": "BW_messages_common_0208_0072",
+    "original": "[0129,0002]",
+    "translation": "[0129,0002]",
+    "index": 72
+  },
+  {
+    "key": "BW_messages_common_0208_0073",
+    "original": "さがす",
+    "translation": "さがす",
+    "index": 73
+  },
+  {
+    "key": "BW_messages_common_0208_0074",
+    "original": "[BD02]もどる",
+    "translation": "[BD02]もどる",
+    "index": 74
+  },
+  {
+    "key": "BW_messages_common_0208_0075",
+    "original": "えらぶ",
+    "translation": "えらぶ",
+    "index": 75
+  },
+  {
+    "key": "BW_messages_common_0208_0076",
+    "original": "[0102,0000]",
+    "translation": "[0102,0000]",
+    "index": 76
+  },
+  {
+    "key": "BW_messages_common_0208_0077",
+    "original": "[0101,0001]",
+    "translation": "[0101,0001]",
+    "index": 77
+  },
+  {
+    "key": "BW_messages_common_0208_0078",
+    "original": "Ｌｖ．[0202,0002]",
+    "translation": "Ｌｖ．[0202,0002]",
+    "index": 78
+  },
+  {
+    "key": "BW_messages_common_0208_0079",
+    "original": "もちもの",
+    "translation": "もちもの",
+    "index": 79
+  },
+  {
+    "key": "BW_messages_common_0208_0080",
+    "original": "[0109,0003]",
+    "translation": "[0109,0003]",
+    "index": 80
+  },
+  {
+    "key": "BW_messages_common_0208_0081",
+    "original": "あずけたひと",
+    "translation": "あずけたひと",
+    "index": 81
+  },
+  {
+    "key": "BW_messages_common_0208_0082",
+    "original": "[0100,0004]",
+    "translation": "[0100,0004]",
+    "index": 82
+  },
+  {
+    "key": "BW_messages_common_0208_0083",
+    "original": "ほしいポケモン",
+    "translation": "ほしいポケモン",
+    "index": 83
+  },
+  {
+    "key": "BW_messages_common_0208_0084",
+    "original": "[0101,0005]",
+    "translation": "[0101,0005]",
+    "index": 84
+  },
+  {
+    "key": "BW_messages_common_0208_0085",
+    "original": "[0128,0006]",
+    "translation": "[0128,0006]",
+    "index": 85
+  },
+  {
+    "key": "BW_messages_common_0208_0086",
+    "original": "[0129,0007]",
+    "translation": "[0129,0007]",
+    "index": 86
+  },
+  {
+    "key": "BW_messages_common_0208_0087",
+    "original": "すんでいるばしょ",
+    "translation": "すんでいるばしょ",
+    "index": 87
+  },
+  {
+    "key": "BW_messages_common_0208_0088",
+    "original": "[0124,0008]",
+    "translation": "[0124,0008]",
+    "index": 88
+  },
+  {
+    "key": "BW_messages_common_0208_0089",
+    "original": "[0125,0009]",
+    "translation": "[0125,0009]",
+    "index": 89
+  },
+  {
+    "key": "BW_messages_common_0208_0090",
+    "original": "てもち\nポケモン",
+    "translation": "てもち\nポケモン",
+    "index": 90
+  },
+  {
+    "key": "BW_messages_common_0208_0091",
+    "original": "やめる",
+    "translation": "やめる",
+    "index": 91
+  },
+  {
+    "key": "BW_messages_common_0208_0092",
+    "original": "[010B,0000]",
+    "translation": "[010B,0000]",
+    "index": 92
+  },
+  {
+    "key": "BW_messages_common_0208_0093",
+    "original": "ようすを　みる",
+    "translation": "ようすを　みる",
+    "index": 93
+  },
+  {
+    "key": "BW_messages_common_0208_0094",
+    "original": "こうかんする",
+    "translation": "こうかんする",
+    "index": 94
+  },
+  {
+    "key": "BW_messages_common_0208_0095",
+    "original": "やめる",
+    "translation": "やめる",
+    "index": 95
+  },
+  {
+    "key": "BW_messages_common_0208_0096",
+    "original": "はい",
+    "translation": "はい",
+    "index": 96
+  },
+  {
+    "key": "BW_messages_common_0208_0097",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 97
+  },
+  {
+    "key": "BW_messages_common_0208_0098",
+    "original": "てもち",
+    "translation": "てもち",
+    "index": 98
+  },
+  {
+    "key": "BW_messages_common_0208_0099",
+    "original": "なまえ",
+    "translation": "なまえ",
+    "index": 99
+  },
+  {
+    "key": "BW_messages_common_0208_0100",
+    "original": "ポケモンを　あずける",
+    "translation": "ポケモンを　あずける",
+    "index": 100
+  },
+  {
+    "key": "BW_messages_common_0208_0101",
+    "original": "[010B,0000]",
+    "translation": "[010B,0000]",
+    "index": 101
+  },
+  {
+    "key": "BW_messages_common_0208_0102",
+    "original": "てもち\nポケモン",
+    "translation": "てもち\nポケモン",
+    "index": 102
+  },
+  {
+    "key": "BW_messages_common_0208_0103",
+    "original": "やめる",
+    "translation": "やめる",
+    "index": 103
+  },
+  {
+    "key": "BW_messages_common_0208_0104",
+    "original": "ようすを　みる",
+    "translation": "ようすを　みる",
+    "index": 104
+  },
+  {
+    "key": "BW_messages_common_0208_0105",
+    "original": "あずける",
+    "translation": "あずける",
+    "index": 105
+  },
+  {
+    "key": "BW_messages_common_0208_0106",
+    "original": "やめる",
+    "translation": "やめる",
+    "index": 106
+  },
+  {
+    "key": "BW_messages_common_0208_0107",
+    "original": "ほしいポケモン",
+    "translation": "ほしいポケモン",
+    "index": 107
+  },
+  {
+    "key": "BW_messages_common_0208_0108",
+    "original": "[0101,0000]",
+    "translation": "[0101,0000]",
+    "index": 108
+  },
+  {
+    "key": "BW_messages_common_0208_0109",
+    "original": "[0129,0001]",
+    "translation": "[0129,0001]",
+    "index": 109
+  },
+  {
+    "key": "BW_messages_common_0208_0110",
+    "original": "あずけるポケモン",
+    "translation": "あずけるポケモン",
+    "index": 110
+  },
+  {
+    "key": "BW_messages_common_0208_0111",
+    "original": "[0102,0002]",
+    "translation": "[0102,0002]",
+    "index": 111
+  },
+  {
+    "key": "BW_messages_common_0208_0112",
+    "original": "Ｌｖ．",
+    "translation": "Ｌｖ．",
+    "index": 112
+  },
+  {
+    "key": "BW_messages_common_0208_0113",
+    "original": "[0202,0003]",
+    "translation": "[0202,0003]",
+    "index": 113
+  },
+  {
+    "key": "BW_messages_common_0208_0114",
+    "original": "Ｌｖ．[0202,0003]",
+    "translation": "Ｌｖ．[0202,0003]",
+    "index": 114
+  },
+  {
+    "key": "BW_messages_common_0208_0115",
+    "original": "もどる",
+    "translation": "もどる",
+    "index": 115
+  },
+  {
+    "key": "BW_messages_common_0208_0116",
+    "original": "ア",
+    "translation": "ア",
+    "index": 116
+  },
+  {
+    "key": "BW_messages_common_0208_0117",
+    "original": "カ",
+    "translation": "カ",
+    "index": 117
+  },
+  {
+    "key": "BW_messages_common_0208_0118",
+    "original": "サ",
+    "translation": "サ",
+    "index": 118
+  },
+  {
+    "key": "BW_messages_common_0208_0119",
+    "original": "タ",
+    "translation": "タ",
+    "index": 119
+  },
+  {
+    "key": "BW_messages_common_0208_0120",
+    "original": "ナ",
+    "translation": "ナ",
+    "index": 120
+  },
+  {
+    "key": "BW_messages_common_0208_0121",
+    "original": "ハ",
+    "translation": "ハ",
+    "index": 121
+  },
+  {
+    "key": "BW_messages_common_0208_0122",
+    "original": "マ",
+    "translation": "マ",
+    "index": 122
+  },
+  {
+    "key": "BW_messages_common_0208_0123",
+    "original": "ヤ",
+    "translation": "ヤ",
+    "index": 123
+  },
+  {
+    "key": "BW_messages_common_0208_0124",
+    "original": "ラ",
+    "translation": "ラ",
+    "index": 124
+  },
+  {
+    "key": "BW_messages_common_0208_0125",
+    "original": "ワ",
+    "translation": "ワ",
+    "index": 125
+  },
+  {
+    "key": "BW_messages_common_0208_0126",
+    "original": "きにしない",
+    "translation": "きにしない",
+    "index": 126
+  },
+  {
+    "key": "BW_messages_common_0208_0127",
+    "original": "♂",
+    "translation": "♂",
+    "index": 127
+  },
+  {
+    "key": "BW_messages_common_0208_0128",
+    "original": "♀",
+    "translation": "♀",
+    "index": 128
+  },
+  {
+    "key": "BW_messages_common_0208_0129",
+    "original": "[BD02]もどる",
+    "translation": "[BD02]もどる",
+    "index": 129
+  },
+  {
+    "key": "BW_messages_common_0208_0130",
+    "original": "きにしない",
+    "translation": "きにしない",
+    "index": 130
+  },
+  {
+    "key": "BW_messages_common_0208_0131",
+    "original": "Ｌｖ．１０みまん",
+    "translation": "Ｌｖ．１０みまん",
+    "index": 131
+  },
+  {
+    "key": "BW_messages_common_0208_0132",
+    "original": "Ｌｖ．１０いじょう",
+    "translation": "Ｌｖ．１０いじょう",
+    "index": 132
+  },
+  {
+    "key": "BW_messages_common_0208_0133",
+    "original": "Ｌｖ．２０いじょう",
+    "translation": "Ｌｖ．２０いじょう",
+    "index": 133
+  },
+  {
+    "key": "BW_messages_common_0208_0134",
+    "original": "Ｌｖ．３０いじょう",
+    "translation": "Ｌｖ．３０いじょう",
+    "index": 134
+  },
+  {
+    "key": "BW_messages_common_0208_0135",
+    "original": "Ｌｖ．４０いじょう",
+    "translation": "Ｌｖ．４０いじょう",
+    "index": 135
+  },
+  {
+    "key": "BW_messages_common_0208_0136",
+    "original": "Ｌｖ．５０いじょう",
+    "translation": "Ｌｖ．５０いじょう",
+    "index": 136
+  },
+  {
+    "key": "BW_messages_common_0208_0137",
+    "original": "Ｌｖ．６０いじょう",
+    "translation": "Ｌｖ．６０いじょう",
+    "index": 137
+  },
+  {
+    "key": "BW_messages_common_0208_0138",
+    "original": "Ｌｖ．７０いじょう",
+    "translation": "Ｌｖ．７０いじょう",
+    "index": 138
+  },
+  {
+    "key": "BW_messages_common_0208_0139",
+    "original": "Ｌｖ．８０いじょう",
+    "translation": "Ｌｖ．８０いじょう",
+    "index": 139
+  },
+  {
+    "key": "BW_messages_common_0208_0140",
+    "original": "Ｌｖ．９０いじょう",
+    "translation": "Ｌｖ．９０いじょう",
+    "index": 140
+  },
+  {
+    "key": "BW_messages_common_0208_0141",
+    "original": "Ｌｖ．１００",
+    "translation": "Ｌｖ．１００",
+    "index": 141
+  },
+  {
+    "key": "BW_messages_common_0208_0142",
+    "original": "[BD02]もどる",
+    "translation": "[BD02]もどる",
+    "index": 142
+  },
+  {
+    "key": "BW_messages_common_0208_0143",
+    "original": "ポケモンを　ＧＴＳに\nおくりだして　います",
+    "translation": "ポケモンを　ＧＴＳに\nおくりだして　います",
+    "index": 143
+  },
+  {
+    "key": "BW_messages_common_0208_0144",
+    "original": "ＧＴＳに　ポケモンが\nとうろく　されました！\\f\n",
+    "translation": "ＧＴＳに　ポケモンが\nとうろく　されました！\\f\n",
+    "index": 144
+  },
+  {
+    "key": "BW_messages_common_0208_0145",
+    "original": "ポケモンを　ＧＴＳから\nうけとっています",
+    "translation": "ポケモンを　ＧＴＳから\nうけとっています",
+    "index": 145
+  },
+  {
+    "key": "BW_messages_common_0208_0146",
+    "original": "ＧＴＳから　ポケモンを\nひきとりました！\\f\n",
+    "translation": "ＧＴＳから　ポケモンを\nひきとりました！\\f\n",
+    "index": 146
+  },
+  {
+    "key": "BW_messages_common_0208_0147",
+    "original": "ＧＴＳと　ポケモンを　\nこうかん　しています！",
+    "translation": "ＧＴＳと　ポケモンを　\nこうかん　しています！",
+    "index": 147
+  },
+  {
+    "key": "BW_messages_common_0208_0148",
+    "original": "ポケモンの　こうかんが\nせいりつ　しました！\\f\n",
+    "translation": "ポケモンの　こうかんが\nせいりつ　しました！\\f\n",
+    "index": 148
+  },
+  {
+    "key": "BW_messages_common_0208_0149",
+    "original": "ざんねんですが　ほかのひとと\nこうかん　されていました\\f\n",
+    "translation": "ざんねんですが　ほかのひとと\nこうかん　されていました\\f\n",
+    "index": 149
+  },
+  {
+    "key": "BW_messages_common_0208_0150",
+    "original": "ポケモンレポートに　かきこんでいます\nでんげんを　きらないでください",
+    "translation": "ポケモンレポートに　かきこんでいます\nでんげんを　きらないでください",
+    "index": 150
+  },
+  {
+    "key": "BW_messages_common_0208_0151",
+    "original": "ただいま　ＧＴＳと　つうしんを\nおこなっています……",
+    "translation": "ただいま　ＧＴＳと　つうしんを\nおこなっています……",
+    "index": 151
+  },
+  {
+    "key": "BW_messages_common_0208_0152",
+    "original": "ＧＴＳは\nげんざい　メンテナンスちゅう　です\\f\n\nしばらく　おまちいただいたのち　\nごりようください\\f\n",
+    "translation": "ＧＴＳは\nげんざい　メンテナンスちゅう　です\\f\n\nしばらく　おまちいただいたのち　\nごりようください\\f\n",
+    "index": 152
+  },
+  {
+    "key": "BW_messages_common_0208_0153",
+    "original": "ＧＴＳは\nげんざい　こみあって　おります\\f\n\nしばらく　おまちいただいたのち\nごりようください（１３２６１）\\f\n",
+    "translation": "ＧＴＳは\nげんざい　こみあって　おります\\f\n\nしばらく　おまちいただいたのち\nごりようください（１３２６１）\\f\n",
+    "index": 153
+  },
+  {
+    "key": "BW_messages_common_0208_0154",
+    "original": "けんさく　できませんでした……",
+    "translation": "けんさく　できませんでした……",
+    "index": 154
+  },
+  {
+    "key": "BW_messages_common_0208_0155",
+    "original": "つうしんエラーが　はっせいしました",
+    "translation": "つうしんエラーが　はっせいしました",
+    "index": 155
+  },
+  {
+    "key": "BW_messages_common_0208_0156",
+    "original": "つうしんエラーが　はっせいしました\n（１３２７２）\\f\n",
+    "translation": "つうしんエラーが　はっせいしました\n（１３２７２）\\f\n",
+    "index": 156
+  },
+  {
+    "key": "BW_messages_common_0208_0157",
+    "original": "つうしんエラーが　はっせいしました\n（１３２７５）\\f\n",
+    "translation": "つうしんエラーが　はっせいしました\n（１３２７５）\\f\n",
+    "index": 157
+  },
+  {
+    "key": "BW_messages_common_0208_0158",
+    "original": "つうしんエラーが　はっせいしました\n（１３２６３）\\f\n",
+    "translation": "つうしんエラーが　はっせいしました\n（１３２６３）\\f\n",
+    "index": 158
+  },
+  {
+    "key": "BW_messages_common_0208_0159",
+    "original": "つうしんエラーが　はっせいしました\n（１３２６５）\\f\n",
+    "translation": "つうしんエラーが　はっせいしました\n（１３２６５）\\f\n",
+    "index": 159
+  },
+  {
+    "key": "BW_messages_common_0208_0160",
+    "original": "つうしんエラーが　はっせいしました\n（１３２６４）\\f\n",
+    "translation": "つうしんエラーが　はっせいしました\n（１３２６４）\\f\n",
+    "index": 160
+  },
+  {
+    "key": "BW_messages_common_0208_0161",
+    "original": "つうしんエラーが　はっせいしました\n（１３２７３）\\f\n",
+    "translation": "つうしんエラーが　はっせいしました\n（１３２７３）\\f\n",
+    "index": 161
+  },
+  {
+    "key": "BW_messages_common_0208_0162",
+    "original": "つうしんエラーが　はっせいしました\n（１３２８１）\\f\n",
+    "translation": "つうしんエラーが　はっせいしました\n（１３２８１）\\f\n",
+    "index": 162
+  },
+  {
+    "key": "BW_messages_common_0208_0163",
+    "original": "つうしんエラーが　はっせいしました\n（１３２８２）\\f\n",
+    "translation": "つうしんエラーが　はっせいしました\n（１３２８２）\\f\n",
+    "index": 163
+  },
+  {
+    "key": "BW_messages_common_0208_0164",
+    "original": "ＧＴＳに　せつぞく\nできませんでした\\f\n",
+    "translation": "ＧＴＳに　せつぞく\nできませんでした\\f\n",
+    "index": 164
+  },
+  {
+    "key": "BW_messages_common_0208_0165",
+    "original": "ＧＴＳとの　つうしんが\nせつだん　されました（１３２６２）\\f\n",
+    "translation": "ＧＴＳとの　つうしんが\nせつだん　されました（１３２６２）\\f\n",
+    "index": 165
+  },
+  {
+    "key": "BW_messages_common_0208_0166",
+    "original": "ＧＴＳとの　つうしんが\nせつだん　されました（１３２７４）\\f\n",
+    "translation": "ＧＴＳとの　つうしんが\nせつだん　されました（１３２７４）\\f\n",
+    "index": 166
+  },
+  {
+    "key": "BW_messages_common_0208_0167",
+    "original": "つうしんが　せつだん　されました",
+    "translation": "つうしんが　せつだん　されました",
+    "index": 167
+  },
+  {
+    "key": "BW_messages_common_0208_0168",
+    "original": "もういちど　せつぞくを　かいしします",
+    "translation": "もういちど　せつぞくを　かいしします",
+    "index": 168
+  },
+  {
+    "key": "BW_messages_common_0208_0169",
+    "original": "きにしない",
+    "translation": "きにしない",
+    "index": 169
+  },
+  {
+    "key": "BW_messages_common_0208_0170",
+    "original": "Ｌｖ．１から１０",
+    "translation": "Ｌｖ．１から１０",
+    "index": 170
+  },
+  {
+    "key": "BW_messages_common_0208_0171",
+    "original": "Ｌｖ．１１から２０",
+    "translation": "Ｌｖ．１１から２０",
+    "index": 171
+  },
+  {
+    "key": "BW_messages_common_0208_0172",
+    "original": "Ｌｖ．２１から３０",
+    "translation": "Ｌｖ．２１から３０",
+    "index": 172
+  },
+  {
+    "key": "BW_messages_common_0208_0173",
+    "original": "Ｌｖ．３１から４０",
+    "translation": "Ｌｖ．３１から４０",
+    "index": 173
+  },
+  {
+    "key": "BW_messages_common_0208_0174",
+    "original": "Ｌｖ．４１から５０",
+    "translation": "Ｌｖ．４１から５０",
+    "index": 174
+  },
+  {
+    "key": "BW_messages_common_0208_0175",
+    "original": "Ｌｖ．５１から６０",
+    "translation": "Ｌｖ．５１から６０",
+    "index": 175
+  },
+  {
+    "key": "BW_messages_common_0208_0176",
+    "original": "Ｌｖ．６１から７０",
+    "translation": "Ｌｖ．６１から７０",
+    "index": 176
+  },
+  {
+    "key": "BW_messages_common_0208_0177",
+    "original": "Ｌｖ．７１から８０",
+    "translation": "Ｌｖ．７１から８０",
+    "index": 177
+  },
+  {
+    "key": "BW_messages_common_0208_0178",
+    "original": "Ｌｖ．８１から９０",
+    "translation": "Ｌｖ．８１から９０",
+    "index": 178
+  },
+  {
+    "key": "BW_messages_common_0208_0179",
+    "original": "Ｌｖ．９１から１００",
+    "translation": "Ｌｖ．９１から１００",
+    "index": 179
+  },
+  {
+    "key": "BW_messages_common_0208_0180",
+    "original": "[BD02]もどる",
+    "translation": "[BD02]もどる",
+    "index": 180
+  },
+  {
+    "key": "BW_messages_common_0208_0181",
+    "original": "すんでいるばしょ",
+    "translation": "すんでいるばしょ",
+    "index": 181
+  },
+  {
+    "key": "BW_messages_common_0208_0182",
+    "original": "[0124,0000]",
+    "translation": "[0124,0000]",
+    "index": 182
+  },
+  {
+    "key": "BW_messages_common_0208_0183",
+    "original": "きにしない",
+    "translation": "きにしない",
+    "index": 183
+  },
+  {
+    "key": "BW_messages_common_0208_0184",
+    "original": "　きにしない",
+    "translation": "　きにしない",
+    "index": 184
+  },
+  {
+    "key": "BW_messages_common_0208_0185",
+    "original": "[BD02]もどる",
+    "translation": "[BD02]もどる",
+    "index": 185
+  },
+  {
+    "key": "BW_messages_common_0208_0186",
+    "original": "あいての　ちいきを　きめてください",
+    "translation": "あいての　ちいきを　きめてください",
+    "index": 186
+  },
+  {
+    "key": "BW_messages_common_0208_0187",
+    "original": "このフォルムの　ポケモンは\nこうかんに　だすことは　できません！\\f\n",
+    "translation": "このフォルムの　ポケモンは\nこうかんに　だすことは　できません！\\f\n",
+    "index": 187
+  },
+  {
+    "key": "BW_messages_common_0208_0188",
+    "original": "ギザみみピチューは　\nこうかんに　だせません[0207]",
+    "translation": "ギザみみピチューは　\nこうかんに　だせません[0207]",
+    "index": 188
+  },
+  {
+    "key": "BW_messages_common_0208_0189",
+    "original": "このどうぐを　もっている　ポケモンは\nこうかんに　だすことは　できません！\\f\n",
+    "translation": "このどうぐを　もっている　ポケモンは\nこうかんに　だすことは　できません！\\f\n",
+    "index": 189
+  },
+  {
+    "key": "BW_messages_common_0208_0190",
+    "original": "おや",
+    "translation": "おや",
+    "index": 190
+  },
+  {
+    "key": "BW_messages_common_0208_0191",
+    "original": "にんしょうメールの　そうしんに\nしっぱいしました\\f\n",
+    "translation": "にんしょうメールの　そうしんに\nしっぱいしました\\f\n",
+    "index": 191
+  },
+  {
+    "key": "BW_messages_common_0208_0192",
+    "original": "つうしんエラーが　はっせいしました\\f\n",
+    "translation": "つうしんエラーが　はっせいしました\\f\n",
+    "index": 192
+  },
+  {
+    "key": "BW_messages_common_0208_0193",
+    "original": "ないように　もんだいがあり\nおくれませんでした\\f\n",
+    "translation": "ないように　もんだいがあり\nおくれませんでした\\f\n",
+    "index": 193
+  },
+  {
+    "key": "BW_messages_common_0208_0194",
+    "original": "サーバーが　メンテナンスちゅう　です\nしばらく　まって　せつぞくしてください\\f\n",
+    "translation": "サーバーが　メンテナンスちゅう　です\nしばらく　まって　せつぞくしてください\\f\n",
+    "index": 194
+  },
+  {
+    "key": "BW_messages_common_0208_0195",
+    "original": "ｅメールの　にんしょうに\nしっぱいしました\\f\n",
+    "translation": "ｅメールの　にんしょうに\nしっぱいしました\\f\n",
+    "index": 195
+  },
+  {
+    "key": "BW_messages_common_0208_0196",
+    "original": "Ｗｉ－Ｆｉコネクション　から\nせつだん　しています",
+    "translation": "Ｗｉ－Ｆｉコネクション　から\nせつだん　しています",
+    "index": 196
+  },
+  {
+    "key": "BW_messages_common_0208_0197",
+    "original": "Ｗｉ－Ｆｉコネクション　から\nせつだん　しました",
+    "translation": "Ｗｉ－Ｆｉコネクション　から\nせつだん　しました",
+    "index": 197
+  },
+  {
+    "key": "BW_messages_common_0208_0198",
+    "original": "ア",
+    "translation": "ア",
+    "index": 198
+  },
+  {
+    "key": "BW_messages_common_0208_0199",
+    "original": "イ",
+    "translation": "イ",
+    "index": 199
+  },
+  {
+    "key": "BW_messages_common_0208_0200",
+    "original": "ウ",
+    "translation": "ウ",
+    "index": 200
+  },
+  {
+    "key": "BW_messages_common_0208_0201",
+    "original": "エ",
+    "translation": "エ",
+    "index": 201
+  },
+  {
+    "key": "BW_messages_common_0208_0202",
+    "original": "オ",
+    "translation": "オ",
+    "index": 202
+  },
+  {
+    "key": "BW_messages_common_0208_0203",
+    "original": "カ",
+    "translation": "カ",
+    "index": 203
+  },
+  {
+    "key": "BW_messages_common_0208_0204",
+    "original": "キ",
+    "translation": "キ",
+    "index": 204
+  },
+  {
+    "key": "BW_messages_common_0208_0205",
+    "original": "ク",
+    "translation": "ク",
+    "index": 205
+  },
+  {
+    "key": "BW_messages_common_0208_0206",
+    "original": "ケ",
+    "translation": "ケ",
+    "index": 206
+  },
+  {
+    "key": "BW_messages_common_0208_0207",
+    "original": "コ",
+    "translation": "コ",
+    "index": 207
+  },
+  {
+    "key": "BW_messages_common_0208_0208",
+    "original": "サ",
+    "translation": "サ",
+    "index": 208
+  },
+  {
+    "key": "BW_messages_common_0208_0209",
+    "original": "シ",
+    "translation": "シ",
+    "index": 209
+  },
+  {
+    "key": "BW_messages_common_0208_0210",
+    "original": "ス",
+    "translation": "ス",
+    "index": 210
+  },
+  {
+    "key": "BW_messages_common_0208_0211",
+    "original": "セ",
+    "translation": "セ",
+    "index": 211
+  },
+  {
+    "key": "BW_messages_common_0208_0212",
+    "original": "ソ",
+    "translation": "ソ",
+    "index": 212
+  },
+  {
+    "key": "BW_messages_common_0208_0213",
+    "original": "タ",
+    "translation": "タ",
+    "index": 213
+  },
+  {
+    "key": "BW_messages_common_0208_0214",
+    "original": "チ",
+    "translation": "チ",
+    "index": 214
+  },
+  {
+    "key": "BW_messages_common_0208_0215",
+    "original": "ツ",
+    "translation": "ツ",
+    "index": 215
+  },
+  {
+    "key": "BW_messages_common_0208_0216",
+    "original": "テ",
+    "translation": "テ",
+    "index": 216
+  },
+  {
+    "key": "BW_messages_common_0208_0217",
+    "original": "ト",
+    "translation": "ト",
+    "index": 217
+  },
+  {
+    "key": "BW_messages_common_0208_0218",
+    "original": "ナ",
+    "translation": "ナ",
+    "index": 218
+  },
+  {
+    "key": "BW_messages_common_0208_0219",
+    "original": "ニ",
+    "translation": "ニ",
+    "index": 219
+  },
+  {
+    "key": "BW_messages_common_0208_0220",
+    "original": "ヌ",
+    "translation": "ヌ",
+    "index": 220
+  },
+  {
+    "key": "BW_messages_common_0208_0221",
+    "original": "ネ",
+    "translation": "ネ",
+    "index": 221
+  },
+  {
+    "key": "BW_messages_common_0208_0222",
+    "original": "ノ",
+    "translation": "ノ",
+    "index": 222
+  },
+  {
+    "key": "BW_messages_common_0208_0223",
+    "original": "ハ",
+    "translation": "ハ",
+    "index": 223
+  },
+  {
+    "key": "BW_messages_common_0208_0224",
+    "original": "ヒ",
+    "translation": "ヒ",
+    "index": 224
+  },
+  {
+    "key": "BW_messages_common_0208_0225",
+    "original": "フ",
+    "translation": "フ",
+    "index": 225
+  },
+  {
+    "key": "BW_messages_common_0208_0226",
+    "original": "ヘ",
+    "translation": "ヘ",
+    "index": 226
+  },
+  {
+    "key": "BW_messages_common_0208_0227",
+    "original": "ホ",
+    "translation": "ホ",
+    "index": 227
+  },
+  {
+    "key": "BW_messages_common_0208_0228",
+    "original": "マ",
+    "translation": "マ",
+    "index": 228
+  },
+  {
+    "key": "BW_messages_common_0208_0229",
+    "original": "ミ",
+    "translation": "ミ",
+    "index": 229
+  },
+  {
+    "key": "BW_messages_common_0208_0230",
+    "original": "ム",
+    "translation": "ム",
+    "index": 230
+  },
+  {
+    "key": "BW_messages_common_0208_0231",
+    "original": "メ",
+    "translation": "メ",
+    "index": 231
+  },
+  {
+    "key": "BW_messages_common_0208_0232",
+    "original": "モ",
+    "translation": "モ",
+    "index": 232
+  },
+  {
+    "key": "BW_messages_common_0208_0233",
+    "original": "ヤ",
+    "translation": "ヤ",
+    "index": 233
+  },
+  {
+    "key": "BW_messages_common_0208_0234",
+    "original": "ユ",
+    "translation": "ユ",
+    "index": 234
+  },
+  {
+    "key": "BW_messages_common_0208_0235",
+    "original": "ヨ",
+    "translation": "ヨ",
+    "index": 235
+  },
+  {
+    "key": "BW_messages_common_0208_0236",
+    "original": "ラ",
+    "translation": "ラ",
+    "index": 236
+  },
+  {
+    "key": "BW_messages_common_0208_0237",
+    "original": "リ",
+    "translation": "リ",
+    "index": 237
+  },
+  {
+    "key": "BW_messages_common_0208_0238",
+    "original": "ル",
+    "translation": "ル",
+    "index": 238
+  },
+  {
+    "key": "BW_messages_common_0208_0239",
+    "original": "レ",
+    "translation": "レ",
+    "index": 239
+  },
+  {
+    "key": "BW_messages_common_0208_0240",
+    "original": "ロ",
+    "translation": "ロ",
+    "index": 240
+  },
+  {
+    "key": "BW_messages_common_0208_0241",
+    "original": "ワ",
+    "translation": "ワ",
+    "index": 241
+  },
+  {
+    "key": "BW_messages_common_0208_0242",
+    "original": "　",
+    "translation": "　",
+    "index": 242
+  },
+  {
+    "key": "BW_messages_common_0208_0243",
+    "original": "ＧＴＳ",
+    "translation": "ＧＴＳ",
+    "index": 243
+  },
+  {
+    "key": "BW_messages_common_0208_0244",
+    "original": "ＧＴＳ\nポケモンを　こうかんする",
+    "translation": "ＧＴＳ\nポケモンを　こうかんする",
+    "index": 244
+  },
+  {
+    "key": "BW_messages_common_0208_0245",
+    "original": "ＧＴＳ\nようすを　みる",
+    "translation": "ＧＴＳ\nようすを　みる",
+    "index": 245
+  },
+  {
+    "key": "BW_messages_common_0208_0246",
+    "original": "ＧＴＳ\nポケモンを　あずける",
+    "translation": "ＧＴＳ\nポケモンを　あずける",
+    "index": 246
+  },
+  {
+    "key": "BW_messages_common_0208_0247",
+    "original": "ＧＴＳ\nポケモンを　さがす",
+    "translation": "ＧＴＳ\nポケモンを　さがす",
+    "index": 247
+  },
+  {
+    "key": "BW_messages_common_0208_0248",
+    "original": "もどる",
+    "translation": "もどる",
+    "index": 248
+  },
+  {
+    "key": "BW_messages_common_0208_0249",
+    "original": "[0200,0000]",
+    "translation": "[0200,0000]",
+    "index": 249
+  },
+  {
+    "key": "BW_messages_common_0208_0250",
+    "original": "/",
+    "translation": "/",
+    "index": 250
+  }
+]

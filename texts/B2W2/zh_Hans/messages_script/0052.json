@@ -1,0 +1,152 @@
+[
+  {
+    "key": "B2W2_messages_script_0052_0000",
+    "original": "いまは　わかて　ゆうぼうかぶの\nさくひんを　てんじ　しております",
+    "translation": "现在展示有望\n新人的作品。",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_script_0052_0001",
+    "original": "ヒウンシティはね　ジムそのものが\nアーティさんの　げいじゅつ　なのよ！",
+    "translation": "飞云市的道馆本身\n就是亚堤的艺术！",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_script_0052_0002",
+    "original": "タイトル「ドラゴン　しろと　くろと」",
+    "translation": "名字“龙的白与黑”",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_script_0052_0003",
+    "original": "タイトル「つみかさね　つみとかね」",
+    "translation": "名字“罪与金”",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_script_0052_0004",
+    "original": "タイトル「むごたらしい　しんじつ」",
+    "translation": "名字“悲惨的真实”",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_script_0052_0005",
+    "original": "タイトル「きえた　えいゆう」",
+    "translation": "名字“消失的英雄”",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_script_0052_0006",
+    "original": "タイトル「はるかな　りそう」",
+    "translation": "名字“悠久的理想”",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_script_0052_0007",
+    "original": "タイトル「であうべくして　であった\nいっぴきと　ひとり」",
+    "translation": "名字“命中注定相遇的\n人与宝可梦”",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_script_0052_0008",
+    "original": "ミーも　アーティさんほどでは　ないが\nちょいと　えを　たしなんでいてね\\f\n\nそうですねー！　きょうは　タイプが\n[0103,0000]の　ポケモンを　かきたーい！\\f\n\nきみ　どんな　ポケモンを\nつれているか　みせてくれない？",
+    "translation": "我虽然没有亚堤先生那么厉害，\n但我也有在画画的。\\f\n\n好吧！今天就画\n[0103,0000]属性的宝可梦吧！\\f\n\n能给我看看你\n带着什么样的宝可梦吗？",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_script_0052_0009",
+    "original": "タイプが　[0103,0000]の\nポケモンを　みせてくださーい！\\f\n",
+    "translation": "请给我看看[0103,0000]属性的\n宝可梦！\\f\n",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_script_0052_0010",
+    "original": "オー！　いるじゃん！\nなんだか　インスパイアされたね！\\f\n\nありがとう！\nおれいは　どれが　いいかな？",
+    "translation": "哦！有了！\n我觉得我的灵感在涌现！\\f\n\n谢谢！\n你要什么礼物呢？",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_script_0052_0011",
+    "original": "クラボのみ",
+    "translation": "樱子果",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_script_0052_0012",
+    "original": "カゴのみ",
+    "translation": "零余果",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_script_0052_0013",
+    "original": "モモンのみ",
+    "translation": "桃桃果",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_script_0052_0014",
+    "original": "チーゴのみ",
+    "translation": "莓莓果",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_script_0052_0015",
+    "original": "ナナシのみ",
+    "translation": "利木果",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_script_0052_0016",
+    "original": "[0109,0000]を　１コ！\nはい　たしかにー！\\f\n",
+    "translation": "１个[0109,0000]！\n收下吧！\\f\n",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_script_0052_0017",
+    "original": "きみ！　サイコー！\nまた　あしたも　ここにきてよ！",
+    "translation": "你太棒了！\n明天还要来啊！",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_script_0052_0018",
+    "original": "かいている　ほんにんが　たのしければ\nうまいとか　ヘタとか　かんけいないね",
+    "translation": "只要画画的本人开心，\n画得好不好都不重要。",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_script_0052_0019",
+    "original": "[0103,0000]タイプの　ポケモンを\nつかまえていたら　みせてほしいなー！\\r\n\nちょっとしたモノ　あげるからねー",
+    "translation": "收服[0103,0000]属性的宝可梦后\n一定要带给我看看啊！\\r\n\n我会给你好东西的！",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_script_0052_0020",
+    "original": "きみが　えらんだ　ポケモン\nミーの　リクエストと　ちがうよー！\\f\n\nミーが　かきたいのは　タイプが\n[0103,0000]の　ポケモンよ！",
+    "translation": "你选择的宝可梦\n和我要求的不一样！\\f\n\n我想画的是[0103,0000]属性的\n宝可梦！",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_script_0052_0021",
+    "original": "オー！\nこの　タマゴの　フォルム……\\f\n\nいいねえ！　ゾクゾクくるねえ！\nしびれるねえ！　ふるえちゃうねえ！\\f\n\nって　タマゴの　タイプは\nミーにも　わからないよー！！",
+    "translation": "哦！\n这蛋的形状……\\f\n\n太棒了！太棒了！\n我颤抖了！我燃烧了！\\f\n\n不过这蛋的属性\n我也不知道啊！！",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_script_0052_0022",
+    "original": "さくひんめい「うけとるもの」",
+    "translation": "作品名“受取者”",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_script_0052_0023",
+    "original": "さくひんめい「いどうする　ポケモン」",
+    "translation": "作品名“移动的宝可梦”",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_script_0052_0024",
+    "original": "さくひんめい「おくるもの」",
+    "translation": "作品名“礼物”",
+    "index": 24
+  }
+]

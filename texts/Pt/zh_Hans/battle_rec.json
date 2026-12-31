@@ -554,7 +554,7 @@
   {
     "key": "Pt_0010_0092",
     "original": "コロシアム",
-    "translation": "圆形剧场",
+    "translation": "圆形竞技场",
     "index": 92
   },
   {
@@ -584,7 +584,7 @@
   {
     "key": "Pt_0010_0097",
     "original": "バトルビデオ にんきランキング\nコロシアム",
-    "translation": "战斗录像人气排行\n圆形剧场",
+    "translation": "战斗录像人气排行\n圆形竞技场",
     "index": 97
   },
   {
@@ -794,91 +794,91 @@
   {
     "key": "Pt_0010_0132",
     "original": "コロシアム\nシングル せいげんなし",
-    "translation": "圆形剧场\n单人无限制",
+    "translation": "圆形竞技场\n单打　无限制",
     "index": 132
   },
   {
     "key": "Pt_0010_0133",
     "original": "コロシアム\nシングル スタンダードカップ",
-    "translation": "圆形剧场\n单人标准杯",
+    "translation": "圆形竞技场\n单打　标准杯",
     "index": 133
   },
   {
     "key": "Pt_0010_0134",
     "original": "コロシアム\nシングル ファンシーカップ",
-    "translation": "圆形剧场\n单人基础杯",
+    "translation": "圆形竞技场\n单打　基础杯",
     "index": 134
   },
   {
     "key": "Pt_0010_0135",
     "original": "コロシアム\nシングル リトルカップ",
-    "translation": "圆形剧场\n单人新芽杯",
+    "translation": "圆形竞技场\n单打　新芽杯",
     "index": 135
   },
   {
     "key": "Pt_0010_0136",
     "original": "コロシアム\nシングル ライトカップ",
-    "translation": "圆形剧场\n单人轻量杯",
+    "translation": "圆形竞技场\n单打　轻量杯",
     "index": 136
   },
   {
     "key": "Pt_0010_0137",
     "original": "コロシアム\nシングル ダブルカップ",
-    "translation": "圆形剧场\n单人对双杯",
+    "translation": "圆形竞技场\n单打　对双杯",
     "index": 137
   },
   {
     "key": "Pt_0010_0138",
     "original": "コロシアム\nシングル そのたのカップ",
-    "translation": "圆形剧场\n单人其他杯",
+    "translation": "圆形竞技场\n单打　其他杯",
     "index": 138
   },
   {
     "key": "Pt_0010_0139",
     "original": "コロシアム\nダブル せいげんなし",
-    "translation": "圆形剧场\n双人无限制",
+    "translation": "圆形竞技场\n双打　无限制",
     "index": 139
   },
   {
     "key": "Pt_0010_0140",
     "original": "コロシアム\nダブル スタンダードカップ",
-    "translation": "圆形剧场\n双人标准杯",
+    "translation": "圆形竞技场\n双打　标准杯",
     "index": 140
   },
   {
     "key": "Pt_0010_0141",
     "original": "コロシアム\nダブル ファンシーカップ",
-    "translation": "圆形剧场\n双人基础杯",
+    "translation": "圆形竞技场\n双打　基础杯",
     "index": 141
   },
   {
     "key": "Pt_0010_0142",
     "original": "コロシアム\nダブル リトルカップ",
-    "translation": "圆形剧场\n双人新芽杯",
+    "translation": "圆形竞技场\n双打　新芽杯",
     "index": 142
   },
   {
     "key": "Pt_0010_0143",
     "original": "コロシアム\nダブル ライトカップ",
-    "translation": "圆形剧场\n双人轻量杯",
+    "translation": "圆形竞技场\n双打　轻量杯",
     "index": 143
   },
   {
     "key": "Pt_0010_0144",
     "original": "コロシアム\nダブル ダブルカップ",
-    "translation": "圆形剧场\n双人对双杯",
+    "translation": "圆形竞技场\n双打　对双杯",
     "index": 144
   },
   {
     "key": "Pt_0010_0145",
     "original": "コロシアム\nダブル そのたのカップ",
-    "translation": "圆形剧场\n双人其他杯",
+    "translation": "圆形竞技场\n双打　其他杯",
     "index": 145
   },
   {
     "key": "Pt_0010_0146",
     "original": "コロシアム\nマルチ",
-    "translation": "圆形剧场\n多人",
+    "translation": "圆形竞技场\n多人",
     "index": 146
   },
   {
@@ -902,13 +902,13 @@
   {
     "key": "Pt_0010_0150",
     "original": "バトルファクトリー\nレベル５０ シングル",
-    "translation": "对战工厂\n等级５０单人",
+    "translation": "对战工厂\n等级５０　单打",
     "index": 150
   },
   {
     "key": "Pt_0010_0151",
     "original": "バトルファクトリー\nレベル５０ ダブル",
-    "translation": "对战工厂\n等级５０双人",
+    "translation": "对战工厂\n等级５０　双打",
     "index": 151
   },
   {
@@ -920,13 +920,13 @@
   {
     "key": "Pt_0010_0153",
     "original": "バトルファクトリー\nオープンレベル シングル",
-    "translation": "对战工厂\n无限制单人",
+    "translation": "对战工厂\n无限制　单打",
     "index": 153
   },
   {
     "key": "Pt_0010_0154",
     "original": "バトルファクトリー\nオープンレベル ダブル",
-    "translation": "对战工厂\n无限制双人",
+    "translation": "对战工厂\n无限制　双打",
     "index": 154
   },
   {
@@ -992,55 +992,55 @@
   {
     "key": "Pt_0010_0165",
     "original": "コロシアム\nシングル せいげんなし",
-    "translation": "圆形剧场\n单人无限制",
+    "translation": "圆形竞技场\n单打　无限制",
     "index": 165
   },
   {
     "key": "Pt_0010_0166",
     "original": "コロシアム\nシングル カップせん",
-    "translation": "圆形剧场\n单人奖杯战",
+    "translation": "圆形竞技场\n单打　奖杯战",
     "index": 166
   },
   {
     "key": "Pt_0010_0167",
     "original": "コロシアム\nダブル せいげんなし",
-    "translation": "圆形剧场\n双人无限制",
+    "translation": "圆形竞技场\n双打　无限制",
     "index": 167
   },
   {
     "key": "Pt_0010_0168",
     "original": "コロシアム\nダブル カップせん",
-    "translation": "圆形剧场\n双人奖杯战",
+    "translation": "圆形竞技场\n双打　奖杯战",
     "index": 168
   },
   {
     "key": "Pt_0010_0169",
     "original": " １：コロシアム\n   シングル せいげんなし",
-    "translation": "　１：圆形剧场\n　　　单人无限制",
+    "translation": "　１：圆形竞技场\n　　　单打　无限制",
     "index": 169
   },
   {
     "key": "Pt_0010_0170",
     "original": " ２：コロシアム\n   シングル カップせん",
-    "translation": "　２：圆形剧场\n　　　单人奖杯战",
+    "translation": "　２：圆形竞技场\n　　　单人奖杯战",
     "index": 170
   },
   {
     "key": "Pt_0010_0171",
     "original": " ３：コロシアム\n   ダブル せいげんなし",
-    "translation": "　３：圆形剧场\n　　　双人无限制",
+    "translation": "　３：圆形竞技场\n　　　双打　无限制",
     "index": 171
   },
   {
     "key": "Pt_0010_0172",
     "original": " ４：コロシアム\n   ダブル カップせん",
-    "translation": "　４：圆形剧场\n　　　双人奖杯战",
+    "translation": "　４：圆形竞技场\n　　　双人奖杯战",
     "index": 172
   },
   {
     "key": "Pt_0010_0173",
     "original": " ５：コロシアム\n   マルチ",
-    "translation": "　５：圆形剧场\n　　　多人",
+    "translation": "　５：圆形竞技场\n　　　多人",
     "index": 173
   },
   {
@@ -1064,13 +1064,13 @@
   {
     "key": "Pt_0010_0177",
     "original": " ９：バトルファクトリー\n   レベル５０ シングル",
-    "translation": "　９：对战工厂\n　　　等级５０单人",
+    "translation": "　９：对战工厂\n　　　等级５０　单打",
     "index": 177
   },
   {
     "key": "Pt_0010_0178",
     "original": "１０：バトルファクトリー\n   レベル５０ ダブル",
-    "translation": "１０：对战工厂\n　　　等级５０双人",
+    "translation": "１０：对战工厂\n　　　等级５０　双打",
     "index": 178
   },
   {
@@ -1082,13 +1082,13 @@
   {
     "key": "Pt_0010_0180",
     "original": "１２：バトルファクトリー\n   オープンレベル シングル",
-    "translation": "１２：对战工厂\n　　　无限制单人",
+    "translation": "１２：对战工厂\n　　　无限制　单打",
     "index": 180
   },
   {
     "key": "Pt_0010_0181",
     "original": "１３：バトルファクトリー\n   オープンレベル ダブル",
-    "translation": "１３：对战工厂\n　　　无限制双人",
+    "translation": "１３：对战工厂\n　　　无限制　双打",
     "index": 181
   },
   {

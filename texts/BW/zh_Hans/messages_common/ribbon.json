@@ -1,0 +1,992 @@
+[
+  {
+    "key": "BW_messages_common_0170_0000",
+    "original": "ホウエン　チャンプリボン",
+    "translation": "丰缘冠军奖章",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0170_0001",
+    "original": "シンオウ　チャンプリボン",
+    "translation": "神奥冠军奖章",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0170_0002",
+    "original": "クールリボン",
+    "translation": "帅气奖章",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0170_0003",
+    "original": "クールリボンスーパー",
+    "translation": "帅气超级奖章",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0170_0004",
+    "original": "クールリボンハイパー",
+    "translation": "帅气高级奖章",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0170_0005",
+    "original": "クールリボンマスター",
+    "translation": "帅气大师奖章",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0170_0006",
+    "original": "ビューティリボン",
+    "translation": "美丽奖章",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0170_0007",
+    "original": "ビューティリボンスーパー",
+    "translation": "美丽超级奖章",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0170_0008",
+    "original": "ビューティリボンハイパー",
+    "translation": "美丽高级奖章",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0170_0009",
+    "original": "ビューティリボンマスター",
+    "translation": "美丽大师奖章",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0170_0010",
+    "original": "キュートリボン",
+    "translation": "可爱奖章",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0170_0011",
+    "original": "キュートリボンスーパー",
+    "translation": "可爱超级奖章",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0170_0012",
+    "original": "キュートリボンハイパー",
+    "translation": "可爱高级奖章",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0170_0013",
+    "original": "キュートリボンマスター",
+    "translation": "可爱大师奖章",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0170_0014",
+    "original": "ジーニアスリボン",
+    "translation": "聪明奖章",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0170_0015",
+    "original": "ジーニアスリボンスーパー",
+    "translation": "聪明超级奖章",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0170_0016",
+    "original": "ジーニアスリボンハイパー",
+    "translation": "聪明高级奖章",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0170_0017",
+    "original": "ジーニアスリボンマスター",
+    "translation": "聪明大师奖章",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0170_0018",
+    "original": "パワフルリボン",
+    "translation": "强壮奖章",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0170_0019",
+    "original": "パワフルリボンスーパー",
+    "translation": "强壮超级奖章",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0170_0020",
+    "original": "パワフルリボンハイパー",
+    "translation": "强壮高级奖章",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0170_0021",
+    "original": "パワフルリボンマスター",
+    "translation": "强壮大师奖章",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0170_0022",
+    "original": "クールリボン",
+    "translation": "帅气奖章",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0170_0023",
+    "original": "クールリボングレート",
+    "translation": "帅气超级奖章",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0170_0024",
+    "original": "クールリボンウルトラ",
+    "translation": "帅气高级奖章",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_common_0170_0025",
+    "original": "クールリボンマスター",
+    "translation": "帅气大师奖章",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_common_0170_0026",
+    "original": "ビューティリボン",
+    "translation": "美丽奖章",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_common_0170_0027",
+    "original": "ビューティリボングレート",
+    "translation": "美丽超级奖章",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_common_0170_0028",
+    "original": "ビューティリボンウルトラ",
+    "translation": "美丽高级奖章",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_common_0170_0029",
+    "original": "ビューティリボンマスター",
+    "translation": "美丽大师奖章",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_common_0170_0030",
+    "original": "キュートリボン",
+    "translation": "可爱奖章",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_common_0170_0031",
+    "original": "キュートリボングレート",
+    "translation": "可爱超级奖章",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_common_0170_0032",
+    "original": "キュートリボンウルトラ",
+    "translation": "可爱高级奖章",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_common_0170_0033",
+    "original": "キュートリボンマスター",
+    "translation": "可爱大师奖章",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_common_0170_0034",
+    "original": "ジーニアスリボン",
+    "translation": "聪明奖章",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_common_0170_0035",
+    "original": "ジーニアスリボングレート",
+    "translation": "聪明超级奖章",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_common_0170_0036",
+    "original": "ジーニアスリボンウルトラ",
+    "translation": "聪明高级奖章",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_common_0170_0037",
+    "original": "ジーニアスリボンマスター",
+    "translation": "聪明大师奖章",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_common_0170_0038",
+    "original": "パワフルリボン",
+    "translation": "强壮奖章",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_common_0170_0039",
+    "original": "パワフルリボングレート",
+    "translation": "强壮超级奖章",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_common_0170_0040",
+    "original": "パワフルリボンウルトラ",
+    "translation": "强壮高级奖章",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_common_0170_0041",
+    "original": "パワフルリボンマスター",
+    "translation": "强壮大师奖章",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_common_0170_0042",
+    "original": "ウイニングリボン",
+    "translation": "成功奖章",
+    "index": 42
+  },
+  {
+    "key": "BW_messages_common_0170_0043",
+    "original": "ビクトリーリボン",
+    "translation": "胜利奖章",
+    "index": 43
+  },
+  {
+    "key": "BW_messages_common_0170_0044",
+    "original": "アビリティリボン",
+    "translation": "才能奖章",
+    "index": 44
+  },
+  {
+    "key": "BW_messages_common_0170_0045",
+    "original": "グレートアビリティリボン",
+    "translation": "上级才能奖章",
+    "index": 45
+  },
+  {
+    "key": "BW_messages_common_0170_0046",
+    "original": "ダブルアビリティリボン",
+    "translation": "双人才能奖章",
+    "index": 46
+  },
+  {
+    "key": "BW_messages_common_0170_0047",
+    "original": "マルチアビリティリボン",
+    "translation": "配合才能奖章",
+    "index": 47
+  },
+  {
+    "key": "BW_messages_common_0170_0048",
+    "original": "ペアアビリティリボン",
+    "translation": "组队才能奖章",
+    "index": 48
+  },
+  {
+    "key": "BW_messages_common_0170_0049",
+    "original": "ワールドアビリティリボン",
+    "translation": "世界才能奖章",
+    "index": 49
+  },
+  {
+    "key": "BW_messages_common_0170_0050",
+    "original": "ブロマイドリボン",
+    "translation": "肖像奖章",
+    "index": 50
+  },
+  {
+    "key": "BW_messages_common_0170_0051",
+    "original": "がんばリボン",
+    "translation": "努力奖章",
+    "index": 51
+  },
+  {
+    "key": "BW_messages_common_0170_0052",
+    "original": "しゃっきリボン",
+    "translation": "振奋奖章",
+    "index": 52
+  },
+  {
+    "key": "BW_messages_common_0170_0053",
+    "original": "どっきリボン",
+    "translation": "心跳奖章",
+    "index": 53
+  },
+  {
+    "key": "BW_messages_common_0170_0054",
+    "original": "しょんぼリボン",
+    "translation": "失望奖章",
+    "index": 54
+  },
+  {
+    "key": "BW_messages_common_0170_0055",
+    "original": "うっかリボン",
+    "translation": "大意奖章",
+    "index": 55
+  },
+  {
+    "key": "BW_messages_common_0170_0056",
+    "original": "すっきリボン",
+    "translation": "畅快奖章",
+    "index": 56
+  },
+  {
+    "key": "BW_messages_common_0170_0057",
+    "original": "ぐっすリボン",
+    "translation": "酣睡奖章",
+    "index": 57
+  },
+  {
+    "key": "BW_messages_common_0170_0058",
+    "original": "にっこリボン",
+    "translation": "欢笑奖章",
+    "index": 58
+  },
+  {
+    "key": "BW_messages_common_0170_0059",
+    "original": "ゴージャスリボン",
+    "translation": "豪华奖章",
+    "index": 59
+  },
+  {
+    "key": "BW_messages_common_0170_0060",
+    "original": "ロイヤルリボン",
+    "translation": "高贵奖章",
+    "index": 60
+  },
+  {
+    "key": "BW_messages_common_0170_0061",
+    "original": "ゴージャスロイヤルリボン",
+    "translation": "豪华高贵奖章",
+    "index": 61
+  },
+  {
+    "key": "BW_messages_common_0170_0062",
+    "original": "あしあとリボン",
+    "translation": "脚印奖章",
+    "index": 62
+  },
+  {
+    "key": "BW_messages_common_0170_0063",
+    "original": "レコードリボン",
+    "translation": "纪录奖章",
+    "index": 63
+  },
+  {
+    "key": "BW_messages_common_0170_0064",
+    "original": "レジェンドリボン",
+    "translation": "传说奖章",
+    "index": 64
+  },
+  {
+    "key": "BW_messages_common_0170_0065",
+    "original": "カントリーリボン",
+    "translation": "地区奖章",
+    "index": 65
+  },
+  {
+    "key": "BW_messages_common_0170_0066",
+    "original": "ナショナルリボン",
+    "translation": "国家奖章",
+    "index": 66
+  },
+  {
+    "key": "BW_messages_common_0170_0067",
+    "original": "アースリボン",
+    "translation": "地球奖章",
+    "index": 67
+  },
+  {
+    "key": "BW_messages_common_0170_0068",
+    "original": "ワールドリボン",
+    "translation": "世界奖章",
+    "index": 68
+  },
+  {
+    "key": "BW_messages_common_0170_0069",
+    "original": "クラシックリボン",
+    "translation": "经典奖章",
+    "index": 69
+  },
+  {
+    "key": "BW_messages_common_0170_0070",
+    "original": "プレミアリボン",
+    "translation": "纪念奖章",
+    "index": 70
+  },
+  {
+    "key": "BW_messages_common_0170_0071",
+    "original": "イベントリボン",
+    "translation": "活动奖章",
+    "index": 71
+  },
+  {
+    "key": "BW_messages_common_0170_0072",
+    "original": "バースデーリボン",
+    "translation": "生日奖章",
+    "index": 72
+  },
+  {
+    "key": "BW_messages_common_0170_0073",
+    "original": "スペシャルリボン",
+    "translation": "特殊奖章",
+    "index": 73
+  },
+  {
+    "key": "BW_messages_common_0170_0074",
+    "original": "メモリアルリボン",
+    "translation": "回忆奖章",
+    "index": 74
+  },
+  {
+    "key": "BW_messages_common_0170_0075",
+    "original": "ウィッシュリボン",
+    "translation": "许愿奖章",
+    "index": 75
+  },
+  {
+    "key": "BW_messages_common_0170_0076",
+    "original": "バトルチャンプリボン",
+    "translation": "对战冠军奖章",
+    "index": 76
+  },
+  {
+    "key": "BW_messages_common_0170_0077",
+    "original": "エリアチャンプリボン",
+    "translation": "地区冠军奖章",
+    "index": 77
+  },
+  {
+    "key": "BW_messages_common_0170_0078",
+    "original": "ナショナルチャンプリボン",
+    "translation": "国家冠军奖章",
+    "index": 78
+  },
+  {
+    "key": "BW_messages_common_0170_0079",
+    "original": "ワールドチャンプリボン",
+    "translation": "世界冠军奖章",
+    "index": 79
+  },
+  {
+    "key": "BW_messages_common_0170_0080",
+    "original": "べつちほうの　リーグで　かちぬき\nでんどういり　した　きねんリボン",
+    "translation": "在其他地区联盟的淘汰赛\n上获得的纪念奖章。",
+    "index": 80
+  },
+  {
+    "key": "BW_messages_common_0170_0081",
+    "original": "シンオウで　チャンピオンに　かって\nでんどういり　した　きねんリボン",
+    "translation": "在神奥夺冠并登入\n名人堂后获得的纪念奖章。",
+    "index": 81
+  },
+  {
+    "key": "BW_messages_common_0170_0082",
+    "original": "ホウエンちほう　かっこよさコンテスト\nノーマルランク　ゆうしょう！",
+    "translation": "丰缘地区帅气大赛\n一般组优胜！",
+    "index": 82
+  },
+  {
+    "key": "BW_messages_common_0170_0083",
+    "original": "ホウエンちほう　かっこよさコンテスト\nスーパーランク　ゆうしょう！",
+    "translation": "丰缘地区帅气大赛\n超级组优胜！",
+    "index": 83
+  },
+  {
+    "key": "BW_messages_common_0170_0084",
+    "original": "ホウエンちほう　かっこよさコンテスト\nハイパーランク　ゆうしょう！",
+    "translation": "丰缘地区帅气大赛\n高级组优胜！",
+    "index": 84
+  },
+  {
+    "key": "BW_messages_common_0170_0085",
+    "original": "ホウエンちほう　かっこよさコンテスト\nマスターランク　ゆうしょう！",
+    "translation": "丰缘地区帅气大赛\n大师组优胜！",
+    "index": 85
+  },
+  {
+    "key": "BW_messages_common_0170_0086",
+    "original": "ホウエンちほう　うつくしさコンテスト\nノーマルランク　ゆうしょう！",
+    "translation": "丰缘地区美丽大赛\n一般组优胜！",
+    "index": 86
+  },
+  {
+    "key": "BW_messages_common_0170_0087",
+    "original": "ホウエンちほう　うつくしさコンテスト\nスーパーランク　ゆうしょう！",
+    "translation": "丰缘地区美丽大赛\n超级组优胜！",
+    "index": 87
+  },
+  {
+    "key": "BW_messages_common_0170_0088",
+    "original": "ホウエンちほう　うつくしさコンテスト\nハイパーランク　ゆうしょう！",
+    "translation": "丰缘地区美丽大赛\n高级组优胜！",
+    "index": 88
+  },
+  {
+    "key": "BW_messages_common_0170_0089",
+    "original": "ホウエンちほう　うつくしさコンテスト\nマスターランク　ゆうしょう！",
+    "translation": "丰缘地区美丽大赛\n大师组优胜！",
+    "index": 89
+  },
+  {
+    "key": "BW_messages_common_0170_0090",
+    "original": "ホウエンちほう　かわいさコンテスト\nノーマルランク　ゆうしょう！",
+    "translation": "丰缘地区可爱大赛\n一般组优胜！",
+    "index": 90
+  },
+  {
+    "key": "BW_messages_common_0170_0091",
+    "original": "ホウエンちほう　かわいさコンテスト\nスーパーランク　ゆうしょう！",
+    "translation": "丰缘地区可爱大赛\n超级组优胜！",
+    "index": 91
+  },
+  {
+    "key": "BW_messages_common_0170_0092",
+    "original": "ホウエンちほう　かわいさコンテスト\nハイパーランク　ゆうしょう！",
+    "translation": "丰缘地区可爱大赛\n高级组优胜！",
+    "index": 92
+  },
+  {
+    "key": "BW_messages_common_0170_0093",
+    "original": "ホウエンちほう　かわいさコンテスト\nマスターランク　ゆうしょう！",
+    "translation": "丰缘地区可爱大赛\n大师组优胜！",
+    "index": 93
+  },
+  {
+    "key": "BW_messages_common_0170_0094",
+    "original": "ホウエンちほう　かしこさコンテスト\nノーマルランク　ゆうしょう！",
+    "translation": "丰缘地区聪明大赛\n一般组优胜！",
+    "index": 94
+  },
+  {
+    "key": "BW_messages_common_0170_0095",
+    "original": "ホウエンちほう　かしこさコンテスト\nスーパーランク　ゆうしょう！",
+    "translation": "丰缘地区聪明大赛\n超级组优胜！",
+    "index": 95
+  },
+  {
+    "key": "BW_messages_common_0170_0096",
+    "original": "ホウエンちほう　かしこさコンテスト\nハイパーランク　ゆうしょう！",
+    "translation": "丰缘地区聪明大赛\n高级组优胜！",
+    "index": 96
+  },
+  {
+    "key": "BW_messages_common_0170_0097",
+    "original": "ホウエンちほう　かしこさコンテスト\nマスターランク　ゆうしょう！",
+    "translation": "丰缘地区聪明大赛\n大师组优胜！",
+    "index": 97
+  },
+  {
+    "key": "BW_messages_common_0170_0098",
+    "original": "ホウエンちほう　たくましさコンテスト\nノーマルランク　ゆうしょう！",
+    "translation": "丰缘地区强壮大赛\n一般组优胜！",
+    "index": 98
+  },
+  {
+    "key": "BW_messages_common_0170_0099",
+    "original": "ホウエンちほう　たくましさコンテスト\nスーパーランク　ゆうしょう！",
+    "translation": "丰缘地区强壮大赛\n超级组优胜！",
+    "index": 99
+  },
+  {
+    "key": "BW_messages_common_0170_0100",
+    "original": "ホウエンちほう　たくましさコンテスト\nハイパーランク　ゆうしょう！",
+    "translation": "丰缘地区强壮大赛\n高级组优胜！",
+    "index": 100
+  },
+  {
+    "key": "BW_messages_common_0170_0101",
+    "original": "ホウエンちほう　たくましさコンテスト\nマスターランク　ゆうしょう！",
+    "translation": "丰缘地区强壮大赛\n大师组优胜！",
+    "index": 101
+  },
+  {
+    "key": "BW_messages_common_0170_0102",
+    "original": "スーパーコンテスト　かっこよさ　ぶもん\nノーマルランク　ゆうしょう！",
+    "translation": "超级华丽大赛帅气度类别\n一般组优胜！",
+    "index": 102
+  },
+  {
+    "key": "BW_messages_common_0170_0103",
+    "original": "スーパーコンテスト　かっこよさ　ぶもん\nグレートランク　ゆうしょう！",
+    "translation": "超级华丽大赛帅气度类别\n超级组优胜！",
+    "index": 103
+  },
+  {
+    "key": "BW_messages_common_0170_0104",
+    "original": "スーパーコンテスト　かっこよさ　ぶもん\nウルトラランク　ゆうしょう！",
+    "translation": "超级华丽大赛帅气度类别\n高级组优胜！",
+    "index": 104
+  },
+  {
+    "key": "BW_messages_common_0170_0105",
+    "original": "スーパーコンテスト　かっこよさ　ぶもん\nマスターランク　ゆうしょう！",
+    "translation": "超级华丽大赛帅气度类别\n大师组优胜！",
+    "index": 105
+  },
+  {
+    "key": "BW_messages_common_0170_0106",
+    "original": "スーパーコンテスト　うつくしさ　ぶもん\nノーマルランク　ゆうしょう！",
+    "translation": "超级华丽大赛美丽度类别\n一般组优胜！",
+    "index": 106
+  },
+  {
+    "key": "BW_messages_common_0170_0107",
+    "original": "スーパーコンテスト　うつくしさ　ぶもん\nグレートランク　ゆうしょう！",
+    "translation": "超级华丽大赛美丽度类别\n超级组优胜！",
+    "index": 107
+  },
+  {
+    "key": "BW_messages_common_0170_0108",
+    "original": "スーパーコンテスト　うつくしさ　ぶもん\nウルトラランク　ゆうしょう！",
+    "translation": "超级华丽大赛美丽度类别\n高级组优胜！",
+    "index": 108
+  },
+  {
+    "key": "BW_messages_common_0170_0109",
+    "original": "スーパーコンテスト　うつくしさ　ぶもん\nマスターランク　ゆうしょう！",
+    "translation": "超级华丽大赛美丽度类别\n大师组优胜！",
+    "index": 109
+  },
+  {
+    "key": "BW_messages_common_0170_0110",
+    "original": "スーパーコンテスト　かわいさ　ぶもん\nノーマルランク　ゆうしょう！",
+    "translation": "超级华丽大赛可爱度类别\n一般组优胜！",
+    "index": 110
+  },
+  {
+    "key": "BW_messages_common_0170_0111",
+    "original": "スーパーコンテスト　かわいさ　ぶもん\nグレートランク　ゆうしょう！",
+    "translation": "超级华丽大赛可爱度类别\n超级组优胜！",
+    "index": 111
+  },
+  {
+    "key": "BW_messages_common_0170_0112",
+    "original": "スーパーコンテスト　かわいさ　ぶもん\nウルトラランク　ゆうしょう！",
+    "translation": "超级华丽大赛可爱度类别\n高级组优胜！",
+    "index": 112
+  },
+  {
+    "key": "BW_messages_common_0170_0113",
+    "original": "スーパーコンテスト　かわいさ　ぶもん\nマスターランク　ゆうしょう！",
+    "translation": "超级华丽大赛可爱度类别\n大师组优胜！",
+    "index": 113
+  },
+  {
+    "key": "BW_messages_common_0170_0114",
+    "original": "スーパーコンテスト　かしこさ　ぶもん\nノーマルランク　ゆうしょう！",
+    "translation": "超级华丽大赛聪明度类别\n一般组优胜！",
+    "index": 114
+  },
+  {
+    "key": "BW_messages_common_0170_0115",
+    "original": "スーパーコンテスト　かしこさ　ぶもん\nグレートランク　ゆうしょう！",
+    "translation": "超级华丽大赛聪明度类别\n超级组优胜！",
+    "index": 115
+  },
+  {
+    "key": "BW_messages_common_0170_0116",
+    "original": "スーパーコンテスト　かしこさ　ぶもん\nウルトラランク　ゆうしょう！",
+    "translation": "超级华丽大赛聪明度类别\n高级组优胜！",
+    "index": 116
+  },
+  {
+    "key": "BW_messages_common_0170_0117",
+    "original": "スーパーコンテスト　かしこさ　ぶもん\nマスターランク　ゆうしょう！",
+    "translation": "超级华丽大赛聪明度类别\n大师组优胜！",
+    "index": 117
+  },
+  {
+    "key": "BW_messages_common_0170_0118",
+    "original": "スーパーコンテスト　たくましさ　ぶもん\nノーマルランク　ゆうしょう！",
+    "translation": "超级华丽大赛强壮度类别\n一般组优胜！",
+    "index": 118
+  },
+  {
+    "key": "BW_messages_common_0170_0119",
+    "original": "スーパーコンテスト　たくましさ　ぶもん\nグレートランク　ゆうしょう！",
+    "translation": "超级华丽大赛强壮度类别\n超级组优胜！",
+    "index": 119
+  },
+  {
+    "key": "BW_messages_common_0170_0120",
+    "original": "スーパーコンテスト　たくましさ　ぶもん\nウルトラランク　ゆうしょう！",
+    "translation": "超级华丽大赛强壮度类别\n高级组优胜！",
+    "index": 120
+  },
+  {
+    "key": "BW_messages_common_0170_0121",
+    "original": "スーパーコンテスト　たくましさ　ぶもん\nマスターランク　ゆうしょう！",
+    "translation": "超级华丽大赛强壮度类别\n大师组优胜！",
+    "index": 121
+  },
+  {
+    "key": "BW_messages_common_0170_0122",
+    "original": "ホウエンの　バトルタワー　レベル５０を\nかちぬいた　きねんの　リボン",
+    "translation": "胜出丰缘的对战塔等级５０\n后的纪念奖章。",
+    "index": 122
+  },
+  {
+    "key": "BW_messages_common_0170_0123",
+    "original": "ホウエンの　バトルタワー　レベル１００を\nかちぬいた　きねんの　リボン",
+    "translation": "胜出丰缘的对战塔等级１００\n后的纪念奖章。",
+    "index": 123
+  },
+  {
+    "key": "BW_messages_common_0170_0124",
+    "original": "バトルタワーで　タワータイクーンに\nしょうりした　きねんの　リボン",
+    "translation": "在对战塔胜出对战塔大君\n后的纪念奖章。",
+    "index": 124
+  },
+  {
+    "key": "BW_messages_common_0170_0125",
+    "original": "バトルタワーで　タワータイクーンに\nしょうりした　きねんの　リボン",
+    "translation": "在对战塔胜出对战塔大君\n后的纪念奖章。",
+    "index": 125
+  },
+  {
+    "key": "BW_messages_common_0170_0126",
+    "original": "バトルタワー　ダブルを\nかちぬいた　きねんの　リボン",
+    "translation": "在神奥对战塔胜出\n双打后的纪念奖章",
+    "index": 126
+  },
+  {
+    "key": "BW_messages_common_0170_0127",
+    "original": "バトルタワー　マルチを\nかちぬいた　きねんの　リボン",
+    "translation": "在神奥对战塔胜出\n组队对战的纪念奖章",
+    "index": 127
+  },
+  {
+    "key": "BW_messages_common_0170_0128",
+    "original": "バトルタワー　つうしんマルチを\nかちぬいた　きねんの　リボン",
+    "translation": "在神奥对战塔胜出组队\n连接对战的纪念奖章",
+    "index": 128
+  },
+  {
+    "key": "BW_messages_common_0170_0129",
+    "original": "Ｗｉ－Ｆｉバトルタワーを\nかちぬいた　きねんの　リボン",
+    "translation": "在Ｗｉ－Ｆｉ对战塔一路获胜后，\n获得的纪念奖章。",
+    "index": 129
+  },
+  {
+    "key": "BW_messages_common_0170_0130",
+    "original": "ホウエンで　ごうかな　にがおえの\nモデルになった　きねんの　リボン",
+    "translation": "为纪念在丰缘成为了\n华丽肖像模特的奖章。",
+    "index": 130
+  },
+  {
+    "key": "BW_messages_common_0170_0131",
+    "original": "たくさん　どりょく　している\nポケモンに　おくられる　リボン",
+    "translation": "赠予勤奋努力的宝可梦的奖章。",
+    "index": 131
+  },
+  {
+    "key": "BW_messages_common_0170_0132",
+    "original": "しゃっきりする　できごとを　おもいだして\nじんせいの　エネルギーとなる　リボン",
+    "translation": "能令人回忆起振奋之事，\n为人生提供能量的奖章。",
+    "index": 132
+  },
+  {
+    "key": "BW_messages_common_0170_0133",
+    "original": "どきどきした　ことがらを　おもいだして\nじんせいを　わくわくさせてくれる　リボン",
+    "translation": "能令人回忆起心跳之事，\n为人生增添快乐的奖章。",
+    "index": 133
+  },
+  {
+    "key": "BW_messages_common_0170_0134",
+    "original": "しょんぼりした　きもちを　おもいだして\nじんせいの　スパイスとなる　リボン",
+    "translation": "能令人回忆起失望之情，\n为人生调味添香的奖章。",
+    "index": 134
+  },
+  {
+    "key": "BW_messages_common_0170_0135",
+    "original": "うっかりした　しっぱいを　おもいだして\nじんせいの　エッセンスとなる　リボン",
+    "translation": "能令人回忆起大意失荆州，\n为人生带来真谛的奖章。",
+    "index": 135
+  },
+  {
+    "key": "BW_messages_common_0170_0136",
+    "original": "すっきりした　けいけんを　おもいだして\nじんせいを　リフレッシュさせる　リボン",
+    "translation": "能令人回忆起畅快的经历，\n让人生焕发活力的奖章。",
+    "index": 136
+  },
+  {
+    "key": "BW_messages_common_0170_0137",
+    "original": "ぐっすり　ねむったことを　おもいだして\nじんせいの　やすらぎとなる　リボン",
+    "translation": "能令人回忆起曾经的酣睡，\n为人生带来安宁的奖章。",
+    "index": 137
+  },
+  {
+    "key": "BW_messages_common_0170_0138",
+    "original": "にっこり　ほほえむことを　おもいだして\nじんせいを　ゆたかにしてくれる　リボン",
+    "translation": "能令人回忆起曾经的欢笑，\n为人生添姿加彩的奖章。",
+    "index": 138
+  },
+  {
+    "key": "BW_messages_common_0170_0139",
+    "original": "このうえなく　ゴージャスで\nきらびやかな　かんじの　リボン",
+    "translation": "前所未有的豪华，\n有着璀璨感觉的奖章。",
+    "index": 139
+  },
+  {
+    "key": "BW_messages_common_0170_0140",
+    "original": "とてつもなく　ロイヤルで\nけだかい　かんじのする　リボン",
+    "translation": "无与伦比的高贵，\n有着高雅感觉的奖章。",
+    "index": 140
+  },
+  {
+    "key": "BW_messages_common_0170_0141",
+    "original": "これいじょう　すばらしいものは　ない\nゴージャスで　ロイヤルな　リボン",
+    "translation": "绝无仅有，举世无双般\n豪华且高贵的奖章。",
+    "index": 141
+  },
+  {
+    "key": "BW_messages_common_0170_0142",
+    "original": "さいこうの　あしあとを　もつ\nポケモンが　もらえる　リボン",
+    "translation": "有着最棒脚印的宝可梦\n可获得的奖章。",
+    "index": 142
+  },
+  {
+    "key": "BW_messages_common_0170_0143",
+    "original": "ものすごい　きろくを　のこした\nきねんの　リボン",
+    "translation": "为纪念留下了\n惊人纪录的奖章。",
+    "index": 143
+  },
+  {
+    "key": "BW_messages_common_0170_0144",
+    "original": "でんせつてき　きろくを　のこした\nきねんの　リボン",
+    "translation": "为纪念留下了\n传说般纪录的奖章。",
+    "index": 144
+  },
+  {
+    "key": "BW_messages_common_0170_0145",
+    "original": "ポケモンリーグ\nゆうしょう　きねんリボン",
+    "translation": "宝可梦联盟冠军纪念奖章。",
+    "index": 145
+  },
+  {
+    "key": "BW_messages_common_0170_0146",
+    "original": "すべての　こんなんを\nのりこえた　きねんリボン",
+    "translation": "克服了所有困难的纪念奖章。",
+    "index": 146
+  },
+  {
+    "key": "BW_messages_common_0170_0147",
+    "original": "１００にんぬき　たっせい\nきねんリボン",
+    "translation": "完成了连赢１００人的纪念奖章。",
+    "index": 147
+  },
+  {
+    "key": "BW_messages_common_0170_0148",
+    "original": "ポケモンリーグ\nゆうしょう　きねんリボン",
+    "translation": "宝可梦联盟冠军纪念奖章。",
+    "index": 148
+  },
+  {
+    "key": "BW_messages_common_0170_0149",
+    "original": "ポケモンが　だいすきな　ことを\nしょうめいする　きねんリボン",
+    "translation": "代表着非常喜欢宝可梦的纪念奖章。",
+    "index": 149
+  },
+  {
+    "key": "BW_messages_common_0170_0150",
+    "original": "きねんび　きねんリボン",
+    "translation": "纪念日的纪念奖章。",
+    "index": 150
+  },
+  {
+    "key": "BW_messages_common_0170_0151",
+    "original": "ポケモンの　イベントに\nさんかした　きねんリボン",
+    "translation": "参加了宝可梦活动的纪念奖章。",
+    "index": 151
+  },
+  {
+    "key": "BW_messages_common_0170_0152",
+    "original": "おたんじょうび　きねん　リボン",
+    "translation": "生日的纪念奖章。",
+    "index": 152
+  },
+  {
+    "key": "BW_messages_common_0170_0153",
+    "original": "とくべつな　ひの　とくべつな　リボン",
+    "translation": "特殊日子的特殊奖章。",
+    "index": 153
+  },
+  {
+    "key": "BW_messages_common_0170_0154",
+    "original": "とくべつな　おもいでを　きねんする　リボン",
+    "translation": "纪念特殊回忆的奖章。",
+    "index": 154
+  },
+  {
+    "key": "BW_messages_common_0170_0155",
+    "original": "ねがいが　かなうと　いわれている　リボン",
+    "translation": "据说能让愿望成真的奖章。",
+    "index": 155
+  },
+  {
+    "key": "BW_messages_common_0170_0156",
+    "original": "バトルたいかい　ゆうしょうきねんリボン",
+    "translation": "对战大赛冠军纪念奖章。",
+    "index": 156
+  },
+  {
+    "key": "BW_messages_common_0170_0157",
+    "original": "ポケモンワールドチャンピオンシップス\nエリアたいかい　ゆうしょうきねんリボン",
+    "translation": "Pokémon World Championships（宝可梦\n世界锦标赛）地区大赛冠军纪念奖章。",
+    "index": 157
+  },
+  {
+    "key": "BW_messages_common_0170_0158",
+    "original": "ポケモンワールドチャンピオンシップス\nこくないたいかい　ゆうしょうきねんリボン",
+    "translation": "Pokémon World Championships（宝可梦\n世界锦标赛）国内大赛冠军纪念奖章。",
+    "index": 158
+  },
+  {
+    "key": "BW_messages_common_0170_0159",
+    "original": "ポケモンワールドチャンピオンシップス\nせかいたいかい　ゆうしょうきねんリボン",
+    "translation": "Pokémon World Championships（宝可梦\n世界锦标赛）世界大赛冠军纪念奖章。",
+    "index": 159
+  },
+  {
+    "key": "BW_messages_common_0170_0160",
+    "original": "リーグリボン[0201,0000]",
+    "translation": "联盟奖章[0201,0000]",
+    "index": 160
+  },
+  {
+    "key": "BW_messages_common_0170_0161",
+    "original": "コンテストリボン[0201,0000]",
+    "translation": "华丽大赛奖章[0201,0000]",
+    "index": 161
+  },
+  {
+    "key": "BW_messages_common_0170_0162",
+    "original": "タワーリボン[0201,0000]",
+    "translation": "塔奖章[0201,0000]",
+    "index": 162
+  },
+  {
+    "key": "BW_messages_common_0170_0163",
+    "original": "メモリーリボン[0201,0000]",
+    "translation": "纪念奖章[0201,0000]",
+    "index": 163
+  },
+  {
+    "key": "BW_messages_common_0170_0164",
+    "original": "プレゼントリボン[0201,0000]",
+    "translation": "礼物奖章[0201,0000]",
+    "index": 164
+  }
+]

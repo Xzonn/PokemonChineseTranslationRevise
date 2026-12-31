@@ -1,0 +1,1886 @@
+[
+  {
+    "key": "BW_messages_common_0014_0000",
+    "original": "イチロウタ",
+    "translation": "イチロウタ",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0014_0001",
+    "original": "ロンドン",
+    "translation": "ロンドン",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0014_0002",
+    "original": "モモジ",
+    "translation": "モモジ",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0014_0003",
+    "original": "スミス",
+    "translation": "スミス",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0014_0004",
+    "original": "アニョー",
+    "translation": "アニョー",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0014_0005",
+    "original": "クルベット",
+    "translation": "クルベット",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0014_0006",
+    "original": "シヅ",
+    "translation": "シヅ",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0014_0007",
+    "original": "クワン",
+    "translation": "クワン",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0014_0008",
+    "original": "ムラマサ",
+    "translation": "ムラマサ",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0014_0009",
+    "original": "セミマル",
+    "translation": "セミマル",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0014_0010",
+    "original": "イチモンジ",
+    "translation": "イチモンジ",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0014_0011",
+    "original": "ケビン",
+    "translation": "ケビン",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0014_0012",
+    "original": "ハツ",
+    "translation": "ハツ",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0014_0013",
+    "original": "チュチュ",
+    "translation": "チュチュ",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0014_0014",
+    "original": "モンモ",
+    "translation": "モンモ",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0014_0015",
+    "original": "ウメチヨ",
+    "translation": "ウメチヨ",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0014_0016",
+    "original": "ポンド",
+    "translation": "ポンド",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0014_0017",
+    "original": "ルピー",
+    "translation": "ルピー",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0014_0018",
+    "original": "ドル",
+    "translation": "ドル",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0014_0019",
+    "original": "ルーティ",
+    "translation": "ルーティ",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0014_0020",
+    "original": "ウォン",
+    "translation": "ウォン",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0014_0021",
+    "original": "ペソ",
+    "translation": "ペソ",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0014_0022",
+    "original": "クローネ",
+    "translation": "クローネ",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0014_0023",
+    "original": "レアル",
+    "translation": "レアル",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0014_0024",
+    "original": "ノブナガ",
+    "translation": "ノブナガ",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_common_0014_0025",
+    "original": "ノブヒデ",
+    "translation": "ノブヒデ",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_common_0014_0026",
+    "original": "ノブヤス",
+    "translation": "ノブヤス",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_common_0014_0027",
+    "original": "ノブタダ",
+    "translation": "ノブタダ",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_common_0014_0028",
+    "original": "エマニエル",
+    "translation": "エマニエル",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_common_0014_0029",
+    "original": "ドミニカ",
+    "translation": "ドミニカ",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_common_0014_0030",
+    "original": "モンロー",
+    "translation": "モンロー",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_common_0014_0031",
+    "original": "サンレイ",
+    "translation": "サンレイ",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_common_0014_0032",
+    "original": "ゲンナイ",
+    "translation": "ゲンナイ",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_common_0014_0033",
+    "original": "アナンダ",
+    "translation": "アナンダ",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_common_0014_0034",
+    "original": "セルジブデ",
+    "translation": "セルジブデ",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_common_0014_0035",
+    "original": "マイラ",
+    "translation": "マイラ",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_common_0014_0036",
+    "original": "ターニャ",
+    "translation": "ターニャ",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_common_0014_0037",
+    "original": "テリッサ",
+    "translation": "テリッサ",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_common_0014_0038",
+    "original": "ゴウジン",
+    "translation": "ゴウジン",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_common_0014_0039",
+    "original": "アブドゥル",
+    "translation": "アブドゥル",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_common_0014_0040",
+    "original": "ジムジロウ",
+    "translation": "ジムジロウ",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_common_0014_0041",
+    "original": "アオヤギ",
+    "translation": "アオヤギ",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_common_0014_0042",
+    "original": "シャコ",
+    "translation": "シャコ",
+    "index": 42
+  },
+  {
+    "key": "BW_messages_common_0014_0043",
+    "original": "イサキ",
+    "translation": "イサキ",
+    "index": 43
+  },
+  {
+    "key": "BW_messages_common_0014_0044",
+    "original": "フツ",
+    "translation": "フツ",
+    "index": 44
+  },
+  {
+    "key": "BW_messages_common_0014_0045",
+    "original": "ムラクモ",
+    "translation": "ムラクモ",
+    "index": 45
+  },
+  {
+    "key": "BW_messages_common_0014_0046",
+    "original": "トツカ",
+    "translation": "トツカ",
+    "index": 46
+  },
+  {
+    "key": "BW_messages_common_0014_0047",
+    "original": "アマナツ",
+    "translation": "アマナツ",
+    "index": 47
+  },
+  {
+    "key": "BW_messages_common_0014_0048",
+    "original": "カレルレン",
+    "translation": "カレルレン",
+    "index": 48
+  },
+  {
+    "key": "BW_messages_common_0014_0049",
+    "original": "ファルナ",
+    "translation": "ファルナ",
+    "index": 49
+  },
+  {
+    "key": "BW_messages_common_0014_0050",
+    "original": "ホヅミン",
+    "translation": "ホヅミン",
+    "index": 50
+  },
+  {
+    "key": "BW_messages_common_0014_0051",
+    "original": "ツルギ",
+    "translation": "ツルギ",
+    "index": 51
+  },
+  {
+    "key": "BW_messages_common_0014_0052",
+    "original": "ディプロ",
+    "translation": "ディプロ",
+    "index": 52
+  },
+  {
+    "key": "BW_messages_common_0014_0053",
+    "original": "ジャガー",
+    "translation": "ジャガー",
+    "index": 53
+  },
+  {
+    "key": "BW_messages_common_0014_0054",
+    "original": "ポロ",
+    "translation": "ポロ",
+    "index": 54
+  },
+  {
+    "key": "BW_messages_common_0014_0055",
+    "original": "アバッキオ",
+    "translation": "アバッキオ",
+    "index": 55
+  },
+  {
+    "key": "BW_messages_common_0014_0056",
+    "original": "スカンピ",
+    "translation": "スカンピ",
+    "index": 56
+  },
+  {
+    "key": "BW_messages_common_0014_0057",
+    "original": "ティウ",
+    "translation": "ティウ",
+    "index": 57
+  },
+  {
+    "key": "BW_messages_common_0014_0058",
+    "original": "アトラス",
+    "translation": "アトラス",
+    "index": 58
+  },
+  {
+    "key": "BW_messages_common_0014_0059",
+    "original": "カリスト",
+    "translation": "カリスト",
+    "index": 59
+  },
+  {
+    "key": "BW_messages_common_0014_0060",
+    "original": "ニコラオス",
+    "translation": "ニコラオス",
+    "index": 60
+  },
+  {
+    "key": "BW_messages_common_0014_0061",
+    "original": "パウロ",
+    "translation": "パウロ",
+    "index": 61
+  },
+  {
+    "key": "BW_messages_common_0014_0062",
+    "original": "ホビロン",
+    "translation": "ホビロン",
+    "index": 62
+  },
+  {
+    "key": "BW_messages_common_0014_0063",
+    "original": "クララベル",
+    "translation": "クララベル",
+    "index": 63
+  },
+  {
+    "key": "BW_messages_common_0014_0064",
+    "original": "クラーラ",
+    "translation": "クラーラ",
+    "index": 64
+  },
+  {
+    "key": "BW_messages_common_0014_0065",
+    "original": "オルガ",
+    "translation": "オルガ",
+    "index": 65
+  },
+  {
+    "key": "BW_messages_common_0014_0066",
+    "original": "ボブ",
+    "translation": "ボブ",
+    "index": 66
+  },
+  {
+    "key": "BW_messages_common_0014_0067",
+    "original": "ボブヒコ",
+    "translation": "ボブヒコ",
+    "index": 67
+  },
+  {
+    "key": "BW_messages_common_0014_0068",
+    "original": "ミカ",
+    "translation": "ミカ",
+    "index": 68
+  },
+  {
+    "key": "BW_messages_common_0014_0069",
+    "original": "メンカウラ",
+    "translation": "メンカウラ",
+    "index": 69
+  },
+  {
+    "key": "BW_messages_common_0014_0070",
+    "original": "リンカーン",
+    "translation": "リンカーン",
+    "index": 70
+  },
+  {
+    "key": "BW_messages_common_0014_0071",
+    "original": "トルーマン",
+    "translation": "トルーマン",
+    "index": 71
+  },
+  {
+    "key": "BW_messages_common_0014_0072",
+    "original": "フーバー",
+    "translation": "フーバー",
+    "index": 72
+  },
+  {
+    "key": "BW_messages_common_0014_0073",
+    "original": "ナヨギク",
+    "translation": "ナヨギク",
+    "index": 73
+  },
+  {
+    "key": "BW_messages_common_0014_0074",
+    "original": "ヒグラシ",
+    "translation": "ヒグラシ",
+    "index": 74
+  },
+  {
+    "key": "BW_messages_common_0014_0075",
+    "original": "アイリーン",
+    "translation": "アイリーン",
+    "index": 75
+  },
+  {
+    "key": "BW_messages_common_0014_0076",
+    "original": "クリノスケ",
+    "translation": "クリノスケ",
+    "index": 76
+  },
+  {
+    "key": "BW_messages_common_0014_0077",
+    "original": "カキエモン",
+    "translation": "カキエモン",
+    "index": 77
+  },
+  {
+    "key": "BW_messages_common_0014_0078",
+    "original": "モモタロウ",
+    "translation": "モモタロウ",
+    "index": 78
+  },
+  {
+    "key": "BW_messages_common_0014_0079",
+    "original": "ロベルタ",
+    "translation": "ロベルタ",
+    "index": 79
+  },
+  {
+    "key": "BW_messages_common_0014_0080",
+    "original": "パク",
+    "translation": "パク",
+    "index": 80
+  },
+  {
+    "key": "BW_messages_common_0014_0081",
+    "original": "ツルコ",
+    "translation": "ツルコ",
+    "index": 81
+  },
+  {
+    "key": "BW_messages_common_0014_0082",
+    "original": "ロージー",
+    "translation": "ロージー",
+    "index": 82
+  },
+  {
+    "key": "BW_messages_common_0014_0083",
+    "original": "ファビアン",
+    "translation": "ファビアン",
+    "index": 83
+  },
+  {
+    "key": "BW_messages_common_0014_0084",
+    "original": "ネタロウ",
+    "translation": "ネタロウ",
+    "index": 84
+  },
+  {
+    "key": "BW_messages_common_0014_0085",
+    "original": "ピアジェ",
+    "translation": "ピアジェ",
+    "index": 85
+  },
+  {
+    "key": "BW_messages_common_0014_0086",
+    "original": "エーミル",
+    "translation": "エーミル",
+    "index": 86
+  },
+  {
+    "key": "BW_messages_common_0014_0087",
+    "original": "シンエモン",
+    "translation": "シンエモン",
+    "index": 87
+  },
+  {
+    "key": "BW_messages_common_0014_0088",
+    "original": "ウェイ",
+    "translation": "ウェイ",
+    "index": 88
+  },
+  {
+    "key": "BW_messages_common_0014_0089",
+    "original": "ミン",
+    "translation": "ミン",
+    "index": 89
+  },
+  {
+    "key": "BW_messages_common_0014_0090",
+    "original": "マールクス",
+    "translation": "マールクス",
+    "index": 90
+  },
+  {
+    "key": "BW_messages_common_0014_0091",
+    "original": "マチゾウ",
+    "translation": "マチゾウ",
+    "index": 91
+  },
+  {
+    "key": "BW_messages_common_0014_0092",
+    "original": "シンゲン",
+    "translation": "シンゲン",
+    "index": 92
+  },
+  {
+    "key": "BW_messages_common_0014_0093",
+    "original": "クラウド",
+    "translation": "クラウド",
+    "index": 93
+  },
+  {
+    "key": "BW_messages_common_0014_0094",
+    "original": "バシレウス",
+    "translation": "バシレウス",
+    "index": 94
+  },
+  {
+    "key": "BW_messages_common_0014_0095",
+    "original": "ホフマン",
+    "translation": "ホフマン",
+    "index": 95
+  },
+  {
+    "key": "BW_messages_common_0014_0096",
+    "original": "サダ",
+    "translation": "サダ",
+    "index": 96
+  },
+  {
+    "key": "BW_messages_common_0014_0097",
+    "original": "ヨド",
+    "translation": "ヨド",
+    "index": 97
+  },
+  {
+    "key": "BW_messages_common_0014_0098",
+    "original": "ゴサク",
+    "translation": "ゴサク",
+    "index": 98
+  },
+  {
+    "key": "BW_messages_common_0014_0099",
+    "original": "コッフェル",
+    "translation": "コッフェル",
+    "index": 99
+  },
+  {
+    "key": "BW_messages_common_0014_0100",
+    "original": "カメ",
+    "translation": "カメ",
+    "index": 100
+  },
+  {
+    "key": "BW_messages_common_0014_0101",
+    "original": "カードイ",
+    "translation": "カードイ",
+    "index": 101
+  },
+  {
+    "key": "BW_messages_common_0014_0102",
+    "original": "シンタロウ",
+    "translation": "シンタロウ",
+    "index": 102
+  },
+  {
+    "key": "BW_messages_common_0014_0103",
+    "original": "エンゾウ",
+    "translation": "エンゾウ",
+    "index": 103
+  },
+  {
+    "key": "BW_messages_common_0014_0104",
+    "original": "ディオーネ",
+    "translation": "ディオーネ",
+    "index": 104
+  },
+  {
+    "key": "BW_messages_common_0014_0105",
+    "original": "ネレイド",
+    "translation": "ネレイド",
+    "index": 105
+  },
+  {
+    "key": "BW_messages_common_0014_0106",
+    "original": "アックン",
+    "translation": "アックン",
+    "index": 106
+  },
+  {
+    "key": "BW_messages_common_0014_0107",
+    "original": "カックン",
+    "translation": "カックン",
+    "index": 107
+  },
+  {
+    "key": "BW_messages_common_0014_0108",
+    "original": "ロアン",
+    "translation": "ロアン",
+    "index": 108
+  },
+  {
+    "key": "BW_messages_common_0014_0109",
+    "original": "クェン",
+    "translation": "クェン",
+    "index": 109
+  },
+  {
+    "key": "BW_messages_common_0014_0110",
+    "original": "テルモト",
+    "translation": "テルモト",
+    "index": 110
+  },
+  {
+    "key": "BW_messages_common_0014_0111",
+    "original": "カネツグ",
+    "translation": "カネツグ",
+    "index": 111
+  },
+  {
+    "key": "BW_messages_common_0014_0112",
+    "original": "ユイットル",
+    "translation": "ユイットル",
+    "index": 112
+  },
+  {
+    "key": "BW_messages_common_0014_0113",
+    "original": "パンタード",
+    "translation": "パンタード",
+    "index": 113
+  },
+  {
+    "key": "BW_messages_common_0014_0114",
+    "original": "フリッツ",
+    "translation": "フリッツ",
+    "index": 114
+  },
+  {
+    "key": "BW_messages_common_0014_0115",
+    "original": "ヨヘイ",
+    "translation": "ヨヘイ",
+    "index": 115
+  },
+  {
+    "key": "BW_messages_common_0014_0116",
+    "original": "ワカタケ",
+    "translation": "ワカタケ",
+    "index": 116
+  },
+  {
+    "key": "BW_messages_common_0014_0117",
+    "original": "ツバル",
+    "translation": "ツバル",
+    "index": 117
+  },
+  {
+    "key": "BW_messages_common_0014_0118",
+    "original": "カイン",
+    "translation": "カイン",
+    "index": 118
+  },
+  {
+    "key": "BW_messages_common_0014_0119",
+    "original": "アベル",
+    "translation": "アベル",
+    "index": 119
+  },
+  {
+    "key": "BW_messages_common_0014_0120",
+    "original": "ポワソン",
+    "translation": "ポワソン",
+    "index": 120
+  },
+  {
+    "key": "BW_messages_common_0014_0121",
+    "original": "ユイトール",
+    "translation": "ユイトール",
+    "index": 121
+  },
+  {
+    "key": "BW_messages_common_0014_0122",
+    "original": "ユーセフ",
+    "translation": "ユーセフ",
+    "index": 122
+  },
+  {
+    "key": "BW_messages_common_0014_0123",
+    "original": "ザイド",
+    "translation": "ザイド",
+    "index": 123
+  },
+  {
+    "key": "BW_messages_common_0014_0124",
+    "original": "ベティ",
+    "translation": "ベティ",
+    "index": 124
+  },
+  {
+    "key": "BW_messages_common_0014_0125",
+    "original": "ヘレン",
+    "translation": "ヘレン",
+    "index": 125
+  },
+  {
+    "key": "BW_messages_common_0014_0126",
+    "original": "クンヤ",
+    "translation": "クンヤ",
+    "index": 126
+  },
+  {
+    "key": "BW_messages_common_0014_0127",
+    "original": "シャムス",
+    "translation": "シャムス",
+    "index": 127
+  },
+  {
+    "key": "BW_messages_common_0014_0128",
+    "original": "ズラータ",
+    "translation": "ズラータ",
+    "index": 128
+  },
+  {
+    "key": "BW_messages_common_0014_0129",
+    "original": "ポリーナ",
+    "translation": "ポリーナ",
+    "index": 129
+  },
+  {
+    "key": "BW_messages_common_0014_0130",
+    "original": "レオナルト",
+    "translation": "レオナルト",
+    "index": 130
+  },
+  {
+    "key": "BW_messages_common_0014_0131",
+    "original": "ローレンツ",
+    "translation": "ローレンツ",
+    "index": 131
+  },
+  {
+    "key": "BW_messages_common_0014_0132",
+    "original": "エンガワ",
+    "translation": "エンガワ",
+    "index": 132
+  },
+  {
+    "key": "BW_messages_common_0014_0133",
+    "original": "コハダ",
+    "translation": "コハダ",
+    "index": 133
+  },
+  {
+    "key": "BW_messages_common_0014_0134",
+    "original": "セルジオ",
+    "translation": "セルジオ",
+    "index": 134
+  },
+  {
+    "key": "BW_messages_common_0014_0135",
+    "original": "フェリペ",
+    "translation": "フェリペ",
+    "index": 135
+  },
+  {
+    "key": "BW_messages_common_0014_0136",
+    "original": "ビージャル",
+    "translation": "ビージャル",
+    "index": 136
+  },
+  {
+    "key": "BW_messages_common_0014_0137",
+    "original": "メリル",
+    "translation": "メリル",
+    "index": 137
+  },
+  {
+    "key": "BW_messages_common_0014_0138",
+    "original": "タピオカ",
+    "translation": "タピオカ",
+    "index": 138
+  },
+  {
+    "key": "BW_messages_common_0014_0139",
+    "original": "ゲンゴロウ",
+    "translation": "ゲンゴロウ",
+    "index": 139
+  },
+  {
+    "key": "BW_messages_common_0014_0140",
+    "original": "ダンカン",
+    "translation": "ダンカン",
+    "index": 140
+  },
+  {
+    "key": "BW_messages_common_0014_0141",
+    "original": "モルガン",
+    "translation": "モルガン",
+    "index": 141
+  },
+  {
+    "key": "BW_messages_common_0014_0142",
+    "original": "ココメーロ",
+    "translation": "ココメーロ",
+    "index": 142
+  },
+  {
+    "key": "BW_messages_common_0014_0143",
+    "original": "ヌゥン",
+    "translation": "ヌゥン",
+    "index": 143
+  },
+  {
+    "key": "BW_messages_common_0014_0144",
+    "original": "ポモドーロ",
+    "translation": "ポモドーロ",
+    "index": 144
+  },
+  {
+    "key": "BW_messages_common_0014_0145",
+    "original": "オベロン",
+    "translation": "オベロン",
+    "index": 145
+  },
+  {
+    "key": "BW_messages_common_0014_0146",
+    "original": "トリトン",
+    "translation": "トリトン",
+    "index": 146
+  },
+  {
+    "key": "BW_messages_common_0014_0147",
+    "original": "カロン",
+    "translation": "カロン",
+    "index": 147
+  },
+  {
+    "key": "BW_messages_common_0014_0148",
+    "original": "ザビエル",
+    "translation": "ザビエル",
+    "index": 148
+  },
+  {
+    "key": "BW_messages_common_0014_0149",
+    "original": "ヤコブ",
+    "translation": "ヤコブ",
+    "index": 149
+  },
+  {
+    "key": "BW_messages_common_0014_0150",
+    "original": "ヨアキム",
+    "translation": "ヨアキム",
+    "index": 150
+  },
+  {
+    "key": "BW_messages_common_0014_0151",
+    "original": "セリーヌ",
+    "translation": "セリーヌ",
+    "index": 151
+  },
+  {
+    "key": "BW_messages_common_0014_0152",
+    "original": "コウ",
+    "translation": "コウ",
+    "index": 152
+  },
+  {
+    "key": "BW_messages_common_0014_0153",
+    "original": "マリーズ",
+    "translation": "マリーズ",
+    "index": 153
+  },
+  {
+    "key": "BW_messages_common_0014_0154",
+    "original": "ジュズマル",
+    "translation": "ジュズマル",
+    "index": 154
+  },
+  {
+    "key": "BW_messages_common_0014_0155",
+    "original": "ムネチカ",
+    "translation": "ムネチカ",
+    "index": 155
+  },
+  {
+    "key": "BW_messages_common_0014_0156",
+    "original": "オニマル",
+    "translation": "オニマル",
+    "index": 156
+  },
+  {
+    "key": "BW_messages_common_0014_0157",
+    "original": "テツ",
+    "translation": "テツ",
+    "index": 157
+  },
+  {
+    "key": "BW_messages_common_0014_0158",
+    "original": "ニッケイ",
+    "translation": "ニッケイ",
+    "index": 158
+  },
+  {
+    "key": "BW_messages_common_0014_0159",
+    "original": "サビアサギ",
+    "translation": "サビアサギ",
+    "index": 159
+  },
+  {
+    "key": "BW_messages_common_0014_0160",
+    "original": "シャンク",
+    "translation": "シャンク",
+    "index": 160
+  },
+  {
+    "key": "BW_messages_common_0014_0161",
+    "original": "アイアン",
+    "translation": "アイアン",
+    "index": 161
+  },
+  {
+    "key": "BW_messages_common_0014_0162",
+    "original": "ボギー",
+    "translation": "ボギー",
+    "index": 162
+  },
+  {
+    "key": "BW_messages_common_0014_0163",
+    "original": "マーチ",
+    "translation": "マーチ",
+    "index": 163
+  },
+  {
+    "key": "BW_messages_common_0014_0164",
+    "original": "ミキヲ",
+    "translation": "ミキヲ",
+    "index": 164
+  },
+  {
+    "key": "BW_messages_common_0014_0165",
+    "original": "ポルカ",
+    "translation": "ポルカ",
+    "index": 165
+  },
+  {
+    "key": "BW_messages_common_0014_0166",
+    "original": "アントク",
+    "translation": "アントク",
+    "index": 166
+  },
+  {
+    "key": "BW_messages_common_0014_0167",
+    "original": "トキヒト",
+    "translation": "トキヒト",
+    "index": 167
+  },
+  {
+    "key": "BW_messages_common_0014_0168",
+    "original": "ユキムラ",
+    "translation": "ユキムラ",
+    "index": 168
+  },
+  {
+    "key": "BW_messages_common_0014_0169",
+    "original": "ウジマサ",
+    "translation": "ウジマサ",
+    "index": 169
+  },
+  {
+    "key": "BW_messages_common_0014_0170",
+    "original": "ハミード",
+    "translation": "ハミード",
+    "index": 170
+  },
+  {
+    "key": "BW_messages_common_0014_0171",
+    "original": "アフマド",
+    "translation": "アフマド",
+    "index": 171
+  },
+  {
+    "key": "BW_messages_common_0014_0172",
+    "original": "イチマツ",
+    "translation": "イチマツ",
+    "index": 172
+  },
+  {
+    "key": "BW_messages_common_0014_0173",
+    "original": "ナヨタケ",
+    "translation": "ナヨタケ",
+    "index": 173
+  },
+  {
+    "key": "BW_messages_common_0014_0174",
+    "original": "ボブジロウ",
+    "translation": "ボブジロウ",
+    "index": 174
+  },
+  {
+    "key": "BW_messages_common_0014_0175",
+    "original": "ボブヨシ",
+    "translation": "ボブヨシ",
+    "index": 175
+  },
+  {
+    "key": "BW_messages_common_0014_0176",
+    "original": "ワディム",
+    "translation": "ワディム",
+    "index": 176
+  },
+  {
+    "key": "BW_messages_common_0014_0177",
+    "original": "ユーリー",
+    "translation": "ユーリー",
+    "index": 177
+  },
+  {
+    "key": "BW_messages_common_0014_0178",
+    "original": "ベロア",
+    "translation": "ベロア",
+    "index": 178
+  },
+  {
+    "key": "BW_messages_common_0014_0179",
+    "original": "モヘア",
+    "translation": "モヘア",
+    "index": 179
+  },
+  {
+    "key": "BW_messages_common_0014_0180",
+    "original": "カマナリ",
+    "translation": "カマナリ",
+    "index": 180
+  },
+  {
+    "key": "BW_messages_common_0014_0181",
+    "original": "ヨブコ",
+    "translation": "ヨブコ",
+    "index": 181
+  },
+  {
+    "key": "BW_messages_common_0014_0182",
+    "original": "キャメロン",
+    "translation": "キャメロン",
+    "index": 182
+  },
+  {
+    "key": "BW_messages_common_0014_0183",
+    "original": "ジャッキー",
+    "translation": "ジャッキー",
+    "index": 183
+  },
+  {
+    "key": "BW_messages_common_0014_0184",
+    "original": "ドクデス",
+    "translation": "ドクデス",
+    "index": 184
+  },
+  {
+    "key": "BW_messages_common_0014_0185",
+    "original": "チミン",
+    "translation": "チミン",
+    "index": 185
+  },
+  {
+    "key": "BW_messages_common_0014_0186",
+    "original": "アデニン",
+    "translation": "アデニン",
+    "index": 186
+  },
+  {
+    "key": "BW_messages_common_0014_0187",
+    "original": "タマトヨ",
+    "translation": "タマトヨ",
+    "index": 187
+  },
+  {
+    "key": "BW_messages_common_0014_0188",
+    "original": "キクリ",
+    "translation": "キクリ",
+    "index": 188
+  },
+  {
+    "key": "BW_messages_common_0014_0189",
+    "original": "クシナダ",
+    "translation": "クシナダ",
+    "index": 189
+  },
+  {
+    "key": "BW_messages_common_0014_0190",
+    "original": "ダニイル",
+    "translation": "ダニイル",
+    "index": 190
+  },
+  {
+    "key": "BW_messages_common_0014_0191",
+    "original": "フョードル",
+    "translation": "フョードル",
+    "index": 191
+  },
+  {
+    "key": "BW_messages_common_0014_0192",
+    "original": "マキエ",
+    "translation": "マキエ",
+    "index": 192
+  },
+  {
+    "key": "BW_messages_common_0014_0193",
+    "original": "ウルシ",
+    "translation": "ウルシ",
+    "index": 193
+  },
+  {
+    "key": "BW_messages_common_0014_0194",
+    "original": "モリリン",
+    "translation": "モリリン",
+    "index": 194
+  },
+  {
+    "key": "BW_messages_common_0014_0195",
+    "original": "ミズノスケ",
+    "translation": "ミズノスケ",
+    "index": 195
+  },
+  {
+    "key": "BW_messages_common_0014_0196",
+    "original": "ウソブキ",
+    "translation": "ウソブキ",
+    "index": 196
+  },
+  {
+    "key": "BW_messages_common_0014_0197",
+    "original": "オタフク",
+    "translation": "オタフク",
+    "index": 197
+  },
+  {
+    "key": "BW_messages_common_0014_0198",
+    "original": "ゲッコウ",
+    "translation": "ゲッコウ",
+    "index": 198
+  },
+  {
+    "key": "BW_messages_common_0014_0199",
+    "original": "イザヨイ",
+    "translation": "イザヨイ",
+    "index": 199
+  },
+  {
+    "key": "BW_messages_common_0014_0200",
+    "original": "ネジヒコ",
+    "translation": "ネジヒコ",
+    "index": 200
+  },
+  {
+    "key": "BW_messages_common_0014_0201",
+    "original": "ファウスト",
+    "translation": "ファウスト",
+    "index": 201
+  },
+  {
+    "key": "BW_messages_common_0014_0202",
+    "original": "ヤブサメ",
+    "translation": "ヤブサメ",
+    "index": 202
+  },
+  {
+    "key": "BW_messages_common_0014_0203",
+    "original": "ウツケ",
+    "translation": "ウツケ",
+    "index": 203
+  },
+  {
+    "key": "BW_messages_common_0014_0204",
+    "original": "フトコロ",
+    "translation": "フトコロ",
+    "index": 204
+  },
+  {
+    "key": "BW_messages_common_0014_0205",
+    "original": "ロッテ",
+    "translation": "ロッテ",
+    "index": 205
+  },
+  {
+    "key": "BW_messages_common_0014_0206",
+    "original": "テレーゼ",
+    "translation": "テレーゼ",
+    "index": 206
+  },
+  {
+    "key": "BW_messages_common_0014_0207",
+    "original": "ツヤコ",
+    "translation": "ツヤコ",
+    "index": 207
+  },
+  {
+    "key": "BW_messages_common_0014_0208",
+    "original": "ボルドバト",
+    "translation": "ボルドバト",
+    "index": 208
+  },
+  {
+    "key": "BW_messages_common_0014_0209",
+    "original": "ソロンゴ",
+    "translation": "ソロンゴ",
+    "index": 209
+  },
+  {
+    "key": "BW_messages_common_0014_0210",
+    "original": "ハーン",
+    "translation": "ハーン",
+    "index": 210
+  },
+  {
+    "key": "BW_messages_common_0014_0211",
+    "original": "ムー",
+    "translation": "ムー",
+    "index": 211
+  },
+  {
+    "key": "BW_messages_common_0014_0212",
+    "original": "シャンバラ",
+    "translation": "シャンバラ",
+    "index": 212
+  },
+  {
+    "key": "BW_messages_common_0014_0213",
+    "original": "ロンゴ",
+    "translation": "ロンゴ",
+    "index": 213
+  },
+  {
+    "key": "BW_messages_common_0014_0214",
+    "original": "ウンスー",
+    "translation": "ウンスー",
+    "index": 214
+  },
+  {
+    "key": "BW_messages_common_0014_0215",
+    "original": "ハリマオ",
+    "translation": "ハリマオ",
+    "index": 215
+  },
+  {
+    "key": "BW_messages_common_0014_0216",
+    "original": "エンピ",
+    "translation": "エンピ",
+    "index": 216
+  },
+  {
+    "key": "BW_messages_common_0014_0217",
+    "original": "テンホウ",
+    "translation": "テンホウ",
+    "index": 217
+  },
+  {
+    "key": "BW_messages_common_0014_0218",
+    "original": "チーホウ",
+    "translation": "チーホウ",
+    "index": 218
+  },
+  {
+    "key": "BW_messages_common_0014_0219",
+    "original": "スーカンツ",
+    "translation": "スーカンツ",
+    "index": 219
+  },
+  {
+    "key": "BW_messages_common_0014_0220",
+    "original": "ススタケ",
+    "translation": "ススタケ",
+    "index": 220
+  },
+  {
+    "key": "BW_messages_common_0014_0221",
+    "original": "マウス",
+    "translation": "マウス",
+    "index": 221
+  },
+  {
+    "key": "BW_messages_common_0014_0222",
+    "original": "カメノゾキ",
+    "translation": "カメノゾキ",
+    "index": 222
+  },
+  {
+    "key": "BW_messages_common_0014_0223",
+    "original": "テラコッタ",
+    "translation": "テラコッタ",
+    "index": 223
+  },
+  {
+    "key": "BW_messages_common_0014_0224",
+    "original": "バウ",
+    "translation": "バウ",
+    "index": 224
+  },
+  {
+    "key": "BW_messages_common_0014_0225",
+    "original": "ボルドー",
+    "translation": "ボルドー",
+    "index": 225
+  },
+  {
+    "key": "BW_messages_common_0014_0226",
+    "original": "マツウシ",
+    "translation": "マツウシ",
+    "index": 226
+  },
+  {
+    "key": "BW_messages_common_0014_0227",
+    "original": "ツルマツ",
+    "translation": "ツルマツ",
+    "index": 227
+  },
+  {
+    "key": "BW_messages_common_0014_0228",
+    "original": "サエモン",
+    "translation": "サエモン",
+    "index": 228
+  },
+  {
+    "key": "BW_messages_common_0014_0229",
+    "original": "グエン",
+    "translation": "グエン",
+    "index": 229
+  },
+  {
+    "key": "BW_messages_common_0014_0230",
+    "original": "ムーイ",
+    "translation": "ムーイ",
+    "index": 230
+  },
+  {
+    "key": "BW_messages_common_0014_0231",
+    "original": "パーム",
+    "translation": "パーム",
+    "index": 231
+  },
+  {
+    "key": "BW_messages_common_0014_0232",
+    "original": "ポンタ",
+    "translation": "ポンタ",
+    "index": 232
+  },
+  {
+    "key": "BW_messages_common_0014_0233",
+    "original": "ドンタ",
+    "translation": "ドンタ",
+    "index": 233
+  },
+  {
+    "key": "BW_messages_common_0014_0234",
+    "original": "マゴベエ",
+    "translation": "マゴベエ",
+    "index": 234
+  },
+  {
+    "key": "BW_messages_common_0014_0235",
+    "original": "シンマル",
+    "translation": "シンマル",
+    "index": 235
+  },
+  {
+    "key": "BW_messages_common_0014_0236",
+    "original": "ヤマウバ",
+    "translation": "ヤマウバ",
+    "index": 236
+  },
+  {
+    "key": "BW_messages_common_0014_0237",
+    "original": "シンジャ",
+    "translation": "シンジャ",
+    "index": 237
+  },
+  {
+    "key": "BW_messages_common_0014_0238",
+    "original": "ナマナリ",
+    "translation": "ナマナリ",
+    "index": 238
+  },
+  {
+    "key": "BW_messages_common_0014_0239",
+    "original": "ハンニャ",
+    "translation": "ハンニャ",
+    "index": 239
+  },
+  {
+    "key": "BW_messages_common_0014_0240",
+    "original": "セドリック",
+    "translation": "セドリック",
+    "index": 240
+  },
+  {
+    "key": "BW_messages_common_0014_0241",
+    "original": "シモン",
+    "translation": "シモン",
+    "index": 241
+  },
+  {
+    "key": "BW_messages_common_0014_0242",
+    "original": "ジョウハラ",
+    "translation": "ジョウハラ",
+    "index": 242
+  },
+  {
+    "key": "BW_messages_common_0014_0243",
+    "original": "ワルダ",
+    "translation": "ワルダ",
+    "index": 243
+  },
+  {
+    "key": "BW_messages_common_0014_0244",
+    "original": "ハイサム",
+    "translation": "ハイサム",
+    "index": 244
+  },
+  {
+    "key": "BW_messages_common_0014_0245",
+    "original": "コンニョン",
+    "translation": "コンニョン",
+    "index": 245
+  },
+  {
+    "key": "BW_messages_common_0014_0246",
+    "original": "ハマチ",
+    "translation": "ハマチ",
+    "index": 246
+  },
+  {
+    "key": "BW_messages_common_0014_0247",
+    "original": "イクラ",
+    "translation": "イクラ",
+    "index": 247
+  },
+  {
+    "key": "BW_messages_common_0014_0248",
+    "original": "ジョルジュ",
+    "translation": "ジョルジュ",
+    "index": 248
+  },
+  {
+    "key": "BW_messages_common_0014_0249",
+    "original": "サミュエル",
+    "translation": "サミュエル",
+    "index": 249
+  },
+  {
+    "key": "BW_messages_common_0014_0250",
+    "original": "ハンフリー",
+    "translation": "ハンフリー",
+    "index": 250
+  },
+  {
+    "key": "BW_messages_common_0014_0251",
+    "original": "アドルフ",
+    "translation": "アドルフ",
+    "index": 251
+  },
+  {
+    "key": "BW_messages_common_0014_0252",
+    "original": "コマ",
+    "translation": "コマ",
+    "index": 252
+  },
+  {
+    "key": "BW_messages_common_0014_0253",
+    "original": "ギンチヨ",
+    "translation": "ギンチヨ",
+    "index": 253
+  },
+  {
+    "key": "BW_messages_common_0014_0254",
+    "original": "ガニメデ",
+    "translation": "ガニメデ",
+    "index": 254
+  },
+  {
+    "key": "BW_messages_common_0014_0255",
+    "original": "プロテウス",
+    "translation": "プロテウス",
+    "index": 255
+  },
+  {
+    "key": "BW_messages_common_0014_0256",
+    "original": "ペトロ",
+    "translation": "ペトロ",
+    "index": 256
+  },
+  {
+    "key": "BW_messages_common_0014_0257",
+    "original": "フィリポ",
+    "translation": "フィリポ",
+    "index": 257
+  },
+  {
+    "key": "BW_messages_common_0014_0258",
+    "original": "タマカヅラ",
+    "translation": "タマカヅラ",
+    "index": 258
+  },
+  {
+    "key": "BW_messages_common_0014_0259",
+    "original": "ノノミヤ",
+    "translation": "ノノミヤ",
+    "index": 259
+  },
+  {
+    "key": "BW_messages_common_0014_0260",
+    "original": "オオテンタ",
+    "translation": "オオテンタ",
+    "index": 260
+  },
+  {
+    "key": "BW_messages_common_0014_0261",
+    "original": "ドウジギリ",
+    "translation": "ドウジギリ",
+    "index": 261
+  },
+  {
+    "key": "BW_messages_common_0014_0262",
+    "original": "アンギーユ",
+    "translation": "アンギーユ",
+    "index": 262
+  },
+  {
+    "key": "BW_messages_common_0014_0263",
+    "original": "フェザン",
+    "translation": "フェザン",
+    "index": 263
+  },
+  {
+    "key": "BW_messages_common_0014_0264",
+    "original": "ヘチカン",
+    "translation": "ヘチカン",
+    "index": 264
+  },
+  {
+    "key": "BW_messages_common_0014_0265",
+    "original": "リキュウ",
+    "translation": "リキュウ",
+    "index": 265
+  },
+  {
+    "key": "BW_messages_common_0014_0266",
+    "original": "ツルミ",
+    "translation": "ツルミ",
+    "index": 266
+  },
+  {
+    "key": "BW_messages_common_0014_0267",
+    "original": "チャチャ",
+    "translation": "チャチャ",
+    "index": 267
+  },
+  {
+    "key": "BW_messages_common_0014_0268",
+    "original": "ロマン",
+    "translation": "ロマン",
+    "index": 268
+  },
+  {
+    "key": "BW_messages_common_0014_0269",
+    "original": "バレリー",
+    "translation": "バレリー",
+    "index": 269
+  },
+  {
+    "key": "BW_messages_common_0014_0270",
+    "original": "コレチカ",
+    "translation": "コレチカ",
+    "index": 270
+  },
+  {
+    "key": "BW_messages_common_0014_0271",
+    "original": "ノリカタ",
+    "translation": "ノリカタ",
+    "index": 271
+  },
+  {
+    "key": "BW_messages_common_0014_0272",
+    "original": "マリオン",
+    "translation": "マリオン",
+    "index": 272
+  },
+  {
+    "key": "BW_messages_common_0014_0273",
+    "original": "ダンテ",
+    "translation": "ダンテ",
+    "index": 273
+  },
+  {
+    "key": "BW_messages_common_0014_0274",
+    "original": "ビルギット",
+    "translation": "ビルギット",
+    "index": 274
+  },
+  {
+    "key": "BW_messages_common_0014_0275",
+    "original": "マルギット",
+    "translation": "マルギット",
+    "index": 275
+  },
+  {
+    "key": "BW_messages_common_0014_0276",
+    "original": "バーンク",
+    "translation": "バーンク",
+    "index": 276
+  },
+  {
+    "key": "BW_messages_common_0014_0277",
+    "original": "スギカツ",
+    "translation": "スギカツ",
+    "index": 277
+  },
+  {
+    "key": "BW_messages_common_0014_0278",
+    "original": "ボブノリ",
+    "translation": "ボブノリ",
+    "index": 278
+  },
+  {
+    "key": "BW_messages_common_0014_0279",
+    "original": "ボブエモン",
+    "translation": "ボブエモン",
+    "index": 279
+  },
+  {
+    "key": "BW_messages_common_0014_0280",
+    "original": "エリック",
+    "translation": "エリック",
+    "index": 280
+  },
+  {
+    "key": "BW_messages_common_0014_0281",
+    "original": "オスカル",
+    "translation": "オスカル",
+    "index": 281
+  },
+  {
+    "key": "BW_messages_common_0014_0282",
+    "original": "トトメス",
+    "translation": "トトメス",
+    "index": 282
+  },
+  {
+    "key": "BW_messages_common_0014_0283",
+    "original": "ラムセス",
+    "translation": "ラムセス",
+    "index": 283
+  },
+  {
+    "key": "BW_messages_common_0014_0284",
+    "original": "マツカゼ",
+    "translation": "マツカゼ",
+    "index": 284
+  },
+  {
+    "key": "BW_messages_common_0014_0285",
+    "original": "ウネメ",
+    "translation": "ウネメ",
+    "index": 285
+  },
+  {
+    "key": "BW_messages_common_0014_0286",
+    "original": "コテツ",
+    "translation": "コテツ",
+    "index": 286
+  },
+  {
+    "key": "BW_messages_common_0014_0287",
+    "original": "トウシロウ",
+    "translation": "トウシロウ",
+    "index": 287
+  },
+  {
+    "key": "BW_messages_common_0014_0288",
+    "original": "サイズニー",
+    "translation": "サイズニー",
+    "index": 288
+  },
+  {
+    "key": "BW_messages_common_0014_0289",
+    "original": "パナラット",
+    "translation": "パナラット",
+    "index": 289
+  },
+  {
+    "key": "BW_messages_common_0014_0290",
+    "original": "マンゾウ",
+    "translation": "マンゾウ",
+    "index": 290
+  },
+  {
+    "key": "BW_messages_common_0014_0291",
+    "original": "イエオン",
+    "translation": "イエオン",
+    "index": 291
+  },
+  {
+    "key": "BW_messages_common_0014_0292",
+    "original": "ショウ",
+    "translation": "ショウ",
+    "index": 292
+  },
+  {
+    "key": "BW_messages_common_0014_0293",
+    "original": "ツヅミ",
+    "translation": "ツヅミ",
+    "index": 293
+  },
+  {
+    "key": "BW_messages_common_0014_0294",
+    "original": "カミュ",
+    "translation": "カミュ",
+    "index": 294
+  },
+  {
+    "key": "BW_messages_common_0014_0295",
+    "original": "ヒコ",
+    "translation": "ヒコ",
+    "index": 295
+  },
+  {
+    "key": "BW_messages_common_0014_0296",
+    "original": "サティー",
+    "translation": "サティー",
+    "index": 296
+  },
+  {
+    "key": "BW_messages_common_0014_0297",
+    "original": "アパルナ",
+    "translation": "アパルナ",
+    "index": 297
+  },
+  {
+    "key": "BW_messages_common_0014_0298",
+    "original": "ミカヅキ",
+    "translation": "ミカヅキ",
+    "index": 298
+  },
+  {
+    "key": "BW_messages_common_0014_0299",
+    "original": "シンゲツ",
+    "translation": "シンゲツ",
+    "index": 299
+  },
+  {
+    "key": "BW_messages_common_0014_0300",
+    "original": "トウヤ",
+    "translation": "トウヤ",
+    "index": 300
+  },
+  {
+    "key": "BW_messages_common_0014_0301",
+    "original": "トウヤ",
+    "translation": "トウヤ",
+    "index": 301
+  },
+  {
+    "key": "BW_messages_common_0014_0302",
+    "original": "トウヤ",
+    "translation": "トウヤ",
+    "index": 302
+  },
+  {
+    "key": "BW_messages_common_0014_0303",
+    "original": "トウコ",
+    "translation": "トウコ",
+    "index": 303
+  },
+  {
+    "key": "BW_messages_common_0014_0304",
+    "original": "トウコ",
+    "translation": "トウコ",
+    "index": 304
+  },
+  {
+    "key": "BW_messages_common_0014_0305",
+    "original": "トウコ",
+    "translation": "トウコ",
+    "index": 305
+  },
+  {
+    "key": "BW_messages_common_0014_0306",
+    "original": "ノボリ",
+    "translation": "ノボリ",
+    "index": 306
+  },
+  {
+    "key": "BW_messages_common_0014_0307",
+    "original": "ノボリ",
+    "translation": "ノボリ",
+    "index": 307
+  },
+  {
+    "key": "BW_messages_common_0014_0308",
+    "original": "クダリ",
+    "translation": "クダリ",
+    "index": 308
+  },
+  {
+    "key": "BW_messages_common_0014_0309",
+    "original": "クダリ",
+    "translation": "クダリ",
+    "index": 309
+  },
+  {
+    "key": "BW_messages_common_0014_0310",
+    "original": "ノボリ",
+    "translation": "ノボリ",
+    "index": 310
+  },
+  {
+    "key": "BW_messages_common_0014_0311",
+    "original": "クダリ",
+    "translation": "クダリ",
+    "index": 311
+  },
+  {
+    "key": "BW_messages_common_0014_0312",
+    "original": "ノボリ",
+    "translation": "ノボリ",
+    "index": 312
+  },
+  {
+    "key": "BW_messages_common_0014_0313",
+    "original": "クダリ",
+    "translation": "クダリ",
+    "index": 313
+  }
+]

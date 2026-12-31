@@ -1,0 +1,350 @@
+[
+  {
+    "key": "B2W2_messages_script_0667_0000",
+    "original": "だい１かいせんッ！\n[0100,0000]　VS　[0100,0001]\\f\n",
+    "translation": "だい１かいせんッ！\n[0100,0000]　VS　[0100,0001]\\f\n",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_script_0667_0001",
+    "original": "だい２かいせんッ！！\n[0100,0000]　VS　[0100,0001]\\f\n",
+    "translation": "だい２かいせんッ！！\n[0100,0000]　VS　[0100,0001]\\f\n",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_script_0667_0002",
+    "original": "けっしょうせんッー！！\n[0100,0000]　VS　[0100,0001]\\f\n",
+    "translation": "けっしょうせんッー！！\n[0100,0000]　VS　[0100,0001]\\f\n",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_script_0667_0003",
+    "original": "[013B,0000]\nけっしょうせん！\\r\n\nたいせんあいて　にゅうじょうッ！\\f\n",
+    "translation": "[013B,0000]\nけっしょうせん！\\r\n\nたいせんあいて　にゅうじょうッ！\\f\n",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_script_0667_0004",
+    "original": "ゆうしょう　は……！\\f\n",
+    "translation": "ゆうしょう　は……！\\f\n",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_script_0667_0005",
+    "original": "いよいよ　かいまく！\nホドモエトーナメント！！\\f\n\nはつちょうせん！\n[0100,0001]　にゅうじょうッ！\\f\n",
+    "translation": "いよいよ　かいまく！\nホドモエトーナメント！！\\f\n\nはつちょうせん！\n[0100,0001]　にゅうじょうッ！\\f\n",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_script_0667_0006",
+    "original": "だい１かいせん！　かったのは！\n[0100,0000]　だーッ！！\\f\n",
+    "translation": "だい１かいせん！　かったのは！\n[0100,0000]　だーッ！！\\f\n",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_script_0667_0007",
+    "original": "だい２かいせんを　せいしたのは\n[0100,0000]　だーッ！\\f\n",
+    "translation": "だい２かいせんを　せいしたのは\n[0100,0000]　だーッ！\\f\n",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_script_0667_0008",
+    "original": "ほかの　たいせんけっか　は\nどうなって　いるでしょうかァ？\\f\n\nそれでは　みなさまァ！\nビジョンを　ごらんくださいッ！\\f\n",
+    "translation": "ほかの　たいせんけっか　は\nどうなって　いるでしょうかァ？\\f\n\nそれでは　みなさまァ！\nビジョンを　ごらんくださいッ！\\f\n",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_script_0667_0009",
+    "original": "[0100,0000]　だーッ！！",
+    "translation": "[0100,0000]　だーッ！！",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_script_0667_0010",
+    "original": "[013B,0000]！\nこれにて　しゅうりょうゥ！！\\r\n\nつぎの　たいかいも　ヨロシクゥ！！\\f\n",
+    "translation": "[013B,0000]！\nこれにて　しゅうりょうゥ！！\\r\n\nつぎの　たいかいも　ヨロシクゥ！！\\f\n",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_script_0667_0011",
+    "original": "キャー！",
+    "translation": "キャー！",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_script_0667_0012",
+    "original": "がんばれ！",
+    "translation": "がんばれ！",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_script_0667_0013",
+    "original": "[0100,0000]！",
+    "translation": "[0100,0000]！",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_script_0667_0014",
+    "original": "いけ！",
+    "translation": "いけ！",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_script_0667_0015",
+    "original": "ウオー！",
+    "translation": "ウオー！",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_script_0667_0016",
+    "original": "ゴーゴー！",
+    "translation": "ゴーゴー！",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_script_0667_0017",
+    "original": "きたー！",
+    "translation": "きたー！",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_script_0667_0018",
+    "original": "ぶっとばせ！",
+    "translation": "ぶっとばせ！",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_script_0667_0019",
+    "original": "やっちゃって！",
+    "translation": "やっちゃって！",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_script_0667_0020",
+    "original": "イエーイ！",
+    "translation": "イエーイ！",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_script_0667_0021",
+    "original": "キャアッ！！",
+    "translation": "キャアッ！！",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_script_0667_0022",
+    "original": "がんばれー！",
+    "translation": "がんばれー！",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_script_0667_0023",
+    "original": "[0100,0000]！！",
+    "translation": "[0100,0000]！！",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_script_0667_0024",
+    "original": "おねがいッ！",
+    "translation": "おねがいッ！",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_script_0667_0025",
+    "original": "ファイト！！",
+    "translation": "ファイト！！",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_script_0667_0026",
+    "original": "ゴーゴー！！",
+    "translation": "ゴーゴー！！",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_script_0667_0027",
+    "original": "きたー！！",
+    "translation": "きたー！！",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_script_0667_0028",
+    "original": "ぶっとばせえ！",
+    "translation": "ぶっとばせえ！",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_script_0667_0029",
+    "original": "ヒューヒュー",
+    "translation": "ヒューヒュー",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_script_0667_0030",
+    "original": "イエーイ！！",
+    "translation": "イエーイ！！",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_script_0667_0031",
+    "original": "この　たたかいに　かてば\nポケモンワールドトーナメント\\r\n\nはじめての　ゆうしょうッ！\\r\n\n[0100,0000]の　にゅうじょう　だッ！！\\f\n",
+    "translation": "この　たたかいに　かてば\nポケモンワールドトーナメント\\r\n\nはじめての　ゆうしょうッ！\\r\n\n[0100,0000]の　にゅうじょう　だッ！！\\f\n",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_script_0667_0032",
+    "original": "トーナメントに　さんかする\nトレーナーを　わけるもの……　それは\\r\n\nゆうしょうを　しっているか　いないか\\f\n\nその　ゆうしょうを　しっている\n[0100,0000]　にゅうじょうッ！！\\f\n",
+    "translation": "トーナメントに　さんかする\nトレーナーを　わけるもの……　それは\\r\n\nゆうしょうを　しっているか　いないか\\f\n\nその　ゆうしょうを　しっている\n[0100,0000]　にゅうじょうッ！！\\f\n",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_script_0667_0033",
+    "original": "ちからの　かぎり　たたかえッ！\\f\n\nそして　のぞむ　しょうりを\nてにいれろ！　[0100,0000]！！\\f\n",
+    "translation": "ちからの　かぎり　たたかえッ！\\f\n\nそして　のぞむ　しょうりを\nてにいれろ！　[0100,0000]！！\\f\n",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_script_0667_0034",
+    "original": "ゆうしょうを　くりかえし\nさいきん　ホドモエあたりで\\r\n\nウワサの　ポケモントレーナー！\\r\n\n[0100,0000]が　きたーッ！！\\f\n",
+    "translation": "ゆうしょうを　くりかえし\nさいきん　ホドモエあたりで\\r\n\nウワサの　ポケモントレーナー！\\r\n\n[0100,0000]が　きたーッ！！\\f\n",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_script_0667_0035",
+    "original": "この　ポケモントレーナーの\nゆうしょうかいすうを　かぞえるには\\r\n\nりょうてが　ひつようッ！\\f\n\nどこかしら　ふうかくが　でてきたか！？\nカモンッ！　[0100,0000]！！\\f\n",
+    "translation": "この　ポケモントレーナーの\nゆうしょうかいすうを　かぞえるには\\r\n\nりょうてが　ひつようッ！\\f\n\nどこかしら　ふうかくが　でてきたか！？\nカモンッ！　[0100,0000]！！\\f\n",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_script_0667_0036",
+    "original": "この　トレーナーが\nトーナメントに　さんか　するだけで\\r\n\nかんきゃくたちが　さわぎだすッ！\\f\n\nそのなも　[0100,0000]！\nいま　どうどう　とうじょうーッ！！\\f\n",
+    "translation": "この　トレーナーが\nトーナメントに　さんか　するだけで\\r\n\nかんきゃくたちが　さわぎだすッ！\\f\n\nそのなも　[0100,0000]！\nいま　どうどう　とうじょうーッ！！\\f\n",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_script_0667_0037",
+    "original": "かぜを　ふかせろ！\nせんぷうを　まきおこせ！\\f\n\nトーナメントの　もうしご！\n[0100,0000]！　たいふうの　めとなれ！\\f\n",
+    "translation": "かぜを　ふかせろ！\nせんぷうを　まきおこせ！\\f\n\nトーナメントの　もうしご！\n[0100,0000]！　たいふうの　めとなれ！\\f\n",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_script_0667_0038",
+    "original": "かずおおくの　しょうりを　あじわい\nあまたの　はいぼくを　みてきた……\\f\n\nそんな　トレーナーの　こころに\nきょらいする　おもいは　なにか？\\r\n\n[0100,0000]の　にゅうじょう　だ！！\\f\n",
+    "translation": "かずおおくの　しょうりを　あじわい\nあまたの　はいぼくを　みてきた……\\f\n\nそんな　トレーナーの　こころに\nきょらいする　おもいは　なにか？\\r\n\n[0100,0000]の　にゅうじょう　だ！！\\f\n",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_script_0667_0039",
+    "original": "つみかさねた　ゆうしょうかいすう\n１００かい　いじょう！\\f\n\nだが　すうじでは　あらわせない……\nほんとうの　つよさを　もとめッ\\f\n\n[0100,0000]\nいま　ここに　まいおりたーッ！！\\f\n",
+    "translation": "つみかさねた　ゆうしょうかいすう\n１００かい　いじょう！\\f\n\nだが　すうじでは　あらわせない……\nほんとうの　つよさを　もとめッ\\f\n\n[0100,0000]\nいま　ここに　まいおりたーッ！！\\f\n",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_script_0667_0040",
+    "original": "それでは　ほかの　たいせんけっかを\nビジョンにて　ごかくにん　くださいッ！\\f\n",
+    "translation": "それでは　ほかの　たいせんけっかを\nビジョンにて　ごかくにん　くださいッ！\\f\n",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_script_0667_0041",
+    "original": "これが　じつりょく　なのか？\nのこった　ポケモンは　[0200,0000]ひきッ！\\r\n\nみごとな　しょうり　ですっ！！\\f\n",
+    "translation": "これが　じつりょく　なのか？\nのこった　ポケモンは　[0200,0000]ひきッ！\\r\n\nみごとな　しょうり　ですっ！！\\f\n",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_script_0667_0042",
+    "original": "げきせんが　よそうされる\nこの　トーナメントでッ！\\f\n\nまさか　まさかの\nかんぜんしょうり！！　グレイトォ！！\\f\n",
+    "translation": "げきせんが　よそうされる\nこの　トーナメントでッ！\\f\n\nまさか　まさかの\nかんぜんしょうり！！　グレイトォ！！\\f\n",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_script_0667_0043",
+    "original": "じぶんの　パートナーである\nポケモンは　どんな　つよさ？\\f\n\nミックストーナメント！\nさっそく　レッツ　ミックス！！\\f\n",
+    "translation": "じぶんの　パートナーである\nポケモンは　どんな　つよさ？\\f\n\nミックストーナメント！\nさっそく　レッツ　ミックス！！\\f\n",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_script_0667_0044",
+    "original": "[0100,0000]が　えらんだ\nポケモンは　[0101,0001]です\\f\n",
+    "translation": "[0100,0000]が　えらんだ\nポケモンは　[0101,0001]です\\f\n",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_script_0667_0045",
+    "original": "あいての　てもちポケモンから\n１ぴき　えらんでください",
+    "translation": "あいての　てもちポケモンから\n１ぴき　えらんでください",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_script_0667_0046",
+    "original": "[0101,0000]で\nよろしいですね？",
+    "translation": "[0101,0000]で\nよろしいですね？",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_script_0667_0047",
+    "original": "[0100,0000]の\nてもちポケモンは\\f\n\n[0101,0001]　[0101,0002]　[0101,0003]\n[0101,0004]　[0101,0005]　[0101,0006]\\f\n",
+    "translation": "[0100,0000]の\nてもちポケモンは\\f\n\n[0101,0001]　[0101,0002]　[0101,0003]\n[0101,0004]　[0101,0005]　[0101,0006]\\f\n",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_script_0667_0048",
+    "original": "[0100,0000]の\nてもちポケモンは\\f\n\n[0101,0001]　[0101,0002]\n[0101,0003]　[0101,0004]\\f\n",
+    "translation": "[0100,0000]の\nてもちポケモンは\\f\n\n[0101,0001]　[0101,0002]\n[0101,0003]　[0101,0004]\\f\n",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_script_0667_0049",
+    "original": "[0100,0000]の\nてもちポケモンは\\f\n\n[0101,0001]　[0101,0002]\\f\n",
+    "translation": "[0100,0000]の\nてもちポケモンは\\f\n\n[0101,0001]　[0101,0002]\\f\n",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_script_0667_0050",
+    "original": "それでは　ミックス　かいし！\\f\n",
+    "translation": "それでは　ミックス　かいし！\\f\n",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_script_0667_0051",
+    "original": "[0100,0000]の　[0101,0001]と\n[0100,0002]の　[0101,0003]を\\r\n\nこうかん　しました\\f\n",
+    "translation": "[0100,0000]の　[0101,0001]と\n[0100,0002]の　[0101,0003]を\\r\n\nこうかん　しました\\f\n",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_script_0667_0052",
+    "original": "それでは　つづけて\n２ひきめの　ミックスです！\\f\n",
+    "translation": "それでは　つづけて\n２ひきめの　ミックスです！\\f\n",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_script_0667_0053",
+    "original": "その　ポケモンは\nすでに　えらんでいます\\f\n",
+    "translation": "その　ポケモンは\nすでに　えらんでいます\\f\n",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_script_0667_0054",
+    "original": "[0101,0000]",
+    "translation": "[0101,0000]",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_script_0667_0055",
+    "original": "[BD00,0004,0000,0002][0101,0000][BD01]",
+    "translation": "[BD00,0004,0000,0002][0101,0000][BD01]",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_script_0667_0056",
+    "original": "[0101,0000]！",
+    "translation": "[0101,0000]！",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_script_0667_0057",
+    "original": "おおーっと\nのこった　ポケモンは　[0200,0000]ひき！\\f\n\nそれでも　かったのは\nじつりょくと　いえるのかあ！？\\f\n",
+    "translation": "おおーっと\nのこった　ポケモンは　[0200,0000]ひき！\\f\n\nそれでも　かったのは\nじつりょくと　いえるのかあ！？\\f\n",
+    "index": 57
+  }
+]

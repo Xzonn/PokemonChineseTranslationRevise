@@ -1,0 +1,902 @@
+[
+  {
+    "key": "B2W2_messages_common_0416_0000",
+    "original": "Ｗｉ－Ｆｉ接続を　開始します",
+    "translation": "Ｗｉ－Ｆｉ接続を　開始します",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0416_0001",
+    "original": "Ｗｉ－Ｆｉコネクションに　接続して\nいます。　しばらく　お待ちください",
+    "translation": "Ｗｉ－Ｆｉコネクションに　接続して\nいます。　しばらく　お待ちください",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0416_0002",
+    "original": "[0100,0000]さんは\n対戦相手を　募集中です",
+    "translation": "[0100,0000]さんは\n対戦相手を　募集中です",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0416_0003",
+    "original": "[0100,0000]さんは\n交換相手を　募集中です",
+    "translation": "[0100,0000]さんは\n交換相手を　募集中です",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0416_0004",
+    "original": "[0100,0000]さんは\n待機中です",
+    "translation": "[0100,0000]さんは\n待機中です",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0416_0005",
+    "original": "どの相手を　募集しますか？",
+    "translation": "どの相手を　募集しますか？",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0416_0006",
+    "original": "相手を　募集中です！",
+    "translation": "相手を　募集中です！",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0416_0007",
+    "original": "募集を　中断しますか？",
+    "translation": "募集を　中断しますか？",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0416_0008",
+    "original": "通信待機中です\nしばらく　お待ちください……",
+    "translation": "通信待機中です\nしばらく　お待ちください……",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0416_0009",
+    "original": "Ｗｉ－Ｆｉ接続を\n終了しますか？",
+    "translation": "Ｗｉ－Ｆｉ接続を\n終了しますか？",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0416_0010",
+    "original": "レポートを　書いています\n電源を　切らないでください",
+    "translation": "レポートを　書いています\n電源を　切らないでください",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0416_0011",
+    "original": "[0100,0000]さんが　ボイスチャットを\n申し込んできました！",
+    "translation": "[0100,0000]さんが　ボイスチャットを\n申し込んできました！",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0416_0012",
+    "original": "[0100,0000]さんは\n取り込み中の　ようです……",
+    "translation": "[0100,0000]さんは\n取り込み中の　ようです……",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0416_0013",
+    "original": "[0100,0000]さんとは\n接続することが　できません",
+    "translation": "[0100,0000]さんとは\n接続することが　できません",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0416_0014",
+    "original": "[0100,0000]さんに\n申し込み中です……",
+    "translation": "[0100,0000]さんに\n申し込み中です……",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0416_0015",
+    "original": "[0100,0000]さんの\n反応が　ありませんでした……",
+    "translation": "[0100,0000]さんの\n反応が　ありませんでした……",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0416_0016",
+    "original": "[0100,0000]さんが　ボイスチャットを\n終了しました",
+    "translation": "[0100,0000]さんが　ボイスチャットを\n終了しました",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0416_0017",
+    "original": "ボイスチャットを\n終了しますか？",
+    "translation": "ボイスチャットを\n終了しますか？",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0416_0018",
+    "original": "Ｗｉ－Ｆｉコネクションに　接続",
+    "translation": "Ｗｉ－Ｆｉコネクションに　接続",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0416_0019",
+    "original": "接続中の　友達",
+    "translation": "接続中の　友達",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0416_0020",
+    "original": "はい",
+    "translation": "はい",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0416_0021",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0416_0022",
+    "original": "対戦",
+    "translation": "対戦",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0416_0023",
+    "original": "対戦",
+    "translation": "対戦",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0416_0024",
+    "original": "対戦中",
+    "translation": "対戦中",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0416_0025",
+    "original": "交換",
+    "translation": "交換",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0416_0026",
+    "original": "交換中",
+    "translation": "交換中",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0416_0027",
+    "original": "ボイスチャット",
+    "translation": "ボイスチャット",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0416_0028",
+    "original": "相手を　募集する",
+    "translation": "相手を　募集する",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0416_0029",
+    "original": "Ｗｉ－Ｆｉ接続を　やめる",
+    "translation": "Ｗｉ－Ｆｉ接続を　やめる",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0416_0030",
+    "original": "申し込む",
+    "translation": "申し込む",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0416_0031",
+    "original": "記録を　みる",
+    "translation": "記録を　みる",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0416_0032",
+    "original": "やめる",
+    "translation": "やめる",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0416_0033",
+    "original": "[0100,0000]",
+    "translation": "[0100,0000]",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0416_0034",
+    "original": "グループ　[0100,0000]",
+    "translation": "グループ　[0100,0000]",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0416_0035",
+    "original": "対戦成績",
+    "translation": "対戦成績",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0416_0036",
+    "original": "勝ち[BD03,0001][0203,0000]",
+    "translation": "勝ち[BD03,0001][0203,0000]",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0416_0037",
+    "original": "負け[BD03,0001][0203,0000]",
+    "translation": "負け[BD03,0001][0203,0000]",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0416_0038",
+    "original": "ポケモン交換",
+    "translation": "ポケモン交換",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0416_0039",
+    "original": "[BD03,0001][0203,0000]",
+    "translation": "[BD03,0001][0203,0000]",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0416_0040",
+    "original": "料理回数",
+    "translation": "料理回数",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0416_0041",
+    "original": "[0203,0000]回",
+    "translation": "[0203,0000]回",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0416_0042",
+    "original": "最後に遊んだ日付",
+    "translation": "最後に遊んだ日付",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0416_0043",
+    "original": "とじる",
+    "translation": "とじる",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0416_0044",
+    "original": "[0203,0000]／[0201,0001]／[0201,0002]",
+    "translation": "[0203,0000]／[0201,0001]／[0201,0002]",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0416_0045",
+    "original": "[0100,0000]さんとの　記録です",
+    "translation": "[0100,0000]さんとの　記録です",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0416_0046",
+    "original": "[0100,0000]さんから\n参加の　申し込みが　ありました！[BE02,003C]",
+    "translation": "[0100,0000]さんから\n参加の　申し込みが　ありました！[BE02,003C]",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0416_0047",
+    "original": "[0100,0000]さんと\nもう一度　対戦しますか？",
+    "translation": "[0100,0000]さんと\nもう一度　対戦しますか？",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0416_0048",
+    "original": "[0100,0000]さんと\nもう一度　交換しますか？",
+    "translation": "[0100,0000]さんと\nもう一度　交換しますか？",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0416_0049",
+    "original": "待機中",
+    "translation": "待機中",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0416_0050",
+    "original": "切断する",
+    "translation": "切断する",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0416_0051",
+    "original": "[0100,0000]さんは　対戦中です",
+    "translation": "[0100,0000]さんは　対戦中です",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_common_0416_0052",
+    "original": "[0100,0000]さんは　交換中です",
+    "translation": "[0100,0000]さんは　交換中です",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_common_0416_0053",
+    "original": "[0100,0000]さんは\nボイスチャット中です",
+    "translation": "[0100,0000]さんは\nボイスチャット中です",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_common_0416_0054",
+    "original": "電源を　切って\nＷｉ－Ｆｉ設定を　しますか？",
+    "translation": "電源を　切って\nＷｉ－Ｆｉ設定を　しますか？",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_common_0416_0055",
+    "original": "もう一度　Ｗｉ－Ｆｉコネクションに\n接続しますか？",
+    "translation": "もう一度　Ｗｉ－Ｆｉコネクションに\n接続しますか？",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_common_0416_0056",
+    "original": "交換には　手持ちの　ポケモンが\n２匹　以上　必要です",
+    "translation": "交換には　手持ちの　ポケモンが\n２匹　以上　必要です",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_common_0416_0057",
+    "original": "ボイスチャットを　ＯＮにしました",
+    "translation": "ボイスチャットを　ＯＮにしました",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_common_0416_0058",
+    "original": "ボイスチャットを　ＯＦＦにしました",
+    "translation": "ボイスチャットを　ＯＦＦにしました",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_common_0416_0059",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_common_0416_0060",
+    "original": "シングルバトル",
+    "translation": "シングルバトル",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_common_0416_0061",
+    "original": "ダブルバトル",
+    "translation": "ダブルバトル",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_common_0416_0062",
+    "original": "トリプルバトル",
+    "translation": "トリプルバトル",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_common_0416_0063",
+    "original": "ローテーションバトル",
+    "translation": "ローテーションバトル",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_common_0416_0064",
+    "original": "制限なし",
+    "translation": "制限なし",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_common_0416_0065",
+    "original": "フラットルール",
+    "translation": "フラットルール",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_common_0416_0066",
+    "original": "ミラクルシューター　あり",
+    "translation": "ミラクルシューター　あり",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_common_0416_0067",
+    "original": "ミラクルシューター　なし",
+    "translation": "ミラクルシューター　なし",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_common_0416_0068",
+    "original": "相手が　通信対戦を\n終了しました",
+    "translation": "相手が　通信対戦を\n終了しました",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_common_0416_0069",
+    "original": "通信待機中です\nしばらく　お待ちください……",
+    "translation": "通信待機中です\nしばらく　お待ちください……",
+    "index": 69
+  },
+  {
+    "key": "B2W2_messages_common_0416_0070",
+    "original": "手持ちポケモンが　１匹なので\nダブルバトルを　遊べません！",
+    "translation": "手持ちポケモンが　１匹なので\nダブルバトルを　遊べません！",
+    "index": 70
+  },
+  {
+    "key": "B2W2_messages_common_0416_0071",
+    "original": "申し込みを　中断しますか？",
+    "translation": "申し込みを　中断しますか？",
+    "index": 71
+  },
+  {
+    "key": "B2W2_messages_common_0416_0072",
+    "original": "この友達と　遊ぶと\nボイスチャットが　ＯＮに　なります\\f\n\n遊び　終ると\nボイスチャットは　ＯＦＦに　なります\\f\n\nこの友達と　遊びますか？",
+    "translation": "この友達と　遊ぶと\nボイスチャットが　ＯＮに　なります\\f\n\n遊び　終ると\nボイスチャットは　ＯＦＦに　なります\\f\n\nこの友達と　遊びますか？",
+    "index": 72
+  },
+  {
+    "key": "B2W2_messages_common_0416_0073",
+    "original": "この友達と　遊ぶと\nボイスチャットが　ＯＦＦに　なります\\f\n\n遊び　終ると\nボイスチャットが　ＯＮに　なります\\f\n\nこの友達と　遊びますか？",
+    "translation": "この友達と　遊ぶと\nボイスチャットが　ＯＦＦに　なります\\f\n\n遊び　終ると\nボイスチャットが　ＯＮに　なります\\f\n\nこの友達と　遊びますか？",
+    "index": 73
+  },
+  {
+    "key": "B2W2_messages_common_0416_0074",
+    "original": "申し込みを\n中断しました",
+    "translation": "申し込みを\n中断しました",
+    "index": 74
+  },
+  {
+    "key": "B2W2_messages_common_0416_0075",
+    "original": "この友達と\n遊ぶことが　できません！",
+    "translation": "この友達と\n遊ぶことが　できません！",
+    "index": 75
+  },
+  {
+    "key": "B2W2_messages_common_0416_0076",
+    "original": "相手の　選択を　待っています\nしばらく　お待ちください",
+    "translation": "相手の　選択を　待っています\nしばらく　お待ちください",
+    "index": 76
+  },
+  {
+    "key": "B2W2_messages_common_0416_0077",
+    "original": "みちぼしゅうちゅう",
+    "translation": "みちぼしゅうちゅう",
+    "index": 77
+  },
+  {
+    "key": "B2W2_messages_common_0416_0078",
+    "original": "じょうたいかいじょ",
+    "translation": "じょうたいかいじょ",
+    "index": 78
+  },
+  {
+    "key": "B2W2_messages_common_0416_0079",
+    "original": "つうしんエラーが　はっせいしました\n[0204,0000]",
+    "translation": "つうしんエラーが　はっせいしました\n[0204,0000]",
+    "index": 79
+  },
+  {
+    "key": "B2W2_messages_common_0416_0080",
+    "original": "ちえんONになります\\f\n",
+    "translation": "ちえんONになります\\f\n",
+    "index": 80
+  },
+  {
+    "key": "B2W2_messages_common_0416_0081",
+    "original": "ちえんOFF＝つうじょうになります\\f\n",
+    "translation": "ちえんOFF＝つうじょうになります\\f\n",
+    "index": 81
+  },
+  {
+    "key": "B2W2_messages_common_0416_0082",
+    "original": "あるきまわり",
+    "translation": "あるきまわり",
+    "index": 82
+  },
+  {
+    "key": "B2W2_messages_common_0416_0083",
+    "original": "マルチバトル",
+    "translation": "マルチバトル",
+    "index": 83
+  },
+  {
+    "key": "B2W2_messages_common_0416_0084",
+    "original": "２ＢＩＴＡＤＰＣＭ",
+    "translation": "２ＢＩＴＡＤＰＣＭ",
+    "index": 84
+  },
+  {
+    "key": "B2W2_messages_common_0416_0085",
+    "original": "３ＢＩＴＡＤＰＣＭ",
+    "translation": "３ＢＩＴＡＤＰＣＭ",
+    "index": 85
+  },
+  {
+    "key": "B2W2_messages_common_0416_0086",
+    "original": "４ＢＩＴＡＤＰＣＭ",
+    "translation": "４ＢＩＴＡＤＰＣＭ",
+    "index": 86
+  },
+  {
+    "key": "B2W2_messages_common_0416_0087",
+    "original": "バケット",
+    "translation": "バケット",
+    "index": 87
+  },
+  {
+    "key": "B2W2_messages_common_0416_0088",
+    "original": "ライブキャスター",
+    "translation": "ライブキャスター",
+    "index": 88
+  },
+  {
+    "key": "B2W2_messages_common_0416_0089",
+    "original": "[0100,0000]さんは\n忙しいみたいです",
+    "translation": "[0100,0000]さんは\n忙しいみたいです",
+    "index": 89
+  },
+  {
+    "key": "B2W2_messages_common_0416_0090",
+    "original": "[0100,0000]さんは\nボイスチャットを　したいようです",
+    "translation": "[0100,0000]さんは\nボイスチャットを　したいようです",
+    "index": 90
+  },
+  {
+    "key": "B2W2_messages_common_0416_0091",
+    "original": "[0100,0000]さんは\nライブキャスター中です",
+    "translation": "[0100,0000]さんは\nライブキャスター中です",
+    "index": 91
+  },
+  {
+    "key": "B2W2_messages_common_0416_0092",
+    "original": "[0100,0000]さんは　ライブキャスターの\n相手を　募集中です",
+    "translation": "[0100,0000]さんは　ライブキャスターの\n相手を　募集中です",
+    "index": 92
+  },
+  {
+    "key": "B2W2_messages_common_0416_0093",
+    "original": "接続する",
+    "translation": "接続する",
+    "index": 93
+  },
+  {
+    "key": "B2W2_messages_common_0416_0094",
+    "original": "[0100,0000]さんが\n話しかけて　きました……",
+    "translation": "[0100,0000]さんが\n話しかけて　きました……",
+    "index": 94
+  },
+  {
+    "key": "B2W2_messages_common_0416_0095",
+    "original": "[0100,0000]さんと\n遊びますか？",
+    "translation": "[0100,0000]さんと\n遊びますか？",
+    "index": 95
+  },
+  {
+    "key": "B2W2_messages_common_0416_0096",
+    "original": "[0100,0000]さんと\nなにを　しますか？",
+    "translation": "[0100,0000]さんと\nなにを　しますか？",
+    "index": 96
+  },
+  {
+    "key": "B2W2_messages_common_0416_0097",
+    "original": "[0100,0000]さんと\nボイスチャットを　しますか？",
+    "translation": "[0100,0000]さんと\nボイスチャットを　しますか？",
+    "index": 97
+  },
+  {
+    "key": "B2W2_messages_common_0416_0098",
+    "original": "[0100,0000]さんと\nライブキャスターを　しますか？",
+    "translation": "[0100,0000]さんと\nライブキャスターを　しますか？",
+    "index": 98
+  },
+  {
+    "key": "B2W2_messages_common_0416_0099",
+    "original": "[0100,0000]さんと\n交換を　しますか？",
+    "translation": "[0100,0000]さんと\n交換を　しますか？",
+    "index": 99
+  },
+  {
+    "key": "B2W2_messages_common_0416_0100",
+    "original": "決定",
+    "translation": "決定",
+    "index": 100
+  },
+  {
+    "key": "B2W2_messages_common_0416_0101",
+    "original": "ルールをみる",
+    "translation": "ルールをみる",
+    "index": 101
+  },
+  {
+    "key": "B2W2_messages_common_0416_0102",
+    "original": "手持ち",
+    "translation": "手持ち",
+    "index": 102
+  },
+  {
+    "key": "B2W2_messages_common_0416_0103",
+    "original": "バトルボックス",
+    "translation": "バトルボックス",
+    "index": 103
+  },
+  {
+    "key": "B2W2_messages_common_0416_0104",
+    "original": "条件を　満たしていないので\n対戦できません",
+    "translation": "条件を　満たしていないので\n対戦できません",
+    "index": 104
+  },
+  {
+    "key": "B2W2_messages_common_0416_0105",
+    "original": "シングルバトルの\n制限なしを　しますか？",
+    "translation": "シングルバトルの\n制限なしを　しますか？",
+    "index": 105
+  },
+  {
+    "key": "B2W2_messages_common_0416_0106",
+    "original": "ダブルバトルの\n制限なしを　しますか？",
+    "translation": "ダブルバトルの\n制限なしを　しますか？",
+    "index": 106
+  },
+  {
+    "key": "B2W2_messages_common_0416_0107",
+    "original": "トリプルバトルの\n制限なしを　しますか？",
+    "translation": "トリプルバトルの\n制限なしを　しますか？",
+    "index": 107
+  },
+  {
+    "key": "B2W2_messages_common_0416_0108",
+    "original": "ローテーションバトルの\n制限なしを　しますか？",
+    "translation": "ローテーションバトルの\n制限なしを　しますか？",
+    "index": 108
+  },
+  {
+    "key": "B2W2_messages_common_0416_0109",
+    "original": "シングルバトルの\nフラットルールを　しますか？",
+    "translation": "シングルバトルの\nフラットルールを　しますか？",
+    "index": 109
+  },
+  {
+    "key": "B2W2_messages_common_0416_0110",
+    "original": "ダブルバトルの\nフラットルールを　しますか？",
+    "translation": "ダブルバトルの\nフラットルールを　しますか？",
+    "index": 110
+  },
+  {
+    "key": "B2W2_messages_common_0416_0111",
+    "original": "トリプルバトルの\nフラットルールを　しますか？",
+    "translation": "トリプルバトルの\nフラットルールを　しますか？",
+    "index": 111
+  },
+  {
+    "key": "B2W2_messages_common_0416_0112",
+    "original": "ローテーションバトルの\nフラットルールを　しますか？",
+    "translation": "ローテーションバトルの\nフラットルールを　しますか？",
+    "index": 112
+  },
+  {
+    "key": "B2W2_messages_common_0416_0113",
+    "original": "手持ちか　バトルボックスの\nどちらを　使うか　選んでください",
+    "translation": "手持ちか　バトルボックスの\nどちらを　使うか　選んでください",
+    "index": 113
+  },
+  {
+    "key": "B2W2_messages_common_0416_0114",
+    "original": "お誘いを　断りました",
+    "translation": "お誘いを　断りました",
+    "index": 114
+  },
+  {
+    "key": "B2W2_messages_common_0416_0115",
+    "original": "友達の　都合が\n悪いようです",
+    "translation": "友達の　都合が\n悪いようです",
+    "index": 115
+  },
+  {
+    "key": "B2W2_messages_common_0416_0116",
+    "original": "L[0202,0000]",
+    "translation": "L[0202,0000]",
+    "index": 116
+  },
+  {
+    "key": "B2W2_messages_common_0416_0117",
+    "original": "[FF00,0002]♂[FF00,0000]",
+    "translation": "[FF00,0002]♂[FF00,0000]",
+    "index": 117
+  },
+  {
+    "key": "B2W2_messages_common_0416_0118",
+    "original": "[FF00,0001]♀[FF00,0000]",
+    "translation": "[FF00,0001]♀[FF00,0000]",
+    "index": 118
+  },
+  {
+    "key": "B2W2_messages_common_0416_0119",
+    "original": "[0100,0000]さんと\n続けて　遊びますか？",
+    "translation": "[0100,0000]さんと\n続けて　遊びますか？",
+    "index": 119
+  },
+  {
+    "key": "B2W2_messages_common_0416_0120",
+    "original": "ペアレンタルコントローラーの\n設定により　写真データの\\r\n\n送受信が　制限されます\\f\n\nカメラを　使えるように　するには\n本体設定に　もどり\\r\n\n制限を　解除してください",
+    "translation": "ペアレンタルコントローラーの\n設定により　写真データの\\r\n\n送受信が　制限されます\\f\n\nカメラを　使えるように　するには\n本体設定に　もどり\\r\n\n制限を　解除してください",
+    "index": 120
+  },
+  {
+    "key": "B2W2_messages_common_0416_0121",
+    "original": "交換には　手持ちの　ポケモンが\n２匹　以上　必要です",
+    "translation": "交換には　手持ちの　ポケモンが\n２匹　以上　必要です",
+    "index": 121
+  },
+  {
+    "key": "B2W2_messages_common_0416_0122",
+    "original": "会話中",
+    "translation": "会話中",
+    "index": 122
+  },
+  {
+    "key": "B2W2_messages_common_0416_0123",
+    "original": "Ｂボタンで　ボイスチャットを\n終了できます",
+    "translation": "Ｂボタンで　ボイスチャットを\n終了できます",
+    "index": 123
+  },
+  {
+    "key": "B2W2_messages_common_0416_0124",
+    "original": "会話を　終了しました",
+    "translation": "会話を　終了しました",
+    "index": 124
+  },
+  {
+    "key": "B2W2_messages_common_0416_0125",
+    "original": "友達は　忙しいようです\n通信を　終了します",
+    "translation": "友達は　忙しいようです\n通信を　終了します",
+    "index": 125
+  },
+  {
+    "key": "B2W2_messages_common_0416_0126",
+    "original": "[0100,0000]さんの\n返事を　待っています……",
+    "translation": "[0100,0000]さんの\n返事を　待っています……",
+    "index": 126
+  },
+  {
+    "key": "B2W2_messages_common_0416_0127",
+    "original": "待機中",
+    "translation": "待機中",
+    "index": 127
+  },
+  {
+    "key": "B2W2_messages_common_0416_0128",
+    "original": "ボイスチャット中",
+    "translation": "ボイスチャット中",
+    "index": 128
+  },
+  {
+    "key": "B2W2_messages_common_0416_0129",
+    "original": "ライブキャスター",
+    "translation": "ライブキャスター",
+    "index": 129
+  },
+  {
+    "key": "B2W2_messages_common_0416_0130",
+    "original": "ライブキャスター中",
+    "translation": "ライブキャスター中",
+    "index": 130
+  },
+  {
+    "key": "B2W2_messages_common_0416_0131",
+    "original": "対戦形式[BD05,0078]：[FF00,0002]シングルバトル[FF00,0000]",
+    "translation": "対戦形式[BD05,0078]：[FF00,0002]シングルバトル[FF00,0000]",
+    "index": 131
+  },
+  {
+    "key": "B2W2_messages_common_0416_0132",
+    "original": "対戦形式[BD05,0078]：[FF00,0002]ダブルバトル[FF00,0000]",
+    "translation": "対戦形式[BD05,0078]：[FF00,0002]ダブルバトル[FF00,0000]",
+    "index": 132
+  },
+  {
+    "key": "B2W2_messages_common_0416_0133",
+    "original": "対戦形式[BD05,0078]：[FF00,0002]トリプルバトル[FF00,0000]",
+    "translation": "対戦形式[BD05,0078]：[FF00,0002]トリプルバトル[FF00,0000]",
+    "index": 133
+  },
+  {
+    "key": "B2W2_messages_common_0416_0134",
+    "original": "対戦形式[BD05,0078]：[FF00,0002]ローテーションバトル[FF00,0000]",
+    "translation": "対戦形式[BD05,0078]：[FF00,0002]ローテーションバトル[FF00,0000]",
+    "index": 134
+  },
+  {
+    "key": "B2W2_messages_common_0416_0135",
+    "original": "対戦ルール[BD05,0078]：[FF00,0002]制限なし[FF00,0000]",
+    "translation": "対戦ルール[BD05,0078]：[FF00,0002]制限なし[FF00,0000]",
+    "index": 135
+  },
+  {
+    "key": "B2W2_messages_common_0416_0136",
+    "original": "対戦ルール[BD05,0078]：[FF00,0002]フラットルール[FF00,0000]",
+    "translation": "対戦ルール[BD05,0078]：[FF00,0002]フラットルール[FF00,0000]",
+    "index": 136
+  },
+  {
+    "key": "B2W2_messages_common_0416_0137",
+    "original": "ミラクルシューター[BD05,0078]：[FF00,0002]あり[FF00,0000]",
+    "translation": "ミラクルシューター[BD05,0078]：[FF00,0002]あり[FF00,0000]",
+    "index": 137
+  },
+  {
+    "key": "B2W2_messages_common_0416_0138",
+    "original": "ミラクルシューター[BD05,0078]：[FF00,0002]なし[FF00,0000]",
+    "translation": "ミラクルシューター[BD05,0078]：[FF00,0002]なし[FF00,0000]",
+    "index": 138
+  },
+  {
+    "key": "B2W2_messages_common_0416_0139",
+    "original": "[0100,0000]さんが\n対戦を　申し込んできました",
+    "translation": "[0100,0000]さんが\n対戦を　申し込んできました",
+    "index": 139
+  },
+  {
+    "key": "B2W2_messages_common_0416_0140",
+    "original": "今はお話できないみたい",
+    "translation": "今はお話できないみたい",
+    "index": 140
+  },
+  {
+    "key": "B2W2_messages_common_0416_0141",
+    "original": "シングル",
+    "translation": "シングル",
+    "index": 141
+  },
+  {
+    "key": "B2W2_messages_common_0416_0142",
+    "original": "ダブル",
+    "translation": "ダブル",
+    "index": 142
+  },
+  {
+    "key": "B2W2_messages_common_0416_0143",
+    "original": "トリプル",
+    "translation": "トリプル",
+    "index": 143
+  },
+  {
+    "key": "B2W2_messages_common_0416_0144",
+    "original": "ローテーション",
+    "translation": "ローテーション",
+    "index": 144
+  },
+  {
+    "key": "B2W2_messages_common_0416_0145",
+    "original": "それでは　参加する\nポケモンを　選んでください",
+    "translation": "それでは　参加する\nポケモンを　選んでください",
+    "index": 145
+  },
+  {
+    "key": "B2W2_messages_common_0416_0146",
+    "original": "それでは　参加する　ポケモンを\n３匹　選んでください",
+    "translation": "それでは　参加する　ポケモンを\n３匹　選んでください",
+    "index": 146
+  },
+  {
+    "key": "B2W2_messages_common_0416_0147",
+    "original": "それでは　参加する　ポケモンを\n４匹　選んでください",
+    "translation": "それでは　参加する　ポケモンを\n４匹　選んでください",
+    "index": 147
+  },
+  {
+    "key": "B2W2_messages_common_0416_0148",
+    "original": "それでは　参加する　ポケモンを\n６匹　選んでください",
+    "translation": "それでは　参加する　ポケモンを\n６匹　選んでください",
+    "index": 148
+  },
+  {
+    "key": "B2W2_messages_common_0416_0149",
+    "original": "カメラ機能を　つかって　友達に\n画像データを　送ります\\r\n\nよろしいですか？",
+    "translation": "カメラ機能を　つかって　友達に\n画像データを　送ります\\r\n\nよろしいですか？",
+    "index": 149
+  }
+]

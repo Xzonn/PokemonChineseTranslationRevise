@@ -1,0 +1,1544 @@
+[
+  {
+    "key": "B2W2_messages_common_0043_0000",
+    "original": "[0201,0000]がつ[0201,0001]にち",
+    "translation": "[0201,0000]月[0201,0001]日",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0043_0001",
+    "original": "",
+    "translation": "",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0043_0002",
+    "original": "",
+    "translation": "",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0043_0003",
+    "original": "◇ヒオウギシティしゅっしんの　トレーナーが　ヒオウギジムリーダー　チェレンにしょうり！",
+    "translation": "◇来自桧扇市的训练家战胜了桧扇道馆的馆主黑连！",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0043_0004",
+    "original": "◇ヒオウギシティしゅっしんの　トレーナーが　タチワキジムリーダー　ホミカにしょうり！",
+    "translation": "◇来自桧扇市的训练家战胜了立涌道馆的馆主霍米加！",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0043_0005",
+    "original": "◇ヒオウギシティしゅっしんの　トレーナーが　ヒウンジムリーダー　アーティにしょうり！",
+    "translation": "◇来自桧扇市的训练家战胜了飞云道馆的馆主亚堤！",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0043_0006",
+    "original": "◇ヒオウギシティしゅっしんの　トレーナーが　ライモンジムリーダー　カミツレにしょうり！",
+    "translation": "◇来自桧扇市的训练家战胜了雷文道馆的馆主小菊儿！",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0043_0007",
+    "original": "◇ヒオウギシティしゅっしんの　トレーナーが　ホドモエジムリーダー　ヤーコンにしょうり！",
+    "translation": "◇来自桧扇市的训练家战胜了帆巴道馆的馆主菊老大！",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0043_0008",
+    "original": "◇ヒオウギシティしゅっしんの　トレーナーが　フキヨセジムリーダー　フウロにしょうり！",
+    "translation": "◇来自桧扇市的训练家战胜了吹寄道馆的馆主风露！",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0043_0009",
+    "original": "◇ヒオウギシティしゅっしんの　トレーナーが　ソウリュウジムリーダー　シャガにしょうり！",
+    "translation": "◇来自桧扇市的训练家战胜了双龙道馆的馆主夏卡！",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0043_0010",
+    "original": "◇ヒオウギシティしゅっしんの　トレーナーが　セイガイハジムリーダー　シズイにしょうり！",
+    "translation": "◇来自桧扇市的训练家战胜了青海波道馆的馆主西子伊！",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0043_0011",
+    "original": "◇ヒオウギシティしゅっしんの　トレーナーが　セイガイハジムリーダー　シズイにしょうり！",
+    "translation": "◇来自桧扇市的训练家战胜了青海波道馆的馆主西子伊！",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0043_0012",
+    "original": "◇「おまかせ　あんしん　ポケモンそだてて５０ねん！」３ばんどうろ　そだてや",
+    "translation": "◇“放心托付，培育宝可梦５０年！”３号道路　培育屋",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0043_0013",
+    "original": "◇「なまえで　みえる　ポケモンのすべて！」ヒウンシティ　せいめいはんだんし",
+    "translation": "◇“通过名字，可以看出宝可梦的一切！”飞云市　姓名占卜师",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0043_0014",
+    "original": "◇「みんなのことを　しりたいな！　もっと　ちょうさだ！」ヒウンシティ　すれちがいちょうさたい",
+    "translation": "◇“想知道大家更多的事情！要多多调查！”飞云市　瞬缘调查队",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0043_0015",
+    "original": "◇「でんしゃにのって　たたかって！」ライモンシティ　バトルサブウェイ",
+    "translation": "◇“登上列车对战吧！”雷文市　对战地铁",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0043_0016",
+    "original": "◇「スターへのかいだんを　かけのぼろう！」ライモンシティ　ミュージカル",
+    "translation": "◇“奔上通往明星的阶梯吧！”雷文市　音乐剧",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0043_0017",
+    "original": "◇「つどえ　トレーナー！　めざすは　せかいいち！」ホドモエシティ　ポケモンワールドトーナメント",
+    "translation": "◇“来吧，训练家们！目标是世界第一！”帆巴市　宝可梦世界锦标赛",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0043_0018",
+    "original": "◇「イッシュでいちばんの　しなぞろえ！　さがしものは　とうてんで！」ショッピングモール　アールナイン",
+    "translation": "◇“合众商品最齐全的商场！想找的东西就到本店来！”Ｒ９购物广场",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0043_0019",
+    "original": "◇サンヨウシティは　もりと　ていえんに　かこまれた　しずかなまちです",
+    "translation": "◇三曜市是被森林和庭园环绕的宁静城镇。",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0043_0020",
+    "original": "◇げんかんさきにあるかいだんは　ゆきをさけるためにあります",
+    "translation": "◇房门前的楼梯是为了避开积雪而设置的。",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0043_0021",
+    "original": "◇サンヨウレストランは　しょうぶと　しょくじを　たのしめる　スポットです　",
+    "translation": "◇三曜餐厅是享受美食及对战乐趣的好地方。",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0043_0022",
+    "original": "◇みどりゆたかなていえんが　こころを　あたたかく　させてくれます",
+    "translation": "◇绿意盎然的庭园让人心旷神怡。",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0043_0023",
+    "original": "◇まちのとなりには　そだてやがあり　おおくのトレーナーが　かよいます",
+    "translation": "◇城镇旁边设有培育屋，许多训练家经常光顾。",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0043_0024",
+    "original": "◇トレーナーズスクールでは　ポケモンのきそから　まなべます",
+    "translation": "◇在训练家学校可以从基础开始学习宝可梦知识。",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0043_0025",
+    "original": "◇サンヨウシティは　もりにかこまれ　すずやかな　かぜが　かおります",
+    "translation": "◇森林围绕的三曜市，凉风习习。",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0043_0026",
+    "original": "◇げんかんさきにあるかいだんは　ゆきをさけるためにあります",
+    "translation": "◇房门前的楼梯是为了避开积雪而设置的。",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0043_0027",
+    "original": "◇サンヨウレストランは　しょうぶと　しょくじを　たのしめる　スポットです　",
+    "translation": "◇三曜餐厅是享受美食及对战乐趣的好地方。",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0043_0028",
+    "original": "◇シッポウシティは　いしだたみとそうこが　とくちょうです",
+    "translation": "◇七宝市以石板路和仓库为特色。",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0043_0029",
+    "original": "◇はくぶつかんでは　ほねからポケモンについて　けんきゅうしています",
+    "translation": "◇博物馆是通过骨头来研究宝可梦的。",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0043_0030",
+    "original": "◇はくぶつかんでは　たすうのしょもつを　よむことができます",
+    "translation": "◇在博物馆里可以博览群书。",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0043_0031",
+    "original": "◇わかてげいじゅつかが　おおくすみ　そうこをアトリエにしています",
+    "translation": "◇这里住着许多年轻艺术家，他们把仓库用作工作室。",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0043_0032",
+    "original": "◇かんこうきゃくは　そうこがいと　はくぶつかんを　みるために　おとずれます",
+    "translation": "◇观光客们为了一睹仓库街和博物馆的风采而来到本市。",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0043_0033",
+    "original": "◇せんろが　とおっていた　なごりが　いまもみられます",
+    "translation": "◇铁路经过这里的痕迹如今依旧清晰可见。",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0043_0034",
+    "original": "◇げいじゅつに　みせられたひとがあつまる　まちです",
+    "translation": "◇这个城市聚集着众多陶醉于艺术的人。",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0043_0035",
+    "original": "◇はくぶつかんのテーマは　ぶんかとしぜんの　たいひです",
+    "translation": "◇博物馆的主题是文化与自然的对比。",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0043_0036",
+    "original": "◇シッポウシティから　ゆうめいげいじゅつかが　おおくうまれました",
+    "translation": "◇七宝市诞生了很多有名的艺术家。",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0043_0037",
+    "original": "◇かくれためいぶつ　ヒウンアイスが　いま　ブームになっています",
+    "translation": "◇鲜为人知的特产飞云冰淇淋如今掀起了一股热潮。",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0043_0038",
+    "original": "◇ヒウンシティの　ピアからでるふねは　それぞれいきさきが　ちがいます",
+    "translation": "◇从飞云市各个码头出发的船只，目的地各不相同。",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0043_0039",
+    "original": "◇ヒウンジムが　アーティの　しんさくアートによって　うまれかわりました",
+    "translation": "◇飞云道馆在亚堤的艺术新作下焕然一新。",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0043_0040",
+    "original": "◇ちゅうしんの　ふんすいは　ひととひとを　つなぐばしょだと　いわれています",
+    "translation": "◇据说，市中心的喷水池是拉近人与人距离的地方。",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0043_0041",
+    "original": "◇せかいじゅうの　げいじゅつかが　ヒウンシティで　ギャラリーを　ひらいています",
+    "translation": "◇全世界的艺术家纷纷来到飞云市经营画廊。",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0043_0042",
+    "original": "◇ホドモエシティが　おおきくなった　いまでも　ヒウンシティが　イッシュちほういちの　だいとしです",
+    "translation": "◇虽然帆巴市发展迅速，但是现在飞云市仍是合众地区最大的都市。",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0043_0043",
+    "original": "◇さまざまな　くにの　ひとびとがうつりすみ　ヒウンシティは　へんかしつづけます",
+    "translation": "◇各国人们移居此地，飞云市日新月异。",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0043_0044",
+    "original": "◇ヒウンシティには　いろんなくにが　まざった　どくじのぶんかや　たべものがあります",
+    "translation": "◇飞云市有着融合各国特色的独特文化和美食。",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0043_0045",
+    "original": "◇ひとと　ひとの　すれちがいについて　けんきゅうしている　ばしょが　あります",
+    "translation": "◇这里有着研究人与人瞬缘连接的地方。",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0043_0046",
+    "original": "◇ライモンシティには　しげきをもとめて　おおくのトレーナーが　あつまります",
+    "translation": "◇雷文市聚集着众多追求刺激的训练家们。",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0043_0047",
+    "original": "◇あついテニス　はくねつのバスケットボール　ねっきあふれるリトルコート",
+    "translation": "◇激情洋溢的小型球馆，里面有火热的网球以及精彩的篮球。",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0043_0048",
+    "original": "◇あついポケモンしょうぶを　ねんりょうに　バトルサブウェイは　しっそうしつづけています",
+    "translation": "◇火热的宝可梦对战让对战地铁动力十足，全速前进。",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0043_0049",
+    "original": "◇ミュージカルホールでは　ときおり　ポケモンのスカウトが　あるそうです",
+    "translation": "◇音乐剧会馆时常有宝可梦星探出没。",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0043_0050",
+    "original": "◇スタープレイヤーあつまるスタジアム　れんしゅうする　せんしゅとポケモンしょうぶ",
+    "translation": "◇在明星选手聚集的大竞技场，可以和正在训练的运动员们进行宝可梦对战。",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0043_0051",
+    "original": "◇めいぶつの　ジェットコースターは　おどろきのばしょで　はしっています",
+    "translation": "◇有名的过山车在意想不到的地方飞奔着。",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_common_0043_0052",
+    "original": "◇キラキラけしき　ワクワクたかさ　ドキドキであいの　あいのりかんらんしゃ",
+    "translation": "◇一同乘坐摩天轮，欣赏绚丽的风景，感受高空的刺激与心动的邂逅。",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_common_0043_0053",
+    "original": "◇ギアステーションから　カナワタウンへ　いくことができます",
+    "translation": "◇从齿轮站可以到金轮镇。",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_common_0043_0054",
+    "original": "◇なんどでも　きたくなる　ごらくのまち　ライモンシティへようこそ",
+    "translation": "◇欢迎来到让人总想再来的娱乐城市——雷文市。",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_common_0043_0055",
+    "original": "◇ホドモエシティは　みずべにりんせつする　みなとまちです",
+    "translation": "◇帆巴市是一座邻近海边的港口城市。",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_common_0043_0056",
+    "original": "◇むかしは　すいじょうからの　かぜをうける　はんせんが　はしっていました",
+    "translation": "◇从前，海面上有许多乘风破浪的帆船在航行。",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_common_0043_0057",
+    "original": "◇ホドモエは　かもつとりひきと　ぎょぎょうで　はってんしたまちです",
+    "translation": "◇帆巴市是一个依靠货物贸易和渔业发展起来的城市。",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_common_0043_0058",
+    "original": "◇マーケットは　せかいからあつまったしなもので　にぎわっています",
+    "translation": "◇集市里汇聚了来自世界各地的商品，十分热闹繁华。",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_common_0043_0059",
+    "original": "◇まちのイメージカラーは　オレンジから　エメラルドにかわりました",
+    "translation": "◇城市的主色调由橘黄色变成了翠绿色。",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_common_0043_0060",
+    "original": "◇そらにそびえる　リザードンばしは　ぜっけいです",
+    "translation": "◇高耸在空中的喷火龙桥，堪称绝景。",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_common_0043_0061",
+    "original": "◇ジムリーダー　ヤーコンは　いつまでもほりつづける　おとこです",
+    "translation": "◇道馆馆主菊老大是个无时无刻都在挖掘的男人。",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_common_0043_0062",
+    "original": "◇ポケモンワールドトーナメントかんせんを　みんな　たのしみにしています",
+    "translation": "◇大家都期待着观看宝可梦世界锦标赛。",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_common_0043_0063",
+    "original": "◇みつぼしホテルが　せかいじゅうから　おこしいただく　ひとびとを　おむかえします",
+    "translation": "◇三星级宾馆恭候世界各地人们光临此地。",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_common_0043_0064",
+    "original": "",
+    "translation": "",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_common_0043_0065",
+    "original": "",
+    "translation": "",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_common_0043_0066",
+    "original": "",
+    "translation": "",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_common_0043_0067",
+    "original": "",
+    "translation": "",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_common_0043_0068",
+    "original": "",
+    "translation": "",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_common_0043_0069",
+    "original": "",
+    "translation": "",
+    "index": 69
+  },
+  {
+    "key": "B2W2_messages_common_0043_0070",
+    "original": "",
+    "translation": "",
+    "index": 70
+  },
+  {
+    "key": "B2W2_messages_common_0043_0071",
+    "original": "",
+    "translation": "",
+    "index": 71
+  },
+  {
+    "key": "B2W2_messages_common_0043_0072",
+    "original": "",
+    "translation": "",
+    "index": 72
+  },
+  {
+    "key": "B2W2_messages_common_0043_0073",
+    "original": "",
+    "translation": "",
+    "index": 73
+  },
+  {
+    "key": "B2W2_messages_common_0043_0074",
+    "original": "",
+    "translation": "",
+    "index": 74
+  },
+  {
+    "key": "B2W2_messages_common_0043_0075",
+    "original": "",
+    "translation": "",
+    "index": 75
+  },
+  {
+    "key": "B2W2_messages_common_0043_0076",
+    "original": "",
+    "translation": "",
+    "index": 76
+  },
+  {
+    "key": "B2W2_messages_common_0043_0077",
+    "original": "",
+    "translation": "",
+    "index": 77
+  },
+  {
+    "key": "B2W2_messages_common_0043_0078",
+    "original": "",
+    "translation": "",
+    "index": 78
+  },
+  {
+    "key": "B2W2_messages_common_0043_0079",
+    "original": "",
+    "translation": "",
+    "index": 79
+  },
+  {
+    "key": "B2W2_messages_common_0043_0080",
+    "original": "",
+    "translation": "",
+    "index": 80
+  },
+  {
+    "key": "B2W2_messages_common_0043_0081",
+    "original": "",
+    "translation": "",
+    "index": 81
+  },
+  {
+    "key": "B2W2_messages_common_0043_0082",
+    "original": "◇ビルのそうしょくは　１００ねんかけて　しょくにんたちのてで　つくられています",
+    "translation": "◇大楼的装饰由工匠们耗时１００年亲手打造而成。",
+    "index": 82
+  },
+  {
+    "key": "B2W2_messages_common_0043_0083",
+    "original": "◇ソウリュウシティのれきしは　せかいいちふるいと　いわれています",
+    "translation": "◇据说，双龙市是世界上历史最悠久的城市。",
+    "index": 83
+  },
+  {
+    "key": "B2W2_messages_common_0043_0084",
+    "original": "◇ソウリュウシティでは　むかしのぎじゅつを　いまでも　やくだてています",
+    "translation": "◇过去的技术如今仍然在双龙市得到活用。",
+    "index": 84
+  },
+  {
+    "key": "B2W2_messages_common_0043_0085",
+    "original": "◇まちからは　まいとし　こうこがくしゃが　おおく　たんじょうします",
+    "translation": "◇这座城市每年都会诞生很多考古学家。",
+    "index": 85
+  },
+  {
+    "key": "B2W2_messages_common_0043_0086",
+    "original": "◇まちでは　なんびゃくねんという　れきしを　もつ　おんがくを　きくことができます",
+    "translation": "◇在这座城市可以听到流传数百年的音乐。",
+    "index": 86
+  },
+  {
+    "key": "B2W2_messages_common_0043_0087",
+    "original": "◇ビルのそうしょくは　１００ねんかけて　しょくにんたちのてで　つくられています",
+    "translation": "◇大楼的装饰由工匠们耗时１００年亲手打造而成。",
+    "index": 87
+  },
+  {
+    "key": "B2W2_messages_common_0043_0088",
+    "original": "◇ソウリュウシティのれきしは　せかいいちふるいと　いわれています",
+    "translation": "◇据说，双龙市是世界上历史最悠久的城市。",
+    "index": 88
+  },
+  {
+    "key": "B2W2_messages_common_0043_0089",
+    "original": "◇ソウリュウシティでは　むかしのぎじゅつを　いまでも　やくだてています",
+    "translation": "◇过去的技术如今仍然在双龙市得到活用。",
+    "index": 89
+  },
+  {
+    "key": "B2W2_messages_common_0043_0090",
+    "original": "◇まちからは　まいとし　こうこがくしゃが　おおく　たんじょうします",
+    "translation": "◇这座城市每年都会诞生很多考古学家。",
+    "index": 90
+  },
+  {
+    "key": "B2W2_messages_common_0043_0091",
+    "original": "◇まちのビルは　ポケモンが　１００ぴきのっても　くずれないと　いわれています",
+    "translation": "◇据说，这座城市的大楼即使承载１００只宝可梦也不会倒塌。",
+    "index": 91
+  },
+  {
+    "key": "B2W2_messages_common_0043_0092",
+    "original": "◇ソウリュウシティでは　さいしんのモンスターボールが　かいはつされています",
+    "translation": "◇双龙市正在开发最新的精灵球。",
+    "index": 92
+  },
+  {
+    "key": "B2W2_messages_common_0043_0093",
+    "original": "◇まちのビルは　さいしんの　ざいりょうで　たてられています",
+    "translation": "◇这座城市的大楼是由最新的材料建造而成的。",
+    "index": 93
+  },
+  {
+    "key": "B2W2_messages_common_0043_0094",
+    "original": "◇ソウリュウシティの　セキュリティは　あんぜんなことで　ゆうめいです",
+    "translation": "◇双龙市的安保系统以安全可靠而闻名。",
+    "index": 94
+  },
+  {
+    "key": "B2W2_messages_common_0043_0095",
+    "original": "◇ネットワークをつかった　とてもべんりな　せいかつが　できます",
+    "translation": "◇使用网络可以让生活更便利。",
+    "index": 95
+  },
+  {
+    "key": "B2W2_messages_common_0043_0096",
+    "original": "◇まちのビルは　ポケモンが　１００ぴきのっても　くずれないと　いわれています",
+    "translation": "◇据说，这座城市的大楼即使承载１００只宝可梦也不会倒塌。",
+    "index": 96
+  },
+  {
+    "key": "B2W2_messages_common_0043_0097",
+    "original": "◇ソウリュウシティでは　さいしんのモンスターボールが　かいはつされています",
+    "translation": "◇双龙市正在开发最新的精灵球。",
+    "index": 97
+  },
+  {
+    "key": "B2W2_messages_common_0043_0098",
+    "original": "◇まちのビルは　さいしんの　ざいりょうで　たてられています",
+    "translation": "◇这座城市的大楼是由最新的材料建造而成的。",
+    "index": 98
+  },
+  {
+    "key": "B2W2_messages_common_0043_0099",
+    "original": "◇ソウリュウシティの　セキュリティは　あんぜんなことで　ゆうめいです",
+    "translation": "◇双龙市的安保系统以安全可靠而闻名。",
+    "index": 99
+  },
+  {
+    "key": "B2W2_messages_common_0043_0100",
+    "original": "◇カゴメタウンは　じかんにおおざっぱなため　みんかには　とけいが　おいてありません",
+    "translation": "◇笼目镇的人们不太在意时间，所以居民家中都没有时钟。",
+    "index": 100
+  },
+  {
+    "key": "B2W2_messages_common_0043_0101",
+    "original": "◇カゴメタウンの　ひとびとは　ひがしずむとともに　しごとをおえます",
+    "translation": "◇笼目镇的人们在日落时结束工作。",
+    "index": 101
+  },
+  {
+    "key": "B2W2_messages_common_0043_0102",
+    "original": "◇きょだいな　はしのうえから　まちぜんたいを　みおろせます",
+    "translation": "◇站在巨大的桥上可以俯看小镇全景。",
+    "index": 102
+  },
+  {
+    "key": "B2W2_messages_common_0043_0103",
+    "original": "◇まちからみえる　もりでは　なぞのポケモンの　もくげきじょうほうがあります",
+    "translation": "◇据目击情报，小镇旁边的森林有神秘宝可梦出没。",
+    "index": 103
+  },
+  {
+    "key": "B2W2_messages_common_0043_0104",
+    "original": "◇カゴメタウンの　どうろも　たてものも　すべて　いしで　できています",
+    "translation": "◇笼目镇的道路和房屋都是由石材建造的。",
+    "index": 104
+  },
+  {
+    "key": "B2W2_messages_common_0043_0105",
+    "original": "◇カゴメタウンでは　ひるをすぎてから　まちが　かっぱつになります",
+    "translation": "◇过了中午，笼目镇就会热闹起来。",
+    "index": 105
+  },
+  {
+    "key": "B2W2_messages_common_0043_0106",
+    "original": "◇はれのひには　にっこうよくをするひとが　おおくみられます",
+    "translation": "◇很多人在晴天晒日光浴。",
+    "index": 106
+  },
+  {
+    "key": "B2W2_messages_common_0043_0107",
+    "original": "◇カゴメタウンは　じかんにおおざっぱなため　みんかには　とけいが　おいてありません",
+    "translation": "◇笼目镇的人们不太在意时间，所以居民家中都没有时钟。",
+    "index": 107
+  },
+  {
+    "key": "B2W2_messages_common_0043_0108",
+    "original": "◇カゴメタウンの　ひとびとは　ひがしずむとともに　しごとをおえます",
+    "translation": "◇笼目镇的人们在日落时结束工作。",
+    "index": 108
+  },
+  {
+    "key": "B2W2_messages_common_0043_0109",
+    "original": "◇はまべのすなは　とてもこまかく　あしあとがハッキリと　のこります",
+    "translation": "◇沙滩的沙十分细腻，可以留下清晰的脚印。",
+    "index": 109
+  },
+  {
+    "key": "B2W2_messages_common_0043_0110",
+    "original": "◇サザナミタウンに　べっそうをもつことは　あこがれとされています",
+    "translation": "◇人们都向往可以在涟漪镇拥有一栋别墅。",
+    "index": 110
+  },
+  {
+    "key": "B2W2_messages_common_0043_0111",
+    "original": "◇サザナミタウンの　なみのおとの　うつくしさは　たからものであると　いわれています",
+    "translation": "◇涟漪镇美妙的海浪声被人们誉为宝物。",
+    "index": 111
+  },
+  {
+    "key": "B2W2_messages_common_0043_0112",
+    "original": "◇なつには　すきとおるうみに　およぎにくる　かんこうきゃくがいます",
+    "translation": "◇夏天很多游人来到这里，在清澈的海水里游泳。",
+    "index": 112
+  },
+  {
+    "key": "B2W2_messages_common_0043_0113",
+    "original": "◇おおきながけが　サザナミタウンぜんたいを　きわだたせています",
+    "translation": "◇高大的山崖衬托得整个涟漪镇格外醒目。",
+    "index": 113
+  },
+  {
+    "key": "B2W2_messages_common_0043_0114",
+    "original": "◇なみはつねに　おだやかなため　うみといえは　とてもちかいです",
+    "translation": "◇由于海浪十分平静，居民的家离海很近。",
+    "index": 114
+  },
+  {
+    "key": "B2W2_messages_common_0043_0115",
+    "original": "◇マリンチューブは　サザナミタウンと　セイガイハシティを　むすぶ　しんめいしょです",
+    "translation": "◇海洋隧道是连接涟漪镇与青海波市的新景点。",
+    "index": 115
+  },
+  {
+    "key": "B2W2_messages_common_0043_0116",
+    "original": "◇サザナミわんで　おおむかしの　かいていいせきが　みつかりました",
+    "translation": "◇在涟漪湾发现了古老的海底遗迹。",
+    "index": 116
+  },
+  {
+    "key": "B2W2_messages_common_0043_0117",
+    "original": "◇はまべのすなは　とてもこまかく　あしあとがハッキリと　のこります",
+    "translation": "◇沙滩的沙十分细腻，可以留下清晰的脚印。",
+    "index": 117
+  },
+  {
+    "key": "B2W2_messages_common_0043_0118",
+    "original": "◇ホワイトフォレストは　しぜんが　おおくみられるまちです",
+    "translation": "◇白森林是个到处都可以看到自然景观的城市。",
+    "index": 118
+  },
+  {
+    "key": "B2W2_messages_common_0043_0119",
+    "original": "◇まちのひとは　しぜんをあいし　しぜんとともにせいかつしています",
+    "translation": "◇这里的人们热爱自然，生活在自然之中。",
+    "index": 119
+  },
+  {
+    "key": "B2W2_messages_common_0043_0120",
+    "original": "◇しろのじゅどうに　おおくの　トレーナーが　いどんでいます",
+    "translation": "◇许多训练家前来挑战白色树洞。",
+    "index": 120
+  },
+  {
+    "key": "B2W2_messages_common_0043_0121",
+    "original": "◇しぜんにひかれた　ブリーダーが　おおくあつまっています",
+    "translation": "◇许多培育家被自然吸引聚集于此。",
+    "index": 121
+  },
+  {
+    "key": "B2W2_messages_common_0043_0122",
+    "original": "◇ゆたかなしぜんのおかげで　こころいやされる　ばしょとして　にんきです",
+    "translation": "◇丰富的自然能够治愈人心，因此这里很受欢迎。",
+    "index": 122
+  },
+  {
+    "key": "B2W2_messages_common_0043_0123",
+    "original": "◇ポケモンの　おとしものがあり　しぜんのめぐみとされています",
+    "translation": "◇宝可梦的掉落物品被视为自然的恩惠。",
+    "index": 123
+  },
+  {
+    "key": "B2W2_messages_common_0043_0124",
+    "original": "◇しろのじゅどうが　たんじょうして　トレーナーがおおくつどっています",
+    "translation": "◇自从有了白色树洞就吸引来了众多的训练家。",
+    "index": 124
+  },
+  {
+    "key": "B2W2_messages_common_0043_0125",
+    "original": "◇ホワイトフォレストは　しぜんが　おおくみられるまちです",
+    "translation": "◇白森林是个到处都可以看到自然景观的城市。",
+    "index": 125
+  },
+  {
+    "key": "B2W2_messages_common_0043_0126",
+    "original": "◇まちのひとは　しぜんをあいし　しぜんとともにせいかつしています",
+    "translation": "◇这里的人们热爱自然，生活在自然之中。",
+    "index": 126
+  },
+  {
+    "key": "B2W2_messages_common_0043_0127",
+    "original": "◇ブラックシティは　ビルがならぶ　ぶんめいのまちです",
+    "translation": "◇黑色市是高楼耸立的文明之城。",
+    "index": 127
+  },
+  {
+    "key": "B2W2_messages_common_0043_0128",
+    "original": "◇イッシュで　いちばん　はったつしたまちを　めざしています",
+    "translation": "◇目标是成为合众地区最发达的城市。",
+    "index": 128
+  },
+  {
+    "key": "B2W2_messages_common_0043_0129",
+    "original": "◇くろのまてんろうに　おおくの　トレーナーが　いどんでいます",
+    "translation": "◇许多训练家前来挑战黑色摩天楼。",
+    "index": 129
+  },
+  {
+    "key": "B2W2_messages_common_0043_0130",
+    "original": "◇きょうそういしきのたかいトレーナーが　おおくすんでいます",
+    "translation": "◇这里住着很多竞争意识极其强烈的训练家们。",
+    "index": 130
+  },
+  {
+    "key": "B2W2_messages_common_0043_0131",
+    "original": "◇まちのマーケットでは　ちょっとした　ほりだしものを　うっています",
+    "translation": "◇城市的集市里会出售一些物美价廉的好东西。",
+    "index": 131
+  },
+  {
+    "key": "B2W2_messages_common_0043_0132",
+    "original": "◇あつまったひとが　りゅうつうをかえ　しなものがかわります",
+    "translation": "◇聚集而来的人们会改变商品流通，使出售的商品随之变化。",
+    "index": 132
+  },
+  {
+    "key": "B2W2_messages_common_0043_0133",
+    "original": "◇くろのまてんろうが　たんじょうして　トレーナーがおおくつどっています",
+    "translation": "◇自从有了黑色摩天楼就吸引来了众多的训练家。",
+    "index": 133
+  },
+  {
+    "key": "B2W2_messages_common_0043_0134",
+    "original": "◇ブラックシティは　ビルがならぶ　ぶんめいのまちです",
+    "translation": "◇黑色市是高楼耸立的文明之城。",
+    "index": 134
+  },
+  {
+    "key": "B2W2_messages_common_0043_0135",
+    "original": "◇イッシュで　いちばん　はったつしたまちを　めざしています",
+    "translation": "◇目标是成为合众地区最发达的城市。",
+    "index": 135
+  },
+  {
+    "key": "B2W2_messages_common_0043_0136",
+    "original": "◇いせきめあての　りょこうしゃがおおい　かんこうスポットです",
+    "translation": "◇这个观光点吸引了众多为遗迹而来的旅行者。",
+    "index": 136
+  },
+  {
+    "key": "B2W2_messages_common_0043_0137",
+    "original": "◇さばくは　ひろく　かこくです　じゅんびをととのえて　おこしください",
+    "translation": "◇沙漠广阔，环境严酷，请做好准备再来。",
+    "index": 137
+  },
+  {
+    "key": "B2W2_messages_common_0043_0138",
+    "original": "◇さばくぜんたいに　ふきわたる　すなあらしに　ごちゅういください",
+    "translation": "◇请小心席卷整个沙漠的沙暴。",
+    "index": 138
+  },
+  {
+    "key": "B2W2_messages_common_0043_0139",
+    "original": "◇いせきが　たてられたじきについて　げんざいちょうさされています",
+    "translation": "◇目前正在调查这处遗迹的建造年代。",
+    "index": 139
+  },
+  {
+    "key": "B2W2_messages_common_0043_0140",
+    "original": "◇こだいのくにが　なぜほろびたのかは　なぞです",
+    "translation": "◇古代之国为何会灭亡仍是个谜。",
+    "index": 140
+  },
+  {
+    "key": "B2W2_messages_common_0043_0141",
+    "original": "◇こだいのしろないぶでは　げんざいもすなが　ながれおちています",
+    "translation": "◇古代城内部至今仍有沙子不断流落。",
+    "index": 141
+  },
+  {
+    "key": "B2W2_messages_common_0043_0142",
+    "original": "◇いせきめあての　りょこうしゃがおおい　かんこうスポットです",
+    "translation": "◇这个观光点吸引了众多为遗迹而来的旅行者。",
+    "index": 142
+  },
+  {
+    "key": "B2W2_messages_common_0043_0143",
+    "original": "◇さばくは　ひろく　かこくです　じゅんびをととのえて　おこしください",
+    "translation": "◇沙漠广阔，环境严酷，请做好准备再来。",
+    "index": 143
+  },
+  {
+    "key": "B2W2_messages_common_0043_0144",
+    "original": "◇さばくぜんたいに　ふきわたる　すなあらしに　ごちゅういください",
+    "translation": "◇请小心席卷整个沙漠的沙暴。",
+    "index": 144
+  },
+  {
+    "key": "B2W2_messages_common_0043_0145",
+    "original": "",
+    "translation": "",
+    "index": 145
+  },
+  {
+    "key": "B2W2_messages_common_0043_0146",
+    "original": "",
+    "translation": "",
+    "index": 146
+  },
+  {
+    "key": "B2W2_messages_common_0043_0147",
+    "original": "",
+    "translation": "",
+    "index": 147
+  },
+  {
+    "key": "B2W2_messages_common_0043_0148",
+    "original": "",
+    "translation": "",
+    "index": 148
+  },
+  {
+    "key": "B2W2_messages_common_0043_0149",
+    "original": "",
+    "translation": "",
+    "index": 149
+  },
+  {
+    "key": "B2W2_messages_common_0043_0150",
+    "original": "",
+    "translation": "",
+    "index": 150
+  },
+  {
+    "key": "B2W2_messages_common_0043_0151",
+    "original": "",
+    "translation": "",
+    "index": 151
+  },
+  {
+    "key": "B2W2_messages_common_0043_0152",
+    "original": "",
+    "translation": "",
+    "index": 152
+  },
+  {
+    "key": "B2W2_messages_common_0043_0153",
+    "original": "",
+    "translation": "",
+    "index": 153
+  },
+  {
+    "key": "B2W2_messages_common_0043_0154",
+    "original": "",
+    "translation": "",
+    "index": 154
+  },
+  {
+    "key": "B2W2_messages_common_0043_0155",
+    "original": "",
+    "translation": "",
+    "index": 155
+  },
+  {
+    "key": "B2W2_messages_common_0043_0156",
+    "original": "",
+    "translation": "",
+    "index": 156
+  },
+  {
+    "key": "B2W2_messages_common_0043_0157",
+    "original": "",
+    "translation": "",
+    "index": 157
+  },
+  {
+    "key": "B2W2_messages_common_0043_0158",
+    "original": "",
+    "translation": "",
+    "index": 158
+  },
+  {
+    "key": "B2W2_messages_common_0043_0159",
+    "original": "",
+    "translation": "",
+    "index": 159
+  },
+  {
+    "key": "B2W2_messages_common_0043_0160",
+    "original": "",
+    "translation": "",
+    "index": 160
+  },
+  {
+    "key": "B2W2_messages_common_0043_0161",
+    "original": "",
+    "translation": "",
+    "index": 161
+  },
+  {
+    "key": "B2W2_messages_common_0043_0162",
+    "original": "",
+    "translation": "",
+    "index": 162
+  },
+  {
+    "key": "B2W2_messages_common_0043_0163",
+    "original": "",
+    "translation": "",
+    "index": 163
+  },
+  {
+    "key": "B2W2_messages_common_0043_0164",
+    "original": "",
+    "translation": "",
+    "index": 164
+  },
+  {
+    "key": "B2W2_messages_common_0043_0165",
+    "original": "",
+    "translation": "",
+    "index": 165
+  },
+  {
+    "key": "B2W2_messages_common_0043_0166",
+    "original": "",
+    "translation": "",
+    "index": 166
+  },
+  {
+    "key": "B2W2_messages_common_0043_0167",
+    "original": "",
+    "translation": "",
+    "index": 167
+  },
+  {
+    "key": "B2W2_messages_common_0043_0168",
+    "original": "",
+    "translation": "",
+    "index": 168
+  },
+  {
+    "key": "B2W2_messages_common_0043_0169",
+    "original": "",
+    "translation": "",
+    "index": 169
+  },
+  {
+    "key": "B2W2_messages_common_0043_0170",
+    "original": "",
+    "translation": "",
+    "index": 170
+  },
+  {
+    "key": "B2W2_messages_common_0043_0171",
+    "original": "",
+    "translation": "",
+    "index": 171
+  },
+  {
+    "key": "B2W2_messages_common_0043_0172",
+    "original": "",
+    "translation": "",
+    "index": 172
+  },
+  {
+    "key": "B2W2_messages_common_0043_0173",
+    "original": "",
+    "translation": "",
+    "index": 173
+  },
+  {
+    "key": "B2W2_messages_common_0043_0174",
+    "original": "",
+    "translation": "",
+    "index": 174
+  },
+  {
+    "key": "B2W2_messages_common_0043_0175",
+    "original": "",
+    "translation": "",
+    "index": 175
+  },
+  {
+    "key": "B2W2_messages_common_0043_0176",
+    "original": "",
+    "translation": "",
+    "index": 176
+  },
+  {
+    "key": "B2W2_messages_common_0043_0177",
+    "original": "",
+    "translation": "",
+    "index": 177
+  },
+  {
+    "key": "B2W2_messages_common_0043_0178",
+    "original": "",
+    "translation": "",
+    "index": 178
+  },
+  {
+    "key": "B2W2_messages_common_0043_0179",
+    "original": "",
+    "translation": "",
+    "index": 179
+  },
+  {
+    "key": "B2W2_messages_common_0043_0180",
+    "original": "",
+    "translation": "",
+    "index": 180
+  },
+  {
+    "key": "B2W2_messages_common_0043_0181",
+    "original": "はれ",
+    "translation": "晴天",
+    "index": 181
+  },
+  {
+    "key": "B2W2_messages_common_0043_0182",
+    "original": "ゆき",
+    "translation": "下雪",
+    "index": 182
+  },
+  {
+    "key": "B2W2_messages_common_0043_0183",
+    "original": "あめ",
+    "translation": "下雨",
+    "index": 183
+  },
+  {
+    "key": "B2W2_messages_common_0043_0184",
+    "original": "すなあらし",
+    "translation": "沙暴",
+    "index": 184
+  },
+  {
+    "key": "B2W2_messages_common_0043_0185",
+    "original": "すなあらし",
+    "translation": "沙暴",
+    "index": 185
+  },
+  {
+    "key": "B2W2_messages_common_0043_0186",
+    "original": "ふぶき",
+    "translation": "暴风雪",
+    "index": 186
+  },
+  {
+    "key": "B2W2_messages_common_0043_0187",
+    "original": "あられ",
+    "translation": "冰雹",
+    "index": 187
+  },
+  {
+    "key": "B2W2_messages_common_0043_0188",
+    "original": "きり",
+    "translation": "起雾",
+    "index": 188
+  },
+  {
+    "key": "B2W2_messages_common_0043_0189",
+    "original": "ひじょうにめずらしい　ダイヤモンドダストが　はっせい！！",
+    "translation": "出现了非常罕见的冰晶！！",
+    "index": 189
+  },
+  {
+    "key": "B2W2_messages_common_0043_0190",
+    "original": "ひじょうにつよい　らいうが　はっせい！！",
+    "translation": "出现了强烈的雷雨！！",
+    "index": 190
+  },
+  {
+    "key": "B2W2_messages_common_0043_0191",
+    "original": "ひじょうにつよい　おおあらしが　はっせい！！",
+    "translation": "出现了强烈的大风暴！！",
+    "index": 191
+  },
+  {
+    "key": "B2W2_messages_common_0043_0192",
+    "original": "[0105,0000]:[013E,0001]",
+    "translation": "[0105,0000]：[013E,0001]",
+    "index": 192
+  },
+  {
+    "key": "B2W2_messages_common_0043_0193",
+    "original": "[0100,0000]",
+    "translation": "[0100,0000]",
+    "index": 193
+  },
+  {
+    "key": "B2W2_messages_common_0043_0194",
+    "original": "[0100,0000]　　[0100,0001]",
+    "translation": "[0100,0000]　　[0100,0001]",
+    "index": 194
+  },
+  {
+    "key": "B2W2_messages_common_0043_0195",
+    "original": "[0100,0000]　　[0100,0001]　　[0100,0002]",
+    "translation": "[0100,0000]　　[0100,0001]　　[0100,0002]",
+    "index": 195
+  },
+  {
+    "key": "B2W2_messages_common_0043_0196",
+    "original": "[0100,0000]　　[0100,0001]　　[0100,0002]　　[0100,0003]",
+    "translation": "[0100,0000]　　[0100,0001]　　[0100,0002]　　[0100,0003]",
+    "index": 196
+  },
+  {
+    "key": "B2W2_messages_common_0043_0197",
+    "original": "◆[0105,0000]で　ポケモンが　たいりょうはっせい！！",
+    "translation": "◆在[0105,0000]出现大量宝可梦！！",
+    "index": 197
+  },
+  {
+    "key": "B2W2_messages_common_0043_0198",
+    "original": "",
+    "translation": "",
+    "index": 198
+  },
+  {
+    "key": "B2W2_messages_common_0043_0199",
+    "original": "",
+    "translation": "",
+    "index": 199
+  },
+  {
+    "key": "B2W2_messages_common_0043_0200",
+    "original": "",
+    "translation": "",
+    "index": 200
+  },
+  {
+    "key": "B2W2_messages_common_0043_0201",
+    "original": "",
+    "translation": "",
+    "index": 201
+  },
+  {
+    "key": "B2W2_messages_common_0043_0202",
+    "original": "",
+    "translation": "",
+    "index": 202
+  },
+  {
+    "key": "B2W2_messages_common_0043_0203",
+    "original": "",
+    "translation": "",
+    "index": 203
+  },
+  {
+    "key": "B2W2_messages_common_0043_0204",
+    "original": "",
+    "translation": "",
+    "index": 204
+  },
+  {
+    "key": "B2W2_messages_common_0043_0205",
+    "original": "◆でんどういり　おめでとう！　トレーナー　[0100,0006]は　[0101,0000]とともに　しょうりをおさめた！",
+    "translation": "◆恭喜登入名人堂！训练家[0100,0006]和[0101,0000]一起获得了胜利！",
+    "index": 205
+  },
+  {
+    "key": "B2W2_messages_common_0043_0206",
+    "original": "◆でんどういり　おめでとう！　トレーナー　[0100,0006]は　[0101,0000]　[0101,0001]とともに　しょうりをおさめた！",
+    "translation": "◆恭喜登入名人堂！训练家[0100,0006]与[0101,0000]和[0101,0001]一起获得了胜利！",
+    "index": 206
+  },
+  {
+    "key": "B2W2_messages_common_0043_0207",
+    "original": "◆でんどういり　おめでとう！　トレーナー　[0100,0006]は　[0101,0000]　[0101,0001]　[0101,0002]とともに　しょうりをおさめた！",
+    "translation": "◆恭喜登入名人堂！训练家[0100,0006]与[0101,0000]、[0101,0001]和[0101,0002]一起获得了胜利！",
+    "index": 207
+  },
+  {
+    "key": "B2W2_messages_common_0043_0208",
+    "original": "◆でんどういり　おめでとう！　トレーナー　[0100,0006]は　[0101,0000]　[0101,0001]　[0101,0002]　[0101,0003]とともに　しょうりをおさめた！",
+    "translation": "◆恭喜登入名人堂！训练家[0100,0006]与[0101,0000]、[0101,0001]、[0101,0002]和[0101,0003]一起获得了胜利！",
+    "index": 208
+  },
+  {
+    "key": "B2W2_messages_common_0043_0209",
+    "original": "◆でんどういり　おめでとう！　トレーナー　[0100,0006]は　[0101,0000]　[0101,0001]　[0101,0002]　[0101,0003]　[0101,0004]とともに　しょうりをおさめた！",
+    "translation": "◆恭喜登入名人堂！训练家[0100,0006]和[0101,0000]、[0101,0001]、[0101,0002]、[0101,0003]和[0101,0004]一起获得了胜利！",
+    "index": 209
+  },
+  {
+    "key": "B2W2_messages_common_0043_0210",
+    "original": "◆でんどういり　おめでとう！　トレーナー　[0100,0006]は　[0101,0000]　[0101,0001]　[0101,0002]　[0101,0003]　[0101,0004]　[0101,0005]とともに　しょうりをおさめた！",
+    "translation": "◆恭喜登入名人堂！训练家[0100,0006]与[0101,0000]、[0101,0001]、[0101,0002]、[0101,0003]、[0101,0004]和[0101,0005]一起获得了胜利！",
+    "index": 210
+  },
+  {
+    "key": "B2W2_messages_common_0043_0211",
+    "original": "◇ヒオウギシティしゅっしんの　トレーナーが　セイガイハジムリーダー　シズイにしょうり！！",
+    "translation": "◇来自桧扇市的训练家战胜了青海波道馆的馆主西子伊！",
+    "index": 211
+  },
+  {
+    "key": "B2W2_messages_common_0043_0212",
+    "original": "◇みはらしだいから　いちぼうできる　うつくしくつらなる　やまは　ひっけんです",
+    "translation": "◇从观景台能一览连绵群山的美景，绝对值得一看。",
+    "index": 212
+  },
+  {
+    "key": "B2W2_messages_common_0043_0213",
+    "original": "◇ヒオウギの　トレーナーズスクールは　あたたかみのある　がっこうです",
+    "translation": "◇桧扇市的训练家学校很温馨。",
+    "index": 213
+  },
+  {
+    "key": "B2W2_messages_common_0043_0214",
+    "original": "◇はなばなが　さきみだれる　ヒオウギシティは　あまい　かおりに　つつまれています",
+    "translation": "◇百花绽放的桧扇市，弥漫着迷人的香气。",
+    "index": 214
+  },
+  {
+    "key": "B2W2_messages_common_0043_0215",
+    "original": "◇１９ばんどうろを　ぬけると　とけいだいが　ゆうめいな　サンギタウンがあります",
+    "translation": "◇穿过１９号道路就可以到达拥有著名钟楼的算木镇。",
+    "index": 215
+  },
+  {
+    "key": "B2W2_messages_common_0043_0216",
+    "original": "◇やまのふもとに　ひろがる　ヒオウギシティは　なつでも　すずしく　かいてきです",
+    "translation": "◇地处山麓的桧扇市，夏季凉爽宜人。",
+    "index": 216
+  },
+  {
+    "key": "B2W2_messages_common_0043_0217",
+    "original": "◇サンギタウンには　こどもたちに　ポケモンのすばらしさを　おしえる　てらこやが　あります",
+    "translation": "◇算木镇有一所让孩子们了解宝可梦魅力的私塾。",
+    "index": 217
+  },
+  {
+    "key": "B2W2_messages_common_0043_0218",
+    "original": "◇１９ばんどうろは　きりたった　がけが　とくちょうてきです",
+    "translation": "◇１９号道路的特征在于陡峭的悬崖。",
+    "index": 218
+  },
+  {
+    "key": "B2W2_messages_common_0043_0219",
+    "original": "◇サンギタウンのさきには　おおきな　ぼくじょうがあり　いろいろなポケモンがいます",
+    "translation": "◇算木镇前方有一座大牧场，里面生活着各种各样的宝可梦。",
+    "index": 219
+  },
+  {
+    "key": "B2W2_messages_common_0043_0220",
+    "original": "◇やまにかこまれているため　ヒオウギはとかいでありながら　のどかなふんいきです",
+    "translation": "◇群山环绕的桧扇市是个悠闲的都市。",
+    "index": 220
+  },
+  {
+    "key": "B2W2_messages_common_0043_0221",
+    "original": "◇タチワキジムは　わかての　とうりゅうもんとしても　ゆうめいなライブハウスです",
+    "translation": "◇立涌道馆也是一处以让新人崭露头角而闻名的现场演出场所。",
+    "index": 221
+  },
+  {
+    "key": "B2W2_messages_common_0043_0222",
+    "original": "◇コンビナートでは　いつでも　はたらくポケモン　トレーナーを　だいぼしゅうです",
+    "translation": "◇立涌联合工业区随时欢迎愿意工作的宝可梦和训练家。",
+    "index": 222
+  },
+  {
+    "key": "B2W2_messages_common_0043_0223",
+    "original": "◇ポケウッドでは　あらゆるえいがを　さつえいするため　スターをもとめています",
+    "translation": "◇宝可梦好莱坞正在招募明星，拍摄各种各样的电影。",
+    "index": 223
+  },
+  {
+    "key": "B2W2_messages_common_0043_0224",
+    "original": "◇タチワキシティから　ヒウンシティいきの　ていきせんが　しゅっこうしています",
+    "translation": "◇立涌市有定期开往飞云市的轮船。",
+    "index": 224
+  },
+  {
+    "key": "B2W2_messages_common_0043_0225",
+    "original": "◇いきかう　ふねは　タチワキシティにすむ　ひとびとの　じゅうような　こうつうしゅだんです",
+    "translation": "◇往来的轮船是立涌市居民们的重要交通工具。",
+    "index": 225
+  },
+  {
+    "key": "B2W2_messages_common_0043_0226",
+    "original": "◇タチワキシティは　こうじょうで　はたらく　ひとびとを　ちゅうしんに　はってんしました",
+    "translation": "◇立涌市以在工厂工作的人们为中心发展起来。",
+    "index": 226
+  },
+  {
+    "key": "B2W2_messages_common_0043_0227",
+    "original": "◇コンビナートで　はたらく　ひとびとは　しごとの　あいまに　ポケモンしょうぶを　たのしんでいます",
+    "translation": "◇在立涌联合工业区工作的人们会在工作之余进行宝可梦对战，享受对战乐趣。",
+    "index": 227
+  },
+  {
+    "key": "B2W2_messages_common_0043_0228",
+    "original": "◇しごとでくたびれた　ひとたちを　コンビナートの　やけいがいやします",
+    "translation": "◇人们看着立涌联合工业区的夜景能够舒缓一天的工作疲劳。",
+    "index": 228
+  },
+  {
+    "key": "B2W2_messages_common_0043_0229",
+    "original": "◇まちの　ひがしにある　クレーンで　にもつの　あげおろしをします",
+    "translation": "◇城市东边的起重机用于装卸货物。",
+    "index": 229
+  },
+  {
+    "key": "B2W2_messages_common_0043_0230",
+    "original": "◇いせきめあての　りょこうしゃがおおい　かんこうスポットです",
+    "translation": "◇这个观光点吸引了众多为遗迹而来的旅行者。",
+    "index": 230
+  },
+  {
+    "key": "B2W2_messages_common_0043_0231",
+    "original": "◇さばくは　ひろく　かこくです　じゅんびをととのえて　おこしください",
+    "translation": "◇沙漠广阔，环境严酷，请做好准备再来。",
+    "index": 231
+  },
+  {
+    "key": "B2W2_messages_common_0043_0232",
+    "original": "◇さばくぜんたいに　ふきわたる　すなあらしに　ごちゅういください",
+    "translation": "◇请小心席卷整个沙漠的沙暴。",
+    "index": 232
+  },
+  {
+    "key": "B2W2_messages_common_0043_0233",
+    "original": "◇いせきが　たてられたじきについて　げんざいちょうさされています",
+    "translation": "◇目前正在调查这处遗迹的建造年代。",
+    "index": 233
+  },
+  {
+    "key": "B2W2_messages_common_0043_0234",
+    "original": "◇こだいのくにが　なぜほろびたのかは　なぞです",
+    "translation": "◇古代之国为何会灭亡仍是个谜。",
+    "index": 234
+  },
+  {
+    "key": "B2W2_messages_common_0043_0235",
+    "original": "◇こだいのしろないぶでは　げんざいもすなが　ながれおちています",
+    "translation": "◇古代城内部至今仍有沙子不断流落。",
+    "index": 235
+  },
+  {
+    "key": "B2W2_messages_common_0043_0236",
+    "original": "◇いせきめあての　りょこうしゃがおおい　かんこうスポットです",
+    "translation": "◇这个观光点吸引了众多为遗迹而来的旅行者。",
+    "index": 236
+  },
+  {
+    "key": "B2W2_messages_common_0043_0237",
+    "original": "◇さばくは　ひろく　かこくです　じゅんびをととのえて　おこしください",
+    "translation": "◇沙漠广阔，环境严酷，请做好准备再来。",
+    "index": 237
+  },
+  {
+    "key": "B2W2_messages_common_0043_0238",
+    "original": "◇さばくぜんたいに　ふきわたる　すなあらしに　ごちゅういください",
+    "translation": "◇请小心席卷整个沙漠的沙暴。",
+    "index": 238
+  },
+  {
+    "key": "B2W2_messages_common_0043_0239",
+    "original": "◇いせきめあての　りょこうしゃがおおい　かんこうスポットです",
+    "translation": "◇这个观光点吸引了众多为遗迹而来的旅行者。",
+    "index": 239
+  },
+  {
+    "key": "B2W2_messages_common_0043_0240",
+    "original": "◇さばくは　ひろく　かこくです　じゅんびをととのえて　おこしください",
+    "translation": "◇沙漠广阔，环境严酷，请做好准备再来。",
+    "index": 240
+  },
+  {
+    "key": "B2W2_messages_common_0043_0241",
+    "original": "◇さばくぜんたいに　ふきわたる　すなあらしに　ごちゅういください",
+    "translation": "◇请小心席卷整个沙漠的沙暴。",
+    "index": 241
+  },
+  {
+    "key": "B2W2_messages_common_0043_0242",
+    "original": "◇いせきが　たてられたじきについて　げんざいちょうさされています",
+    "translation": "◇目前正在调查这处遗迹的建造年代。",
+    "index": 242
+  },
+  {
+    "key": "B2W2_messages_common_0043_0243",
+    "original": "◇こだいのくにが　なぜほろびたのかは　なぞです",
+    "translation": "◇古代之国为何会灭亡仍是个谜。",
+    "index": 243
+  },
+  {
+    "key": "B2W2_messages_common_0043_0244",
+    "original": "◇こだいのしろないぶでは　げんざいもすなが　ながれおちています",
+    "translation": "◇古代城内部至今仍有沙子不断流落。",
+    "index": 244
+  },
+  {
+    "key": "B2W2_messages_common_0043_0245",
+    "original": "◇いせきめあての　りょこうしゃがおおい　かんこうスポットです",
+    "translation": "◇这个观光点吸引了众多为遗迹而来的旅行者。",
+    "index": 245
+  },
+  {
+    "key": "B2W2_messages_common_0043_0246",
+    "original": "◇さばくは　ひろく　かこくです　じゅんびをととのえて　おこしください",
+    "translation": "◇沙漠广阔，环境严酷，请做好准备再来。",
+    "index": 246
+  },
+  {
+    "key": "B2W2_messages_common_0043_0247",
+    "original": "◇さばくぜんたいに　ふきわたる　すなあらしに　ごちゅういください",
+    "translation": "◇请小心席卷整个沙漠的沙暴。",
+    "index": 247
+  },
+  {
+    "key": "B2W2_messages_common_0043_0248",
+    "original": "◇ポケウッドでは　あなたがえいがスターに　なれるかもしれません！",
+    "translation": "◇在宝可梦好莱坞，你说不定就是下一个电影新星！",
+    "index": 248
+  },
+  {
+    "key": "B2W2_messages_common_0043_0249",
+    "original": "◇ポケウッドには　せかいかっこくの　えいががあつまります",
+    "translation": "◇世界各国的电影集聚宝可梦好莱坞。",
+    "index": 249
+  },
+  {
+    "key": "B2W2_messages_common_0043_0250",
+    "original": "◇ポケウッドでは　スターをもとめています　きたれスター！",
+    "translation": "◇宝可梦好莱坞期待新星　来吧，新星们！",
+    "index": 250
+  },
+  {
+    "key": "B2W2_messages_common_0043_0251",
+    "original": "◇こせいゆたかな　おおくのかんとくが　さまざまなさくひんを　つくるポケウッド",
+    "translation": "◇在宝可梦好莱坞，许多个性鲜明的导演创作着各种各样的作品。",
+    "index": 251
+  },
+  {
+    "key": "B2W2_messages_common_0043_0252",
+    "original": "◇さいしんの　さつえいスタジオと　シアターが　ポケウッドのじまんです",
+    "translation": "◇宝可梦好莱坞以拥有最新的摄影棚和剧场而自豪。",
+    "index": 252
+  },
+  {
+    "key": "B2W2_messages_common_0043_0253",
+    "original": "◇ポケウッドでは　あなたがえいがスターに　なれるかもしれません！",
+    "translation": "◇在宝可梦好莱坞，你说不定就是下一个电影新星！",
+    "index": 253
+  },
+  {
+    "key": "B2W2_messages_common_0043_0254",
+    "original": "◇ポケウッドには　せかいかっこくの　えいががあつまります",
+    "translation": "◇世界各国的电影集聚宝可梦好莱坞。",
+    "index": 254
+  },
+  {
+    "key": "B2W2_messages_common_0043_0255",
+    "original": "◇こせいゆたかな　おおくのかんとくが　さまざまなさくひんを　つくるポケウッド",
+    "translation": "◇在宝可梦好莱坞，许多个性鲜明的导演创作着各种各样的作品。",
+    "index": 255
+  },
+  {
+    "key": "B2W2_messages_common_0043_0256",
+    "original": "◇さいしんの　さつえいスタジオと　シアターが　ポケウッドのじまんです",
+    "translation": "◇宝可梦好莱坞以拥有最新的摄影棚和剧场而自豪。",
+    "index": 256
+  }
+]

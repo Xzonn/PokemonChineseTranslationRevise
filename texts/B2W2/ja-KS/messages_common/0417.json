@@ -1,0 +1,728 @@
+[
+  {
+    "key": "B2W2_messages_common_0417_0000",
+    "original": "[BD02]ランダムマッチ　フリーモード",
+    "translation": "[BD02]ランダムマッチ　フリーモード",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0417_0001",
+    "original": "[BD02]ランダムマッチ　レーティングモード",
+    "translation": "[BD02]ランダムマッチ　レーティングモード",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0417_0002",
+    "original": "[BD02]シングルバトル",
+    "translation": "[BD02]シングルバトル",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0417_0003",
+    "original": "[BD02]ダブルバトル",
+    "translation": "[BD02]ダブルバトル",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0417_0004",
+    "original": "[BD02]トリプルバトル",
+    "translation": "[BD02]トリプルバトル",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0417_0005",
+    "original": "[BD02]ローテーションバトル",
+    "translation": "[BD02]ローテーションバトル",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0417_0006",
+    "original": "[BD02]シューターバトル",
+    "translation": "[BD02]シューターバトル",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0417_0007",
+    "original": "[BD02][0100,0000]　の成績",
+    "translation": "[BD02][0100,0000]　の成績",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0417_0008",
+    "original": "[BD03,0000]レーティング：",
+    "translation": "[BD03,0000]レーティング：",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0417_0009",
+    "original": "[BD03,0000][0203,0000]",
+    "translation": "[BD03,0000][0203,0000]",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0417_0010",
+    "original": "[BD03,0000]対戦回数：",
+    "translation": "[BD03,0000]対戦回数：",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0417_0011",
+    "original": "[BD03,0000][0205,0000]",
+    "translation": "[BD03,0000][0205,0000]",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0417_0012",
+    "original": "[BD03,0000]勝った数：",
+    "translation": "[BD03,0000]勝った数：",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0417_0013",
+    "original": "[BD03,0000][0204,0000]",
+    "translation": "[BD03,0000][0204,0000]",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0417_0014",
+    "original": "[BD03,0000]負けた数：",
+    "translation": "[BD03,0000]負けた数：",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0417_0015",
+    "original": "[BD03,0000][0204,0000]",
+    "translation": "[BD03,0000][0204,0000]",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0417_0016",
+    "original": "[BD03,0000][0203,0000].[0201,0001].[0201,0002]－[0203,0003].[0201,0004].[0201,0005]",
+    "translation": "[BD03,0000][0203,0000].[0201,0001].[0201,0002]－[0203,0003].[0201,0004].[0201,0005]",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0417_0017",
+    "original": "登録ポケモン",
+    "translation": "登録ポケモン",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0417_0018",
+    "original": "登録ポケモン",
+    "translation": "登録ポケモン",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0417_0019",
+    "original": "登録ポケモン",
+    "translation": "登録ポケモン",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0417_0020",
+    "original": "住んでいる所",
+    "translation": "住んでいる所",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0417_0021",
+    "original": "あいさつ",
+    "translation": "あいさつ",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0417_0022",
+    "original": "[0124,0000]",
+    "translation": "[0124,0000]",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0417_0023",
+    "original": "[0125,0000]",
+    "translation": "[0125,0000]",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0417_0024",
+    "original": "データを　受け取っています……\nしばらく　お待ちください",
+    "translation": "データを　受け取っています……\nしばらく　お待ちください",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0417_0025",
+    "original": "どの　モードで\n挑戦しますか？",
+    "translation": "どの　モードで\n挑戦しますか？",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0417_0026",
+    "original": "ランダムマッチ　フリーモードを\n開始します\\f\n",
+    "translation": "ランダムマッチ　フリーモードを\n開始します\\f\n",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0417_0027",
+    "original": "フリー",
+    "translation": "フリー",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0417_0028",
+    "original": "レーティング",
+    "translation": "レーティング",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0417_0029",
+    "original": "やめる",
+    "translation": "やめる",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0417_0030",
+    "original": "ランダムマッチを\n終わりに　しますか？",
+    "translation": "ランダムマッチを\n終わりに　しますか？",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0417_0031",
+    "original": "はい",
+    "translation": "はい",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0417_0032",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0417_0033",
+    "original": "対戦相手を\n探しています……",
+    "translation": "対戦相手を\n探しています……",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0417_0034",
+    "original": "対戦相手が\n見つかりました！",
+    "translation": "対戦相手が\n見つかりました！",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0417_0035",
+    "original": "対戦相手を\n探すのを　やめますか？",
+    "translation": "対戦相手を\n探すのを　やめますか？",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0417_0036",
+    "original": "ポケモンを\n選んでください",
+    "translation": "ポケモンを\n選んでください",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0417_0037",
+    "original": "データを　送っています……\nしばらく　お待ちください",
+    "translation": "データを　送っています……\nしばらく　お待ちください",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0417_0038",
+    "original": "対戦を　続けますか？",
+    "translation": "対戦を　続けますか？",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0417_0039",
+    "original": "ランダムマッチを\n終わりに　しますか？",
+    "translation": "ランダムマッチを\n終わりに　しますか？",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0417_0040",
+    "original": "レポートに　書き込んでいます\n電源を　切らないでください",
+    "translation": "レポートに　書き込んでいます\n電源を　切らないでください",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0417_0041",
+    "original": "ランダムマッチ　レーティングモードを\n開始します\\f\n",
+    "translation": "ランダムマッチ　レーティングモードを\n開始します\\f\n",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0417_0042",
+    "original": "サーバー　待機中　です\nしばらく　お待ちください",
+    "translation": "サーバー　待機中　です\nしばらく　お待ちください",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0417_0043",
+    "original": "通信待機中です……\nしばらく　お待ちください",
+    "translation": "通信待機中です……\nしばらく　お待ちください",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0417_0044",
+    "original": "ブラック．",
+    "translation": "ブラック．",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0417_0045",
+    "original": "ホワイト．",
+    "translation": "ホワイト．",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0417_0046",
+    "original": "ポケモンバトル　Ｗｉ－Ｆｉ大会に\n参加しますか？",
+    "translation": "ポケモンバトル　Ｗｉ－Ｆｉ大会に\n参加しますか？",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0417_0047",
+    "original": "参加する",
+    "translation": "参加する",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0417_0048",
+    "original": "説明を聞く",
+    "translation": "説明を聞く",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0417_0049",
+    "original": "やめる",
+    "translation": "やめる",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0417_0050",
+    "original": "Ｗｉ－Ｆｉ大会は\nポケモングローバルリンクで\\r\n\n登録すると　参加できます\\f\n\n大会のルールや　開催期間は\nポケモングロバールリンクを\\r\n\nhttp://www.pokemon-gl.com/\\r\n\n確認してください\\f\n",
+    "translation": "Ｗｉ－Ｆｉ大会は\nポケモングローバルリンクで\\r\n\n登録すると　参加できます\\f\n\n大会のルールや　開催期間は\nポケモングロバールリンクを\\r\n\nhttp://www.pokemon-gl.com/\\r\n\n確認してください\\f\n",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0417_0051",
+    "original": "大会へ　参加するのを\nやめますか？",
+    "translation": "大会へ　参加するのを\nやめますか？",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_common_0417_0052",
+    "original": "はい",
+    "translation": "はい",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_common_0417_0053",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_common_0417_0054",
+    "original": "大会データを\n探しています……",
+    "translation": "大会データを\n探しています……",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_common_0417_0055",
+    "original": "ポケモングローバルリンクに\nゲームシンクＩＤコードが\\r\n\n登録　されていません\\f\n\nゲームシンク設定を　行い\nお手元の　パソコンで\\f\n\nポケモングローバルリンクの\nホームページで　登録を行ってください\\f\n\nhttp://www.pokemon-gl.com/\\f\n",
+    "translation": "ポケモングローバルリンクに\nゲームシンクＩＤコードが\\r\n\n登録　されていません\\f\n\nゲームシンク設定を　行い\nお手元の　パソコンで\\f\n\nポケモングローバルリンクの\nホームページで　登録を行ってください\\f\n\nhttp://www.pokemon-gl.com/\\f\n",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_common_0417_0056",
+    "original": "参加できる\n大会が　ありません\\f\n\nバトル大会は　\n以前　参加した　大会には\\r\n\n参加できません\\f\n",
+    "translation": "参加できる\n大会が　ありません\\f\n\nバトル大会は　\n以前　参加した　大会には\\r\n\n参加できません\\f\n",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_common_0417_0057",
+    "original": "参加できる　大会が\nみつかりませんでした\\f\n\nまた　バトル大会は　\n以前　参加した　大会には\\r\n\n参加できません\\f\n",
+    "translation": "参加できる　大会が\nみつかりませんでした\\f\n\nまた　バトル大会は　\n以前　参加した　大会には\\r\n\n参加できません\\f\n",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_common_0417_0058",
+    "original": "選手証を　更新します\n電源を　切らないでください",
+    "translation": "選手証を　更新します\n電源を　切らないでください",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_common_0417_0059",
+    "original": "参加できる　大会は\n現在　開催されていません\\f\n",
+    "translation": "参加できる　大会は\n現在　開催されていません\\f\n",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_common_0417_0060",
+    "original": "Ｗｉ－Ｆｉ大会に　参加するため\nデジタル選手証を　更新します\\f\n\nデジタル選手証を\n上書きしても　よろしいですか？",
+    "translation": "Ｗｉ－Ｆｉ大会に　参加するため\nデジタル選手証を　更新します\\f\n\nデジタル選手証を\n上書きしても　よろしいですか？",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_common_0417_0061",
+    "original": "Ｗｉ－Ｆｉ大会に　参加するため\nデジタル選手証を　更新します\\f\n\n前回の　大会で　おこなった\nバトルボックスの　登録は\\r\n\n解除されます\\f\n\nデジタル選手証を\n上書きしても　よろしいですか？",
+    "translation": "Ｗｉ－Ｆｉ大会に　参加するため\nデジタル選手証を　更新します\\f\n\n前回の　大会で　おこなった\nバトルボックスの　登録は\\r\n\n解除されます\\f\n\nデジタル選手証を\n上書きしても　よろしいですか？",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_common_0417_0062",
+    "original": "デジタル選手証を\n更新しないと　大会に\\r\n\n参加できません\\f\n\n更新を　やめますか？",
+    "translation": "デジタル選手証を\n更新しないと　大会に\\r\n\n参加できません\\f\n\n更新を　やめますか？",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_common_0417_0063",
+    "original": "デジタル選手証を\n更新しています\\f\n\n電源を　切らないでください",
+    "translation": "デジタル選手証を\n更新しています\\f\n\n電源を　切らないでください",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_common_0417_0064",
+    "original": "デジタル選手証を\n更新できませんでした",
+    "translation": "デジタル選手証を\n更新できませんでした",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_common_0417_0065",
+    "original": "バトルボックスの　ポケモンを\n大会に　登録します\\f\n\n注意！\n一度　登録すると\\r\n\n参加を　解除するまで\\r\n\nバトルボックスへ　ポケモンを\\r\n\n出し入れ　できなくなります\\f\n\nバトルボックスの　ポケモンを\n登録しても　よろしいですか？",
+    "translation": "バトルボックスの　ポケモンを\n大会に　登録します\\f\n\n注意！\n一度　登録すると\\r\n\n参加を　解除するまで\\r\n\nバトルボックスへ　ポケモンを\\r\n\n出し入れ　できなくなります\\f\n\nバトルボックスの　ポケモンを\n登録しても　よろしいですか？",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_common_0417_0066",
+    "original": "はい",
+    "translation": "はい",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_common_0417_0067",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_common_0417_0068",
+    "original": "登録するのを\nやめますか？",
+    "translation": "登録するのを\nやめますか？",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_common_0417_0069",
+    "original": "大会の　登録を\n中断しますか？",
+    "translation": "大会の　登録を\n中断しますか？",
+    "index": 69
+  },
+  {
+    "key": "B2W2_messages_common_0417_0070",
+    "original": "データを　送っています……\n電源を　切らないでください",
+    "translation": "データを　送っています……\n電源を　切らないでください",
+    "index": 70
+  },
+  {
+    "key": "B2W2_messages_common_0417_0071",
+    "original": "ポケモンに　問題が　あるため\n参加できませんでした\\f\n",
+    "translation": "ポケモンに　問題が　あるため\n参加できませんでした\\f\n",
+    "index": 71
+  },
+  {
+    "key": "B2W2_messages_common_0417_0072",
+    "original": "大会への\n登録が　完了しました！\\f\n",
+    "translation": "大会への\n登録が　完了しました！\\f\n",
+    "index": 72
+  },
+  {
+    "key": "B2W2_messages_common_0417_0073",
+    "original": "大会の　条件を\n満たしていません\\f\n\n大会の　ルールを　確認して\nバトルボックスに　ポケモンを\\r\n\nセットしてください\\f\n",
+    "translation": "大会の　条件を\n満たしていません\\f\n\n大会の　ルールを　確認して\nバトルボックスに　ポケモンを\\r\n\nセットしてください\\f\n",
+    "index": 73
+  },
+  {
+    "key": "B2W2_messages_common_0417_0074",
+    "original": "ポケモンバトル　Ｗｉ－Ｆｉ大会！\nなにを　しますか？",
+    "translation": "ポケモンバトル　Ｗｉ－Ｆｉ大会！\nなにを　しますか？",
+    "index": 74
+  },
+  {
+    "key": "B2W2_messages_common_0417_0075",
+    "original": "対戦する",
+    "translation": "対戦する",
+    "index": 75
+  },
+  {
+    "key": "B2W2_messages_common_0417_0076",
+    "original": "参加を　解除する",
+    "translation": "参加を　解除する",
+    "index": 76
+  },
+  {
+    "key": "B2W2_messages_common_0417_0077",
+    "original": "やめる",
+    "translation": "やめる",
+    "index": 77
+  },
+  {
+    "key": "B2W2_messages_common_0417_0078",
+    "original": "大会を　中断しますか？",
+    "translation": "大会を　中断しますか？",
+    "index": 78
+  },
+  {
+    "key": "B2W2_messages_common_0417_0079",
+    "original": "対戦を　続けますか？",
+    "translation": "対戦を　続けますか？",
+    "index": 79
+  },
+  {
+    "key": "B2W2_messages_common_0417_0080",
+    "original": "開催　期間が　過ぎました\n大会を　終了します\\f\n",
+    "translation": "開催　期間が　過ぎました\n大会を　終了します\\f\n",
+    "index": 80
+  },
+  {
+    "key": "B2W2_messages_common_0417_0081",
+    "original": "バトルボックスの　登録を\n解除しました\\f\n",
+    "translation": "バトルボックスの　登録を\n解除しました\\f\n",
+    "index": 81
+  },
+  {
+    "key": "B2W2_messages_common_0417_0082",
+    "original": "現在　登録している\n大会は　ありません\\f\n",
+    "translation": "現在　登録している\n大会は　ありません\\f\n",
+    "index": 82
+  },
+  {
+    "key": "B2W2_messages_common_0417_0083",
+    "original": "参加を　解除すると\n同じ　大会には\\r\n\n参加できません\\f\n\n解除しても　よろしいですか？",
+    "translation": "参加を　解除すると\n同じ　大会には\\r\n\n参加できません\\f\n\n解除しても　よろしいですか？",
+    "index": 83
+  },
+  {
+    "key": "B2W2_messages_common_0417_0084",
+    "original": "大会の　参加を　解除します\n本当に　よろしいですか？",
+    "translation": "大会の　参加を　解除します\n本当に　よろしいですか？",
+    "index": 84
+  },
+  {
+    "key": "B2W2_messages_common_0417_0085",
+    "original": "対戦相手を\n探しています……",
+    "translation": "対戦相手を\n探しています……",
+    "index": 85
+  },
+  {
+    "key": "B2W2_messages_common_0417_0086",
+    "original": "対戦相手を\n探すのを　やめますか？",
+    "translation": "対戦相手を\n探すのを　やめますか？",
+    "index": 86
+  },
+  {
+    "key": "B2W2_messages_common_0417_0087",
+    "original": "対戦相手が\nみつかりました！",
+    "translation": "対戦相手が\nみつかりました！",
+    "index": 87
+  },
+  {
+    "key": "B2W2_messages_common_0417_0088",
+    "original": "対戦結果を\nサーバーに　送りました\\f\n\nレーティングの　計算は\n少し　時間が　かかります\\f\n\n計算が　終わると\n対戦相手を　探すとき\\r\n\n成績に　反映されます\\f\n",
+    "translation": "対戦結果を\nサーバーに　送りました\\f\n\nレーティングの　計算は\n少し　時間が　かかります\\f\n\n計算が　終わると\n対戦相手を　探すとき\\r\n\n成績に　反映されます\\f\n",
+    "index": 88
+  },
+  {
+    "key": "B2W2_messages_common_0417_0089",
+    "original": "通信待機中です\n電源を　切らないでください",
+    "translation": "通信待機中です\n電源を　切らないでください",
+    "index": 89
+  },
+  {
+    "key": "B2W2_messages_common_0417_0090",
+    "original": "データを　受け取っています\n電源を　切らないでください",
+    "translation": "データを　受け取っています\n電源を　切らないでください",
+    "index": 90
+  },
+  {
+    "key": "B2W2_messages_common_0417_0091",
+    "original": "大会データを\n確認しています……",
+    "translation": "大会データを\n確認しています……",
+    "index": 91
+  },
+  {
+    "key": "B2W2_messages_common_0417_0092",
+    "original": "ポケモンバトル　Ｗｉ－Ｆｉ大会！\n対戦を　続けますか？",
+    "translation": "ポケモンバトル　Ｗｉ－Ｆｉ大会！\n対戦を　続けますか？",
+    "index": 92
+  },
+  {
+    "key": "B2W2_messages_common_0417_0093",
+    "original": "対戦する",
+    "translation": "対戦する",
+    "index": 93
+  },
+  {
+    "key": "B2W2_messages_common_0417_0094",
+    "original": "参加を　解除する",
+    "translation": "参加を　解除する",
+    "index": 94
+  },
+  {
+    "key": "B2W2_messages_common_0417_0095",
+    "original": "やめる",
+    "translation": "やめる",
+    "index": 95
+  },
+  {
+    "key": "B2W2_messages_common_0417_0096",
+    "original": "参加　登録した　大会は\n現在　開催　されていません\\f\n\n大会の　日程を\n確認して　お待ちください\\f\n",
+    "translation": "参加　登録した　大会は\n現在　開催　されていません\\f\n\n大会の　日程を\n確認して　お待ちください\\f\n",
+    "index": 96
+  },
+  {
+    "key": "B2W2_messages_common_0417_0097",
+    "original": "バトルボックスに\nポケモンが　１匹も　いません\\f\n\n大会の　ルールを　確認して\nバトルボックスに　ポケモンを\\r\n\nセットして　ください\\f\n",
+    "translation": "バトルボックスに\nポケモンが　１匹も　いません\\f\n\n大会の　ルールを　確認して\nバトルボックスに　ポケモンを\\r\n\nセットして　ください\\f\n",
+    "index": 97
+  },
+  {
+    "key": "B2W2_messages_common_0417_0098",
+    "original": "対戦の　結果を\nサーバーに　送りました\\f\n",
+    "translation": "対戦の　結果を\nサーバーに　送りました\\f\n",
+    "index": 98
+  },
+  {
+    "key": "B2W2_messages_common_0417_0099",
+    "original": "L[0202,0000]",
+    "translation": "L[0202,0000]",
+    "index": 99
+  },
+  {
+    "key": "B2W2_messages_common_0417_0100",
+    "original": "♂",
+    "translation": "♂",
+    "index": 100
+  },
+  {
+    "key": "B2W2_messages_common_0417_0101",
+    "original": "♀",
+    "translation": "♀",
+    "index": 101
+  },
+  {
+    "key": "B2W2_messages_common_0417_0102",
+    "original": "",
+    "translation": "",
+    "index": 102
+  },
+  {
+    "key": "B2W2_messages_common_0417_0103",
+    "original": "この　大会に　参加中です\nポケモンを　登録してください",
+    "translation": "この　大会に　参加中です\nポケモンを　登録してください",
+    "index": 103
+  },
+  {
+    "key": "B2W2_messages_common_0417_0104",
+    "original": "この　大会に　参加中です\nバトルボックスを　ロックしています",
+    "translation": "この　大会に　参加中です\nバトルボックスを　ロックしています",
+    "index": 104
+  },
+  {
+    "key": "B2W2_messages_common_0417_0105",
+    "original": "参加を　解除すると\n同じ　大会には\\r\n\n参加できません\\f\n\n解除しても　よろしいですか？",
+    "translation": "参加を　解除すると\n同じ　大会には\\r\n\n参加できません\\f\n\n解除しても　よろしいですか？",
+    "index": 105
+  },
+  {
+    "key": "B2W2_messages_common_0417_0106",
+    "original": "大会の　参加を　解除します\n本当に　よろしいですか？",
+    "translation": "大会の　参加を　解除します\n本当に　よろしいですか？",
+    "index": 106
+  },
+  {
+    "key": "B2W2_messages_common_0417_0107",
+    "original": "解除中です\n電源を　切らないでください",
+    "translation": "解除中です\n電源を　切らないでください",
+    "index": 107
+  },
+  {
+    "key": "B2W2_messages_common_0417_0108",
+    "original": "バトルボックスの　登録を\n解除しました\\f\n",
+    "translation": "バトルボックスの　登録を\n解除しました\\f\n",
+    "index": 108
+  },
+  {
+    "key": "B2W2_messages_common_0417_0109",
+    "original": "この　大会の　開催は\n終了しました",
+    "translation": "この　大会の　開催は\n終了しました",
+    "index": 109
+  },
+  {
+    "key": "B2W2_messages_common_0417_0110",
+    "original": "この　大会は　途中で\n参加を　解除しました",
+    "translation": "この　大会は　途中で\n参加を　解除しました",
+    "index": 110
+  },
+  {
+    "key": "B2W2_messages_common_0417_0111",
+    "original": "デジタル選手証の\nデータが　ありません\\f\n",
+    "translation": "デジタル選手証の\nデータが　ありません\\f\n",
+    "index": 111
+  },
+  {
+    "key": "B2W2_messages_common_0417_0112",
+    "original": "この　大会は\n本体と　ＤＳカードを\\r\n\n差し替えた　ため\\f\n\n大会への　参加が\n解除に　なりました\\f\n",
+    "translation": "この　大会は\n本体と　ＤＳカードを\\r\n\n差し替えた　ため\\f\n\n大会への　参加が\n解除に　なりました\\f\n",
+    "index": 112
+  },
+  {
+    "key": "B2W2_messages_common_0417_0113",
+    "original": "参加を　解除すると\n同じ　大会には\\r\n\n参加できません\\f\n\n解除しても　よろしいですか？",
+    "translation": "参加を　解除すると\n同じ　大会には\\r\n\n参加できません\\f\n\n解除しても　よろしいですか？",
+    "index": 113
+  },
+  {
+    "key": "B2W2_messages_common_0417_0114",
+    "original": "大会の　参加を　解除します\n本当に　よろしいですか？",
+    "translation": "大会の　参加を　解除します\n本当に　よろしいですか？",
+    "index": 114
+  },
+  {
+    "key": "B2W2_messages_common_0417_0115",
+    "original": "大会への　参加を\n解除しました\\f\n",
+    "translation": "大会への　参加を\n解除しました\\f\n",
+    "index": 115
+  },
+  {
+    "key": "B2W2_messages_common_0417_0116",
+    "original": "もどる",
+    "translation": "もどる",
+    "index": 116
+  },
+  {
+    "key": "B2W2_messages_common_0417_0117",
+    "original": "参加の解除",
+    "translation": "参加の解除",
+    "index": 117
+  },
+  {
+    "key": "B2W2_messages_common_0417_0118",
+    "original": "はい",
+    "translation": "はい",
+    "index": 118
+  },
+  {
+    "key": "B2W2_messages_common_0417_0119",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 119
+  },
+  {
+    "key": "B2W2_messages_common_0417_0120",
+    "original": "ポケモンに　問題が　あるため\n参加できませんでした\\f\n",
+    "translation": "ポケモンに　問題が　あるため\n参加できませんでした\\f\n",
+    "index": 120
+  }
+]

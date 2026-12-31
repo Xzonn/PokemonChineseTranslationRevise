@@ -1,0 +1,128 @@
+[
+  {
+    "key": "BW_messages_common_0169_0000",
+    "original": "[BD02]調査レーダー",
+    "translation": "[BD02]調査レーダー",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0169_0001",
+    "original": "[BD02]すれ違った　みんなの意見を\n[BD02]調査することが　できます",
+    "translation": "[BD02]すれ違った　みんなの意見を\n[BD02]調査することが　できます",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0169_0002",
+    "original": "[BD02]調査を決める",
+    "translation": "[BD02]調査を決める",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0169_0003",
+    "original": "[BD02]調査を見る",
+    "translation": "[BD02]調査を見る",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0169_0004",
+    "original": "[BD02]－調査内容－",
+    "translation": "[BD02]－調査内容－",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0169_0005",
+    "original": "[BD02]下の項目から　調査したい\n[BD02]内容を　１つ　選んでください",
+    "translation": "[BD02]下の項目から　調査したい\n[BD02]内容を　１つ　選んでください",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0169_0006",
+    "original": "この内容を\n調査しますか？",
+    "translation": "この内容を\n調査しますか？",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0169_0007",
+    "original": "決定",
+    "translation": "決定",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0169_0008",
+    "original": "やめる",
+    "translation": "やめる",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0169_0009",
+    "original": "[BD02]調査を開始します！",
+    "translation": "[BD02]調査を開始します！",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0169_0010",
+    "original": "[BD02]まだ　調査\n[BD02]できていません",
+    "translation": "[BD02]まだ　調査\n[BD02]できていません",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0169_0011",
+    "original": "[BD02]……解析中……",
+    "translation": "[BD02]……解析中……",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0169_0012",
+    "original": "[BD02]－調査報告－",
+    "translation": "[BD02]－調査報告－",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0169_0013",
+    "original": "[BD03,000A][0201,0000]番：[0100,0001]\n[BD03,000A][0204,0002]人\n[BD03,000A][0204,0003]％",
+    "translation": "[BD03,000A][0201,0000]番：[0100,0001]\n[BD03,000A][0204,0002]人\n[BD03,000A][0204,0003]％",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0169_0014",
+    "original": "[BD03,000A]自分は\n[BD03,000A][0100,0000]",
+    "translation": "[BD03,000A]自分は\n[BD03,000A][0100,0000]",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0169_0015",
+    "original": "[BD03,000C]今日の人数\n[BD03,000C][0203,0000]人",
+    "translation": "[BD03,000C]今日の人数\n[BD03,000C][0203,0000]人",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0169_0016",
+    "original": "[BD03,001C]表示モード：\n[BD03,0008]今日の人数",
+    "translation": "[BD03,001C]表示モード：\n[BD03,0008]今日の人数",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0169_0017",
+    "original": "[BD03,000A]合計人数\n[BD03,000A][0205,0000]人",
+    "translation": "[BD03,000A]合計人数\n[BD03,000A][0205,0000]人",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0169_0018",
+    "original": "[BD03,001C]表示モード：\n[BD03,0008]合計人数",
+    "translation": "[BD03,001C]表示モード：\n[BD03,0008]合計人数",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0169_0019",
+    "original": "[BD03,0044]データ\n[BD03,002E]更新中",
+    "translation": "[BD03,0044]データ\n[BD03,002E]更新中",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0169_0020",
+    "original": "[BD02]この調査を見る",
+    "translation": "[BD02]この調査を見る",
+    "index": 20
+  }
+]

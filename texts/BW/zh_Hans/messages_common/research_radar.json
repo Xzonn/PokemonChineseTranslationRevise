@@ -1,0 +1,128 @@
+[
+  {
+    "key": "BW_messages_common_0169_0000",
+    "original": "[BD02]ちょうさレーダー",
+    "translation": "[BD02]调查雷达",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0169_0001",
+    "original": "[BD02]すれちがった　みんなのいけんを\n[BD02]ちょうさすることが　できます",
+    "translation": "[BD02]可以调查进行过瞬缘连接的\n[BD02]所有人的意见",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0169_0002",
+    "original": "[BD02]ちょうさを　きめる",
+    "translation": "[BD02]选择调查内容",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0169_0003",
+    "original": "[BD02]ちょうさを　みる",
+    "translation": "[BD02]查看调查",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0169_0004",
+    "original": "[BD02]－ちょうさ　ないよう－",
+    "translation": "[BD02]－调查内容－",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0169_0005",
+    "original": "[BD02]したの　こうもくから　ちょうさしたい\n[BD02]ないようを　１つ　えらんでください",
+    "translation": "[BD02]从以下的项目中\n[BD02]选择想要调查的一项",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0169_0006",
+    "original": "この　ないようを\nちょうさ　しますか？",
+    "translation": "要调查\n这个内容吗？",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0169_0007",
+    "original": "けってい",
+    "translation": "确定",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0169_0008",
+    "original": "やめる",
+    "translation": "退出",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0169_0009",
+    "original": "[BD02]ちょうさを　かいしします！",
+    "translation": "[BD02]开始调查！",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0169_0010",
+    "original": "[BD02]まだ　ちょうさ\n[BD02]できていません",
+    "translation": "[BD02]尚未获得\n[BD02]调查结果",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0169_0011",
+    "original": "[BD02]……かいせきちゅう……",
+    "translation": "[BD02]……分析中……",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0169_0012",
+    "original": "[BD02]－ちょうさほうこく－",
+    "translation": "[BD02]－调查报告－",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0169_0013",
+    "original": "[BD03,000A][0201,0000]ばん：[0100,0001]\n[BD03,000A][0204,0002]にん\n[BD03,000A][0204,0003]％",
+    "translation": "[BD03,000A][0201,0000]号：[0100,0001]\n[BD03,000A][0204,0002]人\n[BD03,000A][0204,0003]％",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0169_0014",
+    "original": "[BD03,000A]じぶんは\n[BD03,000A][0100,0000]",
+    "translation": "[BD03,000A]本人为\n[BD03,000A][0100,0000]",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0169_0015",
+    "original": "[BD03,000A]きょうのにんずう\n[BD03,000A][0203,0000]にん",
+    "translation": "[BD03,000C]今日的人数\n[BD03,000C][0203,0000]人",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0169_0016",
+    "original": "[BD03,001C]ひょうじモード：\n[BD03,0008]きょうのにんずう",
+    "translation": "[BD03,001C]显示模式：\n[BD03,0008]今日的人数",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0169_0017",
+    "original": "[BD03,000A]ごうけいにんずう\n[BD03,000A][0205,0000]にん",
+    "translation": "[BD03,000A]合计人数\n[BD03,000A][0205,0000]人",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0169_0018",
+    "original": "[BD03,001C]ひょうじモード：\n[BD03,0008]ごうけいにんずう",
+    "translation": "[BD03,001C]显示模式：\n[BD03,0008]合计人数",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0169_0019",
+    "original": "[BD03,0044]データ\n[BD03,0014]こうしんちゅう",
+    "translation": "[BD03,0044]数据\n[BD03,002E]更新中",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0169_0020",
+    "original": "[BD02]このちょうさを　みる",
+    "translation": "[BD02]查看该调查",
+    "index": 20
+  }
+]

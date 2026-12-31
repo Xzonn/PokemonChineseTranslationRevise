@@ -1,0 +1,254 @@
+[
+  {
+    "key": "B2W2_messages_script_0479_0000",
+    "original": "[0100,0000]は\nパソコンの　スイッチを　いれた！\\f\n",
+    "translation": "[0100,0000]は\nパソコンの　スイッチを　いれた！\\f\n",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_script_0479_0001",
+    "original": "どこの　パソコンに　接続して\n通信しますか？",
+    "translation": "どこの　パソコンに　接続して\n通信しますか？",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_script_0479_0002",
+    "original": "だれかのパソコン",
+    "translation": "だれかのパソコン",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_script_0479_0003",
+    "original": "ショウロのパソコン",
+    "translation": "ショウロのパソコン",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_script_0479_0004",
+    "original": "[0100,0000]のパソコン",
+    "translation": "[0100,0000]のパソコン",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_script_0479_0005",
+    "original": "博士のパソコン",
+    "translation": "博士のパソコン",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_script_0479_0006",
+    "original": "記録をみる",
+    "translation": "記録をみる",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_script_0479_0007",
+    "original": "ヘルプをみる",
+    "translation": "ヘルプをみる",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_script_0479_0008",
+    "original": "スイッチをきる",
+    "translation": "スイッチをきる",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_script_0479_0009",
+    "original": "アララギ博士の\nパソコンに　接続した！\\r\n",
+    "translation": "アララギ博士の\nパソコンに　接続した！\\r\n",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_script_0479_0010",
+    "original": "殿堂入りの\nデータが　壊れています\\f\n\nもう一度　殿堂入り　すれば\n大丈夫　です\\f\n",
+    "translation": "殿堂入りの\nデータが　壊れています\\f\n\nもう一度　殿堂入り　すれば\n大丈夫　です\\f\n",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_script_0479_0011",
+    "original": "おめでとうございます！\\f\n\n初めて　クリアした　記念として\n壁紙が　追加されました！\\f\n",
+    "translation": "おめでとうございます！\\f\n\n初めて　クリアした　記念として\n壁紙が　追加されました！\\f\n",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_script_0479_0012",
+    "original": "おめでとうございます！\\f\n\nチャンピオンに勝った　記念として\n壁紙が　追加されました！\\f\n",
+    "translation": "おめでとうございます！\\f\n\nチャンピオンに勝った　記念として\n壁紙が　追加されました！\\f\n",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_script_0479_0013",
+    "original": "おめでとうございます！\\f\n\nキュレムを　捕まえた　記念として\n壁紙が　追加されました！\\f\n",
+    "translation": "おめでとうございます！\\f\n\nキュレムを　捕まえた　記念として\n壁紙が　追加されました！\\f\n",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_script_0479_0014",
+    "original": "ポケモンの　預かりシステムを\nよびだした！\\f\n",
+    "translation": "ポケモンの　預かりシステムを\nよびだした！\\f\n",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_script_0479_0015",
+    "original": "ポケモンを　預ける",
+    "translation": "ポケモンを　預ける",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_script_0479_0016",
+    "original": "ポケモンを　連れていく",
+    "translation": "ポケモンを　連れていく",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_script_0479_0017",
+    "original": "ボックスを　整理する",
+    "translation": "ボックスを　整理する",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_script_0479_0018",
+    "original": "持ち物を　整理する",
+    "translation": "持ち物を　整理する",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_script_0479_0019",
+    "original": "さようなら",
+    "translation": "さようなら",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_script_0479_0020",
+    "original": "バトルボックス",
+    "translation": "バトルボックス",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_script_0479_0021",
+    "original": "手持ちの　ポケモンを\nボックスに　預けることが　できます",
+    "translation": "手持ちの　ポケモンを\nボックスに　預けることが　できます",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_script_0479_0022",
+    "original": "ボックスに　預けている　ポケモンを\n手持ちに　くわえることが　できます",
+    "translation": "ボックスに　預けている　ポケモンを\n手持ちに　くわえることが　できます",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_script_0479_0023",
+    "original": "ボックスに　預けている　ポケモンや\n手持ちのポケモンを　整理できます",
+    "translation": "ボックスに　預けている　ポケモンや\n手持ちのポケモンを　整理できます",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_script_0479_0024",
+    "original": "ポケモンが　持っている\n道具を　整理できます",
+    "translation": "ポケモンが　持っている\n道具を　整理できます",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_script_0479_0025",
+    "original": "ポケモン預かりシステム　への\n通信を　切断します",
+    "translation": "ポケモン預かりシステム　への\n通信を　切断します",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_script_0479_0026",
+    "original": "手持ちとは　別に　対戦で使う\nポケモンを　登録できます",
+    "translation": "手持ちとは　別に　対戦で使う\nポケモンを　登録できます",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_script_0479_0027",
+    "original": "[0100,0000]の\nパソコンに　接続した！\\f\n",
+    "translation": "[0100,0000]の\nパソコンに　接続した！\\f\n",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_script_0479_0028",
+    "original": "メールボックス",
+    "translation": "メールボックス",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_script_0479_0029",
+    "original": "接続を　きる",
+    "translation": "接続を　きる",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_script_0479_0030",
+    "original": "メールを　２０通　まで\n保存することが　できます",
+    "translation": "メールを　２０通　まで\n保存することが　できます",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_script_0479_0031",
+    "original": "じぶんのパソコン　への\n通信を　切断します",
+    "translation": "じぶんのパソコン　への\n通信を　切断します",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_script_0479_0032",
+    "original": "初めてのクリア",
+    "translation": "初めてのクリア",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_script_0479_0033",
+    "original": "殿堂入り",
+    "translation": "殿堂入り",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_script_0479_0034",
+    "original": "接続を　きる",
+    "translation": "接続を　きる",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_script_0479_0035",
+    "original": "記録システムに\n接続した！\\f\n",
+    "translation": "記録システムに\n接続した！\\f\n",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_script_0479_0036",
+    "original": "初めて　クリアしたときの\nメンバーを　みることが　できます",
+    "translation": "初めて　クリアしたときの\nメンバーを　みることが　できます",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_script_0479_0037",
+    "original": "殿堂入り　したときの\nメンバーを　みることが　できます",
+    "translation": "殿堂入り　したときの\nメンバーを　みることが　できます",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_script_0479_0038",
+    "original": "記録システム　への\n通信を　切断します",
+    "translation": "記録システム　への\n通信を　切断します",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_script_0479_0039",
+    "original": "アララギ博士の\nパソコンに　接続した！\\f\n",
+    "translation": "アララギ博士の\nパソコンに　接続した！\\f\n",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_script_0479_0040",
+    "original": "ヘルプ　システムに\n接続した！\\f\n",
+    "translation": "ヘルプ　システムに\n接続した！\\f\n",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_script_0479_0041",
+    "original": "　",
+    "translation": "　",
+    "index": 41
+  }
+]

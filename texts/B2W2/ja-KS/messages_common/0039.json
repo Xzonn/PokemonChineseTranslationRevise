@@ -1,0 +1,680 @@
+[
+  {
+    "key": "B2W2_messages_common_0039_0000",
+    "original": "参加人数",
+    "translation": "参加人数",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0039_0001",
+    "original": "[BD03,0000][0202,0000]人",
+    "translation": "[BD03,0000][0202,0000]人",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0039_0002",
+    "original": "[013C,0001]を\n使いますか？\n必要　[0202,0002]個／持ってる　[0202,0003]個",
+    "translation": "[013C,0001]を\n使いますか？\n必要　[0202,0002]個／持ってる　[0202,0003]個",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0039_0003",
+    "original": "[0100,0000]さんが　発動した\n[013C,0001]を\n使いますか？",
+    "translation": "[0100,0000]さんが　発動した\n[013C,0001]を\n使いますか？",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0039_0004",
+    "original": "特殊デルパワー　発動！！\n[013C,0001]を\n使いますか？",
+    "translation": "特殊デルパワー　発動！！\n[013C,0001]を\n使いますか？",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0039_0005",
+    "original": "[013C,0001]を\n使いました！",
+    "translation": "[013C,0001]を\n使いました！",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0039_0006",
+    "original": "デルパワーを　使うには\nデルダマが　不足しています\n必要　[0202,0002]個／持ってる　[0202,0003]個",
+    "translation": "デルパワーを　使うには\nデルダマが　不足しています\n必要　[0202,0002]個／持ってる　[0202,0003]個",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0039_0007",
+    "original": "[013C,0001]を\n使っています\n残り　[0201,0005]秒",
+    "translation": "[013C,0001]を\n使っています\n残り　[0201,0005]秒",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0039_0008",
+    "original": "[013C,0001]を\n使っています\n残り　[0202,0004]分[0201,0005]秒",
+    "translation": "[013C,0001]を\n使っています\n残り　[0202,0004]分[0201,0005]秒",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0039_0009",
+    "original": "『[011C,0000]』と\n発言しました！",
+    "translation": "『[011C,0000]』と\n発言しました！",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0039_0010",
+    "original": "フェスミッションを\nリタイア　しますか？",
+    "translation": "フェスミッションを\nリタイア　しますか？",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0039_0011",
+    "original": "報酬　[BD03,0000][0109,0003][0203,0004]個",
+    "translation": "報酬　[BD03,0000][0109,0003][0203,0004]個",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0039_0012",
+    "original": "自分のスコア",
+    "translation": "自分のスコア",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0039_0013",
+    "original": "合計",
+    "translation": "合計",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0039_0014",
+    "original": "[0204,0000]",
+    "translation": "[0204,0000]",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0039_0015",
+    "original": "残り時間",
+    "translation": "残り時間",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0039_0016",
+    "original": "[0201,0000]:[0201,0001]",
+    "translation": "[0201,0000]:[0201,0001]",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0039_0017",
+    "original": "確認",
+    "translation": "確認",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0039_0018",
+    "original": "はい",
+    "translation": "はい",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0039_0019",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0039_0020",
+    "original": "確認",
+    "translation": "確認",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0039_0021",
+    "original": "閉じる",
+    "translation": "閉じる",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0039_0022",
+    "original": "げんき？",
+    "translation": "げんき？",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0039_0023",
+    "original": "開催しました！",
+    "translation": "開催しました！",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0039_0024",
+    "original": "参加しました！",
+    "translation": "参加しました！",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0039_0025",
+    "original": "[0105,0000]に移動！",
+    "translation": "[0105,0000]に移動！",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0039_0026",
+    "original": "[0101,0000]と　戦闘中！",
+    "translation": "[0101,0000]と　戦闘中！",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0039_0027",
+    "original": "[0101,0000]を　倒した！",
+    "translation": "[0101,0000]を　倒した！",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0039_0028",
+    "original": "[0101,0000]を　捕まえた！",
+    "translation": "[0101,0000]を　捕まえた！",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0039_0029",
+    "original": "[0101,0000]を　逃がした",
+    "translation": "[0101,0000]を　逃がした",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0039_0030",
+    "original": "トレーナーと　戦闘中！",
+    "translation": "トレーナーと　戦闘中！",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0039_0031",
+    "original": "トレーナーを　倒した！",
+    "translation": "トレーナーを　倒した！",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0039_0032",
+    "original": "全滅した！",
+    "translation": "全滅した！",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0039_0033",
+    "original": "[0109,0000]を　使った",
+    "translation": "[0109,0000]を　使った",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0039_0034",
+    "original": "[0109,0000]を　拾った！",
+    "translation": "[0109,0000]を　拾った！",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0039_0035",
+    "original": "[0107,0000]を　使った",
+    "translation": "[0107,0000]を　使った",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0039_0036",
+    "original": "買い物中……",
+    "translation": "買い物中……",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0039_0037",
+    "original": "デルパワーを　使った！",
+    "translation": "デルパワーを　使った！",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0039_0038",
+    "original": "観覧車に　乗った！",
+    "translation": "観覧車に　乗った！",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0039_0039",
+    "original": "看板を　調べています",
+    "translation": "看板を　調べています",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0039_0040",
+    "original": "タマゴを　受け取った！",
+    "translation": "タマゴを　受け取った！",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0039_0041",
+    "original": "[0101,0000]を　倒した！",
+    "translation": "[0101,0000]を　倒した！",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0039_0042",
+    "original": "[0101,0000]を　捕まえた！",
+    "translation": "[0101,0000]を　捕まえた！",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0039_0043",
+    "original": "[0109,0000]を　みつけた！",
+    "translation": "[0109,0000]を　みつけた！",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0039_0044",
+    "original": "鐘を　鳴らした！",
+    "translation": "鐘を　鳴らした！",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0039_0045",
+    "original": "[0101,0000]を　倒した！",
+    "translation": "[0101,0000]を　倒した！",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0039_0046",
+    "original": "[0101,0000]を　捕まえた！",
+    "translation": "[0101,0000]を　捕まえた！",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0039_0047",
+    "original": "[0109,0000]を　みつけた！",
+    "translation": "[0109,0000]を　みつけた！",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0039_0048",
+    "original": "[0109,0000]を　みつけた！",
+    "translation": "[0109,0000]を　みつけた！",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0039_0049",
+    "original": "[0101,0000]が　うまれた！",
+    "translation": "[0101,0000]が　うまれた！",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0039_0050",
+    "original": "[0101,0000]を　釣りあげた！",
+    "translation": "[0101,0000]を　釣りあげた！",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0039_0051",
+    "original": "[0101,0000]を　みつけた！",
+    "translation": "[0101,0000]を　みつけた！",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_common_0039_0052",
+    "original": "迷子を　助けてあげた！",
+    "translation": "迷子を　助けてあげた！",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_common_0039_0053",
+    "original": "[0109,0000]を　渡した",
+    "translation": "[0109,0000]を　渡した",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_common_0039_0054",
+    "original": "エリートトレーナーを　倒した",
+    "translation": "エリートトレーナーを　倒した",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_common_0039_0055",
+    "original": "道具交換に　成功！",
+    "translation": "道具交換に　成功！",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_common_0039_0056",
+    "original": "[0109,0000]を　買った！",
+    "translation": "[0109,0000]を　買った！",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_common_0039_0057",
+    "original": "クイズに　正解した！",
+    "translation": "クイズに　正解した！",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_common_0039_0058",
+    "original": "じゃんけんに　勝った！",
+    "translation": "じゃんけんに　勝った！",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_common_0039_0059",
+    "original": "[0109,0000]を　もらった！",
+    "translation": "[0109,0000]を　もらった！",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_common_0039_0060",
+    "original": "お金が　足りない！",
+    "translation": "お金が　足りない！",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_common_0039_0061",
+    "original": "じゃんけんに　負けた！",
+    "translation": "じゃんけんに　負けた！",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_common_0039_0062",
+    "original": "[0102,0000]が　ひんしです",
+    "translation": "[0102,0000]が　ひんしです",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_common_0039_0063",
+    "original": "[0102,0000]のＨＰが　少ない！",
+    "translation": "[0102,0000]のＨＰが　少ない！",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_common_0039_0064",
+    "original": "[0102,0000]のＰＰが　少ない！",
+    "translation": "[0102,0000]のＰＰが　少ない！",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_common_0039_0065",
+    "original": "[011C,0000]",
+    "translation": "[011C,0000]",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_common_0039_0066",
+    "original": "[0100,0000]の\n[0110,0001]を\n使いますか？",
+    "translation": "[0100,0000]の\n[0110,0001]を\n使いますか？",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_common_0039_0067",
+    "original": "",
+    "translation": "",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_common_0039_0068",
+    "original": "",
+    "translation": "",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_common_0039_0069",
+    "original": "[0105,0000]と\n発言しました",
+    "translation": "[0105,0000]と\n発言しました",
+    "index": 69
+  },
+  {
+    "key": "B2W2_messages_common_0039_0070",
+    "original": "残り時間",
+    "translation": "残り時間",
+    "index": 70
+  },
+  {
+    "key": "B2W2_messages_common_0039_0071",
+    "original": "参加人数",
+    "translation": "参加人数",
+    "index": 71
+  },
+  {
+    "key": "B2W2_messages_common_0039_0072",
+    "original": "クリア目標[0203,0000]ひき",
+    "translation": "クリア目標[0203,0000]ひき",
+    "index": 72
+  },
+  {
+    "key": "B2W2_messages_common_0039_0073",
+    "original": "トータルスコア",
+    "translation": "トータルスコア",
+    "index": 73
+  },
+  {
+    "key": "B2W2_messages_common_0039_0074",
+    "original": "報酬",
+    "translation": "報酬",
+    "index": 74
+  },
+  {
+    "key": "B2W2_messages_common_0039_0075",
+    "original": "[0202,0000]人",
+    "translation": "[0202,0000]人",
+    "index": 75
+  },
+  {
+    "key": "B2W2_messages_common_0039_0076",
+    "original": "匹",
+    "translation": "匹",
+    "index": 76
+  },
+  {
+    "key": "B2W2_messages_common_0039_0077",
+    "original": "マイスコア",
+    "translation": "マイスコア",
+    "index": 77
+  },
+  {
+    "key": "B2W2_messages_common_0039_0078",
+    "original": "順位",
+    "translation": "順位",
+    "index": 78
+  },
+  {
+    "key": "B2W2_messages_common_0039_0079",
+    "original": "トップスコア",
+    "translation": "トップスコア",
+    "index": 79
+  },
+  {
+    "key": "B2W2_messages_common_0039_0080",
+    "original": "ハイスコア",
+    "translation": "ハイスコア",
+    "index": 80
+  },
+  {
+    "key": "B2W2_messages_common_0039_0081",
+    "original": "[0203,0000]匹",
+    "translation": "[0203,0000]匹",
+    "index": 81
+  },
+  {
+    "key": "B2W2_messages_common_0039_0082",
+    "original": "[0202,0000]人中　[0202,0001]番目",
+    "translation": "[0202,0000]人中　[0202,0001]番目",
+    "index": 82
+  },
+  {
+    "key": "B2W2_messages_common_0039_0083",
+    "original": "残り時間",
+    "translation": "残り時間",
+    "index": 83
+  },
+  {
+    "key": "B2W2_messages_common_0039_0084",
+    "original": "スコアボーナス",
+    "translation": "スコアボーナス",
+    "index": 84
+  },
+  {
+    "key": "B2W2_messages_common_0039_0085",
+    "original": "ダブルスコア",
+    "translation": "ダブルスコア",
+    "index": 85
+  },
+  {
+    "key": "B2W2_messages_common_0039_0086",
+    "original": "[0109,0000][0201,0001]個",
+    "translation": "[0109,0000][0201,0001]個",
+    "index": 86
+  },
+  {
+    "key": "B2W2_messages_common_0039_0087",
+    "original": "＋[0201,0000]個",
+    "translation": "＋[0201,0000]個",
+    "index": 87
+  },
+  {
+    "key": "B2W2_messages_common_0039_0088",
+    "original": "[0203,0000]個",
+    "translation": "[0203,0000]個",
+    "index": 88
+  },
+  {
+    "key": "B2W2_messages_common_0039_0089",
+    "original": "[0203,0000]回",
+    "translation": "[0203,0000]回",
+    "index": 89
+  },
+  {
+    "key": "B2W2_messages_common_0039_0090",
+    "original": "[0203,0000]",
+    "translation": "[0203,0000]",
+    "index": 90
+  },
+  {
+    "key": "B2W2_messages_common_0039_0091",
+    "original": "クリア目標[0203,0000]人",
+    "translation": "クリア目標[0203,0000]人",
+    "index": 91
+  },
+  {
+    "key": "B2W2_messages_common_0039_0092",
+    "original": "クリア目標[0203,0000]個",
+    "translation": "クリア目標[0203,0000]個",
+    "index": 92
+  },
+  {
+    "key": "B2W2_messages_common_0039_0093",
+    "original": "クリア目標[0203,0000]回",
+    "translation": "クリア目標[0203,0000]回",
+    "index": 93
+  },
+  {
+    "key": "B2W2_messages_common_0039_0094",
+    "original": "クリア目標[0203,0000]",
+    "translation": "クリア目標[0203,0000]",
+    "index": 94
+  },
+  {
+    "key": "B2W2_messages_common_0039_0095",
+    "original": "[0109,0000][0201,0001]個～",
+    "translation": "[0109,0000][0201,0001]個～",
+    "index": 95
+  },
+  {
+    "key": "B2W2_messages_common_0039_0096",
+    "original": "[0201,0000]分[0201,0001]秒",
+    "translation": "[0201,0000]分[0201,0001]秒",
+    "index": 96
+  },
+  {
+    "key": "B2W2_messages_common_0039_0097",
+    "original": "[0201,0000]分",
+    "translation": "[0201,0000]分",
+    "index": 97
+  },
+  {
+    "key": "B2W2_messages_common_0039_0098",
+    "original": "[0100,0000]のスコア[0203,0001]匹",
+    "translation": "[0100,0000]のスコア[0203,0001]匹",
+    "index": 98
+  },
+  {
+    "key": "B2W2_messages_common_0039_0099",
+    "original": "[0100,0000]のスコア[0203,0001]人",
+    "translation": "[0100,0000]のスコア[0203,0001]人",
+    "index": 99
+  },
+  {
+    "key": "B2W2_messages_common_0039_0100",
+    "original": "[0100,0000]のスコア[0203,0001]個",
+    "translation": "[0100,0000]のスコア[0203,0001]個",
+    "index": 100
+  },
+  {
+    "key": "B2W2_messages_common_0039_0101",
+    "original": "[0100,0000]のスコア[0203,0001]回",
+    "translation": "[0100,0000]のスコア[0203,0001]回",
+    "index": 101
+  },
+  {
+    "key": "B2W2_messages_common_0039_0102",
+    "original": "[0100,0000]のスコア[0203,0001]",
+    "translation": "[0100,0000]のスコア[0203,0001]",
+    "index": 102
+  },
+  {
+    "key": "B2W2_messages_common_0039_0103",
+    "original": "ミッション達成！",
+    "translation": "ミッション達成！",
+    "index": 103
+  },
+  {
+    "key": "B2W2_messages_common_0039_0104",
+    "original": "ミッション失敗！",
+    "translation": "ミッション失敗！",
+    "index": 104
+  },
+  {
+    "key": "B2W2_messages_common_0039_0105",
+    "original": "[0100,0000]は　[0109,0001]を\n[0201,0002]個　手に入れた！",
+    "translation": "[0100,0000]は　[0109,0001]を\n[0201,0002]個　手に入れた！",
+    "index": 105
+  },
+  {
+    "key": "B2W2_messages_common_0039_0106",
+    "original": "残念！　[0109,0000]は\nこれ以上　持てない！",
+    "translation": "残念！　[0109,0000]は\nこれ以上　持てない！",
+    "index": 106
+  },
+  {
+    "key": "B2W2_messages_common_0039_0107",
+    "original": "ダブルスコアボーナス　発生！",
+    "translation": "ダブルスコアボーナス　発生！",
+    "index": 107
+  },
+  {
+    "key": "B2W2_messages_common_0039_0108",
+    "original": "[0100,0000]の　想いが\nハイルツリーと　共鳴した！\\f\n\nハイリンクの\n[0143,0001]ＬＶが　[0201,0002]あがった！",
+    "translation": "[0100,0000]の　想いが\nハイルツリーと　共鳴した！\\f\n\nハイリンクの\n[0143,0001]ＬＶが　[0201,0002]あがった！",
+    "index": 108
+  },
+  {
+    "key": "B2W2_messages_common_0039_0109",
+    "original": "みんなの　想いが\nハイルツリーと　共鳴した！\\f\n\nハイリンクの\n[0143,0000]ＬＶが　[0201,0001]あがった！",
+    "translation": "みんなの　想いが\nハイルツリーと　共鳴した！\\f\n\nハイリンクの\n[0143,0000]ＬＶが　[0201,0001]あがった！",
+    "index": 109
+  },
+  {
+    "key": "B2W2_messages_common_0039_0110",
+    "original": "ホワイト",
+    "translation": "ホワイト",
+    "index": 110
+  },
+  {
+    "key": "B2W2_messages_common_0039_0111",
+    "original": "ブラック",
+    "translation": "ブラック",
+    "index": 111
+  },
+  {
+    "key": "B2W2_messages_common_0039_0112",
+    "original": "クリア目標",
+    "translation": "クリア目標",
+    "index": 112
+  }
+]

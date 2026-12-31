@@ -1,0 +1,452 @@
+[
+  {
+    "key": "B2W2_messages_common_0089_0000",
+    "original": "ハイルツリー",
+    "translation": "ハイルツリー",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0089_0001",
+    "original": "デルパワーを　うけとる",
+    "translation": "デルパワーを　うけとる",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0089_0002",
+    "original": "フェスミッションを　うける",
+    "translation": "フェスミッションを　うける",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0089_0003",
+    "original": "きろくを　みる",
+    "translation": "きろくを　みる",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0089_0004",
+    "original": "ミッションの　きろく",
+    "translation": "ミッションの　きろく",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0089_0005",
+    "original": "フェスミッションを　うけてください！",
+    "translation": "フェスミッションを　うけてください！",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0089_0006",
+    "original": "デルパワーを\nうけとって　ください！",
+    "translation": "デルパワーを\nうけとって　ください！",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0089_0007",
+    "original": "ハイルツリーのごうけいＬｖ：　[0202,0000]",
+    "translation": "ハイルツリーのごうけいＬｖ：　[0202,0000]",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0089_0008",
+    "original": "◆ホワイトＬｖ：　[0203,0000]",
+    "translation": "◆ホワイトＬｖ：　[0203,0000]",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0089_0009",
+    "original": "◇ブラックＬｖ：　[0203,0000]",
+    "translation": "◇ブラックＬｖ：　[0203,0000]",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0089_0010",
+    "original": "つかえるデルパワー　　「[0203,0000]こ」",
+    "translation": "つかえるデルパワー　　「[0203,0000]こ」",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0089_0011",
+    "original": "たっせいしたミッション",
+    "translation": "たっせいしたミッション",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0089_0012",
+    "original": "かいさいしたミッション",
+    "translation": "かいさいしたミッション",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0089_0013",
+    "original": "さんかしたミッション",
+    "translation": "さんかしたミッション",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0089_0014",
+    "original": "さいこうにんずう",
+    "translation": "さいこうにんずう",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0089_0015",
+    "original": "トップスコア",
+    "translation": "トップスコア",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0089_0016",
+    "original": "[0204,0000]かい",
+    "translation": "[0204,0000]かい",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0089_0017",
+    "original": "[0204,0000]かい",
+    "translation": "[0204,0000]かい",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0089_0018",
+    "original": "[0204,0000]かい",
+    "translation": "[0204,0000]かい",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0089_0019",
+    "original": "[0202,0000]にん",
+    "translation": "[0202,0000]にん",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0089_0020",
+    "original": "[0204,0000]かい",
+    "translation": "[0204,0000]かい",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0089_0021",
+    "original": "ミッションを　かいしする",
+    "translation": "ミッションを　かいしする",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0089_0022",
+    "original": "ミッションを　じっしちゅう",
+    "translation": "ミッションを　じっしちゅう",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0089_0023",
+    "original": "ミッションを　かいし　します！[BE02,005A]",
+    "translation": "ミッションを　かいし　します！[BE02,005A]",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0089_0024",
+    "original": "すでに　べつの　ミッションが\nかいしされて　います",
+    "translation": "すでに　べつの　ミッションが\nかいしされて　います",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0089_0025",
+    "original": "６つの　ミッションから\n１つ　えらんでください",
+    "translation": "６つの　ミッションから\n１つ　えらんでください",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0089_0026",
+    "original": "ミッションを　えらんでください",
+    "translation": "ミッションを　えらんでください",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0089_0027",
+    "original": "せかいが３つ　つながっているときは\nこのミッションを　うけられません",
+    "translation": "せかいが３つ　つながっているときは\nこのミッションを　うけられません",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0089_0028",
+    "original": "ぼうけんしゃが　ハイリンクにいるので\nミッションを　うけることが　できません",
+    "translation": "ぼうけんしゃが　ハイリンクにいるので\nミッションを　うけることが　できません",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0089_0029",
+    "original": "ミッションを　えらぶことで\nあいてを　たすけることが　できます\\f\n\nまず　はじめに　このなかから\n『サポート　ミッション』を　えらび\\r\n\nミッションを　かいしして　ください",
+    "translation": "ミッションを　えらぶことで\nあいてを　たすけることが　できます\\f\n\nまず　はじめに　このなかから\n『サポート　ミッション』を　えらび\\r\n\nミッションを　かいしして　ください",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0089_0030",
+    "original": "べつの　ミッションを\nえらんで　います\\f\n\nまずは　『サポート　ミッション』を\nえらんで　かいしして　ください",
+    "translation": "べつの　ミッションを\nえらんで　います\\f\n\nまずは　『サポート　ミッション』を\nえらんで　かいしして　ください",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0089_0031",
+    "original": "[0203,0000]こ",
+    "translation": "[0203,0000]こ",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0089_0032",
+    "original": "はい",
+    "translation": "はい",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0089_0033",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0089_0034",
+    "original": "このデルパワー　を\nハイルツリーから　うけとりますか？",
+    "translation": "このデルパワー　を\nハイルツリーから　うけとりますか？",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0089_0035",
+    "original": "うけとれる　デルパワー",
+    "translation": "うけとれる　デルパワー",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0089_0036",
+    "original": "『[011C,0000]』　を\nハイルツリーから　うけとった！\\f\n\nうけとった『[011C,0000]』を\nＣギアに　とうろくした！",
+    "translation": "『[011C,0000]』　を\nハイルツリーから　うけとった！\\f\n\nうけとった『[011C,0000]』を\nＣギアに　とうろくした！",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0089_0037",
+    "original": "パワーをうけとる",
+    "translation": "パワーをうけとる",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0089_0038",
+    "original": "ハイルツリーから　うけとる\nデルパワーを　えらんでください",
+    "translation": "ハイルツリーから　うけとる\nデルパワーを　えらんでください",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0089_0039",
+    "original": "いま　うけとっている　デルパワー",
+    "translation": "いま　うけとっている　デルパワー",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0089_0040",
+    "original": "デルパワーは　まだ　うけとっていません",
+    "translation": "デルパワーは　まだ　うけとっていません",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0089_0041",
+    "original": "１かい／デルダマ[0203,0000]こ",
+    "translation": "１かい／デルダマ[0203,0000]こ",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0089_0042",
+    "original": "[BD02]◆　ホワイトＬｖ：[0202,0000]　でうけとれます　◆\n\nいまのＬｖ\n◇ブラックＬｖ：[0202,0002]　　　◆ホワイトＬｖ：[0202,0001]",
+    "translation": "[BD02]◆　ホワイトＬｖ：[0202,0000]　でうけとれます　◆\n\nいまのＬｖ\n◇ブラックＬｖ：[0202,0002]　　　◆ホワイトＬｖ：[0202,0001]",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0089_0043",
+    "original": "[BD02]◇　ブラックＬｖ：[0202,0000]　でうけとれます　◇\n\nいまのＬｖ\n◇ブラックＬｖ：[0202,0002]　　　◆ホワイトＬｖ：[0202,0001]",
+    "translation": "[BD02]◇　ブラックＬｖ：[0202,0000]　でうけとれます　◇\n\nいまのＬｖ\n◇ブラックＬｖ：[0202,0002]　　　◆ホワイトＬｖ：[0202,0001]",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0089_0044",
+    "original": "チャレンジできる　フェスミッション",
+    "translation": "チャレンジできる　フェスミッション",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0089_0045",
+    "original": "チャレンジする　フェスミッションを\nえらんでください",
+    "translation": "チャレンジする　フェスミッションを\nえらんでください",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0089_0046",
+    "original": "ミッションかいし",
+    "translation": "ミッションかいし",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0089_0047",
+    "original": "[0140,0000]　Lv[0200,0001]を\nかいし　しますか？",
+    "translation": "[0140,0000]　Lv[0200,0001]を\nかいし　しますか？",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0089_0048",
+    "original": "フェスミッション　を\nかいし　します",
+    "translation": "フェスミッション　を\nかいし　します",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0089_0049",
+    "original": "はつどうちゅうの　デルパワー",
+    "translation": "はつどうちゅうの　デルパワー",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0089_0050",
+    "original": "なし",
+    "translation": "なし",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0089_0051",
+    "original": "ハイリンク",
+    "translation": "ハイリンク",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_common_0089_0052",
+    "original": "[0201,0000]：[0201,0001]",
+    "translation": "[0201,0000]：[0201,0001]",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_common_0089_0053",
+    "original": "[011C,0000]を\nつかいますか？\nひつよう[0203,0001]こ／もってる[0203,0002]こ",
+    "translation": "[011C,0000]を\nつかいますか？\nひつよう[0203,0001]こ／もってる[0203,0002]こ",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_common_0089_0054",
+    "original": "デルダマが　たりません\n\nひつよう[0203,0000]こ／もってる[0203,0001]こ",
+    "translation": "デルダマが　たりません\n\nひつよう[0203,0000]こ／もってる[0203,0001]こ",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_common_0089_0055",
+    "original": "ミッションせつめい",
+    "translation": "ミッションせつめい",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_common_0089_0056",
+    "original": "せいげんじかん",
+    "translation": "せいげんじかん",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_common_0089_0057",
+    "original": "クリアもくひょう",
+    "translation": "クリアもくひょう",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_common_0089_0058",
+    "original": "ほうしゅう",
+    "translation": "ほうしゅう",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_common_0089_0059",
+    "original": "ハイスコア",
+    "translation": "ハイスコア",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_common_0089_0060",
+    "original": "[0201,0000]ふん[0201,0001]びょう",
+    "translation": "[0201,0000]ふん[0201,0001]びょう",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_common_0089_0061",
+    "original": "[0203,0000]ひき",
+    "translation": "[0203,0000]ひき",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_common_0089_0062",
+    "original": "[0109,0000][0202,0001]こ",
+    "translation": "[0109,0000][0202,0001]こ",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_common_0089_0063",
+    "original": "L[0200,0000]",
+    "translation": "L[0200,0000]",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_common_0089_0064",
+    "original": "[0201,0000]ふん",
+    "translation": "[0201,0000]ふん",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_common_0089_0065",
+    "original": "[0109,0000][0202,0001]こ～",
+    "translation": "[0109,0000][0202,0001]こ～",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_common_0089_0066",
+    "original": "[0203,0000]にん",
+    "translation": "[0203,0000]にん",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_common_0089_0067",
+    "original": "[0203,0000]かい",
+    "translation": "[0203,0000]かい",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_common_0089_0068",
+    "original": "[0203,0000]",
+    "translation": "[0203,0000]",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_common_0089_0069",
+    "original": "トータル",
+    "translation": "トータル",
+    "index": 69
+  },
+  {
+    "key": "B2W2_messages_common_0089_0070",
+    "original": "マイスコア",
+    "translation": "マイスコア",
+    "index": 70
+  },
+  {
+    "key": "B2W2_messages_common_0089_0071",
+    "original": "さいこうきろく",
+    "translation": "さいこうきろく",
+    "index": 71
+  },
+  {
+    "key": "B2W2_messages_common_0089_0072",
+    "original": "デルパワーは　３つまでしか\nうけとれません！\\f\n\nあたらしく　デルパワーを\nうけとる　ために\\r\n\nハイルツリーに　かえす\\r\n\nデルパワーを　えらんでください",
+    "translation": "デルパワーは　３つまでしか\nうけとれません！\\f\n\nあたらしく　デルパワーを\nうけとる　ために\\r\n\nハイルツリーに　かえす\\r\n\nデルパワーを　えらんでください",
+    "index": 72
+  },
+  {
+    "key": "B2W2_messages_common_0089_0073",
+    "original": "『[011C,0000]』　を\nハイルツリーに　かえし\\f\n\n『[011C,0001]』を\nハイルツリーから　うけとった！\\f\n\nうけとった『[011C,0001]』を\nＣギアに　とうろくした！",
+    "translation": "『[011C,0000]』　を\nハイルツリーに　かえし\\f\n\n『[011C,0001]』を\nハイルツリーから　うけとった！\\f\n\nうけとった『[011C,0001]』を\nＣギアに　とうろくした！",
+    "index": 73
+  },
+  {
+    "key": "B2W2_messages_common_0089_0074",
+    "original": "やめる",
+    "translation": "やめる",
+    "index": 74
+  }
+]

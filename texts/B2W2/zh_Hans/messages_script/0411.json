@@ -1,0 +1,98 @@
+[
+  {
+    "key": "B2W2_messages_script_0411_0000",
+    "original": "スプレーの　こうかが　きれた！",
+    "translation": "喷雾的效果消失了！",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_script_0411_0001",
+    "original": "スプレーの　こうかが　きれた！\nつづけて　つかいますか？",
+    "translation": "喷雾的效果消失了！\n要继续使用吗？",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_script_0411_0002",
+    "original": "[0100,0000]は\n[0109,0001]を　つかった！",
+    "translation": "[0100,0000]\n使用了[0109,0001]！",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_script_0411_0003",
+    "original": "ここには\nなにも　いないようだ……",
+    "translation": "这里似乎什么都没有……",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_script_0411_0004",
+    "original": "なぜだか\nあまいかおりは　きえてしまった……",
+    "translation": "不知为何，\n甜甜香气消散了……",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_script_0411_0005",
+    "original": "ポケモンを　つりあげた！\\f\n",
+    "translation": "钓到宝可梦了！\\f\n",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_script_0411_0006",
+    "original": "つれないなあ……\\f\n",
+    "translation": "没有钓到……\\f\n",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_script_0411_0007",
+    "original": "つりざおを　あげるのが　はやすぎた！\\f\n",
+    "translation": "收杆太早了！\\f\n",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_script_0411_0008",
+    "original": "つりざおを　あげるのが　おそすぎた！\\f\n",
+    "translation": "收杆太迟了！\\f\n",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_script_0411_0009",
+    "original": "[0100,0000]は　ハイリンクに\nワープした！\\f\n",
+    "translation": "[0100,0000]传送到\n连入了！\\f\n",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_script_0411_0010",
+    "original": "ここでは　ハイリンクに\nワープできない！",
+    "translation": "这里不能传送到\n连入！",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_script_0411_0011",
+    "original": "ハイリンクで　ミッションを\nおこなっているため　ワープできません",
+    "translation": "由于连入中有任务\n正在进行，所以无法进行传送。",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_script_0411_0012",
+    "original": "だれかと　コネクトちゅう　なので\nハイリンクに　ワープできません",
+    "translation": "正在和别人连接，\n无法传送至连入。",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_script_0411_0013",
+    "original": "……ハイリンクで　おこなわれている\nミッションに　さんかします！\\f\n\nしゅうりょうごは　ここに　もどります\\f\n\nミッションに　さんかするため\nあいてのハイリンクに　ワープした！\\f\n",
+    "translation": "……参加正在连入\n进行的任务！\\f\n\n结束后将会返回这里。\\f\n\n为参加任务\n传送到了对方的连入！\\f\n",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_script_0411_0014",
+    "original": "つうしんが　きれました",
+    "translation": "连接已断开。",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_script_0411_0015",
+    "original": "ふたりで　いるときは\nハイリンクに　ワープできません",
+    "translation": "两个人的时候\n无法传送到连入。",
+    "index": 15
+  }
+]

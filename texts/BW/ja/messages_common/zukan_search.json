@@ -1,0 +1,644 @@
+[
+  {
+    "key": "BW_messages_common_0272_0000",
+    "original": "『けんさく　モード』",
+    "translation": "『けんさく　モード』",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0272_0001",
+    "original": "じょうけんを　いれて　ください",
+    "translation": "じょうけんを　いれて　ください",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0272_0002",
+    "original": "『けんさくの　けっか』",
+    "translation": "『けんさくの　けっか』",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0272_0003",
+    "original": "みつかったかず　[0202,0000]",
+    "translation": "みつかったかず　[0202,0000]",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0272_0004",
+    "original": "ならびじゅんを　いれてください",
+    "translation": "ならびじゅんを　いれてください",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0272_0005",
+    "original": "なまえの　かしらもじを　いれてください",
+    "translation": "なまえの　かしらもじを　いれてください",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0272_0006",
+    "original": "タイプを　いれてください",
+    "translation": "タイプを　いれてください",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0272_0007",
+    "original": "かたちを　いれてください",
+    "translation": "かたちを　いれてください",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0272_0008",
+    "original": "いろを　いれてください",
+    "translation": "いろを　いれてください",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0272_0009",
+    "original": "ポケモンが　みつかりました！",
+    "translation": "ポケモンが　みつかりました！",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0272_0010",
+    "original": "ポケモンが　みつかりません……",
+    "translation": "ポケモンが　みつかりません……",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0272_0011",
+    "original": "けんさく　しています……",
+    "translation": "けんさく　しています……",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0272_0012",
+    "original": "ならび",
+    "translation": "ならび",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0272_0013",
+    "original": "なまえ",
+    "translation": "なまえ",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0272_0014",
+    "original": "タイプ",
+    "translation": "タイプ",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0272_0015",
+    "original": "いろ",
+    "translation": "いろ",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0272_0016",
+    "original": "かたち",
+    "translation": "かたち",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0272_0017",
+    "original": "イッシュずかん：けんさくモード",
+    "translation": "イッシュずかん：けんさくモード",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0272_0018",
+    "original": "ぜんこくずかん：けんさくモード",
+    "translation": "ぜんこくずかん：けんさくモード",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0272_0019",
+    "original": "リセット",
+    "translation": "リセット",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0272_0020",
+    "original": "スタート",
+    "translation": "スタート",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0272_0021",
+    "original": "やめる",
+    "translation": "やめる",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0272_0022",
+    "original": "[0202,0000]．[0200,0001]",
+    "translation": "[0202,0000]．[0200,0001]",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0272_0023",
+    "original": "けってい",
+    "translation": "けってい",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0272_0024",
+    "original": "やめる",
+    "translation": "やめる",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_common_0272_0025",
+    "original": "ばんごうじゅん",
+    "translation": "ばんごうじゅん",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_common_0272_0026",
+    "original": "ごじゅうおん",
+    "translation": "ごじゅうおん",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_common_0272_0027",
+    "original": "おもいじゅん",
+    "translation": "おもいじゅん",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_common_0272_0028",
+    "original": "かるいじゅん",
+    "translation": "かるいじゅん",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_common_0272_0029",
+    "original": "たかいじゅん",
+    "translation": "たかいじゅん",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_common_0272_0030",
+    "original": "ひくいじゅん",
+    "translation": "ひくいじゅん",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_common_0272_0031",
+    "original": "あく",
+    "translation": "あく",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_common_0272_0032",
+    "original": "いわ",
+    "translation": "いわ",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_common_0272_0033",
+    "original": "エスパー",
+    "translation": "エスパー",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_common_0272_0034",
+    "original": "かくとう",
+    "translation": "かくとう",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_common_0272_0035",
+    "original": "くさ",
+    "translation": "くさ",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_common_0272_0036",
+    "original": "こおり",
+    "translation": "こおり",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_common_0272_0037",
+    "original": "ゴースト",
+    "translation": "ゴースト",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_common_0272_0038",
+    "original": "じめん",
+    "translation": "じめん",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_common_0272_0039",
+    "original": "でんき",
+    "translation": "でんき",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_common_0272_0040",
+    "original": "どく",
+    "translation": "どく",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_common_0272_0041",
+    "original": "ドラゴン",
+    "translation": "ドラゴン",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_common_0272_0042",
+    "original": "ノーマル",
+    "translation": "ノーマル",
+    "index": 42
+  },
+  {
+    "key": "BW_messages_common_0272_0043",
+    "original": "はがね",
+    "translation": "はがね",
+    "index": 43
+  },
+  {
+    "key": "BW_messages_common_0272_0044",
+    "original": "ひこう",
+    "translation": "ひこう",
+    "index": 44
+  },
+  {
+    "key": "BW_messages_common_0272_0045",
+    "original": "ほのお",
+    "translation": "ほのお",
+    "index": 45
+  },
+  {
+    "key": "BW_messages_common_0272_0046",
+    "original": "みず",
+    "translation": "みず",
+    "index": 46
+  },
+  {
+    "key": "BW_messages_common_0272_0047",
+    "original": "むし",
+    "translation": "むし",
+    "index": 47
+  },
+  {
+    "key": "BW_messages_common_0272_0048",
+    "original": "――――",
+    "translation": "――――",
+    "index": 48
+  },
+  {
+    "key": "BW_messages_common_0272_0049",
+    "original": "／",
+    "translation": "／",
+    "index": 49
+  },
+  {
+    "key": "BW_messages_common_0272_0050",
+    "original": "――――",
+    "translation": "――――",
+    "index": 50
+  },
+  {
+    "key": "BW_messages_common_0272_0051",
+    "original": "ア.",
+    "translation": "ア.",
+    "index": 51
+  },
+  {
+    "key": "BW_messages_common_0272_0052",
+    "original": "イ",
+    "translation": "イ",
+    "index": 52
+  },
+  {
+    "key": "BW_messages_common_0272_0053",
+    "original": "ウ",
+    "translation": "ウ",
+    "index": 53
+  },
+  {
+    "key": "BW_messages_common_0272_0054",
+    "original": "エ",
+    "translation": "エ",
+    "index": 54
+  },
+  {
+    "key": "BW_messages_common_0272_0055",
+    "original": "オ",
+    "translation": "オ",
+    "index": 55
+  },
+  {
+    "key": "BW_messages_common_0272_0056",
+    "original": "カ.",
+    "translation": "カ.",
+    "index": 56
+  },
+  {
+    "key": "BW_messages_common_0272_0057",
+    "original": "キ",
+    "translation": "キ",
+    "index": 57
+  },
+  {
+    "key": "BW_messages_common_0272_0058",
+    "original": "ク",
+    "translation": "ク",
+    "index": 58
+  },
+  {
+    "key": "BW_messages_common_0272_0059",
+    "original": "ケ",
+    "translation": "ケ",
+    "index": 59
+  },
+  {
+    "key": "BW_messages_common_0272_0060",
+    "original": "コ",
+    "translation": "コ",
+    "index": 60
+  },
+  {
+    "key": "BW_messages_common_0272_0061",
+    "original": "サ.",
+    "translation": "サ.",
+    "index": 61
+  },
+  {
+    "key": "BW_messages_common_0272_0062",
+    "original": "シ",
+    "translation": "シ",
+    "index": 62
+  },
+  {
+    "key": "BW_messages_common_0272_0063",
+    "original": "ス",
+    "translation": "ス",
+    "index": 63
+  },
+  {
+    "key": "BW_messages_common_0272_0064",
+    "original": "セ",
+    "translation": "セ",
+    "index": 64
+  },
+  {
+    "key": "BW_messages_common_0272_0065",
+    "original": "ソ",
+    "translation": "ソ",
+    "index": 65
+  },
+  {
+    "key": "BW_messages_common_0272_0066",
+    "original": "タ.",
+    "translation": "タ.",
+    "index": 66
+  },
+  {
+    "key": "BW_messages_common_0272_0067",
+    "original": "チ",
+    "translation": "チ",
+    "index": 67
+  },
+  {
+    "key": "BW_messages_common_0272_0068",
+    "original": "ツ",
+    "translation": "ツ",
+    "index": 68
+  },
+  {
+    "key": "BW_messages_common_0272_0069",
+    "original": "テ",
+    "translation": "テ",
+    "index": 69
+  },
+  {
+    "key": "BW_messages_common_0272_0070",
+    "original": "ト",
+    "translation": "ト",
+    "index": 70
+  },
+  {
+    "key": "BW_messages_common_0272_0071",
+    "original": "ナ.",
+    "translation": "ナ.",
+    "index": 71
+  },
+  {
+    "key": "BW_messages_common_0272_0072",
+    "original": "ニ",
+    "translation": "ニ",
+    "index": 72
+  },
+  {
+    "key": "BW_messages_common_0272_0073",
+    "original": "ヌ",
+    "translation": "ヌ",
+    "index": 73
+  },
+  {
+    "key": "BW_messages_common_0272_0074",
+    "original": "ネ",
+    "translation": "ネ",
+    "index": 74
+  },
+  {
+    "key": "BW_messages_common_0272_0075",
+    "original": "ノ",
+    "translation": "ノ",
+    "index": 75
+  },
+  {
+    "key": "BW_messages_common_0272_0076",
+    "original": "ハ.",
+    "translation": "ハ.",
+    "index": 76
+  },
+  {
+    "key": "BW_messages_common_0272_0077",
+    "original": "ヒ",
+    "translation": "ヒ",
+    "index": 77
+  },
+  {
+    "key": "BW_messages_common_0272_0078",
+    "original": "フ",
+    "translation": "フ",
+    "index": 78
+  },
+  {
+    "key": "BW_messages_common_0272_0079",
+    "original": "ヘ",
+    "translation": "ヘ",
+    "index": 79
+  },
+  {
+    "key": "BW_messages_common_0272_0080",
+    "original": "ホ",
+    "translation": "ホ",
+    "index": 80
+  },
+  {
+    "key": "BW_messages_common_0272_0081",
+    "original": "マ.",
+    "translation": "マ.",
+    "index": 81
+  },
+  {
+    "key": "BW_messages_common_0272_0082",
+    "original": "ミ",
+    "translation": "ミ",
+    "index": 82
+  },
+  {
+    "key": "BW_messages_common_0272_0083",
+    "original": "ム",
+    "translation": "ム",
+    "index": 83
+  },
+  {
+    "key": "BW_messages_common_0272_0084",
+    "original": "メ",
+    "translation": "メ",
+    "index": 84
+  },
+  {
+    "key": "BW_messages_common_0272_0085",
+    "original": "モ",
+    "translation": "モ",
+    "index": 85
+  },
+  {
+    "key": "BW_messages_common_0272_0086",
+    "original": "ヤ.",
+    "translation": "ヤ.",
+    "index": 86
+  },
+  {
+    "key": "BW_messages_common_0272_0087",
+    "original": "ユ",
+    "translation": "ユ",
+    "index": 87
+  },
+  {
+    "key": "BW_messages_common_0272_0088",
+    "original": "ヨ",
+    "translation": "ヨ",
+    "index": 88
+  },
+  {
+    "key": "BW_messages_common_0272_0089",
+    "original": "ラ.",
+    "translation": "ラ.",
+    "index": 89
+  },
+  {
+    "key": "BW_messages_common_0272_0090",
+    "original": "リ",
+    "translation": "リ",
+    "index": 90
+  },
+  {
+    "key": "BW_messages_common_0272_0091",
+    "original": "ル",
+    "translation": "ル",
+    "index": 91
+  },
+  {
+    "key": "BW_messages_common_0272_0092",
+    "original": "レ",
+    "translation": "レ",
+    "index": 92
+  },
+  {
+    "key": "BW_messages_common_0272_0093",
+    "original": "ロ",
+    "translation": "ロ",
+    "index": 93
+  },
+  {
+    "key": "BW_messages_common_0272_0094",
+    "original": "ワ.",
+    "translation": "ワ.",
+    "index": 94
+  },
+  {
+    "key": "BW_messages_common_0272_0095",
+    "original": "―",
+    "translation": "―",
+    "index": 95
+  },
+  {
+    "key": "BW_messages_common_0272_0096",
+    "original": "あか",
+    "translation": "あか",
+    "index": 96
+  },
+  {
+    "key": "BW_messages_common_0272_0097",
+    "original": "あお",
+    "translation": "あお",
+    "index": 97
+  },
+  {
+    "key": "BW_messages_common_0272_0098",
+    "original": "き",
+    "translation": "き",
+    "index": 98
+  },
+  {
+    "key": "BW_messages_common_0272_0099",
+    "original": "みどり",
+    "translation": "みどり",
+    "index": 99
+  },
+  {
+    "key": "BW_messages_common_0272_0100",
+    "original": "くろ",
+    "translation": "くろ",
+    "index": 100
+  },
+  {
+    "key": "BW_messages_common_0272_0101",
+    "original": "ちゃ",
+    "translation": "ちゃ",
+    "index": 101
+  },
+  {
+    "key": "BW_messages_common_0272_0102",
+    "original": "むらさき",
+    "translation": "むらさき",
+    "index": 102
+  },
+  {
+    "key": "BW_messages_common_0272_0103",
+    "original": "はい",
+    "translation": "はい",
+    "index": 103
+  },
+  {
+    "key": "BW_messages_common_0272_0104",
+    "original": "しろ",
+    "translation": "しろ",
+    "index": 104
+  },
+  {
+    "key": "BW_messages_common_0272_0105",
+    "original": "もも",
+    "translation": "もも",
+    "index": 105
+  },
+  {
+    "key": "BW_messages_common_0272_0106",
+    "original": "――――",
+    "translation": "――――",
+    "index": 106
+  }
+]

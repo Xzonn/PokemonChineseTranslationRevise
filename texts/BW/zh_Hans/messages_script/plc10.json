@@ -1,0 +1,2888 @@
+[
+  {
+    "key": "BW_messages_script_0322_0000",
+    "original": "no data",
+    "translation": "no data",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_script_0322_0001",
+    "original": "シュウサク『あっ　ぼくさ\nブラックシティに　ひっこすんだ！\\r\nとかいの　しげきが　まってる！",
+    "translation": "秀作：啊，我要搬到\n黑色市！\\r\n都市的刺激在等着我！",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_script_0322_0002",
+    "original": "シュウサク『ホワイトフォレストにも\nいいところは　あるけれど\\r\nこの　しげきの　なさは　たいくつ！",
+    "translation": "秀作：白森林虽然也是个\n好地方，\\r\n但是太不刺激了！",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_script_0322_0003",
+    "original": "シュウサク『ホワイトフォレストにも\nいいところは　あるけれど\\f\nだいとかいの　しげきを　バリバリに\nうけたいな　ぼくは！",
+    "translation": "秀作：白森林虽然也是个\n好地方。\\f\n但我更想要的是大城市\n那刺激的感觉！",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_script_0322_0004",
+    "original": "シュウサク『しげきに　うえた　ぼくが\nいきたいのは　ブラックシティ！\\r\nよかったら　つれていって　くれない？",
+    "translation": "秀作：追求刺激的我\n最想去的是黑色市！\\r\n可以的话能带我去吗？",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_script_0322_0005",
+    "original": "えっ！　ダメかー……\nきが　かわったら　よろしくね",
+    "translation": "哎？不行吗……\n等你改变主意了再说吧。",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_script_0322_0006",
+    "original": "あっ　ごめん！\nべつの　ところから　さそわれてたよ",
+    "translation": "啊，抱歉！\n已经有别人叫我去了。",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_script_0322_0007",
+    "original": "no data",
+    "translation": "no data",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_script_0322_0008",
+    "original": "わっ　ほんとうに？\\f\nうれしいな！　あたらしい　しげきが\nぼくを　まっている！\\r\nブラックシティで　まってるね！",
+    "translation": "哇！真的？\\f\n太开心了！新的刺激\n在等着我！\\r\n我在黑色市等你！",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_script_0322_0009",
+    "original": "ヒロコ『なれた　この\nせいかつを　かえるため\\r\nブラックシティに　ひっこすの！\\f\nとかいの　くうきが　たのしみなの！",
+    "translation": "裕子：为了改变\n这已经习惯了的生活，\\r\n我要搬到黑色市！\\f\n好期待都市的空气！",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_script_0322_0010",
+    "original": "ヒロコ『すみなれた　ばしょを　はなれ\nみしらぬ　ばしょで　しんせいかつ！\\r\nおんなのこ　なら　あこがれるよね",
+    "translation": "裕子：离开住惯了的地方，\n在未知的地方开始新生活！\\r\n女孩子都憧憬这样的生活。",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_script_0322_0011",
+    "original": "ヒロコ『おんなのこなら　だれでも\nだいとかいに　こい　こがれちゃうわ！",
+    "translation": "裕子：女孩子都会\n向往大都市的生活！",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_script_0322_0012",
+    "original": "ヒロコ『すみなれた　ばしょを　はなれ\nみしらぬ　ばしょで　しんせいかつ！\\f\nわたしの　メガネに　うつった　あなた\nブラックシティに　つれていって！",
+    "translation": "裕子：离开住惯了的地方，\n在陌生的地方开始新生活！\\f\n你可是我这副眼镜\n看中的人，带我去黑色市吧！",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_script_0322_0013",
+    "original": "わたしじゃ　ダメかな？\nつれていって　ほしいなー……",
+    "translation": "我不行吗？\n好想你带我去啊……",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_script_0322_0014",
+    "original": "ごめんなさい！\\f\nべつの　ひとの　おメガネに\nかなっちゃった　みたい",
+    "translation": "抱歉！\\f\n我好像已经被\n另一个人看中了。",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_script_0322_0015",
+    "original": "no data",
+    "translation": "no data",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_script_0322_0016",
+    "original": "わたしの　メガネに\nうつっただけは　あるわね！\\r\nブラックシティで　まってるね！",
+    "translation": "不愧是我这副眼镜\n看中的人！\\r\n我在黑色市等你！",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_script_0322_0017",
+    "original": "タクロウ『お　わりーな\nオレ　ブラックシティに　ひっこすわ\\f\nひとそれぞれ　むいてる\nばしょって　あるだろ？",
+    "translation": "卓郎：哦！抱歉啊，\n我要搬到黑色市。\\f\n每个人都有\n适合自己的地方吧？",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_script_0322_0018",
+    "original": "タクロウ『ツッパる　あいてが　いねー\nブラックシティに　いきたいぜ……",
+    "translation": "卓郎：这里没人让我耍威风啊，\n我想去黑色市……",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_script_0322_0019",
+    "original": "タクロウ『そっちの　ブラックシティ\nすげー　かがやいてるな\\r\nオレも　そっちに　いきたいぜ",
+    "translation": "卓郎：那边的黑色市的\n光芒好耀眼啊，\\r\n我想去那边。",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_script_0322_0020",
+    "original": "タクロウ『ツッパる　あいてが　いねー\\f\nなあ　オレを　ブラックシティに\nつれていって　くれねーか？",
+    "translation": "卓郎：这里没人让我耍威风啊！\\f\n你能把我带去\n黑色市吗？",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_script_0322_0021",
+    "original": "そうかよ……\\f\nおまえが　つれていきたくなる　ぐらい\nオトコ　みがくからよ　みといてくれ",
+    "translation": "是吗……\\f\n我会不断磨练自己，\n让你改变主意的。",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_script_0322_0022",
+    "original": "すまねえ……\nほかのひとに　さそわれてたぜ\\r\nまた　さそってくれよ",
+    "translation": "抱歉……\n已经有其他人找我去了，\\r\n下次再说吧。",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_script_0322_0023",
+    "original": "no data",
+    "translation": "no data",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_script_0322_0024",
+    "original": "かんしゃ　するぜ\nさて　ブラックシティで\\r\nヘッドに　なっか！",
+    "translation": "谢了！\n接下来我就去黑色市\\r\n当老大吧！",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_script_0322_0025",
+    "original": "サトコ『わたし　マチに\nいくことに　したんぞいね！\\f\nやわやわぁっと　した　せいかつも\nこれで　おわりやげん！",
+    "translation": "慧子：我决定去\n大城市了！\\f\n悠闲的生活\n就到此结束了！",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_script_0322_0026",
+    "original": "サトコ『いんぎらぁっと　してるとこ\nちゃわちゃわ　してるとこ\\r\nどっちも　わたしは　すき　ぞいね！",
+    "translation": "慧子：很吵闹的地方和\n非常安静的地方\\r\n我都喜欢！",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_script_0322_0027",
+    "original": "サトコ『ブラックシティ……\nあこがれの　マチ　ぞいね！",
+    "translation": "慧子：黑色市……\n我憧憬的大城市！",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_script_0322_0028",
+    "original": "サトコ『だれか　ブラックシティに\nつれていって　くれんけー\\f\nほんなら！　あなたが\nわたしを　つれてきまっし！",
+    "translation": "慧子：有谁能把我带去\n黑色市的吗！\\f\n求你了！带我去吧！",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_script_0322_0029",
+    "original": "なんで　だめなんー？\nじゃー　こんど　つれてってやー！",
+    "translation": "为什么不行？\n下次一定要带我去啊！",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_script_0322_0030",
+    "original": "わぁ　ごめんなー\nほかのひとに　さそわれとれんてー！",
+    "translation": "哇，抱歉！\n我已经收到别人的邀请了！",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_script_0322_0031",
+    "original": "no data",
+    "translation": "no data",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_script_0322_0032",
+    "original": "あんやとー！\nさきに　マチ　いっとるねー！",
+    "translation": "谢谢啦！\n我先去城里啦！",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_script_0322_0033",
+    "original": "マサオ『あのさ　あのさ！\nブラックシティに　ひっこすんだ！\\f\nやっぱり　でっかーーい\nビルが　ないと　おちつかないよなー！",
+    "translation": "正雄：那个那个！\n我要搬到黑色市！\\f\n果然没有很大的\n高楼大厦我始终是不安心啊！",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_script_0322_0034",
+    "original": "マサオ『あー！　ヒマ！　ヒマだなー\nブラックシティに　いきたいなー！",
+    "translation": "正雄：啊！好闲好闲啊！\n好想去黑色市啊！",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_script_0322_0035",
+    "original": "マサオ『あー！　そっちの！\nブラックシティ　おもしろそう\\r\nいいな！　いいなー！！",
+    "translation": "正雄：啊！那边的\n黑色市好像很有意思，\\r\n真是不错啊！",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_script_0322_0036",
+    "original": "マサオ『あー！　ヒマ！　ヒマだなー\nブラックシティに　いきたいなー！\\f\nそうだ！　きみさ\nぼくを　つれてって　くれよ！",
+    "translation": "正雄：啊！好闲啊好闲！\n想去黑色市！\\f\n对了！你能\n带我去吗！",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_script_0322_0037",
+    "original": "えー　だめなの？\nきが　かわったら　たのむよー！",
+    "translation": "哎？不行？\n等你改变主意了，再拜托你啦！",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_script_0322_0038",
+    "original": "あー！　ごめん！！\nべつのひとの　ところに　いくんだった！",
+    "translation": "啊！抱歉！\n我要去别人那里！",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_script_0322_0039",
+    "original": "no data",
+    "translation": "no data",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_script_0322_0040",
+    "original": "ありがとう！\\f\nさきに　ブラックシティに\nいってるよ　またね！",
+    "translation": "谢谢！\\f\n那我就先去黑色市了，\n再见！",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_script_0322_0041",
+    "original": "ミキ『アタシ　ブラックシティに\nいくことに　したのー\\f\nちょっと　おそい　アタシが\nなじめるか　ふあん　だけどねー",
+    "translation": "美纪：我决定去\n黑色市。\\f\n不知道有点迟钝的我\n能不能适应得来。",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_script_0322_0042",
+    "original": "ミキ『ここは　いごこち　いいけどー\nちょっと　しげきが　たりないのよね",
+    "translation": "美纪：这里很舒服，\n但是缺少一点刺激。",
+    "index": 42
+  },
+  {
+    "key": "BW_messages_script_0322_0043",
+    "original": "ミキ『ブラックシティ……\\f\nたのしそうねー　アタシでも\nいけるなら　いってみたいなぁー",
+    "translation": "美纪：黑色市……\\f\n很有意思啊，\n要是我能去的话也想去看看。",
+    "index": 43
+  },
+  {
+    "key": "BW_messages_script_0322_0044",
+    "original": "ミキ『ブラックシティ……\\f\nたのしそうねー　アタシでも\nいけるなら　いってみたいなぁー\\f\nねぇ　アタシを\nつれていって　くれませんかぁー？",
+    "translation": "美纪：黑色市……\\f\n很有意思啊，\n我也想去看看。\\f\n你能带我去吗？",
+    "index": 44
+  },
+  {
+    "key": "BW_messages_script_0322_0045",
+    "original": "グスン……\nアタシじゃ　ダメかなぁー？",
+    "translation": "呜……\n我不行吗？",
+    "index": 45
+  },
+  {
+    "key": "BW_messages_script_0322_0046",
+    "original": "わ！　ほかのひとに　さそわれてたの\nごめんなさい",
+    "translation": "哇！有其他人叫我去了，\n抱歉啊。",
+    "index": 46
+  },
+  {
+    "key": "BW_messages_script_0322_0047",
+    "original": "no data",
+    "translation": "no data",
+    "index": 47
+  },
+  {
+    "key": "BW_messages_script_0322_0048",
+    "original": "ありがとうー！\\f\nアタシ　ブラックシティで\nがんばって　みるねー",
+    "translation": "谢谢！\\f\n我会在黑色市\n好好努力的！",
+    "index": 48
+  },
+  {
+    "key": "BW_messages_script_0322_0049",
+    "original": "タクマ『やあ！　おれさ\nブラックシティに　ひっこすんだ\\f\nおれより　つよい　トレーナーが\nあつまるところで　つよく　なるんだ！",
+    "translation": "拓马：呀！我要搬到\n黑色市。\\f\n我要在比我还强的\n训练家聚集的地方变强！",
+    "index": 49
+  },
+  {
+    "key": "BW_messages_script_0322_0050",
+    "original": "タクマ『セイ！　セイ　セイ……\nどうも　きあいが　はいらないなー\\f\nしぜんに　かこまれてると\nおちついちゃうんだよなー……",
+    "translation": "拓马：哈！哈……\n完全没有气势啊。\\f\n在大自然中始终是\n很难聚起斗志啊……",
+    "index": 50
+  },
+  {
+    "key": "BW_messages_script_0322_0051",
+    "original": "タクマ『セイヤー！　セイ！\\f\nしゅぎょうも　バッチリだし\nそろそろ　うでを　ためしたいな！",
+    "translation": "拓马：哈！哈！\\f\n修行也差不多了，\n差不多要找人试试了！",
+    "index": 51
+  },
+  {
+    "key": "BW_messages_script_0322_0052",
+    "original": "タクマ『しゅぎょうも　バッチリだし\nそろそろ　うでを　ためしたいな\\f\nよかったら　ブラックシティに\nおれを　つれていって　くれないか？",
+    "translation": "拓马：修行也差不多了，\n差不多也要找人试试了。\\f\n可以的话能带我去\n黑色市吗？",
+    "index": 52
+  },
+  {
+    "key": "BW_messages_script_0322_0053",
+    "original": "そうか……　ざんねんだ\nまた　こえを　かけてくれ",
+    "translation": "是吗……真遗憾，\n下次再来邀请我吧。",
+    "index": 53
+  },
+  {
+    "key": "BW_messages_script_0322_0054",
+    "original": "う……　すまん\nべつのひとに　さそわれていた",
+    "translation": "唔……抱歉，\n别人叫我去了。",
+    "index": 54
+  },
+  {
+    "key": "BW_messages_script_0322_0055",
+    "original": "no data",
+    "translation": "no data",
+    "index": 55
+  },
+  {
+    "key": "BW_messages_script_0322_0056",
+    "original": "ありがとう！\nばしょは……　わかった！\\f\nさきに　ブラックシティに\nいっておくよ！",
+    "translation": "谢谢！\n地点……明白了！\\f\n我就先去\n黑色市了！",
+    "index": 56
+  },
+  {
+    "key": "BW_messages_script_0322_0057",
+    "original": "カレン『うーん……　ファイトー！！\nわたし　ブラックシティに\\f\nいくことに　したの！\nポケモンしょうぶで　もえるわよー！",
+    "translation": "华莲：唔……加油！！\n我决定了！\\f\n我要去黑色市！\n我要在宝可梦对战中热血沸腾！！",
+    "index": 57
+  },
+  {
+    "key": "BW_messages_script_0322_0058",
+    "original": "カレン『しゅぎょう　しゅぎょうで\nわたしも　わたしの　ポケモンも\\r\nつかれちゃった　かも……",
+    "translation": "华莲：不断地修行，\n我和我的宝可梦\\r\n可能也累了……",
+    "index": 58
+  },
+  {
+    "key": "BW_messages_script_0322_0059",
+    "original": "カレン『しゅぎょうの　せいかを\nブラックシティで　ためしたいなー",
+    "translation": "华莲：我想在黑色市\n看看我修行的成果！",
+    "index": 59
+  },
+  {
+    "key": "BW_messages_script_0322_0060",
+    "original": "カレン『しゅぎょうの　せいかを\nブラックシティで　ためしたいわ！\\f\nねぇ！　よかったら　なんだけど\nわたしを　ブラックシティに\\r\nつれていって　くれませんか！",
+    "translation": "华莲：我想在黑色市\n看看我修行的成果！\\f\n对了！可以的话能\n把我带去\\r\n黑色市吗！",
+    "index": 60
+  },
+  {
+    "key": "BW_messages_script_0322_0061",
+    "original": "そんなー……\nつぎは　おねがいしますね！",
+    "translation": "怎么这样……\n下次一定要拜托你了！",
+    "index": 61
+  },
+  {
+    "key": "BW_messages_script_0322_0062",
+    "original": "うっ！　ごめんなさい！！\nべつのかたの　ところに　いきます",
+    "translation": "唔！抱歉！！\n我要去另一位训练家那里。",
+    "index": 62
+  },
+  {
+    "key": "BW_messages_script_0322_0063",
+    "original": "no data",
+    "translation": "no data",
+    "index": 63
+  },
+  {
+    "key": "BW_messages_script_0322_0064",
+    "original": "これで　もっと　つよくなれます！\nありがとうございます！\\f\nそれでは　ひとあし　おさきに\nブラックシティで　まってますね！",
+    "translation": "这样我就能更强了！\n谢谢你！\\f\n那么我就先行一步，\n在黑色市等你！",
+    "index": 64
+  },
+  {
+    "key": "BW_messages_script_0322_0065",
+    "original": "トモタカ『どうも　どうも！\\f\nこのたび　わたくしは　ですね\nブラックシティに　おひっこし　します",
+    "translation": "智隆：你好你好！\\f\n最近我想搬家去\n黑色市。",
+    "index": 65
+  },
+  {
+    "key": "BW_messages_script_0322_0066",
+    "original": "トモタカ『どうも　おせわに　なります\\f\nじゅうぶん　リフレッシュ　できたので\nそろそろ　ブラックシティ　ですかね！",
+    "translation": "智隆：承蒙关照。\\f\n我已经充分放松过了，\n差不多该去黑色市了！",
+    "index": 66
+  },
+  {
+    "key": "BW_messages_script_0322_0067",
+    "original": "トモタカ『どうも　こんにちは\\f\nさいきん　しごとが\nはかどらなくて　こまりものです\\f\nブラックシティなら　バリバリ\nしごとが　できそう　なんですけど……",
+    "translation": "智隆：你好。\\f\n最近工作没什么进展，\n很是烦恼。\\f\n到了黑色市，应该就能\n干劲十足地工作了吧……",
+    "index": 67
+  },
+  {
+    "key": "BW_messages_script_0322_0068",
+    "original": "トモタカ『どうも　こんにちは\\f\nさいきん　しごとが\nはかどらなくて　こまりものです\\f\nもし　よかったら　ブラックシティに\nつれていって　くれませんか？",
+    "translation": "智隆：你好。\\f\n最近工作没什么进展，\n很是烦恼。\\f\n如果可以的话能带我去\n黑色市吗？",
+    "index": 68
+  },
+  {
+    "key": "BW_messages_script_0322_0069",
+    "original": "うーん　そうですか……\nひが　わるかったって　ことで！",
+    "translation": "唔，是吗……\n那就当今天时机不巧吧！",
+    "index": 69
+  },
+  {
+    "key": "BW_messages_script_0322_0070",
+    "original": "わたくしと　したことが！\nもうしわけない！\\r\nべつのかたの　ところに　いくのでした",
+    "translation": "非常非常\n抱歉！\\r\n我决定去其他人那儿了。",
+    "index": 70
+  },
+  {
+    "key": "BW_messages_script_0322_0071",
+    "original": "no data",
+    "translation": "no data",
+    "index": 71
+  },
+  {
+    "key": "BW_messages_script_0322_0072",
+    "original": "どうも　ありがとうございます！\\f\nそれでは　わたくしは\nひとあし　おさきに　むかいます！",
+    "translation": "非常感谢！\\f\n那我就先走\n一步了！",
+    "index": 72
+  },
+  {
+    "key": "BW_messages_script_0322_0073",
+    "original": "ジュンイチ『やあ　きみか！　ぼくはね\nブラックシティで　かがやくよ\\r\nうつくしいビルが　ぼくを　まってる！",
+    "translation": "润一：呀，是你啊！我将在\n黑色市大放光彩，\\r\n美丽的高楼正等着我！",
+    "index": 73
+  },
+  {
+    "key": "BW_messages_script_0322_0074",
+    "original": "ジュンイチ『ここでの　せいかつ\nこの　ぼくには　すこし　たいくつかな",
+    "translation": "润一：这里的生活\n对我来说有点无聊。",
+    "index": 74
+  },
+  {
+    "key": "BW_messages_script_0322_0075",
+    "original": "ジュンイチ『そちらの　ブラックシティ\nこの　ぼくが　おにあい　じゃないかな",
+    "translation": "润一：那边的黑色市\n可能更适合我。",
+    "index": 75
+  },
+  {
+    "key": "BW_messages_script_0322_0076",
+    "original": "ジュンイチ『そちらの　ブラックシティ\\f\nこの　ぼくが　いってあげようかなって\nおもってるのだけど　どうだい？",
+    "translation": "润一：那边的黑色市……\\f\n我很想去，\n你觉得怎么样？",
+    "index": 76
+  },
+  {
+    "key": "BW_messages_script_0322_0077",
+    "original": "うん　うまく　きこえなかった\nあとで　もういちど　きこうかな",
+    "translation": "嗯，我没听清，\n一会儿再问一遍吧。",
+    "index": 77
+  },
+  {
+    "key": "BW_messages_script_0322_0078",
+    "original": "あぁ　すまない！\nこの　ぼくは　にんきものでね\\r\nもう　よやくずみ　だよ",
+    "translation": "啊啊，抱歉！\n我真是受欢迎啊，\\r\n已经有人预约了。",
+    "index": 78
+  },
+  {
+    "key": "BW_messages_script_0322_0079",
+    "original": "no data",
+    "translation": "no data",
+    "index": 79
+  },
+  {
+    "key": "BW_messages_script_0322_0080",
+    "original": "そこまで　きみが　たのむのなら\nしょうがない　この　ぼくが！\\f\nブラックシティへ\nいってあげよう　じゃないか！",
+    "translation": "既然你都这么说了，\n那我也只好同意了！\\f\n去黑色市吧！",
+    "index": 80
+  },
+  {
+    "key": "BW_messages_script_0322_0081",
+    "original": "カズホ『もう　さんそは　じゅうぶん！\nブラックシティに　いくわね",
+    "translation": "一穗：氧气已经吸够了！\n我这就去黑色市啦。",
+    "index": 81
+  },
+  {
+    "key": "BW_messages_script_0322_0082",
+    "original": "カズホ『だいぶ　リフレッシュ　したし\nブラックシティに　もどりたいわ",
+    "translation": "一穗：休息得差不多了，\n想回黑色市了。",
+    "index": 82
+  },
+  {
+    "key": "BW_messages_script_0322_0083",
+    "original": "カズホ『ブラックシティ！\nいいわねー　わたしも　いきたいわ",
+    "translation": "一穗：黑色市！\n很好，我也想去。",
+    "index": 83
+  },
+  {
+    "key": "BW_messages_script_0322_0084",
+    "original": "カズホ『ブラックシティ！\nいいわねー　わたしも　いきたいわ\\f\nそうだ！　あなた　わたしを\nつれていって　くれないかしら",
+    "translation": "一穗：黑色市！\n很好，我也想去。\\f\n对了！你能带我\n去吗？",
+    "index": 84
+  },
+  {
+    "key": "BW_messages_script_0322_0085",
+    "original": "あら\nきげん　わるいの？",
+    "translation": "哎呀，\n你心情不好吗？",
+    "index": 85
+  },
+  {
+    "key": "BW_messages_script_0322_0086",
+    "original": "あらあら　ごめんなさい\nほかのひとに　さそわれちゃってるの",
+    "translation": "啊，抱歉，\n已经有别人找我去了。",
+    "index": 86
+  },
+  {
+    "key": "BW_messages_script_0322_0087",
+    "original": "no data",
+    "translation": "no data",
+    "index": 87
+  },
+  {
+    "key": "BW_messages_script_0322_0088",
+    "original": "ありがと　ありがと！\nそれじゃ　おさきに　むかってるわ",
+    "translation": "谢谢谢谢！\n那我就先去了。",
+    "index": 88
+  },
+  {
+    "key": "BW_messages_script_0322_0089",
+    "original": "レナ『ブラックシティ……\nわたし　そこに　いくことに　したの",
+    "translation": "玲奈：黑色市……\n我决定去那里了。",
+    "index": 89
+  },
+  {
+    "key": "BW_messages_script_0322_0090",
+    "original": "レナ『もりは　なにも　こばまない\nそれを　こわく　おもうことも　あるの",
+    "translation": "玲奈：森林不抗拒任何东西，\n有时候我觉得挺可怕的。",
+    "index": 90
+  },
+  {
+    "key": "BW_messages_script_0322_0091",
+    "original": "レナ『……うん\nここちいいけど　なにか　たりないわ",
+    "translation": "玲奈：……嗯，\n虽然很舒服，但总觉得有不足。",
+    "index": 91
+  },
+  {
+    "key": "BW_messages_script_0322_0092",
+    "original": "レナ『……そっちの\nブラックシティにも　いきたいな……\\r\nいっても　いい？",
+    "translation": "玲奈：……我想去\n那边的黑色市……\\r\n可以吗？",
+    "index": 92
+  },
+  {
+    "key": "BW_messages_script_0322_0093",
+    "original": "……そう\nざんねん",
+    "translation": "……是吗，\n遗憾。",
+    "index": 93
+  },
+  {
+    "key": "BW_messages_script_0322_0094",
+    "original": "ごめん\nほかのひとに　さそわれたの……",
+    "translation": "抱歉，\n有别人叫我去了……",
+    "index": 94
+  },
+  {
+    "key": "BW_messages_script_0322_0095",
+    "original": "no data",
+    "translation": "no data",
+    "index": 95
+  },
+  {
+    "key": "BW_messages_script_0322_0096",
+    "original": "ありがとう\nブラックシティで　まってる……",
+    "translation": "谢谢，\n我在黑色市等你……",
+    "index": 96
+  },
+  {
+    "key": "BW_messages_script_0322_0097",
+    "original": "カルロス『おー！　ブラックシティへ\nいってみることに　したよ\\f\nブラブラ　きままな　たびってね！",
+    "translation": "卡罗斯：哦！我决定去\n黑色市了。\\f\n来一场随心所欲的漫游！",
+    "index": 97
+  },
+  {
+    "key": "BW_messages_script_0322_0098",
+    "original": "カルロス『だいしぜんも　みてると\nおもしろいけど　やっぱり\\r\nおおきな　へんかが　ほしいよね",
+    "translation": "卡罗斯：看着大自然虽然也\n挺有意思的，\\r\n但我还是想要巨大的变化。",
+    "index": 98
+  },
+  {
+    "key": "BW_messages_script_0322_0099",
+    "original": "カルロス『バックパッカー　としては\nへんかの　ない　ばしょに　いても\\r\nしょうがないって　わけさ！",
+    "translation": "卡罗斯：身为背包客，\n总待在没有变化的地方\\r\n也没什么意思嘛！",
+    "index": 99
+  },
+  {
+    "key": "BW_messages_script_0322_0100",
+    "original": "カルロス『そろそろ　ここも\nみるものが　なくなっちゃったなー！\\f\nそうだ　きみさ　ブラックシティに\nぼくを　つれていって　くれないかな？",
+    "translation": "卡罗斯：这里差不多已经没有\n我还要看的东西了！\\f\n对了，你能带我去\n黑色市吗？",
+    "index": 100
+  },
+  {
+    "key": "BW_messages_script_0322_0101",
+    "original": "うーん……　どうしても　ダメかい？\nつれてって　ほしいなー……",
+    "translation": "唔……怎么都不行吗？\n好想你带我去啊……",
+    "index": 101
+  },
+  {
+    "key": "BW_messages_script_0322_0102",
+    "original": "お？　ごめんよ　やっぱり　ぼくは\nべつのひとの　ところへ　いくよ",
+    "translation": "哦？抱歉，我还是去\n别人那里了。",
+    "index": 102
+  },
+  {
+    "key": "BW_messages_script_0322_0103",
+    "original": "no data",
+    "translation": "no data",
+    "index": 103
+  },
+  {
+    "key": "BW_messages_script_0322_0104",
+    "original": "おー！　サンキューだ！\nじゃー　ブラックシティへ　おさき！\\r\nまた　あとでねー！",
+    "translation": "哦！谢啦！\n那我就先去黑色市了！\\r\n再见啦！",
+    "index": 104
+  },
+  {
+    "key": "BW_messages_script_0322_0105",
+    "original": "ヒロミ『ブラックシティに　いくの！\\f\nいっかしょに　とどまるより\nいろんな　ところ　みたいしね！",
+    "translation": "博美：我要去黑色市！\\f\n比起一直留在同一个地方，\n我更想四处看看嘛！",
+    "index": 105
+  },
+  {
+    "key": "BW_messages_script_0322_0106",
+    "original": "ヒロミ『そろそろ　べつのところに\nいくことを　かんがえてるの\\r\nいろんな　ところ　みたいしね！",
+    "translation": "博美：我在想差不多要去\n别的地方了，\\r\n我想多看看其他的地方！",
+    "index": 106
+  },
+  {
+    "key": "BW_messages_script_0322_0107",
+    "original": "ヒロミ『わたし　そろそろ　\nべつのところへ　いきたいなぁ\\r\nどこか　いいところ　しらない？",
+    "translation": "博美：我想去\n各个地方看看，\\r\n你知道什么好地方吗？",
+    "index": 107
+  },
+  {
+    "key": "BW_messages_script_0322_0108",
+    "original": "ヒロミ『よし　きめた！\nわたし　ここを　でるわ！\\r\nそこで　きみに　おねがいなんだけど\\f\nわたしを　ブラックシティに\nつれていって　くれないかなぁ？",
+    "translation": "博美：好，决定了！\n我要离开这里！\\r\n我拜托你一件事。\\f\n你能带我去\n黑色市吗？",
+    "index": 108
+  },
+  {
+    "key": "BW_messages_script_0322_0109",
+    "original": "むー　おねがいしたのにー！\nしょんぼり……",
+    "translation": "唔！我都那样说了！\n真失望……",
+    "index": 109
+  },
+  {
+    "key": "BW_messages_script_0322_0110",
+    "original": "べつのひとに　さそわれちゃってた……\nごめん　そっちに　いくね",
+    "translation": "别人叫我去了……\n抱歉啦。",
+    "index": 110
+  },
+  {
+    "key": "BW_messages_script_0322_0111",
+    "original": "no data",
+    "translation": "no data",
+    "index": 111
+  },
+  {
+    "key": "BW_messages_script_0322_0112",
+    "original": "ありがとー！\nすぐに　むかうね\\f\nまた　ブラックシティで\nよろしくねー！",
+    "translation": "谢谢！\n我这就去。\\f\n在黑色市也还请\n多多关照了！",
+    "index": 112
+  },
+  {
+    "key": "BW_messages_script_0322_0113",
+    "original": "ツネカズ『すまないな\\f\nわたしは　ブラックシティに　いく\nじゅんびを　しているのだ\\r\nようじなら　ブラックシティで　きくぞ",
+    "translation": "常一：抱歉啊。\\f\n我要去黑色市，\n已经在准备了。\\r\n有什么事的话在黑色市再说吧。",
+    "index": 113
+  },
+  {
+    "key": "BW_messages_script_0322_0114",
+    "original": "ツネカズ『ぶんめいの　しんか！\nそれを　まぢかで　かんじられる……\\r\nブラックシティが　わたしは　すきだ！",
+    "translation": "常一：文明的进步！\n能让我近距离感受这一切……\\r\n我喜欢黑色市！",
+    "index": 114
+  },
+  {
+    "key": "BW_messages_script_0322_0115",
+    "original": "ツネカズ『たいくつで　かなわんな\nブラックシティに　いきたいのだが……",
+    "translation": "常一：我忍受不了无聊，\n我想去黑色市……",
+    "index": 115
+  },
+  {
+    "key": "BW_messages_script_0322_0116",
+    "original": "ツネカズ『たいくつで　かなわんな\nブラックシティに　いきたいのだが……\\f\nん？　きみ！\nたのみが　あるんだ\\f\nわたしを　ブラックシティに\nつれていって　くれないだろうか？",
+    "translation": "常一：我忍受不了无聊，\n我想去黑色市……\\f\n唔？你！\n有件事要拜托你。\\f\n能带我去\n黑色市吗？",
+    "index": 116
+  },
+  {
+    "key": "BW_messages_script_0322_0117",
+    "original": "なんと！　じんせいの\nせんぱいからの　たのみだぞ！？\\r\nきがむいたら　たのんだぞ　わかもの",
+    "translation": "什么！这是人生\n前辈的请求啊！\\r\n你再考虑一下吧，年轻人。",
+    "index": 117
+  },
+  {
+    "key": "BW_messages_script_0322_0118",
+    "original": "すまん！\\f\nすっかり　わすれておったが\nせんやくが　あったの　だった",
+    "translation": "抱歉！\\f\n我完全给忘了，\n已经有人约了我了。",
+    "index": 118
+  },
+  {
+    "key": "BW_messages_script_0322_0119",
+    "original": "no data",
+    "translation": "no data",
+    "index": 119
+  },
+  {
+    "key": "BW_messages_script_0322_0120",
+    "original": "よくいった　おんに　きるぞ！\\f\nそれでは　ブラックシティに\nさきに　いって　まってるぞ！",
+    "translation": "很好，你这份恩情我记住了！\\f\n那么我就先去\n黑色市等你了！",
+    "index": 120
+  },
+  {
+    "key": "BW_messages_script_0322_0121",
+    "original": "シオリ『わたくし\nブラックシティに　むかうの\\f\nせっかく　はなしかけて\nくださったのに　ごめんあそばせ！",
+    "translation": "诗织：我要去\n黑色市。\\f\n难得你特意找我说话，\n真是抱歉了！",
+    "index": 121
+  },
+  {
+    "key": "BW_messages_script_0322_0122",
+    "original": "シオリ『このまちは　つよいヒトが\nいないから　なんだか　タイクツね",
+    "translation": "诗织：这里没有什么强者，\n感觉很无聊。",
+    "index": 122
+  },
+  {
+    "key": "BW_messages_script_0322_0123",
+    "original": "シオリ『あなたの\nブラックシティ……\\f\nきっと　つよいヒトが　たくさんいて\nたいくつ　しないんでしょうね",
+    "translation": "诗织：你的\n黑色市……\\f\n肯定有很多强者，\n不会无聊吧。",
+    "index": 123
+  },
+  {
+    "key": "BW_messages_script_0322_0124",
+    "original": "シオリ『わたくし\nもう　しぜんに　いやされるのに\\r\nあきて　きちゃったの\\f\nあなた　よろしかったら\nわたくしを　ブラックシティに\\r\nつれていって　くださらない？",
+    "translation": "诗织：我已经\n厌倦了在大自然中\\r\n治愈了。\\f\n可以的话能带我去\n黑色市吗？",
+    "index": 124
+  },
+  {
+    "key": "BW_messages_script_0322_0125",
+    "original": "あら！　わたくしの　たのみを\nことわるなんて　しつれいしちゃう",
+    "translation": "啊！居然拒绝我的请求，\n真是没礼貌。",
+    "index": 125
+  },
+  {
+    "key": "BW_messages_script_0322_0126",
+    "original": "わたくし　きがかわったわ\\f\nあなたのほかに　ステキなヒトを\nみつけてしまったの……\\r\nごめんあそばせ",
+    "translation": "我改变主意了。\\f\n我找到了其他\n更好的人……\\r\n抱歉啦。",
+    "index": 126
+  },
+  {
+    "key": "BW_messages_script_0322_0127",
+    "original": "no data",
+    "translation": "no data",
+    "index": 127
+  },
+  {
+    "key": "BW_messages_script_0322_0128",
+    "original": "れいを　いうわ\nあたらしい　であいが　たのしみね！",
+    "translation": "谢啦，\n期待新的相逢！",
+    "index": 128
+  },
+  {
+    "key": "BW_messages_script_0322_0129",
+    "original": "ヒトシ『ぼかぁ　これから\nブラックシティに　いくんだ\\r\nしげきてきな　せいかつ　たのしみだよ",
+    "translation": "仁嗣：我要去\n黑色市了，\\r\n真期待刺激的生活啊。",
+    "index": 129
+  },
+  {
+    "key": "BW_messages_script_0322_0130",
+    "original": "ヒトシ『ゆったりした　せいかつも\nちょっと　だるくなって　きちゃったな\\f\nこうりつのいい　くらしがしたいや",
+    "translation": "仁嗣：悠闲的生活过久了，\n我也觉得有些倦怠……\\f\n真想过上有效率的生活啊。",
+    "index": 130
+  },
+  {
+    "key": "BW_messages_script_0322_0131",
+    "original": "ヒトシ『うーん\nきみの　ブラックシティは\\f\nしげきてきな　くらしができそうで\nうらやましいなぁ",
+    "translation": "仁嗣：唔……\n你的黑色市，\\f\n好像很刺激的样子，\n真是羡慕啊。",
+    "index": 131
+  },
+  {
+    "key": "BW_messages_script_0322_0132",
+    "original": "ヒトシ『もう　ゆったりとした\nせいかつに　あきちゃったんだよね\\f\nきみの　ブラックシティに\nつれていってくれない？",
+    "translation": "仁嗣：我已经厌倦了\n悠闲的生活。\\f\n能带我去你的\n黑色市吗？",
+    "index": 132
+  },
+  {
+    "key": "BW_messages_script_0322_0133",
+    "original": "ざんねん……\\f\nグッバイ\nあこがれの　アーバン　ライフ！",
+    "translation": "遗憾……\\f\n再见了，\n我向往的都市生活！",
+    "index": 133
+  },
+  {
+    "key": "BW_messages_script_0322_0134",
+    "original": "あ！　ゴメン！\\f\nやっぱり　ちがうブラックシティに\nいくことにしたよ　ソーリー",
+    "translation": "啊！抱歉！\\f\n我还是决定去另一个\n黑色市了。",
+    "index": 134
+  },
+  {
+    "key": "BW_messages_script_0322_0135",
+    "original": "no data",
+    "translation": "no data",
+    "index": 135
+  },
+  {
+    "key": "BW_messages_script_0322_0136",
+    "original": "やったぁ！\\f\nあこがれの　アーバン　ライフだ\nたのしみだよ　ありがとう！",
+    "translation": "太好了！\\f\n我向往的都市生活，\n真是期待啊，谢谢你！",
+    "index": 136
+  },
+  {
+    "key": "BW_messages_script_0322_0137",
+    "original": "ガクト『わしは　これから\nブラックシティに　ひっこすんだよ\\r\nちょっくら　ちからだめしに　いってくる",
+    "translation": "岳人：我马上要搬到\n黑色市去，\\r\n我要去试试我有多少能耐。",
+    "index": 137
+  },
+  {
+    "key": "BW_messages_script_0322_0138",
+    "original": "ガクト『うーん\\f\nじぶんの　トレーナーとしての\nりきりょうを　ためせるような\\r\nかんきょうに　いってみたい",
+    "translation": "岳人：唔……\\f\n我想去一个能\n看看我作为训练家\\r\n有多少能耐的地方。",
+    "index": 138
+  },
+  {
+    "key": "BW_messages_script_0322_0139",
+    "original": "ガクト『きみの　ブラックシティは\nなんだか　たのしそうだな\\r\nわしも　いってみたいよ",
+    "translation": "岳人：你的黑色市好像\n很有意思的样子。\\r\n我也能去吗？",
+    "index": 139
+  },
+  {
+    "key": "BW_messages_script_0322_0140",
+    "original": "ガクト『ポケモンだいすきの　わし\\f\nだけど　ほかくしたポケモンで\nじぶんの　トレーナーとしての\\r\nちからを　ためしてみたくなってきた！\\f\nきみ　わしを　ブラックシティに\nつれていって　くれんかね？",
+    "translation": "岳人：我最喜欢宝可梦了。\\f\n不过我想用收服的宝可梦\n试一下自己作为训练家\\r\n有多少实力！\\f\n你能带我去\n黑色市吗？",
+    "index": 140
+  },
+  {
+    "key": "BW_messages_script_0322_0141",
+    "original": "えー！　がっくり……\nまた　つぎのきかいを　まつ！",
+    "translation": "哎？失望……\n等下次有机会吧！",
+    "index": 141
+  },
+  {
+    "key": "BW_messages_script_0322_0142",
+    "original": "ム！\nやっぱり　きが　かわった\\f\nほかの　ブラックシティに\nいくことに　したよ",
+    "translation": "唔！\n果然改变主意了。\\f\n我已经决定去\n其他的黑色市了。",
+    "index": 142
+  },
+  {
+    "key": "BW_messages_script_0322_0143",
+    "original": "no data",
+    "translation": "no data",
+    "index": 143
+  },
+  {
+    "key": "BW_messages_script_0322_0144",
+    "original": "ウホホ！\\f\nあたらしい　かんきょうでの\nちからだめしが　たのしみだ！",
+    "translation": "呵呵！\\f\n期待新环境的\n挑战！",
+    "index": 144
+  },
+  {
+    "key": "BW_messages_script_0322_0145",
+    "original": "ユミコ『これから　ブラックシティに\nひっこすのよ！\\f\nあたらしいせいかつが　たのしみ！",
+    "translation": "由美子：我要搬到\n黑色市去！\\f\n期待新生活！",
+    "index": 145
+  },
+  {
+    "key": "BW_messages_script_0322_0146",
+    "original": "ユミコ『なんだか　のんびりすごすのも\nちょっと　あきてきちゃった……\\f\nブラックシティに　いきたいわ",
+    "translation": "由美子：悠闲的生活也有些\n厌倦了……\\f\n我想去黑色市。",
+    "index": 146
+  },
+  {
+    "key": "BW_messages_script_0322_0147",
+    "original": "ユミコ『そちらの　ブラックシティ\nせんれんされていて　くらしやすそうね\\f\nうらやましいわ……",
+    "translation": "由美子：那边的黑色市精致时尚，\n看起来很适合生活呢。\\f\n真羡慕……",
+    "index": 147
+  },
+  {
+    "key": "BW_messages_script_0322_0148",
+    "original": "ユミコ『わたし　\nもっとバリバリ　いきていきたいの！\\f\nそのために　ブラックシティに\nつれていって　くれないかしら？",
+    "translation": "由美子：我想要\n活得更有激情！\\f\n为此，能带我去\n黑色市吗？",
+    "index": 148
+  },
+  {
+    "key": "BW_messages_script_0322_0149",
+    "original": "……あら\nざんねん　だわ",
+    "translation": "……啊，\n真是遗憾。",
+    "index": 149
+  },
+  {
+    "key": "BW_messages_script_0322_0150",
+    "original": "ごめんなさい……\nきもちが　かわって\\f\nべつの　ブラックシティに\nいくことに　しちゃった",
+    "translation": "抱歉……\n我改变主意了。\\f\n我想去其他的\n黑色市。",
+    "index": 150
+  },
+  {
+    "key": "BW_messages_script_0322_0151",
+    "original": "no data",
+    "translation": "no data",
+    "index": 151
+  },
+  {
+    "key": "BW_messages_script_0322_0152",
+    "original": "ありがとう！\\f\nわたしの　じつりょくを\nブラックシティで　いかしてみせる！",
+    "translation": "谢谢！\\f\n让我的实力在\n黑色市也能发光发亮吧！",
+    "index": 152
+  },
+  {
+    "key": "BW_messages_script_0322_0153",
+    "original": "ミホ『ワタシ　これから\nブラックシティに　ひっこすの\\f\nたくさん　かいものしよっと！",
+    "translation": "美穗：我马上要搬去\n黑色市了。\\f\n我要买很多东西！",
+    "index": 153
+  },
+  {
+    "key": "BW_messages_script_0322_0154",
+    "original": "ミホ『さいきん　ものたりないの\nもっと　おかいものとか　したい！\\f\nブラックシティに　いきたいわ",
+    "translation": "美穗：最近总觉得不够满足，\n我想多逛逛街、买买东西！\\f\n我想去黑色市。",
+    "index": 154
+  },
+  {
+    "key": "BW_messages_script_0322_0155",
+    "original": "ミホ『そっちの　ブラックシティ\nきらびやかそうで　うらやましいわ",
+    "translation": "美穗：那边的黑色市好像很华丽，\n真是羡慕啊。",
+    "index": 155
+  },
+  {
+    "key": "BW_messages_script_0322_0156",
+    "original": "ミホ『あなたの　ブラックシティ\nとても　きらびやかで　ステキ！\\f\nワタシも　ブラックシティで\nくらしたいわ　つれていってくれない？",
+    "translation": "美穗：你的黑色市\n华丽又漂亮！\\f\n我也想住在黑色市，\n能带我去吗？",
+    "index": 156
+  },
+  {
+    "key": "BW_messages_script_0322_0157",
+    "original": "えー　ケチ！",
+    "translation": "真小气！",
+    "index": 157
+  },
+  {
+    "key": "BW_messages_script_0322_0158",
+    "original": "うわきしょうな　ワタシ……\nじつは　ほかのひとの\\f\nブラックシティに　いくことにしたの\nごめんなさい",
+    "translation": "我还真是容易变心啊……\n其实，我已经决定，\\f\n去别人的黑色市了，\n真是抱歉。",
+    "index": 158
+  },
+  {
+    "key": "BW_messages_script_0322_0159",
+    "original": "no data",
+    "translation": "no data",
+    "index": 159
+  },
+  {
+    "key": "BW_messages_script_0322_0160",
+    "original": "ありがとう！\\f\nブラックシティで　ワタシ　もっと\nかわいく　なっちゃうんだから",
+    "translation": "谢谢！\\f\n在黑色市我会变得\n更加可爱的。",
+    "index": 160
+  },
+  {
+    "key": "BW_messages_script_0322_0161",
+    "original": "トシノブ『これから\nブラックシティに　ひっこすんだ\\f\nじぶんが　どこまで　つうようするか\nドキドキする！　ドキドキ！",
+    "translation": "稔展：我马上要\n搬到黑色市去。\\f\n不知道我自己能\n走多远！真是激动！",
+    "index": 161
+  },
+  {
+    "key": "BW_messages_script_0322_0162",
+    "original": "トシノブ『ブラックシティで\nじぶんが　どうみられるのか\\r\nかくにんしてみたいな",
+    "translation": "稔展：我想确认一下\n在黑色市，大家会\\r\n怎么看我。",
+    "index": 162
+  },
+  {
+    "key": "BW_messages_script_0322_0163",
+    "original": "トシノブ『キミの　ところの\nブラックシティが　うらやましいよ\\r\nオレも　いってみたい",
+    "translation": "稔展：我很羡慕你的\n黑色市，\\r\n我也想去看看。",
+    "index": 163
+  },
+  {
+    "key": "BW_messages_script_0322_0164",
+    "original": "トシノブ『ブラックシティで\nじぶんが　どうみられるのか\\r\nかくにんして　みたいんだ\\f\nなあ！　ブラックシティに\nつれていって　くれないか？",
+    "translation": "稔展：我想确认一下\n在黑色市，大家会\\r\n怎么看我。\\f\n我说！带我去\n黑色市吧？",
+    "index": 164
+  },
+  {
+    "key": "BW_messages_script_0322_0165",
+    "original": "キミの　まちに　いって\nみたかったから　ざんねんだよ",
+    "translation": "我想去你的城市看看，\n真是遗憾啊。",
+    "index": 165
+  },
+  {
+    "key": "BW_messages_script_0322_0166",
+    "original": "ごめん！　やっぱり　ほかのひとに\nついていくことにしたよ！　わるいね",
+    "translation": "抱歉！我还是决定去\n其他人那儿了！",
+    "index": 166
+  },
+  {
+    "key": "BW_messages_script_0322_0167",
+    "original": "no data",
+    "translation": "no data",
+    "index": 167
+  },
+  {
+    "key": "BW_messages_script_0322_0168",
+    "original": "サンキュー！\\f\nブラックシティで\nじぶんを　ためしてみるよ！",
+    "translation": "谢谢！\\f\n我会在黑色市\n检验自己的实力！",
+    "index": 168
+  },
+  {
+    "key": "BW_messages_script_0322_0169",
+    "original": "ソウスケ『ヒャッホウ！\\f\nこれから　ブラックシティに\nいくんだ！　やってやるぜー！",
+    "translation": "宗佑：呀哈！\\f\n我马上就要去黑色市了！\n很好！",
+    "index": 169
+  },
+  {
+    "key": "BW_messages_script_0322_0170",
+    "original": "ソウスケ『あーあ……\nもっと　オレのきもちを\\r\nちょっきゅうで　ぶつけたい……\\f\nブラックシティに　いきたいな",
+    "translation": "宗佑：啊啊……\n我想更直接地表达\\r\n我的心情……\\f\n我想去黑色市。",
+    "index": 170
+  },
+  {
+    "key": "BW_messages_script_0322_0171",
+    "original": "ソウスケ『キミの　ブラックシティ\\f\nみんな　じぶんの　きもちを\nぶつけあってて　たのしそうだな……",
+    "translation": "宗佑：你的黑色市……\\f\n大家都能随意地表达\n自己的心情，很开心啊……",
+    "index": 171
+  },
+  {
+    "key": "BW_messages_script_0322_0172",
+    "original": "ソウスケ『さいきん\nもっと　じぶんの　きもちを\\f\nひとに　ちょっきゅうで\nぶつけたいと　おもっててさ\\f\nオレを　ブラックシティに\nつれていって　くれないかい？",
+    "translation": "宗佑：最近，\n我有个想法。\\f\n我想把自己的心情，\n更直接地表达给其他人。\\f\n你能带我去\n黑色市吗？",
+    "index": 172
+  },
+  {
+    "key": "BW_messages_script_0322_0173",
+    "original": "ええっ……　オレのきもちが\nわかってもらえない　なんて……",
+    "translation": "哎哎……你居然不了解\n我的心情……",
+    "index": 173
+  },
+  {
+    "key": "BW_messages_script_0322_0174",
+    "original": "おっと！\\f\nちょっくら　べつの　ようじで\nいきたいまちが　できちまった\\r\nごめんよ！",
+    "translation": "啊！\\f\n因为有点别的事情，\n我临时有了想去的城市，\\r\n抱歉啊！",
+    "index": 174
+  },
+  {
+    "key": "BW_messages_script_0322_0175",
+    "original": "no data",
+    "translation": "no data",
+    "index": 175
+  },
+  {
+    "key": "BW_messages_script_0322_0176",
+    "original": "ヒャッホウ！\\f\nオレの　ほとばしる　きもち\nブラックシティで　ぶつけてみせる！",
+    "translation": "呀哈！\\f\n我要在黑色市\n尽情释放奔涌的激情！",
+    "index": 176
+  },
+  {
+    "key": "BW_messages_script_0322_0177",
+    "original": "エリザ『これから\nブラックシティに　いくんだ\\f\nいろんなものが　かいたいな！",
+    "translation": "艾丽莎：我要去\n黑色市。\\f\n我想买很多东西！",
+    "index": 177
+  },
+  {
+    "key": "BW_messages_script_0322_0178",
+    "original": "エリザ『ホワイトフォレストは\nしぜんは　ゆたかだけど\\r\nなんだか　ものたりないよね",
+    "translation": "艾丽莎：白森林虽然有\n大自然，\\r\n但总感觉还是不够。",
+    "index": 178
+  },
+  {
+    "key": "BW_messages_script_0322_0179",
+    "original": "エリザ『ブラックシティ……\nいろんなものが　かえそうで\\r\nうらやましいな……",
+    "translation": "艾丽莎：黑色市……\n能买到很多东西，\\r\n真是羡慕啊……",
+    "index": 179
+  },
+  {
+    "key": "BW_messages_script_0322_0180",
+    "original": "エリザ『ホワイトフォレストは\nしぜんは　ゆたか　だけど\\r\nなんだか　ものたりないよね\\f\nそうだ！　ブラックシティに\nつれていって　くれない？",
+    "translation": "艾丽莎：白森林虽然有\n大自然，\\r\n但还是觉得不够。\\f\n对了！你能带我去\n黑色市吗？",
+    "index": 180
+  },
+  {
+    "key": "BW_messages_script_0322_0181",
+    "original": "あらら……\nざんねん",
+    "translation": "啊……\n遗憾。",
+    "index": 181
+  },
+  {
+    "key": "BW_messages_script_0322_0182",
+    "original": "やっぱり　きが　かわっちゃった\nほかの　ブラックシティに　いくね",
+    "translation": "我还是改变主意了，\n我要去其他的黑色市。",
+    "index": 182
+  },
+  {
+    "key": "BW_messages_script_0322_0183",
+    "original": "no data",
+    "translation": "no data",
+    "index": 183
+  },
+  {
+    "key": "BW_messages_script_0322_0184",
+    "original": "うれしいな！\\f\nブラックシティでの　くらし\nたのしみだよ",
+    "translation": "好开心！\\f\n期待在黑色市的\n生活。",
+    "index": 184
+  },
+  {
+    "key": "BW_messages_script_0322_0185",
+    "original": "ヒロノリ『チャーンっス！　チャンス！\nブラックシティで　ビジネスチャンス！\\r\nバッチリ　かせいじゃうっスよー！",
+    "translation": "裕典：机会！机会！\n我要在黑色市做生意！\\r\n我要赚很多很多钱！",
+    "index": 185
+  },
+  {
+    "key": "BW_messages_script_0322_0186",
+    "original": "ヒロノリ『だれも　やっていないことを\nビジネスにしようと　さがしているけど\\f\nだれも　やってないから\nみつからねーっス！",
+    "translation": "裕典：我在找一个谁都没\n尝试过的商业良机。\\f\n但是因为谁都没做过，\n所以找不到！",
+    "index": 186
+  },
+  {
+    "key": "BW_messages_script_0322_0187",
+    "original": "ヒロノリ『いなかまち　ならではの\nビジネスチャンスを　さがしたっスが\\f\nそんなに　うまい　はなし\nころがってなんか　ないっスねぇ……",
+    "translation": "裕典：我找过乡下小镇\n独有的商机，\\f\n不过，哪有那么容易\n遇到这种好机会呢……",
+    "index": 187
+  },
+  {
+    "key": "BW_messages_script_0322_0188",
+    "original": "ヒロノリ『チャーンスなんて\nここには　なかったっスよー！\\f\nビッグチャンス　ねらうほうが\nオレの　しょうに　あうっスよ！\\f\nわるいっスけど　ブラックシティに\nつれていって　くれないっスか？",
+    "translation": "裕典：这个地方\n没找到什么机会啊！\\f\n瞄准大好商机，\n才更符合我的性格！\\f\n抱歉，能带我去\n黑色市吗？",
+    "index": 188
+  },
+  {
+    "key": "BW_messages_script_0322_0189",
+    "original": "ビジネスマンは　にんたいっスから\nつれていってくれるまで　まつっスよ！",
+    "translation": "商务人士就是需要忍耐，\n我会一直等你带我去的！",
+    "index": 189
+  },
+  {
+    "key": "BW_messages_script_0322_0190",
+    "original": "あっ！　なんか　ほかの\nビジネス　おもいついちゃったっス！\\r\nごめんっスけど　いくの　やめるっス！",
+    "translation": "啊！我想到了\n其他的生意！\\r\n所以就不去了！",
+    "index": 190
+  },
+  {
+    "key": "BW_messages_script_0322_0191",
+    "original": "no data",
+    "translation": "no data",
+    "index": 191
+  },
+  {
+    "key": "BW_messages_script_0322_0192",
+    "original": "やーりぃーっスよ！\\f\nブラックシティで　ビッグチャンスを\nものに　しちゃうっス！",
+    "translation": "太好了！\\f\n我要在黑色市\n抓住大好商机！",
+    "index": 192
+  },
+  {
+    "key": "BW_messages_script_0322_0193",
+    "original": "ケン『これから\nブラックシティに　いく！\\f\nあたらしい　まちで\nポケモンしょうぶ　きわめてみせる！",
+    "translation": "阿健：我要去\n黑色市！\\f\n我要在新的城市\n把宝可梦对战技艺磨练到极致！",
+    "index": 193
+  },
+  {
+    "key": "BW_messages_script_0322_0194",
+    "original": "ケン『ホワイトフォレストでは\nポケモンしょうぶを\\r\nきわめることは　できない……",
+    "translation": "阿健：在白森林，\n没办法把宝可梦对战技艺\\r\n磨练到极致……",
+    "index": 194
+  },
+  {
+    "key": "BW_messages_script_0322_0195",
+    "original": "ケン『あんたの　ブラックシティ\nポケモンしょうぶが　さかんそうだな\\r\nうらやましいぜ",
+    "translation": "阿健：你的黑色市\n好像有很多人在对战啊，\\r\n真是羡慕。",
+    "index": 195
+  },
+  {
+    "key": "BW_messages_script_0322_0196",
+    "original": "ケン『トレーナーとして\nポケモンしょうぶを\\r\nきわめる　せいかつが　したいんだ\\f\nあんたの　まちに\nつれていって　くれないか？",
+    "translation": "阿健：我想以训练家的身份，\n过上不断磨练\\r\n宝可梦对战技艺的生活。\\f\n你能带我去\n你的城市吗？",
+    "index": 196
+  },
+  {
+    "key": "BW_messages_script_0322_0197",
+    "original": "そうか\nほかを　あたるよ",
+    "translation": "是吗，\n那我再去问问别人。",
+    "index": 197
+  },
+  {
+    "key": "BW_messages_script_0322_0198",
+    "original": "やはり　きがかわった\\f\nべつの　ブラックシティに\nいくことにしたぜ",
+    "translation": "我改变主意了。\\f\n我要去其他的\n黑色市。",
+    "index": 198
+  },
+  {
+    "key": "BW_messages_script_0322_0199",
+    "original": "no data",
+    "translation": "no data",
+    "index": 199
+  },
+  {
+    "key": "BW_messages_script_0322_0200",
+    "original": "ブラックシティで　トレーナーとしての\nうでまえを　きわめてみせる！",
+    "translation": "我会在黑色市\n把训练家的技艺磨练到极致！",
+    "index": 200
+  },
+  {
+    "key": "BW_messages_script_0322_0201",
+    "original": "サトル『ぼくは　これから\nめいかくな　こたえをもとめて\\r\nブラックシティにいく！",
+    "translation": "悟聪：为了追求\n明确的答案，\\r\n我决定去黑色市！",
+    "index": 201
+  },
+  {
+    "key": "BW_messages_script_0322_0202",
+    "original": "サトル『フゥ……\\f\nたったひとつの　めいかくな\nこたえが　でる\\r\nそんな　けんきゅうが　したいよ",
+    "translation": "悟聪：呼……\\f\n我想进行一个\n只会出现一个明确\\r\n答案的研究。",
+    "index": 202
+  },
+  {
+    "key": "BW_messages_script_0322_0203",
+    "original": "サトル『きみの　ブラックシティ\\f\nじつに　エクセレントな　こたえが\nみつけられそうで　うらやましいよ",
+    "translation": "悟聪：你的黑色市。\\f\n好像能找到非常美妙的答案，\n真是羡慕啊。",
+    "index": 203
+  },
+  {
+    "key": "BW_messages_script_0322_0204",
+    "original": "サトル『きみの　ブラックシティ\\f\nじつに　エクセレントで\nハッキリとした　こたえのでる\\r\nけんきゅうが　できそうだ\\f\nきみの　まちに\nつれていって　くれないか？",
+    "translation": "悟聪：你的黑色市……\\f\n好像能在那里开展研究，\n得到既精彩又明确的\\r\n答案。\\f\n能带我去\n你的城市吗？",
+    "index": 204
+  },
+  {
+    "key": "BW_messages_script_0322_0205",
+    "original": "きみの　めいかくな　こたえには\nがっかり　させられたよ",
+    "translation": "我对你明确的答案\n感到失望。",
+    "index": 205
+  },
+  {
+    "key": "BW_messages_script_0322_0206",
+    "original": "ああ　やっぱり\nべつの　ブラックシティに\\r\nいくことにしたよ\\f\nそこに　ぼくのもとめる\nこたえが　ある！",
+    "translation": "啊啊，\n我还是决定去\\r\n其他的黑色市。\\f\n那里有我追寻的\n答案！",
+    "index": 206
+  },
+  {
+    "key": "BW_messages_script_0322_0207",
+    "original": "no data",
+    "translation": "no data",
+    "index": 207
+  },
+  {
+    "key": "BW_messages_script_0322_0208",
+    "original": "おお！\nれいを　いうよ",
+    "translation": "哦哦！\n谢了。",
+    "index": 208
+  },
+  {
+    "key": "BW_messages_script_0322_0209",
+    "original": "ローザ『これから　あたし\nブラックシティに　いくの\\r\nたいくつしなそうで　たのしみ！",
+    "translation": "萝莎：我要去\n黑色市，\\r\n好像会很充实的样子！",
+    "index": 209
+  },
+  {
+    "key": "BW_messages_script_0322_0210",
+    "original": "ローザ『ただ　まいにちを　いきる……\nそんな　せいかつに　あきてきましたわ\\f\nもっと　たいくつしない\nところに　いきたいですわ！",
+    "translation": "萝莎：每天这么活着……\n这样的日子我已经受够了。\\f\n我要去一个\n不会无聊的地方！",
+    "index": 210
+  },
+  {
+    "key": "BW_messages_script_0322_0211",
+    "original": "ローザ『あなたの　ブラックシティ\nたいくつしなさそう　うらやましいわ",
+    "translation": "萝莎：你的黑色市好像\n不会无聊的样子，真是羡慕。",
+    "index": 211
+  },
+  {
+    "key": "BW_messages_script_0322_0212",
+    "original": "ローザ『わたし　もっと\nまいにち　たのしく　いきたいの\\f\nあなたの　ブラックシティに\nつれていって　くれない？",
+    "translation": "萝莎：我想每天过得\n更加开心。\\f\n你能带我去你的\n黑色市吗？",
+    "index": 212
+  },
+  {
+    "key": "BW_messages_script_0322_0213",
+    "original": "あら！\nけちんぼ　ねー",
+    "translation": "啊！\n真小气。",
+    "index": 213
+  },
+  {
+    "key": "BW_messages_script_0322_0214",
+    "original": "きが　かわっちゃった\nやっぱり　べつの　まちにいくわ",
+    "translation": "我改变主意了，\n我要去别的城市。",
+    "index": 214
+  },
+  {
+    "key": "BW_messages_script_0322_0215",
+    "original": "no data",
+    "translation": "no data",
+    "index": 215
+  },
+  {
+    "key": "BW_messages_script_0322_0216",
+    "original": "いやーん！\\f\nたいくつしない　せいかつ！\nたのしみだわ！",
+    "translation": "呀！\\f\n不无聊的生活！\n好期待！",
+    "index": 216
+  },
+  {
+    "key": "BW_messages_script_0322_0217",
+    "original": "ヒロアキ『つぎは\nブラックシティに　いくんだ\\r\nうらやましいだろ！",
+    "translation": "裕章：下次我要去\n黑色市，\\r\n羡慕吧！",
+    "index": 217
+  },
+  {
+    "key": "BW_messages_script_0322_0218",
+    "original": "ヒロアキ『あーあ\nブラックシティに　いきたいよ\\f\nひとつの　ところに　いるのは\nしょうに　あわないね！",
+    "translation": "裕章：啊啊，\n我想去黑色市啊。\\f\n留在一个地方\n不符合我的个性啊！",
+    "index": 218
+  },
+  {
+    "key": "BW_messages_script_0322_0219",
+    "original": "ヒロアキ『ブラックシティ\nおもしろそうな　まちだな\\r\nいってみたいよー",
+    "translation": "裕章：黑色市好像是个\n很有意思的城市，\\r\n我想去看看。",
+    "index": 219
+  },
+  {
+    "key": "BW_messages_script_0322_0220",
+    "original": "ヒロアキ『ここの　くらしに\nあきて　きちゃったんだよね\\f\nブラックシティに\nつれていって　くんない？",
+    "translation": "裕章：我已经厌倦\n在这里生活了。\\f\n你能带我去\n黑色市吗？",
+    "index": 220
+  },
+  {
+    "key": "BW_messages_script_0322_0221",
+    "original": "そっかー\nまぁいいよ",
+    "translation": "是吗，\n算了。",
+    "index": 221
+  },
+  {
+    "key": "BW_messages_script_0322_0222",
+    "original": "きが　かわった！\nちがうまちに　たびだつことにした！",
+    "translation": "我改变主意了！\n我要去别的城市！",
+    "index": 222
+  },
+  {
+    "key": "BW_messages_script_0322_0223",
+    "original": "no data",
+    "translation": "no data",
+    "index": 223
+  },
+  {
+    "key": "BW_messages_script_0322_0224",
+    "original": "よっしゃあ！　ありがとう！\nつぎの　たびが　たのしみだ！",
+    "translation": "好！谢谢你！\n我期待下次的旅程！",
+    "index": 224
+  },
+  {
+    "key": "BW_messages_script_0322_0225",
+    "original": "エミ『つぎの　まちに　たびだつの！\nブラックシティよ　たのしそうでしょ",
+    "translation": "咏美：我要去下一个城市！\\f\n\n就是黑色市，听起来很好玩吧？",
+    "index": 225
+  },
+  {
+    "key": "BW_messages_script_0322_0226",
+    "original": "エミ『あーあ！　そろそろ\nつぎの　まちに　たびだちたいな",
+    "translation": "咏美：啊啊！差不多该去\n下一个城市了。",
+    "index": 226
+  },
+  {
+    "key": "BW_messages_script_0322_0227",
+    "original": "エミ『ブラックシティって　いいな！\nいってみたいな",
+    "translation": "咏美：黑色市真是好啊！\n好想去看看！",
+    "index": 227
+  },
+  {
+    "key": "BW_messages_script_0322_0228",
+    "original": "エミ『つぎの　たびでは\nポケモンしょうぶ　を\\r\nもくてきに　したいの\\f\nねぇ　ブラックシティに\nつれていって　くれない？",
+    "translation": "咏美：下次旅行\n我想以宝可梦对战\\r\n为目的。\\f\n你能带我去\n黑色市吗？",
+    "index": 228
+  },
+  {
+    "key": "BW_messages_script_0322_0229",
+    "original": "えー！\nざんねん……",
+    "translation": "哎？\n遗憾……",
+    "index": 229
+  },
+  {
+    "key": "BW_messages_script_0322_0230",
+    "original": "うーん　やっぱりやめた！\\f\nべつの　ブラックシティに\nいくことに　しちゃった！",
+    "translation": "唔……还是算了吧！\\f\n我要去其他的\n黑色市！",
+    "index": 230
+  },
+  {
+    "key": "BW_messages_script_0322_0231",
+    "original": "no data",
+    "translation": "no data",
+    "index": 231
+  },
+  {
+    "key": "BW_messages_script_0322_0232",
+    "original": "ありがとう！\\f\nつぎの　たびは\nたのしくなりそう！",
+    "translation": "谢谢！\\f\n期待\n下一次旅途！",
+    "index": 232
+  },
+  {
+    "key": "BW_messages_script_0322_0233",
+    "original": "グレース『あらたな\nげいじゅつを　もとめて\\r\nつぎは　ブラックシティに　いくわ",
+    "translation": "葛雷丝：为寻求新的艺术，\n我要去黑色市。",
+    "index": 233
+  },
+  {
+    "key": "BW_messages_script_0322_0234",
+    "original": "グレース『しぜんに　つくられた\nうつくしさ　だけでは\\r\nものたりないと　おもうこと……\\r\nあなたには　ない？",
+    "translation": "葛雷丝：仅仅有自然\n创造的美丽\\r\n我觉得还不够……\\r\n你呢？",
+    "index": 234
+  },
+  {
+    "key": "BW_messages_script_0322_0235",
+    "original": "グレース『ブラックシティ……\nまさに　ひとが　うみだす　げいじゅつ\\r\nこの　めで　みたいものだわ",
+    "translation": "葛雷丝：黑色市……\n正是人类创造的艺术，\\r\n真想亲眼见识一下。",
+    "index": 235
+  },
+  {
+    "key": "BW_messages_script_0322_0236",
+    "original": "グレース『ブラックシティ……\nまさに　ひとのつくる　げいじゅつ\\r\nこのめで　みてみたいの\\f\nあなた……\nわたしを　つれていって　くれない？",
+    "translation": "葛雷丝：黑色市……\n正是人类创造的艺术，\\r\n真想亲眼见识一下。\\f\n你……\n能带我去吗？",
+    "index": 236
+  },
+  {
+    "key": "BW_messages_script_0322_0237",
+    "original": "はっきりとした　そのこたえ\nそれも　うつくしいわ",
+    "translation": "你这个简单干脆的答案\n也很美丽。",
+    "index": 237
+  },
+  {
+    "key": "BW_messages_script_0322_0238",
+    "original": "あら　なんでしたっけ？\\f\nそうそう　わたくし\nべつの　ブラックシティに　いくの\\r\nはなしのとちゅうで　ごめんなさいね",
+    "translation": "啊，什么？\\f\n对了，\n我要去其他的黑色市了，\\r\n抱歉啊。",
+    "index": 238
+  },
+  {
+    "key": "BW_messages_script_0322_0239",
+    "original": "no data",
+    "translation": "no data",
+    "index": 239
+  },
+  {
+    "key": "BW_messages_script_0322_0240",
+    "original": "ありがとう\\f\nブラックシティの　うつくしさ\nたのしみだわ",
+    "translation": "谢谢。\\f\n我期待着\n黑色市的美丽。",
+    "index": 240
+  },
+  {
+    "key": "BW_messages_script_0322_0241",
+    "original": "シュウサク『あっ　ぼくさ\nホワイトフォレストに　ひっこすんだ\\r\nちょっと　おちつきたいと　おもって",
+    "translation": "秀作：啊，我想搬到\n白森林去，\\r\n我想稍微放松一下。",
+    "index": 241
+  },
+  {
+    "key": "BW_messages_script_0322_0242",
+    "original": "シュウサク『ブラックシティにも\nいいところは　あるけれど\\r\nしげきが　ありすぎて　むいてないかも",
+    "translation": "秀作：黑色市虽然也\n不错，\\r\n但是太刺激了，不适合我。",
+    "index": 242
+  },
+  {
+    "key": "BW_messages_script_0322_0243",
+    "original": "シュウサク『ホワイトフォレスト……\nぼく　すごく　きになるな",
+    "translation": "秀作：白森林……\n我对那里特别感兴趣。",
+    "index": 243
+  },
+  {
+    "key": "BW_messages_script_0322_0244",
+    "original": "シュウサク『いやしに　うえた　ぼくが\nいきたいのは　ホワイトフォレスト！\\r\nよかったら　つれていって　くれない？",
+    "translation": "秀作：向往治愈的我\n想去白森林！\\r\n可以的话你能带我去吗？",
+    "index": 244
+  },
+  {
+    "key": "BW_messages_script_0322_0245",
+    "original": "えっ！　ダメか……\nきが　かわったら　よろしくね",
+    "translation": "哎？不行吗……\n等你改变主意了再说吧。",
+    "index": 245
+  },
+  {
+    "key": "BW_messages_script_0322_0246",
+    "original": "あっ　ごめん！\nべつの　ところから　さそわれてたよ",
+    "translation": "啊，抱歉！\n已经有别人叫我去了。",
+    "index": 246
+  },
+  {
+    "key": "BW_messages_script_0322_0247",
+    "original": "no data",
+    "translation": "no data",
+    "index": 247
+  },
+  {
+    "key": "BW_messages_script_0322_0248",
+    "original": "わっ　ほんとうに？\\f\nうれしいな！　もりの　めぐみが\nぼくを　まっている！\\r\nホワイトフォレストで　まってるね！",
+    "translation": "真的？\\f\n太开心了！森林的恩惠\n在等着我！\\r\n我在白森林等你！",
+    "index": 248
+  },
+  {
+    "key": "BW_messages_script_0322_0249",
+    "original": "ヒロコ『なれた　この\nせいかつを　かえるため\\r\nホワイトフォレストに　ひっこすの！\\f\nきれいな　くうきが　たのしみね",
+    "translation": "裕子：我想改变这\n习惯了的生活，\\r\n决定搬家到白森林！\\f\n我期待清新的空气。",
+    "index": 249
+  },
+  {
+    "key": "BW_messages_script_0322_0250",
+    "original": "ヒロコ『すみなれた　ばしょを　はなれ\nみしらぬ　ばしょで　しんせいかつ！\\r\nおんなのこ　なら　あこがれるよね",
+    "translation": "裕子：离开住惯了的地方，\n在未知的地方开始新生活！\\r\n女孩子都憧憬这样的生活。",
+    "index": 250
+  },
+  {
+    "key": "BW_messages_script_0322_0251",
+    "original": "ヒロコ『おんなのこなら　だれでも\nだいしぜんに　こい　こがれちゃうわ！",
+    "translation": "裕子：女孩子都会\n对大自然心驰神往！",
+    "index": 251
+  },
+  {
+    "key": "BW_messages_script_0322_0252",
+    "original": "ヒロコ『すみなれた　ばしょを　はなれ\nみしらぬ　ばしょで　しんせいかつ！\\f\nわたしの　メガネに　うつった　あなた\nホワイトフォレストに　つれていって！",
+    "translation": "裕子：离开住惯了的地方，\n在陌生的地方开始新生活！\\f\n你可是我这副眼镜\n看中的人，带我去白森林吧！",
+    "index": 252
+  },
+  {
+    "key": "BW_messages_script_0322_0253",
+    "original": "わたしじゃ　ダメかな？\nつれていって　ほしいなー……",
+    "translation": "我不行吗？\n好想你带我去啊……",
+    "index": 253
+  },
+  {
+    "key": "BW_messages_script_0322_0254",
+    "original": "ごめんなさい！\\f\nべつのひとの　おメガネに\nかなっちゃった　みたい",
+    "translation": "抱歉！\\f\n我好像已经被\n另一个人看中了。",
+    "index": 254
+  },
+  {
+    "key": "BW_messages_script_0322_0255",
+    "original": "no data",
+    "translation": "no data",
+    "index": 255
+  },
+  {
+    "key": "BW_messages_script_0322_0256",
+    "original": "わたしの　メガネに\nうつっただけは　あるわね！\\r\nホワイトフォレストで　まってるわ！",
+    "translation": "不愧是我这副眼镜\n看中的人！\\r\n我在白森林等你！",
+    "index": 256
+  },
+  {
+    "key": "BW_messages_script_0322_0257",
+    "original": "タクロウ『お　わりーな　オレはさ\nホワイトフォレストに　ひっこすわ\\f\nツッパリでも　ツッパリすぎると\nつかれるんだな　はっけんだぜ",
+    "translation": "卓郎：哦，抱歉。我要搬到\n白森林去了。\\f\n就算是我，逞强过头\n也会累啊，真是新发现。",
+    "index": 257
+  },
+  {
+    "key": "BW_messages_script_0322_0258",
+    "original": "タクロウ『ウッス　ブラックシティで\nいちばんの　ツッパリに　なれたぜ\\f\nまた　ほかのばしょで\nテッペン　めざすか",
+    "translation": "卓郎：我已经成了黑色市\n最横的家伙了。\\f\n再去别的地方\n争当老大吧。",
+    "index": 258
+  },
+  {
+    "key": "BW_messages_script_0322_0259",
+    "original": "タクロウ『そっちの　ホワイトフォレスト\nすげー　かがやいてるな\\r\nそっちも　みりょくてき　だぜ",
+    "translation": "卓郎：那边的白森林\n熠熠生辉啊。\\r\n很有魅力。",
+    "index": 259
+  },
+  {
+    "key": "BW_messages_script_0322_0260",
+    "original": "タクロウ『オレは　このブラックシティで\nツッパッて　ツッパッて　ツッパッた\\r\nここで　おさまる　オトコ　じゃねぇ\\f\nなあ　オレを　ホワイトフォレストに\nつれていって　くれねーか？",
+    "translation": "卓郎：我在黑色市里\n逞强逞强再逞强，\\r\n我这个男人可不会止步于此！\\f\n我说，能带我去\n白森林吗？",
+    "index": 260
+  },
+  {
+    "key": "BW_messages_script_0322_0261",
+    "original": "そうかよ……\\f\nおまえが　つれていきたくなる　ぐらい\nオトコ　みがくからよ　みといてくれ",
+    "translation": "是吗……\\f\n我会不断磨练自己，\n让你改变主意的。",
+    "index": 261
+  },
+  {
+    "key": "BW_messages_script_0322_0262",
+    "original": "すまねえ　ほかのひとに\nさそわれてたぜ　また　さそってくれよ",
+    "translation": "抱歉啊，\n有其他人叫我去了。",
+    "index": 262
+  },
+  {
+    "key": "BW_messages_script_0322_0263",
+    "original": "no data",
+    "translation": "no data",
+    "index": 263
+  },
+  {
+    "key": "BW_messages_script_0322_0264",
+    "original": "かんしゃ　するぜ\nさて　ホワイトフォレストで\\r\nヘッドに　なっか！",
+    "translation": "谢了！\n接下来我就去白森林\\r\n当老大吧！",
+    "index": 264
+  },
+  {
+    "key": "BW_messages_script_0322_0265",
+    "original": "サトコ『わたし　ホワイトフォレストに\nいくことに　してん！\\f\nだいしぜんが　わたしを　まっとるげん！",
+    "translation": "慧子：我决定要去\n白森林！\\r\n大自然在等着我！",
+    "index": 265
+  },
+  {
+    "key": "BW_messages_script_0322_0266",
+    "original": "サトコ『ちゃわちゃわ　してるとこ\nいんぎらぁっと　してるとこ！\\r\nどっちも　わたしは　すきぞいね！",
+    "translation": "慧子：喧闹的地方和\n安静的地方！\\r\n我都喜欢！",
+    "index": 266
+  },
+  {
+    "key": "BW_messages_script_0322_0267",
+    "original": "サトコ『ホワイトフォレスト……\nあこがれの　マチ　ぞいね！",
+    "translation": "慧子：白森林……\n我憧憬的地方！",
+    "index": 267
+  },
+  {
+    "key": "BW_messages_script_0322_0268",
+    "original": "サトコ『だれか　ホワイトフォレストに\nつれていって　くれんけー\\f\nほんなら！　あなたが\nわたしを　つれてきまっし！",
+    "translation": "慧子：有谁能带我去\n白森林吗？\\f\n喂！你带我去吧！",
+    "index": 268
+  },
+  {
+    "key": "BW_messages_script_0322_0269",
+    "original": "なんで　だめなんー？\nじゃー　こんど　つれてきまっし！",
+    "translation": "为什么不行？\n下次一定要带我去！",
+    "index": 269
+  },
+  {
+    "key": "BW_messages_script_0322_0270",
+    "original": "わぁ　ごめんなー\nほかのひとに　さそわれとれんてー！",
+    "translation": "哇，抱歉！\n我已经收到别人的邀请了！",
+    "index": 270
+  },
+  {
+    "key": "BW_messages_script_0322_0271",
+    "original": "no data",
+    "translation": "no data",
+    "index": 271
+  },
+  {
+    "key": "BW_messages_script_0322_0272",
+    "original": "あんやとー！\nさきに　マチ　いっとるねー！",
+    "translation": "谢谢啦！\n我先去城里啦！",
+    "index": 272
+  },
+  {
+    "key": "BW_messages_script_0322_0273",
+    "original": "マサオ『あのさ　あのさ！\nホワイトフォレストに　ひっこすんだ！\\f\nやっぱり　だいしぜんが　ないと\nなんだか　おちつかないよなー！",
+    "translation": "正雄：那个那个！\n我要搬家去白森林！\\f\n果然没有大自然，\n人就容易浮躁！",
+    "index": 273
+  },
+  {
+    "key": "BW_messages_script_0322_0274",
+    "original": "マサオ『ブラックシティも\nわるくないけど　たまには\\f\nホワイトフォレストでも　いいって\nいまは　おもってるなー",
+    "translation": "正雄：黑色市\n虽然也不错，\\f\n但现在想想白森林\n好像也蛮好的。",
+    "index": 274
+  },
+  {
+    "key": "BW_messages_script_0322_0275",
+    "original": "マサオ『あー！　そっちの！\nホワイトフォレスト　おもしろそう\\r\nいいなー！　いいなー！！",
+    "translation": "正雄：啊！那边的\n白森林好像挺有意思的，\\r\n真好啊！",
+    "index": 275
+  },
+  {
+    "key": "BW_messages_script_0322_0276",
+    "original": "マサオ『あー！　そっちの！\nホワイトフォレスト　おもしろそう\\f\nそうだ！　きみさ\nぼくを　つれてって　くれよ！",
+    "translation": "正雄：啊！那边的\n白森林好像挺有意思的。\\f\n对了！\n你带我去吧！",
+    "index": 276
+  },
+  {
+    "key": "BW_messages_script_0322_0277",
+    "original": "えー　だめなの？\nきが　かわったら　たのむよー！",
+    "translation": "哎？不行？\n等你改变主意了，再拜托你啦！",
+    "index": 277
+  },
+  {
+    "key": "BW_messages_script_0322_0278",
+    "original": "あー！　ごめん！！\nべつのひとの　ところに　いくんだった！",
+    "translation": "啊！抱歉！\n我要去别人那里！",
+    "index": 278
+  },
+  {
+    "key": "BW_messages_script_0322_0279",
+    "original": "no data",
+    "translation": "no data",
+    "index": 279
+  },
+  {
+    "key": "BW_messages_script_0322_0280",
+    "original": "ありがとう！\\f\nさきに　ホワイトフォレストに\nいってるよ　またね！",
+    "translation": "谢谢！\\f\n那我就先去\n白森林了！",
+    "index": 280
+  },
+  {
+    "key": "BW_messages_script_0322_0281",
+    "original": "ミキ『アタシ　ホワイトフォレストに\nいくことに　したのー\\f\nちょっと　おっとりの　アタシが\nなじめるか　ふあん　だけどねー",
+    "translation": "美纪：我决定去\n白森林！\\f\n有点慢性子的我\n能不能适应呢，有些担心。",
+    "index": 281
+  },
+  {
+    "key": "BW_messages_script_0322_0282",
+    "original": "ミキ『ここは　いごこち　いいけどー\nちょっと　しげきが　つよすぎるのよね",
+    "translation": "美纪：这里虽然很舒服，\n但是太刺激了。",
+    "index": 282
+  },
+  {
+    "key": "BW_messages_script_0322_0283",
+    "original": "ミキ『ホワイトフォレスト……\\f\nたのしそうねー　アタシでも\nいけるなら　いってみたいなぁー",
+    "translation": "美纪：白森林……\\f\n很有意思啊，\n我也想去看看。",
+    "index": 283
+  },
+  {
+    "key": "BW_messages_script_0322_0284",
+    "original": "ミキ『ホワイトフォレスト……\\f\nたのしそうねー　アタシでも\nいけるなら　いってみたいなぁー\\f\nねぇ　アタシを\nつれていって　くれませんかぁー？",
+    "translation": "美纪：白森林……\\f\n很有意思啊，\n我也想去看看。\\f\n我说，\n你能带我去吗？",
+    "index": 284
+  },
+  {
+    "key": "BW_messages_script_0322_0285",
+    "original": "グスン……\nアタシじゃ　ダメかなぁー？",
+    "translation": "呜……\n我不行吗？",
+    "index": 285
+  },
+  {
+    "key": "BW_messages_script_0322_0286",
+    "original": "わ！　ほかのひとに　さそわれてたの\nごめんなさい",
+    "translation": "哇！有其他人叫我去了，\n抱歉啊。",
+    "index": 286
+  },
+  {
+    "key": "BW_messages_script_0322_0287",
+    "original": "no data",
+    "translation": "no data",
+    "index": 287
+  },
+  {
+    "key": "BW_messages_script_0322_0288",
+    "original": "ありがとうー！\\f\nアタシ　ホワイトフォレストで\nがんばって　みるねー",
+    "translation": "谢谢！\\f\n我会在白森林\n好好努力的！",
+    "index": 288
+  },
+  {
+    "key": "BW_messages_script_0322_0289",
+    "original": "タクマ『やあ！　おれさ\nホワイトフォレストに　ひっこすんだ\\f\nだいしぜんの　なかで　しゅぎょうも\nなかなかな　ものだろ？",
+    "translation": "拓马：呀！我要\n搬到白森林去。\\f\n在大自然中修行\n也很不错吧？",
+    "index": 289
+  },
+  {
+    "key": "BW_messages_script_0322_0290",
+    "original": "タクマ『セイ！　セイ　セイ……\nどうも　きあいが　はいらないなー\\f\nしゅぎょう　つづきで\nからだが　つかれてるのかな？",
+    "translation": "拓马：哈！哈……\n感觉提不起劲啊……\\f\n是因为一直修行，\n身体太累了吗？",
+    "index": 290
+  },
+  {
+    "key": "BW_messages_script_0322_0291",
+    "original": "タクマ『うでだめしも　じゅうぶん\nそろそろ　しゅぎょうが　したいな……",
+    "translation": "拓马：比试已经足够了，\n差不多想要修行了……",
+    "index": 291
+  },
+  {
+    "key": "BW_messages_script_0322_0292",
+    "original": "タクマ『うでだめしも　じゅうぶんだ\nそろそろ　しゅぎょうが　したいな！\\f\nよかったら　ホワイトフォレストに\nおれを　つれていって　くれないか？",
+    "translation": "拓马：比试已经足够了，\n差不多该继续修行了！\\f\n可以的话能带我去\n白森林吗？",
+    "index": 292
+  },
+  {
+    "key": "BW_messages_script_0322_0293",
+    "original": "そうか……　ざんねんだ\nまた　こえを　かけてくれ",
+    "translation": "是吗……真遗憾，\n下次再来邀请我吧。",
+    "index": 293
+  },
+  {
+    "key": "BW_messages_script_0322_0294",
+    "original": "う……　ごめん\nべつのひとに　さそわれていた",
+    "translation": "唔……抱歉，\n有别人邀请我去了。",
+    "index": 294
+  },
+  {
+    "key": "BW_messages_script_0322_0295",
+    "original": "no data",
+    "translation": "no data",
+    "index": 295
+  },
+  {
+    "key": "BW_messages_script_0322_0296",
+    "original": "ありがとう！\nばしょは……　わかった！\\f\nさきに　ホワイトフォレストに\nいっておくよ！",
+    "translation": "谢谢！\n地点……我知道！\\f\n我先去\n白森林了！",
+    "index": 296
+  },
+  {
+    "key": "BW_messages_script_0322_0297",
+    "original": "カレン『うーん……　ファイヤー！！\\f\nわたし　ホワイトフォレストに\nいくことに　したの！\\f\nしゅぎょうで　もえるわよー！",
+    "translation": "华莲：唔……燃烧吧！！\\f\n我决定去\n白森林！\\f\n我要在修行中热血沸腾！",
+    "index": 297
+  },
+  {
+    "key": "BW_messages_script_0322_0298",
+    "original": "カレン『しょうぶ　しょうぶで\nわたしも　わたしの　ポケモンも\\r\nつかれちゃった　かも……",
+    "translation": "华莲：不停地对战，\n我和我的宝可梦\\r\n也都累了……",
+    "index": 298
+  },
+  {
+    "key": "BW_messages_script_0322_0299",
+    "original": "カレン『しょうぶの　せいかを\nものに　するには……　しゅぎょうね！",
+    "translation": "华莲：要真正掌握对战的\n收获……还得修行啊！",
+    "index": 299
+  },
+  {
+    "key": "BW_messages_script_0322_0300",
+    "original": "カレン『しょうぶの　せいかを\nしゅぎょうで　ものに　したいわ！\\f\nねぇ！　よかったら　なんだけど\nわたしを　ホワイトフォレストに\\r\nつれていって　くれませんか！",
+    "translation": "华莲：我想通过修行，\n真正掌握对战中的收获！\\f\n我说！可以的话能\n将我带去\\r\n白森林吗！",
+    "index": 300
+  },
+  {
+    "key": "BW_messages_script_0322_0301",
+    "original": "そんなー……\nつぎは　おねがいしますね！",
+    "translation": "怎么这样……\n下次一定要拜托你了！",
+    "index": 301
+  },
+  {
+    "key": "BW_messages_script_0322_0302",
+    "original": "うっ！　ごめんなさい！！\nべつのかたの　ところに　いきます",
+    "translation": "唔！抱歉！！\n我要去另一位训练家那里。",
+    "index": 302
+  },
+  {
+    "key": "BW_messages_script_0322_0303",
+    "original": "no data",
+    "translation": "no data",
+    "index": 303
+  },
+  {
+    "key": "BW_messages_script_0322_0304",
+    "original": "これで　もっと　つよくなれます！\nありがとうございます！\\f\nそれでは　ひとあし　おさきに\nホワイトフォレストで　まってますね！",
+    "translation": "这下我就能更强了！\n非常感谢！\\f\n那么我就先行一步，\n在白森林等你！",
+    "index": 304
+  },
+  {
+    "key": "BW_messages_script_0322_0305",
+    "original": "トモタカ『どうも　どうも！\nこのたび　わたくしは　ですね\\f\nホワイトフォレストに\nおひっこし　します",
+    "translation": "智隆：你好你好！\n这次呢，我要搬家了。\\f\n搬去白森林。",
+    "index": 305
+  },
+  {
+    "key": "BW_messages_script_0322_0306",
+    "original": "トモタカ『いやー　こんにちは！\\f\nここは　エキサイティングですが\nつかれが　たまりますね！",
+    "translation": "智隆：你好！\\f\n这里很刺激，\n但是让我很累了。",
+    "index": 306
+  },
+  {
+    "key": "BW_messages_script_0322_0307",
+    "original": "トモタカ『どうも　こんにちは\\f\nさいきん　しごとが\nはかどらなくて　こまりものです\\f\nホワイトフォレストなら\nこの　つかれを　とってくれそうです",
+    "translation": "智隆：你好。\\f\n最近工作没什么进展，\n很是烦恼。\\f\n白森林应该可以\n消除我的疲劳吧。",
+    "index": 307
+  },
+  {
+    "key": "BW_messages_script_0322_0308",
+    "original": "トモタカ『どうも　こんにちは\\f\nさいきん　しごとが　つかれで\nはかどらなくて　こまりものです\\f\nもし　よかったら　わたくしを\nホワイトフォレストに\\r\nつれていって　くれませんか？",
+    "translation": "智隆：你好。\\f\n最近因为疲劳，\n工作没有进展，很是烦恼。\\f\n如果可以的话\n能带我去\\r\n白森林吗？",
+    "index": 308
+  },
+  {
+    "key": "BW_messages_script_0322_0309",
+    "original": "うーん　そうですか……\nひが　わるかったって　ことで！",
+    "translation": "唔，是吗……\n那就当今天时机不巧吧！",
+    "index": 309
+  },
+  {
+    "key": "BW_messages_script_0322_0310",
+    "original": "わたくしと　したことが！\nもうしわけない！\\r\nべつのかたの　ところに　いくのでした",
+    "translation": "非常非常\n抱歉！\\r\n我决定去其他人那儿了。",
+    "index": 310
+  },
+  {
+    "key": "BW_messages_script_0322_0311",
+    "original": "no data",
+    "translation": "no data",
+    "index": 311
+  },
+  {
+    "key": "BW_messages_script_0322_0312",
+    "original": "どうも　ありがとうございます！\nそれでは　わたくしは\\r\nひとあし　おさきに　むかいます！",
+    "translation": "非常感谢！\n那么我就\\r\n先行一步了！",
+    "index": 312
+  },
+  {
+    "key": "BW_messages_script_0322_0313",
+    "original": "ジュンイチ『やあ　きみか　ぼくはね\nホワイトフォレストで　かがやくよ\\r\nうつくしいもりが　ぼくを　まってる！",
+    "translation": "润一：呀，是你啊！\n我将在白森林大放光彩，\\r\n美丽的森林在等着我！",
+    "index": 313
+  },
+  {
+    "key": "BW_messages_script_0322_0314",
+    "original": "ジュンイチ『ここでの　せいかつ\nこの　ぼくには　すこし　たいくつかな",
+    "translation": "润一：这里的生活\n对我来说有点无聊。",
+    "index": 314
+  },
+  {
+    "key": "BW_messages_script_0322_0315",
+    "original": "ジュンイチ『ぼくが　おにあいなのは\nそちらの　ホワイトフォレスト\\r\nじゃないのかな？",
+    "translation": "润一：我是不是\n更适合那边的\\r\n白森林呢？",
+    "index": 315
+  },
+  {
+    "key": "BW_messages_script_0322_0316",
+    "original": "ジュンイチ『ぼくが　おにあいな\nそちらの　ホワイトフォレストに\\f\nこの　ぼくが　いってあげようかなって\nおもってるのだけど　どうだい？",
+    "translation": "润一：我更适合\n那边的白森林。\\f\n我想去那儿，\n你觉得怎么样？",
+    "index": 316
+  },
+  {
+    "key": "BW_messages_script_0322_0317",
+    "original": "うん　うまく　きこえなかった\nあとで　もういちど　きこうかな",
+    "translation": "嗯，我没听清，\n一会儿再问一遍吧。",
+    "index": 317
+  },
+  {
+    "key": "BW_messages_script_0322_0318",
+    "original": "あぁ　すまない！\nこの　ぼくは　にんきものでね\\r\nもう　よやくずみ　だよ",
+    "translation": "啊啊，抱歉！\n我真是受欢迎啊，\\r\n已经有人预约了。",
+    "index": 318
+  },
+  {
+    "key": "BW_messages_script_0322_0319",
+    "original": "no data",
+    "translation": "no data",
+    "index": 319
+  },
+  {
+    "key": "BW_messages_script_0322_0320",
+    "original": "そこまで　きみが　たのむのなら\nしょうがない　この　ぼくが！\\f\nホワイトフォレストへ\nいってあげよう　じゃないか！",
+    "translation": "既然你都这么说了，\n那我只能勉强同意了！\\f\n我就去\n白森林吧！",
+    "index": 320
+  },
+  {
+    "key": "BW_messages_script_0322_0321",
+    "original": "カズホ『もう　きあいは　じゅうぶん\nホワイトフォレストに　いくわね",
+    "translation": "一穗：气势已经足够了，\n我要去白森林。",
+    "index": 321
+  },
+  {
+    "key": "BW_messages_script_0322_0322",
+    "original": "カズホ『だいぶ　くたびれたし\nホワイトフォレストに　もどりたいわ",
+    "translation": "一穗：我已经累了，\n想回白森林了。",
+    "index": 322
+  },
+  {
+    "key": "BW_messages_script_0322_0323",
+    "original": "カズホ『ホワイトフォレストの\nだいしぜんで　あしを　のばしたいわ",
+    "translation": "一穗：我想在白森林的\n大自然中好好放松。",
+    "index": 323
+  },
+  {
+    "key": "BW_messages_script_0322_0324",
+    "original": "カズホ『ホワイトフォレスト！\nいいわねー　わたしも　いきたいわ\\f\nそうだ！　あなた　わたしを\nつれていって　くれないかしら",
+    "translation": "一穗：白森林！\n真是不错，我也想去。\\f\n对了！你能\n带我去吗？",
+    "index": 324
+  },
+  {
+    "key": "BW_messages_script_0322_0325",
+    "original": "あら　あなた\nごきげん　ななめ？",
+    "translation": "哎呀，\n你心情不好吗？",
+    "index": 325
+  },
+  {
+    "key": "BW_messages_script_0322_0326",
+    "original": "あらあら　ごめんなさい\nほかのひとに　さそわれちゃってるの",
+    "translation": "啊，抱歉，\n已经有别人找我去了。",
+    "index": 326
+  },
+  {
+    "key": "BW_messages_script_0322_0327",
+    "original": "no data",
+    "translation": "no data",
+    "index": 327
+  },
+  {
+    "key": "BW_messages_script_0322_0328",
+    "original": "ありがと！\nそれじゃ　おさきに　むかってるわ",
+    "translation": "谢谢！\n那我就先去了。",
+    "index": 328
+  },
+  {
+    "key": "BW_messages_script_0322_0329",
+    "original": "レナ『ホワイトフォレスト……\nわたし　そこに　いくことに　したの",
+    "translation": "玲奈：白森林……\n我决定去那里了。",
+    "index": 329
+  },
+  {
+    "key": "BW_messages_script_0322_0330",
+    "original": "レナ『まちは　しぜんを　こばむ\nそれが　ほんとうに　ただしいの？\\r\nだから　もりに　きいてみたいの",
+    "translation": "玲奈：城市拒绝自然，\n这真的是正确的吗？\\r\n我要去问问森林。",
+    "index": 330
+  },
+  {
+    "key": "BW_messages_script_0322_0331",
+    "original": "レナ『……うん\\f\nここは　さわがしくて\nこころが　やすまらないわ……",
+    "translation": "玲奈：……嗯。\\f\n这里很吵闹，\n心里怎么也平静不下来……",
+    "index": 331
+  },
+  {
+    "key": "BW_messages_script_0322_0332",
+    "original": "レナ『……そっちの\nホワイトフォレストにも　いきたいな\\r\nいっても　いい？",
+    "translation": "玲奈：……我想去\n那边的白森林，\\r\n可以吗？",
+    "index": 332
+  },
+  {
+    "key": "BW_messages_script_0322_0333",
+    "original": "……そう\nざんねん",
+    "translation": "……是吗，\n遗憾。",
+    "index": 333
+  },
+  {
+    "key": "BW_messages_script_0322_0334",
+    "original": "ごめん\nほかのひとに　さそわれたの……",
+    "translation": "抱歉，\n有别人叫我去了……",
+    "index": 334
+  },
+  {
+    "key": "BW_messages_script_0322_0335",
+    "original": "no data",
+    "translation": "no data",
+    "index": 335
+  },
+  {
+    "key": "BW_messages_script_0322_0336",
+    "original": "ありがとう\nホワイトフォレストで　まってる……",
+    "translation": "谢谢，\n我在白森林等着你……",
+    "index": 336
+  },
+  {
+    "key": "BW_messages_script_0322_0337",
+    "original": "カルロス『おー！　ホワイトフォレストへ\nいってみることに　したよ\\r\nブラブラ　きままな　たびってね！",
+    "translation": "卡罗斯：哦！我决定去\n白森林，\\r\n来一场随心所欲的漫游！",
+    "index": 337
+  },
+  {
+    "key": "BW_messages_script_0322_0338",
+    "original": "カルロス『だいとかいを\nみてると　おもしろいけど\\r\nやっぱり　しぜんが　こいしくなるよね",
+    "translation": "卡罗斯：看看大都市\n确实很有意思，\\r\n但果然还是会想念大自然啊。",
+    "index": 338
+  },
+  {
+    "key": "BW_messages_script_0322_0339",
+    "original": "カルロス『バックパッカー　としては\nきれいな　ふうけいが　ある\\r\nばしょに　いきたい　わけさ！",
+    "translation": "卡罗斯：作为一个背包客，\n我想去一个有美丽\\r\n风景的地方！",
+    "index": 339
+  },
+  {
+    "key": "BW_messages_script_0322_0340",
+    "original": "カルロス『じゅうぶん　だいとかいを\nあじわったし　もう　いいかなー！\\f\nきみさ　ホワイトフォレストに\nぼくを　つれていって　くれないかな？",
+    "translation": "卡罗斯：大城市我已经\n厌倦了！\\f\n你能带我去\n白森林吗？",
+    "index": 340
+  },
+  {
+    "key": "BW_messages_script_0322_0341",
+    "original": "うーん……　どうしても　ダメかい？\nつれてって　ほしいなー……",
+    "translation": "唔……怎么都不行吗？\n好想你带我去啊……",
+    "index": 341
+  },
+  {
+    "key": "BW_messages_script_0322_0342",
+    "original": "お？　ごめんよ　やっぱり　ぼくは\nべつのひとの　ところへ　いくよ",
+    "translation": "哦？抱歉，我还是去\n别人那里了。",
+    "index": 342
+  },
+  {
+    "key": "BW_messages_script_0322_0343",
+    "original": "no data",
+    "translation": "no data",
+    "index": 343
+  },
+  {
+    "key": "BW_messages_script_0322_0344",
+    "original": "おー！　サンキューだよ！\nじゃー　ホワイトフォレストへ　おさき！\\r\nまた　あとでねー！",
+    "translation": "哦！谢啦！\n那我就先去白森林了！\\r\n再见！",
+    "index": 344
+  },
+  {
+    "key": "BW_messages_script_0322_0345",
+    "original": "ヒロミ『ホワイトフォレストに　いくの！\\f\nいっかしょに　とどまるより\nいろんな　ところ　みたいしね！",
+    "translation": "博美：我要去白森林！\\f\n比起困在一个地方，\n我更喜欢见识更多的风景！",
+    "index": 345
+  },
+  {
+    "key": "BW_messages_script_0322_0346",
+    "original": "ヒロミ『そろそろ　べつのところに\nいくことを　かんがえてるの\\r\nいろんな　ところ　みたいしね！",
+    "translation": "博美：我在想差不多要去\n别的地方了，\\r\n我想多看看其他的地方！",
+    "index": 346
+  },
+  {
+    "key": "BW_messages_script_0322_0347",
+    "original": "ヒロミ『わたし　そろそろ　\nべつのところへ　いきたいなぁ\\r\nどこか　いいところ　しらない？",
+    "translation": "博美：我想去\n各个地方看看，\\r\n你知道什么好地方吗？",
+    "index": 347
+  },
+  {
+    "key": "BW_messages_script_0322_0348",
+    "original": "ヒロミ『よし　きめた！\nわたし　ここを　でるわ！\\r\nそこで　きみに　おねがいなんだけど\\f\nわたしを　ホワイトフォレストに\nつれていって　くれないかなぁ？",
+    "translation": "博美：好，决定了！\n我要离开这里！\\r\n我有件事想拜托你。\\f\n你可以带我去\n白森林吗？",
+    "index": 348
+  },
+  {
+    "key": "BW_messages_script_0322_0349",
+    "original": "むー　おねがいしたのにー！\nしょんぼり……",
+    "translation": "唔！我都那样说了！\n真失望……",
+    "index": 349
+  },
+  {
+    "key": "BW_messages_script_0322_0350",
+    "original": "べつのひとに　さそわれちゃってた……\nごめん　そっちに　いくね",
+    "translation": "别人叫我去了……\n抱歉啦。",
+    "index": 350
+  },
+  {
+    "key": "BW_messages_script_0322_0351",
+    "original": "no data",
+    "translation": "no data",
+    "index": 351
+  },
+  {
+    "key": "BW_messages_script_0322_0352",
+    "original": "ありがとー！\nすぐに　むかうね\\f\nまた　ホワイトフォレストで\nよろしくねー！",
+    "translation": "谢谢！\n我这就去。\\f\n在白森林见吧！",
+    "index": 352
+  },
+  {
+    "key": "BW_messages_script_0322_0353",
+    "original": "ツネカズ『すまないな\nわたしは　ホワイトフォレストに\\r\nいく　じゅんびを　しているのだ\\r\nようじなら　ホワイトフォレストでな！",
+    "translation": "常一：抱歉啊，\n我正在准备去\\r\n白森林，\\r\n有什么事去白森林说吧！",
+    "index": 353
+  },
+  {
+    "key": "BW_messages_script_0322_0354",
+    "original": "ツネカズ『わたしの　ポケモンがな\nホワイトフォレストに　いきたいと\\r\nしつこく　いうのだよ",
+    "translation": "常一：我的宝可梦\n非常固执地想去\\r\n白森林。",
+    "index": 354
+  },
+  {
+    "key": "BW_messages_script_0322_0355",
+    "original": "ツネカズ『ホワイトフォレストか……\\f\nわたしの　ポケモンが\nいきたい　いきたいと　さわぐのだよ",
+    "translation": "常一：白森林吗……\\f\n我的宝可梦吵着闹着\n要去白森林。",
+    "index": 355
+  },
+  {
+    "key": "BW_messages_script_0322_0356",
+    "original": "ツネカズ『ホワイトフォレストか……\\f\nわたしの　ポケモンの　ために\nいってみても　いいな\\f\nん？　きみ！\nたのみが　あるんだ\\f\nわたしを　ホワイトフォレストに\nつれていって　くれないだろうか？",
+    "translation": "常一：白森林吗……\\f\n为了我的宝可梦，\n去看看也不错。\\f\n唔？你！\n拜托了。\\f\n能将我带去\n白森林吗？",
+    "index": 356
+  },
+  {
+    "key": "BW_messages_script_0322_0357",
+    "original": "なんと！　じんせいの\nせんぱいからの　たのみだぞ！？\\r\nきがむいたら　たのんだぞ　わかもの",
+    "translation": "什么！这是人生\n前辈的请求啊！\\r\n你再考虑一下吧，年轻人。",
+    "index": 357
+  },
+  {
+    "key": "BW_messages_script_0322_0358",
+    "original": "すまん！\\f\nすっかり　わすれておったが\nせんやくが　あったの　だった",
+    "translation": "抱歉！\\f\n我完全给忘了，\n已经有人约了我了。",
+    "index": 358
+  },
+  {
+    "key": "BW_messages_script_0322_0359",
+    "original": "no data",
+    "translation": "no data",
+    "index": 359
+  },
+  {
+    "key": "BW_messages_script_0322_0360",
+    "original": "よくいった　おんに　きるぞ！\\f\nそれでは　ホワイトフォレストに\nさきに　いって　まってるぞ！",
+    "translation": "谢谢你了！\\f\n那么我就先去\n白森林等你了！",
+    "index": 360
+  },
+  {
+    "key": "BW_messages_script_0322_0361",
+    "original": "シオリ『わたくし　つよいヒトを\nさがすのに　なんだか　つかれたわ\\f\nホワイトフォレストで\nしばらく　ゆっくりするわ",
+    "translation": "诗织：我找强者\n已经找累了。\\f\n我想在白森林\n好好休息一下。",
+    "index": 361
+  },
+  {
+    "key": "BW_messages_script_0322_0362",
+    "original": "シオリ『こんな　くらしも\nあきて　きてしまったわ\\r\nしばらく　ゆっくり　いやされたいわ",
+    "translation": "诗织：这样的生活\n我已经厌倦了，\\r\n我想暂时好好放松身心。",
+    "index": 362
+  },
+  {
+    "key": "BW_messages_script_0322_0363",
+    "original": "シオリ『あなたの　ホワイトフォレスト\\f\nとっても　みりょくてきみたいね\nそっちで　くらしてみたいわ",
+    "translation": "诗织：你的白森林……\\f\n非常有魅力啊，\n我想住在那儿。",
+    "index": 363
+  },
+  {
+    "key": "BW_messages_script_0322_0364",
+    "original": "シオリ『わたくし\nもう　うんめいのヒトを\\r\nさがすのには　あきちゃったの\\f\nあなたの　ホワイトフォレストに\nつれていって　くださらない？",
+    "translation": "诗织：我找我\n命中注定的人\\r\n已经厌倦了。\\f\n你能带我去\n白森林吗？",
+    "index": 364
+  },
+  {
+    "key": "BW_messages_script_0322_0365",
+    "original": "あら！　わたくしの　たのみを\nことわるなんて　しつれいしちゃう",
+    "translation": "啊！居然拒绝我的请求，\n真是没礼貌。",
+    "index": 365
+  },
+  {
+    "key": "BW_messages_script_0322_0366",
+    "original": "わたくし　きがかわったわ\\f\nあなたのほかに　ステキなヒトを\nみつけてしまったの……\\r\nごめんあそばせ",
+    "translation": "我改变主意了。\\f\n我找到了其他\n更好的人……\\r\n抱歉啦。",
+    "index": 366
+  },
+  {
+    "key": "BW_messages_script_0322_0367",
+    "original": "no data",
+    "translation": "no data",
+    "index": 367
+  },
+  {
+    "key": "BW_messages_script_0322_0368",
+    "original": "れいをいうわ\\f\nゆっくり　ポケモンとのくらしを\nたのしんでみる",
+    "translation": "谢了。\\f\n我会慢慢享受\n与宝可梦共同生活的时光。",
+    "index": 368
+  },
+  {
+    "key": "BW_messages_script_0322_0369",
+    "original": "ヒトシ『ぼかぁ　これから　べつの\nホワイトフォレストに　いくんだ\\r\nやっぱり　ゆったりぐらしがしたくてね",
+    "translation": "仁嗣：我马上要去\n其他的白森林了，\\r\n果然我还是期待悠哉的生活啊。",
+    "index": 369
+  },
+  {
+    "key": "BW_messages_script_0322_0370",
+    "original": "ヒトシ『あーあ\\f\nぶんめいてきな　くらしも\nせかせかして　つかれるなぁ",
+    "translation": "仁嗣：啊啊。\\f\n文明的生活虽好，\n但很容易累啊。",
+    "index": 370
+  },
+  {
+    "key": "BW_messages_script_0322_0371",
+    "original": "ヒトシ『きみの　ホワイトフォレスト\nすごしやすそうで　うらやましい……",
+    "translation": "仁嗣：你的白森林好像很舒适，\n真让人羡慕……",
+    "index": 371
+  },
+  {
+    "key": "BW_messages_script_0322_0372",
+    "original": "ヒトシ『ぼかぁ\nもう　せかせかした　せいかつに\\r\nつかれちゃったんだよね\\f\nちょっと　ゆっくりした\nせいかつ　したいし\\f\nきみの　ホワイトフォレストに\nつれていって　くれない？",
+    "translation": "仁嗣：这种\n忙忙碌碌的生活\\r\n已经让我疲惫不堪了。\\f\n我想过得更\n悠闲一些。\\f\n你能带我去\n你的白森林吗？",
+    "index": 372
+  },
+  {
+    "key": "BW_messages_script_0322_0373",
+    "original": "ざんねん……\\f\nグッバイ\nあいすべき　いなかせいかつ",
+    "translation": "遗憾……\\f\n拜拜，\n亲爱的田园生活。",
+    "index": 373
+  },
+  {
+    "key": "BW_messages_script_0322_0374",
+    "original": "あ！　ゴメン！\\f\nやっぱり　ちがうホワイトフォレストに\nいくことにしたよ　ソーリー",
+    "translation": "啊！抱歉！\\f\n我已经决定去\n另一个白森林了。",
+    "index": 374
+  },
+  {
+    "key": "BW_messages_script_0322_0375",
+    "original": "no data",
+    "translation": "no data",
+    "index": 375
+  },
+  {
+    "key": "BW_messages_script_0322_0376",
+    "original": "つれていってくれて　ありがとう！\\f\nしばらくは　ゆったりした\nくらしを　たのしむことに　するよ",
+    "translation": "谢谢你带我去！\\f\n接下来的一段时间，\n我就好好享受悠闲的生活吧。",
+    "index": 376
+  },
+  {
+    "key": "BW_messages_script_0322_0377",
+    "original": "ガクト『わしは　これから\nホワイトフォレストで　くらすんだ\\f\nしぜんの　なかでの　ポケモンとの\nであいが　いまから　たのしみだよ",
+    "translation": "岳人：我马上要\n搬去白森林了。\\f\n很期待在自然中\n遇到宝可梦。",
+    "index": 377
+  },
+  {
+    "key": "BW_messages_script_0322_0378",
+    "original": "ガクト『うーん\\f\nちからだめしをする　せいかつにも\nあきてきてしまったな……\\f\nポケモンと　まいにち　であう\nそんな　せいかつが　したいよ",
+    "translation": "岳人：唔……\\f\n比试对战的生活\n也让我厌倦了……\\f\n我想每天都能\n邂逅到宝可梦。",
+    "index": 378
+  },
+  {
+    "key": "BW_messages_script_0322_0379",
+    "original": "ガクト『きみの　ホワイトフォレスト\\f\nいろんなポケモンと　であえそうで\nみりょくてきだな",
+    "translation": "岳人：你的白森林，\\f\n能遇见各种宝可梦，\n真有魅力。",
+    "index": 379
+  },
+  {
+    "key": "BW_messages_script_0322_0380",
+    "original": "ガクト『トレーナーとしての\nじつりょくを　ためす　せいかつも\\r\nしげきてきだったが　あきた！\\f\nポケモンを　ながめて　くらす\nそんな　せいかつが　したくなってきた\\f\nきみの　ホワイトフォレストに\nつれていって　くれんかね？",
+    "translation": "岳人：作为训练家\n比试的生活\\r\n虽然很刺激，但我厌倦了！\\f\n我想眺望着宝可梦\n生活。\\f\n你能带我去\n你的白森林吗？",
+    "index": 380
+  },
+  {
+    "key": "BW_messages_script_0322_0381",
+    "original": "えー！　がっくり……\nまた　つぎのきかいを　まつ！",
+    "translation": "哎？失望……\n等下次有机会吧！",
+    "index": 381
+  },
+  {
+    "key": "BW_messages_script_0322_0382",
+    "original": "ム！　やっぱり　きがかわった\\f\nほかの　ホワイトフォレストに\nいくことにしたよ　",
+    "translation": "唔！我改变主意了。\\f\n我决定去其他的\n白森林。",
+    "index": 382
+  },
+  {
+    "key": "BW_messages_script_0322_0383",
+    "original": "no data",
+    "translation": "no data",
+    "index": 383
+  },
+  {
+    "key": "BW_messages_script_0322_0384",
+    "original": "ウホホ！\\f\nゆったり　ポケモンとの\nであいを　たのしむ　せいかつ\\r\nたのしみだ！　ありがとう！",
+    "translation": "呵呵！\\f\n很期待能悠闲地\n享受与宝可梦相遇的\\r\n生活啊！谢谢你！",
+    "index": 384
+  },
+  {
+    "key": "BW_messages_script_0322_0385",
+    "original": "ユミコ『これから\nホワイトフォレストに　ひっこすのよ！\\r\nあたらしいせいかつが　たのしみ！",
+    "translation": "由美子：我马上就要搬到\n白森林去了！\\r\n期待新生活！",
+    "index": 385
+  },
+  {
+    "key": "BW_messages_script_0322_0386",
+    "original": "ユミコ『なんだか\nこうりつを　おいもとめる\\r\nせいかつに　つかれてきちゃった\\f\nホワイトフォレストで\nのんびりしたいわ",
+    "translation": "由美子：这种\n一味追求效率的生活\\r\n已经让我有些疲倦了。\\f\n我想在白森林\n好好地休息。",
+    "index": 386
+  },
+  {
+    "key": "BW_messages_script_0322_0387",
+    "original": "ユミコ『そちらの　ホワイトフォレスト\nしぜんがきれいで　リラックスできそう\\r\nうらやましいわ……",
+    "translation": "由美子：那边的白森林\n风景优美，又可以放松，\\r\n真是羡慕啊……",
+    "index": 387
+  },
+  {
+    "key": "BW_messages_script_0322_0388",
+    "original": "ユミコ『ホワイトフォレストで\nゆったりとした　じかんを\\r\nすごして　みたいの\\r\nつれていって　くれない？",
+    "translation": "由美子：我想在白森林\n悠闲地度过一段时光，\\r\n你能带我去吗？",
+    "index": 388
+  },
+  {
+    "key": "BW_messages_script_0322_0389",
+    "original": "……あら\nざんねん　だわ",
+    "translation": "……啊，\n真是遗憾。",
+    "index": 389
+  },
+  {
+    "key": "BW_messages_script_0322_0390",
+    "original": "ごめんなさい\nきもちが　かわって\\f\nべつの　ホワイトフォレストに\nいくことに　しちゃった",
+    "translation": "抱歉，\n我改变主意了。\\f\n我决定去\n其他的白森林。",
+    "index": 390
+  },
+  {
+    "key": "BW_messages_script_0322_0391",
+    "original": "no data",
+    "translation": "no data",
+    "index": 391
+  },
+  {
+    "key": "BW_messages_script_0322_0392",
+    "original": "ありがとう！\\f\nホワイトフォレストで\nのんびりと　すごすの　たのしみ！",
+    "translation": "谢谢！\\f\n期待在白森林\n悠哉的生活！",
+    "index": 392
+  },
+  {
+    "key": "BW_messages_script_0322_0393",
+    "original": "ミホ『ワタシ　これから\nホワイトフォレストに　ひっこすの\\f\nかわいい　ポケモンちゃんたちと\nくらすの　たのしみ！",
+    "translation": "美穗：我马上就要搬到\n白森林去了。\\f\n期待和可爱的\n宝可梦们一起生活！",
+    "index": 393
+  },
+  {
+    "key": "BW_messages_script_0322_0394",
+    "original": "ミホ『さいきん\nじぶんを　かざるのに\\r\nつかれてきちゃった……\\f\nホワイトフォレストで\nのんびり　したいわ",
+    "translation": "美穗：最近\n装饰自己\\r\n让我很累……\\f\n我想在白森林\n好好地放松。",
+    "index": 394
+  },
+  {
+    "key": "BW_messages_script_0322_0395",
+    "original": "ミホ『そっちの　ホワイトフォレスト\\f\nかわいい　ポケモン　たくさん\nいそうで　うらやましいな",
+    "translation": "美穗：那边的白森林，\\f\n有很多可爱的宝可梦，\n好羡慕。",
+    "index": 395
+  },
+  {
+    "key": "BW_messages_script_0322_0396",
+    "original": "ミホ『なんだか\nおかいものして　おしゃれするのも\\r\nあきて　きちゃった\\f\nもっと　しぜんたいで　いられる\nホワイトフォレストに　いきたいな\\r\nつれていって　くれない？",
+    "translation": "美穗：感觉\n逛街购物、打扮自己，\\r\n也已经让我厌倦了。\\f\n我想去能让我\n更自在地做自己的白森林，\\r\n你能带我去吗？",
+    "index": 396
+  },
+  {
+    "key": "BW_messages_script_0322_0397",
+    "original": "えー　ケチ！",
+    "translation": "真小气！",
+    "index": 397
+  },
+  {
+    "key": "BW_messages_script_0322_0398",
+    "original": "うわきしょうな　ワタシ……\\f\nじつは　ほかのひとの\nホワイトフォレストに　いくことにしたの\\r\nごめんなさい",
+    "translation": "我还真是容易变心啊……\\f\n其实已经决定\n去其他人的白森林了，\\r\n抱歉啊。",
+    "index": 398
+  },
+  {
+    "key": "BW_messages_script_0322_0399",
+    "original": "no data",
+    "translation": "no data",
+    "index": 399
+  },
+  {
+    "key": "BW_messages_script_0322_0400",
+    "original": "ありがとう！\nホワイトフォレストで\\f\nじぶんを　ムリに　かざらない\nそんな　くらしを　するわ",
+    "translation": "谢谢！\n在白森林，\\f\n我可以过上不用\n打扮自己的生活了。",
+    "index": 400
+  },
+  {
+    "key": "BW_messages_script_0322_0401",
+    "original": "トシノブ『これから\nホワイトフォレストに　いくんだ\\f\nしぜんに　みをゆだねる　せいかつ\nたのしみだな",
+    "translation": "稔展：我要去\n白森林。\\f\n我期待在大自然中的\n生活。",
+    "index": 401
+  },
+  {
+    "key": "BW_messages_script_0322_0402",
+    "original": "トシノブ『ホワイトフォレストで\nひとのめを　きにせずに\\f\nしぜんたいで　せいかつできたら\nいいなって　さいきんは　おもう",
+    "translation": "稔展：最近我在想，\n要是能在白森林，\\f\n不在意别人的眼光，\n自在地做自己就好了。",
+    "index": 402
+  },
+  {
+    "key": "BW_messages_script_0322_0403",
+    "original": "トシノブ『キミのところの\nホワイトフォレストが　うらやましいよ\\r\nオレも　いってみたい",
+    "translation": "稔展：我很羡慕\n你的白森林啊，\\r\n我也想去看看。",
+    "index": 403
+  },
+  {
+    "key": "BW_messages_script_0322_0404",
+    "original": "トシノブ『いま　みたいに\nひとの　ひょうかを\\r\nきにするんじゃなくて\\f\nありのままの　じぶんで\nくらしたいなって　おもうんだ\\f\nオレを　ホワイトフォレストに\nつれてって　くれないか？",
+    "translation": "稔展：我不想像\n现在这样在意\\r\n别人的评价。\\f\n我想以本来的自己，\n自在地生活。\\f\n你能带我去\n白森林吗？",
+    "index": 404
+  },
+  {
+    "key": "BW_messages_script_0322_0405",
+    "original": "キミのまちに　いって\nみたかったから　ざんねんだよ",
+    "translation": "我想去你的城市看看，\n真是遗憾啊。",
+    "index": 405
+  },
+  {
+    "key": "BW_messages_script_0322_0406",
+    "original": "ごめん　やっぱり\nほかのひとに　ついていくことにしたよ\\r\nわるいね",
+    "translation": "抱歉，\n我还是决定跟别人走了，\\r\n抱歉。",
+    "index": 406
+  },
+  {
+    "key": "BW_messages_script_0322_0407",
+    "original": "no data",
+    "translation": "no data",
+    "index": 407
+  },
+  {
+    "key": "BW_messages_script_0322_0408",
+    "original": "サンキュー！\nホワイトフォレストに　いったら\\f\nありのままの　じぶんで\nくらそうと　おもうよ！",
+    "translation": "谢了！\n去了白森林，\\f\n我打算以本来的自己，\n自在地生活！",
+    "index": 408
+  },
+  {
+    "key": "BW_messages_script_0322_0409",
+    "original": "ソウスケ『じつは　これから\nホワイトフォレストに　いくんだ！\\f\nいろんなひと　いろんなポケモンと\nきもちを　つうじあわせるぞ！",
+    "translation": "宗佑：其实我就要去\n白森林了！\\f\n那里能和很多人，很多宝可梦\n心意相通！",
+    "index": 409
+  },
+  {
+    "key": "BW_messages_script_0322_0410",
+    "original": "ソウスケ『あーあ……\nもっと　ひととも　ポケモンとも\\f\nおたがいに　きもちを　つうじあわせる\nそんな　せいかつが　したいな……",
+    "translation": "宗佑：啊啊……\n我好想过上这样的生活：\\f\n与人们、与宝可梦，\n更加心意相通……",
+    "index": 410
+  },
+  {
+    "key": "BW_messages_script_0322_0411",
+    "original": "ソウスケ『キミの\nホワイトフォレストは\\f\nみんな　おたがいに\nきもちを　つうじあわせてて\\r\nうらやましいな……",
+    "translation": "宗佑：你的\n白森林，\\f\n可以让大家\n互相表达感情，\\r\n太羡慕了……",
+    "index": 411
+  },
+  {
+    "key": "BW_messages_script_0322_0412",
+    "original": "ソウスケ『さいきん\nじぶんの　きもちを\\r\nあいてに　つたえるだけじゃなくて\\f\nもっと　ひととも　ポケモンとも\nおたがいに　きもちをつうじあわせる\\f\nそんな　せいかつが\nしたいと　おもうんだ\\f\nキミの　ホワイトフォレストに\nつれていってくれよ",
+    "translation": "宗佑：最近我\n除了想把自己的心情\\r\n传达给对方，\\f\n也更想和人们、和宝可梦\n彼此心意相通。\\f\n我想过上\n这样的生活。\\f\n你能带我去\n你的白森林吗？",
+    "index": 412
+  },
+  {
+    "key": "BW_messages_script_0322_0413",
+    "original": "ええっ……　オレのきもちが\nわかってもらえない　なんて……",
+    "translation": "哎哎……你居然不了解\n我的心情……",
+    "index": 413
+  },
+  {
+    "key": "BW_messages_script_0322_0414",
+    "original": "おっと！\\f\nちょっくら　べつの　ようじで\nいきたいまちが　できちまった\\r\nごめんよ！",
+    "translation": "啊！\\f\n因为有点别的事情，\n我临时有了想去的城市，\\r\n抱歉啊！",
+    "index": 414
+  },
+  {
+    "key": "BW_messages_script_0322_0415",
+    "original": "no data",
+    "translation": "no data",
+    "index": 415
+  },
+  {
+    "key": "BW_messages_script_0322_0416",
+    "original": "うれしいもんだ\nこれで　いろんなひとや　ポケモンと\\f\nきもちを　つうじあわせる\nせいかつが　できる",
+    "translation": "真开心啊，\n终于能过上理想的生活了。\\f\n与许多人、许多宝可梦，\n彼此心意相通的生活。",
+    "index": 416
+  },
+  {
+    "key": "BW_messages_script_0322_0417",
+    "original": "エリザ『これから　べつの\nホワイトフォレストに　いくんだ\\r\nどんな　ところなんだろう？",
+    "translation": "艾丽莎：我马上要去\n其他的白森林了，\\r\n那会是个什么样的地方呢？",
+    "index": 417
+  },
+  {
+    "key": "BW_messages_script_0322_0418",
+    "original": "エリザ『ブラックシティは\nなんでも　てにはいるけど\\r\nなんだか　ものたりないよね",
+    "translation": "艾丽莎：黑色市\n什么都能买到，\\r\n但总感觉少了点什么。",
+    "index": 418
+  },
+  {
+    "key": "BW_messages_script_0322_0419",
+    "original": "エリザ『ホワイトフォレストか\nなんだか　こころがみたされる\\f\nそんな　せいかつが　できそうで\nうらやましいな",
+    "translation": "艾丽莎：白森林吗？\n感觉心灵很充实啊。\\f\n能有这样的生活\n真是羡慕。",
+    "index": 419
+  },
+  {
+    "key": "BW_messages_script_0322_0420",
+    "original": "エリザ『ブラックシティは\nなんでも　てにはいるけど\\r\nなんだか　ものたりないよね\\f\nそうだ！　ホワイトフォレストに\nつれていって　くれない？",
+    "translation": "艾丽莎：黑色市\n什么都有，\\r\n但总觉得少了点什么。\\f\n对了！你带我去\n白森林吧。",
+    "index": 420
+  },
+  {
+    "key": "BW_messages_script_0322_0421",
+    "original": "あらら……\nざんねん",
+    "translation": "啊……\n遗憾。",
+    "index": 421
+  },
+  {
+    "key": "BW_messages_script_0322_0422",
+    "original": "やっぱり　きがかわっちゃった\nほかの　ホワイトフォレストに　いくね",
+    "translation": "我改变主意了，\n我想去其他的白森林。",
+    "index": 422
+  },
+  {
+    "key": "BW_messages_script_0322_0423",
+    "original": "no data",
+    "translation": "no data",
+    "index": 423
+  },
+  {
+    "key": "BW_messages_script_0322_0424",
+    "original": "うれしいな\\f\nホワイトフォレストでの　くらし\nたのしみだよ",
+    "translation": "好开心啊。\\f\n期待在白森林的\n生活。",
+    "index": 424
+  },
+  {
+    "key": "BW_messages_script_0322_0425",
+    "original": "ヒロノリ『ホワイトフォレストで\nチャーンっス！　ビジネスチャンス！\\r\nバッチリ　かせいじゃうっスよー！",
+    "translation": "裕典：白森林的\n机会！商业良机！\\r\n我一定能大赚一笔！",
+    "index": 425
+  },
+  {
+    "key": "BW_messages_script_0322_0426",
+    "original": "ヒロノリ『なにか　おもいついても\nだいたい　さきに　やられてるっスねー\\f\nおかねを　かせぐのは\nらくじゃねーっスよ！",
+    "translation": "裕典：不管我想到什么\n都会被人抢先一步。\\f\n赚钱真是\n不容易啊！",
+    "index": 426
+  },
+  {
+    "key": "BW_messages_script_0322_0427",
+    "original": "ヒロノリ『ビッグシティ　ならではの\nビジネスチャンスを　さがしたっスが\\f\nそんなに　うまい　はなし\nころがってなんか　ないっスねぇ……",
+    "translation": "裕典：在大城市\n想要找到商业良机，\\f\n看来还真不是\n那么容易啊……",
+    "index": 427
+  },
+  {
+    "key": "BW_messages_script_0322_0428",
+    "original": "ヒロノリ『チャーンスなんて\nここには　なかったっスよー！\\f\nあなばの　ビジネス　さがすほうが\nオレの　しょうに　あうっスよ！\\f\nわるいっスけど　ホワイトフォレストに\nつれていって　くれないっスか？",
+    "translation": "裕典：这里没有什么\n良机！\\f\n去别人没注意的地方寻找商机，\n才符合我的性格！\\f\n抱歉，能带我去\n白森林吗？",
+    "index": 428
+  },
+  {
+    "key": "BW_messages_script_0322_0429",
+    "original": "ビジネスマンは　にんたいっスから\nつれていってくれるまで　まつっスよ！",
+    "translation": "商务人士就是需要忍耐，\n我会一直等你带我去的！",
+    "index": 429
+  },
+  {
+    "key": "BW_messages_script_0322_0430",
+    "original": "あっ！　なんか　ほかの\nビジネス　おもいついちゃったっス！\\r\nごめんっスけど　いくの　やめるっス！",
+    "translation": "啊！我想到了\n其他的生意！\\r\n所以就不去了！",
+    "index": 430
+  },
+  {
+    "key": "BW_messages_script_0322_0431",
+    "original": "no data",
+    "translation": "no data",
+    "index": 431
+  },
+  {
+    "key": "BW_messages_script_0322_0432",
+    "original": "やーりぃーっスよ！\\f\nホワイトフォレストで\nサクセス　しちゃうっスよー！",
+    "translation": "太好了！\\f\n我要在白森林\n闯出一番事业！",
+    "index": 432
+  },
+  {
+    "key": "BW_messages_script_0322_0433",
+    "original": "ケン『これから\nホワイトフォレストにいく\\f\nあたらしい　まちで\nひろい　ちしきを　えるのだ！",
+    "translation": "阿健：我马上就要去\n白森林了。\\f\n在新的城镇\n扩展新的知识！",
+    "index": 433
+  },
+  {
+    "key": "BW_messages_script_0322_0434",
+    "original": "ケン『ブラックシティで\nポケモンしょうぶの　ことばかり\\r\nかんがえて　いても\\r\nトレーナーとして　なにかがたりない\\f\nもっと　ひろい　しやが　もてる\nかんきょうで　すごしたいぜ",
+    "translation": "阿健：在黑色市，\n就算整天只想着\\r\n宝可梦对战，\\r\n作为训练家，还是缺少些什么。\\f\n我想在能开阔视野的\n环境里生活。",
+    "index": 434
+  },
+  {
+    "key": "BW_messages_script_0322_0435",
+    "original": "ケン『あんたの　ホワイトフォレスト\nいろいろな　ポケモンが　いるな\\f\nしやを　ひろげられそうで\nうらやましいぜ",
+    "translation": "阿健：你的白森林\n有很多宝可梦啊。\\f\n还能扩展视野，\n真是羡慕啊。",
+    "index": 435
+  },
+  {
+    "key": "BW_messages_script_0322_0436",
+    "original": "ケン『トレーナー　として\nもっと　ひろい　しやで\\r\nポケモンのことを　みつめたいんだ\\f\nあんたの　まちに\nつれていって　くれないか？",
+    "translation": "阿健：作为训练家，\n我想从更广阔的视角\\r\n去认识宝可梦。\\f\n你能带我去\n你的城镇吗？",
+    "index": 436
+  },
+  {
+    "key": "BW_messages_script_0322_0437",
+    "original": "そうか\nほかを　あたるよ",
+    "translation": "是吗，\n那我再去问问别人。",
+    "index": 437
+  },
+  {
+    "key": "BW_messages_script_0322_0438",
+    "original": "……やはり　きがかわった\\f\nべつの　ホワイトフォレストに\nいくことに　したぜ",
+    "translation": "……我改变主意了。\\f\n我决定去其他的\n白森林。",
+    "index": 438
+  },
+  {
+    "key": "BW_messages_script_0322_0439",
+    "original": "no data",
+    "translation": "no data",
+    "index": 439
+  },
+  {
+    "key": "BW_messages_script_0322_0440",
+    "original": "よし！\nホワイトフォレストで\\f\nトレーナーとしての\nしやを　ひろめてみせる！",
+    "translation": "好！\n在白森林，\\f\n不断地扩展作为\n训练家的视野吧！",
+    "index": 440
+  },
+  {
+    "key": "BW_messages_script_0322_0441",
+    "original": "サトル『ぼくは　これから\nたような　こたえを　もとめて\\r\nホワイトフォレストに　いく！",
+    "translation": "悟聪：我为了追求\n多种多样的答案，\\r\n准备去白森林！",
+    "index": 441
+  },
+  {
+    "key": "BW_messages_script_0322_0442",
+    "original": "サトル『フゥ……\nもっと　たような　こたえを\\f\nみつけられる　かんきょうで\nけんきゅうが　したいな……",
+    "translation": "悟聪：呼……\n我想找个能研究的环境，\\f\n在那里，\n可以找到更多样的答案……",
+    "index": 442
+  },
+  {
+    "key": "BW_messages_script_0322_0443",
+    "original": "サトル『きみの　ホワイトフォレスト\nじつに　たようせいに　みちていて\\r\nけんきゅうが　できそうだ",
+    "translation": "悟聪：你的白森林\n真是充满了多样性，\\r\n很适合开展研究呢。",
+    "index": 443
+  },
+  {
+    "key": "BW_messages_script_0322_0444",
+    "original": "サトル『きみの　ホワイトフォレスト\nじつに　たようせいに　みちていて\\f\nぼくの　けんきゅうの\nしげきに　なりそうだ……\\r\nぼくを　つれていってくれないか？",
+    "translation": "悟聪：你的白森林\n真是充满了多样性，\\f\n好像能给我的研究\n带来启发……\\r\n能带我去吗？",
+    "index": 444
+  },
+  {
+    "key": "BW_messages_script_0322_0445",
+    "original": "きみの　めいかくな　こたえには\nがっかり　させられたよ",
+    "translation": "我对你明确的答案\n感到失望。",
+    "index": 445
+  },
+  {
+    "key": "BW_messages_script_0322_0446",
+    "original": "ああ　やっぱり\nべつの　ホワイトフォレストに\\r\nいくことに　したよ\\f\nそこに　ぼくの　もとめる\nこたえが　ある！",
+    "translation": "啊，我还是\n决定去其他的\\r\n白森林了。\\f\n那里有我在追寻的\n答案！",
+    "index": 446
+  },
+  {
+    "key": "BW_messages_script_0322_0447",
+    "original": "no data",
+    "translation": "no data",
+    "index": 447
+  },
+  {
+    "key": "BW_messages_script_0322_0448",
+    "original": "おお！\nれいを　いうよ！",
+    "translation": "哦哦！\n谢了！",
+    "index": 448
+  },
+  {
+    "key": "BW_messages_script_0322_0449",
+    "original": "ローザ『これから　あたし\nホワイトフォレストに　いくの\\r\nまいにちを　だいじにして　すごせそう",
+    "translation": "萝莎：我马上要去\n白森林\\r\n过珍惜每一天的日子了。",
+    "index": 449
+  },
+  {
+    "key": "BW_messages_script_0322_0450",
+    "original": "ローザ『ただ　まいにちを\nヒマを　つぶして　いきる……\\f\nそんなふうで　いいのかしら\nそう　おもうときも　あるの",
+    "translation": "萝莎：每天都在\n打发时间……\\f\n有时候会想这样下去\n真的可以吗。",
+    "index": 450
+  },
+  {
+    "key": "BW_messages_script_0322_0451",
+    "original": "ローザ『あなたの　ホワイトフォレスト\nまいにち　じゅうじつ　してそうね……\\r\nうらやましいわ",
+    "translation": "萝莎：你的白森林好像\n每一天都很充实啊……\\r\n真是羡慕。",
+    "index": 451
+  },
+  {
+    "key": "BW_messages_script_0322_0452",
+    "original": "ローザ『わたし　もっと\nまいにちを　だいじにして\\r\nいきて　いきたいの\\f\nホワイトフォレストに\nつれていって　くれないかしら？",
+    "translation": "萝莎：我想更珍惜\n每一天，\\r\n好好地生活。\\f\n你能带我去\n白森林吗？",
+    "index": 452
+  },
+  {
+    "key": "BW_messages_script_0322_0453",
+    "original": "あら！\nけちんぼ　ねー",
+    "translation": "啊！\n真小气。",
+    "index": 453
+  },
+  {
+    "key": "BW_messages_script_0322_0454",
+    "original": "きが　かわっちゃった\nやっぱり　べつの　まちに　いくわ",
+    "translation": "我改变主意了，\n决定去别的城镇。",
+    "index": 454
+  },
+  {
+    "key": "BW_messages_script_0322_0455",
+    "original": "no data",
+    "translation": "no data",
+    "index": 455
+  },
+  {
+    "key": "BW_messages_script_0322_0456",
+    "original": "いやーん！\\f\nじゅうじつした　まいにち！\nたのしみだわ！",
+    "translation": "呀！\\f\n充实的每一天！\n好期待！",
+    "index": 456
+  },
+  {
+    "key": "BW_messages_script_0322_0457",
+    "original": "ヒロアキ『つぎは\nホワイトフォレストにいくんだ\\r\nうらやましいだろ！",
+    "translation": "裕章：我很快\n就要去白森林，\\r\n很羡慕吧！",
+    "index": 457
+  },
+  {
+    "key": "BW_messages_script_0322_0458",
+    "original": "ヒロアキ『あーあ\nホワイトフォレストに　いきたいよ\\f\nわたりあるく　せいかつも\nつかれてきちゃった",
+    "translation": "裕章：啊啊，\n我想去白森林啊。\\f\n每天走来走去的\n我都累了。",
+    "index": 458
+  },
+  {
+    "key": "BW_messages_script_0322_0459",
+    "original": "ヒロアキ『ホワイトフォレスト\nくらしやすそうな　もりだな\\r\nいってみたいよー",
+    "translation": "裕章：白森林看起来\n很适合生活，\\r\n我想去看看。",
+    "index": 459
+  },
+  {
+    "key": "BW_messages_script_0322_0460",
+    "original": "ヒロアキ『ここの　くらしに\nあきてきちゃったんだよね\\f\nホワイトフォレストに\nつれていって　くんない？",
+    "translation": "裕章：我对住在这里\n已经完全厌倦了。\\f\n你能带我去\n白森林吗？",
+    "index": 460
+  },
+  {
+    "key": "BW_messages_script_0322_0461",
+    "original": "そっかー　まぁいいよ",
+    "translation": "是吗，那算了。",
+    "index": 461
+  },
+  {
+    "key": "BW_messages_script_0322_0462",
+    "original": "きがかわった！\nちがうまちに　たびだつことにした！",
+    "translation": "我改变主意了！\n我要去别的城镇！",
+    "index": 462
+  },
+  {
+    "key": "BW_messages_script_0322_0463",
+    "original": "no data",
+    "translation": "no data",
+    "index": 463
+  },
+  {
+    "key": "BW_messages_script_0322_0464",
+    "original": "よっしゃあ！　ありがとう！\nつぎのたびが　たのしみだ！",
+    "translation": "好！谢谢你！\n我期待下次的旅程！",
+    "index": 464
+  },
+  {
+    "key": "BW_messages_script_0322_0465",
+    "original": "エミ『これから\nつぎのまちに　たびだつの！\\f\nホワイトフォレストよ\nたのしそうでしょ",
+    "translation": "咏美：我要去\n下一个城市！\\f\n就是白森林，\n听起来很好玩吧？",
+    "index": 465
+  },
+  {
+    "key": "BW_messages_script_0322_0466",
+    "original": "エミ『あーあ　そろそろ\nつぎのとちに　たびだちたいな",
+    "translation": "咏美：啊啊，差不多该去\n下一个地方了。",
+    "index": 466
+  },
+  {
+    "key": "BW_messages_script_0322_0467",
+    "original": "エミ『ホワイトフォレストっていいな！\nいってみたいな",
+    "translation": "咏美：白森林很不错！\n我想去看看。",
+    "index": 467
+  },
+  {
+    "key": "BW_messages_script_0322_0468",
+    "original": "エミ『つぎの　たびでは\nもくてきを　きめずに\\r\nゆったり　したいの\\f\nホワイトフォレストって　いいじゃない？\nつれていって　くれない？",
+    "translation": "咏美：下一次旅途\n我不想要明确的目的，\\r\n就简单地享受。\\f\n白森林很不错啊，\n你能带我去吗？",
+    "index": 468
+  },
+  {
+    "key": "BW_messages_script_0322_0469",
+    "original": "えー！　ざんねん……",
+    "translation": "哎？遗憾……",
+    "index": 469
+  },
+  {
+    "key": "BW_messages_script_0322_0470",
+    "original": "うーん　やっぱりやめた！\\f\nべつの　ホワイトフォレストに\nいくことに　しちゃった！",
+    "translation": "唔……还是算了！\\f\n我决定去其他的\n白森林！",
+    "index": 470
+  },
+  {
+    "key": "BW_messages_script_0322_0471",
+    "original": "no data",
+    "translation": "no data",
+    "index": 471
+  },
+  {
+    "key": "BW_messages_script_0322_0472",
+    "original": "ありがとう！\nつぎの　たびは　たのしくなりそう！",
+    "translation": "谢谢！\n期待这一趟旅程！",
+    "index": 472
+  },
+  {
+    "key": "BW_messages_script_0322_0473",
+    "original": "グレース『あらたな\nげいじゅつを　もとめて\\r\nつぎは　ホワイトフォレストに　いくわ",
+    "translation": "葛雷丝：我为寻求新的艺术，\n决定去白森林。",
+    "index": 473
+  },
+  {
+    "key": "BW_messages_script_0322_0474",
+    "original": "グレース『ひとが　つくった\nうつくしさ　だけでは\\f\nものたりないと　おもうこと……\nあなたにはない？",
+    "translation": "葛雷丝：人创造的\n美丽，\\f\n总感觉差了点什么……\n你觉得呢？",
+    "index": 474
+  },
+  {
+    "key": "BW_messages_script_0322_0475",
+    "original": "グレース『ホワイトフォレスト……\nひとには　つくることのできない\\r\nしぜん　という　なの　げいじゅつ\\r\n……この　めで　みたいものだわ",
+    "translation": "葛雷丝：白森林……\n是人类无法创造出的\\r\n名为自然的艺术。\\r\n我想亲眼见证一下。",
+    "index": 475
+  },
+  {
+    "key": "BW_messages_script_0322_0476",
+    "original": "グレース『ホワイトフォレスト……\nひとには　つくることのできない\\r\nしぜん　というなの　げいじゅつ\\r\n……この　めで　みてみたいの\\f\nあなた……\nわたしを　つれていってくれない？",
+    "translation": "葛雷丝：白森林……\n是人类无法创造出的\\r\n名为自然的艺术。\\r\n我想亲眼见证一下。\\f\n你……\n能带我去吗？",
+    "index": 476
+  },
+  {
+    "key": "BW_messages_script_0322_0477",
+    "original": "はっきりとした　そのこたえ\nそれもうつくしいわ",
+    "translation": "简单明了的回答\n也很美丽啊。",
+    "index": 477
+  },
+  {
+    "key": "BW_messages_script_0322_0478",
+    "original": "あら　なんでしたっけ？\\f\nそうそう　わたくし\nべつの　ホワイトフォレストにいくの\\r\nはなしのとちゅうで　ごめんなさいね",
+    "translation": "啊，什么？\\f\n对了，\n我要去其他的白森林了，\\r\n抱歉啊。",
+    "index": 478
+  },
+  {
+    "key": "BW_messages_script_0322_0479",
+    "original": "no data",
+    "translation": "no data",
+    "index": 479
+  },
+  {
+    "key": "BW_messages_script_0322_0480",
+    "original": "ありがとう\\f\nホワイトフォレストの　うつくしさ\nたのしみだわ",
+    "translation": "谢谢。\\f\n我很期待\n白森林的美。",
+    "index": 480
+  }
+]

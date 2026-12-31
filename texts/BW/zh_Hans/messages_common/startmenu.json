@@ -1,0 +1,218 @@
+[
+  {
+    "key": "BW_messages_common_0179_0000",
+    "original": "つづきから　はじめる",
+    "translation": "继续游戏",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0179_0001",
+    "original": "さいしょから　はじめる",
+    "translation": "从头开始游戏",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0179_0002",
+    "original": "ふしぎな　おくりもの",
+    "translation": "神秘礼物",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0179_0003",
+    "original": "Ｗｉ－Ｆｉせってい",
+    "translation": "Ｗｉ－Ｆｉ设置",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0179_0004",
+    "original": "バトルたいかい",
+    "translation": "对战大赛",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0179_0005",
+    "original": "ゲームシンクせってい",
+    "translation": "游戏同步设置",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0179_0006",
+    "original": "てんそうマシンを　つかう",
+    "translation": "使用传送机器",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0179_0007",
+    "original": "マイクテスト",
+    "translation": "麦克风测试",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0179_0008",
+    "original": "しゅじんこう",
+    "translation": "主人公",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0179_0009",
+    "original": "プレイじかん　[0202,0000]：[0201,0001]",
+    "translation": "游戏时间　[0202,0000]:[0201,0001]",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0179_0010",
+    "original": "ずかん　[0202,0000]ひき",
+    "translation": "图鉴　[0202,0000]只",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0179_0011",
+    "original": "バッジ　[0201,0000]こ",
+    "translation": "徽章　[0201,0000]个",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0179_0012",
+    "original": "[0100,0000]",
+    "translation": "[0100,0000]",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0179_0013",
+    "original": "[0202,0000]：[0201,0001]",
+    "translation": "[0202,0000]：[0201,0001]",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0179_0014",
+    "original": "[0202,0000]ひき",
+    "translation": "[0202,0000]只",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0179_0015",
+    "original": "[0201,0000]こ",
+    "translation": "[0201,0000]个",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0179_0016",
+    "original": "[0105,0000]",
+    "translation": "[0105,0000]",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0179_0017",
+    "original": "ほんたいの　せっていにより\nむせんつうしんが　つかえません\\f\nむせんつうしんを　つかうには\nほんたいせっていの　むせんつうしんを\\r\nオンにしてください　（５０６９９）",
+    "translation": "由于主机的设定\n而无法使用无线连接。\\f\n要使用无线连接的话，\n请在主机里将无线连接\\r\n设定为ＯＮ。（５０６９９）",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0179_0018",
+    "original": "ペアレンタルコントロールの\nつうしんせいげん",
+    "translation": "由于家长模式，\n连接受限。",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0179_0019",
+    "original": "ふしぎな　おくりもの\nしょかい　じゅしん",
+    "translation": "神秘礼物的初次领取",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0179_0020",
+    "original": "ちゅうい！",
+    "translation": "注意！",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0179_0021",
+    "original": "つうしんを　はじめると\nこのゲームを　さいだいげん　たのしめます\nつねに　つうしんを　おこないますので\nひこうきや　びょういんなど\nむせんつうしんが　きんしの　ばしょでは\nつうしんを　せつだんしてください\nゲームちゅうの　Ｃギアがめんでも\nへんこう　することが　できます",
+    "translation": "开启连接功能，\n就能充分享受本游戏的乐趣。\n连接会始终保持，\n因此在飞机、医院等\n禁止使用无线连接的场所，\n请关闭连接功能。\n也可以在游戏中的Ｃ装置画面\n更改这项设置。",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0179_0022",
+    "original": "ちゅうい！",
+    "translation": "注意！",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0179_0023",
+    "original": "べつの　レポートが　かかれています\nこれから　はじめる　ぼうけんは\nとちゅうで　レポートを\nかくことが　できません！\nそれでも　はじめますか？",
+    "translation": "已经有其他记录了，\n现在开始的冒险，\n中途将无法保存记录，\n是否要继续？",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0179_0024",
+    "original": "Ａボタン　ぼうけんを　はじめる",
+    "translation": "Ａ键　开始冒险",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_common_0179_0025",
+    "original": "Ｂボタン　やめる",
+    "translation": "Ｂ键　取消",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_common_0179_0026",
+    "original": "つうしんを　はじめますか？",
+    "translation": "开始连接吗？",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_common_0179_0027",
+    "original": "Ｃギアの　きのうが\nせいげんされますが　よろしいですか？",
+    "translation": "Ｃ装置的功能会被限制，\n可以吗？",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_common_0179_0028",
+    "original": "レポートの　ないようが\nきえてしまった！",
+    "translation": "记录的内容消失不见了！",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_common_0179_0029",
+    "original": "きえて　しまった　バトルビデオの\nきろくが　あります！",
+    "translation": "残留着已清除的对战视频的记录！",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_common_0179_0030",
+    "original": "Ｃギアの　スキンデータが\nきえてしまった！",
+    "translation": "Ｃ装置的\n皮肤数据消失了！",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_common_0179_0031",
+    "original": "とくべつな　バトルけんていの\nデータが　きえてしまった！",
+    "translation": "特别的对战测试的\n数据消失了！",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_common_0179_0032",
+    "original": "ミュージカルの　えんもくデータが\nきえてしまった！",
+    "translation": "音乐剧的节目数据消失了！",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_common_0179_0033",
+    "original": "ずかんの　スキンデータが\nきえてしまった！",
+    "translation": "图鉴的皮肤数据\n消失了！",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_common_0179_0034",
+    "original": "でんどういりポケモンの\nきろくが　きえてしまった！",
+    "translation": "登入名人堂的宝可梦\n的记录消失了！",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_common_0179_0035",
+    "original": "ふしぎな　おくりものの\nきろくが　きえてしまった！",
+    "translation": "神秘礼物的\n记录消失了！",
+    "index": 35
+  }
+]

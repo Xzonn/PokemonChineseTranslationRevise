@@ -1,0 +1,590 @@
+[
+  {
+    "key": "B2W2_messages_common_0055_0000",
+    "original": "[0100,0000]のせかい　と　\nせつぞく　しました！",
+    "translation": "[0100,0000]のせかい　と　\nせつぞく　しました！",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0055_0001",
+    "original": "[0100,0000]のせかい　と　\nせつぞく　しました！",
+    "translation": "[0100,0000]のせかい　と　\nせつぞく　しました！",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0055_0002",
+    "original": "[0100,0000]のせかい　と　\nせつぞく　しました！",
+    "translation": "[0100,0000]のせかい　と　\nせつぞく　しました！",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0055_0003",
+    "original": "[0100,0000]のせかい　と　\nせつぞく　しました！",
+    "translation": "[0100,0000]のせかい　と　\nせつぞく　しました！",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0055_0004",
+    "original": "[0100,0000]が　ハイリンクに　います",
+    "translation": "[0100,0000]が　ハイリンクに　います",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0055_0005",
+    "original": "[0100,0001]が　ハイリンクに　います",
+    "translation": "[0100,0001]が　ハイリンクに　います",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0055_0006",
+    "original": "[0100,0002]が　ハイリンクに　います",
+    "translation": "[0100,0002]が　ハイリンクに　います",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0055_0007",
+    "original": "[0100,0003]が　ハイリンクに　います",
+    "translation": "[0100,0003]が　ハイリンクに　います",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0055_0008",
+    "original": "[0100,0000]のせかいに\nはいることが　できます",
+    "translation": "[0100,0000]のせかいに\nはいることが　できます",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0055_0009",
+    "original": "[0100,0000]のせかいに\nはいることが　できます",
+    "translation": "[0100,0000]のせかいに\nはいることが　できます",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0055_0010",
+    "original": "[0100,0000]のせかいに\nはいることが　できます",
+    "translation": "[0100,0000]のせかいに\nはいることが　できます",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0055_0011",
+    "original": "[0100,0000]のせかいに\nはいることが　できます",
+    "translation": "[0100,0000]のせかいに\nはいることが　できます",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0055_0012",
+    "original": "[0100,0000]が　ハイリンクに　もどりました",
+    "translation": "[0100,0000]が　ハイリンクに　もどりました",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0055_0013",
+    "original": "[0100,0001]が　ハイリンクに　もどりました",
+    "translation": "[0100,0001]が　ハイリンクに　もどりました",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0055_0014",
+    "original": "[0100,0002]が　ハイリンクに　もどりました",
+    "translation": "[0100,0002]が　ハイリンクに　もどりました",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0055_0015",
+    "original": "[0100,0003]が　ハイリンクに　もどりました",
+    "translation": "[0100,0003]が　ハイリンクに　もどりました",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0055_0016",
+    "original": "[0100,0000]が　ハイリンクから　ぬけました",
+    "translation": "[0100,0000]が　ハイリンクから　ぬけました",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0055_0017",
+    "original": "[0100,0001]が　ハイリンクから　ぬけました",
+    "translation": "[0100,0001]が　ハイリンクから　ぬけました",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0055_0018",
+    "original": "[0100,0002]が　ハイリンクから　ぬけました",
+    "translation": "[0100,0002]が　ハイリンクから　ぬけました",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0055_0019",
+    "original": "[0100,0003]が　ハイリンクから　ぬけました",
+    "translation": "[0100,0003]が　ハイリンクから　ぬけました",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0055_0020",
+    "original": "つうしんを　しゅうりょう　します",
+    "translation": "つうしんを　しゅうりょう　します",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0055_0021",
+    "original": "[0100,0000]が　まちに　きました！",
+    "translation": "[0100,0000]が　まちに　きました！",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0055_0022",
+    "original": "[0100,0001]が　まちに　きました！",
+    "translation": "[0100,0001]が　まちに　きました！",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0055_0023",
+    "original": "[0100,0002]が　まちに　きました！",
+    "translation": "[0100,0002]が　まちに　きました！",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0055_0024",
+    "original": "[0100,0003]が　まちに　きました！",
+    "translation": "[0100,0003]が　まちに　きました！",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0055_0025",
+    "original": "[0100,0000]の　ハイリンクに　います",
+    "translation": "[0100,0000]の　ハイリンクに　います",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0055_0026",
+    "original": "[0100,0001]の　ハイリンクに　います",
+    "translation": "[0100,0001]の　ハイリンクに　います",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0055_0027",
+    "original": "[0100,0002]の　ハイリンクに　います",
+    "translation": "[0100,0002]の　ハイリンクに　います",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0055_0028",
+    "original": "[0100,0003]の　ハイリンクに　います",
+    "translation": "[0100,0003]の　ハイリンクに　います",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0055_0029",
+    "original": "[0100,0000]が　[0100,0001]の\nハイリンクに　はいりました",
+    "translation": "[0100,0000]が　[0100,0001]の\nハイリンクに　はいりました",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0055_0030",
+    "original": "[0100,0000]が\nじぶんのハイリンクに　もどりました",
+    "translation": "[0100,0000]が\nじぶんのハイリンクに　もどりました",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0055_0031",
+    "original": "[0100,0000]のせかい　と　\nせつぞく　しました！",
+    "translation": "[0100,0000]のせかい　と　\nせつぞく　しました！",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0055_0032",
+    "original": "[0100,0000]は　もとのせかいに\nかえっていきました",
+    "translation": "[0100,0000]は　もとのせかいに\nかえっていきました",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0055_0033",
+    "original": "まもなく　ミッションを　かいしします\nさんかしゃは　さんかを　おしてください",
+    "translation": "まもなく　ミッションを　かいしします\nさんかしゃは　さんかを　おしてください",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0055_0034",
+    "original": "まもなく　ミッションを　かいしします\nしばらく　おまちください",
+    "translation": "まもなく　ミッションを　かいしします\nしばらく　おまちください",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0055_0035",
+    "original": "ミッションを　しているようです",
+    "translation": "ミッションを　しているようです",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0055_0036",
+    "original": "ミッションを　たっせい　しました",
+    "translation": "ミッションを　たっせい　しました",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0055_0037",
+    "original": "ミッションを　しっぱい　しました",
+    "translation": "ミッションを　しっぱい　しました",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0055_0038",
+    "original": "[0100,0000]は　[0100,0001]の\nハイリンクから　デルパワーをもらった",
+    "translation": "[0100,0000]は　[0100,0001]の\nハイリンクから　デルパワーをもらった",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0055_0039",
+    "original": "[0100,0000]は　じぶんの\nハイリンクから　デルパワーをもらった",
+    "translation": "[0100,0000]は　じぶんの\nハイリンクから　デルパワーをもらった",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0055_0040",
+    "original": "このばしょには\n[0100,0000]が　います",
+    "translation": "このばしょには\n[0100,0000]が　います",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0055_0041",
+    "original": "[0100,0000]のせかい　と\nせつぞくちゅう……　おまちください",
+    "translation": "[0100,0000]のせかい　と\nせつぞくちゅう……　おまちください",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0055_0042",
+    "original": "[0100,0000]と　[0100,0001]のせかい　と\nせつぞくちゅう……　おまちください",
+    "translation": "[0100,0000]と　[0100,0001]のせかい　と\nせつぞくちゅう……　おまちください",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0055_0043",
+    "original": "「↑」　[0100,0000]は　このばしょの\n　　　　おくのほうに　います！",
+    "translation": "「↑」　[0100,0000]は　このばしょの\n　　　　おくのほうに　います！",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0055_0044",
+    "original": "「↓」　[0100,0000]は　このばしょの\n　　　　てまえのほうに　います！",
+    "translation": "「↓」　[0100,0000]は　このばしょの\n　　　　てまえのほうに　います！",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0055_0045",
+    "original": "「→」　[0100,0000]は　このばしょの\n　　　　みぎのほうに　います！",
+    "translation": "「→」　[0100,0000]は　このばしょの\n　　　　みぎのほうに　います！",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0055_0046",
+    "original": "「←」　[0100,0000]は　このばしょの\n　　　　ひだりのほうに　います！",
+    "translation": "「←」　[0100,0000]は　このばしょの\n　　　　ひだりのほうに　います！",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0055_0047",
+    "original": "「？」　[0100,0000]を　みうしないました！\n　　　　このちかくのどこかに　かくれています",
+    "translation": "「？」　[0100,0000]を　みうしないました！\n　　　　このちかくのどこかに　かくれています",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0055_0048",
+    "original": "このばしょは　まだ\nいったことのない　ばしょです",
+    "translation": "このばしょは　まだ\nいったことのない　ばしょです",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0055_0049",
+    "original": "だれかが　ちかくまで\nあそびに　きています",
+    "translation": "だれかが　ちかくまで\nあそびに　きています",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0055_0050",
+    "original": "だれかが　このせかいに\nあそびに　きています",
+    "translation": "だれかが　このせかいに\nあそびに　きています",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0055_0051",
+    "original": "つうしんちゅう……　ハイリンクの\nまわりにいる　あいてを　さがしています",
+    "translation": "つうしんちゅう……　ハイリンクの\nまわりにいる　あいてを　さがしています",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_common_0055_0052",
+    "original": "だれかが　このせかいに\nあそびにきています",
+    "translation": "だれかが　このせかいに\nあそびにきています",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_common_0055_0053",
+    "original": "あいての　せかいが\nきえかかって　います",
+    "translation": "あいての　せかいが\nきえかかって　います",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_common_0055_0054",
+    "original": "[0100,0000]が　このばしょで\nたたかっています",
+    "translation": "[0100,0000]が　このばしょで\nたたかっています",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_common_0055_0055",
+    "original": "まもなく　フェスミッションを　かいしします\nしばらく　おまちください",
+    "translation": "まもなく　フェスミッションを　かいしします\nしばらく　おまちください",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_common_0055_0056",
+    "original": "タッチで　ぼうけんしゃの\nいるばしょに　ワープしてください",
+    "translation": "タッチで　ぼうけんしゃの\nいるばしょに　ワープしてください",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_common_0055_0057",
+    "original": "タッチで　ぼうけんしゃの\nいるばしょに　ワープしてください",
+    "translation": "タッチで　ぼうけんしゃの\nいるばしょに　ワープしてください",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_common_0055_0058",
+    "original": "タッチで　ぼうけんしゃの\nいるばしょに　ワープしてください",
+    "translation": "タッチで　ぼうけんしゃの\nいるばしょに　ワープしてください",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_common_0055_0059",
+    "original": "タッチで　ぼうけんしゃの\nいるばしょに　ワープしてください",
+    "translation": "タッチで　ぼうけんしゃの\nいるばしょに　ワープしてください",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_common_0055_0060",
+    "original": "タッチで　どうぐをかくす\nばしょに　ワープしてください",
+    "translation": "タッチで　どうぐをかくす\nばしょに　ワープしてください",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_common_0055_0061",
+    "original": "タッチで　ぼうけんしゃの\nいるばしょに　ワープしてください",
+    "translation": "タッチで　ぼうけんしゃの\nいるばしょに　ワープしてください",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_common_0055_0062",
+    "original": "ミッションちゅう　です",
+    "translation": "ミッションちゅう　です",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_common_0055_0063",
+    "original": "[0100,0000]のせかいに　あそびにきています",
+    "translation": "[0100,0000]のせかいに　あそびにきています",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_common_0055_0064",
+    "original": "[0100,0000]のせかいに　あそびにきています",
+    "translation": "[0100,0000]のせかいに　あそびにきています",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_common_0055_0065",
+    "original": "[0100,0000]のせかいに　あそびにきています",
+    "translation": "[0100,0000]のせかいに　あそびにきています",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_common_0055_0066",
+    "original": "[0100,0000]のせかいに　あそびにきています",
+    "translation": "[0100,0000]のせかいに　あそびにきています",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_common_0055_0067",
+    "original": "タッチをすると　ハイリンクにいけます",
+    "translation": "タッチをすると　ハイリンクにいけます",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_common_0055_0068",
+    "original": "じぶんのせかい",
+    "translation": "じぶんのせかい",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_common_0055_0069",
+    "original": "[0100,0000]のせかい",
+    "translation": "[0100,0000]のせかい",
+    "index": 69
+  },
+  {
+    "key": "B2W2_messages_common_0055_0070",
+    "original": "さんか",
+    "translation": "さんか",
+    "index": 70
+  },
+  {
+    "key": "B2W2_messages_common_0055_0071",
+    "original": "もどる",
+    "translation": "もどる",
+    "index": 71
+  },
+  {
+    "key": "B2W2_messages_common_0055_0072",
+    "original": "だれとも　つながっていないので\nこれいじょう　すすめません",
+    "translation": "だれとも　つながっていないので\nこれいじょう　すすめません",
+    "index": 72
+  },
+  {
+    "key": "B2W2_messages_common_0055_0073",
+    "original": "つうしん　せつぞく　しました",
+    "translation": "つうしん　せつぞく　しました",
+    "index": 73
+  },
+  {
+    "key": "B2W2_messages_common_0055_0074",
+    "original": "じぶんの　ハイルツリーを　しらべた",
+    "translation": "じぶんの　ハイルツリーを　しらべた",
+    "index": 74
+  },
+  {
+    "key": "B2W2_messages_common_0055_0075",
+    "original": "[0100,0000]の\nハイルツリーを　しらべた",
+    "translation": "[0100,0000]の\nハイルツリーを　しらべた",
+    "index": 75
+  },
+  {
+    "key": "B2W2_messages_common_0055_0076",
+    "original": "[0100,0000]の　ホワイトハイリンクと\nつながった！",
+    "translation": "[0100,0000]の　ホワイトハイリンクと\nつながった！",
+    "index": 76
+  },
+  {
+    "key": "B2W2_messages_common_0055_0077",
+    "original": "[0100,0000]の　ブラックハイリンクと\nつながった！",
+    "translation": "[0100,0000]の　ブラックハイリンクと\nつながった！",
+    "index": 77
+  },
+  {
+    "key": "B2W2_messages_common_0055_0078",
+    "original": "[0100,0000]の　ハイリンクと\nせつぞく　しました！",
+    "translation": "[0100,0000]の　ハイリンクと\nせつぞく　しました！",
+    "index": 78
+  },
+  {
+    "key": "B2W2_messages_common_0055_0079",
+    "original": "じぶんのせかいに　もどり\nもとのすがたに　もどった！",
+    "translation": "じぶんのせかいに　もどり\nもとのすがたに　もどった！",
+    "index": 79
+  },
+  {
+    "key": "B2W2_messages_common_0055_0080",
+    "original": "ミッションちゅう　なので\nほかの　ハイリンクに　いけない！",
+    "translation": "ミッションちゅう　なので\nほかの　ハイリンクに　いけない！",
+    "index": 80
+  },
+  {
+    "key": "B2W2_messages_common_0055_0081",
+    "original": "ミッションちゅう　なので\nほかの　ハイリンクに　いけない！",
+    "translation": "ミッションちゅう　なので\nほかの　ハイリンクに　いけない！",
+    "index": 81
+  },
+  {
+    "key": "B2W2_messages_common_0055_0082",
+    "original": "[0100,0000]のせかいに　はいり\nすがたが　かわった！",
+    "translation": "[0100,0000]のせかいに　はいり\nすがたが　かわった！",
+    "index": 82
+  },
+  {
+    "key": "B2W2_messages_common_0055_0083",
+    "original": "……まだ　どのせかいとも\nせつぞく　できていません",
+    "translation": "……まだ　どのせかいとも\nせつぞく　できていません",
+    "index": 83
+  },
+  {
+    "key": "B2W2_messages_common_0055_0084",
+    "original": "あいてが　みつかるまで　しばらく\nはしのうえで　おまちください",
+    "translation": "あいてが　みつかるまで　しばらく\nはしのうえで　おまちください",
+    "index": 84
+  },
+  {
+    "key": "B2W2_messages_common_0055_0085",
+    "original": "ここからは　もとのせかいに\nもどることが　できます\\f\n\nもとのせかい　に\nもどりますか？",
+    "translation": "ここからは　もとのせかいに\nもどることが　できます\\f\n\nもとのせかい　に\nもどりますか？",
+    "index": 85
+  },
+  {
+    "key": "B2W2_messages_common_0055_0086",
+    "original": "つうしんを　せつだんします",
+    "translation": "つうしんを　せつだんします",
+    "index": 86
+  },
+  {
+    "key": "B2W2_messages_common_0055_0087",
+    "original": "あいてのせかいが　きえさり\nじぶんのハイリンクに　もどってきた",
+    "translation": "あいてのせかいが　きえさり\nじぶんのハイリンクに　もどってきた",
+    "index": 87
+  },
+  {
+    "key": "B2W2_messages_common_0055_0088",
+    "original": "ミッション　しっぱい！\nさきを　こされてしまった……\\f\n\nあいてのせかいが　きえさり\nじぶんのハイリンクに　もどってきた",
+    "translation": "ミッション　しっぱい！\nさきを　こされてしまった……\\f\n\nあいてのせかいが　きえさり\nじぶんのハイリンクに　もどってきた",
+    "index": 88
+  },
+  {
+    "key": "B2W2_messages_common_0055_0089",
+    "original": "ミッション　しっぱい！\nじかんが　なくなった……\\f\n\nあいてのせかいが　きえさり\nじぶんのハイリンクに　もどってきた",
+    "translation": "ミッション　しっぱい！\nじかんが　なくなった……\\f\n\nあいてのせかいが　きえさり\nじぶんのハイリンクに　もどってきた",
+    "index": 89
+  },
+  {
+    "key": "B2W2_messages_common_0055_0090",
+    "original": "とつぜん　じぶんのハイリンクに\nもどされた！\\f\n\n……どうやら　つながっていた\nハイリンクが　きえてしまったようだ",
+    "translation": "とつぜん　じぶんのハイリンクに\nもどされた！\\f\n\n……どうやら　つながっていた\nハイリンクが　きえてしまったようだ",
+    "index": 90
+  },
+  {
+    "key": "B2W2_messages_common_0055_0091",
+    "original": "とつぜん　じぶんのハイリンクに\nもどされた！\\f\n\n……どうやら　つながっていた\nハイリンクが　きえてしまったようだ",
+    "translation": "とつぜん　じぶんのハイリンクに\nもどされた！\\f\n\n……どうやら　つながっていた\nハイリンクが　きえてしまったようだ",
+    "index": 91
+  },
+  {
+    "key": "B2W2_messages_common_0055_0092",
+    "original": "ミッション　しっぱい！\nあいてが　いなくなった……\\f\n\nあいてのせかいが　きえさり\nじぶんのハイリンクに　もどってきた",
+    "translation": "ミッション　しっぱい！\nあいてが　いなくなった……\\f\n\nあいてのせかいが　きえさり\nじぶんのハイリンクに　もどってきた",
+    "index": 92
+  },
+  {
+    "key": "B2W2_messages_common_0055_0093",
+    "original": "ミッション　しっぱい！\nあいてに　ことわられた……\\f\n\nあいてのせかいが　きえさり\nじぶんのハイリンクに　もどってきた",
+    "translation": "ミッション　しっぱい！\nあいてに　ことわられた……\\f\n\nあいてのせかいが　きえさり\nじぶんのハイリンクに　もどってきた",
+    "index": 93
+  },
+  {
+    "key": "B2W2_messages_common_0055_0094",
+    "original": "ミッション　やりなおし！\nタイム　－６０びょう！",
+    "translation": "ミッション　やりなおし！\nタイム　－６０びょう！",
+    "index": 94
+  },
+  {
+    "key": "B2W2_messages_common_0055_0095",
+    "original": "[0100,0000]は　ハイリンクに\nワープした！\\f\n",
+    "translation": "[0100,0000]は　ハイリンクに\nワープした！\\f\n",
+    "index": 95
+  },
+  {
+    "key": "B2W2_messages_common_0055_0096",
+    "original": "ここでは　ハイリンクに\nワープできない！",
+    "translation": "ここでは　ハイリンクに\nワープできない！",
+    "index": 96
+  },
+  {
+    "key": "B2W2_messages_common_0055_0097",
+    "original": "じぶんを　たすけるための\nミッションが　かいししたので\\r\n\nもとのせかいに　もどります\\f\n",
+    "translation": "じぶんを　たすけるための\nミッションが　かいししたので\\r\n\nもとのせかいに　もどります\\f\n",
+    "index": 97
+  }
+]

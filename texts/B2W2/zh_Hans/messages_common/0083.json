@@ -1,0 +1,1538 @@
+[
+  {
+    "key": "B2W2_messages_common_0083_0000",
+    "original": "はじめのいっぽ",
+    "translation": "开始的一步",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0083_0001",
+    "original": "ゴールインプライズ",
+    "translation": "目标奖励",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0083_0002",
+    "original": "ルーキーメダリスト",
+    "translation": "新秀奖牌得主",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0083_0003",
+    "original": "エリートメダリスト",
+    "translation": "精英奖牌得主",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0083_0004",
+    "original": "マスターメダリスト",
+    "translation": "大师奖牌得主",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0083_0005",
+    "original": "レジェンドメダリスト",
+    "translation": "传说奖牌得主",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0083_0006",
+    "original": "キングオブメダリスト",
+    "translation": "王牌奖牌得主",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0083_0007",
+    "original": "ライトウォーカー",
+    "translation": "轻级跑者",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0083_0008",
+    "original": "ミドルウォーカー",
+    "translation": "中级跑者",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0083_0009",
+    "original": "ヘビーウォーカー",
+    "translation": "重级跑者",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0083_0010",
+    "original": "めいよのあしあと",
+    "translation": "名誉的足迹",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0083_0011",
+    "original": "ちまちまレポーター",
+    "translation": "简短纪录者",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0083_0012",
+    "original": "せかせかレポーター",
+    "translation": "匆忙纪录者",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0083_0013",
+    "original": "すらすらレポーター",
+    "translation": "流畅纪录者",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0083_0014",
+    "original": "きせきのペンさき",
+    "translation": "奇迹笔尖",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0083_0015",
+    "original": "ポケセンファン",
+    "translation": "宝可梦中心粉丝",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0083_0016",
+    "original": "かんばんにゅうもん",
+    "translation": "公告牌入门",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0083_0017",
+    "original": "かんばんめいじん",
+    "translation": "公告牌专家",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0083_0018",
+    "original": "ラクガキせんりがん",
+    "translation": "涂鸦千里眼",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0083_0019",
+    "original": "ビギナーツーリング",
+    "translation": "初始骑行旅",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0083_0020",
+    "original": "イージーツーリング",
+    "translation": "简单骑行旅",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0083_0021",
+    "original": "ハードツーリング",
+    "translation": "困难骑行旅",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0083_0022",
+    "original": "はしるでんせつ",
+    "translation": "奔驰的传说",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0083_0023",
+    "original": "ボロのつりびと",
+    "translation": "破旧钓竿垂钓者",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0083_0024",
+    "original": "いいつりびと",
+    "translation": "好钓竿垂钓者",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0083_0025",
+    "original": "すごいつりびと",
+    "translation": "厉害钓竿垂钓者",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0083_0026",
+    "original": "いれぐいフィッシャー",
+    "translation": "妙手渔夫",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0083_0027",
+    "original": "ノーマルコレクター",
+    "translation": "一般收集者",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0083_0028",
+    "original": "ほのおコレクター",
+    "translation": "火收集者",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0083_0029",
+    "original": "みずコレクター",
+    "translation": "水收集者",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0083_0030",
+    "original": "でんきコレクター",
+    "translation": "电收集者",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0083_0031",
+    "original": "くさコレクター",
+    "translation": "草收集者",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0083_0032",
+    "original": "こおりコレクター",
+    "translation": "冰收集者",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0083_0033",
+    "original": "かくとうコレクター",
+    "translation": "格斗收集者",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0083_0034",
+    "original": "どくコレクター",
+    "translation": "毒收集者",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0083_0035",
+    "original": "じめんコレクター",
+    "translation": "地面收集者",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0083_0036",
+    "original": "ひこうコレクター",
+    "translation": "飞行收集者",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0083_0037",
+    "original": "エスパーコレクター",
+    "translation": "超能力收集者",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0083_0038",
+    "original": "むしコレクター",
+    "translation": "虫收集者",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0083_0039",
+    "original": "いわコレクター",
+    "translation": "岩石收集者",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0083_0040",
+    "original": "ゴーストコレクター",
+    "translation": "幽灵收集者",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0083_0041",
+    "original": "ドラゴンコレクター",
+    "translation": "龙收集者",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0083_0042",
+    "original": "あくコレクター",
+    "translation": "恶收集者",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0083_0043",
+    "original": "はがねコレクター",
+    "translation": "钢收集者",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0083_0044",
+    "original": "イッシュコレクター",
+    "translation": "合众收集者",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0083_0045",
+    "original": "ぜんこくコレクター",
+    "translation": "全国收集者",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0083_0046",
+    "original": "はこいり３０",
+    "translation": "装箱３０",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0083_0047",
+    "original": "はこいり１２０",
+    "translation": "装箱１２０",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0083_0048",
+    "original": "はこいり３６０",
+    "translation": "装箱３６０",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0083_0049",
+    "original": "ボックスマックス",
+    "translation": "箱子极限",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0083_0050",
+    "original": "キャプチャーキング",
+    "translation": "收服之王",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0083_0051",
+    "original": "ベンダーマスター",
+    "translation": "贩卖机大师",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_common_0083_0052",
+    "original": "ワンモアドリンク",
+    "translation": "再来一瓶",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_common_0083_0053",
+    "original": "エボルブホープ",
+    "translation": "进化希望",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_common_0083_0054",
+    "original": "エボルブテクニシャン",
+    "translation": "进化技术高手",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_common_0083_0055",
+    "original": "エボルブエキスパート",
+    "translation": "进化专家",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_common_0083_0056",
+    "original": "あるくしんかろん",
+    "translation": "行走的进化论",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_common_0083_0057",
+    "original": "エースパイロット",
+    "translation": "王牌飞行员",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_common_0083_0058",
+    "original": "ハッスルマッスル",
+    "translation": "活化肌肉",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_common_0083_0059",
+    "original": "ガサいれのたつじん",
+    "translation": "搜寻达人",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_common_0083_0060",
+    "original": "おとしものシーカー",
+    "translation": "失物搜寻者",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_common_0083_0061",
+    "original": "おとしものハンター",
+    "translation": "失物猎人",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_common_0083_0062",
+    "original": "おとしものコレクター",
+    "translation": "失物收集者",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_common_0083_0063",
+    "original": "ダウジングキング",
+    "translation": "探测之王",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_common_0083_0064",
+    "original": "ネーミングキング",
+    "translation": "起名之王",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_common_0083_0065",
+    "original": "テレビっこ",
+    "translation": "电视小孩",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_common_0083_0066",
+    "original": "じょうれんカスタマー",
+    "translation": "常客",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_common_0083_0067",
+    "original": "ぜいたくエントリー",
+    "translation": "奢侈入门",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_common_0083_0068",
+    "original": "ぜいたくグレート",
+    "translation": "奢侈大户",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_common_0083_0069",
+    "original": "ぜいたくスペシャル",
+    "translation": "奢侈贵宾",
+    "index": 69
+  },
+  {
+    "key": "B2W2_messages_common_0083_0070",
+    "original": "スーパーミリオネア",
+    "translation": "超级百万富翁",
+    "index": 70
+  },
+  {
+    "key": "B2W2_messages_common_0083_0071",
+    "original": "かいものじょうず",
+    "translation": "购物能手",
+    "index": 71
+  },
+  {
+    "key": "B2W2_messages_common_0083_0072",
+    "original": "スイートホーム",
+    "translation": "甜蜜的家",
+    "index": 72
+  },
+  {
+    "key": "B2W2_messages_common_0083_0073",
+    "original": "すれちがいファースト",
+    "translation": "初次交错",
+    "index": 73
+  },
+  {
+    "key": "B2W2_messages_common_0083_0074",
+    "original": "すれちがい３０",
+    "translation": "交错３０",
+    "index": 74
+  },
+  {
+    "key": "B2W2_messages_common_0083_0075",
+    "original": "すれちがい１００",
+    "translation": "交错１００",
+    "index": 75
+  },
+  {
+    "key": "B2W2_messages_common_0083_0076",
+    "original": "ラッシュアワー",
+    "translation": "高峰时刻",
+    "index": 76
+  },
+  {
+    "key": "B2W2_messages_common_0083_0077",
+    "original": "デルパワー＋",
+    "translation": "释出之力＋",
+    "index": 77
+  },
+  {
+    "key": "B2W2_messages_common_0083_0078",
+    "original": "デルパワー＋＋",
+    "translation": "释出之力＋＋",
+    "index": 78
+  },
+  {
+    "key": "B2W2_messages_common_0083_0079",
+    "original": "デルパワー＋＋＋",
+    "translation": "释出之力＋＋＋",
+    "index": 79
+  },
+  {
+    "key": "B2W2_messages_common_0083_0080",
+    "original": "デルパワーＭＡＸ",
+    "translation": "释出之力MAX",
+    "index": 80
+  },
+  {
+    "key": "B2W2_messages_common_0083_0081",
+    "original": "うとうとキャプチャー",
+    "translation": "迷糊收服者",
+    "index": 81
+  },
+  {
+    "key": "B2W2_messages_common_0083_0082",
+    "original": "すやすやキャプチャー",
+    "translation": "安眠收服者",
+    "index": 82
+  },
+  {
+    "key": "B2W2_messages_common_0083_0083",
+    "original": "ぐっすりキャプチャー",
+    "translation": "酣然收服者",
+    "index": 83
+  },
+  {
+    "key": "B2W2_messages_common_0083_0084",
+    "original": "ゆめであいましょう",
+    "translation": "梦中相会",
+    "index": 84
+  },
+  {
+    "key": "B2W2_messages_common_0083_0085",
+    "original": "かくしあなのたつじん",
+    "translation": "隐藏洞穴达人",
+    "index": 85
+  },
+  {
+    "key": "B2W2_messages_common_0083_0086",
+    "original": "タマゴビギナー",
+    "translation": "孵蛋初学者",
+    "index": 86
+  },
+  {
+    "key": "B2W2_messages_common_0083_0087",
+    "original": "タマゴブリーダー",
+    "translation": "孵蛋饲养员",
+    "index": 87
+  },
+  {
+    "key": "B2W2_messages_common_0083_0088",
+    "original": "タマゴアスリート",
+    "translation": "孵蛋运动员",
+    "index": 88
+  },
+  {
+    "key": "B2W2_messages_common_0083_0089",
+    "original": "せいめいのしんぴ",
+    "translation": "生命的奥秘",
+    "index": 89
+  },
+  {
+    "key": "B2W2_messages_common_0083_0090",
+    "original": "そだてやマニア",
+    "translation": "培育屋狂",
+    "index": 90
+  },
+  {
+    "key": "B2W2_messages_common_0083_0091",
+    "original": "たいこのロマンチスト",
+    "translation": "古代浪漫家",
+    "index": 91
+  },
+  {
+    "key": "B2W2_messages_common_0083_0092",
+    "original": "ピュア＆イノセント",
+    "translation": "纯真无邪",
+    "index": 92
+  },
+  {
+    "key": "B2W2_messages_common_0083_0093",
+    "original": "ラッキーカラー",
+    "translation": "幸运色",
+    "index": 93
+  },
+  {
+    "key": "B2W2_messages_common_0083_0094",
+    "original": "ポケルスハンター",
+    "translation": "宝可病毒猎人",
+    "index": 94
+  },
+  {
+    "key": "B2W2_messages_common_0083_0095",
+    "original": "ヒウンばんちょう",
+    "translation": "飞云番长",
+    "index": 95
+  },
+  {
+    "key": "B2W2_messages_common_0083_0096",
+    "original": "てつどうマニア",
+    "translation": "铁路狂",
+    "index": 96
+  },
+  {
+    "key": "B2W2_messages_common_0083_0097",
+    "original": "ホエルオーウォッチ",
+    "translation": "吼鲸王观察者",
+    "index": 97
+  },
+  {
+    "key": "B2W2_messages_common_0083_0098",
+    "original": "かおだしメモリアル",
+    "translation": "露面纪念",
+    "index": 98
+  },
+  {
+    "key": "B2W2_messages_common_0083_0099",
+    "original": "じゅうきマニア",
+    "translation": "重机狂",
+    "index": 99
+  },
+  {
+    "key": "B2W2_messages_common_0083_0100",
+    "original": "いせきマイスター",
+    "translation": "遗迹大师",
+    "index": 100
+  },
+  {
+    "key": "B2W2_messages_common_0083_0101",
+    "original": "ダイヤモンドダスト",
+    "translation": "冰晶",
+    "index": 101
+  },
+  {
+    "key": "B2W2_messages_common_0083_0102",
+    "original": "ブリッジマニア",
+    "translation": "桥梁狂",
+    "index": 102
+  },
+  {
+    "key": "B2W2_messages_common_0083_0103",
+    "original": "イッシュいっしゅう",
+    "translation": "环游合众",
+    "index": 103
+  },
+  {
+    "key": "B2W2_messages_common_0083_0104",
+    "original": "アドベンチャーキング",
+    "translation": "冒险之王",
+    "index": 104
+  },
+  {
+    "key": "B2W2_messages_common_0083_0105",
+    "original": "バトルもんかせい",
+    "translation": "对战门生",
+    "index": 105
+  },
+  {
+    "key": "B2W2_messages_common_0083_0106",
+    "original": "バトルしはんだい",
+    "translation": "对战教练",
+    "index": 106
+  },
+  {
+    "key": "B2W2_messages_common_0083_0107",
+    "original": "バトルししょう",
+    "translation": "对战师傅",
+    "index": 107
+  },
+  {
+    "key": "B2W2_messages_common_0083_0108",
+    "original": "れきせんのもさ",
+    "translation": "历战的猛者",
+    "index": 108
+  },
+  {
+    "key": "B2W2_messages_common_0083_0109",
+    "original": "たいせんフレッシャー",
+    "translation": "对决新生",
+    "index": 109
+  },
+  {
+    "key": "B2W2_messages_common_0083_0110",
+    "original": "たいせんパイオニア",
+    "translation": "对决先驱者",
+    "index": 110
+  },
+  {
+    "key": "B2W2_messages_common_0083_0111",
+    "original": "たいせんエキスパート",
+    "translation": "对决专家",
+    "index": 111
+  },
+  {
+    "key": "B2W2_messages_common_0083_0112",
+    "original": "ボーントゥバトル",
+    "translation": "为对战而生",
+    "index": 112
+  },
+  {
+    "key": "B2W2_messages_common_0083_0113",
+    "original": "コイキングアワード",
+    "translation": "鲤鱼王奖",
+    "index": 113
+  },
+  {
+    "key": "B2W2_messages_common_0083_0114",
+    "original": "ネバーギブアップ",
+    "translation": "永不言弃",
+    "index": 114
+  },
+  {
+    "key": "B2W2_messages_common_0083_0115",
+    "original": "からぶりめいじん",
+    "translation": "空打名人",
+    "index": 115
+  },
+  {
+    "key": "B2W2_messages_common_0083_0116",
+    "original": "ばつぐんのたつじん",
+    "translation": "绝佳达人",
+    "index": 116
+  },
+  {
+    "key": "B2W2_messages_common_0083_0117",
+    "original": "バトルニュートラル",
+    "translation": "对战空档",
+    "index": 117
+  },
+  {
+    "key": "B2W2_messages_common_0083_0118",
+    "original": "バトルアクセラレータ",
+    "translation": "对战油门",
+    "index": 118
+  },
+  {
+    "key": "B2W2_messages_common_0083_0119",
+    "original": "バトルトップギア",
+    "translation": "对战高速档",
+    "index": 119
+  },
+  {
+    "key": "B2W2_messages_common_0083_0120",
+    "original": "ぼうそうとっきゅう",
+    "translation": "失控特快车",
+    "index": 120
+  },
+  {
+    "key": "B2W2_messages_common_0083_0121",
+    "original": "シングルエクスプレス",
+    "translation": "单人快车",
+    "index": 121
+  },
+  {
+    "key": "B2W2_messages_common_0083_0122",
+    "original": "ダブルエクスプレス",
+    "translation": "双人快车",
+    "index": 122
+  },
+  {
+    "key": "B2W2_messages_common_0083_0123",
+    "original": "マルチエクスプレス",
+    "translation": "多人快车",
+    "index": 123
+  },
+  {
+    "key": "B2W2_messages_common_0083_0124",
+    "original": "けんていスターター",
+    "translation": "检定初学者",
+    "index": 124
+  },
+  {
+    "key": "B2W2_messages_common_0083_0125",
+    "original": "けんていファン",
+    "translation": "检定粉丝",
+    "index": 125
+  },
+  {
+    "key": "B2W2_messages_common_0083_0126",
+    "original": "けんていマニア",
+    "translation": "检定狂",
+    "index": 126
+  },
+  {
+    "key": "B2W2_messages_common_0083_0127",
+    "original": "トライアルマスター",
+    "translation": "热身大师",
+    "index": 127
+  },
+  {
+    "key": "B2W2_messages_common_0083_0128",
+    "original": "ＥＸＰミリオネア",
+    "translation": "ＥＸＰ百万富翁",
+    "index": 128
+  },
+  {
+    "key": "B2W2_messages_common_0083_0129",
+    "original": "ＢＰミリオネア",
+    "translation": "ＢＰ百万富翁",
+    "index": 129
+  },
+  {
+    "key": "B2W2_messages_common_0083_0130",
+    "original": "たんさくハンター",
+    "translation": "探索猎人",
+    "index": 130
+  },
+  {
+    "key": "B2W2_messages_common_0083_0131",
+    "original": "バトルリピーター",
+    "translation": "对战重复者",
+    "index": 131
+  },
+  {
+    "key": "B2W2_messages_common_0083_0132",
+    "original": "サンセットクルーズ",
+    "translation": "夕阳巡航",
+    "index": 132
+  },
+  {
+    "key": "B2W2_messages_common_0083_0133",
+    "original": "ホドモエさいきょう",
+    "translation": "帆巴最强",
+    "index": 133
+  },
+  {
+    "key": "B2W2_messages_common_0083_0134",
+    "original": "かりものキング",
+    "translation": "租借之王",
+    "index": 134
+  },
+  {
+    "key": "B2W2_messages_common_0083_0135",
+    "original": "まぜものキング",
+    "translation": "混合之王",
+    "index": 135
+  },
+  {
+    "key": "B2W2_messages_common_0083_0136",
+    "original": "イッシュさいきょう",
+    "translation": "合众最强",
+    "index": 136
+  },
+  {
+    "key": "B2W2_messages_common_0083_0137",
+    "original": "カントーさいきょう",
+    "translation": "关都最强",
+    "index": 137
+  },
+  {
+    "key": "B2W2_messages_common_0083_0138",
+    "original": "ジョウトさいきょう",
+    "translation": "城都最强",
+    "index": 138
+  },
+  {
+    "key": "B2W2_messages_common_0083_0139",
+    "original": "ホウエンさいきょう",
+    "translation": "丰缘最强",
+    "index": 139
+  },
+  {
+    "key": "B2W2_messages_common_0083_0140",
+    "original": "シンオウさいきょう",
+    "translation": "神奥最强",
+    "index": 140
+  },
+  {
+    "key": "B2W2_messages_common_0083_0141",
+    "original": "リーダーさいきょう",
+    "translation": "馆主最强",
+    "index": 141
+  },
+  {
+    "key": "B2W2_messages_common_0083_0142",
+    "original": "せかいさいきょう",
+    "translation": "世界最强",
+    "index": 142
+  },
+  {
+    "key": "B2W2_messages_common_0083_0143",
+    "original": "かりものエンペラー",
+    "translation": "租借之帝",
+    "index": 143
+  },
+  {
+    "key": "B2W2_messages_common_0083_0144",
+    "original": "まぜものエンペラー",
+    "translation": "混合之帝",
+    "index": 144
+  },
+  {
+    "key": "B2W2_messages_common_0083_0145",
+    "original": "オールタイプキング",
+    "translation": "全属性之王",
+    "index": 145
+  },
+  {
+    "key": "B2W2_messages_common_0083_0146",
+    "original": "まてんろうハーフ",
+    "translation": "摩天楼过半",
+    "index": 146
+  },
+  {
+    "key": "B2W2_messages_common_0083_0147",
+    "original": "まてんろうマスター",
+    "translation": "摩天楼大师",
+    "index": 147
+  },
+  {
+    "key": "B2W2_messages_common_0083_0148",
+    "original": "じゅどうハーフ",
+    "translation": "树洞过半",
+    "index": 148
+  },
+  {
+    "key": "B2W2_messages_common_0083_0149",
+    "original": "じゅどうマスター",
+    "translation": "树洞大师",
+    "index": 149
+  },
+  {
+    "key": "B2W2_messages_common_0083_0150",
+    "original": "２０にんぎり",
+    "translation": "２０人斩",
+    "index": 150
+  },
+  {
+    "key": "B2W2_messages_common_0083_0151",
+    "original": "５０にんぎり",
+    "translation": "５０人斩",
+    "index": 151
+  },
+  {
+    "key": "B2W2_messages_common_0083_0152",
+    "original": "１００にんぎり",
+    "translation": "１００人斩",
+    "index": 152
+  },
+  {
+    "key": "B2W2_messages_common_0083_0153",
+    "original": "サウザンドウィナー",
+    "translation": "千人胜者",
+    "index": 153
+  },
+  {
+    "key": "B2W2_messages_common_0083_0154",
+    "original": "ぜんぬきイージー",
+    "translation": "全破简单",
+    "index": 154
+  },
+  {
+    "key": "B2W2_messages_common_0083_0155",
+    "original": "ぜんぬきマスター",
+    "translation": "全破大师",
+    "index": 155
+  },
+  {
+    "key": "B2W2_messages_common_0083_0156",
+    "original": "ねらいうちイージー",
+    "translation": "狙击简单",
+    "index": 156
+  },
+  {
+    "key": "B2W2_messages_common_0083_0157",
+    "original": "ねらいうちマスター",
+    "translation": "狙击大师",
+    "index": 157
+  },
+  {
+    "key": "B2W2_messages_common_0083_0158",
+    "original": "そっこうイージー",
+    "translation": "速攻简单",
+    "index": 158
+  },
+  {
+    "key": "B2W2_messages_common_0083_0159",
+    "original": "そっこうマスター",
+    "translation": "速攻大师",
+    "index": 159
+  },
+  {
+    "key": "B2W2_messages_common_0083_0160",
+    "original": "バトルジェネラル",
+    "translation": "对战将军",
+    "index": 160
+  },
+  {
+    "key": "B2W2_messages_common_0083_0161",
+    "original": "はじめてトレード",
+    "translation": "最初交换",
+    "index": 161
+  },
+  {
+    "key": "B2W2_messages_common_0083_0162",
+    "original": "ちょこちょこトレード",
+    "translation": "慌张交换",
+    "index": 162
+  },
+  {
+    "key": "B2W2_messages_common_0083_0163",
+    "original": "がっちりトレード",
+    "translation": "精明交换",
+    "index": 163
+  },
+  {
+    "key": "B2W2_messages_common_0083_0164",
+    "original": "わらしべちょうじゃ",
+    "translation": "稻草富翁",
+    "index": 164
+  },
+  {
+    "key": "B2W2_messages_common_0083_0165",
+    "original": "リバーストレーダー",
+    "translation": "反转交换",
+    "index": 165
+  },
+  {
+    "key": "B2W2_messages_common_0083_0166",
+    "original": "ディアフレンド",
+    "translation": "好朋友",
+    "index": 166
+  },
+  {
+    "key": "B2W2_messages_common_0083_0167",
+    "original": "ステージのもうしご",
+    "translation": "舞台天才",
+    "index": 167
+  },
+  {
+    "key": "B2W2_messages_common_0083_0168",
+    "original": "かけだしスター",
+    "translation": "出道明星",
+    "index": 168
+  },
+  {
+    "key": "B2W2_messages_common_0083_0169",
+    "original": "ちゅうけんスター",
+    "translation": "中坚明星",
+    "index": 169
+  },
+  {
+    "key": "B2W2_messages_common_0083_0170",
+    "original": "ベテランスター",
+    "translation": "资深明星",
+    "index": 170
+  },
+  {
+    "key": "B2W2_messages_common_0083_0171",
+    "original": "ミュージカルプリマ",
+    "translation": "音乐剧首席",
+    "index": 171
+  },
+  {
+    "key": "B2W2_messages_common_0083_0172",
+    "original": "オシャレばんちょう",
+    "translation": "时尚番长",
+    "index": 172
+  },
+  {
+    "key": "B2W2_messages_common_0083_0173",
+    "original": "１０にんのでまち",
+    "translation": "１０个追随者",
+    "index": 173
+  },
+  {
+    "key": "B2W2_messages_common_0083_0174",
+    "original": "ともだちエントリー",
+    "translation": "朋友入门",
+    "index": 174
+  },
+  {
+    "key": "B2W2_messages_common_0083_0175",
+    "original": "ともだちブロード",
+    "translation": "朋友拓展",
+    "index": 175
+  },
+  {
+    "key": "B2W2_messages_common_0083_0176",
+    "original": "ともだちワイド",
+    "translation": "朋友广阔",
+    "index": 176
+  },
+  {
+    "key": "B2W2_messages_common_0083_0177",
+    "original": "ワールドコネクション",
+    "translation": "世界链接",
+    "index": 177
+  },
+  {
+    "key": "B2W2_messages_common_0083_0178",
+    "original": "ぐるぐるマイスター",
+    "translation": "转蛋大师",
+    "index": 178
+  },
+  {
+    "key": "B2W2_messages_common_0083_0179",
+    "original": "フィーリングマスター",
+    "translation": "感情大师",
+    "index": 179
+  },
+  {
+    "key": "B2W2_messages_common_0083_0180",
+    "original": "ハートのエース",
+    "translation": "心之王牌",
+    "index": 180
+  },
+  {
+    "key": "B2W2_messages_common_0083_0181",
+    "original": "デートのたつじん",
+    "translation": "约会达人",
+    "index": 181
+  },
+  {
+    "key": "B2W2_messages_common_0083_0182",
+    "original": "あんないルーキー",
+    "translation": "引导新人",
+    "index": 182
+  },
+  {
+    "key": "B2W2_messages_common_0083_0183",
+    "original": "あんないエリート",
+    "translation": "引导精英",
+    "index": 183
+  },
+  {
+    "key": "B2W2_messages_common_0083_0184",
+    "original": "あんないベテラン",
+    "translation": "引导老手",
+    "index": 184
+  },
+  {
+    "key": "B2W2_messages_common_0083_0185",
+    "original": "キングオブガイド",
+    "translation": "引路之王",
+    "index": 185
+  },
+  {
+    "key": "B2W2_messages_common_0083_0186",
+    "original": "てんぽメイカー",
+    "translation": "店铺制造者",
+    "index": 186
+  },
+  {
+    "key": "B2W2_messages_common_0083_0187",
+    "original": "てんぽビルダー",
+    "translation": "店铺建造者",
+    "index": 187
+  },
+  {
+    "key": "B2W2_messages_common_0083_0188",
+    "original": "てんぽクリエイター",
+    "translation": "店铺创造者",
+    "index": 188
+  },
+  {
+    "key": "B2W2_messages_common_0083_0189",
+    "original": "キングオブショップ",
+    "translation": "商店之王",
+    "index": 189
+  },
+  {
+    "key": "B2W2_messages_common_0083_0190",
+    "original": "おみやげリーズナブル",
+    "translation": "便宜礼物",
+    "index": 190
+  },
+  {
+    "key": "B2W2_messages_common_0083_0191",
+    "original": "おみやげリッチ",
+    "translation": "昂贵礼物",
+    "index": 191
+  },
+  {
+    "key": "B2W2_messages_common_0083_0192",
+    "original": "おみやげデラックス",
+    "translation": "豪华礼物",
+    "index": 192
+  },
+  {
+    "key": "B2W2_messages_common_0083_0193",
+    "original": "キングオブスーベニア",
+    "translation": "纪念品之王",
+    "index": 193
+  },
+  {
+    "key": "B2W2_messages_common_0083_0194",
+    "original": "ゆめのマイアベニュー",
+    "translation": "我的梦想大道",
+    "index": 194
+  },
+  {
+    "key": "B2W2_messages_common_0083_0195",
+    "original": "ミニゲームずき",
+    "translation": "小游戏爱好者",
+    "index": 195
+  },
+  {
+    "key": "B2W2_messages_common_0083_0196",
+    "original": "ミニゲームマニア",
+    "translation": "小游戏狂",
+    "index": 196
+  },
+  {
+    "key": "B2W2_messages_common_0083_0197",
+    "original": "ミニゲームめいじん",
+    "translation": "小游戏名人",
+    "index": 197
+  },
+  {
+    "key": "B2W2_messages_common_0083_0198",
+    "original": "ベストミニゲーマー",
+    "translation": "最佳小游戏玩家",
+    "index": 198
+  },
+  {
+    "key": "B2W2_messages_common_0083_0199",
+    "original": "ふうせんルーキー",
+    "translation": "气球新人",
+    "index": 199
+  },
+  {
+    "key": "B2W2_messages_common_0083_0200",
+    "original": "ふうせんテクニシャン",
+    "translation": "气球技术高手",
+    "index": 200
+  },
+  {
+    "key": "B2W2_messages_common_0083_0201",
+    "original": "ふうせんエキスパート",
+    "translation": "气球行家",
+    "index": 201
+  },
+  {
+    "key": "B2W2_messages_common_0083_0202",
+    "original": "キングオブバルーン",
+    "translation": "气球之王",
+    "index": 202
+  },
+  {
+    "key": "B2W2_messages_common_0083_0203",
+    "original": "ヒーローのしんじん",
+    "translation": "新人英雄",
+    "index": 203
+  },
+  {
+    "key": "B2W2_messages_common_0083_0204",
+    "original": "ヒーローのはながた",
+    "translation": "明星英雄",
+    "index": 204
+  },
+  {
+    "key": "B2W2_messages_common_0083_0205",
+    "original": "ポリスえいがマスター",
+    "translation": "警察电影大师",
+    "index": 205
+  },
+  {
+    "key": "B2W2_messages_common_0083_0206",
+    "original": "ＵＦＯえいがマスター",
+    "translation": "UFO电影大师",
+    "index": 206
+  },
+  {
+    "key": "B2W2_messages_common_0083_0207",
+    "original": "かいじゅうマイスター",
+    "translation": "怪兽专家",
+    "index": 207
+  },
+  {
+    "key": "B2W2_messages_common_0083_0208",
+    "original": "ＳＦえいがマイスター",
+    "translation": "科幻电影专家",
+    "index": 208
+  },
+  {
+    "key": "B2W2_messages_common_0083_0209",
+    "original": "ロマンスのはながた",
+    "translation": "浪漫明星",
+    "index": 209
+  },
+  {
+    "key": "B2W2_messages_common_0083_0210",
+    "original": "ファンタジーマスター",
+    "translation": "幻想大师",
+    "index": 210
+  },
+  {
+    "key": "B2W2_messages_common_0083_0211",
+    "original": "コメディのはながた",
+    "translation": "喜剧明星",
+    "index": 211
+  },
+  {
+    "key": "B2W2_messages_common_0083_0212",
+    "original": "オカルトのはながた",
+    "translation": "惊悚明星",
+    "index": 212
+  },
+  {
+    "key": "B2W2_messages_common_0083_0213",
+    "original": "ロボえいがマイスター",
+    "translation": "机器人电影专家",
+    "index": 213
+  },
+  {
+    "key": "B2W2_messages_common_0083_0214",
+    "original": "オバケえいがマスター",
+    "translation": "鬼怪电影大师",
+    "index": 214
+  },
+  {
+    "key": "B2W2_messages_common_0083_0215",
+    "original": "ヒーローだいだんえん",
+    "translation": "英雄大团圆",
+    "index": 215
+  },
+  {
+    "key": "B2W2_messages_common_0083_0216",
+    "original": "うれっこえいがスター",
+    "translation": "当红电影之星",
+    "index": 216
+  },
+  {
+    "key": "B2W2_messages_common_0083_0217",
+    "original": "めいさくえいがスター",
+    "translation": "名作电影之星",
+    "index": 217
+  },
+  {
+    "key": "B2W2_messages_common_0083_0218",
+    "original": "がっぽりムービー",
+    "translation": "电影大卖",
+    "index": 218
+  },
+  {
+    "key": "B2W2_messages_common_0083_0219",
+    "original": "はじめてのカルト",
+    "translation": "最初的邪典",
+    "index": 219
+  },
+  {
+    "key": "B2W2_messages_common_0083_0220",
+    "original": "カルトえいがスター",
+    "translation": "邪典电影之星",
+    "index": 220
+  },
+  {
+    "key": "B2W2_messages_common_0083_0221",
+    "original": "１０にんフェス",
+    "translation": "１０人庆典",
+    "index": 221
+  },
+  {
+    "key": "B2W2_messages_common_0083_0222",
+    "original": "３０にんフェス",
+    "translation": "３０人庆典",
+    "index": 222
+  },
+  {
+    "key": "B2W2_messages_common_0083_0223",
+    "original": "てんとりハンドレッド",
+    "translation": "得分破百",
+    "index": 223
+  },
+  {
+    "key": "B2W2_messages_common_0083_0224",
+    "original": "てんとりサウザンド",
+    "translation": "得分破千",
+    "index": 224
+  },
+  {
+    "key": "B2W2_messages_common_0083_0225",
+    "original": "かいさいＬＶ１",
+    "translation": "举办ＬＶ１",
+    "index": 225
+  },
+  {
+    "key": "B2W2_messages_common_0083_0226",
+    "original": "かいさいＬＶ２",
+    "translation": "举办ＬＶ２",
+    "index": 226
+  },
+  {
+    "key": "B2W2_messages_common_0083_0227",
+    "original": "さんかＬＶ１",
+    "translation": "参加ＬＶ１",
+    "index": 227
+  },
+  {
+    "key": "B2W2_messages_common_0083_0228",
+    "original": "さんかＬＶ２",
+    "translation": "参加ＬＶ２",
+    "index": 228
+  },
+  {
+    "key": "B2W2_messages_common_0083_0229",
+    "original": "たっせいＬＶ１",
+    "translation": "达成ＬＶ１",
+    "index": 229
+  },
+  {
+    "key": "B2W2_messages_common_0083_0230",
+    "original": "たっせいＬＶ２",
+    "translation": "达成ＬＶ２",
+    "index": 230
+  },
+  {
+    "key": "B2W2_messages_common_0083_0231",
+    "original": "フェスコンプリート",
+    "translation": "庆典完成",
+    "index": 231
+  },
+  {
+    "key": "B2W2_messages_common_0083_0232",
+    "original": "おやすみなさい",
+    "translation": "晚安",
+    "index": 232
+  },
+  {
+    "key": "B2W2_messages_common_0083_0233",
+    "original": "おもいでのはじまり",
+    "translation": "回忆的开始",
+    "index": 233
+  },
+  {
+    "key": "B2W2_messages_common_0083_0234",
+    "original": "すべてのおもいで",
+    "translation": "全部的回忆",
+    "index": 234
+  },
+  {
+    "key": "B2W2_messages_common_0083_0235",
+    "original": "エンタメマイスター",
+    "translation": "娱乐大师",
+    "index": 235
+  },
+  {
+    "key": "B2W2_messages_common_0083_0236",
+    "original": "ノーマルチャンプ",
+    "translation": "一般冠军",
+    "index": 236
+  },
+  {
+    "key": "B2W2_messages_common_0083_0237",
+    "original": "ほのおチャンプ",
+    "translation": "火冠军",
+    "index": 237
+  },
+  {
+    "key": "B2W2_messages_common_0083_0238",
+    "original": "みずチャンプ",
+    "translation": "水冠军",
+    "index": 238
+  },
+  {
+    "key": "B2W2_messages_common_0083_0239",
+    "original": "でんきチャンプ",
+    "translation": "电冠军",
+    "index": 239
+  },
+  {
+    "key": "B2W2_messages_common_0083_0240",
+    "original": "くさチャンプ",
+    "translation": "草冠军",
+    "index": 240
+  },
+  {
+    "key": "B2W2_messages_common_0083_0241",
+    "original": "こおりチャンプ",
+    "translation": "冰冠军",
+    "index": 241
+  },
+  {
+    "key": "B2W2_messages_common_0083_0242",
+    "original": "かくとうチャンプ",
+    "translation": "格斗冠军",
+    "index": 242
+  },
+  {
+    "key": "B2W2_messages_common_0083_0243",
+    "original": "どくチャンプ",
+    "translation": "毒冠军",
+    "index": 243
+  },
+  {
+    "key": "B2W2_messages_common_0083_0244",
+    "original": "じめんチャンプ",
+    "translation": "地面冠军",
+    "index": 244
+  },
+  {
+    "key": "B2W2_messages_common_0083_0245",
+    "original": "ひこうチャンプ",
+    "translation": "飞行冠军",
+    "index": 245
+  },
+  {
+    "key": "B2W2_messages_common_0083_0246",
+    "original": "エスパーチャンプ",
+    "translation": "超能力冠军",
+    "index": 246
+  },
+  {
+    "key": "B2W2_messages_common_0083_0247",
+    "original": "むしチャンプ",
+    "translation": "虫冠军",
+    "index": 247
+  },
+  {
+    "key": "B2W2_messages_common_0083_0248",
+    "original": "いわチャンプ",
+    "translation": "岩石冠军",
+    "index": 248
+  },
+  {
+    "key": "B2W2_messages_common_0083_0249",
+    "original": "ゴーストチャンプ",
+    "translation": "幽灵冠军",
+    "index": 249
+  },
+  {
+    "key": "B2W2_messages_common_0083_0250",
+    "original": "ドラゴンチャンプ",
+    "translation": "龙冠军",
+    "index": 250
+  },
+  {
+    "key": "B2W2_messages_common_0083_0251",
+    "original": "あくチャンプ",
+    "translation": "恶冠军",
+    "index": 251
+  },
+  {
+    "key": "B2W2_messages_common_0083_0252",
+    "original": "はがねチャンプ",
+    "translation": "钢冠军",
+    "index": 252
+  },
+  {
+    "key": "B2W2_messages_common_0083_0253",
+    "original": "ワンアンドオンリー",
+    "translation": "唯我独尊",
+    "index": 253
+  },
+  {
+    "key": "B2W2_messages_common_0083_0254",
+    "original": "チャレンジジーニアス",
+    "translation": "挑战天才",
+    "index": 254
+  },
+  {
+    "key": "B2W2_messages_common_0083_0255",
+    "original": "ヒントメダル",
+    "translation": "提示奖牌",
+    "index": 255
+  }
+]

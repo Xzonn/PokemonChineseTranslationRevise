@@ -1,0 +1,44 @@
+[
+  {
+    "key": "BW_messages_common_0026_0000",
+    "original": "ともだちコードを　いれてください",
+    "translation": "ともだちコードを　いれてください",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0026_0001",
+    "original": "トレインナンバーを\nいれてください（０１－[0201,0000]）",
+    "translation": "トレインナンバーを\nいれてください（０１－[0201,0000]）",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0026_0002",
+    "original": "ランクを　いれてください（０１－[0201,0000]）",
+    "translation": "ランクを　いれてください（０１－[0201,0000]）",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0026_0003",
+    "original": "けす",
+    "translation": "けす",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0026_0004",
+    "original": "おわり",
+    "translation": "おわり",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0026_0005",
+    "original": "そのトレインナンバーは　ありません\n[0201,0000]までの　すうじを　いれてください",
+    "translation": "そのトレインナンバーは　ありません\n[0201,0000]までの　すうじを　いれてください",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0026_0006",
+    "original": "そのランクは　ありません\n[0201,0000]までの　すうじを　いれてください",
+    "translation": "そのランクは　ありません\n[0201,0000]までの　すうじを　いれてください",
+    "index": 6
+  }
+]

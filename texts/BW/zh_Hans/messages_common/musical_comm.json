@@ -1,0 +1,68 @@
+[
+  {
+    "key": "BW_messages_common_0075_0000",
+    "original": "グループにはいる",
+    "translation": "加入群组",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0075_0001",
+    "original": "リーダーになる",
+    "translation": "成为组长",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0075_0002",
+    "original": "やめる",
+    "translation": "退出",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0075_0003",
+    "original": "はじめる",
+    "translation": "开始",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0075_0004",
+    "original": "もどる",
+    "translation": "返回",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0075_0005",
+    "original": "１：[0100,0000]",
+    "translation": "１：[0100,0000]",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0075_0006",
+    "original": "２：[0100,0000]",
+    "translation": "２：[0100,0000]",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0075_0007",
+    "original": "３：[0100,0000]",
+    "translation": "３：[0100,0000]",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0075_0008",
+    "original": "４：[0100,0000]",
+    "translation": "４：[0100,0000]",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0075_0009",
+    "original": "リーダーになるか　グループにはいるか\nえらんでください",
+    "translation": "请选择成为组长，\n或加入群组。",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0075_0010",
+    "original": "メンバーが　そろったら\nはじめるを　せんたく　してください",
+    "translation": "成员到齐后，\n请选择“开始”。",
+    "index": 10
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "key": "BW_messages_common_0082_0000",
+    "original": "つうしんエラーが　はっせいしました",
+    "translation": "发生连接错误。",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0082_0001",
+    "original": "つうしんエラーが　はっせいしました\nでんげんを　きってください",
+    "translation": "发生了连接错误，\n请关闭主机电源。",
+    "index": 1
+  }
+]

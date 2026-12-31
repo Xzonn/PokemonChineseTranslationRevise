@@ -1,0 +1,878 @@
+[
+  {
+    "key": "BW_messages_common_0000_0000",
+    "original": "むかいとう",
+    "translation": "未回答",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0000_0001",
+    "original": "ブラック",
+    "translation": "黑",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0000_0002",
+    "original": "ホワイト",
+    "translation": "白",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0000_0003",
+    "original": "おとこ",
+    "translation": "男",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0000_0004",
+    "original": "おんな",
+    "translation": "女",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0000_0005",
+    "original": "たいせん",
+    "translation": "对战",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0000_0006",
+    "original": "こうかん",
+    "translation": "交换",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0000_0007",
+    "original": "とかい",
+    "translation": "都市",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0000_0008",
+    "original": "いなか",
+    "translation": "乡村",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0000_0009",
+    "original": "あたまがいい",
+    "translation": "聪明",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0000_0010",
+    "original": "うんどうできる",
+    "translation": "擅长运动",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0000_0011",
+    "original": "じかん",
+    "translation": "时间",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0000_0012",
+    "original": "おかね",
+    "translation": "金钱",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0000_0013",
+    "original": "がいけん",
+    "translation": "外表",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0000_0014",
+    "original": "なかみ",
+    "translation": "内在",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0000_0015",
+    "original": "かっこいい",
+    "translation": "帅气",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0000_0016",
+    "original": "かわいい",
+    "translation": "可爱",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0000_0017",
+    "original": "へんな",
+    "translation": "奇怪",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0000_0018",
+    "original": "ポカブ",
+    "translation": "暖暖猪",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0000_0019",
+    "original": "ミジュマル",
+    "translation": "水水獭",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0000_0020",
+    "original": "ツタージャ",
+    "translation": "藤藤蛇",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0000_0021",
+    "original": "うみ",
+    "translation": "大海",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0000_0022",
+    "original": "かわ",
+    "translation": "河川",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0000_0023",
+    "original": "やま",
+    "translation": "高山",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0000_0024",
+    "original": "じゅぎょう",
+    "translation": "课程",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_common_0000_0025",
+    "original": "やすみじかん",
+    "translation": "休息时间",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_common_0000_0026",
+    "original": "きゅうしょく",
+    "translation": "午餐时间",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_common_0000_0027",
+    "original": "かぞく",
+    "translation": "家人",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_common_0000_0028",
+    "original": "ともだち",
+    "translation": "朋友",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_common_0000_0029",
+    "original": "じぶん",
+    "translation": "自己",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_common_0000_0030",
+    "original": "はる",
+    "translation": "春",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_common_0000_0031",
+    "original": "なつ",
+    "translation": "夏",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_common_0000_0032",
+    "original": "あき",
+    "translation": "秋天",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_common_0000_0033",
+    "original": "ふゆ",
+    "translation": "冬",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_common_0000_0034",
+    "original": "あまい",
+    "translation": "甜味",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_common_0000_0035",
+    "original": "からい",
+    "translation": "辣味",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_common_0000_0036",
+    "original": "すっぱい",
+    "translation": "酸味",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_common_0000_0037",
+    "original": "にがい",
+    "translation": "苦味",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_common_0000_0038",
+    "original": "おもしろい",
+    "translation": "很有趣",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_common_0000_0039",
+    "original": "かっこいい",
+    "translation": "帅气",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_common_0000_0040",
+    "original": "やさしい",
+    "translation": "温柔",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_common_0000_0041",
+    "original": "おかねもち",
+    "translation": "有钱",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_common_0000_0042",
+    "original": "たたかい",
+    "translation": "战斗",
+    "index": 42
+  },
+  {
+    "key": "BW_messages_common_0000_0043",
+    "original": "あつめる",
+    "translation": "收集",
+    "index": 43
+  },
+  {
+    "key": "BW_messages_common_0000_0044",
+    "original": "おはなし",
+    "translation": "聊天",
+    "index": 44
+  },
+  {
+    "key": "BW_messages_common_0000_0045",
+    "original": "ポケモン",
+    "translation": "宝可梦",
+    "index": 45
+  },
+  {
+    "key": "BW_messages_common_0000_0046",
+    "original": "こくご",
+    "translation": "语文",
+    "index": 46
+  },
+  {
+    "key": "BW_messages_common_0000_0047",
+    "original": "さんすう",
+    "translation": "数学",
+    "index": 47
+  },
+  {
+    "key": "BW_messages_common_0000_0048",
+    "original": "りか",
+    "translation": "理科",
+    "index": 48
+  },
+  {
+    "key": "BW_messages_common_0000_0049",
+    "original": "しゃかい",
+    "translation": "社会",
+    "index": 49
+  },
+  {
+    "key": "BW_messages_common_0000_0050",
+    "original": "こくご",
+    "translation": "语文",
+    "index": 50
+  },
+  {
+    "key": "BW_messages_common_0000_0051",
+    "original": "さんすう",
+    "translation": "数学",
+    "index": 51
+  },
+  {
+    "key": "BW_messages_common_0000_0052",
+    "original": "りか",
+    "translation": "理科",
+    "index": 52
+  },
+  {
+    "key": "BW_messages_common_0000_0053",
+    "original": "しゃかい",
+    "translation": "社会",
+    "index": 53
+  },
+  {
+    "key": "BW_messages_common_0000_0054",
+    "original": "トレーナー",
+    "translation": "训练家",
+    "index": 54
+  },
+  {
+    "key": "BW_messages_common_0000_0055",
+    "original": "ポケモンはかせ",
+    "translation": "宝可梦博士",
+    "index": 55
+  },
+  {
+    "key": "BW_messages_common_0000_0056",
+    "original": "プラズマだん",
+    "translation": "等离子队",
+    "index": 56
+  },
+  {
+    "key": "BW_messages_common_0000_0057",
+    "original": "ポケモン",
+    "translation": "宝可梦",
+    "index": 57
+  },
+  {
+    "key": "BW_messages_common_0000_0058",
+    "original": "そとであそぶ",
+    "translation": "在外面玩",
+    "index": 58
+  },
+  {
+    "key": "BW_messages_common_0000_0059",
+    "original": "かいもの",
+    "translation": "购物",
+    "index": 59
+  },
+  {
+    "key": "BW_messages_common_0000_0060",
+    "original": "どくしょ",
+    "translation": "看书",
+    "index": 60
+  },
+  {
+    "key": "BW_messages_common_0000_0061",
+    "original": "ゲーム",
+    "translation": "玩游戏",
+    "index": 61
+  },
+  {
+    "key": "BW_messages_common_0000_0062",
+    "original": "ねてる",
+    "translation": "睡觉",
+    "index": 62
+  },
+  {
+    "key": "BW_messages_common_0000_0063",
+    "original": "ポップス",
+    "translation": "流行音乐",
+    "index": 63
+  },
+  {
+    "key": "BW_messages_common_0000_0064",
+    "original": "ロック",
+    "translation": "摇滚",
+    "index": 64
+  },
+  {
+    "key": "BW_messages_common_0000_0065",
+    "original": "ジャズ",
+    "translation": "爵士",
+    "index": 65
+  },
+  {
+    "key": "BW_messages_common_0000_0066",
+    "original": "ラップ",
+    "translation": "说唱",
+    "index": 66
+  },
+  {
+    "key": "BW_messages_common_0000_0067",
+    "original": "クラシック",
+    "translation": "古典",
+    "index": 67
+  },
+  {
+    "key": "BW_messages_common_0000_0068",
+    "original": "ニュース",
+    "translation": "新闻",
+    "index": 68
+  },
+  {
+    "key": "BW_messages_common_0000_0069",
+    "original": "ドラマ",
+    "translation": "电视剧",
+    "index": 69
+  },
+  {
+    "key": "BW_messages_common_0000_0070",
+    "original": "おわらい",
+    "translation": "搞笑",
+    "index": 70
+  },
+  {
+    "key": "BW_messages_common_0000_0071",
+    "original": "スポーツ",
+    "translation": "运动",
+    "index": 71
+  },
+  {
+    "key": "BW_messages_common_0000_0072",
+    "original": "アニメ",
+    "translation": "动画",
+    "index": 72
+  },
+  {
+    "key": "BW_messages_common_0000_0073",
+    "original": "アクション",
+    "translation": "动作",
+    "index": 73
+  },
+  {
+    "key": "BW_messages_common_0000_0074",
+    "original": "SF",
+    "translation": "科幻",
+    "index": 74
+  },
+  {
+    "key": "BW_messages_common_0000_0075",
+    "original": "れんあい",
+    "translation": "恋爱",
+    "index": 75
+  },
+  {
+    "key": "BW_messages_common_0000_0076",
+    "original": "サスペンス",
+    "translation": "悬疑",
+    "index": 76
+  },
+  {
+    "key": "BW_messages_common_0000_0077",
+    "original": "コメディ",
+    "translation": "喜剧",
+    "index": 77
+  },
+  {
+    "key": "BW_messages_common_0000_0078",
+    "original": "ホラー",
+    "translation": "恐怖片",
+    "index": 78
+  },
+  {
+    "key": "BW_messages_common_0000_0079",
+    "original": "やきゅう",
+    "translation": "棒球",
+    "index": 79
+  },
+  {
+    "key": "BW_messages_common_0000_0080",
+    "original": "サッカー",
+    "translation": "足球",
+    "index": 80
+  },
+  {
+    "key": "BW_messages_common_0000_0081",
+    "original": "バスケ",
+    "translation": "篮球",
+    "index": 81
+  },
+  {
+    "key": "BW_messages_common_0000_0082",
+    "original": "アメフト",
+    "translation": "橄榄球",
+    "index": 82
+  },
+  {
+    "key": "BW_messages_common_0000_0083",
+    "original": "ホッケー",
+    "translation": "曲棍球",
+    "index": 83
+  },
+  {
+    "key": "BW_messages_common_0000_0084",
+    "original": "かくとうぎ",
+    "translation": "格斗技",
+    "index": 84
+  },
+  {
+    "key": "BW_messages_common_0000_0085",
+    "original": "あか",
+    "translation": "红色",
+    "index": 85
+  },
+  {
+    "key": "BW_messages_common_0000_0086",
+    "original": "みどり",
+    "translation": "绿色",
+    "index": 86
+  },
+  {
+    "key": "BW_messages_common_0000_0087",
+    "original": "あお",
+    "translation": "蓝色",
+    "index": 87
+  },
+  {
+    "key": "BW_messages_common_0000_0088",
+    "original": "きいろ",
+    "translation": "黄色",
+    "index": 88
+  },
+  {
+    "key": "BW_messages_common_0000_0089",
+    "original": "しろ",
+    "translation": "白色",
+    "index": 89
+  },
+  {
+    "key": "BW_messages_common_0000_0090",
+    "original": "くろ",
+    "translation": "黑色",
+    "index": 90
+  },
+  {
+    "key": "BW_messages_common_0000_0091",
+    "original": "うんどう",
+    "translation": "运动",
+    "index": 91
+  },
+  {
+    "key": "BW_messages_common_0000_0092",
+    "original": "どくしょ",
+    "translation": "看书",
+    "index": 92
+  },
+  {
+    "key": "BW_messages_common_0000_0093",
+    "original": "おんがく",
+    "translation": "音乐",
+    "index": 93
+  },
+  {
+    "key": "BW_messages_common_0000_0094",
+    "original": "えいが",
+    "translation": "看电影",
+    "index": 94
+  },
+  {
+    "key": "BW_messages_common_0000_0095",
+    "original": "りょこう",
+    "translation": "旅行",
+    "index": 95
+  },
+  {
+    "key": "BW_messages_common_0000_0096",
+    "original": "りょうり",
+    "translation": "料理",
+    "index": 96
+  },
+  {
+    "key": "BW_messages_common_0000_0097",
+    "original": "つり",
+    "translation": "垂钓",
+    "index": 97
+  },
+  {
+    "key": "BW_messages_common_0000_0098",
+    "original": "ゲーム",
+    "translation": "玩游戏",
+    "index": 98
+  },
+  {
+    "key": "BW_messages_common_0000_0099",
+    "original": "がくせい",
+    "translation": "学生",
+    "index": 99
+  },
+  {
+    "key": "BW_messages_common_0000_0100",
+    "original": "サラリーマン",
+    "translation": "上班族",
+    "index": 100
+  },
+  {
+    "key": "BW_messages_common_0000_0101",
+    "original": "クリエーター",
+    "translation": "创作家",
+    "index": 101
+  },
+  {
+    "key": "BW_messages_common_0000_0102",
+    "original": "じえいぎょう",
+    "translation": "个体户",
+    "index": 102
+  },
+  {
+    "key": "BW_messages_common_0000_0103",
+    "original": "こうむいん",
+    "translation": "公务员",
+    "index": 103
+  },
+  {
+    "key": "BW_messages_common_0000_0104",
+    "original": "しゅふ",
+    "translation": "主妇",
+    "index": 104
+  },
+  {
+    "key": "BW_messages_common_0000_0105",
+    "original": "げいじゅつか",
+    "translation": "艺术家",
+    "index": 105
+  },
+  {
+    "key": "BW_messages_common_0000_0106",
+    "original": "フリーター",
+    "translation": "兼职人员",
+    "index": 106
+  },
+  {
+    "key": "BW_messages_common_0000_0107",
+    "original": "ポッド",
+    "translation": "伯特",
+    "index": 107
+  },
+  {
+    "key": "BW_messages_common_0000_0108",
+    "original": "デント",
+    "translation": "天桐",
+    "index": 108
+  },
+  {
+    "key": "BW_messages_common_0000_0109",
+    "original": "コーン",
+    "translation": "寇恩",
+    "index": 109
+  },
+  {
+    "key": "BW_messages_common_0000_0110",
+    "original": "アロエ",
+    "translation": "芦荟",
+    "index": 110
+  },
+  {
+    "key": "BW_messages_common_0000_0111",
+    "original": "アーティ",
+    "translation": "亚堤",
+    "index": 111
+  },
+  {
+    "key": "BW_messages_common_0000_0112",
+    "original": "カミツレ",
+    "translation": "小菊儿",
+    "index": 112
+  },
+  {
+    "key": "BW_messages_common_0000_0113",
+    "original": "ヤーコン",
+    "translation": "菊老大",
+    "index": 113
+  },
+  {
+    "key": "BW_messages_common_0000_0114",
+    "original": "フウロ",
+    "translation": "风露",
+    "index": 114
+  },
+  {
+    "key": "BW_messages_common_0000_0115",
+    "original": "ハチク",
+    "translation": "哈奇库",
+    "index": 115
+  },
+  {
+    "key": "BW_messages_common_0000_0116",
+    "original": "アイリス",
+    "translation": "艾莉丝",
+    "index": 116
+  },
+  {
+    "key": "BW_messages_common_0000_0117",
+    "original": "シャガ",
+    "translation": "夏卡",
+    "index": 117
+  },
+  {
+    "key": "BW_messages_common_0000_0118",
+    "original": "ノーマル",
+    "translation": "一般",
+    "index": 118
+  },
+  {
+    "key": "BW_messages_common_0000_0119",
+    "original": "ほのお",
+    "translation": "火",
+    "index": 119
+  },
+  {
+    "key": "BW_messages_common_0000_0120",
+    "original": "みず",
+    "translation": "水",
+    "index": 120
+  },
+  {
+    "key": "BW_messages_common_0000_0121",
+    "original": "でんき",
+    "translation": "电",
+    "index": 121
+  },
+  {
+    "key": "BW_messages_common_0000_0122",
+    "original": "くさ",
+    "translation": "草",
+    "index": 122
+  },
+  {
+    "key": "BW_messages_common_0000_0123",
+    "original": "こおり",
+    "translation": "冰",
+    "index": 123
+  },
+  {
+    "key": "BW_messages_common_0000_0124",
+    "original": "かくとう",
+    "translation": "格斗",
+    "index": 124
+  },
+  {
+    "key": "BW_messages_common_0000_0125",
+    "original": "どく",
+    "translation": "毒",
+    "index": 125
+  },
+  {
+    "key": "BW_messages_common_0000_0126",
+    "original": "じめん",
+    "translation": "地面",
+    "index": 126
+  },
+  {
+    "key": "BW_messages_common_0000_0127",
+    "original": "ひこう",
+    "translation": "飞行",
+    "index": 127
+  },
+  {
+    "key": "BW_messages_common_0000_0128",
+    "original": "エスパー",
+    "translation": "超能力",
+    "index": 128
+  },
+  {
+    "key": "BW_messages_common_0000_0129",
+    "original": "むし",
+    "translation": "虫",
+    "index": 129
+  },
+  {
+    "key": "BW_messages_common_0000_0130",
+    "original": "いわ",
+    "translation": "岩石",
+    "index": 130
+  },
+  {
+    "key": "BW_messages_common_0000_0131",
+    "original": "ゴースト",
+    "translation": "幽灵",
+    "index": 131
+  },
+  {
+    "key": "BW_messages_common_0000_0132",
+    "original": "ドラゴン",
+    "translation": "龙",
+    "index": 132
+  },
+  {
+    "key": "BW_messages_common_0000_0133",
+    "original": "あく",
+    "translation": "恶",
+    "index": 133
+  },
+  {
+    "key": "BW_messages_common_0000_0134",
+    "original": "はがね",
+    "translation": "钢",
+    "index": 134
+  },
+  {
+    "key": "BW_messages_common_0000_0135",
+    "original": "０ー１０じかん",
+    "translation": "０ー１０小时",
+    "index": 135
+  },
+  {
+    "key": "BW_messages_common_0000_0136",
+    "original": "１０ー２０じかん",
+    "translation": "１０ー２０小时",
+    "index": 136
+  },
+  {
+    "key": "BW_messages_common_0000_0137",
+    "original": "２０ー３０じかん",
+    "translation": "２０ー３０小时",
+    "index": 137
+  },
+  {
+    "key": "BW_messages_common_0000_0138",
+    "original": "３０ー４０じかん",
+    "translation": "３０ー４０小时",
+    "index": 138
+  },
+  {
+    "key": "BW_messages_common_0000_0139",
+    "original": "４０ー５０じかん",
+    "translation": "４０ー５０小时",
+    "index": 139
+  },
+  {
+    "key": "BW_messages_common_0000_0140",
+    "original": "５０ー６０じかん",
+    "translation": "５０ー６０小时",
+    "index": 140
+  },
+  {
+    "key": "BW_messages_common_0000_0141",
+    "original": "６０ー７０じかん",
+    "translation": "６０ー７０小时",
+    "index": 141
+  },
+  {
+    "key": "BW_messages_common_0000_0142",
+    "original": "７０ー８０じかん",
+    "translation": "７０ー８０小时",
+    "index": 142
+  },
+  {
+    "key": "BW_messages_common_0000_0143",
+    "original": "８０ー９０じかん",
+    "translation": "８０ー９０小时",
+    "index": 143
+  },
+  {
+    "key": "BW_messages_common_0000_0144",
+    "original": "９０ー１００じかん",
+    "translation": "９０ー１００小时",
+    "index": 144
+  },
+  {
+    "key": "BW_messages_common_0000_0145",
+    "original": "１００じかんー",
+    "translation": "１００小时ー",
+    "index": 145
+  }
+]

@@ -1,0 +1,488 @@
+[
+  {
+    "key": "B2W2_messages_common_0011_0000",
+    "original": "[0201,0000]人",
+    "translation": "[0201,0000]人",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0011_0001",
+    "original": "合計[0204,0000]人",
+    "translation": "合計[0204,0000]人",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0011_0002",
+    "original": "だれにお礼をする？",
+    "translation": "だれにお礼をする？",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0011_0003",
+    "original": "[0100,0000]さんに\nお礼を　しました！",
+    "translation": "[0100,0000]さんに\nお礼を　しました！",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0011_0004",
+    "original": "[0100,0000]さんが　発動した\n[0110,0001]を\n使いますか？",
+    "translation": "[0100,0000]さんが　発動した\n[0110,0001]を\n使いますか？",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0011_0005",
+    "original": "特殊デルパワー　発動！！\n[0110,0001]を\n使いますか？",
+    "translation": "特殊デルパワー　発動！！\n[0110,0001]を\n使いますか？",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0011_0006",
+    "original": "[0110,0001]を\n使いました！",
+    "translation": "[0110,0001]を\n使いました！",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0011_0007",
+    "original": "『[011C,0000]』と\n発言しました！",
+    "translation": "『[011C,0000]』と\n発言しました！",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0011_0008",
+    "original": "フェスミッション\n「[0140,0001]」に\n参加しますか？",
+    "translation": "フェスミッション\n「[0140,0001]」に\n参加しますか？",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0011_0009",
+    "original": "特別な　フェスミッション\n「[0140,0001]」に\n参加しますか？",
+    "translation": "特別な　フェスミッション\n「[0140,0001]」に\n参加しますか？",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0011_0010",
+    "original": "ほうしゅう　[BD03,0000][0109,0003][0203,0004]こ",
+    "translation": "ほうしゅう　[BD03,0000][0109,0003][0203,0004]こ",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0011_0011",
+    "original": "自分のスコア",
+    "translation": "自分のスコア",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0011_0012",
+    "original": "合計",
+    "translation": "合計",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0011_0013",
+    "original": "[0204,0000]",
+    "translation": "[0204,0000]",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0011_0014",
+    "original": "残り時間",
+    "translation": "残り時間",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0011_0015",
+    "original": "[0201,0000]:[0201,0001]",
+    "translation": "[0201,0000]:[0201,0001]",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0011_0016",
+    "original": "確認",
+    "translation": "確認",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0011_0017",
+    "original": "はい",
+    "translation": "はい",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0011_0018",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0011_0019",
+    "original": "確認",
+    "translation": "確認",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0011_0020",
+    "original": "閉じる",
+    "translation": "閉じる",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0011_0021",
+    "original": "げんき？",
+    "translation": "げんき？",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0011_0022",
+    "original": "『[0100,0000]』さんが\n近くに　います",
+    "translation": "『[0100,0000]』さんが\n近くに　います",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0011_0023",
+    "original": "[0100,0000]さんが\n野生の　[0101,0001]との\n戦闘を　開始しました！",
+    "translation": "[0100,0000]さんが\n野生の　[0101,0001]との\n戦闘を　開始しました！",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0011_0024",
+    "original": "[0100,0000]さんが\n野生の　[0101,0001]との\n戦闘に　勝利しました！",
+    "translation": "[0100,0000]さんが\n野生の　[0101,0001]との\n戦闘に　勝利しました！",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0011_0025",
+    "original": "[0100,0000]さんが\n特別な　ポケモンとの\n戦闘を　開始しました！",
+    "translation": "[0100,0000]さんが\n特別な　ポケモンとの\n戦闘を　開始しました！",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0011_0026",
+    "original": "[0100,0000]さんが\n特別な　ポケモンとの\n戦闘に　勝利しました！",
+    "translation": "[0100,0000]さんが\n特別な　ポケモンとの\n戦闘に　勝利しました！",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0011_0027",
+    "original": "[0100,0000]さんが\n[010E,0001]の　[0100,0002]との\n対戦を　開始しました！",
+    "translation": "[0100,0000]さんが\n[010E,0001]の　[0100,0002]との\n対戦を　開始しました！",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0011_0028",
+    "original": "[0100,0000]さんが\n[010E,0001]の　[0100,0002]との\n対戦に　勝利しました！",
+    "translation": "[0100,0000]さんが\n[010E,0001]の　[0100,0002]との\n対戦に　勝利しました！",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0011_0029",
+    "original": "[0100,0000]さんが\nジムリーダーとの\n対戦を　開始しました！",
+    "translation": "[0100,0000]さんが\nジムリーダーとの\n対戦を　開始しました！",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0011_0030",
+    "original": "[0100,0000]さんが\nジムリーダーとの\n対戦に　勝利しました！",
+    "translation": "[0100,0000]さんが\nジムリーダーとの\n対戦に　勝利しました！",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0011_0031",
+    "original": "[0100,0000]さんが\n特別な　トレーナーとの\n対戦を　開始しました！",
+    "translation": "[0100,0000]さんが\n特別な　トレーナーとの\n対戦を　開始しました！",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0011_0032",
+    "original": "[0100,0000]さんが\n特別な　トレーナーとの\n対戦に　勝利しました！",
+    "translation": "[0100,0000]さんが\n特別な　トレーナーとの\n対戦に　勝利しました！",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0011_0033",
+    "original": "[0100,0000]さんが\n特別な　トレーナーとの\n対戦を　開始しました！",
+    "translation": "[0100,0000]さんが\n特別な　トレーナーとの\n対戦を　開始しました！",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0011_0034",
+    "original": "[0100,0000]さんが\n特別な　トレーナーとの\n対戦に　勝利しました！",
+    "translation": "[0100,0000]さんが\n特別な　トレーナーとの\n対戦に　勝利しました！",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0011_0035",
+    "original": "[0100,0000]さんが\n野生の　[0101,0001]を\n捕まえました！",
+    "translation": "[0100,0000]さんが\n野生の　[0101,0001]を\n捕まえました！",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0011_0036",
+    "original": "[0100,0000]さんが\n特別な　ポケモンを\n捕まえました！",
+    "translation": "[0100,0000]さんが\n特別な　ポケモンを\n捕まえました！",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0011_0037",
+    "original": "[0100,0000]さんの\n[0102,0002]の\nレベルが　あがりました！",
+    "translation": "[0100,0000]さんの\n[0102,0002]の\nレベルが　あがりました！",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0011_0038",
+    "original": "[0100,0000]さんの\n[0102,0002]が　進化して\n[0101,0001]に　なりました！",
+    "translation": "[0100,0000]さんの\n[0102,0002]が　進化して\n[0101,0001]に　なりました！",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0011_0039",
+    "original": "アクションIDと並びを同一にするための\nダミーメッセージです",
+    "translation": "アクションIDと並びを同一にするための\nダミーメッセージです",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0011_0040",
+    "original": "[0100,0000]さんが\n[0109,0001]を\nみつけました！",
+    "translation": "[0100,0000]さんが\n[0109,0001]を\nみつけました！",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0011_0041",
+    "original": "[0100,0000]さんの\nプレイ時間が　[0202,0001]時間を\n超えました！",
+    "translation": "[0100,0000]さんの\nプレイ時間が　[0202,0001]時間を\n超えました！",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0011_0042",
+    "original": "[0100,0000]さんの\nポケモン図鑑が　完成しました！",
+    "translation": "[0100,0000]さんの\nポケモン図鑑が　完成しました！",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0011_0043",
+    "original": "[0100,0000]さんの\nお礼回数が　[0202,0001]回を\n超えました！",
+    "translation": "[0100,0000]さんの\nお礼回数が　[0202,0001]回を\n超えました！",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0011_0044",
+    "original": "[0100,0000]さんが\nユニオンルームの　受付にいます",
+    "translation": "[0100,0000]さんが\nユニオンルームの　受付にいます",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0011_0045",
+    "original": "[0100,0000]さんから\n感謝されました！",
+    "translation": "[0100,0000]さんから\n感謝されました！",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0011_0046",
+    "original": "現在　[0101,0001]を\n配信中です！",
+    "translation": "現在　[0101,0001]を\n配信中です！",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0011_0047",
+    "original": "現在　[0109,0001]を\n配信中です！",
+    "translation": "現在　[0109,0001]を\n配信中です！",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0011_0048",
+    "original": "現在　ふしぎな　おくりものを\n配信中です！",
+    "translation": "現在　ふしぎな　おくりものを\n配信中です！",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0011_0049",
+    "original": "[0100,0000]さんの\n[0102,0002]の　攻撃が\n急所に　当たりました！",
+    "translation": "[0100,0000]さんの\n[0102,0002]の　攻撃が\n急所に　当たりました！",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0011_0050",
+    "original": "[0100,0000]さんの\n[0102,0002]が　攻撃を\n急所に　受けました！",
+    "translation": "[0100,0000]さんの\n[0102,0002]が　攻撃を\n急所に　受けました！",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0011_0051",
+    "original": "[0100,0000]さんは\n戦闘から　逃げ出しました！",
+    "translation": "[0100,0000]さんは\n戦闘から　逃げ出しました！",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_common_0011_0052",
+    "original": "[0100,0000]さんの\n[0102,0002]の　ＨＰが\n残り少ない　状態です！",
+    "translation": "[0100,0000]さんの\n[0102,0002]の　ＨＰが\n残り少ない　状態です！",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_common_0011_0053",
+    "original": "[0100,0000]さんの\n[0102,0002]の　ＰＰが\n残り少ない　状態です！",
+    "translation": "[0100,0000]さんの\n[0102,0002]の　ＰＰが\n残り少ない　状態です！",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_common_0011_0054",
+    "original": "[0100,0000]さんの\n[0102,0002]が\nひんしの　状態です！",
+    "translation": "[0100,0000]さんの\n[0102,0002]が\nひんしの　状態です！",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_common_0011_0055",
+    "original": "[0100,0000]さんの\n[0102,0002]が\n状態異常です！",
+    "translation": "[0100,0000]さんの\n[0102,0002]が\n状態異常です！",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_common_0011_0056",
+    "original": "[0100,0000]さんが\n[0109,0001]を\n使っています",
+    "translation": "[0100,0000]さんが\n[0109,0001]を\n使っています",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_common_0011_0057",
+    "original": "[0100,0000]さんが\n[0107,0001]を\n使っています",
+    "translation": "[0100,0000]さんが\n[0107,0001]を\n使っています",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_common_0011_0058",
+    "original": "[0100,0000]さんは\nタマゴを　受け取りました",
+    "translation": "[0100,0000]さんは\nタマゴを　受け取りました",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_common_0011_0059",
+    "original": "[0100,0000]さんの　タマゴから\n[0101,0001]が　うまれました！",
+    "translation": "[0100,0000]さんの　タマゴから\n[0101,0001]が　うまれました！",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_common_0011_0060",
+    "original": "[0100,0000]さんは\n買い物中です",
+    "translation": "[0100,0000]さんは\n買い物中です",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_common_0011_0061",
+    "original": "[0100,0000]さんは\nバトルサブウェイに\n挑戦中です",
+    "translation": "[0100,0000]さんは\nバトルサブウェイに\n挑戦中です",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_common_0011_0062",
+    "original": "[0100,0000]さんは\nバトルサブウェイで\n[0200,0001]連勝中です！",
+    "translation": "[0100,0000]さんは\nバトルサブウェイで\n[0200,0001]連勝中です！",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_common_0011_0063",
+    "original": "[0100,0000]さんは\nバトルサブウェイで\nトロフィーを　手に入れました！",
+    "translation": "[0100,0000]さんは\nバトルサブウェイで\nトロフィーを　手に入れました！",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_common_0011_0064",
+    "original": "[0100,0000]さんは\nトライアルハウスに\n挑戦しました",
+    "translation": "[0100,0000]さんは\nトライアルハウスに\n挑戦しました",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_common_0011_0065",
+    "original": "[0100,0000]さんは\nトライアルハウスで\n[013D,0001]に　認定されました！",
+    "translation": "[0100,0000]さんは\nトライアルハウスで\n[013D,0001]に　認定されました！",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_common_0011_0066",
+    "original": "[0100,0000]さんは\n観覧車に　乗りました",
+    "translation": "[0100,0000]さんは\n観覧車に　乗りました",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_common_0011_0067",
+    "original": "[0100,0000]さんは\nポケシフターに　入りました",
+    "translation": "[0100,0000]さんは\nポケシフターに　入りました",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_common_0011_0068",
+    "original": "[0100,0000]さんの\n[0102,0002]は　ミュージカルに\n挑戦中です",
+    "translation": "[0100,0000]さんの\n[0102,0002]は　ミュージカルに\n挑戦中です",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_common_0011_0069",
+    "original": "[0100,0000]さんは　受け取った\n[0110,0001]を\n使いました！",
+    "translation": "[0100,0000]さんは　受け取った\n[0110,0001]を\n使いました！",
+    "index": 69
+  },
+  {
+    "key": "B2W2_messages_common_0011_0070",
+    "original": "[0100,0000]さんが\n『[011C,0001]』と\n発言しました",
+    "translation": "[0100,0000]さんが\n『[011C,0001]』と\n発言しました",
+    "index": 70
+  },
+  {
+    "key": "B2W2_messages_common_0011_0071",
+    "original": "アクションIDと並びを同一にするための\nダミーメッセージです",
+    "translation": "アクションIDと並びを同一にするための\nダミーメッセージです",
+    "index": 71
+  },
+  {
+    "key": "B2W2_messages_common_0011_0072",
+    "original": "[0100,0000]さんは\n[013F,0001]\nを　ポケウッドで　撮影中です",
+    "translation": "[0100,0000]さんは\n[013F,0001]\nを　ポケウッドで　撮影中です",
+    "index": 72
+  },
+  {
+    "key": "B2W2_messages_common_0011_0073",
+    "original": "[0100,0000]さんは\n[013F,0001]\nを　ポケウッドで　観賞中です",
+    "translation": "[0100,0000]さんは\n[013F,0001]\nを　ポケウッドで　観賞中です",
+    "index": 73
+  },
+  {
+    "key": "B2W2_messages_common_0011_0074",
+    "original": "[0100,0000]さんは\n[013B,0001]に\n挑戦中です",
+    "translation": "[0100,0000]さんは\n[013B,0001]に\n挑戦中です",
+    "index": 74
+  },
+  {
+    "key": "B2W2_messages_common_0011_0075",
+    "original": "[0100,0000]さんは\n[013B,0001]で\n[0200,0002]回戦を　突破しました",
+    "translation": "[0100,0000]さんは\n[013B,0001]で\n[0200,0002]回戦を　突破しました",
+    "index": 75
+  },
+  {
+    "key": "B2W2_messages_common_0011_0076",
+    "original": "[0100,0000]さんは\n[013B,0001]で\n[0200,0002]回戦で　敗退しました",
+    "translation": "[0100,0000]さんは\n[013B,0001]で\n[0200,0002]回戦で　敗退しました",
+    "index": 76
+  },
+  {
+    "key": "B2W2_messages_common_0011_0077",
+    "original": "[0100,0000]さんは\n[013B,0001]で\n優勝しました！",
+    "translation": "[0100,0000]さんは\n[013B,0001]で\n優勝しました！",
+    "index": 77
+  },
+  {
+    "key": "B2W2_messages_common_0011_0078",
+    "original": "[0100,0000]さんは\nジョインアベニューで\n買い物を　しています",
+    "translation": "[0100,0000]さんは\nジョインアベニューで\n買い物を　しています",
+    "index": 78
+  },
+  {
+    "key": "B2W2_messages_common_0011_0079",
+    "original": "[0100,0000]さんは\n[0105,0001]の　エリア[0201,0002]に\n挑戦中です",
+    "translation": "[0100,0000]さんは\n[0105,0001]の　エリア[0201,0002]に\n挑戦中です",
+    "index": 79
+  },
+  {
+    "key": "B2W2_messages_common_0011_0080",
+    "original": "[0100,0000]さんは\n[0105,0001]の　エリア[0201,0002]を\nクリアしました！",
+    "translation": "[0100,0000]さんは\n[0105,0001]の　エリア[0201,0002]を\nクリアしました！",
+    "index": 80
+  }
+]

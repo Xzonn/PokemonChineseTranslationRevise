@@ -1,0 +1,122 @@
+[
+  {
+    "key": "B2W2_messages_common_0007_0000",
+    "original": "バトルたいかい　へ\nようこそ！",
+    "translation": "欢迎来到对战大赛！",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0007_0001",
+    "original": "バトルたいかいには\nＷｉ－Ｆｉコネクションで\\r\n\nおこなわれる　Ｗｉ－Ｆｉたいかいと\\f\n\nイベントかいじょうで　おこなわれる\nライブたいかいが　あります\\f\n\nさんかする　ポケモンは\nバトルボックスに　とうろく　している\\r\n\nポケモンです\\f\n\nいちど　たいかいに　とうろく　すると\nたいかい　さんかちゅうは\\r\n\nバトルボックスを\\r\n\nへんこう　できなくなるので\\r\n\nちゅうい　してください\\f\n\nたいかいに　さんかすると\nデジタルせんしゅしょう　に\\r\n\nデータが　とうろく　されるので\\r\n\nかくにん　してみてください\\f\n",
+    "translation": "对战大赛内有\n通过Ｗｉ－Ｆｉ连接\\r\n\n举行的Ｗｉ－Ｆｉ大赛，\\f\n\n和在活动会场举行的\n现场大赛。\\f\n\n参加比赛的宝可梦都必须\n登录在对战盒中。\\f\n\n登录进大赛后，\n在大赛参加期间，\\r\n\n无法变更对战盒，敬请注意。\\f\n\n参加大赛后，数据会登录在\n数字选手证上，\\r\n\n请注意查看。\\f\n",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0007_0002",
+    "original": "Ｗｉ－Ｆｉたいかい　へ",
+    "translation": "前往Ｗｉ－Ｆｉ大赛",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0007_0003",
+    "original": "ライブたいかい　へ",
+    "translation": "前往现场大赛",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0007_0004",
+    "original": "デジタルせんしゅしょうを　みる",
+    "translation": "查看数字选手证",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0007_0005",
+    "original": "せつめいを　きく",
+    "translation": "听说明",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0007_0006",
+    "original": "やめる",
+    "translation": "退出",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0007_0007",
+    "original": "さんかする",
+    "translation": "参加",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0007_0008",
+    "original": "Ｗｉ－Ｆｉたいかいは\nおてもとの　パソコンで\\r\n\nポケモングローバルリンクの\\r\n\nホームページに　アクセスし\\f\n\nとうろく　することで\nたいかいに　さんか　できます\\f\n\nhttp://www.pokemon-gl.com/\\f\n\nたいかいのルールや　かいさいきかんは\nポケモングローバルリンク\\r\n\nホームページで　かくにんしてください\\f\n\nまた　Ｗｉ－Ｆｉたいかいや\nランダムマッチの　さんかちゅうに\\f\n\nほんたいの　でんげんが　きれると\n１じかん　たいかいや\\r\n\nランダムマッチで　たいせんが\\r\n\nできなくなります\\r\n\nごちゅうい　ください\\f\n",
+    "translation": "参加Ｗｉ－Ｆｉ大赛时，\n请先用电脑访问\\r\n\n宝可梦全球连接的\\r\n\n主页，\\f\n\n完成报名后，\n即可参加大赛。\\f\n\nhttp://www.pokemon-gl.com/\\f\n\n大赛的规则和举办时间\n请在宝可梦全球连接\\r\n\n主页上确认。\\f\n\n另外，参加Ｗｉ－Ｆｉ大赛\n或随机匹配期间，\\f\n\n如果主机电源中断，\n则会在１小时内\\r\n\n无法在大赛或随机匹配中\\r\n\n进行对战。\\r\n\n敬请注意。\\f\n",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0007_0009",
+    "original": "Ｗｉ－Ｆｉたいかいに\nさんか　しますか？",
+    "translation": "要参加Ｗｉ－Ｆｉ大赛吗？",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0007_0010",
+    "original": "たいかいへ　さんかするのを\nやめますか？",
+    "translation": "要放弃参加\n大赛吗？",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0007_0011",
+    "original": "はい",
+    "translation": "是",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0007_0012",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0007_0013",
+    "original": "さんかを　かいじょする",
+    "translation": "取消参赛",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0007_0014",
+    "original": "ライブたいかいに\nさんか　しますか？",
+    "translation": "要参加现场大赛吗？",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0007_0015",
+    "original": "ライブたいかいの\nかいさいじょうほうに　ついては\\r\n\nポケットモンスターオフィシャルサイトで\\r\n\nかくにん　することが　できます\\f\n\nhttp://www.pokemon.co.jp/\\f\n\nたいかいのルールや　かいさいきかんは\nポケットモンスターオフィシャルサイト\\r\n\nホームページで　かくにんしてください\\f\n",
+    "translation": "你可以在宝可梦官方网站上\n查看与现场大赛相关的\\r\n\n召开信息。\\f\n\nhttp://www.pokemon.co.jp/\\f\n\n大赛的规则和召开时间\n可以在宝可梦官方网站的主页上\\r\n\n进行查询。\\f\n",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0007_0016",
+    "original": "Ｗｉ－Ｆｉたいかい　または\nランダムマッチの　さんかちゅうに\\r\n\nほんたいの　でんげんが　きれたため\\f\n\n１じかん\nたいかいや　ランダムマッチで\\r\n\nたいせんが　できなくなります\\f\n\nじかんが　たちましたら\nおこしください\\f\n",
+    "translation": "由于在Ｗｉ－Ｆｉ大赛或\n随机匹配期间，\\r\n\n主机电源中断，\\f\n\n１小时内将无法在\n大赛或随机匹配中\\r\n\n进行对战。\\f\n\n请在１小时后\n再次前来。\\f\n",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0007_0017",
+    "original": "レポートに　かきこんでいます\nでんげんを　きらないでください",
+    "translation": "正在写入记录……\n请勿切断电源。",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0007_0018",
+    "original": "たいせんの　せいかを　たたえて\nバトルポイントを　しんてい　いたします\\f\n",
+    "translation": "为表彰您对战的成果，\n特此献上对战点数。\\f\n",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0007_0019",
+    "original": "[0100,0000]は　バトルポイントを\n[0201,0001]ＢＰ　てにいれた！\\f\n",
+    "translation": "[0100,0000]获得了\n[0201,0001]ＢＰ的对战点数！\\f\n",
+    "index": 19
+  }
+]

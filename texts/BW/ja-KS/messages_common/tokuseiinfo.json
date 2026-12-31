@@ -1,0 +1,992 @@
+[
+  {
+    "key": "BW_messages_common_0183_0000",
+    "original": "―\n―",
+    "translation": "―\n―",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0183_0001",
+    "original": "臭くて　相手が\nひるむ　ことがある。",
+    "translation": "臭くて　相手が\nひるむ　ことがある。",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0183_0002",
+    "original": "戦闘に　でると\n雨を　降らす。",
+    "translation": "戦闘に　でると\n雨を　降らす。",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0183_0003",
+    "original": "ちょっとずつ\n素早く　なっていく。",
+    "translation": "ちょっとずつ\n素早く　なっていく。",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0183_0004",
+    "original": "相手の　攻撃が\n急所に　当たらない。",
+    "translation": "相手の　攻撃が\n急所に　当たらない。",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0183_0005",
+    "original": "一撃で　倒されない。\n",
+    "translation": "一撃で　倒されない。\n",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0183_0006",
+    "original": "だれも　爆発が\nできなくなる。",
+    "translation": "だれも　爆発が\nできなくなる。",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0183_0007",
+    "original": "まひ状態に\nならない。",
+    "translation": "まひ状態に\nならない。",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0183_0008",
+    "original": "砂あらしで\n回避率が　あがる。",
+    "translation": "砂あらしで\n回避率が　あがる。",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0183_0009",
+    "original": "触った　相手を\nまひさせる　ことがある。",
+    "translation": "触った　相手を\nまひさせる　ことがある。",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0183_0010",
+    "original": "でんきを　受けると\n回復する。",
+    "translation": "でんきを　受けると\n回復する。",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0183_0011",
+    "original": "みずを　受けると\n回復する。",
+    "translation": "みずを　受けると\n回復する。",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0183_0012",
+    "original": "メロメロ　状態に\nならない。",
+    "translation": "メロメロ　状態に\nならない。",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0183_0013",
+    "original": "天気の　影響が\nなくなる。",
+    "translation": "天気の　影響が\nなくなる。",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0183_0014",
+    "original": "技の　命中率が\nあがる。",
+    "translation": "技の　命中率が\nあがる。",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0183_0015",
+    "original": "ねむり状態に\nならない。",
+    "translation": "ねむり状態に\nならない。",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0183_0016",
+    "original": "受けた　技の　タイプに\n変化する。",
+    "translation": "受けた　技の　タイプに\n変化する。",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0183_0017",
+    "original": "どく状態に\nならない。",
+    "translation": "どく状態に\nならない。",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0183_0018",
+    "original": "ほのおを　受けると\nほのお技が　強くなる。",
+    "translation": "ほのおを　受けると\nほのお技が　強くなる。",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0183_0019",
+    "original": "技の　追加効果を\n受けない。",
+    "translation": "技の　追加効果を\n受けない。",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0183_0020",
+    "original": "混乱状態に\nならない。",
+    "translation": "混乱状態に\nならない。",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0183_0021",
+    "original": "入れ替えさせる　技や\n道具が　効かない。",
+    "translation": "入れ替えさせる　技や\n道具が　効かない。",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0183_0022",
+    "original": "相手の　攻撃を\nさげる。",
+    "translation": "相手の　攻撃を\nさげる。",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0183_0023",
+    "original": "相手の　影をふみ\n逃げられなくする。",
+    "translation": "相手の　影をふみ\n逃げられなくする。",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0183_0024",
+    "original": "触れた　相手を\nキズつける。",
+    "translation": "触れた　相手を\nキズつける。",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_common_0183_0025",
+    "original": "効果バツグン　しか\n当たらない。",
+    "translation": "効果バツグン　しか\n当たらない。",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_common_0183_0026",
+    "original": "じめんタイプの　技を\n受けない。",
+    "translation": "じめんタイプの　技を\n受けない。",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_common_0183_0027",
+    "original": "触れると　どく　まひ\nねむりに　することがある。",
+    "translation": "触れると　どく　まひ\nねむりに　することがある。",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_common_0183_0028",
+    "original": "どく　まひ　やけどを\n相手に　うつす。",
+    "translation": "どく　まひ　やけどを\n相手に　うつす。",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_common_0183_0029",
+    "original": "相手に　能力を\nさげられない。",
+    "translation": "相手に　能力を\nさげられない。",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_common_0183_0030",
+    "original": "状態異常が\nひっこむと　治る。",
+    "translation": "状態異常が\nひっこむと　治る。",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_common_0183_0031",
+    "original": "でんきを　呼び込んで\n特攻を　あげる。",
+    "translation": "でんきを　呼び込んで\n特攻を　あげる。",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_common_0183_0032",
+    "original": "技の　追加効果が\nでやすい。",
+    "translation": "技の　追加効果が\nでやすい。",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_common_0183_0033",
+    "original": "雨のとき　素早さが\nあがる。",
+    "translation": "雨のとき　素早さが\nあがる。",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_common_0183_0034",
+    "original": "晴れのとき　素早さが\nあがる。",
+    "translation": "晴れのとき　素早さが\nあがる。",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_common_0183_0035",
+    "original": "野生の　ポケモンに\n遭遇しやすくなる。",
+    "translation": "野生の　ポケモンに\n遭遇しやすくなる。",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_common_0183_0036",
+    "original": "相手と　同じ\n特性に　なる。",
+    "translation": "相手と　同じ\n特性に　なる。",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_common_0183_0037",
+    "original": "物理攻撃の\n威力が　あがる。",
+    "translation": "物理攻撃の\n威力が　あがる。",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_common_0183_0038",
+    "original": "触れた　相手に　毒を\nおわせる　ことがある。",
+    "translation": "触れた　相手に　毒を\nおわせる　ことがある。",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_common_0183_0039",
+    "original": "ひるまない。\n",
+    "translation": "ひるまない。\n",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_common_0183_0040",
+    "original": "こおり状態に\nならない。",
+    "translation": "こおり状態に\nならない。",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_common_0183_0041",
+    "original": "やけど状態に\nならない。",
+    "translation": "やけど状態に\nならない。",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_common_0183_0042",
+    "original": "はがねの　ポケモンを\n逃げられなくする。",
+    "translation": "はがねの　ポケモンを\n逃げられなくする。",
+    "index": 42
+  },
+  {
+    "key": "BW_messages_common_0183_0043",
+    "original": "音の　技を\n受けない。",
+    "translation": "音の　技を\n受けない。",
+    "index": 43
+  },
+  {
+    "key": "BW_messages_common_0183_0044",
+    "original": "雨のとき　少しずつ\nＨＰを　回復する。",
+    "translation": "雨のとき　少しずつ\nＨＰを　回復する。",
+    "index": 44
+  },
+  {
+    "key": "BW_messages_common_0183_0045",
+    "original": "戦闘で　砂あらしを\nおこす。",
+    "translation": "戦闘で　砂あらしを\nおこす。",
+    "index": 45
+  },
+  {
+    "key": "BW_messages_common_0183_0046",
+    "original": "相手の　使う　技の\nＰＰを　多く　減らす。",
+    "translation": "相手の　使う　技の\nＰＰを　多く　減らす。",
+    "index": 46
+  },
+  {
+    "key": "BW_messages_common_0183_0047",
+    "original": "ほのおと　こおりタイプの\n技に　強い。",
+    "translation": "ほのおと　こおりタイプの\n技に　強い。",
+    "index": 47
+  },
+  {
+    "key": "BW_messages_common_0183_0048",
+    "original": "起きるのが　早くなる。\n",
+    "translation": "起きるのが　早くなる。\n",
+    "index": 48
+  },
+  {
+    "key": "BW_messages_common_0183_0049",
+    "original": "触れた　相手を　やけど\nさせることがある。",
+    "translation": "触れた　相手を　やけど\nさせることがある。",
+    "index": 49
+  },
+  {
+    "key": "BW_messages_common_0183_0050",
+    "original": "野生の　ポケモンから\n必ず　逃げられる。",
+    "translation": "野生の　ポケモンから\n必ず　逃げられる。",
+    "index": 50
+  },
+  {
+    "key": "BW_messages_common_0183_0051",
+    "original": "命中率を\nさげられない。",
+    "translation": "命中率を\nさげられない。",
+    "index": 51
+  },
+  {
+    "key": "BW_messages_common_0183_0052",
+    "original": "相手に　攻撃を\nさげられない。",
+    "translation": "相手に　攻撃を\nさげられない。",
+    "index": 52
+  },
+  {
+    "key": "BW_messages_common_0183_0053",
+    "original": "道具を　拾ってくる\nことが　ある。",
+    "translation": "道具を　拾ってくる\nことが　ある。",
+    "index": 53
+  },
+  {
+    "key": "BW_messages_common_0183_0054",
+    "original": "攻撃が　連続で\nだせない。",
+    "translation": "攻撃が　連続で\nだせない。",
+    "index": 54
+  },
+  {
+    "key": "BW_messages_common_0183_0055",
+    "original": "攻撃は　たかいが\nはずれやすい。",
+    "translation": "攻撃は　たかいが\nはずれやすい。",
+    "index": 55
+  },
+  {
+    "key": "BW_messages_common_0183_0056",
+    "original": "触れると　メロメロに\nすることがある。",
+    "translation": "触れると　メロメロに\nすることがある。",
+    "index": 56
+  },
+  {
+    "key": "BW_messages_common_0183_0057",
+    "original": "プラスかマイナスがいると\n特攻が　あがる。",
+    "translation": "プラスかマイナスがいると\n特攻が　あがる。",
+    "index": 57
+  },
+  {
+    "key": "BW_messages_common_0183_0058",
+    "original": "プラスかマイナスがいると\n特攻が　あがる。",
+    "translation": "プラスかマイナスがいると\n特攻が　あがる。",
+    "index": 58
+  },
+  {
+    "key": "BW_messages_common_0183_0059",
+    "original": "天気で　ポワルンが\n変化する。",
+    "translation": "天気で　ポワルンが\n変化する。",
+    "index": 59
+  },
+  {
+    "key": "BW_messages_common_0183_0060",
+    "original": "ねんちゃくして\n道具を　守る。",
+    "translation": "ねんちゃくして\n道具を　守る。",
+    "index": 60
+  },
+  {
+    "key": "BW_messages_common_0183_0061",
+    "original": "状態異常を\n治すことが　ある。",
+    "translation": "状態異常を\n治すことが　ある。",
+    "index": 61
+  },
+  {
+    "key": "BW_messages_common_0183_0062",
+    "original": "状態異常で\n攻撃が　あがる。",
+    "translation": "状態異常で\n攻撃が　あがる。",
+    "index": 62
+  },
+  {
+    "key": "BW_messages_common_0183_0063",
+    "original": "状態異常で\n防御が　あがる。",
+    "translation": "状態異常で\n防御が　あがる。",
+    "index": 63
+  },
+  {
+    "key": "BW_messages_common_0183_0064",
+    "original": "吸いとった　相手の\nＨＰを　減らす。",
+    "translation": "吸いとった　相手の\nＨＰを　減らす。",
+    "index": 64
+  },
+  {
+    "key": "BW_messages_common_0183_0065",
+    "original": "ピンチのとき　くさの\n威力が　あがる。",
+    "translation": "ピンチのとき　くさの\n威力が　あがる。",
+    "index": 65
+  },
+  {
+    "key": "BW_messages_common_0183_0066",
+    "original": "ピンチのとき　ほのおの\n威力が　あがる。",
+    "translation": "ピンチのとき　ほのおの\n威力が　あがる。",
+    "index": 66
+  },
+  {
+    "key": "BW_messages_common_0183_0067",
+    "original": "ピンチのとき　みずの\n威力が　あがる。",
+    "translation": "ピンチのとき　みずの\n威力が　あがる。",
+    "index": 67
+  },
+  {
+    "key": "BW_messages_common_0183_0068",
+    "original": "ピンチのとき　むしの\n威力が　あがる。",
+    "translation": "ピンチのとき　むしの\n威力が　あがる。",
+    "index": 68
+  },
+  {
+    "key": "BW_messages_common_0183_0069",
+    "original": "ぶつかっても\n反動を　受けない。",
+    "translation": "ぶつかっても\n反動を　受けない。",
+    "index": 69
+  },
+  {
+    "key": "BW_messages_common_0183_0070",
+    "original": "戦闘に　でると\n日差しが　強くなる。",
+    "translation": "戦闘に　でると\n日差しが　強くなる。",
+    "index": 70
+  },
+  {
+    "key": "BW_messages_common_0183_0071",
+    "original": "戦闘で　相手を\n逃げられなくする。",
+    "translation": "戦闘で　相手を\n逃げられなくする。",
+    "index": 71
+  },
+  {
+    "key": "BW_messages_common_0183_0072",
+    "original": "ねむり状態に\nならない。",
+    "translation": "ねむり状態に\nならない。",
+    "index": 72
+  },
+  {
+    "key": "BW_messages_common_0183_0073",
+    "original": "相手に　能力を\nさげられない。",
+    "translation": "相手に　能力を\nさげられない。",
+    "index": 73
+  },
+  {
+    "key": "BW_messages_common_0183_0074",
+    "original": "物理攻撃の\n威力が　あがる。",
+    "translation": "物理攻撃の\n威力が　あがる。",
+    "index": 74
+  },
+  {
+    "key": "BW_messages_common_0183_0075",
+    "original": "相手の　攻撃が\n急所に　当たらない。",
+    "translation": "相手の　攻撃が\n急所に　当たらない。",
+    "index": 75
+  },
+  {
+    "key": "BW_messages_common_0183_0076",
+    "original": "天気の　影響が\nなくなる。",
+    "translation": "天気の　影響が\nなくなる。",
+    "index": 76
+  },
+  {
+    "key": "BW_messages_common_0183_0077",
+    "original": "混乱していると\n回避しやすくなる。",
+    "translation": "混乱していると\n回避しやすくなる。",
+    "index": 77
+  },
+  {
+    "key": "BW_messages_common_0183_0078",
+    "original": "でんきを　受けると\n素早さが　あがる。",
+    "translation": "でんきを　受けると\n素早さが　あがる。",
+    "index": 78
+  },
+  {
+    "key": "BW_messages_common_0183_0079",
+    "original": "相手と　性別が\n同じだと　強くなる。",
+    "translation": "相手と　性別が\n同じだと　強くなる。",
+    "index": 79
+  },
+  {
+    "key": "BW_messages_common_0183_0080",
+    "original": "ひるむ　たびに\n素早さが　あがる。",
+    "translation": "ひるむ　たびに\n素早さが　あがる。",
+    "index": 80
+  },
+  {
+    "key": "BW_messages_common_0183_0081",
+    "original": "天気が　あられのとき　\n回避率が　あがる。",
+    "translation": "天気が　あられのとき　\n回避率が　あがる。",
+    "index": 81
+  },
+  {
+    "key": "BW_messages_common_0183_0082",
+    "original": "きのみを　いつもより\n早く　使う。",
+    "translation": "きのみを　いつもより\n早く　使う。",
+    "index": 82
+  },
+  {
+    "key": "BW_messages_common_0183_0083",
+    "original": "急所に　受けると\n攻撃が　あがる。",
+    "translation": "急所に　受けると\n攻撃が　あがる。",
+    "index": 83
+  },
+  {
+    "key": "BW_messages_common_0183_0084",
+    "original": "道具が　なくなると\n素早さが　あがる。",
+    "translation": "道具が　なくなると\n素早さが　あがる。",
+    "index": 84
+  },
+  {
+    "key": "BW_messages_common_0183_0085",
+    "original": "ほのお　技の\n威力を　弱める。",
+    "translation": "ほのお　技の\n威力を　弱める。",
+    "index": 85
+  },
+  {
+    "key": "BW_messages_common_0183_0086",
+    "original": "能力　変化が\nいつもより　はげしい。",
+    "translation": "能力　変化が\nいつもより　はげしい。",
+    "index": 86
+  },
+  {
+    "key": "BW_messages_common_0183_0087",
+    "original": "あついと　ＨＰが　減る。\nみずで　ＨＰを　回復。",
+    "translation": "あついと　ＨＰが　減る。\nみずで　ＨＰを　回復。",
+    "index": 87
+  },
+  {
+    "key": "BW_messages_common_0183_0088",
+    "original": "相手の　能力を　みて\n強さを　変える。",
+    "translation": "相手の　能力を　みて\n強さを　変える。",
+    "index": 88
+  },
+  {
+    "key": "BW_messages_common_0183_0089",
+    "original": "パンチを　使う　技の\n威力が　あがる。",
+    "translation": "パンチを　使う　技の\n威力が　あがる。",
+    "index": 89
+  },
+  {
+    "key": "BW_messages_common_0183_0090",
+    "original": "どく状態に　なると\nＨＰを　回復する。",
+    "translation": "どく状態に　なると\nＨＰを　回復する。",
+    "index": 90
+  },
+  {
+    "key": "BW_messages_common_0183_0091",
+    "original": "タイプが　同じ　技の\n威力が　あがる。",
+    "translation": "タイプが　同じ　技の\n威力が　あがる。",
+    "index": 91
+  },
+  {
+    "key": "BW_messages_common_0183_0092",
+    "original": "連続技を\nたくさん　だせる。",
+    "translation": "連続技を\nたくさん　だせる。",
+    "index": 92
+  },
+  {
+    "key": "BW_messages_common_0183_0093",
+    "original": "状態異常が\n雨の　とき　治る。",
+    "translation": "状態異常が\n雨の　とき　治る。",
+    "index": 93
+  },
+  {
+    "key": "BW_messages_common_0183_0094",
+    "original": "晴れると　ＨＰが　減るが\n特攻が　あがる。",
+    "translation": "晴れると　ＨＰが　減るが\n特攻が　あがる。",
+    "index": 94
+  },
+  {
+    "key": "BW_messages_common_0183_0095",
+    "original": "状態異常で\n素早さが　あがる。",
+    "translation": "状態異常で\n素早さが　あがる。",
+    "index": 95
+  },
+  {
+    "key": "BW_messages_common_0183_0096",
+    "original": "だした技が　すべて\nノーマルタイプに　なる。",
+    "translation": "だした技が　すべて\nノーマルタイプに　なる。",
+    "index": 96
+  },
+  {
+    "key": "BW_messages_common_0183_0097",
+    "original": "急所に　当てたとき\n威力が　あがる。",
+    "translation": "急所に　当てたとき\n威力が　あがる。",
+    "index": 97
+  },
+  {
+    "key": "BW_messages_common_0183_0098",
+    "original": "攻撃　以外では\nダメージを　受けない。",
+    "translation": "攻撃　以外では\nダメージを　受けない。",
+    "index": 98
+  },
+  {
+    "key": "BW_messages_common_0183_0099",
+    "original": "お互いの　技が\n必ず　当たる。",
+    "translation": "お互いの　技が\n必ず　当たる。",
+    "index": 99
+  },
+  {
+    "key": "BW_messages_common_0183_0100",
+    "original": "相手より　素早くても\n行動が　遅くなる。",
+    "translation": "相手より　素早くても\n行動が　遅くなる。",
+    "index": 100
+  },
+  {
+    "key": "BW_messages_common_0183_0101",
+    "original": "弱い　技の\n威力が　あがる。",
+    "translation": "弱い　技の\n威力が　あがる。",
+    "index": 101
+  },
+  {
+    "key": "BW_messages_common_0183_0102",
+    "original": "晴れのとき\n状態異常に　ならない。",
+    "translation": "晴れのとき\n状態異常に　ならない。",
+    "index": 102
+  },
+  {
+    "key": "BW_messages_common_0183_0103",
+    "original": "持っている　道具を\n使うことが　できない。",
+    "translation": "持っている　道具を\n使うことが　できない。",
+    "index": 103
+  },
+  {
+    "key": "BW_messages_common_0183_0104",
+    "original": "特性に　関係なく\n相手に　技を　だせる。",
+    "translation": "特性に　関係なく\n相手に　技を　だせる。",
+    "index": 104
+  },
+  {
+    "key": "BW_messages_common_0183_0105",
+    "original": "相手の　急所に\n攻撃が　当たりやすい。",
+    "translation": "相手の　急所に\n攻撃が　当たりやすい。",
+    "index": 105
+  },
+  {
+    "key": "BW_messages_common_0183_0106",
+    "original": "ひんしの　ときに　触れた\n相手に　ダメージ。",
+    "translation": "ひんしの　ときに　触れた\n相手に　ダメージ。",
+    "index": 106
+  },
+  {
+    "key": "BW_messages_common_0183_0107",
+    "original": "相手の　持つ　危険な\n技を　察知する。",
+    "translation": "相手の　持つ　危険な\n技を　察知する。",
+    "index": 107
+  },
+  {
+    "key": "BW_messages_common_0183_0108",
+    "original": "相手の　持つ　技を\n読み取ることが　できる。",
+    "translation": "相手の　持つ　技を\n読み取ることが　できる。",
+    "index": 108
+  },
+  {
+    "key": "BW_messages_common_0183_0109",
+    "original": "相手の　能力の\n変化を　無視する。",
+    "translation": "相手の　能力の\n変化を　無視する。",
+    "index": 109
+  },
+  {
+    "key": "BW_messages_common_0183_0110",
+    "original": "効果いまひとつ　のとき\n技を　強める。",
+    "translation": "効果いまひとつ　のとき\n技を　強める。",
+    "index": 110
+  },
+  {
+    "key": "BW_messages_common_0183_0111",
+    "original": "効果バツグン　のとき\n威力を　弱める。",
+    "translation": "効果バツグン　のとき\n威力を　弱める。",
+    "index": 111
+  },
+  {
+    "key": "BW_messages_common_0183_0112",
+    "original": "攻撃と　素早さが\nしばらく　半分になる。",
+    "translation": "攻撃と　素早さが\nしばらく　半分になる。",
+    "index": 112
+  },
+  {
+    "key": "BW_messages_common_0183_0113",
+    "original": "ゴーストタイプに\nノーマル技が　当たる。",
+    "translation": "ゴーストタイプに\nノーマル技が　当たる。",
+    "index": 113
+  },
+  {
+    "key": "BW_messages_common_0183_0114",
+    "original": "みずを　呼び込んで\n特攻を　あげる。",
+    "translation": "みずを　呼び込んで\n特攻を　あげる。",
+    "index": 114
+  },
+  {
+    "key": "BW_messages_common_0183_0115",
+    "original": "あられのとき　ＨＰを\n少しずつ　回復。",
+    "translation": "あられのとき　ＨＰを\n少しずつ　回復。",
+    "index": 115
+  },
+  {
+    "key": "BW_messages_common_0183_0116",
+    "original": "効果バツグン　のとき\n威力を　弱める。",
+    "translation": "効果バツグン　のとき\n威力を　弱める。",
+    "index": 116
+  },
+  {
+    "key": "BW_messages_common_0183_0117",
+    "original": "戦闘に　でると\nあられを　降らす。",
+    "translation": "戦闘に　でると\nあられを　降らす。",
+    "index": 117
+  },
+  {
+    "key": "BW_messages_common_0183_0118",
+    "original": "あまいミツを　集めて\nくることが　ある。",
+    "translation": "あまいミツを　集めて\nくることが　ある。",
+    "index": 118
+  },
+  {
+    "key": "BW_messages_common_0183_0119",
+    "original": "相手の　持ち物を\n知ることが　できる。",
+    "translation": "相手の　持ち物を\n知ることが　できる。",
+    "index": 119
+  },
+  {
+    "key": "BW_messages_common_0183_0120",
+    "original": "反動で　ダメージを\n受ける技が　強くなる。",
+    "translation": "反動で　ダメージを\n受ける技が　強くなる。",
+    "index": 120
+  },
+  {
+    "key": "BW_messages_common_0183_0121",
+    "original": "持っている　プレートで\nタイプが　変わる。",
+    "translation": "持っている　プレートで\nタイプが　変わる。",
+    "index": 121
+  },
+  {
+    "key": "BW_messages_common_0183_0122",
+    "original": "晴れのとき　自分と\n味方が　強くなる。",
+    "translation": "晴れのとき　自分と\n味方が　強くなる。",
+    "index": 122
+  },
+  {
+    "key": "BW_messages_common_0183_0123",
+    "original": "ねむっている　相手の\nＨＰを　減らす。",
+    "translation": "ねむっている　相手の\nＨＰを　減らす。",
+    "index": 123
+  },
+  {
+    "key": "BW_messages_common_0183_0124",
+    "original": "触られた　相手から\n道具を　盗む。",
+    "translation": "触られた　相手から\n道具を　盗む。",
+    "index": 124
+  },
+  {
+    "key": "BW_messages_common_0183_0125",
+    "original": "力が　強くなるが\n追加効果が　なくなる。",
+    "translation": "力が　強くなるが\n追加効果が　なくなる。",
+    "index": 125
+  },
+  {
+    "key": "BW_messages_common_0183_0126",
+    "original": "能力の　変化が\n逆転する。",
+    "translation": "能力の　変化が\n逆転する。",
+    "index": 126
+  },
+  {
+    "key": "BW_messages_common_0183_0127",
+    "original": "相手を　緊張させ\nきのみを　食べさせない。",
+    "translation": "相手を　緊張させ\nきのみを　食べさせない。",
+    "index": 127
+  },
+  {
+    "key": "BW_messages_common_0183_0128",
+    "original": "能力が　さがると\n攻撃が　あがる。",
+    "translation": "能力が　さがると\n攻撃が　あがる。",
+    "index": 128
+  },
+  {
+    "key": "BW_messages_common_0183_0129",
+    "original": "ＨＰが　半分になると\n能力が　さがる。",
+    "translation": "ＨＰが　半分になると\n能力が　さがる。",
+    "index": 129
+  },
+  {
+    "key": "BW_messages_common_0183_0130",
+    "original": "攻撃されると　たまに\nかなしばりにする。",
+    "translation": "攻撃されると　たまに\nかなしばりにする。",
+    "index": 130
+  },
+  {
+    "key": "BW_messages_common_0183_0131",
+    "original": "味方の　状態異常を\nたまに　治す。",
+    "translation": "味方の　状態異常を\nたまに　治す。",
+    "index": 131
+  },
+  {
+    "key": "BW_messages_common_0183_0132",
+    "original": "味方の　ダメージを\n減らすことができる。",
+    "translation": "味方の　ダメージを\n減らすことができる。",
+    "index": 132
+  },
+  {
+    "key": "BW_messages_common_0183_0133",
+    "original": "物理技で　防御がさがり\n素早さが　あがる。",
+    "translation": "物理技で　防御がさがり\n素早さが　あがる。",
+    "index": 133
+  },
+  {
+    "key": "BW_messages_common_0183_0134",
+    "original": "自分の　重さが\n２倍に　なる。",
+    "translation": "自分の　重さが\n２倍に　なる。",
+    "index": 134
+  },
+  {
+    "key": "BW_messages_common_0183_0135",
+    "original": "自分の　重さが\n半分に　なる。",
+    "translation": "自分の　重さが\n半分に　なる。",
+    "index": 135
+  },
+  {
+    "key": "BW_messages_common_0183_0136",
+    "original": "ＨＰが　満タンのときに\nダメージが　少なくなる。",
+    "translation": "ＨＰが　満タンのときに\nダメージが　少なくなる。",
+    "index": 136
+  },
+  {
+    "key": "BW_messages_common_0183_0137",
+    "original": "毒のとき　物理の\n威力が　あがる。",
+    "translation": "毒のとき　物理の\n威力が　あがる。",
+    "index": 137
+  },
+  {
+    "key": "BW_messages_common_0183_0138",
+    "original": "やけどのとき　特殊の\n威力が　あがる。",
+    "translation": "やけどのとき　特殊の\n威力が　あがる。",
+    "index": 138
+  },
+  {
+    "key": "BW_messages_common_0183_0139",
+    "original": "使った　きのみを\n何回も　つくりだす。",
+    "translation": "使った　きのみを\n何回も　つくりだす。",
+    "index": 139
+  },
+  {
+    "key": "BW_messages_common_0183_0140",
+    "original": "味方の　攻撃を\n読み取って　受けない。",
+    "translation": "味方の　攻撃を\n読み取って　受けない。",
+    "index": 140
+  },
+  {
+    "key": "BW_messages_common_0183_0141",
+    "original": "能力が　あがったり\nさがったりする。",
+    "translation": "能力が　あがったり\nさがったりする。",
+    "index": 141
+  },
+  {
+    "key": "BW_messages_common_0183_0142",
+    "original": "天気の　影響で\nダメージを　受けない。",
+    "translation": "天気の　影響で\nダメージを　受けない。",
+    "index": 142
+  },
+  {
+    "key": "BW_messages_common_0183_0143",
+    "original": "触るだけで　相手を　\n毒にすることがある。",
+    "translation": "触るだけで　相手を　\n毒にすることがある。",
+    "index": 143
+  },
+  {
+    "key": "BW_messages_common_0183_0144",
+    "original": "ひっこめると ＨＰが\n少し　回復する。",
+    "translation": "ひっこめると ＨＰが\n少し　回復する。",
+    "index": 144
+  },
+  {
+    "key": "BW_messages_common_0183_0145",
+    "original": "防御を　さげる\n攻撃を　受けない。",
+    "translation": "防御を　さげる\n攻撃を　受けない。",
+    "index": 145
+  },
+  {
+    "key": "BW_messages_common_0183_0146",
+    "original": "砂あらしで\n素早さが　あがる。",
+    "translation": "砂あらしで\n素早さが　あがる。",
+    "index": 146
+  },
+  {
+    "key": "BW_messages_common_0183_0147",
+    "original": "変化技を　受けにくい\n体に　なっている。",
+    "translation": "変化技を　受けにくい\n体に　なっている。",
+    "index": 147
+  },
+  {
+    "key": "BW_messages_common_0183_0148",
+    "original": "一番　最後に\n技をだすと　強くなる。",
+    "translation": "一番　最後に\n技をだすと　強くなる。",
+    "index": 148
+  },
+  {
+    "key": "BW_messages_common_0183_0149",
+    "original": "後ろの　ポケモンに\nなりきって　でてくる。",
+    "translation": "後ろの　ポケモンに\nなりきって　でてくる。",
+    "index": 149
+  },
+  {
+    "key": "BW_messages_common_0183_0150",
+    "original": "目の前の　ポケモンに\n変身してしまう。",
+    "translation": "目の前の　ポケモンに\n変身してしまう。",
+    "index": 150
+  },
+  {
+    "key": "BW_messages_common_0183_0151",
+    "original": "相手の　かべを\nすりぬけて　攻撃。",
+    "translation": "相手の　かべを\nすりぬけて　攻撃。",
+    "index": 151
+  },
+  {
+    "key": "BW_messages_common_0183_0152",
+    "original": "相手に　触られると\n相手を　ミイラにする。",
+    "translation": "相手に　触られると\n相手を　ミイラにする。",
+    "index": 152
+  },
+  {
+    "key": "BW_messages_common_0183_0153",
+    "original": "相手を　倒すと\n攻撃が　あがる。",
+    "translation": "相手を　倒すと\n攻撃が　あがる。",
+    "index": 153
+  },
+  {
+    "key": "BW_messages_common_0183_0154",
+    "original": "あくを　受けると\n攻撃が　あがる。",
+    "translation": "あくを　受けると\n攻撃が　あがる。",
+    "index": 154
+  },
+  {
+    "key": "BW_messages_common_0183_0155",
+    "original": "びびって　素早さが\nあがる　タイプがある。",
+    "translation": "びびって　素早さが\nあがる　タイプがある。",
+    "index": 155
+  },
+  {
+    "key": "BW_messages_common_0183_0156",
+    "original": "変化技を　返す\nことが　できる。",
+    "translation": "変化技を　返す\nことが　できる。",
+    "index": 156
+  },
+  {
+    "key": "BW_messages_common_0183_0157",
+    "original": "くさの　技を　受けると\n攻撃が　あがる。",
+    "translation": "くさの　技を　受けると\n攻撃が　あがる。",
+    "index": 157
+  },
+  {
+    "key": "BW_messages_common_0183_0158",
+    "original": "変化技を　先制で\nだすことが　できる。",
+    "translation": "変化技を　先制で\nだすことが　できる。",
+    "index": 158
+  },
+  {
+    "key": "BW_messages_common_0183_0159",
+    "original": "砂あらしで　威力が\nあがる　技がある。",
+    "translation": "砂あらしで　威力が\nあがる　技がある。",
+    "index": 159
+  },
+  {
+    "key": "BW_messages_common_0183_0160",
+    "original": "触れた　相手を\nキズつける。",
+    "translation": "触れた　相手を\nキズつける。",
+    "index": 160
+  },
+  {
+    "key": "BW_messages_common_0183_0161",
+    "original": "ピンチに　なると\n姿が　変化する。",
+    "translation": "ピンチに　なると\n姿が　変化する。",
+    "index": 161
+  },
+  {
+    "key": "BW_messages_common_0183_0162",
+    "original": "自分や　味方の\n命中が　あがる。",
+    "translation": "自分や　味方の\n命中が　あがる。",
+    "index": 162
+  },
+  {
+    "key": "BW_messages_common_0183_0163",
+    "original": "特性に　関係なく\n相手に　技を　だせる。",
+    "translation": "特性に　関係なく\n相手に　技を　だせる。",
+    "index": 163
+  },
+  {
+    "key": "BW_messages_common_0183_0164",
+    "original": "特性に　関係なく\n相手に　技を　だせる。",
+    "translation": "特性に　関係なく\n相手に　技を　だせる。",
+    "index": 164
+  }
+]

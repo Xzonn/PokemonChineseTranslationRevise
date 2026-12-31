@@ -1,0 +1,110 @@
+[
+  {
+    "key": "BW_messages_common_0081_0000",
+    "original": "あなたの　なまえは？",
+    "translation": "你的名字是？",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0081_0001",
+    "original": "[0101,0000]の　なまえは？",
+    "translation": "[0101,0000]的名字是？",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0081_0002",
+    "original": "ボックスの　なまえは？",
+    "translation": "盒子的名字是？",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0081_0003",
+    "original": "ライバルの　なまえは？",
+    "translation": "你对手的名字是？",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0081_0004",
+    "original": "ともだちの　なまえは？",
+    "translation": "你朋友的名字是？",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0081_0005",
+    "original": "すれちがった　あいてへの　あいさつは？",
+    "translation": "给瞬缘连接对象的问候语是？",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0081_0006",
+    "original": "すれちがった　あいてへの　おれいは？",
+    "translation": "给瞬缘连接对象的感谢语是？",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0081_0007",
+    "original": "すれちがった　あいてへ\nつたえたい　メッセージは？",
+    "translation": "瞬缘连接时\n传递给对方的信息是？",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0081_0008",
+    "original": "なまえを　いれてください！",
+    "translation": "请输入名字！",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0081_0009",
+    "original": "にゅうりょく　できる　すうじは\n４もじ　まで　です",
+    "translation": "最多可以输入\n４位数字。",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0081_0010",
+    "original": "　",
+    "translation": "　",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0081_0011",
+    "original": "　",
+    "translation": "　",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0081_0012",
+    "original": "よろしく！",
+    "translation": "请多指教！",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0081_0013",
+    "original": "ありがとう！",
+    "translation": "谢谢！",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0081_0014",
+    "original": "ホワイト．",
+    "translation": "白．",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0081_0015",
+    "original": "ブラック．",
+    "translation": "黑．",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0081_0016",
+    "original": "♂",
+    "translation": "♂",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0081_0017",
+    "original": "♀",
+    "translation": "♀",
+    "index": 17
+  }
+]

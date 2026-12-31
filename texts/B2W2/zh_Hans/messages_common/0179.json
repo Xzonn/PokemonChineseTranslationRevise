@@ -1,0 +1,1178 @@
+[
+  {
+    "key": "B2W2_messages_common_0179_0000",
+    "original": "[0102,0000]",
+    "translation": "[0102,0000]",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0179_0001",
+    "original": "♂",
+    "translation": "♂",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0179_0002",
+    "original": "♀",
+    "translation": "♀",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0179_0003",
+    "original": "Ｌｖ．[0202,0000]",
+    "translation": "Ｌｖ．[0202,0000]",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0179_0004",
+    "original": "もちもの",
+    "translation": "持有物",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0179_0005",
+    "original": "[0109,0000]",
+    "translation": "[0109,0000]",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0179_0006",
+    "original": "なし",
+    "translation": "无",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0179_0007",
+    "original": "じょうほう",
+    "translation": "信息",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0179_0008",
+    "original": "ずかんＮｏ．",
+    "translation": "图鉴Ｎｏ．",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0179_0009",
+    "original": "[0202,0000]",
+    "translation": "[0202,0000]",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0179_0010",
+    "original": "なまえ",
+    "translation": "名字",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0179_0011",
+    "original": "[0101,0000]",
+    "translation": "[0101,0000]",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0179_0012",
+    "original": "タイプ",
+    "translation": "属性",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0179_0013",
+    "original": "おや",
+    "translation": "初训家",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0179_0014",
+    "original": "[0100,0000]",
+    "translation": "[0100,0000]",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0179_0015",
+    "original": "ＩＤＮｏ．",
+    "translation": "ID No.",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0179_0016",
+    "original": "[0204,0000]",
+    "translation": "[0204,0000]",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0179_0017",
+    "original": "げんざいの　けいけんち",
+    "translation": "现在的经验值",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0179_0018",
+    "original": "[0206,0000]",
+    "translation": "[0206,0000]",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0179_0019",
+    "original": "つぎのレベルまで",
+    "translation": "距离下一等级",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0179_0020",
+    "original": "あと",
+    "translation": "还有",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0179_0021",
+    "original": "[0205,0000]",
+    "translation": "[0205,0000]",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0179_0022",
+    "original": "？？？",
+    "translation": "？？？",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0179_0023",
+    "original": "トレーナーメモ",
+    "translation": "训练家笔记",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0179_0024",
+    "original": "[FF00,0002]がんばりや[FF00,0000]な　せいかく。",
+    "translation": "[FF00,0002]勤奋[FF00,0000]的性格。",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0179_0025",
+    "original": "[FF00,0002]さみしがり[FF00,0000]な　せいかく。",
+    "translation": "[FF00,0002]怕寂寞[FF00,0000]的性格。",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0179_0026",
+    "original": "[FF00,0002]ゆうかん[FF00,0000]な　せいかく。",
+    "translation": "[FF00,0002]勇敢[FF00,0000]的性格。",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0179_0027",
+    "original": "[FF00,0002]いじっぱり[FF00,0000]な　せいかく。",
+    "translation": "[FF00,0002]固执[FF00,0000]的性格。",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0179_0028",
+    "original": "[FF00,0002]やんちゃ[FF00,0000]な　せいかく。",
+    "translation": "[FF00,0002]顽皮[FF00,0000]的性格。",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0179_0029",
+    "original": "[FF00,0002]ずぶとい[FF00,0000]　せいかく。",
+    "translation": "[FF00,0002]大胆[FF00,0000]的性格。",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0179_0030",
+    "original": "[FF00,0002]すなお[FF00,0000]な　せいかく。",
+    "translation": "[FF00,0002]坦率[FF00,0000]的性格。",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0179_0031",
+    "original": "[FF00,0002]のんき[FF00,0000]な　せいかく。",
+    "translation": "[FF00,0002]悠闲[FF00,0000]的性格。",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0179_0032",
+    "original": "[FF00,0002]わんぱく[FF00,0000]な　せいかく。",
+    "translation": "[FF00,0002]淘气[FF00,0000]的性格。",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0179_0033",
+    "original": "[FF00,0002]のうてんき[FF00,0000]な　せいかく。",
+    "translation": "[FF00,0002]乐天[FF00,0000]的性格。",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0179_0034",
+    "original": "[FF00,0002]おくびょう[FF00,0000]な　せいかく。",
+    "translation": "[FF00,0002]胆小[FF00,0000]的性格。",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0179_0035",
+    "original": "[FF00,0002]せっかち[FF00,0000]な　せいかく。",
+    "translation": "[FF00,0002]急躁[FF00,0000]的性格。",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0179_0036",
+    "original": "[FF00,0002]まじめ[FF00,0000]な　せいかく。",
+    "translation": "[FF00,0002]认真[FF00,0000]的性格。",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0179_0037",
+    "original": "[FF00,0002]ようき[FF00,0000]な　せいかく。",
+    "translation": "[FF00,0002]爽朗[FF00,0000]的性格。",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0179_0038",
+    "original": "[FF00,0002]むじゃき[FF00,0000]な　せいかく。",
+    "translation": "[FF00,0002]天真[FF00,0000]的性格。",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0179_0039",
+    "original": "[FF00,0002]ひかえめ[FF00,0000]な　せいかく。",
+    "translation": "[FF00,0002]内敛[FF00,0000]的性格。",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0179_0040",
+    "original": "[FF00,0002]おっとり[FF00,0000]した　せいかく。",
+    "translation": "[FF00,0002]慢吞吞[FF00,0000]的性格。",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0179_0041",
+    "original": "[FF00,0002]れいせい[FF00,0000]な　せいかく。",
+    "translation": "[FF00,0002]冷静[FF00,0000]的性格。",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0179_0042",
+    "original": "[FF00,0002]てれや[FF00,0000]な　せいかく。",
+    "translation": "[FF00,0002]害羞[FF00,0000]的性格。",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0179_0043",
+    "original": "[FF00,0002]うっかりや[FF00,0000]な　せいかく。",
+    "translation": "[FF00,0002]马虎[FF00,0000]的性格。",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0179_0044",
+    "original": "[FF00,0002]おだやか[FF00,0000]な　せいかく。",
+    "translation": "[FF00,0002]温和[FF00,0000]的性格。",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0179_0045",
+    "original": "[FF00,0002]おとなしい[FF00,0000]　せいかく。",
+    "translation": "[FF00,0002]温顺[FF00,0000]的性格。",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0179_0046",
+    "original": "[FF00,0002]なまいき[FF00,0000]な　せいかく。",
+    "translation": "[FF00,0002]自大[FF00,0000]的性格。",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0179_0047",
+    "original": "[FF00,0002]しんちょう[FF00,0000]な　せいかく。",
+    "translation": "[FF00,0002]慎重[FF00,0000]的性格。",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0179_0048",
+    "original": "[FF00,0002]きまぐれ[FF00,0000]な　せいかく。",
+    "translation": "[FF00,0002]浮躁[FF00,0000]的性格。",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0179_0049",
+    "original": "２０[0201,0000]ねん[0201,0001]がつ[0201,0002]にち\n[FF00,0002][0105,0004][FF00,0000]で\nＬｖ．[0202,0003]のときに\nであった。",
+    "translation": "２０[0201,0000]年[0201,0001]月[0201,0002]日\n在[FF00,0002][0105,0004]\n[FF00,0000]Ｌｖ．[0202,0003]的时候\n相遇了。",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0179_0050",
+    "original": "２０[0201,0000]ねん[0201,0001]がつ[0201,0002]にち\n[FF00,0002][0105,0004][FF00,0000]で\nＬｖ．[0202,0003]のときに\nであった　ようだ。",
+    "translation": "似乎是在２０[0201,0000]年[0201,0001]月[0201,0002]日\n在[FF00,0002][0105,0004]\n[FF00,0000]Ｌｖ．[0202,0003]的时候\n相遇的。",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0179_0051",
+    "original": "２０[0201,0000]ねん[0201,0001]がつ[0201,0002]にち\n[FF00,0002][0105,0004][FF00,0000]で\nＬｖ．[0202,0003]のときに\nやってきた。",
+    "translation": "２０[0201,0000]年[0201,0001]月[0201,0002]日\n在[FF00,0002][0105,0004]\n[FF00,0000]Ｌｖ．[0202,0003]的时候\n到来了。",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_common_0179_0052",
+    "original": "２０[0201,0005]ねん[0201,0006]がつ[0201,0007]にち\n[FF00,0002][0105,0008][FF00,0000]で\nてにいれた　タマゴが\n２０[0201,0000]ねん[0201,0001]がつ[0201,0002]にち\n[FF00,0002][0105,0004][FF00,0000]で\nかえって　であった。",
+    "translation": "２０[0201,0005]年[0201,0006]月[0201,0007]日\n在[FF00,0002][0105,0008]\n[FF00,0000]得到的蛋，于\n２０[0201,0000]年[0201,0001]月[0201,0002]日\n[FF00,0002][0105,0004][FF00,0000]孵化了，\n你和它相遇了。",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_common_0179_0053",
+    "original": "２０[0201,0005]ねん[0201,0006]がつ[0201,0007]にち\n[FF00,0002][0105,0008][FF00,0000]で\nてにいれた　タマゴが\n２０[0201,0000]ねん[0201,0001]がつ[0201,0002]にち\n[FF00,0002][0105,0004][FF00,0000]で\nかえり　であったようだ。",
+    "translation": "２０[0201,0005]年[0201,0006]月[0201,0007]日在\n[FF00,0002][0105,0008]\n[FF00,0000]得到的蛋，好像于\n２０[0201,0000]年[0201,0001]月[0201,0002]日\n[FF00,0002][0105,0004][FF00,0000]孵化了，你和它相遇了。",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_common_0179_0054",
+    "original": "２０[0201,0005]ねん[0201,0006]がつ[0201,0007]にち\n[FF00,0002][0105,0008][FF00,0000]から\nもらった　タマゴが\n２０[0201,0000]ねん[0201,0001]がつ[0201,0002]にち\n[FF00,0002][0105,0004][FF00,0000]で\nかえって　であった。",
+    "translation": "２０[0201,0005]年[0201,0006]月[0201,0007]日\n从[FF00,0002][0105,0008]\n[FF00,0000]得到的蛋，于\n２０[0201,0000]年[0201,0001]月[0201,0002]日\n[FF00,0002][0105,0004][FF00,0000]孵化了，你和它相遇了。",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_common_0179_0055",
+    "original": "２０[0201,0005]ねん[0201,0006]がつ[0201,0007]にち\n[FF00,0002][0105,0008][FF00,0000]から\nもらった　タマゴが\n２０[0201,0000]ねん[0201,0001]がつ[0201,0002]にち\n[FF00,0002][0105,0004][FF00,0000]で\nかえり　であったようだ。",
+    "translation": "２０[0201,0005]年[0201,0006]月[0201,0007]日\n从[FF00,0002][0105,0008]\n[FF00,0000]得到的蛋，好像于\n２０[0201,0000]年[0201,0001]月[0201,0002]日\n[FF00,0002][0105,0004][FF00,0000]孵化了，你和它相遇了。",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_common_0179_0056",
+    "original": "２０[0201,0000]ねん[0201,0001]がつ[0201,0002]にち\n[FF00,0002][0105,0004][FF00,0000]で\nＬｖ．[0202,0003]のときに\nうんめいてきな\nであいをした。",
+    "translation": "２０[0201,0000]年[0201,0001]月[0201,0002]日\n在[FF00,0002][0105,0004]\n[FF00,0000]命中注定般地遇见了\n当时Ｌｖ．[0202,0003]的它。",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_common_0179_0057",
+    "original": "２０[0201,0000]ねん[0201,0001]がつ[0201,0002]にち\n[FF00,0002][0105,0004][FF00,0000]で\nＬｖ．[0202,0003]のときに\nうんめいてきな\nであいをした　ようだ。",
+    "translation": "２０[0201,0000]年[0201,0001]月[0201,0002]日\n好像是在[FF00,0002][0105,0004]\n[FF00,0000]命中注定般地遇见了\n当时Ｌｖ．[0202,0003]的它。",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_common_0179_0058",
+    "original": "２０[0201,0005]ねん[0201,0006]がつ[0201,0007]にち\n[FF00,0002][0105,0008][FF00,0000]で\nてにいれた　タマゴが\n２０[0201,0000]ねん[0201,0001]がつ[0201,0002]にち\n[FF00,0002][0105,0004][FF00,0000]で\nかえって　うんめいてきな\nであいをした。",
+    "translation": "２０[0201,0005]年[0201,0006]月[0201,0007]日\n[FF00,0002][0105,0008]\n[FF00,0000]得到的蛋在\n２０[0201,0000]年[0201,0001]月[0201,0002]日\n[FF00,0002][0105,0004][FF00,0000]孵化了，\n你和它命中注定般地相遇了。",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_common_0179_0059",
+    "original": "２０[0201,0005]ねん[0201,0006]がつ[0201,0007]にち\n[FF00,0002][0105,0008][FF00,0000]で\nてにいれた　タマゴが\n２０[0201,0000]ねん[0201,0001]がつ[0201,0002]にち\n[FF00,0002][0105,0004][FF00,0000]で\nかえって　うんめいてきな\nであいをした　ようだ。",
+    "translation": "２０[0201,0005]年[0201,0006]月[0201,0007]日\n在[FF00,0002][0105,0008]\n[FF00,0000]得到的蛋，好像于\n２０[0201,0000]年[0201,0001]月[0201,0002]日\n[FF00,0002][0105,0004][FF00,0000]孵化了，\n你和它命中注定般地相遇了。",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_common_0179_0060",
+    "original": "２０[0201,0005]ねん[0201,0006]がつ[0201,0007]にち\n[FF00,0002][0105,0008][FF00,0000]から\nやってきた　タマゴが\n２０[0201,0000]ねん[0201,0001]がつ[0201,0002]にち\n[FF00,0002][0105,0004][FF00,0000]で\nかえって　うんめいてきな\nであいをした。",
+    "translation": "２０[0201,0005]年[0201,0006]月[0201,0007]日\n从[FF00,0002][0105,0008]\n[FF00,0000]送来的蛋在\n２０[0201,0000]年[0201,0001]月[0201,0002]日\n[FF00,0002][0105,0004][FF00,0000]孵化了，\n你和它命中注定般地相遇了。",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_common_0179_0061",
+    "original": "２０[0201,0005]ねん[0201,0006]がつ[0201,0007]にち\n[FF00,0002][0105,0008][FF00,0000]で\nてにいれた　タマゴが\n２０[0201,0000]ねん[0201,0001]がつ[0201,0002]にち\n[FF00,0002][0105,0004][FF00,0000]で\nかえって　うんめいてきな\nであいをした　ようだ。",
+    "translation": "２０[0201,0005]年[0201,0006]月[0201,0007]日\n在[FF00,0002][0105,0008]\n[FF00,0000]得到的蛋，好像于\n２０[0201,0000]年[0201,0001]月[0201,0002]日\n[FF00,0002][0105,0004][FF00,0000]孵化了，\n你和它命中注定般地相遇了。",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_common_0179_0062",
+    "original": "２０[0201,0005]ねん[0201,0006]がつ[0201,0007]にち\n[FF00,0002][0105,0008][FF00,0000]で\nてにいれた　タマゴが\n２０[0201,0000]ねん[0201,0001]がつ[0201,0002]にち\n[FF00,0002][0105,0004][FF00,0000]で\nかえって　うんめいてきな\nであいをした。",
+    "translation": "２０[0201,0005]年[0201,0006]月[0201,0007]日\n[FF00,0002][0105,0008]\n[FF00,0000]得到的蛋在\n２０[0201,0000]年[0201,0001]月[0201,0002]日\n[FF00,0002][0105,0004][FF00,0000]孵化了，\n你和它命中注定般地相遇了。",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_common_0179_0063",
+    "original": "２０[0201,0005]ねん[0201,0006]がつ[0201,0007]にち\n[FF00,0002][0105,0008][FF00,0000]で\nてにいれた　タマゴが\n２０[0201,0000]ねん[0201,0001]がつ[0201,0002]にち\n[FF00,0002][0105,0004][FF00,0000]で\nかえって　うんめいてきな\nであいをした　ようだ。",
+    "translation": "２０[0201,0005]年[0201,0006]月[0201,0007]日\n在[FF00,0002][0105,0008]\n[FF00,0000]得到的蛋，好像于\n２０[0201,0000]年[0201,0001]月[0201,0002]日\n[FF00,0002][0105,0004][FF00,0000]孵化了，\n你和它命中注定般地相遇了。",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_common_0179_0064",
+    "original": "２０[0201,0000]ねん[0201,0001]がつ[0201,0002]にち\nＬｖ．[0202,0003]のとき\n[FF00,0002][0105,0004][FF00,0000]から\nやってきた。",
+    "translation": "２０[0201,0000]年[0201,0001]月[0201,0002]日\nＬｖ．[0202,0003]的时候\n从[FF00,0002][0105,0004]\n[FF00,0000]到来了。",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_common_0179_0065",
+    "original": "[FF00,0002]からい[FF00,0000]ものが　すき。",
+    "translation": "喜欢[FF00,0002]辣[FF00,0000]味。",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_common_0179_0066",
+    "original": "[FF00,0002]しぶい[FF00,0000]ものが　すき。",
+    "translation": "喜欢[FF00,0002]涩[FF00,0000]味。",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_common_0179_0067",
+    "original": "[FF00,0002]あまい[FF00,0000]ものが　すき。",
+    "translation": "喜欢[FF00,0002]甜[FF00,0000]味。",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_common_0179_0068",
+    "original": "[FF00,0002]にがい[FF00,0000]ものが　すき。",
+    "translation": "喜欢[FF00,0002]苦[FF00,0000]味。",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_common_0179_0069",
+    "original": "[FF00,0002]すっぱい[FF00,0000]ものが　すき。",
+    "translation": "喜欢[FF00,0002]酸[FF00,0000]味。",
+    "index": 69
+  },
+  {
+    "key": "B2W2_messages_common_0179_0070",
+    "original": "なんでも　よくたべる。",
+    "translation": "什么都爱吃。",
+    "index": 70
+  },
+  {
+    "key": "B2W2_messages_common_0179_0071",
+    "original": "たべるのが　だいすき。",
+    "translation": "非常喜欢吃东西。",
+    "index": 71
+  },
+  {
+    "key": "B2W2_messages_common_0179_0072",
+    "original": "ひるねを　よくする。",
+    "translation": "经常睡午觉。",
+    "index": 72
+  },
+  {
+    "key": "B2W2_messages_common_0179_0073",
+    "original": "いねむりが　おおい。",
+    "translation": "常常打瞌睡。",
+    "index": 73
+  },
+  {
+    "key": "B2W2_messages_common_0179_0074",
+    "original": "ものを　よく　ちらかす。",
+    "translation": "经常乱扔东西。",
+    "index": 74
+  },
+  {
+    "key": "B2W2_messages_common_0179_0075",
+    "original": "のんびりするのが　すき。",
+    "translation": "喜欢悠然自在。",
+    "index": 75
+  },
+  {
+    "key": "B2W2_messages_common_0179_0076",
+    "original": "ちからが　じまん。",
+    "translation": "以力气大为傲。",
+    "index": 76
+  },
+  {
+    "key": "B2W2_messages_common_0179_0077",
+    "original": "あばれることが　すき。",
+    "translation": "喜欢胡闹。",
+    "index": 77
+  },
+  {
+    "key": "B2W2_messages_common_0179_0078",
+    "original": "ちょっと　おこりっぽい。",
+    "translation": "有点容易生气。",
+    "index": 78
+  },
+  {
+    "key": "B2W2_messages_common_0179_0079",
+    "original": "ケンカを　するのが　すき。",
+    "translation": "喜欢打架。",
+    "index": 79
+  },
+  {
+    "key": "B2W2_messages_common_0179_0080",
+    "original": "ちのけが　おおい。",
+    "translation": "血气方刚。",
+    "index": 80
+  },
+  {
+    "key": "B2W2_messages_common_0179_0081",
+    "original": "からだが　じょうぶ。",
+    "translation": "身体强壮。",
+    "index": 81
+  },
+  {
+    "key": "B2W2_messages_common_0179_0082",
+    "original": "うたれ　づよい。",
+    "translation": "抗打能力强。",
+    "index": 82
+  },
+  {
+    "key": "B2W2_messages_common_0179_0083",
+    "original": "ねばり　づよい。",
+    "translation": "顽强不屈。",
+    "index": 83
+  },
+  {
+    "key": "B2W2_messages_common_0179_0084",
+    "original": "しんぼう　づよい。",
+    "translation": "能吃苦耐劳。",
+    "index": 84
+  },
+  {
+    "key": "B2W2_messages_common_0179_0085",
+    "original": "がまん　づよい。",
+    "translation": "善于忍耐。",
+    "index": 85
+  },
+  {
+    "key": "B2W2_messages_common_0179_0086",
+    "original": "かけっこが　すき。",
+    "translation": "喜欢比谁跑得快。",
+    "index": 86
+  },
+  {
+    "key": "B2W2_messages_common_0179_0087",
+    "original": "ものおとに　びんかん。",
+    "translation": "对声音敏感。",
+    "index": 87
+  },
+  {
+    "key": "B2W2_messages_common_0179_0088",
+    "original": "おっちょこちょい。",
+    "translation": "冒冒失失。",
+    "index": 88
+  },
+  {
+    "key": "B2W2_messages_common_0179_0089",
+    "original": "すこし　おちょうしもの。",
+    "translation": "有点容易得意忘形。",
+    "index": 89
+  },
+  {
+    "key": "B2W2_messages_common_0179_0090",
+    "original": "にげるのが　はやい。",
+    "translation": "逃得快。",
+    "index": 90
+  },
+  {
+    "key": "B2W2_messages_common_0179_0091",
+    "original": "こうきしんが　つよい。",
+    "translation": "好奇心强。",
+    "index": 91
+  },
+  {
+    "key": "B2W2_messages_common_0179_0092",
+    "original": "イタズラが　すき。",
+    "translation": "喜欢恶作剧。",
+    "index": 92
+  },
+  {
+    "key": "B2W2_messages_common_0179_0093",
+    "original": "ぬけめが　ない。",
+    "translation": "做事万无一失。",
+    "index": 93
+  },
+  {
+    "key": "B2W2_messages_common_0179_0094",
+    "original": "かんがえごとが　おおい。",
+    "translation": "经常思考。",
+    "index": 94
+  },
+  {
+    "key": "B2W2_messages_common_0179_0095",
+    "original": "とても　きちょうめん。",
+    "translation": "一丝不苟。",
+    "index": 95
+  },
+  {
+    "key": "B2W2_messages_common_0179_0096",
+    "original": "きが　つよい。",
+    "translation": "性格强势。",
+    "index": 96
+  },
+  {
+    "key": "B2W2_messages_common_0179_0097",
+    "original": "ちょっぴり　みえっぱり。",
+    "translation": "有一点点爱慕虚荣。",
+    "index": 97
+  },
+  {
+    "key": "B2W2_messages_common_0179_0098",
+    "original": "まけんきが　つよい。",
+    "translation": "争强好胜。",
+    "index": 98
+  },
+  {
+    "key": "B2W2_messages_common_0179_0099",
+    "original": "まけずぎらい。",
+    "translation": "不服输。",
+    "index": 99
+  },
+  {
+    "key": "B2W2_messages_common_0179_0100",
+    "original": "ちょっぴり　ごうじょう。",
+    "translation": "有一点点固执。",
+    "index": 100
+  },
+  {
+    "key": "B2W2_messages_common_0179_0101",
+    "original": "２０[0201,0005]ねん[0201,0006]がつ[0201,0007]にち\n[FF00,0002][0105,0008][FF00,0000]から\nもらった　ふしぎな\nポケモンの　タマゴ。\n",
+    "translation": "２０[0201,0005]年[0201,0006]月[0201,0007]日\n从[FF00,0002][0105,0008]\n[FF00,0000]拿到了神奇的\n宝可梦蛋。\n",
+    "index": 101
+  },
+  {
+    "key": "B2W2_messages_common_0179_0102",
+    "original": "２０[0201,0005]ねん[0201,0006]がつ[0201,0007]にち\n[FF00,0002][0105,0008][FF00,0000]で\nてにいれた　ふしぎな\nポケモンの　タマゴ。\n",
+    "translation": "２０[0201,0005]年[0201,0006]月[0201,0007]日\n在[FF00,0002][0105,0008]\n[FF00,0000]得到了神奇的\n宝可梦蛋。\n",
+    "index": 102
+  },
+  {
+    "key": "B2W2_messages_common_0179_0103",
+    "original": "２０[0201,0005]ねん[0201,0006]がつ[0201,0007]にち\n[FF00,0001][0105,0008][FF00,0000]で\nてにいれた　とっても\nふしぎな　ふしぎな\nポケモンの　タマゴ。\n",
+    "translation": "２０[0201,0005]年[0201,0006]月[0201,0007]日\n在[FF00,0001][0105,0008]\n[FF00,0000]得到了无比神奇的\n宝可梦蛋。\n",
+    "index": 103
+  },
+  {
+    "key": "B2W2_messages_common_0179_0104",
+    "original": "２０[0201,0005]ねん[0201,0006]がつ[0201,0007]にち\n[FF00,0002][0105,0008][FF00,0000]から\nやってきた　とっても\nふしぎな　ふしぎな\nポケモンの　タマゴ。\n",
+    "translation": "２０[0201,0005]年[0201,0006]月[0201,0007]日\n来自[FF00,0002][0105,0008]\n[FF00,0000]的无比神奇的\n宝可梦蛋。\n",
+    "index": 104
+  },
+  {
+    "key": "B2W2_messages_common_0179_0105",
+    "original": "「タマゴのようす」\nなかから　おとが\nきこえてくる！\nもうすぐ　うまれそう！\n",
+    "translation": "＜蛋的状况＞\n能听到从里面传来的声音！\n好像快要孵出来了！",
+    "index": 105
+  },
+  {
+    "key": "B2W2_messages_common_0179_0106",
+    "original": "「タマゴのようす」\nときどき　うごいている\nみたい。　うまれるまで\nもう　ちょっとかな？",
+    "translation": "＜蛋的状况＞\n好像偶尔在动。\n再过一点时间才会孵出来吧？",
+    "index": 106
+  },
+  {
+    "key": "B2W2_messages_common_0179_0107",
+    "original": "「タマゴのようす」\nなにが　うまれてくるのかな？\nうまれるまで　まだまだ\nじかんが　かかりそう。",
+    "translation": "＜蛋的状况＞\n会孵出来什么呢？\n好像还要过段时间才会孵出来。",
+    "index": 107
+  },
+  {
+    "key": "B2W2_messages_common_0179_0108",
+    "original": "「タマゴのようす」\nこの　タマゴは\nうまれるまで　かなり\nじかんが　かかりそう。",
+    "translation": "＜蛋的状况＞\n这只蛋孵出来好像\n需要很长一段时间。",
+    "index": 108
+  },
+  {
+    "key": "B2W2_messages_common_0179_0109",
+    "original": "のうりょく",
+    "translation": "能力",
+    "index": 109
+  },
+  {
+    "key": "B2W2_messages_common_0179_0110",
+    "original": "ＨＰ",
+    "translation": "ＨＰ",
+    "index": 110
+  },
+  {
+    "key": "B2W2_messages_common_0179_0111",
+    "original": "こうげき",
+    "translation": "攻击",
+    "index": 111
+  },
+  {
+    "key": "B2W2_messages_common_0179_0112",
+    "original": "ぼうぎょ",
+    "translation": "防御",
+    "index": 112
+  },
+  {
+    "key": "B2W2_messages_common_0179_0113",
+    "original": "とくこう",
+    "translation": "特攻",
+    "index": 113
+  },
+  {
+    "key": "B2W2_messages_common_0179_0114",
+    "original": "とくぼう",
+    "translation": "特防",
+    "index": 114
+  },
+  {
+    "key": "B2W2_messages_common_0179_0115",
+    "original": "すばやさ",
+    "translation": "速度",
+    "index": 115
+  },
+  {
+    "key": "B2W2_messages_common_0179_0116",
+    "original": "とくせい",
+    "translation": "特性",
+    "index": 116
+  },
+  {
+    "key": "B2W2_messages_common_0179_0117",
+    "original": "／",
+    "translation": "／",
+    "index": 117
+  },
+  {
+    "key": "B2W2_messages_common_0179_0118",
+    "original": "[0202,0000]",
+    "translation": "[0202,0000]",
+    "index": 118
+  },
+  {
+    "key": "B2W2_messages_common_0179_0119",
+    "original": "[0202,0000]",
+    "translation": "[0202,0000]",
+    "index": 119
+  },
+  {
+    "key": "B2W2_messages_common_0179_0120",
+    "original": "[0202,0000]",
+    "translation": "[0202,0000]",
+    "index": 120
+  },
+  {
+    "key": "B2W2_messages_common_0179_0121",
+    "original": "[0202,0000]",
+    "translation": "[0202,0000]",
+    "index": 121
+  },
+  {
+    "key": "B2W2_messages_common_0179_0122",
+    "original": "[0202,0000]",
+    "translation": "[0202,0000]",
+    "index": 122
+  },
+  {
+    "key": "B2W2_messages_common_0179_0123",
+    "original": "[0202,0000]",
+    "translation": "[0202,0000]",
+    "index": 123
+  },
+  {
+    "key": "B2W2_messages_common_0179_0124",
+    "original": "[0202,0000]",
+    "translation": "[0202,0000]",
+    "index": 124
+  },
+  {
+    "key": "B2W2_messages_common_0179_0125",
+    "original": "[0106,0000]",
+    "translation": "[0106,0000]",
+    "index": 125
+  },
+  {
+    "key": "B2W2_messages_common_0179_0126",
+    "original": "コンディション",
+    "translation": "状态",
+    "index": 126
+  },
+  {
+    "key": "B2W2_messages_common_0179_0127",
+    "original": "けづや",
+    "translation": "光泽",
+    "index": 127
+  },
+  {
+    "key": "B2W2_messages_common_0179_0128",
+    "original": "たたかうわざ",
+    "translation": "战斗招式",
+    "index": 128
+  },
+  {
+    "key": "B2W2_messages_common_0179_0129",
+    "original": "くわしく",
+    "translation": "详细",
+    "index": 129
+  },
+  {
+    "key": "B2W2_messages_common_0179_0130",
+    "original": "[0107,0000]",
+    "translation": "[0107,0000]",
+    "index": 130
+  },
+  {
+    "key": "B2W2_messages_common_0179_0131",
+    "original": "[0107,0000]",
+    "translation": "[0107,0000]",
+    "index": 131
+  },
+  {
+    "key": "B2W2_messages_common_0179_0132",
+    "original": "[0107,0000]",
+    "translation": "[0107,0000]",
+    "index": 132
+  },
+  {
+    "key": "B2W2_messages_common_0179_0133",
+    "original": "[0107,0000]",
+    "translation": "[0107,0000]",
+    "index": 133
+  },
+  {
+    "key": "B2W2_messages_common_0179_0134",
+    "original": "[0107,0000]",
+    "translation": "[0107,0000]",
+    "index": 134
+  },
+  {
+    "key": "B2W2_messages_common_0179_0135",
+    "original": "ＰＰ",
+    "translation": "ＰＰ",
+    "index": 135
+  },
+  {
+    "key": "B2W2_messages_common_0179_0136",
+    "original": "[0201,0000]",
+    "translation": "[0201,0000]",
+    "index": 136
+  },
+  {
+    "key": "B2W2_messages_common_0179_0137",
+    "original": "[0201,0000]",
+    "translation": "[0201,0000]",
+    "index": 137
+  },
+  {
+    "key": "B2W2_messages_common_0179_0138",
+    "original": "[0201,0000]",
+    "translation": "[0201,0000]",
+    "index": 138
+  },
+  {
+    "key": "B2W2_messages_common_0179_0139",
+    "original": "[0201,0000]",
+    "translation": "[0201,0000]",
+    "index": 139
+  },
+  {
+    "key": "B2W2_messages_common_0179_0140",
+    "original": "[0201,0000]",
+    "translation": "[0201,0000]",
+    "index": 140
+  },
+  {
+    "key": "B2W2_messages_common_0179_0141",
+    "original": "[0201,0000]",
+    "translation": "[0201,0000]",
+    "index": 141
+  },
+  {
+    "key": "B2W2_messages_common_0179_0142",
+    "original": "[0201,0000]",
+    "translation": "[0201,0000]",
+    "index": 142
+  },
+  {
+    "key": "B2W2_messages_common_0179_0143",
+    "original": "[0201,0000]",
+    "translation": "[0201,0000]",
+    "index": 143
+  },
+  {
+    "key": "B2W2_messages_common_0179_0144",
+    "original": "[0201,0000]",
+    "translation": "[0201,0000]",
+    "index": 144
+  },
+  {
+    "key": "B2W2_messages_common_0179_0145",
+    "original": "[0201,0000]",
+    "translation": "[0201,0000]",
+    "index": 145
+  },
+  {
+    "key": "B2W2_messages_common_0179_0146",
+    "original": "[BD02]もどる",
+    "translation": "[BD02]返回",
+    "index": 146
+  },
+  {
+    "key": "B2W2_messages_common_0179_0147",
+    "original": "いりょく",
+    "translation": "威力",
+    "index": 147
+  },
+  {
+    "key": "B2W2_messages_common_0179_0148",
+    "original": "めいちゅう",
+    "translation": "命中",
+    "index": 148
+  },
+  {
+    "key": "B2W2_messages_common_0179_0149",
+    "original": "ぶんるい",
+    "translation": "分类",
+    "index": 149
+  },
+  {
+    "key": "B2W2_messages_common_0179_0150",
+    "original": "[0202,0000]",
+    "translation": "[0202,0000]",
+    "index": 150
+  },
+  {
+    "key": "B2W2_messages_common_0179_0151",
+    "original": "[0202,0000]",
+    "translation": "[0202,0000]",
+    "index": 151
+  },
+  {
+    "key": "B2W2_messages_common_0179_0152",
+    "original": "いれかえ",
+    "translation": "替换",
+    "index": 152
+  },
+  {
+    "key": "B2W2_messages_common_0179_0153",
+    "original": "――",
+    "translation": "――",
+    "index": 153
+  },
+  {
+    "key": "B2W2_messages_common_0179_0154",
+    "original": "―",
+    "translation": "―",
+    "index": 154
+  },
+  {
+    "key": "B2W2_messages_common_0179_0155",
+    "original": "けってい",
+    "translation": "确定",
+    "index": 155
+  },
+  {
+    "key": "B2W2_messages_common_0179_0156",
+    "original": "たいせつな　わざです！\nわすれることは　できません！",
+    "translation": "这是重要的招式！\n不能忘记！",
+    "index": 156
+  },
+  {
+    "key": "B2W2_messages_common_0179_0157",
+    "original": "パフォーマンス",
+    "translation": "运动能力",
+    "index": 157
+  },
+  {
+    "key": "B2W2_messages_common_0179_0158",
+    "original": "くわしく",
+    "translation": "详细",
+    "index": 158
+  },
+  {
+    "key": "B2W2_messages_common_0179_0159",
+    "original": "けってい",
+    "translation": "确定",
+    "index": 159
+  },
+  {
+    "key": "B2W2_messages_common_0179_0160",
+    "original": "アピールポイント",
+    "translation": "魅力点数",
+    "index": 160
+  },
+  {
+    "key": "B2W2_messages_common_0179_0161",
+    "original": "もどる",
+    "translation": "返回",
+    "index": 161
+  },
+  {
+    "key": "B2W2_messages_common_0179_0162",
+    "original": "もどります",
+    "translation": "返回",
+    "index": 162
+  },
+  {
+    "key": "B2W2_messages_common_0179_0163",
+    "original": "けってい",
+    "translation": "确定",
+    "index": 163
+  },
+  {
+    "key": "B2W2_messages_common_0179_0164",
+    "original": "もどる",
+    "translation": "返回",
+    "index": 164
+  },
+  {
+    "key": "B2W2_messages_common_0179_0165",
+    "original": "すきなたべもの",
+    "translation": "喜欢的食物",
+    "index": 165
+  },
+  {
+    "key": "B2W2_messages_common_0179_0166",
+    "original": "[FF00,0002]からい[FF00,0000]のがすき",
+    "translation": "喜欢[FF00,0002]辣味[FF00,0000]",
+    "index": 166
+  },
+  {
+    "key": "B2W2_messages_common_0179_0167",
+    "original": "[FF00,0002]しぶい[FF00,0000]のがすき",
+    "translation": "喜欢[FF00,0002]涩味[FF00,0000]",
+    "index": 167
+  },
+  {
+    "key": "B2W2_messages_common_0179_0168",
+    "original": "[FF00,0002]あまい[FF00,0000]のがすき",
+    "translation": "喜欢[FF00,0002]甜味[FF00,0000]",
+    "index": 168
+  },
+  {
+    "key": "B2W2_messages_common_0179_0169",
+    "original": "[FF00,0002]にがい[FF00,0000]のがすき",
+    "translation": "喜欢[FF00,0002]苦味[FF00,0000]",
+    "index": 169
+  },
+  {
+    "key": "B2W2_messages_common_0179_0170",
+    "original": "[FF00,0002]すっぱい[FF00,0000]のがすき",
+    "translation": "喜欢[FF00,0002]酸味[FF00,0000]",
+    "index": 170
+  },
+  {
+    "key": "B2W2_messages_common_0179_0171",
+    "original": "すききらいなし",
+    "translation": "没有特别偏好",
+    "index": 171
+  },
+  {
+    "key": "B2W2_messages_common_0179_0172",
+    "original": "かっこよさに　みがきが　かかった！",
+    "translation": "磨炼了帅气！",
+    "index": 172
+  },
+  {
+    "key": "B2W2_messages_common_0179_0173",
+    "original": "たくましさに　みがきが　かかった！",
+    "translation": "磨炼了强壮！",
+    "index": 173
+  },
+  {
+    "key": "B2W2_messages_common_0179_0174",
+    "original": "うつくしさに　みがきが　かかった！",
+    "translation": "磨炼了美丽！",
+    "index": 174
+  },
+  {
+    "key": "B2W2_messages_common_0179_0175",
+    "original": "かわいさに　みがきが　かかった！",
+    "translation": "磨炼了可爱！",
+    "index": 175
+  },
+  {
+    "key": "B2W2_messages_common_0179_0176",
+    "original": "かしこさに　みがきが　かかった！",
+    "translation": "磨炼了聪明！",
+    "index": 176
+  },
+  {
+    "key": "B2W2_messages_common_0179_0177",
+    "original": "なにも　かわらなかった！",
+    "translation": "没有任何变化！",
+    "index": 177
+  },
+  {
+    "key": "B2W2_messages_common_0179_0178",
+    "original": "もう　これいじょう　たべないみたい",
+    "translation": "似乎已经吃不下了。",
+    "index": 178
+  },
+  {
+    "key": "B2W2_messages_common_0179_0179",
+    "original": "きねんリボン",
+    "translation": "纪念奖章",
+    "index": 179
+  },
+  {
+    "key": "B2W2_messages_common_0179_0180",
+    "original": "くわしく",
+    "translation": "详细",
+    "index": 180
+  },
+  {
+    "key": "B2W2_messages_common_0179_0181",
+    "original": "もどる",
+    "translation": "返回",
+    "index": 181
+  },
+  {
+    "key": "B2W2_messages_common_0179_0182",
+    "original": "もっているかず",
+    "translation": "持有数",
+    "index": 182
+  },
+  {
+    "key": "B2W2_messages_common_0179_0183",
+    "original": "[0202,0000]こ",
+    "translation": "[0202,0000]个",
+    "index": 183
+  },
+  {
+    "key": "B2W2_messages_common_0179_0184",
+    "original": "[0202,0000]",
+    "translation": "[0202,0000]",
+    "index": 184
+  },
+  {
+    "key": "B2W2_messages_common_0179_0185",
+    "original": "／",
+    "translation": "／",
+    "index": 185
+  },
+  {
+    "key": "B2W2_messages_common_0179_0186",
+    "original": "[0202,0000]",
+    "translation": "[0202,0000]",
+    "index": 186
+  },
+  {
+    "key": "B2W2_messages_common_0179_0187",
+    "original": "スピード",
+    "translation": "速度",
+    "index": 187
+  },
+  {
+    "key": "B2W2_messages_common_0179_0188",
+    "original": "パワー",
+    "translation": "力量",
+    "index": 188
+  },
+  {
+    "key": "B2W2_messages_common_0179_0189",
+    "original": "テクニック",
+    "translation": "技巧",
+    "index": 189
+  },
+  {
+    "key": "B2W2_messages_common_0179_0190",
+    "original": "スタミナ",
+    "translation": "耐力",
+    "index": 190
+  },
+  {
+    "key": "B2W2_messages_common_0179_0191",
+    "original": "ジャンプ",
+    "translation": "跳跃",
+    "index": 191
+  },
+  {
+    "key": "B2W2_messages_common_0179_0192",
+    "original": "かがやくはっぱ",
+    "translation": "闪耀的叶片",
+    "index": 192
+  },
+  {
+    "key": "B2W2_messages_common_0179_0193",
+    "original": "わすれさせる！",
+    "translation": "忘记！",
+    "index": 193
+  },
+  {
+    "key": "B2W2_messages_common_0179_0194",
+    "original": "[BD02]いれかえ",
+    "translation": "[BD02]换位置！",
+    "index": 194
+  },
+  {
+    "key": "B2W2_messages_common_0179_0195",
+    "original": "イベントリボン[0201,0000]",
+    "translation": "活动奖章[0201,0000]",
+    "index": 195
+  }
+]

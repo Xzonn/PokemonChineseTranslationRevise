@@ -1,0 +1,542 @@
+[
+  {
+    "key": "BW_messages_script_0021_0000",
+    "original": "チェレン『ついてきなよ\\f\n",
+    "translation": "黑连：跟我来。\\f\n",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_script_0021_0001",
+    "original": "このまま　まっすぐ　すすめば\nポケモンセンター\\f\nあと……\nよければ　これを　つかいなよ\\f\n",
+    "translation": "顺着这里笔直走过去，\n就是宝可梦中心了。\\f\n另外……\n如果需要，就用这个吧。\\f\n",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_script_0021_0002",
+    "original": "チェレン『カゴのみを　ポケモンに\nもたせておけば　ねむらされても\\r\nポケモンは　かいふくして　めざめる\\f\nついでに　アドバイス\\f\nシッポウシティの　ジムリーダーは\nノーマルタイプの　つかいて\\f\nかくとうタイプの　ポケモンが　いると\nかなり　ゆうり　かもね\\f\n",
+    "translation": "黑连：携带了零余果的宝可梦，\n即便陷入了睡眠状态\\r\n也可以醒过来。\\f\n顺便给你个建议：\\f\n七宝市的道馆馆主\n擅长使用的属性是一般属性。\\f\n如果用格斗属性的宝可梦来对付，\n说不定会十分有利。\\f\n",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_script_0021_0003",
+    "original": "Ｎ『[BE09,0001]ボクは……　ダレにも\nみえない　ものが　みたいんだ\\f\nボールの　なかの\nポケモンたちの　りそう\\f\nトレーナーという\nありかたの　しんじつ\\f\nそして　ポケモンが\nかんぜんと　なった　みらい……\\f\nキミも　みたいだろう？[BE09,0000]",
+    "translation": "N：[BE09,0001]我……想看到其他人\n都看不到的东西。\\f\n精灵球中的\n宝可梦的理想，\\r\n训练家这一身份\\r\n存在的真实，\\r\n以及宝可梦\\r\n成为完全的未来……\\f\n你也想看看吧？[BE09,0000]",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_script_0021_0004",
+    "original": "Ｎ『[BE09,0001]そうかい\\f\nでは　ボクと\nボクの　トモダチで\\r\nみらいを　みることが　できるか\\r\nキミで　たしかめさせて　もらうよ[BE09,0000]\\f\n",
+    "translation": "N：[BE09,0001]是这样吗？\\f\n那就利用你确认一下，\n我和我的朋友\\r\n能不能够看到未来吧。[BE09,0000]\\f\n",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_script_0021_0005",
+    "original": "Ｎ『[BE09,0001]……ふうん\nきたいはずれ　だな\\f\nそれよりも　ボクと\nボクの　トモダチで\\r\nみらいを　みることが　できるか\\r\nキミで　たしかめさせて　もらうよ[BE09,0000]\\f\n",
+    "translation": "N：[BE09,0001]……哼。\n真令我失望。\\f\n那就利用你确认一下，\n我和我的朋友\\r\n能不能够看到未来吧。[BE09,0000]\\f\n",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_script_0021_0006",
+    "original": "Ｎ『[BE09,0001]いまの　ボクの　トモダチとでは\nポケモンを　すくいだせない……\\f\nせかいを　かえるための\nすうしきは　とけない……\\f\nボクには　ちからが　ひつようだ……\nだれもが　なっとくする　ちから……[BE09,0000]\\f\n",
+    "translation": "N：[BE09,0001]仅凭我现在的这些朋友，\n还无法拯救全部宝可梦……\\f\n还无法解开\n能够改变世界的算式……\\f\n我需要力量……\n任何人都能接受的力量……[BE09,0000]\\f\n",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_script_0021_0007",
+    "original": "no data",
+    "translation": "no data",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_script_0021_0008",
+    "original": "……ひつような\nちからは　わかっている\\f\n……えいゆうと　ともに\nこの　イッシュちほうを　つくった\\r\nでんせつの　ポケモン　レシラム！\\f\nボクは　えいゆうに　なり\nキミと　トモダチに　なる！\\f\n",
+    "translation": "……我已经知道了\n我所需要的力量。\\f\n……传说的宝可梦莱希拉姆，\n你曾和英雄一起在合众地区建国！\\f\n我要成为英雄，\n并与你成为朋友！\\f\n",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_script_0021_0009",
+    "original": "……ひつような\nちからは　わかっている\\f\n……えいゆうと　ともに\nこの　イッシュちほうを　つくった\\r\nでんせつの　ポケモン　ゼクロム！\\f\nボクは　えいゆうに　なり\nキミと　トモダチに　なる！\\f\n",
+    "translation": "……我已经知道了\n我所需要的力量。\\f\n……传说的宝可梦捷克罗姆，\n你曾和英雄一起在合众地区建国！\\f\n我要成为英雄，\n并与你成为朋友！\\f\n",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_script_0021_0010",
+    "original": "？？？『やあ　アロエねえさん\nなにか　いいカセキは　みつかったかい？\\f\n",
+    "translation": "？？？：哟，芦荟姐姐，\n发现什么好化石了吗？\\f\n",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_script_0021_0011",
+    "original": "アロエ『アンタ　また\nいきづまったのかい？\\f\n",
+    "translation": "芦荟：你又缺乏创作灵感了？\\f\n",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_script_0021_0012",
+    "original": "[0100,0000]！\\f\nこいつさ　こうみえても\nヒウンジムの　ジムリーダーで\\r\nアーティって　いうんだよ！\\f\n",
+    "translation": "[0100,0000]！\\f\n你别看他这个样子，\n他可是飞云市的道馆馆主\\r\n亚堤哦！\\f\n",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_script_0021_0013",
+    "original": "アーティ『……んうん？\nなんとなく　きぶんてんかん　かな？\\f\nでさ　なんとなく　たいへんそうだけど\nひょっとして　なんか　ありまして？\\f\n",
+    "translation": "亚堤：嗯……\n应该说是想转换一下心情吧？\\f\n话说回来，你们这么急急忙忙的，\n难不成发生什么事了吗？\\f\n",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_script_0021_0014",
+    "original": "アロエ『そうなんだよ！！\nてんじひんを　もっていかれてさ！\\f\n",
+    "translation": "芦荟：是啊！！\n我们的展示品被人拿走了！\\f\n",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_script_0021_0015",
+    "original": "ベル『ねえねえ　[0100,0000]\nみんな　あつまって　どうしたの？\\f\n",
+    "translation": "白露：喂，[0100,0000]。\n这是怎么了？为什么都聚在一起？\\f\n",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_script_0021_0016",
+    "original": "チェレン『……[0100,0000]\nなにか　もんだい　でも？\\f\n",
+    "translation": "黑连：……[0100,0000]，\n有什么问题吗？\\f\n",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_script_0021_0017",
+    "original": "アロエ『なんだいなんだい？\nこのこたちは……？\\r\nアンタの　ともだちかい？\\f\n……　……　……\n……　……　……\\f\nベルに　チェレン……\nなるほど　トレーナーなんだね！\\f\nそれなら　てわけするよ\nあたしゃ　こっちね\\f\n",
+    "translation": "芦荟：怎么了怎么了？\n这些孩子是……？\\r\n你的朋友吗？\\f\n……　……　……\n……　……　……\\f\n白露和黑连……\n原来如此，是训练家啊！\\f\n那我们分头行动吧，\n我去这边。\\f\n",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_script_0021_0018",
+    "original": "そして　アンタたち！\\f\nチェレンと　ベルは\nはくぶつかんに　のこってちょうだい！\\f\n",
+    "translation": "然后是你们两个，\n黑连和白露，\\r\n能替我留在博物馆吗？\\f\n",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_script_0021_0019",
+    "original": "で　アーティと　[0100,0000]は\nヤグルマのもりを　さがしておくれよ！\\f\nいい？　アーティ\nアンタが　あんない　してやんな\\f\nじゃ　たのんだよ！\\f\n",
+    "translation": "接着，亚堤和[0100,0000]，\n帮我去矢车森林找找看吧！\\f\n听好了，亚堤，\n就由你来带路！\\f\n那么，拜托各位了！\\f\n",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_script_0021_0020",
+    "original": "アーティ『さてさて……\nきみ……　[0100,0000]くんだっけ？　\\f\nじゃあ　いこうか\nドロボウたいじ　とやらにさ\\f\n",
+    "translation": "亚堤：准备行动吧……\n你……是叫[0100,0000]吧？\\f\n我们走吧，\n一起去抓小偷！\\f\n",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_script_0021_0021",
+    "original": "アーティ『さてさて……\nきみ……　[0100,0000]さんだっけ？\\f\nじゃあ　いこうか\nドロボウたいじ　とやらにさ\\f\n",
+    "translation": "亚堤：准备行动吧……\n你……是叫[0100,0000]吧？\\f\n我们走吧，\n一起去抓小偷！\\f\n",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_script_0021_0022",
+    "original": "ベル『あっ　[0100,0000]\nこれを　もっていってよ！\\f\nマコモさんから　あずかってたの\nダウジングマシン！\\f\n",
+    "translation": "白露：啊，[0100,0000]，\n带上这个！\\f\n这是真菰交给我保管的\n探宝器！\\f\n",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_script_0021_0023",
+    "original": "ダウジングマシンを　つかうと\nめには　みえないけれど\\f\nかくれている　どうぐの\nばしょが　わかるんだって！\\f\n",
+    "translation": "听说有些隐藏道具是看不到的，\n而使用探宝器之后，\\r\n就能知晓它们的位置了！\\f\n",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_script_0021_0024",
+    "original": "チェレン『とりあえず　はくぶつかんを\nまもれば　いいんだね？\\f\n",
+    "translation": "黑连：虽然不了解情况，\n但只要我保护好博物馆就可以了吧？\\f\n",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_script_0021_0025",
+    "original": "ベル『あっ　あたしも！\\f\n",
+    "translation": "白露：啊，我也是！\\f\n",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_script_0021_0026",
+    "original": "アロエ『こっちの　ほうには\nプラズマだん　いないみたいだけど\\r\nここを　うごくわけにも　いかないし\\f\nアンタ……　ヤグルマのもりを\nしっかり　さがしておくれよ！",
+    "translation": "芦荟：虽说这里应该没有等离子队，\n但我也不得不守在这里。\\f\n就请你……\n好好帮我搜查一下矢车森林吧！",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_script_0021_0027",
+    "original": "だれも　つかっていない　ふるびた\nいふくの　こうじょうや　そうこを\\f\nきぼうにあふれた　わかい　ひとたちが\nアトリエとして　つかいだしたの\\f\nそれが　げいじゅつのまち　とよばれる\nシッポウシティの　はじまりね",
+    "translation": "一群满怀希望的年轻人，\n将无人使用的古旧服装厂和仓库，\\r\n改造成了艺术工作室。\\f\n这便是七宝市被称作艺术之都的起源。",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_script_0021_0028",
+    "original": "この　そうこ……\nなかで　いいもの　うってるぜ",
+    "translation": "这个仓库里面……\n正在卖些好东西哦。",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_script_0021_0029",
+    "original": "ただの　そうこ　だったのに\nこんなに　にんきが　でるなんて……\\r\nおばさん　かちかんが　ゆらいじゃうわ",
+    "translation": "连个仓库都能那么受欢迎……\n大婶的价值观要被动摇了啊。",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_script_0021_0030",
+    "original": "シッポウシティは　オシャレどが\nたかくて　あこがれの　まち　なの！\\f\nほどよく　じみ　なのも\nかえって　かっこいいんだよね",
+    "translation": "七宝市是一座十分时髦的城市，\n我非常憧憬这里！\\f\n恰到好处的朴素，\n反而显得很帅气呢。",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_script_0021_0031",
+    "original": "アコーディオンの　ねいろ　どうですか？",
+    "translation": "手风琴的音色如何？",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_script_0021_0032",
+    "original": "ここは　シッポウシティ\nシッポウは　ななつの　たからもの",
+    "translation": "这里是七宝市，\n七宝是七种宝物。",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_script_0021_0033",
+    "original": "カフェ　ソーコ\nすいようびは　おいしいサービス！",
+    "translation": "仓库咖啡馆。\n每周三赠送美味！",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_script_0021_0034",
+    "original": "シッポウシティ　ポケモンジム\nリーダー　アロエ\\r\n\nナチュラル　ボーン　ママ",
+    "translation": "七宝市宝可梦道馆\n馆主：芦荟\\r\n\n自然骸骨之母",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_script_0021_0035",
+    "original": "アララギ『……アデクさんから\nはなしは　きいたわ\\f\n[0100,0000]\nたいへんな　ことに\\r\nまきこまれちゃったのね……\\f\n",
+    "translation": "红豆杉：……我已经听\n阿戴克先生说过了。\\f\n[0100,0000]，看来你被卷入了\n很不得了的事情里啊……\\f\n",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_script_0021_0036",
+    "original": "アロエ『これ　かい？\\f\n",
+    "translation": "芦荟：是这个吗？\\f\n",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_script_0021_0037",
+    "original": "ベル『それって……\\f\nリゾートデザートで　みつかった\nふるいいし　じゃあ\\f\n",
+    "translation": "白露：这不是……\\f\n在荒野名胜区发现的\n古老的石头嘛！\\f\n",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_script_0021_0038",
+    "original": "アロエ『ああ　そうだけど\nほんとうに　ドラゴンポケモン　かい？\\f\n",
+    "translation": "芦荟：嗯，是这样没错。\n这真的是龙宝可梦吗？\\f\n",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_script_0021_0039",
+    "original": "アララギパパ『うむ……！\\f\nリュウラセンのとうを\nちょうさ　したところ\\f\nこの　ダークストーンと\nおなじ　じだいを　しめす\\r\nせいぶんが　あったんだよ！\\f\n",
+    "translation": "红豆杉的爸爸：嗯……！\\f\n调查龙螺旋之塔时，\n我们有了一个发现：\\f\n那里含有与这颗黑暗石\n属于同一时代的\\r\n成分！\\f\n",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_script_0021_0040",
+    "original": "アララギパパ『うむ……！\\f\nリュウラセンのとうを\nちょうさ　したところ\\f\nこの　ライトストーンと\nおなじ　じだいを　しめす\\r\nせいぶんが　あったんだよ！\\f\n",
+    "translation": "红豆杉的爸爸：嗯……！\\f\n调查龙螺旋之塔时，\n我们有了一个发现：\\f\n那里含有与这颗光明石\n属于同一时代的\\r\n成分！\\f\n",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_script_0021_0041",
+    "original": "アララギ『……ということを\nわたしが　しらべたのね\\f\n",
+    "translation": "红豆杉：……这件事是由我调查的。\\f\n",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_script_0021_0042",
+    "original": "アロエ『さすがだね\\f\n",
+    "translation": "芦荟：真不愧是你。\\f\n",
+    "index": 42
+  },
+  {
+    "key": "BW_messages_script_0021_0043",
+    "original": "ベル『それにしてもお\\f\nあのとき　プラズマだんが\nその　ふるいいし　に\\r\nきづかなくて　よかったですねえ\\f\n",
+    "translation": "白露：不过话说回来，\n当初等离子队没能注意到它，\\r\n真的是万幸啊。\\f\n",
+    "index": 43
+  },
+  {
+    "key": "BW_messages_script_0021_0044",
+    "original": "アロエ『そうだね\\f\nいま　かんがえると　あいつら\nでんせつの　ドラゴンポケモンを\\r\nふっかつ　させるつもりで\\f\nドラゴンのホネを\nうばおうと　したんだね\\f\n",
+    "translation": "芦荟：是啊。\\f\n现在回想起来，\n那些家伙为了复活\\r\n传说的龙宝可梦，\\r\n才打算抢走龙之骨啊。\\f\n",
+    "index": 44
+  },
+  {
+    "key": "BW_messages_script_0021_0045",
+    "original": "じゃあ\n[0100,0000]　これを……\\f\n",
+    "translation": "既然这样，\n[0100,0000]，这个就给你吧……\\f\n",
+    "index": 45
+  },
+  {
+    "key": "BW_messages_script_0021_0046",
+    "original": "アデク『ちょっと　まつんだ\n[0100,0000]！\\f\n",
+    "translation": "阿戴克：等一下，[0100,0000]！\\f\n",
+    "index": 46
+  },
+  {
+    "key": "BW_messages_script_0021_0047",
+    "original": "その　ダークストーンを\nてにする　ということは\\r\nわしに　なにか　あったとき\\f\nＮと　たたかうと　いうことだぞ\nそれで　いいんだな？",
+    "translation": "收下这颗黑暗石，\n就意味着一旦我有什么万一，\\r\n你就要与Ｎ对战。\\f\n你真的准备好了吗？",
+    "index": 47
+  },
+  {
+    "key": "BW_messages_script_0021_0048",
+    "original": "その　ライトストーンを\nてにする　ということは\\r\nわしに　なにか　あったとき\\f\nＮと　たたかうと　いうことだぞ\nそれで　いいんだな？",
+    "translation": "收下这颗光明石，\n就意味着一旦我有什么万一，\\r\n你就要与Ｎ对战。\\f\n你真的准备好了吗？",
+    "index": 48
+  },
+  {
+    "key": "BW_messages_script_0021_0049",
+    "original": "アデク『……いまのが\nおまえの　かくご　なんだな\\f\nわかった\nこころして　うけとれい\\f\n",
+    "translation": "阿戴克：……这就是你的觉悟啊。\\f\n我明白了。\n那就郑重地收下吧。\\f\n",
+    "index": 49
+  },
+  {
+    "key": "BW_messages_script_0021_0050",
+    "original": "アデク『では\nＮの　のぞむ　せかい……\\f\nポケモンと　トレーナーとが\nきりはなされる　せかいを　まつのか？",
+    "translation": "阿戴克：那么，你要眼看着\nＮ所期望的世界……\\f\n宝可梦与训练家被迫分离的\n世界到来吗？",
+    "index": 50
+  },
+  {
+    "key": "BW_messages_script_0021_0051",
+    "original": "アデク『それでも……\nそれでもだ！　たのむ！\\f\nいざ！　というときの　ため\nストーンを　うけとってくれい！",
+    "translation": "阿戴克：即便如此……\n即便如此啊！还是拜托你了！\\f\n以防万一，\n把这个石头收下吧！",
+    "index": 51
+  },
+  {
+    "key": "BW_messages_script_0021_0052",
+    "original": "アデク『……すまぬ\nおしつける　かたちに　なって\\f\nみんなと　ポケモンが\nともに　くらせる　せかい……\\r\nいざ　というときは　まもってくれ！\\f\n",
+    "translation": "阿戴克：……抱歉，我这么强迫你。\\f\n如果有什么万一……\n还请你保护好这个\\r\n人类与宝可梦共同生活的世界！\\f\n",
+    "index": 52
+  },
+  {
+    "key": "BW_messages_script_0021_0053",
+    "original": "アロエ『……そうか\\f\nこの　ダークストーンは\nいざ　というときに\\f\nあたしらと　ポケモンたちの\nりそうの　みらいを　まもるんだね\\f\n[0100,0000]\nだいじに　しておくれよ\\f\n",
+    "translation": "芦荟：……原来如此。\\f\n这颗黑暗石能够在关键的时刻\n保护我们和宝可梦理想中的未来啊。\\f\n[0100,0000]，\n一定要好好珍惜啊。\\f\n",
+    "index": 53
+  },
+  {
+    "key": "BW_messages_script_0021_0054",
+    "original": "アロエ『……そうか\\f\nこの　ライトストーンは\nいざ　というときに\\f\nあたしらと　ポケモンたちの\nしんじつの　みらいを　まもるんだね\\f\n[0100,0000]\nだいじに　しておくれよ\\f\n",
+    "translation": "芦荟：……原来如此。\\f\n这颗光明石能够在关键的时刻\n保护我们和宝可梦真实的未来啊。\\f\n[0100,0000]，\n一定要好好珍惜啊。\\f\n",
+    "index": 54
+  },
+  {
+    "key": "BW_messages_script_0021_0055",
+    "original": "アララギパパ『……\\f\nで　どうすれば\nストーンから　ドラゴンポケモンが\\r\nめざめると　いうのかね？",
+    "translation": "红豆杉的爸爸：……\\f\n那么，我们要怎么做，\n才能让龙宝可梦\\r\n从石头中苏醒过来呢？",
+    "index": 55
+  },
+  {
+    "key": "BW_messages_script_0021_0056",
+    "original": "あっ？",
+    "translation": "啊？",
+    "index": 56
+  },
+  {
+    "key": "BW_messages_script_0021_0057",
+    "original": "……",
+    "translation": "……",
+    "index": 57
+  },
+  {
+    "key": "BW_messages_script_0021_0058",
+    "original": "えーと",
+    "translation": "这个嘛——",
+    "index": 58
+  },
+  {
+    "key": "BW_messages_script_0021_0059",
+    "original": "アロエ『そうだよ！\nあいつらが　いるじゃないか\\f\n",
+    "translation": "芦荟：对了！\n不是有他们俩在嘛！\\f\n",
+    "index": 59
+  },
+  {
+    "key": "BW_messages_script_0021_0060",
+    "original": "アデク『そうか\nあいつらが　おったな\\f\n",
+    "translation": "阿戴克：对啊，\n还有他俩呢。\\f\n",
+    "index": 60
+  },
+  {
+    "key": "BW_messages_script_0021_0061",
+    "original": "[0100,0000]！\nソウリュウシティに　むかうぞ\\f\nあの　まちの　ジムリーダーは\nドラゴンポケモンの　つかいて\\r\nなにか　しっているかも　しれぬ\\f\nさきに　いって　まっておるぞ！\nではな！\\f\n",
+    "translation": "[0100,0000]！\n去双龙市吧。\\f\n那里的道馆馆主使用的是龙宝可梦，\n说不定会知道些什么。\\f\n我先行一步，去那边等你了！\n再会！\\f\n",
+    "index": 61
+  },
+  {
+    "key": "BW_messages_script_0021_0062",
+    "original": "アララギ『そっか！\\f\nソウリュウの　アイリスちゃん　なら\nなにか　しっているかも！\\f\n",
+    "translation": "红豆杉：对了！\\f\n双龙市的艾莉丝\n说不定会知道些什么！\\f\n",
+    "index": 62
+  },
+  {
+    "key": "BW_messages_script_0021_0063",
+    "original": "アララギ『そっか！\\f\nソウリュウの　シャガさん　なら\nなにか　ごぞんじかも！\\f\n",
+    "translation": "红豆杉：对了！\\f\n双龙市的夏卡先生\n说不定会了解什么！\\f\n",
+    "index": 63
+  },
+  {
+    "key": "BW_messages_script_0021_0064",
+    "original": "アララギパパ『[0100,0000]よ\\f\nおまえさんの　すぐ　となりには\nいつも　ポケモンが　いること\\r\nわすれるんじゃ　ないよ\\f\n",
+    "translation": "红豆杉的爸爸：[0100,0000]！\\f\n无论何时何地，\n宝可梦都一直会陪伴在你的左右。\\r\n这一点可千万不要忘记啊。\\f\n",
+    "index": 64
+  },
+  {
+    "key": "BW_messages_script_0021_0065",
+    "original": "アララギ『ドラゴンポケモンが\nどのような　そんざい　なのか\\f\nめざめさせる　ほうほうが　あるのか\nしらべるため　わたしたちは\\r\nけんきゅうじょに　もどるわね……\\f\n",
+    "translation": "红豆杉：我们要先回研究所了。\\f\n龙宝可梦究竟是怎样一种存在？\n到底有没有令其苏醒的办法？\\r\n这些问题还都等着我们去研究……\\f\n",
+    "index": 65
+  },
+  {
+    "key": "BW_messages_script_0021_0066",
+    "original": "アロエ『あんしん　しな！\\f\nアンタに　なにか　あれば\nあたしたちが　かけつけるからさ！\\f\n",
+    "translation": "芦荟：放心吧！\\f\n你若是有什么事情，\n我们随叫随到！\\f\n",
+    "index": 66
+  },
+  {
+    "key": "BW_messages_script_0021_0067",
+    "original": "アロエ『あんしん　しな！\\f\nアンタに　なにか　あれば\nあたしたちが　かけつけるからさ！",
+    "translation": "芦荟：放心吧！\\f\n你若是有什么事情，\n我们随叫随到！\\f\n",
+    "index": 67
+  },
+  {
+    "key": "BW_messages_script_0021_0068",
+    "original": "ベル『……なんだか\nたいへんそう　ってことしか\\r\nわからなかったんだけどお\\f\n……[0100,0000]\nソウリュウシティは　わかる？\\f\nセッカシティから\nシリンダーブリッジを　わたった\\r\nさきに　あるんだって\\f\nいまの　せつめいで\nよく　わからなかったら\\r\nタウンマップを　みてね……\\f\n",
+    "translation": "白露：……我只听明白了，\n好像是件不得了的事。\\f\n……[0100,0000]，\n你知道双龙市在哪吗？\\f\n从雪花市出发，\n穿过圆筒桥后再往前走\\r\n就可以抵达了。\\f\n如果不太明白我刚才说的话，\n就看看城镇地图吧……\\f\n",
+    "index": 68
+  },
+  {
+    "key": "BW_messages_script_0021_0069",
+    "original": "ベル『……なんだか\nたいへんそう　ってことしか\\r\nわからなかったんだけどお\\f\n……[0100,0000]\nソウリュウシティは　わかる？\\f\nセッカシティから\nシリンダーブリッジを　わたった\\r\nさきに　あるんだって\\f\nいまの　せつめいで\nよく　わからなかったら\\r\nタウンマップを　みてね……",
+    "translation": "白露：……我只听明白了，\n好像是件不得了的事。\\f\n……[0100,0000]，\n你知道双龙市在哪吗？\\f\n从雪花市出发，\n穿过圆筒桥后再往前走\\r\n就可以抵达了。\\f\n如果不太明白我刚才说的话，\n就看看城镇地图吧……",
+    "index": 69
+  },
+  {
+    "key": "BW_messages_script_0021_0070",
+    "original": "no data",
+    "translation": "no data",
+    "index": 70
+  },
+  {
+    "key": "BW_messages_script_0021_0071",
+    "original": "no data",
+    "translation": "no data",
+    "index": 71
+  },
+  {
+    "key": "BW_messages_script_0021_0072",
+    "original": "no data",
+    "translation": "no data",
+    "index": 72
+  },
+  {
+    "key": "BW_messages_script_0021_0073",
+    "original": "no data",
+    "translation": "no data",
+    "index": 73
+  },
+  {
+    "key": "BW_messages_script_0021_0074",
+    "original": "no data",
+    "translation": "no data",
+    "index": 74
+  },
+  {
+    "key": "BW_messages_script_0021_0075",
+    "original": "no data",
+    "translation": "no data",
+    "index": 75
+  },
+  {
+    "key": "BW_messages_script_0021_0076",
+    "original": "no data",
+    "translation": "no data",
+    "index": 76
+  },
+  {
+    "key": "BW_messages_script_0021_0077",
+    "original": "no data",
+    "translation": "no data",
+    "index": 77
+  },
+  {
+    "key": "BW_messages_script_0021_0078",
+    "original": "no data",
+    "translation": "no data",
+    "index": 78
+  },
+  {
+    "key": "BW_messages_script_0021_0079",
+    "original": "no data",
+    "translation": "no data",
+    "index": 79
+  },
+  {
+    "key": "BW_messages_script_0021_0080",
+    "original": "no data",
+    "translation": "no data",
+    "index": 80
+  },
+  {
+    "key": "BW_messages_script_0021_0081",
+    "original": "no data",
+    "translation": "no data",
+    "index": 81
+  },
+  {
+    "key": "BW_messages_script_0021_0082",
+    "original": "no data",
+    "translation": "no data",
+    "index": 82
+  },
+  {
+    "key": "BW_messages_script_0021_0083",
+    "original": "no data",
+    "translation": "no data",
+    "index": 83
+  },
+  {
+    "key": "BW_messages_script_0021_0084",
+    "original": "no data",
+    "translation": "no data",
+    "index": 84
+  },
+  {
+    "key": "BW_messages_script_0021_0085",
+    "original": "no data",
+    "translation": "no data",
+    "index": 85
+  },
+  {
+    "key": "BW_messages_script_0021_0086",
+    "original": "no data",
+    "translation": "no data",
+    "index": 86
+  },
+  {
+    "key": "BW_messages_script_0021_0087",
+    "original": "no data",
+    "translation": "no data",
+    "index": 87
+  },
+  {
+    "key": "BW_messages_script_0021_0088",
+    "original": "no data",
+    "translation": "no data",
+    "index": 88
+  },
+  {
+    "key": "BW_messages_script_0021_0089",
+    "original": "no data",
+    "translation": "no data",
+    "index": 89
+  }
+]

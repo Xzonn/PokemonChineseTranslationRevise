@@ -1,0 +1,110 @@
+[
+  {
+    "key": "B2W2_messages_script_0412_0000",
+    "original": "ミッションを　かいしします\nしばらく　おまちください……",
+    "translation": "任务开始，\n请稍等……",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_script_0412_0001",
+    "original": "フェスミッション　しゅうりょう！\\f\n",
+    "translation": "庆典任务结束！\\f\n",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_script_0412_0002",
+    "original": "フェスミッションの　ないようを\nかくにん　します\\f\n",
+    "translation": "确认庆典任务的\n内容。\\f\n",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_script_0412_0003",
+    "original": "フェスミッションを\nリタイアしました\\f\n",
+    "translation": "放弃了\n庆典任务。\\f\n",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_script_0412_0004",
+    "original": "つうしんが　せつだん　されたので\nフェスミッションを　しゅうりょう　します\\f\n",
+    "translation": "连接已断开，\n庆典任务即将结束。\\f\n",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_script_0412_0005",
+    "original": "さんかに　しっぱい　しました\\f\n\nのこり　じかんが　すくないと\nさんか　できないことが　あります",
+    "translation": "参加失败。\\f\n\n剩余时间不多的话\n就没办法参加。",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_script_0412_0006",
+    "original": "さんか　できない　ミッションでした\\f\n\nのこり　じかんが　すくないと\nさんか　できないことが　あります",
+    "translation": "这个任务不能参加。\\f\n\n时间剩余不多的话\n就没办法参加。",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_script_0412_0007",
+    "original": "この　ミッションには\nまだ　さんか　できません\\f\n\nぼうけんを　すすめることで\nあそべる　ミッションが　ふえます！",
+    "translation": "这个任务\n还不能参加。\\f\n\n冒险进程不断推进，\n可以玩的任务就会增多！",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_script_0412_0008",
+    "original": "[BD02]「[0140,0000]」",
+    "translation": "[BD02]“[0140,0000]”",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_script_0412_0009",
+    "original": "ほうしゅう　[BD03,0010][0109,0000][0203,0001]こ",
+    "translation": "报酬　[BD03,0010][0109,0000][0203,0001]个",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_script_0412_0010",
+    "original": "ほうしゅう　[BD03,0010][0109,0000][0203,0001]こ～",
+    "translation": "报酬　[BD03,0010][0109,0000][0203,0001]个～",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_script_0412_0011",
+    "original": "のこりじかん　[BD03,0010][0203,0002]ふん[0201,0003]びょう",
+    "translation": "剩余时间　[BD03,0010][0203,0002]分[0201,0003]秒",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_script_0412_0012",
+    "original": "のこりじかん　[BD03,0010][0201,0003]びょう",
+    "translation": "剩余时间　[BD03,0010][0201,0003]秒",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_script_0412_0013",
+    "original": "クリアもくひょう[BD03,0010][0203,0004]",
+    "translation": "完成目标[BD03,0010][0203,0004]",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_script_0412_0014",
+    "original": "クリアもくひょう[BD03,0010][0203,0004]にん",
+    "translation": "完成目标[BD03,0010][0203,0004]人",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_script_0412_0015",
+    "original": "クリアもくひょう[BD03,0010][0203,0004]ひき",
+    "translation": "完成目标[BD03,0010][0203,0004]只",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_script_0412_0016",
+    "original": "クリアもくひょう[BD03,0010][0203,0004]こ",
+    "translation": "完成目标[BD03,0010][0203,0004]个",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_script_0412_0017",
+    "original": "クリアもくひょう[BD03,0010][0203,0004]かい",
+    "translation": "完成目标[BD03,0010][0203,0004]次",
+    "index": 17
+  }
+]

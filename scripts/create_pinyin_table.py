@@ -1,4 +1,5 @@
 import csv
+import os
 import struct
 
 from helper import PATH_CHAR_TABLE, PATH_PINYIN_TABLE, PATH_PINYIN_TABLE_DATA
@@ -26,7 +27,7 @@ def encode_pinyin(pinyin):
   return code
 
 
-def create_binary_pinyin_table(pinyin_table, output_filename, encoding_table):
+def create_binary_pinyin_table(pinyin_table, output_filename, encoding_table, *, if_changed=False):
   pinyin_entries = []
   all_codes = []
   offset = 0
@@ -42,11 +43,16 @@ def create_binary_pinyin_table(pinyin_table, output_filename, encoding_table):
   header_size = 0x10
   index_table_size = len(pinyin_entries) * 8
   third_part_offset = (header_size + index_table_size + 0xF) & ~0xF
+  data = struct.pack("<4I", len(pinyin_entries), third_part_offset, max_num_chars, 0)
+  data += b"".join(struct.pack("<IHH", *entry) for entry in pinyin_entries)
+  data += bytes(third_part_offset - header_size - index_table_size)
+  data += b"".join(struct.pack("<H", code) for code in all_codes)
+  if if_changed and os.path.isfile(output_filename):
+    with open(output_filename, "rb") as reader:
+      if reader.read() == data:
+        return
   with open(output_filename, "wb") as writer:
-    writer.write(struct.pack("<4I", len(pinyin_entries), third_part_offset, max_num_chars, 0))
-    writer.writelines(struct.pack("<IHH", *entry) for entry in pinyin_entries)
-    writer.write(bytes(third_part_offset - header_size - index_table_size))
-    writer.writelines(struct.pack("<H", code) for code in all_codes)
+    writer.write(data)
 
 
 def main():

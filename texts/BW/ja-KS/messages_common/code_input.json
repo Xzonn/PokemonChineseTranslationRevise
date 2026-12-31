@@ -1,0 +1,44 @@
+[
+  {
+    "key": "BW_messages_common_0026_0000",
+    "original": "ともだちコードを　入れてください",
+    "translation": "ともだちコードを　入れてください",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0026_0001",
+    "original": "トレインナンバーを\n入れてください（０１－[0201,0000]）",
+    "translation": "トレインナンバーを\n入れてください（０１－[0201,0000]）",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0026_0002",
+    "original": "ランクを　入れてください（０１－[0201,0000]）",
+    "translation": "ランクを　入れてください（０１－[0201,0000]）",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0026_0003",
+    "original": "消す",
+    "translation": "消す",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0026_0004",
+    "original": "終わり",
+    "translation": "終わり",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0026_0005",
+    "original": "そのトレインナンバーは　ありません\n[0201,0000]までの　数字を　入れてください",
+    "translation": "そのトレインナンバーは　ありません\n[0201,0000]までの　数字を　入れてください",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0026_0006",
+    "original": "そのランクは　ありません\n[0201,0000]までの　数字を　入れてください",
+    "translation": "そのランクは　ありません\n[0201,0000]までの　数字を　入れてください",
+    "index": 6
+  }
+]

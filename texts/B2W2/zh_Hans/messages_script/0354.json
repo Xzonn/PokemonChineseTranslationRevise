@@ -1,0 +1,62 @@
+[
+  {
+    "key": "B2W2_messages_script_0354_0000",
+    "original": "プラズマだん『なんだ　おまえら？\\f\n",
+    "translation": "等离子队：你们是什么人？\\f\n",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_script_0354_0001",
+    "original": "[0100,0001]『……いっておく\\f\n\nオレは　いまから　いかるぜッ！！\\f\n",
+    "translation": "[0100,0001]：……我先说好。\\f\n\n接下来，我可要发火了！！\\f\n",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_script_0354_0002",
+    "original": "プラズマだん『クッ……！\nなかまに　しらせないと！\\f\n",
+    "translation": "等离子队：可恶……\n赶紧通知同伴！\\f\n",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_script_0354_0003",
+    "original": "プラズマだん『やばいわ！\nみんなで　スイッチを　まもらなきゃ！\\f\n",
+    "translation": "等离子队：危险！\n大家一起保护开关！\\f\n",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_script_0354_0004",
+    "original": "[0100,0001]『……アイツら　チョロネコ\nつれていなかったな！\\f\n",
+    "translation": "[0100,0001]：……那些家伙\n没有带着扒手猫啊！\\f\n",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_script_0354_0005",
+    "original": "バリア　だな\\f\n",
+    "translation": "护罩啊。\\f\n",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_script_0354_0006",
+    "original": "さっきの　ヤツが　いってたな\\f\n\nスイッチを　おして\nかいじょ　すれば　いいんだ\\f\n\n[0100,0000]！　てわけして\nスイッチを　さがすぜ！\\f\n",
+    "translation": "刚才那家伙说过。\\f\n\n只要按下开关\n就能解除了。\\f\n\n[0100,0000]！分头去找\n开关吧！\\f\n",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_script_0354_0007",
+    "original": "かべの　むこうで\nバリアが　かいじょ　される\\r\n\nおとが　きこえた！！",
+    "translation": "墙的那头传来了\n护罩解除的\\r\n\n声音！！",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_script_0354_0008",
+    "original": "すべての　バリアが　かいじょ　され\nさきに　すすめるように　なった！",
+    "translation": "所有的护罩解除，\n可以继续前进了！",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_script_0354_0009",
+    "original": "あぶない！\nバリアは　でんりゅうで　ビリビリだ！",
+    "translation": "危险！护罩上有\n高压电流！",
+    "index": 9
+  }
+]

@@ -1,0 +1,332 @@
+[
+  {
+    "key": "BW_messages_common_0013_0000",
+    "original": "[0102,0000]を　どうする？",
+    "translation": "[0102,0000]を　どうする？",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0013_0001",
+    "original": "マーキング　してください",
+    "translation": "マーキング　してください",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0013_0002",
+    "original": "本当に　逃がしますか？",
+    "translation": "本当に　逃がしますか？",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0013_0003",
+    "original": "[0102,0000]を　外に　逃がしてあげた",
+    "translation": "[0102,0000]を　外に　逃がしてあげた",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0013_0004",
+    "original": "ばいばい　[0102,0000]！",
+    "translation": "ばいばい　[0102,0000]！",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0013_0005",
+    "original": "手持ちが　一杯です！",
+    "translation": "手持ちが　一杯です！",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0013_0006",
+    "original": "戦うポケモンが　いなくなります！",
+    "translation": "戦うポケモンが　いなくなります！",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0013_0007",
+    "original": "このボックスを　どうしますか？",
+    "translation": "このボックスを　どうしますか？",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0013_0008",
+    "original": "どのボックスに\nジャンプしますか？",
+    "translation": "どのボックスに\nジャンプしますか？",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0013_0009",
+    "original": "どのテーマに　しますか？",
+    "translation": "どのテーマに　しますか？",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0013_0010",
+    "original": "どの　壁紙に　しますか？",
+    "translation": "どの　壁紙に　しますか？",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0013_0011",
+    "original": "ボックス操作を　続けますか？",
+    "translation": "ボックス操作を　続けますか？",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0013_0012",
+    "original": "このボックスは　一杯です！",
+    "translation": "このボックスは　一杯です！",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0013_0013",
+    "original": "バッグが　一杯です！",
+    "translation": "バッグが　一杯です！",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0013_0014",
+    "original": "[0109,0000]を　預かった！",
+    "translation": "[0109,0000]を　預かった！",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0013_0015",
+    "original": "[0109,0000]を　持たせた！",
+    "translation": "[0109,0000]を　持たせた！",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0013_0016",
+    "original": "ポケモンを　タッチ！",
+    "translation": "ポケモンを　タッチ！",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0013_0017",
+    "original": "どのボックスへ　預ける？",
+    "translation": "どのボックスへ　預ける？",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0013_0018",
+    "original": "もちものなし",
+    "translation": "もちものなし",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0013_0019",
+    "original": "♂",
+    "translation": "♂",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0013_0020",
+    "original": "♀",
+    "translation": "♀",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0013_0021",
+    "original": "[0109,0000]を　預かりますか？",
+    "translation": "[0109,0000]を　預かりますか？",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0013_0022",
+    "original": "メールをしまうことは　できません！",
+    "translation": "メールをしまうことは　できません！",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0013_0023",
+    "original": "[0109,0000]を　どうしますか？",
+    "translation": "[0109,0000]を　どうしますか？",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0013_0024",
+    "original": "[0109,0000]を　しまいますか？",
+    "translation": "[0109,0000]を　しまいますか？",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_common_0013_0025",
+    "original": "[0109,0000]を　バッグに　いれた！",
+    "translation": "[0109,0000]を　バッグに　いれた！",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_common_0013_0026",
+    "original": "道具を　持つことが　できます",
+    "translation": "道具を　持つことが　できます",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_common_0013_0027",
+    "original": "メールを　はずしてください！",
+    "translation": "メールを　はずしてください！",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_common_0013_0028",
+    "original": "タマゴを　逃がすことは　できません！",
+    "translation": "タマゴを　逃がすことは　できません！",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_common_0013_0029",
+    "original": "[0102,0000]が　戻ってきちゃった！",
+    "translation": "[0102,0000]が　戻ってきちゃった！",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_common_0013_0030",
+    "original": "心配だったのかな……",
+    "translation": "心配だったのかな……",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_common_0013_0031",
+    "original": "タマゴは　道具を　持てません！",
+    "translation": "タマゴは　道具を　持てません！",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_common_0013_0032",
+    "original": "マークを　タッチしよう！",
+    "translation": "マークを　タッチしよう！",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_common_0013_0033",
+    "original": "ボックスに　おけます！",
+    "translation": "ボックスに　おけます！",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_common_0013_0034",
+    "original": "手持ちに　くわえることが　できます！",
+    "translation": "手持ちに　くわえることが　できます！",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_common_0013_0035",
+    "original": "このボックスは　一杯です！",
+    "translation": "このボックスは　一杯です！",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_common_0013_0036",
+    "original": "手持ちが　一杯です！",
+    "translation": "手持ちが　一杯です！",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_common_0013_0037",
+    "original": "ポケモンを　預ける",
+    "translation": "ポケモンを　預ける",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_common_0013_0038",
+    "original": "ポケモンを　連れていく",
+    "translation": "ポケモンを　連れていく",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_common_0013_0039",
+    "original": "ボックスを　整理する",
+    "translation": "ボックスを　整理する",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_common_0013_0040",
+    "original": "持ち物を　整理する",
+    "translation": "持ち物を　整理する",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_common_0013_0041",
+    "original": "バトルボックス",
+    "translation": "バトルボックス",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_common_0013_0042",
+    "original": "寝かすポケモンを選ぶ",
+    "translation": "寝かすポケモンを選ぶ",
+    "index": 42
+  },
+  {
+    "key": "BW_messages_common_0013_0043",
+    "original": "メールは　移動できません！",
+    "translation": "メールは　移動できません！",
+    "index": 43
+  },
+  {
+    "key": "BW_messages_common_0013_0044",
+    "original": "[0109,0000]を　持てない！",
+    "translation": "[0109,0000]を　持てない！",
+    "index": 44
+  },
+  {
+    "key": "BW_messages_common_0013_0045",
+    "original": "メールを　持っています！",
+    "translation": "メールを　持っています！",
+    "index": 45
+  },
+  {
+    "key": "BW_messages_common_0013_0046",
+    "original": "戦うポケモンが　いなくなります！",
+    "translation": "戦うポケモンが　いなくなります！",
+    "index": 46
+  },
+  {
+    "key": "BW_messages_common_0013_0047",
+    "original": "メールは　移動できません！",
+    "translation": "メールは　移動できません！",
+    "index": 47
+  },
+  {
+    "key": "BW_messages_common_0013_0048",
+    "original": "ここでは　メールを　持たせられません",
+    "translation": "ここでは　メールを　持たせられません",
+    "index": 48
+  },
+  {
+    "key": "BW_messages_common_0013_0049",
+    "original": "タマゴは　選べません！",
+    "translation": "タマゴは　選べません！",
+    "index": 49
+  },
+  {
+    "key": "BW_messages_common_0013_0050",
+    "original": "[0102,0000]を　眠らせます\nよろしいですか？",
+    "translation": "[0102,0000]を　眠らせます\nよろしいですか？",
+    "index": 50
+  },
+  {
+    "key": "BW_messages_common_0013_0051",
+    "original": "このポケモンは\n今は眠くないみたいです",
+    "translation": "このポケモンは\n今は眠くないみたいです",
+    "index": 51
+  },
+  {
+    "key": "BW_messages_common_0013_0052",
+    "original": "ポケモン選択を　続けますか？",
+    "translation": "ポケモン選択を　続けますか？",
+    "index": 52
+  },
+  {
+    "key": "BW_messages_common_0013_0053",
+    "original": "バトルボックスが　ロックされています\nポケモンは　移動できません",
+    "translation": "バトルボックスが　ロックされています\nポケモンは　移動できません",
+    "index": 53
+  },
+  {
+    "key": "BW_messages_common_0013_0054",
+    "original": "バトルボックスが　ロックされています\nもちものは　変更できません",
+    "translation": "バトルボックスが　ロックされています\nもちものは　変更できません",
+    "index": 54
+  }
+]

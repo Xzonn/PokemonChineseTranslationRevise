@@ -1,0 +1,314 @@
+[
+  {
+    "key": "B2W2_messages_common_0404_0000",
+    "original": "トーナメントダウンロード",
+    "translation": "トーナメントダウンロード",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0404_0001",
+    "original": "[013B,0000]",
+    "translation": "[013B,0000]",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0404_0002",
+    "original": "バトルルール：",
+    "translation": "バトルルール：",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0404_0003",
+    "original": "シングルバトル",
+    "translation": "シングルバトル",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0404_0004",
+    "original": "ダブルバトル",
+    "translation": "ダブルバトル",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0404_0005",
+    "original": "トリプルバトル",
+    "translation": "トリプルバトル",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0404_0006",
+    "original": "ローテーションバトル",
+    "translation": "ローテーションバトル",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0404_0007",
+    "original": "トーナメントないよう：",
+    "translation": "トーナメントないよう：",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0404_0008",
+    "original": "ほぞんした　トーナメント",
+    "translation": "ほぞんした　トーナメント",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0404_0009",
+    "original": "でられないポケモン",
+    "translation": "でられないポケモン",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0404_0010",
+    "original": "もたせられない　どうぐ",
+    "translation": "もたせられない　どうぐ",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0404_0011",
+    "original": "もたせられない　わざ",
+    "translation": "もたせられない　わざ",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0404_0012",
+    "original": "なし",
+    "translation": "なし",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0404_0013",
+    "original": "トーナメントデータを　さがしています\nしばらく　おまちください……",
+    "translation": "トーナメントデータを　さがしています\nしばらく　おまちください……",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0404_0014",
+    "original": "ほぞんしたい　トーナメントを\nえらんで　ください\\f\n",
+    "translation": "ほぞんしたい　トーナメントを\nえらんで　ください\\f\n",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0404_0015",
+    "original": "Ｗｉ－Ｆｉコネクションを\nおわりに　しますか？",
+    "translation": "Ｗｉ－Ｆｉコネクションを\nおわりに　しますか？",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0404_0016",
+    "original": "はい",
+    "translation": "はい",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0404_0017",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0404_0018",
+    "original": "[013B,0000]　を\nほぞん　しますか？",
+    "translation": "[013B,0000]　を\nほぞん　しますか？",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0404_0019",
+    "original": "はい",
+    "translation": "はい",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0404_0020",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0404_0021",
+    "original": "この　トーナメントは\nすでに　ほぞん　しています\\f\n",
+    "translation": "この　トーナメントは\nすでに　ほぞん　しています\\f\n",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0404_0022",
+    "original": "トーナメントデータを\nうけとりました！\\f\n",
+    "translation": "トーナメントデータを\nうけとりました！\\f\n",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0404_0023",
+    "original": "トーナメントを　ほぞん　しています\nでんげんを　きらないでください……",
+    "translation": "トーナメントを　ほぞん　しています\nでんげんを　きらないでください……",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0404_0024",
+    "original": "トーナメントデータを\nほぞん　しました\\f\n",
+    "translation": "トーナメントデータを\nほぞん　しました\\f\n",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0404_0025",
+    "original": "トーナメントデータが　いっぱいです\nデータを　けしてください\\f\n",
+    "translation": "トーナメントデータが　いっぱいです\nデータを　けしてください\\f\n",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0404_0026",
+    "original": "トーナメントデータを\nけすのを　やめますか？",
+    "translation": "トーナメントデータを\nけすのを　やめますか？",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0404_0027",
+    "original": "はい",
+    "translation": "はい",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0404_0028",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0404_0029",
+    "original": "[013B,0000]　を\nけしても　いいですか？",
+    "translation": "[013B,0000]　を\nけしても　いいですか？",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0404_0030",
+    "original": "はい",
+    "translation": "はい",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0404_0031",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0404_0032",
+    "original": "[013B,0000]　を\nほんとうに　けしても　いいですか？",
+    "translation": "[013B,0000]　を\nほんとうに　けしても　いいですか？",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0404_0033",
+    "original": "はい",
+    "translation": "はい",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0404_0034",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0404_0035",
+    "original": "トーナメントデータを\nけしました\\f\n",
+    "translation": "トーナメントデータを\nけしました\\f\n",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0404_0036",
+    "original": "データが　みつかりませんでした\\f\n",
+    "translation": "データが　みつかりませんでした\\f\n",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0404_0037",
+    "original": "データが　みつかりませんでした\\f\n",
+    "translation": "データが　みつかりませんでした\\f\n",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0404_0038",
+    "original": "データが　みつかりませんでした\\f\n",
+    "translation": "データが　みつかりませんでした\\f\n",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0404_0039",
+    "original": "[013B,0000]　を\nどうしますか？",
+    "translation": "[013B,0000]　を\nどうしますか？",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0404_0040",
+    "original": "くわしく　みる",
+    "translation": "くわしく　みる",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0404_0041",
+    "original": "やめる",
+    "translation": "やめる",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0404_0042",
+    "original": "さんかする　トーナメントを\nえらんでください\\f\n",
+    "translation": "さんかする　トーナメントを\nえらんでください\\f\n",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0404_0043",
+    "original": "[013B,0000]　に\nさんか　しますか？",
+    "translation": "[013B,0000]　に\nさんか　しますか？",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0404_0044",
+    "original": "さんか　する",
+    "translation": "さんか　する",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0404_0045",
+    "original": "くわしく　みる",
+    "translation": "くわしく　みる",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0404_0046",
+    "original": "やめる",
+    "translation": "やめる",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0404_0047",
+    "original": "[0101,0000]",
+    "translation": "[0101,0000]",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0404_0048",
+    "original": "[0109,0000]",
+    "translation": "[0109,0000]",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0404_0049",
+    "original": "[0107,0000]",
+    "translation": "[0107,0000]",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0404_0050",
+    "original": "ほぞんする",
+    "translation": "ほぞんする",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0404_0051",
+    "original": "トーナメントダウンロードを\nしゅうりょう　しますか？",
+    "translation": "トーナメントダウンロードを\nしゅうりょう　しますか？",
+    "index": 51
+  }
+]

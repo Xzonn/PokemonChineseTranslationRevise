@@ -1,0 +1,224 @@
+[
+  {
+    "key": "BW_messages_common_0030_0000",
+    "original": "せっていを　かえる",
+    "translation": "更改设置",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0030_0001",
+    "original": "はなしの　はやさ",
+    "translation": "语速",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0030_0002",
+    "original": "せんとうアニメ",
+    "translation": "对战动画",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0030_0003",
+    "original": "しあいの　ルール",
+    "translation": "比赛规则",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0030_0004",
+    "original": "サウンド",
+    "translation": "声音",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0030_0005",
+    "original": "もじモード",
+    "translation": "宝可梦名字",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0030_0006",
+    "original": "むせん",
+    "translation": "无线",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0030_0007",
+    "original": "ＩＲの　レポート",
+    "translation": "ＩＲ记录",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0030_0008",
+    "original": "けってい",
+    "translation": "确定",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0030_0009",
+    "original": "やめる",
+    "translation": "退出",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0030_0010",
+    "original": "おそい",
+    "translation": "慢",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0030_0011",
+    "original": "ふつう",
+    "translation": "普通",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0030_0012",
+    "original": "はやい",
+    "translation": "快",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0030_0013",
+    "original": "みる",
+    "translation": "查看",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0030_0014",
+    "original": "みない",
+    "translation": "不看",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0030_0015",
+    "original": "いれかえ",
+    "translation": "替换",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0030_0016",
+    "original": "かちぬき",
+    "translation": "连战",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0030_0017",
+    "original": "ステレオ",
+    "translation": "立体声",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0030_0018",
+    "original": "モノラル",
+    "translation": "单声道",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0030_0019",
+    "original": "ひらがな",
+    "translation": "中文",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0030_0020",
+    "original": "かんじ",
+    "translation": "日文",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0030_0021",
+    "original": "オン",
+    "translation": "打开",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0030_0022",
+    "original": "オフ",
+    "translation": "关闭",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0030_0023",
+    "original": "かく",
+    "translation": "写入",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0030_0024",
+    "original": "かかない",
+    "translation": "不写入",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_common_0030_0025",
+    "original": "メッセージの　はやさを\n３しゅるいから　えらべます",
+    "translation": "可以选择３种\n不同的消息显示速度。",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_common_0030_0026",
+    "original": "せんとうのとき　ポケモンの　わざの\nアニメを　みるかどうか　えらべます",
+    "translation": "选择是否观看宝可梦使用招式的动画",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_common_0030_0027",
+    "original": "しょうぶの　ルールを\nえらぶことが　できます",
+    "translation": "可以选择比赛规则。",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_common_0030_0028",
+    "original": "ゲームの　おとを\nえらぶことが　できます",
+    "translation": "选择游戏的音效",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_common_0030_0029",
+    "original": "もじの　ひょうじを\nきりかえることが　できます",
+    "translation": "可以切换名字的\n中文或日文显示。",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_common_0030_0030",
+    "original": "いつも　むせんで　つうしんするか\nオン／オフが　えらべます",
+    "translation": "可以选择是否始终\n开启无线连接。",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_common_0030_0031",
+    "original": "Ｃギアの　せきがいせんつうしん　まえに\nレポートを　かくかどうか　えらべます",
+    "translation": "使用Ｃ装置红外线连接前\n是否写入记录。",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_common_0030_0032",
+    "original": "べつの　レポートが　かかれているので\nへんこう　できません\\f\n",
+    "translation": "因为存在别的记录，\n所以不能变更。\\f\n",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_common_0030_0033",
+    "original": "えらんだ　せっていに　かえますか？",
+    "translation": "要更改所选的设置吗？",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_common_0030_0034",
+    "original": "はい",
+    "translation": "是",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_common_0030_0035",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_common_0030_0036",
+    "original": "ダミーメッセージ",
+    "translation": "ダミーメッセージ",
+    "index": 36
+  }
+]

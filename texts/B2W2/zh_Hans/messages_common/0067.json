@@ -1,0 +1,1070 @@
+[
+  {
+    "key": "B2W2_messages_common_0067_0000",
+    "original": "　",
+    "translation": "　",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0067_0001",
+    "original": "キーシステム",
+    "translation": "钥匙系统",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0067_0002",
+    "original": "キーの　つうしん",
+    "translation": "钥匙连接",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0067_0003",
+    "original": "キーせってい",
+    "translation": "钥匙设定",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0067_0004",
+    "original": "もっているキー",
+    "translation": "拥有的钥匙",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0067_0005",
+    "original": "モードへんこう",
+    "translation": "模式变更",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0067_0006",
+    "original": "まちの　へんこう",
+    "translation": "城市变更",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0067_0007",
+    "original": "もどる",
+    "translation": "返回",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0067_0008",
+    "original": "アシストモード",
+    "translation": "助手模式",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0067_0009",
+    "original": "ノーマルモード",
+    "translation": "普通模式",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0067_0010",
+    "original": "チャレンジモード",
+    "translation": "挑战模式",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0067_0011",
+    "original": "ブラックシティ",
+    "translation": "黑色市",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0067_0012",
+    "original": "ホワイトフォレスト",
+    "translation": "白森林",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0067_0013",
+    "original": "もっているキー",
+    "translation": "拥有的钥匙",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0067_0014",
+    "original": "アシストキー",
+    "translation": "助手钥匙",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0067_0015",
+    "original": "チャレンジキー",
+    "translation": "挑战钥匙",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0067_0016",
+    "original": "まてんろうのカギ",
+    "translation": "摩天楼钥匙",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0067_0017",
+    "original": "じゅどうのカギ",
+    "translation": "树洞钥匙",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0067_0018",
+    "original": "ポケットモンスターブラック２　か\nポケットモンスターホワイト２　と\nキーの　そうじゅしんが　できます\n\nつうしん　することで　キーせっていで\nロックされている　こうもくや\nマップを　かいほう　できます",
+    "translation": "可以与《宝可梦 黑２》\n或者《宝可梦 白２》\n互相发送和接收钥匙。\n\n通过连接，可以解锁\n钥匙设定中被锁住的\n项目和地图。",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0067_0019",
+    "original": "キーによる　せっていの　へんこうを\nおこなうことが　できます\n\nキーは　ぼうけんを　すすめることで\nてにいれることが　できます\nひとと　つうしんして\nかいほう　してもらうことも　できます",
+    "translation": "可以使用钥匙，\n更改相应设定。\n\n随着冒险的进行，\n可以获得钥匙。\n也可以通过与他人连接，\n请对方帮忙解锁。",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0067_0020",
+    "original": "メイン　メニューに\nもどります",
+    "translation": "返回主菜单\n",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0067_0021",
+    "original": "せきがいせんつうしんを　おこないます\nＤＳを　むかいあわせに　してください",
+    "translation": "正在进行红外线连接，\n请把ＤＳ对准放置。",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0067_0022",
+    "original": "モードを　かえることが　できます\nただいま　アシストモード　です\nトレーナーとの　ポケモンしょうぶが\nやさしく　なっています",
+    "translation": "可以变更模式。\n目前是助手模式，\n与训练家的宝可梦对战\n会变得更容易。",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0067_0023",
+    "original": "モードを　かえることが　できます\nただいま　ノーマルモード　です",
+    "translation": "可以变更模式。\n目前是普通模式。",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0067_0024",
+    "original": "モードを　かえることが　できます\nただいま　チャレンジモード　です\nトレーナーとの　ポケモンしょうぶが\nてごわく　なっています",
+    "translation": "可以变更模式。\n目前是挑战模式，\n与训练家的宝可梦对战\n会变得更困难。",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0067_0025",
+    "original": "ホワイトフォレストと\nブラックシティを　へんこう　できます\nげんざいは　ブラックシティ　です",
+    "translation": "可以切换\n白森林和黑色市。\n现在是黑色市。",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0067_0026",
+    "original": "ホワイトフォレストと\nブラックシティを　へんこう　できます\nげんざいは　ホワイトフォレスト　です",
+    "translation": "可以切换\n白森林和黑色市。\n现在是白森林。",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0067_0027",
+    "original": "キーシステム　メインメニューに\nもどります",
+    "translation": "返回钥匙系统主菜单。\n",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0067_0028",
+    "original": "キーシステム　メインメニューに\nもどります",
+    "translation": "返回钥匙系统主菜单。\n",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0067_0029",
+    "original": "レポートに　かきこんでいます\nでんげんを　きらないでください",
+    "translation": "正在写入记录……\n请勿切断电源。",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0067_0030",
+    "original": "キーを　そうしんしています[BE02,003C]",
+    "translation": "正在发送钥匙。[BE02,003C]",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0067_0031",
+    "original": "[0100,0000]さんに\nアシストキーを　おくった[BE02,003C]",
+    "translation": "已向[0100,0000]\n发送了助手钥匙。[BE02,003C]",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0067_0032",
+    "original": "[0100,0000]さんに\nチャレンジキーを　おくった[BE02,003C]",
+    "translation": "已向[0100,0000]\n发送了挑战钥匙。[BE02,003C]",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0067_0033",
+    "original": "[0100,0000]さんに\nじゅどうのカギを　おくった[BE02,003C]",
+    "translation": "已向[0100,0000]\n发送了树洞钥匙。[BE02,003C]",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0067_0034",
+    "original": "[0100,0000]さんに\nまてんろうのカギを　おくった[BE02,003C]",
+    "translation": "已向[0100,0000]\n发送了摩天楼钥匙。[BE02,003C]",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0067_0035",
+    "original": "[0100,0000]さんに\nくろがねのカギを　おくった[BE02,003C]",
+    "translation": "已向[0100,0000]\n发送了黑金钥匙。[BE02,003C]",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0067_0036",
+    "original": "[0100,0000]さんに\nひょうざんのカギを　おくった[BE02,003C]",
+    "translation": "已向[0100,0000]\n发送了冰山钥匙。[BE02,003C]",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0067_0037",
+    "original": "つうしんあいてに\nアシストキーを　おくった[BE02,003C]",
+    "translation": "已向连接对象\n发送了助手钥匙。[BE02,003C]",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0067_0038",
+    "original": "つうしんあいてに\nチャレンジキーを　おくった[BE02,003C]",
+    "translation": "已向连接对象\n发送了挑战钥匙。[BE02,003C]",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0067_0039",
+    "original": "つうしんあいてに\nじゅどうのカギを　おくった[BE02,003C]",
+    "translation": "已向连接对象\n发送了树洞钥匙。[BE02,003C]",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0067_0040",
+    "original": "つうしんあいてに\nまてんろうのカギを　おくった[BE02,003C]",
+    "translation": "已向连接对象\n发送了摩天楼钥匙。[BE02,003C]",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0067_0041",
+    "original": "つうしんあいてに\nくろがねのカギを　おくった[BE02,003C]",
+    "translation": "已向连接对象\n发送了黑金钥匙。[BE02,003C]",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0067_0042",
+    "original": "つうしんあいてに\nひょうざんのカギを　おくった[BE02,003C]",
+    "translation": "已向连接对象\n发送了冰山钥匙。[BE02,003C]",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0067_0043",
+    "original": "キーを　じゅしん　しています[BE02,003C]",
+    "translation": "正在接收钥匙。[BE02,003C]",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0067_0044",
+    "original": "[0100,0000]さんの　アシストキーで\nアシストモードを　かいほうした！[BE02,003C]",
+    "translation": "使用[0100,0000]的助手钥匙，\n开放了助手模式！[BE02,003C]",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0067_0045",
+    "original": "[0100,0000]さんの　チャレンジキーで\nチャレンジモードを　かいほうした！[BE02,003C]",
+    "translation": "使用[0100,0000]的挑战钥匙，\n开放了挑战模式！[BE02,003C]",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0067_0046",
+    "original": "[0100,0000]さんの　じゅどうのカギで\nホワイトフォレストを　かいほうした！[BE02,003C]",
+    "translation": "使用[0100,0000]的树洞钥匙，\n开放了白森林！[BE02,003C]",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0067_0047",
+    "original": "[0100,0000]さんの　まてんろうのカギで\nブラックシティを　かいほうした！[BE02,003C]",
+    "translation": "使用[0100,0000]的摩天楼钥匙，\n开放了黑色市！[BE02,003C]",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0067_0048",
+    "original": "[0100,0000]さんの　くろがねのカギで\nくろがねのまを　かいほうした！[BE02,003C]",
+    "translation": "使用[0100,0000]的黑金钥匙，\n开放了黑金之室！[BE02,003C]",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0067_0049",
+    "original": "[0100,0000]さんの　ひょうざんのカギで\nひょうざんのまを　かいほうした！[BE02,003C]",
+    "translation": "使用[0100,0000]的冰山钥匙，\n开放了冰山之室！[BE02,003C]",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0067_0050",
+    "original": "つうしんあいての　アシストキーで\nアシストモードを　かいほうした！[BE02,003C]",
+    "translation": "使用连接对象的助手钥匙，\n开放了助手模式！[BE02,003C]",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0067_0051",
+    "original": "つうしんあいての　チャレンジキーで\nチャレンジモードを　かいほうした！[BE02,003C]",
+    "translation": "使用连接对象的挑战钥匙，\n开放了挑战模式！[BE02,003C]",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_common_0067_0052",
+    "original": "つうしんあいての　じゅどうのカギで\nホワイトフォレストを　かいほうした！[BE02,003C]",
+    "translation": "使用连接对象的树洞钥匙，\n开放了白森林！[BE02,003C]",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_common_0067_0053",
+    "original": "つうしんあいての　まてんろうのカギで\nブラックシティを　かいほうした！[BE02,003C]",
+    "translation": "使用连接对象的摩天楼钥匙，\n开放了黑色市！[BE02,003C]",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_common_0067_0054",
+    "original": "つうしんあいての　くろがねのカギで\nくろがねのまを　かいほうした！[BE02,003C]",
+    "translation": "使用连接对象的黑金钥匙，\n开放了黑金之室！[BE02,003C]",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_common_0067_0055",
+    "original": "つうしんあいての　ひょうざんのカギで\nひょうざんのまを　かいほうした！[BE02,003C]",
+    "translation": "使用连接对象的冰山钥匙，\n开放了冰山之室！[BE02,003C]",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_common_0067_0056",
+    "original": "レポートへの　かきこみが\nかんりょう　いたしました\\f\n",
+    "translation": "记录写入完毕。\\f\n",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_common_0067_0057",
+    "original": "キーの　つうしんを\nかんりょう　しました\\f\n",
+    "translation": "钥匙连接完毕。\\f\n",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_common_0067_0058",
+    "original": "そうしんできる　キーが\nありませんでした[BE02,003C]",
+    "translation": "没有能够发送的钥匙。[BE02,003C]",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_common_0067_0059",
+    "original": "じゅしんできる　キーが\nありませんでした[BE02,003C]",
+    "translation": "没有能够接收的钥匙。[BE02,003C]",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_common_0067_0060",
+    "original": "つうしんちゅう　です\nしばらく　おまちください",
+    "translation": "正在连接中，\n请稍等。",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_common_0067_0061",
+    "original": "アシストキーで　ロックを\nかいほう　しないと　えらべません",
+    "translation": "不使用助手钥匙解锁的话，\n将无法选择。",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_common_0067_0062",
+    "original": "チャレンジキーで　ロックを\nかいほう　しないと　えらべません",
+    "translation": "不使用挑战钥匙解锁的话，\n将无法选择。",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_common_0067_0063",
+    "original": "じゅどうのカギで　ロックを\nかいほう　しないと　えらべません",
+    "translation": "不使用树洞钥匙解锁的话，\n将无法选择。",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_common_0067_0064",
+    "original": "まてんろうのカギで　ロックを\nかいほう　しないと　えらべません",
+    "translation": "不使用摩天楼钥匙解锁的话，\n将无法选择。",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_common_0067_0065",
+    "original": "はい",
+    "translation": "是",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_common_0067_0066",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_common_0067_0067",
+    "original": "せきがいせんつうしんを　かいしします\nよろしいですか？",
+    "translation": "请问您要开始\n红外线连接吗？",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_common_0067_0068",
+    "original": "げんざい　そのばしょに　いるため\nせっていを　へんこう　できません",
+    "translation": "现在正在所选位置，\n因此无法变更设定。",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_common_0067_0069",
+    "original": "キーシステム",
+    "translation": "钥匙系统",
+    "index": 69
+  },
+  {
+    "key": "B2W2_messages_common_0067_0070",
+    "original": "おもいでリンク",
+    "translation": "记忆连接",
+    "index": 70
+  },
+  {
+    "key": "B2W2_messages_common_0067_0071",
+    "original": "もどる",
+    "translation": "返回",
+    "index": 71
+  },
+  {
+    "key": "B2W2_messages_common_0067_0072",
+    "original": "ポケットモンスターブラック２　か\nポケットモンスターホワイト２　と\\r\n\nつうしんして　キーを　おくりあえます",
+    "translation": "与《宝可梦黑 ２》，\n或者《宝可梦 白２》连接，\\r\n\n可以互相发送钥匙。",
+    "index": 72
+  },
+  {
+    "key": "B2W2_messages_common_0067_0073",
+    "original": "ポケットモンスターブラック　か\nポケットモンスターホワイト　と\\r\n\nつうしんして　レポートを　うけつぎます",
+    "translation": "与《宝可梦 黑》，\n或者《宝可梦 白》连接，\\r\n\n可以继承记录。",
+    "index": 73
+  },
+  {
+    "key": "B2W2_messages_common_0067_0074",
+    "original": "ニンテンドー３ＤＳダウンロードソフト\n『ポケモンＡＲサーチャー』から\nちょうさデータを　うけとります\n\nうけとった　ポケモンや　どうぐは\nちょくせつ　ボックスや　バッグに\nおくられます",
+    "translation": "可以接收来自任天堂３ＤＳ上的\n下载软件《宝可梦ＡＲ搜寻器》\n的调查资料。\n\n接收到的宝可梦和道具\n将直接传送到\n盒子或者包包里。",
+    "index": 74
+  },
+  {
+    "key": "B2W2_messages_common_0067_0075",
+    "original": "タイトル　に\nもどります",
+    "translation": "返回标题。",
+    "index": 75
+  },
+  {
+    "key": "B2W2_messages_common_0067_0076",
+    "original": "おもいでリンク",
+    "translation": "记忆连接",
+    "index": 76
+  },
+  {
+    "key": "B2W2_messages_common_0067_0077",
+    "original": "ワイヤレスで　うけつぐ",
+    "translation": "通过无线连接继承",
+    "index": 77
+  },
+  {
+    "key": "B2W2_messages_common_0067_0078",
+    "original": "Ｗｉ－Ｆｉで　うけつぐ",
+    "translation": "通过Ｗｉ－Ｆｉ继承",
+    "index": 78
+  },
+  {
+    "key": "B2W2_messages_common_0067_0079",
+    "original": "もどる",
+    "translation": "返回",
+    "index": 79
+  },
+  {
+    "key": "B2W2_messages_common_0067_0080",
+    "original": "２だいの　ＤＳを　しようして\nワイヤレスで　うけつぎます",
+    "translation": "使用２台ＤＳ\n无线连接继承。",
+    "index": 80
+  },
+  {
+    "key": "B2W2_messages_common_0067_0081",
+    "original": "Ｗｉ－Ｆｉを　つうじて\nゲームシンクをした　レポートから\nうけつぎます\nポケットモンスターブラック・ホワイトで\nポケモンを　ねむらせて　レポートを\nさいしんの　じょうたいに　してから\nうけつぐことを　おすすめします",
+    "translation": "经由Ｗｉ－Ｆｉ，\n可以继承已经进行了\n游戏同步的记录。\n建议先在《宝可梦 黑／白》中，\n让宝可梦进入休眠，\n将记录更新至最新状态后，\n再进行继承。",
+    "index": 81
+  },
+  {
+    "key": "B2W2_messages_common_0067_0082",
+    "original": "おもいでリンク　で　はっせいした\nおもいでの　ないようを\nかくにん　することが　できます",
+    "translation": "可以在记忆连接中\n确认已经发生过的\n回忆内容。",
+    "index": 82
+  },
+  {
+    "key": "B2W2_messages_common_0067_0083",
+    "original": "メイン　メニューに\nもどります",
+    "translation": "返回主菜单\n",
+    "index": 83
+  },
+  {
+    "key": "B2W2_messages_common_0067_0084",
+    "original": "メインメニュー",
+    "translation": "主菜单",
+    "index": 84
+  },
+  {
+    "key": "B2W2_messages_common_0067_0085",
+    "original": "アシストキー　で\nロックを　かいほう　しました\\f\n\nモードへんこう「アシストモード」が\nえらべるように　なりました\\f\n",
+    "translation": "使用助手钥匙\n解除了锁定，\\f\n\n现在模式变更中\n可以选择“助手模式”了。\\f\n",
+    "index": 85
+  },
+  {
+    "key": "B2W2_messages_common_0067_0086",
+    "original": "チャレンジキー　で\nロックを　かいほう　しました\\f\n\nモードへんこう「チャレンジモード」が\nえらべるように　なりました\\f\n",
+    "translation": "使用挑战钥匙\n解除了锁定，\\f\n\n现在模式变更中\n可以选择“挑战模式”了。\\f\n",
+    "index": 86
+  },
+  {
+    "key": "B2W2_messages_common_0067_0087",
+    "original": "じゅどうのカギ　で\nロックを　かいほう　しました\\f\n\nまちのへんこう「ホワイトフォレスト」が\nえらべるように　なりました\\f\n",
+    "translation": "使用树洞钥匙\n解除了锁定，\\f\n\n现在城市变更中\n可以选择“白森林”了。\\f\n",
+    "index": 87
+  },
+  {
+    "key": "B2W2_messages_common_0067_0088",
+    "original": "まてんろうのカギ　で\nロックを　かいほう　しました\\f\n\nまちのへんこう「ブラックシティ」が\nえらべるように　なりました\\f\n",
+    "translation": "使用摩天楼钥匙\n解除了锁定，\\f\n\n现在城市变更中\n可以选择“黑色市”了。\\f\n",
+    "index": 88
+  },
+  {
+    "key": "B2W2_messages_common_0067_0089",
+    "original": "アシストキーを\nてに　いれました！\\f\n\nモードへんこう「アシストモード」が\nえらべるように　なりました\\f\n\nキーは　つうしん　することで\nひとの　ロックされている　こうもくや\\r\n\nマップを　かいほう　できます\\f\n",
+    "translation": "获得了\n助手钥匙！\\f\n\n在模式变更中\n可以选择“助手模式”了。\\f\n\n通过连接使用钥匙，\n可以解锁他人尚未开放的\\r\n\n项目和地图。\\f\n",
+    "index": 89
+  },
+  {
+    "key": "B2W2_messages_common_0067_0090",
+    "original": "チャレンジキーを\nてに　いれました！\\f\n\nモードへんこう「チャレンジモード」が\nえらべるように　なりました\\f\n\nキーは　つうしん　することで\nひとの　ロックされている　こうもくや\\r\n\nマップを　かいほう　できます\\f\n",
+    "translation": "获得了\n挑战钥匙！\\f\n\n在模式变更中\n可以选择“挑战模式”了。\\f\n\n通过连接使用钥匙，\n可以解锁他人尚未开放的\\r\n\n项目和地图。\\f\n",
+    "index": 90
+  },
+  {
+    "key": "B2W2_messages_common_0067_0091",
+    "original": "じゅどうのカギを\nてに　いれました！\\f\n\nキーは　つうしん　することで\nひとの　ロックされている　こうもくや\\r\n\nマップを　かいほう　できます\\f\n",
+    "translation": "获得了\n树洞钥匙！\\f\n\n通过连接使用钥匙，\n可以解锁他人尚未开放的\\r\n\n项目和地图。\\f\n",
+    "index": 91
+  },
+  {
+    "key": "B2W2_messages_common_0067_0092",
+    "original": "まてんろうのカギを\nてに　いれました！\\f\n\nキーは　つうしん　することで\nひとの　ロックされている　こうもくや\\r\n\nマップを　かいほう　できます\\f\n",
+    "translation": "获得了\n摩天楼钥匙！\\f\n\n通过连接使用钥匙，\n可以解锁他人尚未开放的\\r\n\n项目和地图。\\f\n",
+    "index": 92
+  },
+  {
+    "key": "B2W2_messages_common_0067_0093",
+    "original": "おもいでリスト",
+    "translation": "回忆列表",
+    "index": 93
+  },
+  {
+    "key": "B2W2_messages_common_0067_0094",
+    "original": "ちていいせきの　ふしぎなとびら　から\nつながる　へやを　へんこうできます\nげんざいは\nいわやまのまに　つながっています",
+    "translation": "可以切换位于地底遗迹的\n不可思议的门连接的目的地。\n目前所连接的地方\n是岩山之室。",
+    "index": 94
+  },
+  {
+    "key": "B2W2_messages_common_0067_0095",
+    "original": "ちていいせきの　ふしぎなとびら　から\nつながる　へやを　へんこうできます\nげんざいは\nくろがねのまに　つながっています",
+    "translation": "可以切换位于地底遗迹的\n不可思议的门连接的目的地。\n目前所连接的地方\n是黑金之室。",
+    "index": 95
+  },
+  {
+    "key": "B2W2_messages_common_0067_0096",
+    "original": "ちていいせきの　ふしぎなとびら　から\nつながる　へやを　へんこうできます\nげんざいは\nひょうざんのまに　つながっています",
+    "translation": "可以切换位于地底遗迹的\n不可思议的门连接的目的地。\n目前所连接的地方\n是冰山之室。",
+    "index": 96
+  },
+  {
+    "key": "B2W2_messages_common_0067_0097",
+    "original": "くろがねのカギで　ロックを\nかいほう　しないと　えらべません",
+    "translation": "不使用黑金钥匙解锁的话，\n将无法选择。",
+    "index": 97
+  },
+  {
+    "key": "B2W2_messages_common_0067_0098",
+    "original": "ひょうざんのカギで　ロックを\nかいほう　しないと　えらべません",
+    "translation": "不使用冰山钥匙解锁的话，\n将无法选择。",
+    "index": 98
+  },
+  {
+    "key": "B2W2_messages_common_0067_0099",
+    "original": "ふしぎなとびら",
+    "translation": "不可思议的门",
+    "index": 99
+  },
+  {
+    "key": "B2W2_messages_common_0067_0100",
+    "original": "いわやまのま",
+    "translation": "岩山之室",
+    "index": 100
+  },
+  {
+    "key": "B2W2_messages_common_0067_0101",
+    "original": "くろがねのま",
+    "translation": "黑金之室",
+    "index": 101
+  },
+  {
+    "key": "B2W2_messages_common_0067_0102",
+    "original": "ひょうざんのま",
+    "translation": "冰山之室",
+    "index": 102
+  },
+  {
+    "key": "B2W2_messages_common_0067_0103",
+    "original": "くろがねのカギを\nてに　いれました！\\f\n\nふしぎなとびら「くろがねのま」が\nえらべるように　なりました\\f\n\nキーは　つうしん　することで\nひとの　ロックされている　こうもくや\\r\n\nマップを　かいほう　できます\\f\n",
+    "translation": "获得了\n黑金钥匙！\\f\n\n不可思议的门\n可以选择“黑金之室”了。\\f\n\n通过连接使用钥匙，\n可以解锁他人尚未开放的\\r\n\n项目和地图。\\f\n",
+    "index": 103
+  },
+  {
+    "key": "B2W2_messages_common_0067_0104",
+    "original": "ひょうざんのカギを\nてに　いれました！\\f\n\nふしぎなとびら「ひょうざんのま」が\nえらべるように　なりました\\f\n\nキーは　つうしん　することで\nひとの　ロックされている　こうもくや\\r\n\nマップを　かいほう　できます\\f\n",
+    "translation": "获得了\n冰山钥匙！\\f\n\n不可思议的门\n可以选择“冰山之室”了。\\f\n\n通过连接使用钥匙，\n可以解锁他人尚未开放的\\r\n\n项目和地图。\\f\n",
+    "index": 104
+  },
+  {
+    "key": "B2W2_messages_common_0067_0105",
+    "original": "くろがねのカギ",
+    "translation": "黑金钥匙",
+    "index": 105
+  },
+  {
+    "key": "B2W2_messages_common_0067_0106",
+    "original": "ひょうざんのカギ",
+    "translation": "冰山钥匙",
+    "index": 106
+  },
+  {
+    "key": "B2W2_messages_common_0067_0107",
+    "original": "アシストキーを\nてに　いれました！\\f\n\nキーは　つうしん　することで\nひとの　ロックされている　こうもくや\\r\n\nマップを　かいほう　できます\\f\n",
+    "translation": "获得了\n助手钥匙！\\f\n\n通过连接使用钥匙，\n可以解锁他人尚未开放的\\r\n\n项目和地图。\\f\n",
+    "index": 107
+  },
+  {
+    "key": "B2W2_messages_common_0067_0108",
+    "original": "チャレンジキーを\nてに　いれました！\\f\n\nキーは　つうしん　することで\nひとの　ロックされている　こうもくや\\r\n\nマップを　かいほう　できます\\f\n",
+    "translation": "获得了\n挑战钥匙！\\f\n\n通过连接使用钥匙，\n可以解锁他人尚未开放的\\r\n\n项目和地图。\\f\n",
+    "index": 108
+  },
+  {
+    "key": "B2W2_messages_common_0067_0109",
+    "original": "くろがねのカギを\nてに　いれました！\\f\n\nキーは　つうしん　することで\nひとの　ロックされている　こうもくや\\r\n\nマップを　かいほう　できます\\f\n",
+    "translation": "获得了\n黑金钥匙！\\f\n\n通过连接使用钥匙，\n可以解锁他人尚未开放的\\r\n\n项目和地图。\\f\n",
+    "index": 109
+  },
+  {
+    "key": "B2W2_messages_common_0067_0110",
+    "original": "ひょうざんのカギを\nてに　いれました！\\f\n\nキーは　つうしん　することで\nひとの　ロックされている　こうもくや\\r\n\nマップを　かいほう　できます\\f\n",
+    "translation": "获得了\n冰山钥匙！\\f\n\n通过连接使用钥匙，\n可以解锁他人尚未开放的\\r\n\n项目和地图。\\f\n",
+    "index": 110
+  },
+  {
+    "key": "B2W2_messages_common_0067_0111",
+    "original": "つうしんする　ＤＳが　みつかりません\nもういちど　せつぞく　しますか？",
+    "translation": "找不到进行连接的ＤＳ，\n要重新尝试连接吗？",
+    "index": 111
+  },
+  {
+    "key": "B2W2_messages_common_0067_0112",
+    "original": "アシストモードに\nせっていを　へんこう　しました\\f\n\nトレーナーの　くりだす　ポケモンは\nいつもより　ひくいレベルに　なります\\f\n",
+    "translation": "设定变更为\n助手模式了。\\f\n\n训练家放出的宝可梦\n将会比正常的等级低。\\f\n",
+    "index": 112
+  },
+  {
+    "key": "B2W2_messages_common_0067_0113",
+    "original": "ノーマルモードに\nせっていを　へんこう　しました\\f\n\nトレーナーの　くりだす　ポケモンは\nいつもの　レベルに　なります\\f\n",
+    "translation": "设定变更为\n普通模式了。\\f\n\n训练家派出的宝可梦\n将变回正常等级。\\f\n",
+    "index": 113
+  },
+  {
+    "key": "B2W2_messages_common_0067_0114",
+    "original": "チャレンジモードに\nせっていを　へんこう　しました\\f\n\nトレーナーの　くりだす　ポケモンは\nいつもより　たかいレベルに　なります\\f\n",
+    "translation": "设定变更为\n挑战模式了。\\f\n\n训练家放出的宝可梦\n将会比正常的等级高。\\f\n",
+    "index": 114
+  },
+  {
+    "key": "B2W2_messages_common_0067_0115",
+    "original": "ブラックシティに\nせっていを　へんこう　しました\\f\n",
+    "translation": "设定变更为\n黑色市了。\\f\n",
+    "index": 115
+  },
+  {
+    "key": "B2W2_messages_common_0067_0116",
+    "original": "ホワイトフォレストに\nせっていを　へんこう　しました\\f\n",
+    "translation": "设定变更为\n白森林了。\\f\n",
+    "index": 116
+  },
+  {
+    "key": "B2W2_messages_common_0067_0117",
+    "original": "いわやまのま　に\nせっていを　へんこう　しました\\f\n\nちていいせきの　ふしぎなとびらを　ぬけ\nいわやまのまに　いきましょう！\\f\n",
+    "translation": "设定变更为\n岩山之室了。\\f\n\n穿过地底遗迹不可思议的门，\n到岩山之室去吧！\\f\n",
+    "index": 117
+  },
+  {
+    "key": "B2W2_messages_common_0067_0118",
+    "original": "くろがねのま　に\nせっていを　へんこう　しました\\f\n\nちていいせきの　ふしぎなとびらを　ぬけ\nくろがねのまに　いきましょう！\\f\n",
+    "translation": "设定变更为\n黑金之室了。\\f\n\n穿过地底遗迹不可思议的门，\n到黑金之室去吧！\\f\n",
+    "index": 118
+  },
+  {
+    "key": "B2W2_messages_common_0067_0119",
+    "original": "ひょうざんのま　に\nせっていを　へんこう　しました\\f\n\nちていいせきの　ふしぎなとびらを　ぬけ\nひょうざんのまに　いきましょう！\\f\n",
+    "translation": "设定变更为\n冰山之室了。\\f\n\n穿过地底遗迹不可思议的门，\n到冰山之室去吧！\\f\n",
+    "index": 119
+  },
+  {
+    "key": "B2W2_messages_common_0067_0120",
+    "original": "おもいでリンク　ＩＤ：[0204,0000]",
+    "translation": "记忆连接　ＩＤ：[0204,0000]",
+    "index": 120
+  },
+  {
+    "key": "B2W2_messages_common_0067_0121",
+    "original": "おもいでリンク",
+    "translation": "记忆连接",
+    "index": 121
+  },
+  {
+    "key": "B2W2_messages_common_0067_0122",
+    "original": "ポケットモンスターブラック２\nおもいでリンク　プログラム",
+    "translation": "宝可梦 黑２\n记忆连接程序",
+    "index": 122
+  },
+  {
+    "key": "B2W2_messages_common_0067_0123",
+    "original": "ポケットモンスターホワイト２\nおもいでリンク　プログラム",
+    "translation": "宝可梦 白２\n记忆连接程序",
+    "index": 123
+  },
+  {
+    "key": "B2W2_messages_common_0067_0124",
+    "original": "もう１つの　ＤＳに\nポケットモンスターブラックか\nポケットモンスターホワイトの\nソフトを　セットし\nでんげんを　いれた　あとに\n『ＤＳダウンロードプレイ』から\n『おもいでリンク　ＩＤ：[0204,0000]』を\nえらんでください",
+    "translation": "请向另一台ＤＳ里\n插入《宝可梦 黑》或《宝可梦 白》的\n卡带，开启电源后，\n从“ＤＳ Ｄｏｗｎｌｏａｄ Ｐｌａｙ”中\n选择选项\n“记忆连接　ＩＤ：[0204,0000]”。\n下载完成后，选择“Ｐｏｋｅｍｏｎ”，\n然后选择“Ｙｅｓ”。",
+    "index": 124
+  },
+  {
+    "key": "B2W2_messages_common_0067_0125",
+    "original": "もう１つの　ＤＳに\nポケットモンスターブラック　か\nポケットモンスターホワイト　の\nソフトを　セットし\nでんげんを　いれた　あとに\n『ＤＳダウンロードプレイ』から\n『おもいでリンク』を　\nえらんでください",
+    "translation": "请向另一台ＤＳ里\n插入《宝可梦 黑》或《宝可梦 白》的\n卡带，开启电源后，\n从“ＤＳ Ｄｏｗｎｌｏａｄ Ｐｌａｙ”中\n选择选项\n“记忆连接”。\n下载完成后，选择“Ｐｏｋｅｍｏｎ”，\n然后选择“Ｙｅｓ”。",
+    "index": 125
+  },
+  {
+    "key": "B2W2_messages_common_0067_0126",
+    "original": "おもいでリンク　きどうちゅう！\nしばらく　おまちください",
+    "translation": "记忆连接启动中！\n请稍等。",
+    "index": 126
+  },
+  {
+    "key": "B2W2_messages_common_0067_0127",
+    "original": "もう１つの　ＤＳの\nせつぞくに　しっぱい　しました\\f\n\nおもいでリンクを　しゅうりょうします\\f\n",
+    "translation": "与另一台ＤＳ\n连接失败。\\f\n\n记忆连接结束。\\f\n",
+    "index": 127
+  },
+  {
+    "key": "B2W2_messages_common_0067_0128",
+    "original": "ワイヤレスつうしんを　かいしします\nよろしいですか？",
+    "translation": "请问您要开始\n无线连接吗？",
+    "index": 128
+  },
+  {
+    "key": "B2W2_messages_common_0067_0129",
+    "original": "ただしい　ソフトが　ささっていません\nでんげんをきり　ただしい　ソフトを\nさしてから　おもいでリンクを\nきどうしなおして　ください\\f\n\nおもいでリンクを　しゅうりょうします\\f\n",
+    "translation": "没有插入正确的游戏卡。\n请关闭电源，\n插入正确的游戏卡后\n重新启动记忆连接。\\f\n\n记忆连接结束。\\f\n",
+    "index": 129
+  },
+  {
+    "key": "B2W2_messages_common_0067_0130",
+    "original": "レポートを　よみこむことが\nできませんでした\nレポートが　かかれていないか\nこわれている　かのうせいがあります\\f\n\nおもいでリンクを　しゅうりょうします\\f\n",
+    "translation": "记录读取失败。\n\n可能是没有写入记录，\n或者记录已经损坏。\\f\n\n记忆连接结束。\\f\n",
+    "index": 130
+  },
+  {
+    "key": "B2W2_messages_common_0067_0131",
+    "original": "おもいでリンクが　かんりょうしました\\f\n",
+    "translation": "记忆连接完成。\\f\n",
+    "index": 131
+  },
+  {
+    "key": "B2W2_messages_common_0067_0132",
+    "original": "ことなる　レポートと\nリンクしようと　しています\nリンクを　ぞっこう　しますか？",
+    "translation": "将要和不同的记录\n进行连接。\n是否继续进行连接？",
+    "index": 132
+  },
+  {
+    "key": "B2W2_messages_common_0067_0133",
+    "original": "おもいでリンクを\nキャンセル　しました\nしゅうりょう　します\\f\n",
+    "translation": "记忆连接\n被取消。\n结束。\\f\n",
+    "index": 133
+  },
+  {
+    "key": "B2W2_messages_common_0067_0134",
+    "original": "ポケットモンスターブラック　か\nポケットモンスターホワイト　の\n「ゲームシンクせってい」で\nみることが　できる\nゲームシンクＩＤコード　を\nにゅうりょく　してください\\f\n",
+    "translation": "请输入\n《宝可梦 黑》\n或者《宝可梦 白》的\n“游戏同步设定”中\n可以查看到的\n游戏同步ＩＤ代码。\\f\n",
+    "index": 134
+  },
+  {
+    "key": "B2W2_messages_common_0067_0135",
+    "original": "ゲームシンクＩＤコード　が\nまちがって　いるようです\\f\n",
+    "translation": "游戏同步ＩＤ代码\n似乎弄错了。\\f\n",
+    "index": 135
+  },
+  {
+    "key": "B2W2_messages_common_0067_0136",
+    "original": "ポケットモンスターブラック　か\nポケットモンスターホワイト　で\nゲームシンクを　おこない\nポケモンを　ねむらせて　ください\nねむらせた　あとに\nおもいでリンクが　できます",
+    "translation": "请在《宝可梦 黑》\n或者《宝可梦 白》中，\n启动游戏同步，\n让宝可梦进入休眠。\n休眠后，\n将可以进行记忆连接。",
+    "index": 136
+  },
+  {
+    "key": "B2W2_messages_common_0067_0137",
+    "original": "レポートを\nリンク　しています\\r\n\nしばらく　おまちください",
+    "translation": "记录正在连接中\n\\r\n\n请稍等。",
+    "index": 137
+  },
+  {
+    "key": "B2W2_messages_common_0067_0138",
+    "original": "おもいでリンク　かんりょう！\nせかいに　へんかが　おこったようです\\f\n\nおもいでリストを\nかくにん　してみてください\\f\n",
+    "translation": "记忆连接完成！\n世界好像发生了变化。\\f\n\n请查看\n回忆列表。\\f\n",
+    "index": 138
+  },
+  {
+    "key": "B2W2_messages_common_0067_0139",
+    "original": "おもいでリスト",
+    "translation": "回忆列表",
+    "index": 139
+  },
+  {
+    "key": "B2W2_messages_common_0067_0140",
+    "original": "ごりようの　サービスは　しゅうりょう　いたしました\n「ワイヤレスで　うけつぐ」を　ごりよう　ください\\f\n",
+    "translation": "该服务已经停止，\n请使用“通过无线连接继承”。\\f\n",
+    "index": 140
+  },
+  {
+    "key": "B2W2_messages_common_0067_0141",
+    "original": "つうしんちゅうです\nしばらく　おまちください",
+    "translation": "正在连接中，\n请稍等。",
+    "index": 141
+  },
+  {
+    "key": "B2W2_messages_common_0067_0142",
+    "original": "ポケットモンスターブラック・ホワイトの\nゲームシンクで　ポケモンを\nねむらせて　ください\nねむらせたあとに\nおもいでリンクを\nおこなうことが　できます\\f\n",
+    "translation": "请使用《宝可梦 黑／白》\n中的游戏同步，\n让宝可梦进入休眠。\n休眠后，\n将可以使用记忆连接。\\f\n",
+    "index": 142
+  },
+  {
+    "key": "B2W2_messages_common_0067_0143",
+    "original": "この　ゲームシンクＩＤコードは\nポケットモンスターブラック・ホワイト\nのものでは　ありません\\f\n",
+    "translation": "这个游戏同步ＩＤ代码\n不属于《宝可梦 黑／白》。\\f\n",
+    "index": 143
+  },
+  {
+    "key": "B2W2_messages_common_0067_0144",
+    "original": "さんにん　そろって",
+    "translation": "三人聚集在一起",
+    "index": 144
+  },
+  {
+    "key": "B2W2_messages_common_0067_0145",
+    "original": "それぞれの　ホネと　ユメ",
+    "translation": "各自的骨头与梦想",
+    "index": 145
+  },
+  {
+    "key": "B2W2_messages_common_0067_0146",
+    "original": "もとめる　ココロ",
+    "translation": "渴望的心",
+    "index": 146
+  },
+  {
+    "key": "B2W2_messages_common_0067_0147",
+    "original": "あらたな　ひかり",
+    "translation": "新的光芒",
+    "index": 147
+  },
+  {
+    "key": "B2W2_messages_common_0067_0148",
+    "original": "ついきゅう　ハイセンス！！",
+    "translation": "高雅的追求！！",
+    "index": 148
+  },
+  {
+    "key": "B2W2_messages_common_0067_0149",
+    "original": "しろ　と　くろ",
+    "translation": "白与黑",
+    "index": 149
+  },
+  {
+    "key": "B2W2_messages_common_0067_0150",
+    "original": "さらば　あいすべき　スター",
+    "translation": "再见了，亲爱的明星",
+    "index": 150
+  },
+  {
+    "key": "B2W2_messages_common_0067_0151",
+    "original": "トモダチと　であいと　わかれ",
+    "translation": "和朋友们相逢相别",
+    "index": 151
+  },
+  {
+    "key": "B2W2_messages_common_0067_0152",
+    "original": "もどる",
+    "translation": "返回",
+    "index": 152
+  },
+  {
+    "key": "B2W2_messages_common_0067_0153",
+    "original": "サンヨウシティの　レストラン\nコーン　ポッド　デントの\\r\n\n３にんの　おもいを　きこう\\f\n",
+    "translation": "听一听三曜市餐馆里\n寇恩、伯特和天桐\\r\n\n他们三人的想法吧。\\f\n",
+    "index": 153
+  },
+  {
+    "key": "B2W2_messages_common_0067_0154",
+    "original": "シッポウシティの　はくぶつかんで\nホネの　スペシャリスト　アロエの\\r\n\nはなしを　きこう\\f\n",
+    "translation": "听一听七宝市博物馆里\n骨骼专家芦荟\\r\n\n的一番话吧。\\f\n",
+    "index": 154
+  },
+  {
+    "key": "B2W2_messages_common_0067_0155",
+    "original": "セッカシティにある\nゆかを　こおらせた　たてもので\\r\n\nハチクが　まっているようだ\\f\n",
+    "translation": "在雪花市里\n地板被冻住的地方，\\r\n\n哈奇库好像在等待着。\\f\n",
+    "index": 155
+  },
+  {
+    "key": "B2W2_messages_common_0067_0156",
+    "original": "でんどういり　したあとの\nソウリュウシティで\\r\n\nシャガが　かこを　おもっている\\f\n",
+    "translation": "在登入名人堂之后的\n双龙市里，\\r\n\n夏卡在回想着过去。\\f\n",
+    "index": 156
+  },
+  {
+    "key": "B2W2_messages_common_0067_0157",
+    "original": "ヤマジタウンに　ついたあと\nフキヨセシティ　ジムまえで\\f\n\nフウロが　しんぱいごとを\nだれかに　はなしたがっている\\f\n",
+    "translation": "到达山路镇之后，\n吹寄市道馆前的风露，\\f\n\n似乎想找个人\n谈谈自己的烦心事。\\f\n",
+    "index": 157
+  },
+  {
+    "key": "B2W2_messages_common_0067_0158",
+    "original": "ポケモンワールドトーナメントに\nはじめて　さんか　したあと\\f\n\nホドモエシティに　ある\nもとプラズマだんが　いる　いえに\\r\n\nだれかが　おとずれたようだ……\\f\n",
+    "translation": "在第一次参加\n宝可梦世界锦标赛之后，\\f\n\n似乎有谁造访了\n位于帆巴市里\\r\n\n原等离子队成员居住的房子……\\f\n",
+    "index": 158
+  },
+  {
+    "key": "B2W2_messages_common_0067_0159",
+    "original": "ライモンシティの　ミュージカルで\nオーナーが　かこを　なつかしんでいる\\f\n",
+    "translation": "雷文市的音乐剧会馆里，\n经营者正怀念着过去。\\f\n",
+    "index": 159
+  },
+  {
+    "key": "B2W2_messages_common_0067_0160",
+    "original": "ポケモンセンターで\nポケモンの　ことを　かんがえている\\r\n\nブリーダーが　いる\\f\n",
+    "translation": "在宝可梦中心里，\n有培育家\\r\n\n在考虑着宝可梦的事。\\f\n",
+    "index": 160
+  },
+  {
+    "key": "B2W2_messages_common_0067_0161",
+    "original": "レポートが　こわれてしまったため\nキーシステムを\\r\n\nつかうことが　できません\\f\n\nさいしょから　はじめるを　おこない\nレポートに　かきこんでから\\f\n\nもういちど\nキーシステムを　えらんでください\\f\n",
+    "translation": "记录已损坏，\n因此钥匙系统\\r\n\n将无法使用。\\f\n\n请重新开始游戏，\n在写入记录后，\\f\n\n再次选择\n钥匙系统。\\f\n",
+    "index": 161
+  },
+  {
+    "key": "B2W2_messages_common_0067_0162",
+    "original": "ニンテンドー３ＤＳリンク",
+    "translation": "任天堂３ＤＳ连接",
+    "index": 162
+  },
+  {
+    "key": "B2W2_messages_common_0067_0163",
+    "original": "ポケモンＡＲサーチャーから\nちょうさデータを　うけとりますか？",
+    "translation": "是否要接收\n来自宝可梦ＡＲ搜寻器的调查数据？",
+    "index": 163
+  },
+  {
+    "key": "B2W2_messages_common_0067_0164",
+    "original": "ポケモンＡＲサーチャーに\nせつぞく　しています",
+    "translation": "正在连接\n宝可梦ＡＲ搜寻器。",
+    "index": 164
+  },
+  {
+    "key": "B2W2_messages_common_0067_0165",
+    "original": "ポケモンＡＲサーチャーから\nちょうさデータを　うけとっています",
+    "translation": "正在接收\n来自宝可梦ＡＲ搜寻器的调查数据",
+    "index": 165
+  },
+  {
+    "key": "B2W2_messages_common_0067_0166",
+    "original": "[0101,0000]が　やってきた！\\f\n",
+    "translation": "[0101,0000]到来了！\\f\n",
+    "index": 166
+  },
+  {
+    "key": "B2W2_messages_common_0067_0167",
+    "original": "ちょうさデータを\nレポートに　かきこみました！\\f\n",
+    "translation": "调查数据\n已写入记录！\\f\n",
+    "index": 167
+  },
+  {
+    "key": "B2W2_messages_common_0067_0168",
+    "original": "ポケモンＡＲサーチャーの\nちょうさデータが　こわれていました\\f\n",
+    "translation": "宝可梦ＡＲ搜寻器的\n调查数据已经损坏。\\f\n",
+    "index": 168
+  },
+  {
+    "key": "B2W2_messages_common_0067_0169",
+    "original": "ちょうさデータを\nしょきか　しています",
+    "translation": "正在初始化调查数据。",
+    "index": 169
+  },
+  {
+    "key": "B2W2_messages_common_0067_0170",
+    "original": "ちょうさデータを　しょきか　しました\\f\n\nポケモンＡＲサーチャーを　きどうして\nもういちど　ちょうさデータを\\r\n\nおくってください\\f\n",
+    "translation": "调查数据已初始化。\\f\n\n请启动宝可梦ＡＲ搜寻器，\n再次传送\\r\n\n调查数据。\\f\n",
+    "index": 170
+  },
+  {
+    "key": "B2W2_messages_common_0067_0171",
+    "original": "レポートが　ないため\nちょうさデータを　うけとれません\\f\n\n『さいしょから　はじめる』を　えらび\nポケモンずかんを　てにいれるまで\\f\n\nぼうけんを　すすめて\nレポートを　かいてください\\f\n",
+    "translation": "没有记录，\n因此无法接收调查数据。\\f\n\n请选择“重新开始游戏”，\\f\n\n进行冒险，\n直至得到宝可梦图鉴，\n并写入记录。\\f\n",
+    "index": 171
+  },
+  {
+    "key": "B2W2_messages_common_0067_0172",
+    "original": "ちょうさデータを　うけとるには\nポケモンずかんを　てにいれるまで\\f\n\nぼうけんを　すすめて\nレポートを　かいてください\\f\n",
+    "translation": "要接收调查数据的话，\n请进行冒险，\\f\n\n直至得到宝可梦图鉴，\n并写入记录。\\f\n",
+    "index": 172
+  },
+  {
+    "key": "B2W2_messages_common_0067_0173",
+    "original": "ポケモンＡＲサーチャーの\nちょうさデータが　ありませんでした\\f\n\nニンテンドー３ＤＳで\nポケモンＡＲサーチャーを　あそんで\\r\n\nちょうさデータを　あつめてください\\f\n",
+    "translation": "没有宝可梦ＡＲ搜寻器\n的调查资料。\\f\n\n请在任天堂３ＤＳ上玩耍\n宝可梦ＡＲ搜寻器，\\r\n\n收集调查资料。\\f\n",
+    "index": 173
+  },
+  {
+    "key": "B2W2_messages_common_0067_0174",
+    "original": "ポケモンＡＲサーチャーの\nちょうさデータが　ありませんでした\\f\n\nポケモンＡＲサーチャーを　きどうして\nちょうさデータを　おくってください\\f\n",
+    "translation": "没有宝可梦ＡＲ搜寻器\n的调查资料。\\f\n\n请启动宝可梦ＡＲ搜寻器，\n传送调查资料。\\f\n",
+    "index": 174
+  },
+  {
+    "key": "B2W2_messages_common_0067_0175",
+    "original": "ちょうさデータを　うけとるには\nボックスを　せいりして\\f\n\n６ひきいじょう　ポケモンを\nあずけられるように　してから\\r\n\nもういちど　やりなおしてください\\f\n",
+    "translation": "要接收调查资料，\n需整理盒子，\\f\n\n预留６个以上\n宝可梦的位置，\\r\n\n之后请再重新操作一次。\\f\n",
+    "index": 175
+  },
+  {
+    "key": "B2W2_messages_common_0067_0176",
+    "original": "うけとった　ポケモンを\nボックスに　てんそう　しました\\f\n",
+    "translation": "接收的宝可梦\n传送到盒子里了。\\f\n",
+    "index": 176
+  },
+  {
+    "key": "B2W2_messages_common_0067_0177",
+    "original": "うけとった　どうぐを\nバッグに　おくりました\\f\n",
+    "translation": "接收到的道具\n传送到包包里了。\\f\n",
+    "index": 177
+  }
+]

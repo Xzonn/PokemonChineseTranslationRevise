@@ -1,0 +1,164 @@
+[
+  {
+    "key": "BW_messages_common_0022_0000",
+    "original": "「ＩＲ」について",
+    "translation": "关于“ＩＲ”",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0022_0001",
+    "original": "「Ｗｉ－Ｆｉ」について",
+    "translation": "关于“Ｗｉ－Ｆｉ”",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0022_0002",
+    "original": "「Ｗｉ－Ｆｉ」について",
+    "translation": "关于“Ｗｉ－Ｆｉ”",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0022_0003",
+    "original": "「Ｗｉｒｅｌｅｓｓ」について",
+    "translation": "关于“Ｗｉｒｅｌｅｓｓ”",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0022_0004",
+    "original": "「Ｗｉｒｅｌｅｓｓ」について",
+    "translation": "关于“Ｗｉｒｅｌｅｓｓ”",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0022_0005",
+    "original": "「Ｗｉｒｅｌｅｓｓ」について",
+    "translation": "关于“Ｗｉｒｅｌｅｓｓ”",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0022_0006",
+    "original": "「Ｗｉｒｅｌｅｓｓ」について",
+    "translation": "关于“Ｗｉｒｅｌｅｓｓ”",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0022_0007",
+    "original": "「Ｗｉｒｅｌｅｓｓ」について",
+    "translation": "关于“Ｗｉｒｅｌｅｓｓ”",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0022_0008",
+    "original": "「すれちがいログ」について",
+    "translation": "关于“瞬缘连接日志”",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0022_0009",
+    "original": "「ちょうさレーダー」について",
+    "translation": "关于“调查雷达”",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0022_0010",
+    "original": "「カスタム」について",
+    "translation": "关于“自定义”",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0022_0011",
+    "original": "「オン／オフ」について",
+    "translation": "关于“ＯＮ／ＯＦＦ”",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0022_0012",
+    "original": "せきがいせんを　つかって\nめのまえにいる　ともだちと　きがるに\nたいせんや　こうかんが　できます。\nまた　あいしょうが　わかる\nフィーリングチェックや\nともだちコードの　こうかんも　できます。",
+    "translation": "使用红外线，就能轻松愉快地\n和眼前的朋友们进行\n宝可梦对战或者交换了。\n还可以进行感情测试\n和交换好友编号。",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0022_0013",
+    "original": "ゲームシンクという　ボタンで\nねむらせる　ポケモンを　えらび\nＷｉ－Ｆｉコネクションで\nレポートを　おくることが　できます。",
+    "translation": "通过“游戏同步”按键\n选择要入睡的宝可梦，\n通过Ｗｉ－Ｆｉ连接的方式\n能够发送记录。",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0022_0014",
+    "original": "Ｗｉ－Ｆｉの　でんぱを　キャッチしても\nほんたいせっていが　できていないと\nＷｉ－Ｆｉに　せつぞく　できません。",
+    "translation": "如果没有进行主机的设置，\n即使接收到了Ｗｉ－Ｆｉ的信号，\n也无法连接Ｗｉ－Ｆｉ。",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0022_0015",
+    "original": "ワイヤレスつうしんを　つかって\nちかくにいる　ともだちと\nつぎの　あそびが　できます。\n・ライブキャスター\n・ハイリンク",
+    "translation": "通过无线连接\n可以和附近的朋友\n进行以下的游戏。\n・即时通讯器\n・连入",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0022_0016",
+    "original": "ライブキャスターは\nＣギアで　ともだちコードを\nこうかんしたり　Ｗｉ－Ｆｉクラブで\nいっしょに　あそんだことの　ある\nともだちと　ライブキャスターを\nつかって　あそべます。",
+    "translation": "可以与通过Ｃ装置\n交换过好友编号，\n或一起在Ｗｉ－Ｆｉ俱乐部\n玩过的朋友\n使用即时通讯器游玩。",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0022_0017",
+    "original": "ハイリンクは　ボタンを　タッチすれば\nいっしゅんで　ハイリンクに　いけます。",
+    "translation": "只要点击按键，就能在一瞬间\n移动到连入。",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0022_0018",
+    "original": "じぶんの　まわりで　げんざい\nユニオンルームに　はいっている\nにんずうが　わかります。\nまた　ちかくで　ワイヤレスの\nはいしんを　おこなっているかも\nわかります。",
+    "translation": "可以知道自己周围\n目前进入联盟交谊厅的\n人数。\n还可以知道附近\n是否正在进行\n无线派送。",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0022_0019",
+    "original": "それと　Ｃギアの　でんげんを\nオンにしている　ひとが\nまわりに　いるか　わかります。\nちかくに　ひとが　いると\nすれちがいや　ちょうさレーダーの\nつうしんを　キャッチ　しやすいです。",
+    "translation": "还能知道周围是否有人\n开启了Ｃ装置。\n附近有人时，\n就更容易接收到\n瞬缘连接和调查雷达的\n连接数据。",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0022_0020",
+    "original": "すれちがった　ひとが\nどんなことを　しているのかが\nリアルタイムで　ひょうじされます。\nタッチすることで　あいてについて\nくわしく　みたり\nじゆうに　はつげん　できます。",
+    "translation": "能实时显示出\n瞬缘连接的人\n正在做些什么。\n通过触摸能查看\n关于对方的详细信息，\n也能自由地发言。",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0022_0021",
+    "original": "すれちがった　ひとの\nこのみや　しゅみを　ちょうさできます。\nちょうさしたい　ないようを　きめれば\nきょう　すれちがった　ひとの　データ\nいままでに　すれちがった　ひとの\nデータを　みることが　できます。",
+    "translation": "可以调查瞬缘连接过的\n人们的喜好和兴趣。\n决定想调查的内容后，\n就能查看今天的调查数据\n以及至今累计的调查数据。",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0022_0022",
+    "original": "カスタムマークを　タッチすると\nマークが　てんめつ　します。\nその　じょうたいで　ボタンを\nタッチすると　いろが　へんか　します。\nいろの　ボタンを　ならべて\nすきな　もようを　つくれます。",
+    "translation": "触摸自定义标志的话，\n标记就会闪烁。\n那个状态下触摸按键的话，\n颜色就会发生变化。\n排列颜色的按钮\n就能做出自己喜欢的图案。",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0022_0023",
+    "original": "でんげんマークを　タッチすると\nオンと　オフを　きりかえるかの\nかくにんがめんに　かわります。\nオフにすると　タッチぶぶんが\nくらくなり　どうじに\nむせんの　つうしんが　オフになります。",
+    "translation": "点击Ｃ装置\n右下方的电源图标，\n可以跳转至\n切换ＯＮ和ＯＦＦ状态的画面。\n选择ＯＦＦ，触摸屏会变暗，\n同时无线连接会处于ＯＦＦ状态。",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0022_0024",
+    "original": "つぎへ",
+    "translation": "下一页",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_common_0022_0025",
+    "original": "もどる",
+    "translation": "返回",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_common_0022_0026",
+    "original": "まえへ",
+    "translation": "上一页",
+    "index": 26
+  }
+]

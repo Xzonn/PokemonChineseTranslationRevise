@@ -1,0 +1,20 @@
+[
+  {
+    "key": "B2W2_messages_common_0052_0000",
+    "original": "エリア[0201,0000]を　リタイアして\nうけつけに　もどりますか？\n",
+    "translation": "从[0201,0000]区域退出\n返回接待处？\n",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0052_0001",
+    "original": "はい",
+    "translation": "是",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0052_0002",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 2
+  }
+]

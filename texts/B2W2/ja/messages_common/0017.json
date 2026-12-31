@@ -1,0 +1,1328 @@
+[
+  {
+    "key": "B2W2_messages_common_0017_0000",
+    "original": "●●",
+    "translation": "●●",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0017_0001",
+    "original": "あっ！　やせいの\n[0101,0000]が　とびだしてきた！",
+    "translation": "あっ！　やせいの\n[0101,0000]が　とびだしてきた！",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0017_0002",
+    "original": "うわっ！　やせいの　[0101,0000]と\n[0101,0001]が　とびだしてきた！",
+    "translation": "うわっ！　やせいの　[0101,0000]と\n[0101,0001]が　とびだしてきた！",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0017_0003",
+    "original": "あっ！　やせいの\n[0101,0000]が　あらわれた！",
+    "translation": "あっ！　やせいの\n[0101,0000]が　あらわれた！",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0017_0004",
+    "original": "やせいの\n[0101,0000]が　あらわれた！",
+    "translation": "やせいの\n[0101,0000]が　あらわれた！",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0017_0005",
+    "original": "ゆめで　であった\n[0101,0000]が　あらわれた！",
+    "translation": "ゆめで　であった\n[0101,0000]が　あらわれた！",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0017_0006",
+    "original": "[0101,0000]が　あらわれた！",
+    "translation": "[0101,0000]が　あらわれた！",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0017_0007",
+    "original": "[010E,0000]の　[0100,0001]との\nさつえいを　かいし　します！\\f\n",
+    "translation": "[010E,0000]の　[0100,0001]との\nさつえいを　かいし　します！\\f\n",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0017_0008",
+    "original": "[0100,0000]が\nしょうぶを　しかけてきた！\\f\n",
+    "translation": "[0100,0000]が\nしょうぶを　しかけてきた！\\f\n",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0017_0009",
+    "original": "[010E,0000]の　[0100,0001]と\n[010E,0002]の　[0100,0003]が\\r\n\nしょうぶを　しかけてきた！\\f\n",
+    "translation": "[010E,0000]の　[0100,0001]と\n[010E,0002]の　[0100,0003]が\\r\n\nしょうぶを　しかけてきた！\\f\n",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0017_0010",
+    "original": "[0100,0000]と　[0100,0001]が\nしょうぶを　しかけてきた！\\f\n",
+    "translation": "[0100,0000]と　[0100,0001]が\nしょうぶを　しかけてきた！\\f\n",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0017_0011",
+    "original": "いくよっ！　[0102,0000]！",
+    "translation": "いくよっ！　[0102,0000]！",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0017_0012",
+    "original": "ゆけっ！　[0102,0000]！\n[0102,0001]！",
+    "translation": "ゆけっ！　[0102,0000]！\n[0102,0001]！",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0017_0013",
+    "original": "ゆけっ！　[0102,0000]！\n[0102,0001]！　[0102,0002]！",
+    "translation": "ゆけっ！　[0102,0000]！\n[0102,0001]！　[0102,0002]！",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0017_0014",
+    "original": "[010E,0000]の　[0100,0001]は\n[0102,0002]を　くりだした！",
+    "translation": "[010E,0000]の　[0100,0001]は\n[0102,0002]を　くりだした！",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0017_0015",
+    "original": "[010E,0000]の　[0100,0001]は\n[0102,0002]と\\r\n\n[0102,0003]を　くりだした！",
+    "translation": "[010E,0000]の　[0100,0001]は\n[0102,0002]と\\r\n\n[0102,0003]を　くりだした！",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0017_0016",
+    "original": "[010E,0000]の　[0100,0001]は\n[0102,0002]と　[0102,0003]と\\r\n\n[0102,0004]を　くりだした！",
+    "translation": "[010E,0000]の　[0100,0001]は\n[0102,0002]と　[0102,0003]と\\r\n\n[0102,0004]を　くりだした！",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0017_0017",
+    "original": "[0100,0000]は\n[0102,0001]を　くりだした！",
+    "translation": "[0100,0000]は\n[0102,0001]を　くりだした！",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0017_0018",
+    "original": "[0100,0000]は\n[0102,0001]と\\r\n\n[0102,0002]を　くりだした！",
+    "translation": "[0100,0000]は\n[0102,0001]と\\r\n\n[0102,0002]を　くりだした！",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0017_0019",
+    "original": "[0100,0000]は\n[0102,0001]と　[0102,0002]と\\r\n\n[0102,0003]を　くりだした！",
+    "translation": "[0100,0000]は\n[0102,0001]と　[0102,0002]と\\r\n\n[0102,0003]を　くりだした！",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0017_0020",
+    "original": "[010E,0000]の　[0100,0001]は\n[0102,0002]を　くりだそうとしている\\r\n\nポケモンを　いれかえますか？",
+    "translation": "[010E,0000]の　[0100,0001]は\n[0102,0002]を　くりだそうとしている\\r\n\nポケモンを　いれかえますか？",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0017_0021",
+    "original": "まかせた！　[0102,0000]！",
+    "translation": "まかせた！　[0102,0000]！",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0017_0022",
+    "original": "がんばれ！　[0102,0000]！",
+    "translation": "がんばれ！　[0102,0000]！",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0017_0023",
+    "original": "あとすこしだ！\nがんばれ！　[0102,0000]！",
+    "translation": "あとすこしだ！\nがんばれ！　[0102,0000]！",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0017_0024",
+    "original": "あいてが　よわっている！\nチャンスだ！　[0102,0000]！",
+    "translation": "あいてが　よわっている！\nチャンスだ！　[0102,0000]！",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0017_0025",
+    "original": "[0102,0000]　こうたい！\nもどれ！",
+    "translation": "[0102,0000]　こうたい！\nもどれ！",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0017_0026",
+    "original": "[0102,0000]\nもどれ！",
+    "translation": "[0102,0000]\nもどれ！",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0017_0027",
+    "original": "[0102,0000]　よし！\nもどれ！",
+    "translation": "[0102,0000]　よし！\nもどれ！",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0017_0028",
+    "original": "[0102,0000]　いいぞ！\nもどれ！",
+    "translation": "[0102,0000]　いいぞ！\nもどれ！",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0017_0029",
+    "original": "[0102,0000]　よくやった！\nもどれ！",
+    "translation": "[0102,0000]　よくやった！\nもどれ！",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0017_0030",
+    "original": "[010E,0000]の　[0100,0001]は\n[0102,0002]を　ひっこめた！",
+    "translation": "[010E,0000]の　[0100,0001]は\n[0102,0002]を　ひっこめた！",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0017_0031",
+    "original": "[0100,0000]は\n[0102,0001]を　ひっこめた！",
+    "translation": "[0100,0000]は\n[0102,0001]を　ひっこめた！",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0017_0032",
+    "original": "[0200,0000]かい　あたった！",
+    "translation": "[0200,0000]かい　あたった！",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0017_0033",
+    "original": "[0100,0000]は\n[0109,0001]を　つかった！",
+    "translation": "[0100,0000]は\n[0109,0001]を　つかった！",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0017_0034",
+    "original": "[0100,0000]は\n[0109,0001]を　つかった！",
+    "translation": "[0100,0000]は\n[0109,0001]を　つかった！",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0017_0035",
+    "original": "[010E,0000]の　[0100,0001]は\n[0109,0002]を　つかった！",
+    "translation": "[010E,0000]の　[0100,0001]は\n[0109,0002]を　つかった！",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0017_0036",
+    "original": "[0100,0000]が　[0102,0001]に\n[0109,0002]を　シュートした！！",
+    "translation": "[0100,0000]が　[0102,0001]に\n[0109,0002]を　シュートした！！",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0017_0037",
+    "original": "いまは　ミラクルシューターを\nつかうことが　できない！",
+    "translation": "いまは　ミラクルシューターを\nつかうことが　できない！",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0017_0038",
+    "original": "[0100,0000]の　ポケモンが\nひだりへ　ローテーション！",
+    "translation": "[0100,0000]の　ポケモンが\nひだりへ　ローテーション！",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0017_0039",
+    "original": "[0100,0000]の　ポケモンが\nひだりへ　ローテーション！",
+    "translation": "[0100,0000]の　ポケモンが\nひだりへ　ローテーション！",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0017_0040",
+    "original": "[0100,0000]の　ポケモンが\nみぎへ　ローテーション！",
+    "translation": "[0100,0000]の　ポケモンが\nみぎへ　ローテーション！",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0017_0041",
+    "original": "[0100,0000]の　ポケモンが\nみぎへ　ローテーション！",
+    "translation": "[0100,0000]の　ポケモンが\nみぎへ　ローテーション！",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0017_0042",
+    "original": "[010C,0000]は\n[0206,0001] けいけんちを　もらった！",
+    "translation": "[010C,0000]は\n[0206,0001] けいけんちを　もらった！",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0017_0043",
+    "original": "[010C,0000]は　おおめに\n[0206,0001] けいけんちを　もらった！",
+    "translation": "[010C,0000]は　おおめに\n[0206,0001] けいけんちを　もらった！",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0017_0044",
+    "original": "[010E,0000]の　[0100,0001]\nとの　しょうぶに　かった！",
+    "translation": "[010E,0000]の　[0100,0001]\nとの　しょうぶに　かった！",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0017_0045",
+    "original": "[010E,0000]の　[0100,0001]と\n[010E,0002]の　[0100,0003]\\r\n\nとの　しょうぶに　かった！",
+    "translation": "[010E,0000]の　[0100,0001]と\n[010E,0002]の　[0100,0003]\\r\n\nとの　しょうぶに　かった！",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0017_0046",
+    "original": "[010E,0000]の　[0100,0001]\nとの　しょうぶに　まけた！",
+    "translation": "[010E,0000]の　[0100,0001]\nとの　しょうぶに　まけた！",
+    "index": 46
+  },
+  {
+    "key": "B2W2_messages_common_0017_0047",
+    "original": "[010E,0000]の　[0100,0001]\nとの　しょうぶは　ひきわけだ！",
+    "translation": "[010E,0000]の　[0100,0001]\nとの　しょうぶは　ひきわけだ！",
+    "index": 47
+  },
+  {
+    "key": "B2W2_messages_common_0017_0048",
+    "original": "[0100,0000]との\nしょうぶに　かった！",
+    "translation": "[0100,0000]との\nしょうぶに　かった！",
+    "index": 48
+  },
+  {
+    "key": "B2W2_messages_common_0017_0049",
+    "original": "[0100,0000]と　[0100,0001]との\nしょうぶに　かった！",
+    "translation": "[0100,0000]と　[0100,0001]との\nしょうぶに　かった！",
+    "index": 49
+  },
+  {
+    "key": "B2W2_messages_common_0017_0050",
+    "original": "[0100,0000]との\nしょうぶに　まけた！",
+    "translation": "[0100,0000]との\nしょうぶに　まけた！",
+    "index": 50
+  },
+  {
+    "key": "B2W2_messages_common_0017_0051",
+    "original": "[0100,0000]と　[0100,0001]との\nしょうぶに　まけた！",
+    "translation": "[0100,0000]と　[0100,0001]との\nしょうぶに　まけた！",
+    "index": 51
+  },
+  {
+    "key": "B2W2_messages_common_0017_0052",
+    "original": "[0100,0000]との\nしょうぶは　ひきわけだ！",
+    "translation": "[0100,0000]との\nしょうぶは　ひきわけだ！",
+    "index": 52
+  },
+  {
+    "key": "B2W2_messages_common_0017_0053",
+    "original": "[0100,0000]と　[0100,0001]との\nしょうぶは　ひきわけだ！",
+    "translation": "[0100,0000]と　[0100,0001]との\nしょうぶは　ひきわけだ！",
+    "index": 53
+  },
+  {
+    "key": "B2W2_messages_common_0017_0054",
+    "original": "[0100,0000]の　てもとには\nたたかえる　ポケモンが　いない！\\f\n",
+    "translation": "[0100,0000]の　てもとには\nたたかえる　ポケモンが　いない！\\f\n",
+    "index": 54
+  },
+  {
+    "key": "B2W2_messages_common_0017_0055",
+    "original": "[0100,0000]は　あわてて\n[0204,0001]円　なくしてしまった……",
+    "translation": "[0100,0000]は　あわてて\n[0204,0001]円　なくしてしまった……",
+    "index": 55
+  },
+  {
+    "key": "B2W2_messages_common_0017_0056",
+    "original": "[0100,0000]は　しょうきんとして\n[0204,0001]円　しはらった…",
+    "translation": "[0100,0000]は　しょうきんとして\n[0204,0001]円　しはらった…",
+    "index": 56
+  },
+  {
+    "key": "B2W2_messages_common_0017_0057",
+    "original": "……　……　……\n……　……　……\\f\n\n[0100,0000]は\nめのまえが　まっくらに　なった！",
+    "translation": "……　……　……\n……　……　……\\f\n\n[0100,0000]は\nめのまえが　まっくらに　なった！",
+    "index": 57
+  },
+  {
+    "key": "B2W2_messages_common_0017_0058",
+    "original": "[0100,0000]は　しょうきんとして\n[0204,0001]円　てにいれた！",
+    "translation": "[0100,0000]は　しょうきんとして\n[0204,0001]円　てにいれた！",
+    "index": 58
+  },
+  {
+    "key": "B2W2_messages_common_0017_0059",
+    "original": "[0100,0000]は　[0204,0001]円　ひろった！",
+    "translation": "[0100,0000]は　[0204,0001]円　ひろった！",
+    "index": 59
+  },
+  {
+    "key": "B2W2_messages_common_0017_0060",
+    "original": "[010C,0000]は\nレベル[0202,0001]　に　あがった！",
+    "translation": "[010C,0000]は\nレベル[0202,0001]　に　あがった！",
+    "index": 60
+  },
+  {
+    "key": "B2W2_messages_common_0017_0061",
+    "original": "だめだ！　ポケモンが\nボールから　でてしまった！",
+    "translation": "だめだ！　ポケモンが\nボールから　でてしまった！",
+    "index": 61
+  },
+  {
+    "key": "B2W2_messages_common_0017_0062",
+    "original": "ああ！\nつかまえたと　おもったのに！",
+    "translation": "ああ！\nつかまえたと　おもったのに！",
+    "index": 62
+  },
+  {
+    "key": "B2W2_messages_common_0017_0063",
+    "original": "ざんねん！\nもうすこしで　つかまえられたのに！",
+    "translation": "ざんねん！\nもうすこしで　つかまえられたのに！",
+    "index": 63
+  },
+  {
+    "key": "B2W2_messages_common_0017_0064",
+    "original": "おしい！\nあとちょっとの　ところだったのに！",
+    "translation": "おしい！\nあとちょっとの　ところだったのに！",
+    "index": 64
+  },
+  {
+    "key": "B2W2_messages_common_0017_0065",
+    "original": "やったー！\n[0101,0000]を　つかまえたぞ！",
+    "translation": "やったー！\n[0101,0000]を　つかまえたぞ！",
+    "index": 65
+  },
+  {
+    "key": "B2W2_messages_common_0017_0066",
+    "original": "[0101,0000]のデータが　あたらしく\nポケモンずかんに　とうろく　されます！",
+    "translation": "[0101,0000]のデータが　あたらしく\nポケモンずかんに　とうろく　されます！",
+    "index": 66
+  },
+  {
+    "key": "B2W2_messages_common_0017_0067",
+    "original": "トレーナーに　ボールをはじかれた！\\f\n\nひとのものを　とったら　どろぼう！",
+    "translation": "トレーナーに　ボールをはじかれた！\\f\n\nひとのものを　とったら　どろぼう！",
+    "index": 67
+  },
+  {
+    "key": "B2W2_messages_common_0017_0068",
+    "original": "しかし　こうかが　なかった！",
+    "translation": "しかし　こうかが　なかった！",
+    "index": 68
+  },
+  {
+    "key": "B2W2_messages_common_0017_0069",
+    "original": "[010C,0000]の　つぎの　えんぎは？",
+    "translation": "[010C,0000]の　つぎの　えんぎは？",
+    "index": 69
+  },
+  {
+    "key": "B2W2_messages_common_0017_0070",
+    "original": "[0100,0000]は　どうする？",
+    "translation": "[0100,0000]は　どうする？",
+    "index": 70
+  },
+  {
+    "key": "B2W2_messages_common_0017_0071",
+    "original": "[BE09,003C]しかし　うまく　きまらなかった！！",
+    "translation": "[BE09,003C]しかし　うまく　きまらなかった！！",
+    "index": 71
+  },
+  {
+    "key": "B2W2_messages_common_0017_0072",
+    "original": "うまく　にげきれた！",
+    "translation": "うまく　にげきれた！",
+    "index": 72
+  },
+  {
+    "key": "B2W2_messages_common_0017_0073",
+    "original": "にげられなかった！",
+    "translation": "にげられなかった！",
+    "index": 73
+  },
+  {
+    "key": "B2W2_messages_common_0017_0074",
+    "original": "にげることが　できない！",
+    "translation": "にげることが　できない！",
+    "index": 74
+  },
+  {
+    "key": "B2W2_messages_common_0017_0075",
+    "original": "やせいの　[0102,0000]は\nにげだした！",
+    "translation": "やせいの　[0102,0000]は\nにげだした！",
+    "index": 75
+  },
+  {
+    "key": "B2W2_messages_common_0017_0076",
+    "original": "ダメだ！　さつえいちゅうに\nにげる　わけには　いかない！",
+    "translation": "ダメだ！　さつえいちゅうに\nにげる　わけには　いかない！",
+    "index": 76
+  },
+  {
+    "key": "B2W2_messages_common_0017_0077",
+    "original": "こんかいの　さつえいは\nあきらめますか？",
+    "translation": "こんかいの　さつえいは\nあきらめますか？",
+    "index": 77
+  },
+  {
+    "key": "B2W2_messages_common_0017_0078",
+    "original": "こうかは　ばつぐんだ！",
+    "translation": "こうかは　ばつぐんだ！",
+    "index": 78
+  },
+  {
+    "key": "B2W2_messages_common_0017_0079",
+    "original": "こうかは　いまひとつ　のようだ……",
+    "translation": "こうかは　いまひとつ　のようだ……",
+    "index": 79
+  },
+  {
+    "key": "B2W2_messages_common_0017_0080",
+    "original": "わけも　わからず\nじぶんを　こうげきした！",
+    "translation": "わけも　わからず\nじぶんを　こうげきした！",
+    "index": 80
+  },
+  {
+    "key": "B2W2_messages_common_0017_0081",
+    "original": "きゅうしょに　あたった！",
+    "translation": "きゅうしょに　あたった！",
+    "index": 81
+  },
+  {
+    "key": "B2W2_messages_common_0017_0082",
+    "original": "しかし　わざの　のこりポイントが\nなかった！",
+    "translation": "しかし　わざの　のこりポイントが\nなかった！",
+    "index": 82
+  },
+  {
+    "key": "B2W2_messages_common_0017_0083",
+    "original": "たすけにきた　[0100,0000]の　おかげで\n[0102,0001]の\\r\n\nたいりょくが　かいふくした！",
+    "translation": "たすけにきた　[0100,0000]の　おかげで\n[0102,0001]の\\r\n\nたいりょくが　かいふくした！",
+    "index": 83
+  },
+  {
+    "key": "B2W2_messages_common_0017_0084",
+    "original": "ひざしが　つよくなった！",
+    "translation": "ひざしが　つよくなった！",
+    "index": 84
+  },
+  {
+    "key": "B2W2_messages_common_0017_0085",
+    "original": "あめが　ふりはじめた！",
+    "translation": "あめが　ふりはじめた！",
+    "index": 85
+  },
+  {
+    "key": "B2W2_messages_common_0017_0086",
+    "original": "すなあらしが　ふきはじめた！",
+    "translation": "すなあらしが　ふきはじめた！",
+    "index": 86
+  },
+  {
+    "key": "B2W2_messages_common_0017_0087",
+    "original": "あられが　ふりはじめた！",
+    "translation": "あられが　ふりはじめた！",
+    "index": 87
+  },
+  {
+    "key": "B2W2_messages_common_0017_0088",
+    "original": "きりが　ただよいはじめた！",
+    "translation": "きりが　ただよいはじめた！",
+    "index": 88
+  },
+  {
+    "key": "B2W2_messages_common_0017_0089",
+    "original": "ひざしが　もとに　もどった！",
+    "translation": "ひざしが　もとに　もどった！",
+    "index": 89
+  },
+  {
+    "key": "B2W2_messages_common_0017_0090",
+    "original": "あめが　あがった！",
+    "translation": "あめが　あがった！",
+    "index": 90
+  },
+  {
+    "key": "B2W2_messages_common_0017_0091",
+    "original": "すなあらしが　おさまった！",
+    "translation": "すなあらしが　おさまった！",
+    "index": 91
+  },
+  {
+    "key": "B2W2_messages_common_0017_0092",
+    "original": "あられが　やんだ！",
+    "translation": "あられが　やんだ！",
+    "index": 92
+  },
+  {
+    "key": "B2W2_messages_common_0017_0093",
+    "original": "きりが　はれた！",
+    "translation": "きりが　はれた！",
+    "index": 93
+  },
+  {
+    "key": "B2W2_messages_common_0017_0094",
+    "original": "てんこうの　えいきょうが　なくなった！",
+    "translation": "てんこうの　えいきょうが　なくなった！",
+    "index": 94
+  },
+  {
+    "key": "B2W2_messages_common_0017_0095",
+    "original": "すなあらしが　ふきあれる！",
+    "translation": "すなあらしが　ふきあれる！",
+    "index": 95
+  },
+  {
+    "key": "B2W2_messages_common_0017_0096",
+    "original": "あられが　ふきすさぶ！",
+    "translation": "あられが　ふきすさぶ！",
+    "index": 96
+  },
+  {
+    "key": "B2W2_messages_common_0017_0097",
+    "original": "いちげきひっさつ！",
+    "translation": "いちげきひっさつ！",
+    "index": 97
+  },
+  {
+    "key": "B2W2_messages_common_0017_0098",
+    "original": "[0109,0000]は\n[0107,0001]の　いりょくを　よわめた！",
+    "translation": "[0109,0000]は\n[0107,0001]の　いりょくを　よわめた！",
+    "index": 98
+  },
+  {
+    "key": "B2W2_messages_common_0017_0099",
+    "original": "[0109,0000]の　こうかで\n[0107,0001]しか　だせない！",
+    "translation": "[0109,0000]の　こうかで\n[0107,0001]しか　だせない！",
+    "index": 99
+  },
+  {
+    "key": "B2W2_messages_common_0017_0100",
+    "original": "[010C,0000]は\n[0107,0001]しか　だせない！",
+    "translation": "[010C,0000]は\n[0107,0001]しか　だせない！",
+    "index": 100
+  },
+  {
+    "key": "B2W2_messages_common_0017_0101",
+    "original": "すべてのステータスが\nもとに　もどった！",
+    "translation": "すべてのステータスが\nもとに　もどった！",
+    "index": 101
+  },
+  {
+    "key": "B2W2_messages_common_0017_0102",
+    "original": "しかし　なにもおこらない！",
+    "translation": "しかし　なにもおこらない！",
+    "index": 102
+  },
+  {
+    "key": "B2W2_messages_common_0017_0103",
+    "original": "[0102,0000]の\n[0106,0001]",
+    "translation": "[0102,0000]の\n[0106,0001]",
+    "index": 103
+  },
+  {
+    "key": "B2W2_messages_common_0017_0104",
+    "original": "マグニチュード４！",
+    "translation": "マグニチュード４！",
+    "index": 104
+  },
+  {
+    "key": "B2W2_messages_common_0017_0105",
+    "original": "マグニチュード５！",
+    "translation": "マグニチュード５！",
+    "index": 105
+  },
+  {
+    "key": "B2W2_messages_common_0017_0106",
+    "original": "マグニチュード６！",
+    "translation": "マグニチュード６！",
+    "index": 106
+  },
+  {
+    "key": "B2W2_messages_common_0017_0107",
+    "original": "マグニチュード７！",
+    "translation": "マグニチュード７！",
+    "index": 107
+  },
+  {
+    "key": "B2W2_messages_common_0017_0108",
+    "original": "マグニチュード８！",
+    "translation": "マグニチュード８！",
+    "index": 108
+  },
+  {
+    "key": "B2W2_messages_common_0017_0109",
+    "original": "マグニチュード９！",
+    "translation": "マグニチュード９！",
+    "index": 109
+  },
+  {
+    "key": "B2W2_messages_common_0017_0110",
+    "original": "マグニチュード１０！！！",
+    "translation": "マグニチュード１０！！！",
+    "index": 110
+  },
+  {
+    "key": "B2W2_messages_common_0017_0111",
+    "original": "すずのねが　ひびきわたった！",
+    "translation": "すずのねが　ひびきわたった！",
+    "index": 111
+  },
+  {
+    "key": "B2W2_messages_common_0017_0112",
+    "original": "ここちよい　かおりが　ひろがった！",
+    "translation": "ここちよい　かおりが　ひろがった！",
+    "index": 112
+  },
+  {
+    "key": "B2W2_messages_common_0017_0113",
+    "original": "おたがいの　たいりょくを　わかちあった！",
+    "translation": "おたがいの　たいりょくを　わかちあった！",
+    "index": 113
+  },
+  {
+    "key": "B2W2_messages_common_0017_0114",
+    "original": "ほのおの　いりょくが　よわまった！",
+    "translation": "ほのおの　いりょくが　よわまった！",
+    "index": 114
+  },
+  {
+    "key": "B2W2_messages_common_0017_0115",
+    "original": "でんきの　いりょくが　よわまった！",
+    "translation": "でんきの　いりょくが　よわまった！",
+    "index": 115
+  },
+  {
+    "key": "B2W2_messages_common_0017_0116",
+    "original": "ゆがんだ　じくうが　もとに　もどった！",
+    "translation": "ゆがんだ　じくうが　もとに　もどった！",
+    "index": 116
+  },
+  {
+    "key": "B2W2_messages_common_0017_0117",
+    "original": "じゅうりょくが　つよくなった！",
+    "translation": "じゅうりょくが　つよくなった！",
+    "index": 117
+  },
+  {
+    "key": "B2W2_messages_common_0017_0118",
+    "original": "じゅうりょくが　もとにもどった！",
+    "translation": "じゅうりょくが　もとにもどった！",
+    "index": 118
+  },
+  {
+    "key": "B2W2_messages_common_0017_0119",
+    "original": "ほろびのうたを　きいた　ポケモンは\n３ターンごに　ほろびてしまう！",
+    "translation": "ほろびのうたを　きいた　ポケモンは\n３ターンごに　ほろびてしまう！",
+    "index": 119
+  },
+  {
+    "key": "B2W2_messages_common_0017_0120",
+    "original": "ゆびをふったら　[0107,0000]がでた！",
+    "translation": "ゆびをふったら　[0107,0000]がでた！",
+    "index": 120
+  },
+  {
+    "key": "B2W2_messages_common_0017_0121",
+    "original": "しぜんのちからは\n[0107,0000]　になった！",
+    "translation": "しぜんのちからは\n[0107,0000]　になった！",
+    "index": 121
+  },
+  {
+    "key": "B2W2_messages_common_0017_0122",
+    "original": "こばんが　あたりに　ちらばった！",
+    "translation": "こばんが　あたりに　ちらばった！",
+    "index": 122
+  },
+  {
+    "key": "B2W2_messages_common_0017_0123",
+    "original": "しかし　みがわりを　だすには\nたいりょくが　たりなかった！",
+    "translation": "しかし　みがわりを　だすには\nたいりょくが　たりなかった！",
+    "index": 123
+  },
+  {
+    "key": "B2W2_messages_common_0017_0124",
+    "original": "みかたは　リフレクターで\nぶつりに　つよくなった！",
+    "translation": "みかたは　リフレクターで\nぶつりに　つよくなった！",
+    "index": 124
+  },
+  {
+    "key": "B2W2_messages_common_0017_0125",
+    "original": "あいては　リフレクターで\nぶつりに　つよくなった！",
+    "translation": "あいては　リフレクターで\nぶつりに　つよくなった！",
+    "index": 125
+  },
+  {
+    "key": "B2W2_messages_common_0017_0126",
+    "original": "みかたの　リフレクターが\nなくなった！",
+    "translation": "みかたの　リフレクターが\nなくなった！",
+    "index": 126
+  },
+  {
+    "key": "B2W2_messages_common_0017_0127",
+    "original": "あいての　リフレクターが\nなくなった！",
+    "translation": "あいての　リフレクターが\nなくなった！",
+    "index": 127
+  },
+  {
+    "key": "B2W2_messages_common_0017_0128",
+    "original": "みかたは　ひかりのかべで\nとくしゅに　つよくなった！",
+    "translation": "みかたは　ひかりのかべで\nとくしゅに　つよくなった！",
+    "index": 128
+  },
+  {
+    "key": "B2W2_messages_common_0017_0129",
+    "original": "あいては　ひかりのかべで\nとくしゅに　つよくなった！",
+    "translation": "あいては　ひかりのかべで\nとくしゅに　つよくなった！",
+    "index": 129
+  },
+  {
+    "key": "B2W2_messages_common_0017_0130",
+    "original": "みかたの　ひかりのかべが\nなくなった！",
+    "translation": "みかたの　ひかりのかべが\nなくなった！",
+    "index": 130
+  },
+  {
+    "key": "B2W2_messages_common_0017_0131",
+    "original": "あいての　ひかりのかべが\nなくなった！",
+    "translation": "あいての　ひかりのかべが\nなくなった！",
+    "index": 131
+  },
+  {
+    "key": "B2W2_messages_common_0017_0132",
+    "original": "みかたは\nしんぴのベールに　つつまれた！",
+    "translation": "みかたは\nしんぴのベールに　つつまれた！",
+    "index": 132
+  },
+  {
+    "key": "B2W2_messages_common_0017_0133",
+    "original": "あいては\nしんぴのベールに　つつまれた！",
+    "translation": "あいては\nしんぴのベールに　つつまれた！",
+    "index": 133
+  },
+  {
+    "key": "B2W2_messages_common_0017_0134",
+    "original": "みかたを　つつんでいた\nしんぴのベールが　なくなった！",
+    "translation": "みかたを　つつんでいた\nしんぴのベールが　なくなった！",
+    "index": 134
+  },
+  {
+    "key": "B2W2_messages_common_0017_0135",
+    "original": "あいてを　つつんでいた\nしんぴのベールが　なくなった！",
+    "translation": "あいてを　つつんでいた\nしんぴのベールが　なくなった！",
+    "index": 135
+  },
+  {
+    "key": "B2W2_messages_common_0017_0136",
+    "original": "みかたは\nしろいきりに　つつまれた！",
+    "translation": "みかたは\nしろいきりに　つつまれた！",
+    "index": 136
+  },
+  {
+    "key": "B2W2_messages_common_0017_0137",
+    "original": "あいては\nしろいきりに　つつまれた！",
+    "translation": "あいては\nしろいきりに　つつまれた！",
+    "index": 137
+  },
+  {
+    "key": "B2W2_messages_common_0017_0138",
+    "original": "みかたを　つつんでいた\nしろいきりが　なくなった！",
+    "translation": "みかたを　つつんでいた\nしろいきりが　なくなった！",
+    "index": 138
+  },
+  {
+    "key": "B2W2_messages_common_0017_0139",
+    "original": "あいてを　つつんでいた\nしろいきりが　なくなった！",
+    "translation": "あいてを　つつんでいた\nしろいきりが　なくなった！",
+    "index": 139
+  },
+  {
+    "key": "B2W2_messages_common_0017_0140",
+    "original": "みかたに\nおいかぜが　ふきはじめた！",
+    "translation": "みかたに\nおいかぜが　ふきはじめた！",
+    "index": 140
+  },
+  {
+    "key": "B2W2_messages_common_0017_0141",
+    "original": "あいてに\nおいかぜが　ふきはじめた！",
+    "translation": "あいてに\nおいかぜが　ふきはじめた！",
+    "index": 141
+  },
+  {
+    "key": "B2W2_messages_common_0017_0142",
+    "original": "みかたの\nおいかぜが　やんだ！",
+    "translation": "みかたの\nおいかぜが　やんだ！",
+    "index": 142
+  },
+  {
+    "key": "B2W2_messages_common_0017_0143",
+    "original": "あいての\nおいかぜが　やんだ！",
+    "translation": "あいての\nおいかぜが　やんだ！",
+    "index": 143
+  },
+  {
+    "key": "B2W2_messages_common_0017_0144",
+    "original": "おまじないの　ちからで\nみかたの　きゅうしょが　かくれた！",
+    "translation": "おまじないの　ちからで\nみかたの　きゅうしょが　かくれた！",
+    "index": 144
+  },
+  {
+    "key": "B2W2_messages_common_0017_0145",
+    "original": "おまじないの　ちからで\nあいての　きゅうしょが　かくれた！",
+    "translation": "おまじないの　ちからで\nあいての　きゅうしょが　かくれた！",
+    "index": 145
+  },
+  {
+    "key": "B2W2_messages_common_0017_0146",
+    "original": "みかたの　おまじないが　とけた！",
+    "translation": "みかたの　おまじないが　とけた！",
+    "index": 146
+  },
+  {
+    "key": "B2W2_messages_common_0017_0147",
+    "original": "あいての　おまじないが　とけた！",
+    "translation": "あいての　おまじないが　とけた！",
+    "index": 147
+  },
+  {
+    "key": "B2W2_messages_common_0017_0148",
+    "original": "みかたの　あしもとに\nまきびしが　ちらばった！",
+    "translation": "みかたの　あしもとに\nまきびしが　ちらばった！",
+    "index": 148
+  },
+  {
+    "key": "B2W2_messages_common_0017_0149",
+    "original": "あいての　あしもとに\nまきびしが　ちらばった！",
+    "translation": "あいての　あしもとに\nまきびしが　ちらばった！",
+    "index": 149
+  },
+  {
+    "key": "B2W2_messages_common_0017_0150",
+    "original": "みかたの　あしもとの\nまきびしが　きえさった！",
+    "translation": "みかたの　あしもとの\nまきびしが　きえさった！",
+    "index": 150
+  },
+  {
+    "key": "B2W2_messages_common_0017_0151",
+    "original": "あいての　あしもとの\nまきびしが　きえさった！",
+    "translation": "あいての　あしもとの\nまきびしが　きえさった！",
+    "index": 151
+  },
+  {
+    "key": "B2W2_messages_common_0017_0152",
+    "original": "みかたの　あしもとに\nどくびしが　ちらばった！",
+    "translation": "みかたの　あしもとに\nどくびしが　ちらばった！",
+    "index": 152
+  },
+  {
+    "key": "B2W2_messages_common_0017_0153",
+    "original": "あいての　あしもとに\nどくびしが　ちらばった！",
+    "translation": "あいての　あしもとに\nどくびしが　ちらばった！",
+    "index": 153
+  },
+  {
+    "key": "B2W2_messages_common_0017_0154",
+    "original": "みかたの　あしもとの\nどくびしが　きえさった！",
+    "translation": "みかたの　あしもとの\nどくびしが　きえさった！",
+    "index": 154
+  },
+  {
+    "key": "B2W2_messages_common_0017_0155",
+    "original": "あいての　あしもとの\nどくびしが　きえさった！",
+    "translation": "あいての　あしもとの\nどくびしが　きえさった！",
+    "index": 155
+  },
+  {
+    "key": "B2W2_messages_common_0017_0156",
+    "original": "みかたの　まわりに\nとがった　いわが　ただよいはじめた！",
+    "translation": "みかたの　まわりに\nとがった　いわが　ただよいはじめた！",
+    "index": 156
+  },
+  {
+    "key": "B2W2_messages_common_0017_0157",
+    "original": "あいての　まわりに\nとがった　いわが　ただよいはじめた！",
+    "translation": "あいての　まわりに\nとがった　いわが　ただよいはじめた！",
+    "index": 157
+  },
+  {
+    "key": "B2W2_messages_common_0017_0158",
+    "original": "みかたの　まわりの\nステルスロックが　きえさった！",
+    "translation": "みかたの　まわりの\nステルスロックが　きえさった！",
+    "index": 158
+  },
+  {
+    "key": "B2W2_messages_common_0017_0159",
+    "original": "あいての　まわりの\nステルスロックが　きえさった！",
+    "translation": "あいての　まわりの\nステルスロックが　きえさった！",
+    "index": 159
+  },
+  {
+    "key": "B2W2_messages_common_0017_0160",
+    "original": "みかたの　まわりを\nワイドガードが　まもっている！",
+    "translation": "みかたの　まわりを\nワイドガードが　まもっている！",
+    "index": 160
+  },
+  {
+    "key": "B2W2_messages_common_0017_0161",
+    "original": "あいての　まわりを\nワイドガードが　まもっている！",
+    "translation": "あいての　まわりを\nワイドガードが　まもっている！",
+    "index": 161
+  },
+  {
+    "key": "B2W2_messages_common_0017_0162",
+    "original": "みかたの　まわりを\nファストガードが　まもっている！",
+    "translation": "みかたの　まわりを\nファストガードが　まもっている！",
+    "index": 162
+  },
+  {
+    "key": "B2W2_messages_common_0017_0163",
+    "original": "あいての　まわりを\nファストガードが　まもっている！",
+    "translation": "あいての　まわりを\nファストガードが　まもっている！",
+    "index": 163
+  },
+  {
+    "key": "B2W2_messages_common_0017_0164",
+    "original": "みかたの　そらに　にじが　かかった！",
+    "translation": "みかたの　そらに　にじが　かかった！",
+    "index": 164
+  },
+  {
+    "key": "B2W2_messages_common_0017_0165",
+    "original": "あいての　そらに　にじが　かかった！",
+    "translation": "あいての　そらに　にじが　かかった！",
+    "index": 165
+  },
+  {
+    "key": "B2W2_messages_common_0017_0166",
+    "original": "みかたの　そらから　にじが　きえた！",
+    "translation": "みかたの　そらから　にじが　きえた！",
+    "index": 166
+  },
+  {
+    "key": "B2W2_messages_common_0017_0167",
+    "original": "あいての　そらから　にじが　きえた！",
+    "translation": "あいての　そらから　にじが　きえた！",
+    "index": 167
+  },
+  {
+    "key": "B2W2_messages_common_0017_0168",
+    "original": "みかたの　まわりが\nひのうみに　つつまれた！",
+    "translation": "みかたの　まわりが\nひのうみに　つつまれた！",
+    "index": 168
+  },
+  {
+    "key": "B2W2_messages_common_0017_0169",
+    "original": "あいての　まわりが\nひのうみに　つつまれた！",
+    "translation": "あいての　まわりが\nひのうみに　つつまれた！",
+    "index": 169
+  },
+  {
+    "key": "B2W2_messages_common_0017_0170",
+    "original": "みかたの　まわりの\nひのうみが　きえさった！",
+    "translation": "みかたの　まわりの\nひのうみが　きえさった！",
+    "index": 170
+  },
+  {
+    "key": "B2W2_messages_common_0017_0171",
+    "original": "あいての　まわりの\nひのうみが　きえさった！",
+    "translation": "あいての　まわりの\nひのうみが　きえさった！",
+    "index": 171
+  },
+  {
+    "key": "B2W2_messages_common_0017_0172",
+    "original": "みかたの　まわりに\nしつげんが　ひろがった！",
+    "translation": "みかたの　まわりに\nしつげんが　ひろがった！",
+    "index": 172
+  },
+  {
+    "key": "B2W2_messages_common_0017_0173",
+    "original": "あいての　まわりに\nしつげんが　ひろがった！",
+    "translation": "あいての　まわりに\nしつげんが　ひろがった！",
+    "index": 173
+  },
+  {
+    "key": "B2W2_messages_common_0017_0174",
+    "original": "みかたの　まわりの\nしつげんが　きえさった！",
+    "translation": "みかたの　まわりの\nしつげんが　きえさった！",
+    "index": 174
+  },
+  {
+    "key": "B2W2_messages_common_0017_0175",
+    "original": "あいての　まわりの\nしつげんが　きえさった！",
+    "translation": "あいての　まわりの\nしつげんが　きえさった！",
+    "index": 175
+  },
+  {
+    "key": "B2W2_messages_common_0017_0176",
+    "original": "みかたは　きんちょうして\nきのみが　たべられなくなった！",
+    "translation": "みかたは　きんちょうして\nきのみが　たべられなくなった！",
+    "index": 176
+  },
+  {
+    "key": "B2W2_messages_common_0017_0177",
+    "original": "あいては　きんちょうして\nきのみが　たべられなくなった！",
+    "translation": "あいては　きんちょうして\nきのみが　たべられなくなった！",
+    "index": 177
+  },
+  {
+    "key": "B2W2_messages_common_0017_0178",
+    "original": "ぼうぎょと　とくぼうが　いれかわる\nくうかんを　つくりだした！",
+    "translation": "ぼうぎょと　とくぼうが　いれかわる\nくうかんを　つくりだした！",
+    "index": 178
+  },
+  {
+    "key": "B2W2_messages_common_0017_0179",
+    "original": "ワンダールームが　かいじょされ\nぼうぎょと　とくぼうが　もとにもどった！",
+    "translation": "ワンダールームが　かいじょされ\nぼうぎょと　とくぼうが　もとにもどった！",
+    "index": 179
+  },
+  {
+    "key": "B2W2_messages_common_0017_0180",
+    "original": "もたせた　どうぐの　こうかが\nなくなる　くうかんを　つくりだした！",
+    "translation": "もたせた　どうぐの　こうかが\nなくなる　くうかんを　つくりだした！",
+    "index": 180
+  },
+  {
+    "key": "B2W2_messages_common_0017_0181",
+    "original": "マジックルームが　かいじょされ\nどうぐの　こうかが　もとにもどった！",
+    "translation": "マジックルームが　かいじょされ\nどうぐの　こうかが　もとにもどった！",
+    "index": 181
+  },
+  {
+    "key": "B2W2_messages_common_0017_0182",
+    "original": "[0109,0000]は　[0107,0001]の\nいりょくを　つよめた！",
+    "translation": "[0109,0000]は　[0107,0001]の\nいりょくを　つよめた！",
+    "index": 182
+  },
+  {
+    "key": "B2W2_messages_common_0017_0183",
+    "original": "せいげんじかんが　なくなりました！\nたいせんを　しゅうりょう　します！",
+    "translation": "せいげんじかんが　なくなりました！\nたいせんを　しゅうりょう　します！",
+    "index": 183
+  },
+  {
+    "key": "B2W2_messages_common_0017_0184",
+    "original": "しょうぶの　じかんが　ながすぎるため\nさいせいを　ちゅうだん　します！",
+    "translation": "しょうぶの　じかんが　ながすぎるため\nさいせいを　ちゅうだん　します！",
+    "index": 184
+  },
+  {
+    "key": "B2W2_messages_common_0017_0185",
+    "original": "ダルマモード　はつどう！",
+    "translation": "ダルマモード　はつどう！",
+    "index": 185
+  },
+  {
+    "key": "B2W2_messages_common_0017_0186",
+    "original": "ダルマモード　かいじょ！",
+    "translation": "ダルマモード　かいじょ！",
+    "index": 186
+  },
+  {
+    "key": "B2W2_messages_common_0017_0187",
+    "original": "２つのわざが　ひとつになった！\nコンビネーションわざだ！",
+    "translation": "２つのわざが　ひとつになった！\nコンビネーションわざだ！",
+    "index": 187
+  },
+  {
+    "key": "B2W2_messages_common_0017_0188",
+    "original": "[010C,0000]は　いうことを　きかない！",
+    "translation": "[010C,0000]は　いうことを　きかない！",
+    "index": 188
+  },
+  {
+    "key": "B2W2_messages_common_0017_0189",
+    "original": "[010C,0000]は　なまけている！",
+    "translation": "[010C,0000]は　なまけている！",
+    "index": 189
+  },
+  {
+    "key": "B2W2_messages_common_0017_0190",
+    "original": "[010C,0000]は　そっぽをむいた！",
+    "translation": "[010C,0000]は　そっぽをむいた！",
+    "index": 190
+  },
+  {
+    "key": "B2W2_messages_common_0017_0191",
+    "original": "[010C,0000]は　しらんぷりした！",
+    "translation": "[010C,0000]は　しらんぷりした！",
+    "index": 191
+  },
+  {
+    "key": "B2W2_messages_common_0017_0192",
+    "original": "[010C,0000]は　めいれいを　むしした！",
+    "translation": "[010C,0000]は　めいれいを　むしした！",
+    "index": 192
+  },
+  {
+    "key": "B2W2_messages_common_0017_0193",
+    "original": "[010C,0000]は　ひるねを　はじめた！",
+    "translation": "[010C,0000]は　ひるねを　はじめた！",
+    "index": 193
+  },
+  {
+    "key": "B2W2_messages_common_0017_0194",
+    "original": "[010C,0000]は　ねむったまま\nめいれいを　むしした！",
+    "translation": "[010C,0000]は　ねむったまま\nめいれいを　むしした！",
+    "index": 194
+  },
+  {
+    "key": "B2W2_messages_common_0017_0195",
+    "original": "リセットムーブ！！",
+    "translation": "リセットムーブ！！",
+    "index": 195
+  },
+  {
+    "key": "B2W2_messages_common_0017_0196",
+    "original": "しかし　この　どうぐを\nつかえる　ばしょに　いなかった！",
+    "translation": "しかし　この　どうぐを\nつかえる　ばしょに　いなかった！",
+    "index": 196
+  },
+  {
+    "key": "B2W2_messages_common_0017_0197",
+    "original": "[010C,0000]は　フリーフォールで\nじゆうに　ならない！",
+    "translation": "[010C,0000]は　フリーフォールで\nじゆうに　ならない！",
+    "index": 197
+  },
+  {
+    "key": "B2W2_messages_common_0017_0198",
+    "original": "こうさんが　えらばれました",
+    "translation": "こうさんが　えらばれました",
+    "index": 198
+  },
+  {
+    "key": "B2W2_messages_common_0017_0199",
+    "original": "（[0200,0000]）のゆびをふる　[0202,0001]：[0107,0002]",
+    "translation": "（[0200,0000]）のゆびをふる　[0202,0001]：[0107,0002]",
+    "index": 199
+  },
+  {
+    "key": "B2W2_messages_common_0017_0200",
+    "original": "あっ！　やせい？の\n[0101,0000]が　あらわれた！",
+    "translation": "あっ！　やせい？の\n[0101,0000]が　あらわれた！",
+    "index": 200
+  },
+  {
+    "key": "B2W2_messages_common_0017_0201",
+    "original": "カット０１",
+    "translation": "カット０１",
+    "index": 201
+  },
+  {
+    "key": "B2W2_messages_common_0017_0202",
+    "original": "カット０２",
+    "translation": "カット０２",
+    "index": 202
+  },
+  {
+    "key": "B2W2_messages_common_0017_0203",
+    "original": "カット０３",
+    "translation": "カット０３",
+    "index": 203
+  },
+  {
+    "key": "B2W2_messages_common_0017_0204",
+    "original": "カット０４",
+    "translation": "カット０４",
+    "index": 204
+  },
+  {
+    "key": "B2W2_messages_common_0017_0205",
+    "original": "カット０５",
+    "translation": "カット０５",
+    "index": 205
+  },
+  {
+    "key": "B2W2_messages_common_0017_0206",
+    "original": "カット０６",
+    "translation": "カット０６",
+    "index": 206
+  },
+  {
+    "key": "B2W2_messages_common_0017_0207",
+    "original": "カット０７",
+    "translation": "カット０７",
+    "index": 207
+  },
+  {
+    "key": "B2W2_messages_common_0017_0208",
+    "original": "カット０８",
+    "translation": "カット０８",
+    "index": 208
+  },
+  {
+    "key": "B2W2_messages_common_0017_0209",
+    "original": "カット０９",
+    "translation": "カット０９",
+    "index": 209
+  },
+  {
+    "key": "B2W2_messages_common_0017_0210",
+    "original": "カット１０",
+    "translation": "カット１０",
+    "index": 210
+  },
+  {
+    "key": "B2W2_messages_common_0017_0211",
+    "original": "カット１１",
+    "translation": "カット１１",
+    "index": 211
+  },
+  {
+    "key": "B2W2_messages_common_0017_0212",
+    "original": "カット１２",
+    "translation": "カット１２",
+    "index": 212
+  },
+  {
+    "key": "B2W2_messages_common_0017_0213",
+    "original": "カット１３",
+    "translation": "カット１３",
+    "index": 213
+  },
+  {
+    "key": "B2W2_messages_common_0017_0214",
+    "original": "カット１４",
+    "translation": "カット１４",
+    "index": 214
+  },
+  {
+    "key": "B2W2_messages_common_0017_0215",
+    "original": "カット１５",
+    "translation": "カット１５",
+    "index": 215
+  },
+  {
+    "key": "B2W2_messages_common_0017_0216",
+    "original": "カット１６",
+    "translation": "カット１６",
+    "index": 216
+  },
+  {
+    "key": "B2W2_messages_common_0017_0217",
+    "original": "カット１７",
+    "translation": "カット１７",
+    "index": 217
+  },
+  {
+    "key": "B2W2_messages_common_0017_0218",
+    "original": "カット１８",
+    "translation": "カット１８",
+    "index": 218
+  },
+  {
+    "key": "B2W2_messages_common_0017_0219",
+    "original": "カット１９",
+    "translation": "カット１９",
+    "index": 219
+  },
+  {
+    "key": "B2W2_messages_common_0017_0220",
+    "original": "カット２０",
+    "translation": "カット２０",
+    "index": 220
+  }
+]

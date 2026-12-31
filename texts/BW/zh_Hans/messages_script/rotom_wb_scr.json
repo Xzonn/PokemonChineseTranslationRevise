@@ -1,0 +1,158 @@
+[
+  {
+    "key": "BW_messages_script_0421_0000",
+    "original": "なかに　でんかせいひんの　はいった\nダンボールが　たくさん　おかれている",
+    "translation": "这里堆放着许多纸板箱，\n里面装着电器制品。",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_script_0421_0001",
+    "original": "なかに　でんかせいひんの　はいった\nダンボールが　たくさん　おかれている\\f\n\nおや？　ロトムが　でんかせいひんの\nモーターを　きにしている……\\f\n\nロトムを\nなかに　いれてあげますか？",
+    "translation": "这里堆放着许多纸板箱，\n里面装着电器制品。\\f\n\n哦？洛托姆正在关注\n电器制品的马达……\\f\n\n要把洛托姆放进去吗？",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_script_0421_0002",
+    "original": "ロトムは　モーターの　なかに\nはいるのを　あきらめた……",
+    "translation": "洛托姆放弃了\n进入马达中……",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_script_0421_0003",
+    "original": "どの　ロトムを\nモーターに　いれてあげますか？\\f\n",
+    "translation": "要把哪只洛托姆\n放进马达中？\\f\n",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_script_0421_0004",
+    "original": "そのポケモンでは　モーターの　なかに\nはいることが　できません",
+    "translation": "这只宝可梦无法进入马达中。",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_script_0421_0005",
+    "original": "タマゴでは　モーターの　なかに\nはいることが　できません",
+    "translation": "蛋无法进入马达中。",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_script_0421_0006",
+    "original": "どの　でんかせいひんの　モーターに\n[0102,0000]を　いれてあげますか？",
+    "translation": "要把[0102,0000]\n放进哪个电器制品的马达中？",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_script_0421_0007",
+    "original": "レンジ",
+    "translation": "微波炉",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_script_0421_0008",
+    "original": "せんたくき",
+    "translation": "洗衣机",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_script_0421_0009",
+    "original": "せんぷうき",
+    "translation": "电风扇",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_script_0421_0010",
+    "original": "れいぞうこ",
+    "translation": "冰箱",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_script_0421_0011",
+    "original": "しばかりき",
+    "translation": "割草机",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_script_0421_0012",
+    "original": "もとにもどす",
+    "translation": "复原",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_script_0421_0013",
+    "original": "やめる",
+    "translation": "退出",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_script_0421_0014",
+    "original": "[0102,0000]は\nモーターの　なかに　はいりこんだ！",
+    "translation": "[0102,0000]\n进入马达中了！",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_script_0421_0015",
+    "original": "[0102,0000]は　あたらしく\n[0107,0001]を　おぼえたい……！\\f\n\nしかし　[0102,0000]は\nすでに　わざを　４つ　おぼえている！\\f\n\n[0107,0001]の　かわりに\nほかの　わざを　わすれさせますか？",
+    "translation": "[0102,0000]想要学习\n[0107,0001]……！\\f\n\n但是[0102,0000]\n已经学习了４个招式！\\f\n\n为了学习[0107,0001]，\n要忘记其他的招式吗？",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_script_0421_0016",
+    "original": "それでは　[0107,0001]を\nおぼえさせるのを　あきらめますか？",
+    "translation": "那么，要放弃学习\n[0107,0001]吗？",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_script_0421_0017",
+    "original": "[0102,0000]は　[0107,0001]を\nおぼえずに　おわった！\\f\n\n[0102,0000]は\nモーターの　なかから　でてきた！",
+    "translation": "[0102,0000]没有学习\n[0107,0001]就结束了！\\f\n\n[0102,0000]\n从马达中出来了！",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_script_0421_0018",
+    "original": "[0107,0001]を\nわすれさせて　よろしいですね？",
+    "translation": "确定要忘记\n[0107,0001]吗？",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_script_0421_0019",
+    "original": "１[BE02,0014]　２の[BE02,0014]　…[BE02,0014]…[BE02,0014]　ポカン！[BE05,0003][BE05,0006]\\f\n[0102,0000]は　[0107,0001]の\nつかいかたを　きれいに　わすれた！\\f\nそして……！\\f\n",
+    "translation": "１[BE02,0014]、２[BE02,0014]…[BE02,0014]…[BE02,0014]空！[BE05,0003][BE05,0006]\\f\n[0102,0000]把[0107,0001]的\n使用方法忘得干干净净了！\\f\n于是……！\\f\n",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_script_0421_0020",
+    "original": "[0102,0000]は　あたらしく\n[0107,0002]を　おぼえた！",
+    "translation": "[0102,0000]学会了\n[0107,0002]！",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_script_0421_0021",
+    "original": "[0102,0000]は\n[0107,0002]を　わすれた……\\f\n",
+    "translation": "[0102,0000]忘记了\n[0107,0002]……\\f\n",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_script_0421_0022",
+    "original": "えらんだ　[0102,0000]は　すでに\nその　でんかせいひんの\\r\n\nモーターに　はいっています！\\f\n",
+    "translation": "所选的[0102,0000]已经\n进入那个电器制品的\\r\n\n马达中了！\\f\n",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_script_0421_0023",
+    "original": "[0102,0000]は\nモーターから　でてきた！",
+    "translation": "[0102,0000]\n从马达中出来了！",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_script_0421_0024",
+    "original": "[0102,0000]は\nモーターに　はいっていません！\\f\n",
+    "translation": "[0102,0000]\n没有进入马达中！\\f\n",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_script_0421_0025",
+    "original": "[0102,0000]は　モーターの　なかに\nはいるのを　あきらめた……",
+    "translation": "[0102,0000]放弃了\n进入马达中……",
+    "index": 25
+  }
+]

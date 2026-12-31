@@ -1,0 +1,260 @@
+[
+  {
+    "key": "BW_messages_common_0069_0000",
+    "original": "[0100,0000]の　ハイルツリー",
+    "translation": "[0100,0000]の　ハイルツリー",
+    "index": 0
+  },
+  {
+    "key": "BW_messages_common_0069_0001",
+    "original": "ミッションを　受ける",
+    "translation": "ミッションを　受ける",
+    "index": 1
+  },
+  {
+    "key": "BW_messages_common_0069_0002",
+    "original": "デルパワーを　受け取る",
+    "translation": "デルパワーを　受け取る",
+    "index": 2
+  },
+  {
+    "key": "BW_messages_common_0069_0003",
+    "original": "状態を　見る",
+    "translation": "状態を　見る",
+    "index": 3
+  },
+  {
+    "key": "BW_messages_common_0069_0004",
+    "original": "すでに　ミッションが\n行なわれています",
+    "translation": "すでに　ミッションが\n行なわれています",
+    "index": 4
+  },
+  {
+    "key": "BW_messages_common_0069_0005",
+    "original": "ハイルツリーの合計Ｌｖ：　[0202,0000]",
+    "translation": "ハイルツリーの合計Ｌｖ：　[0202,0000]",
+    "index": 5
+  },
+  {
+    "key": "BW_messages_common_0069_0006",
+    "original": "あんこくのハイルツリー",
+    "translation": "あんこくのハイルツリー",
+    "index": 6
+  },
+  {
+    "key": "BW_messages_common_0069_0007",
+    "original": "レベルバランス",
+    "translation": "レベルバランス",
+    "index": 7
+  },
+  {
+    "key": "BW_messages_common_0069_0008",
+    "original": "◆ホワイトＬｖ：　[0203,0000]",
+    "translation": "◆ホワイトＬｖ：　[0203,0000]",
+    "index": 8
+  },
+  {
+    "key": "BW_messages_common_0069_0009",
+    "original": "◇ブラックＬｖ：　[0203,0000]",
+    "translation": "◇ブラックＬｖ：　[0203,0000]",
+    "index": 9
+  },
+  {
+    "key": "BW_messages_common_0069_0010",
+    "original": "使えるデルパワー　　「[0203,0000]個」",
+    "translation": "使えるデルパワー　　「[0203,0000]個」",
+    "index": 10
+  },
+  {
+    "key": "BW_messages_common_0069_0011",
+    "original": "ハイリンクにいた時間　　「[0201,0000]：[0201,0001]」",
+    "translation": "ハイリンクにいた時間　　「[0201,0000]：[0201,0001]」",
+    "index": 11
+  },
+  {
+    "key": "BW_messages_common_0069_0012",
+    "original": "達成したミッション　　「[0204,0000]回」",
+    "translation": "達成したミッション　　「[0204,0000]回」",
+    "index": 12
+  },
+  {
+    "key": "BW_messages_common_0069_0013",
+    "original": "ハイルツリーの状態",
+    "translation": "ハイルツリーの状態",
+    "index": 13
+  },
+  {
+    "key": "BW_messages_common_0069_0014",
+    "original": "ミッションを　開始する",
+    "translation": "ミッションを　開始する",
+    "index": 14
+  },
+  {
+    "key": "BW_messages_common_0069_0015",
+    "original": "ミッションを　実施中",
+    "translation": "ミッションを　実施中",
+    "index": 15
+  },
+  {
+    "key": "BW_messages_common_0069_0016",
+    "original": "ミッションを　開始します！[BE02,005A]",
+    "translation": "ミッションを　開始します！[BE02,005A]",
+    "index": 16
+  },
+  {
+    "key": "BW_messages_common_0069_0017",
+    "original": "すでに　別の　ミッションが\n開始されて　います",
+    "translation": "すでに　別の　ミッションが\n開始されて　います",
+    "index": 17
+  },
+  {
+    "key": "BW_messages_common_0069_0018",
+    "original": "６つの　ミッションから\n１つ　選んでください",
+    "translation": "６つの　ミッションから\n１つ　選んでください",
+    "index": 18
+  },
+  {
+    "key": "BW_messages_common_0069_0019",
+    "original": "ミッションを　選んでください",
+    "translation": "ミッションを　選んでください",
+    "index": 19
+  },
+  {
+    "key": "BW_messages_common_0069_0020",
+    "original": "世界が３つ　つながっているときは\nこのミッションを　受けられません",
+    "translation": "世界が３つ　つながっているときは\nこのミッションを　受けられません",
+    "index": 20
+  },
+  {
+    "key": "BW_messages_common_0069_0021",
+    "original": "冒険者が　ハイリンクにいるので\nミッションを　受けることが　できません",
+    "translation": "冒険者が　ハイリンクにいるので\nミッションを　受けることが　できません",
+    "index": 21
+  },
+  {
+    "key": "BW_messages_common_0069_0022",
+    "original": "ミッションを　選ぶことで\n相手を　助けることが　できます\\f\nまず　はじめに　この中から\n『サポート　ミッション』を　選び\\r\nミッションを　開始して　ください",
+    "translation": "ミッションを　選ぶことで\n相手を　助けることが　できます\\f\nまず　はじめに　この中から\n『サポート　ミッション』を　選び\\r\nミッションを　開始して　ください",
+    "index": 22
+  },
+  {
+    "key": "BW_messages_common_0069_0023",
+    "original": "別の　ミッションを\n選んで　います\\f\nまずは　『サポート　ミッション』を\n選んで　開始して　ください",
+    "translation": "別の　ミッションを\n選んで　います\\f\nまずは　『サポート　ミッション』を\n選んで　開始して　ください",
+    "index": 23
+  },
+  {
+    "key": "BW_messages_common_0069_0024",
+    "original": "つかう　デルダマの　かず",
+    "translation": "つかう　デルダマの　かず",
+    "index": 24
+  },
+  {
+    "key": "BW_messages_common_0069_0025",
+    "original": "[0203,0000]こ",
+    "translation": "[0203,0000]こ",
+    "index": 25
+  },
+  {
+    "key": "BW_messages_common_0069_0026",
+    "original": "はっせい時間",
+    "translation": "はっせい時間",
+    "index": 26
+  },
+  {
+    "key": "BW_messages_common_0069_0027",
+    "original": "[0203,0000]ふん",
+    "translation": "[0203,0000]ふん",
+    "index": 27
+  },
+  {
+    "key": "BW_messages_common_0069_0028",
+    "original": "デルパワー",
+    "translation": "デルパワー",
+    "index": 28
+  },
+  {
+    "key": "BW_messages_common_0069_0029",
+    "original": "ー",
+    "translation": "ー",
+    "index": 29
+  },
+  {
+    "key": "BW_messages_common_0069_0030",
+    "original": "はい",
+    "translation": "はい",
+    "index": 30
+  },
+  {
+    "key": "BW_messages_common_0069_0031",
+    "original": "いいえ",
+    "translation": "いいえ",
+    "index": 31
+  },
+  {
+    "key": "BW_messages_common_0069_0032",
+    "original": "このデルパワー　を\nハイルツリーから　受け取りますか？",
+    "translation": "このデルパワー　を\nハイルツリーから　受け取りますか？",
+    "index": 32
+  },
+  {
+    "key": "BW_messages_common_0069_0033",
+    "original": "ポイントが　たりません",
+    "translation": "ポイントが　たりません",
+    "index": 33
+  },
+  {
+    "key": "BW_messages_common_0069_0034",
+    "original": "受け取れる　デルパワー",
+    "translation": "受け取れる　デルパワー",
+    "index": 34
+  },
+  {
+    "key": "BW_messages_common_0069_0035",
+    "original": "『[011C,0000]』　を\nハイルツリーから　受け取った！\\f\n受け取った『[011C,0000]』を\nＣ－ＧＥＡＲに　登録した！",
+    "translation": "『[011C,0000]』　を\nハイルツリーから　受け取った！\\f\n受け取った『[011C,0000]』を\nＣ－ＧＥＡＲに　登録した！",
+    "index": 35
+  },
+  {
+    "key": "BW_messages_common_0069_0036",
+    "original": "パワーを受け取る",
+    "translation": "パワーを受け取る",
+    "index": 36
+  },
+  {
+    "key": "BW_messages_common_0069_0037",
+    "original": "ハイルツリーから　受け取る\nデルパワーを　選んでください",
+    "translation": "ハイルツリーから　受け取る\nデルパワーを　選んでください",
+    "index": 37
+  },
+  {
+    "key": "BW_messages_common_0069_0038",
+    "original": "今　受け取っている　デルパワー",
+    "translation": "今　受け取っている　デルパワー",
+    "index": 38
+  },
+  {
+    "key": "BW_messages_common_0069_0039",
+    "original": "デルパワーは　まだ　受け取っていません",
+    "translation": "デルパワーは　まだ　受け取っていません",
+    "index": 39
+  },
+  {
+    "key": "BW_messages_common_0069_0040",
+    "original": "１回／デルダマ[0203,0000]個",
+    "translation": "１回／デルダマ[0203,0000]個",
+    "index": 40
+  },
+  {
+    "key": "BW_messages_common_0069_0041",
+    "original": "[BD02]◆　ホワイトＬｖ：[0202,0000]　で受け取れます　◆\n\n今のＬｖ\n◇ブラックＬｖ：[0202,0002]　　　◆ホワイトＬｖ：[0202,0001]",
+    "translation": "[BD02]◆　ホワイトＬｖ：[0202,0000]　で受け取れます　◆\n\n今のＬｖ\n◇ブラックＬｖ：[0202,0002]　　　◆ホワイトＬｖ：[0202,0001]",
+    "index": 41
+  },
+  {
+    "key": "BW_messages_common_0069_0042",
+    "original": "[BD02]◇　ブラックＬｖ：[0202,0000]　で受け取れます　◇\n\n今のＬｖ\n◇ブラックＬｖ：[0202,0002]　　　◆ホワイトＬｖ：[0202,0001]",
+    "translation": "[BD02]◇　ブラックＬｖ：[0202,0000]　で受け取れます　◇\n\n今のＬｖ\n◇ブラックＬｖ：[0202,0002]　　　◆ホワイトＬｖ：[0202,0001]",
+    "index": 42
+  }
+]

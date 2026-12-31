@@ -1,0 +1,284 @@
+[
+  {
+    "key": "B2W2_messages_common_0062_0000",
+    "original": "たいせん",
+    "translation": "对战",
+    "index": 0
+  },
+  {
+    "key": "B2W2_messages_common_0062_0001",
+    "original": "こうかん",
+    "translation": "交换",
+    "index": 1
+  },
+  {
+    "key": "B2W2_messages_common_0062_0002",
+    "original": "もどる",
+    "translation": "返回",
+    "index": 2
+  },
+  {
+    "key": "B2W2_messages_common_0062_0003",
+    "original": "ふたりで　たいせん",
+    "translation": "双人对战",
+    "index": 3
+  },
+  {
+    "key": "B2W2_messages_common_0062_0004",
+    "original": "４にんで　たいせん",
+    "translation": "４人对战",
+    "index": 4
+  },
+  {
+    "key": "B2W2_messages_common_0062_0005",
+    "original": "シングルバトル",
+    "translation": "单打对战",
+    "index": 5
+  },
+  {
+    "key": "B2W2_messages_common_0062_0006",
+    "original": "ダブルバトル",
+    "translation": "双打对战",
+    "index": 6
+  },
+  {
+    "key": "B2W2_messages_common_0062_0007",
+    "original": "トリプルバトル",
+    "translation": "三打对战",
+    "index": 7
+  },
+  {
+    "key": "B2W2_messages_common_0062_0008",
+    "original": "たいせん　あいてと\nせきがいせんつうしんを　してください",
+    "translation": "请和对战对手\n进行红外线连接。",
+    "index": 8
+  },
+  {
+    "key": "B2W2_messages_common_0062_0009",
+    "original": "パートナーとなる　あいてと\nせきがいせんつうしんを　してください",
+    "translation": "请和队友进行\n红外线连接。",
+    "index": 9
+  },
+  {
+    "key": "B2W2_messages_common_0062_0010",
+    "original": "リーダーに　なりました！",
+    "translation": "成为队长了！",
+    "index": 10
+  },
+  {
+    "key": "B2W2_messages_common_0062_0011",
+    "original": "たいせん　あいての　リーダーと\nせきがいせんつうしんを　してください",
+    "translation": "请和对战对手的队长\n进行红外线连接。",
+    "index": 11
+  },
+  {
+    "key": "B2W2_messages_common_0062_0012",
+    "original": "しばらく　おまちください",
+    "translation": "请稍等。",
+    "index": 12
+  },
+  {
+    "key": "B2W2_messages_common_0062_0013",
+    "original": "ともだちコード",
+    "translation": "好友编号",
+    "index": 13
+  },
+  {
+    "key": "B2W2_messages_common_0062_0014",
+    "original": "フィーリング\nチェック",
+    "translation": "感情测试",
+    "index": 14
+  },
+  {
+    "key": "B2W2_messages_common_0062_0015",
+    "original": "ちゅうだんしますか？",
+    "translation": "要中断吗？",
+    "index": 15
+  },
+  {
+    "key": "B2W2_messages_common_0062_0016",
+    "original": "こうかんする　あいてと\nせきがいせんつうしんを　してください",
+    "translation": "请和交换对象进行\n红外线连接。",
+    "index": 16
+  },
+  {
+    "key": "B2W2_messages_common_0062_0017",
+    "original": "ポケモンこうかん",
+    "translation": "宝可梦交换",
+    "index": 17
+  },
+  {
+    "key": "B2W2_messages_common_0062_0018",
+    "original": "てもち",
+    "translation": "同行",
+    "index": 18
+  },
+  {
+    "key": "B2W2_messages_common_0062_0019",
+    "original": "こうかんしますか？",
+    "translation": "确定要交换吗？",
+    "index": 19
+  },
+  {
+    "key": "B2W2_messages_common_0062_0020",
+    "original": "Ｌｖ．[0202,0000]",
+    "translation": "Ｌｖ．[0202,0000]",
+    "index": 20
+  },
+  {
+    "key": "B2W2_messages_common_0062_0021",
+    "original": "しゅうりょうしますか？",
+    "translation": "要结束吗？",
+    "index": 21
+  },
+  {
+    "key": "B2W2_messages_common_0062_0022",
+    "original": "こうかんしました",
+    "translation": "交换完成。",
+    "index": 22
+  },
+  {
+    "key": "B2W2_messages_common_0062_0023",
+    "original": "しばらく　おまちください",
+    "translation": "请稍等。",
+    "index": 23
+  },
+  {
+    "key": "B2W2_messages_common_0062_0024",
+    "original": "あそぶないようが　ちがったので\nさいしょに　もどります",
+    "translation": "双方选择的活动不同，\n将返回最初的画面。",
+    "index": 24
+  },
+  {
+    "key": "B2W2_messages_common_0062_0025",
+    "original": "ここまでの　かつやくを\nポケモンレポートに　かきこみますか？",
+    "translation": "要将目前为止的冒险\n保存到记录吗？",
+    "index": 25
+  },
+  {
+    "key": "B2W2_messages_common_0062_0026",
+    "original": "はい",
+    "translation": "是",
+    "index": 26
+  },
+  {
+    "key": "B2W2_messages_common_0062_0027",
+    "original": "いいえ",
+    "translation": "否",
+    "index": 27
+  },
+  {
+    "key": "B2W2_messages_common_0062_0028",
+    "original": "ポケモンレポートに　かきこんでいます\nでんげんを　きらないでください",
+    "translation": "正在写入宝可梦记录……\n请勿切断电源。",
+    "index": 28
+  },
+  {
+    "key": "B2W2_messages_common_0062_0029",
+    "original": "こうかんを　かいしします\nしばらく　おまちください",
+    "translation": "开始交换，\n请稍等。",
+    "index": 29
+  },
+  {
+    "key": "B2W2_messages_common_0062_0030",
+    "original": "たいせんを　かいしします\nしばらく　おまちください",
+    "translation": "开始对战，\n请稍等。",
+    "index": 30
+  },
+  {
+    "key": "B2W2_messages_common_0062_0031",
+    "original": "ローテーションバトル",
+    "translation": "转盘对战",
+    "index": 31
+  },
+  {
+    "key": "B2W2_messages_common_0062_0032",
+    "original": "ともだちコードの　こうかん　あいてと\nせきがいせんつうしんを　してください",
+    "translation": "请和要交换好友编号的人\n进行红外线连接。",
+    "index": 32
+  },
+  {
+    "key": "B2W2_messages_common_0062_0033",
+    "original": "ともだちリストが　いっぱいです\nともだちを　とうろく　できません",
+    "translation": "朋友列表已经满了，\n无法进行登录。",
+    "index": 33
+  },
+  {
+    "key": "B2W2_messages_common_0062_0034",
+    "original": "[BD02]とうろくにんずう\n[BD02][0201,0000]／３２",
+    "translation": "[BD02]登录人数\n[BD02][0201,0000]／３２",
+    "index": 34
+  },
+  {
+    "key": "B2W2_messages_common_0062_0035",
+    "original": "けってい",
+    "translation": "确定",
+    "index": 35
+  },
+  {
+    "key": "B2W2_messages_common_0062_0036",
+    "original": "この　にんずうで　よろしいですか？",
+    "translation": "这个人数可以吗？",
+    "index": 36
+  },
+  {
+    "key": "B2W2_messages_common_0062_0037",
+    "original": "さんかする　メンバー　ぜんいんと\nせきがいせんつうしんを　してください",
+    "translation": "请与所有参加成员进行\n红外线连接。",
+    "index": 37
+  },
+  {
+    "key": "B2W2_messages_common_0062_0038",
+    "original": "えんもくを　きめた　リーダーと\nせきがいせんつうしんを　してください",
+    "translation": "请和选好表演节目的\n队长进行红外线连接。",
+    "index": 38
+  },
+  {
+    "key": "B2W2_messages_common_0062_0039",
+    "original": "[0200,0000]にんと　つうしんちゅう\n　けっていで　すすむ",
+    "translation": "和[0200,0000]人连接中，\n按确定继续。",
+    "index": 39
+  },
+  {
+    "key": "B2W2_messages_common_0062_0040",
+    "original": "バトルボックスで　たたかう",
+    "translation": "用对战盒的宝可梦对战。",
+    "index": 40
+  },
+  {
+    "key": "B2W2_messages_common_0062_0041",
+    "original": "てもちで　たたかう",
+    "translation": "用同行的宝可梦对战。",
+    "index": 41
+  },
+  {
+    "key": "B2W2_messages_common_0062_0042",
+    "original": "ともだちリストに\nとうろく　しました！",
+    "translation": "成功登录到朋友列表了！",
+    "index": 42
+  },
+  {
+    "key": "B2W2_messages_common_0062_0043",
+    "original": "ともだちリストを\nこうしん　しました！",
+    "translation": "朋友列表更新完毕！",
+    "index": 43
+  },
+  {
+    "key": "B2W2_messages_common_0062_0044",
+    "original": "こうかんには　てもちの　ポケモンが\n２ひき　いじょう　ひつようです",
+    "translation": "交换时携带的宝可梦\n不能少于２只。",
+    "index": 44
+  },
+  {
+    "key": "B2W2_messages_common_0062_0045",
+    "original": "すでに　べつの　ポケモンレポートが\nかかれていますので\\r\n\nレポートが　かけません！\\f\n\nくわしくは\nとりあつかいせつめいしょを\\r\n\nごらんください",
+    "translation": "已经存在其它的\n宝可梦记录，\\r\n\n无法进行记录！\\f\n\n详细情况\n请阅读说明书。",
+    "index": 45
+  },
+  {
+    "key": "B2W2_messages_common_0062_0046",
+    "original": "いっしょに　あそぶ　ともだちと\nせきがいせんつうしんを　してください",
+    "translation": "请和一起游戏的朋友\n进行红外线连接。",
+    "index": 46
+  }
+]
