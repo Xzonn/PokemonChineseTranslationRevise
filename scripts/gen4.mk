@@ -90,15 +90,14 @@ endif
 $$(gen4_resources_$(1)) &: $$(gen4_inputs_$(1)) $$(addprefix $$(gen4_original_$(1))/,$$(gen4_files_$(1))) $$(gen4_common)
 	"$$(PYTHON)" scripts/gen4_build.py resources $(1)
 
-gen4_sources_$(1) := $$(patsubst asm/$(2)/%,%,$$(wildcard asm/$(2)/replSource/* asm/$(2)/overlay_*/*))
-gen4_overlays_$(1) := $$(addsuffix .bin,$$(notdir $$(wildcard asm/$(2)/overlay_*)))
+gen4_patches_$(1) := asm/$(2)/build/$(1)/patches.elf
+$$(gen4_patches_$(1)): gen4-check-compile
+	$$(MAKE) --no-print-directory -C asm/$(2) GAME=$(1)
+
+gen4_overlays_$(1) := $$(notdir $$(wildcard $$(gen4_original_$(1))/overlay/overlay_*.bin))
 gen4_binaries_$(1) := out/$(1)/arm9.bin out/$(1)/overarm9.bin out/$(1)/symbols.txt $$(addprefix out/$(1)/overlay/,$$(gen4_overlays_$(1)) overlay_$(if $(filter HGSS,$(2)),0011,0000).bin) $(if $(filter D Pt,$(1)),out/Aikotoba-$(2).txt)
 
-$$(gen4_binaries_$(1)) &: $$(addprefix $$(gen4_original_$(1))/,arm9.bin overarm9.bin $$(addprefix overlay/,$$(gen4_overlays_$(1)))) $$(wildcard $$(gen4_original_$(1))/pms_aikotoba.bin asm/$(2)/Makefile asm/$(2)/*.x asm/$(2)/import/* asm/$(2)/replSource/*/* asm/$(2)/overlay_*/*/*) temp/$(2)/messages.txt $$(gen4_keyboard_$(if $(filter HGSS,$(2)),HGSS,$(1))) scripts/gen4_binaries.py scripts/gen4_text.py $$(gen4_common)
-	@set -e; for source in $$(gen4_sources_$(1)); do \
-		address=$$$${source##*/}; \
-		$$(MAKE) --no-print-directory -B -C asm/$(2) GAME=$(1) SOURCES=$$$$source TARGET=repl_$$$$address CODEADDR=0x$$$$address; \
-	done
+$$(gen4_binaries_$(1)) &: $$(addprefix $$(gen4_original_$(1))/,arm9.bin overarm9.bin $$(addprefix overlay/,$$(gen4_overlays_$(1)))) $$(wildcard $$(gen4_original_$(1))/pms_aikotoba.bin) temp/$(2)/messages.txt $$(gen4_keyboard_$(if $(filter HGSS,$(2)),HGSS,$(1))) $$(gen4_patches_$(1)) scripts/gen4_binaries.py scripts/gen4_text.py $$(gen4_common)
 	"$$(PYTHON)" scripts/gen4_build.py binaries $(1)
 
 out/Patch-$(1).xzp: $$(gen4_resources_$(1)) $$(gen4_data_$(1)) $$(gen4_binaries_$(1)) $$(gen4_common)

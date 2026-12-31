@@ -1,7 +1,4 @@
-import os
-import re
 import struct
-from glob import glob
 
 from build_common import read_bytes, write_bytes
 from elftools.elf.elffile import ELFFile
@@ -11,6 +8,11 @@ from keystone import KS_ARCH_ARM, KS_MODE_THUMB, Ks
 from ndspy import code
 
 ARM9_BASE = 0x02000000
+OVERLAY_INDICES = {
+  "DP": {"status": 11, "menu": 71, "gts": 80, "pal_park": 83},
+  "Pt": {"status": 16, "search": 62, "menu": 88, "gts": 94, "pal_park": 97},
+  "HGSS": {"field": 1, "status": 12, "menu": 65, "pal_park": 74, "pokewalker": 112, "ap": 122},
+}
 WORD_BANKS = {
   "DP": (356, 575, 555, 544, *range(380, 387)),
   "Pt": (408, 636, 616, 604, *range(433, 440)),
@@ -48,18 +50,25 @@ def sort_words(group: str, game: str, arm9: bytearray):
     write_bytes(f"out/Aikotoba-{group}.txt", ("\n".join(aikotoba) + "\n").encode("utf8"))
 
 
-def apply_replacements(group: str, folder: str, data: bytearray, address: int, symbols: list[str]):
-  for source in sorted(glob(f"asm/{group}/{folder}/*")):
-    name = os.path.basename(source)
-    offset = int(name, 16) - address
-    base = f"asm/{group}/build/repl_{name}"
-    replacement = read_bytes(f"{base}.bin")
-    if offset > len(data):
-      data.extend(bytes(offset - len(data)))
-    data[offset : offset + len(replacement)] = replacement
-    with open(f"{base}.sym", "r", -1, "utf8") as reader:
-      for value, label in re.findall(r"^([0-9a-f]{8}) \w\s+\.text\s+\d{8} (.+)$", reader.read(), re.MULTILINE):
-        symbols.append(f"{label.strip()} = 0x{value};")
+def apply_patches(group: str, game: str, main: code.MainCodeFile, overlays: dict[int, code.Overlay]):
+  indices = OVERLAY_INDICES[group]
+  with open(f"asm/{group}/build/{game}/patches.elf", "rb") as reader:
+    elf = ELFFile(reader)
+    for section in elf.iter_sections():
+      if "_patch_" not in section.name:
+        continue
+      name = section.name[1:].split("_patch_")[0]
+      target = main.sections[0] if name == "arm9" else overlays[indices[name]]
+      offset = section["sh_addr"] - target.ramAddress
+      if offset > len(target.data):
+        target.data.extend(bytes(offset - len(target.data)))
+      target.data[offset : offset + section["sh_size"]] = section.data()
+    symbols = [
+      (symbol["st_value"], symbol.name)
+      for symbol in elf.get_section_by_name(".symtab").iter_symbols()
+      if symbol["st_info"]["bind"] == "STB_GLOBAL"
+    ]
+    return [f"{name} = 0x{address:08x};" for address, name in sorted(symbols)]
 
 
 def keyboard_module(name: str):
@@ -143,17 +152,15 @@ def build_binaries(group: str, game: str):
   data = read_bytes(f"{original}/arm9.bin")
   main = code.MainCodeFile(data[:-12], ARM9_BASE)
   table = bytearray(read_bytes(f"{original}/overarm9.bin"))
-  symbols = []
-  apply_replacements(group, "replSource", main.sections[0].data, ARM9_BASE, symbols)
-  sort_words(group, game, main.sections[0].data)
   overlays = code.loadOverlayTable(
     table,
     lambda index, file_id: read_bytes(f"{original}/overlay/overlay_{index:04}.bin"),
-    {int(path[-4:]) for path in glob(f"asm/{group}/overlay_*")},
+    set(OVERLAY_INDICES[group].values()),
   )
+  symbols = apply_patches(group, game, main, overlays)
+  sort_words(group, game, main.sections[0].data)
   for index, overlay in overlays.items():
     name = f"overlay_{index:04}"
-    apply_replacements(group, name, overlay.data, overlay.ramAddress, symbols)
     overlay.bssSize = max(0, overlay.ramSize + overlay.bssSize - len(overlay.data))
     write_bytes(f"{output}/overlay/{name}.bin", overlay.save(compress=overlay.compressed))
     table[index * 32 : (index + 1) * 32] = code.saveOverlayTable({index: overlay})
