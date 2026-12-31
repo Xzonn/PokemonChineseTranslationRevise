@@ -1,9 +1,9 @@
 import struct
 import subprocess
 
+from build_common import original_path, read_bytes, write_bytes
 from create_pinyin_table import read_encoding_table_reverse
 from elftools.elf.elffile import ELFFile
-from gen5_common import original_path, read_bytes, write_bytes
 from helper import PATH_CHAR_TABLE
 from ndspy._common import crc16
 from ndspy.code import MainCodeFile, loadOverlayTable, saveOverlayTable

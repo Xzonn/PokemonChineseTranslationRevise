@@ -110,7 +110,7 @@ ifneq ($(BUILD),$(notdir $(CURDIR)))
 
 export OUTPUT	:=	$(CURDIR)/$(BUILD)/$(TARGET)
 
-export VPATH	:=	$(foreach dir,$(SOURCES),$(CURDIR)/$(dir)) \
+export VPATH	:=	$(foreach dir,$(SOURCES) import,$(CURDIR)/$(dir)) \
 					$(foreach dir,$(DATA),$(CURDIR)/$(dir)) \
 					$(foreach dir,$(GRAPHICS),$(CURDIR)/$(dir))
 
@@ -163,7 +163,7 @@ $(OUTPUT).sym : $(OUTPUT).elf
 	@echo written the symbol table ... $(notdir $@)
 
 #---------------------------------------------------------------------------------
-%.elf: $(OFILES)
+%.elf: $(OFILES) $(IMPORT_FILE)
 	@echo linking $(notdir $@)
 	$(LD)  $(LDFLAGS) $(OFILES) $(IMPORT_FILE) $(LIBPATHS) $(LIBS) -o $@
 

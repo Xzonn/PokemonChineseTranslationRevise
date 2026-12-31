@@ -12,7 +12,7 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  build-gen5-fonts:
+  build-fonts:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
@@ -23,30 +23,41 @@ jobs:
         run: python -m pip install -r requirements.txt
       - name: Build fonts with SimSun and MS Gothic
         run: |
+          python scripts/gen4_build.py archive D graphic/font.narc
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          python scripts/gen4_build.py archive Pt graphic/pl_font.narc
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          python scripts/gen4_build.py archive HG a/0/1/6
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
           foreach ($game in 'B', 'W', 'B2', 'W2') {
             python scripts/gen5_build.py archive $game a/0/2/3
             if ($LASTEXITCODE) { exit $LASTEXITCODE }
           }
       - uses: actions/upload-artifact@v4
         with:
-          name: gen5-fonts
-          path: out/*/data/a/0/2/3
+          name: fonts
+          path: |
+            out/D/data/graphic/font.narc
+            out/Pt/data/graphic/pl_font.narc
+            out/HG/data/a/0/1/6
+            out/*/data/a/0/2/3
           if-no-files-found: error
           retention-days: 1
 
-  build-gen5:
-    needs: build-gen5-fonts
+  full-build:
+    needs: build-fonts
     runs-on: ubuntu-latest
     container:
       image: xzonn/devkitarm:20250824
     env:
       XZ_PATCH_VERSION: "${{ github.sha }}"
+      GEN4_PREBUILT_FONTS: '1'
       GEN5_PREBUILT_FONTS: '1'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with:
-          name: gen5-fonts
+          name: fonts
           path: out
       - uses: astral-sh/setup-uv@v7
       - name: Install dependencies
@@ -54,129 +65,22 @@ jobs:
           uv venv --python 3.12
           uv pip install -r requirements.txt
           echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
+      - name: Diamond and Pearl
+        run: make DP
+      - name: Platinum
+        run: make Pt
+      - name: Heart Gold and Soul Silver
+        run: make HGSS
+      - name: Japanese names
+        run: make japanese-names
       - name: Black and White
         run: make BW
       - name: Black 2 and White 2
         run: make B2W2
-      - name: Upload artifacts
-        uses: actions/upload-artifact@v4
-        with:
-          name: gen5-patches
-          if-no-files-found: error
-          retention-days: 1
-          path: out/Patch-*.xzp
-
-  compile-binaries:
-    runs-on: ubuntu-latest
-    container:
-      image: xzonn/devkitarm:20250824
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          submodules: recursive
-      - name: Merge messages
-        run: |
-          python scripts/merge_messages.py
-        env:
-          PYTHONUTF8: 1
-          XZ_PATCH_VERSION: "${{ github.sha }}"
-      - name: Diamond and Pearl
-        continue-on-error: true
-        run: |
-          dotnet-script scripts/DP.csx
-      - name: Platinum
-        continue-on-error: true
-        run: |
-          dotnet-script scripts/Pt.csx
-      - name: Heart Gold and Soul Silver
-        continue-on-error: true
-        run: |
-          dotnet-script scripts/HGSS.csx
-      - name: Upload artifacts
-        uses: actions/upload-artifact@v4
-        with:
-          name: binaries
-          if-no-files-found: error
-          retention-days: 1
-          path: |
-            out/
-
-  full-build:
-    needs: [compile-binaries, build-gen5]
-    runs-on: windows-latest
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          submodules: recursive
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - uses: actions/download-artifact@v4
-        with:
-          name: binaries
-          path: out
-      - uses: actions/download-artifact@v4
-        with:
-          name: gen5-patches
-          path: out
-      - name: Get tools commit id
-        id: get-tools-commit-id
-        run: |
-          Push-Location tools/
-          Write-Output "id=$(git rev-parse HEAD)" >> $env:GITHUB_OUTPUT
-          Pop-Location
-      - name: Cache tools
-        id: cache-tools
-        uses: actions/cache@v4
-        with:
-          path: tools/PCTRTools/bin/Release/
-          key: tools-${{ steps.get-tools-commit-id.outputs.id }}
-      - uses: microsoft/setup-msbuild@v2
-        if: ${{ steps.cache-tools.outputs.cache-hit != 'true' }}
-      - name: Build tools
-        if: ${{ steps.cache-tools.outputs.cache-hit != 'true' }}
-        run: |
-          Push-Location tools/
-          nuget restore
-          dotnet publish -c Release -f net8.0 PCTRTools
-          Pop-Location
       - name: Commit Information
         id: commit
         run: |
-          echo "commit_message=$(git log -1 --pretty=%s)" >> $env:GITHUB_OUTPUT
-      - name: Configure dotnet script
-        run: |
-          Try
-          {
-            if (dotnet-script -h) {}
-          }
-          Catch
-          {
-            dotnet tool install -g dotnet-script
-          }
-      - name: Prepare messages and textures
-        run: |
-          python scripts/merge_messages.py
-          dotnet script scripts/copy_textures.csx
-        env:
-          PYTHONUTF8: 1
-          XZ_PATCH_VERSION: "${{ github.sha }}"
-      - name: Diamond and Pearl
-        continue-on-error: true
-        run: |
-          scripts/DP.ps1
-      - name: Platinum
-        continue-on-error: true
-        run: |
-          scripts/Pt.ps1
-      - name: Heart Gold and Soul Silver
-        continue-on-error: true
-        run: |
-          scripts/HGSS.ps1
-      - name: Japanese names
-        continue-on-error: true
-        run: |
-          scripts/japanese_names.ps1
+          echo "commit_message=$(git -c safe.directory="$PWD" log -1 --pretty=%s)" >> "$GITHUB_OUTPUT"
       - name: Upload artifacts
         if: ${{ !inputs.publish }}
         uses: actions/upload-artifact@v4

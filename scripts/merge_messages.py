@@ -1,5 +1,7 @@
+import io
 import os
 
+from build_common import prepare_message, write_bytes
 from helper import DIR_TEMP, DIR_TEXTS, GAMES, GameInfo, load_game_data
 
 
@@ -17,8 +19,7 @@ def merge_messages(games: list[GameInfo], texts_root: str, output_root: str, is_
     game_data = load_game_data(game_info, texts_root)
 
     file_ids = sorted(game_data[languages[0]].keys())
-    os.makedirs(f"{output_root}/{game}", exist_ok=True)
-    with open(f"{output_root}/{game}/{file_name}", "w", -1, "utf8", None, "\n") as writer:
+    with io.StringIO() as writer:
       writer.write("#4\n")
       for lang_i, language in enumerate(languages):
         for file_id in file_ids:
@@ -37,12 +38,9 @@ def merge_messages(games: list[GameInfo], texts_root: str, output_root: str, is_
             if is_japanese and f"{game}-{file_id}" in {"DP-13", "DP-23", "Pt-17"} and line.startswith("盒子"):
               continue
 
-            line = (
-              line.replace("\\f\n", "\\f").replace("\\r\n", "\\r").replace("\n", "\\n").replace("${VERSION}", version)
-            )
+            writer.write(f"{i}\t{prepare_message(line, version)}\n")
 
-            writer.write(f"{i}\t{line}\n")
-
+      write_bytes(f"{output_root}/{game}/{file_name}", writer.getvalue().encode("utf8"), if_changed=True)
     print(f"Merged: {game}/{file_name}")
 
 

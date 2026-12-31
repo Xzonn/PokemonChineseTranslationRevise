@@ -3,8 +3,8 @@ import json
 import os
 from binascii import crc_hqx
 
+from build_common import read_json, write_bytes
 from construct import FixedSized, GreedyString, Int32ul, NullTerminated, Pointer
-from gen5_common import read_json, write_bytes
 from ndspy.narc import NARC
 
 NAME = NullTerminated(GreedyString("utf-16-le"), term=b"\xff\xff")

@@ -1,4 +1,4 @@
-gen5_games := $(sort $(filter B W B2 W2,$(MAKECMDGOALS)) $(if $(filter BW,$(MAKECMDGOALS)),B W) $(if $(filter B2W2,$(MAKECMDGOALS)),B2 W2) $(patsubst out/Patch-%.xzp,%,$(filter out/Patch-%.xzp,$(MAKECMDGOALS))) $(foreach gen5_game,B W B2 W2,$(if $(filter out/$(gen5_game)/% temp/gen5/$(gen5_game)/%,$(MAKECMDGOALS)),$(gen5_game))))
+gen5_games := $(sort $(filter B W B2 W2,$(patsubst out/Patch-%.xzp,%,$(MAKECMDGOALS))) $(if $(filter BW,$(MAKECMDGOALS)),B W) $(if $(filter B2W2,$(MAKECMDGOALS)),B2 W2) $(foreach gen5_game,B W B2 W2,$(if $(filter out/$(gen5_game)/% temp/gen5/$(gen5_game)/%,$(MAKECMDGOALS)),$(gen5_game))))
 ifeq ($(strip $(MAKECMDGOALS)),)
 gen5_games := B W B2 W2
 endif
@@ -6,7 +6,7 @@ ifneq ($(filter all gen5,$(MAKECMDGOALS)),)
 gen5_games := B W B2 W2
 endif
 
-gen5_common := scripts/gen5_build.py scripts/gen5_common.py scripts/gen5_download.py requirements.txt scripts/gen5.mk
+gen5_common := scripts/gen5_build.py scripts/gen5_common.py scripts/build_common.py scripts/gen5_download.py requirements.txt scripts/gen5.mk
 gen5_original = $(firstword $(wildcard original_files/$(2)/$(1)/$(3)) original_files/$(2)/$(3))
 gen5_overlays_BW := 0010 0021 0070 0088 0094 0097 0107 0110 0119 0122 0123 0131 0135 0170 0171 0186 0194 0195 0208 0210
 gen5_overlays_B2W2 := 0012 0036 0142 0168 0171 0181 0185 0194 0198 0199 0207 0214 0255 0256 0271 0280 0284 0298 0300 0324
@@ -14,14 +14,6 @@ gen5_kana_BW := a/1/1/9
 gen5_kana_B2W2 := a/1/2/0
 
 ifneq ($(strip $(gen5_games)),)
-ifeq ($(origin XZ_PATCH_VERSION),undefined)
-XZ_PATCH_VERSION := $(shell git rev-parse HEAD)
-ifneq ($(.SHELLSTATUS),0)
-$(error Failed to read Git version)
-endif
-endif
-export XZ_PATCH_VERSION
-
 ifndef GEN5_PREBUILT_FONTS
 gen5_font_inputs := $(shell "$(PYTHON)" scripts/gen5_build.py font-inputs B)
 ifneq ($(.SHELLSTATUS),0)
@@ -68,7 +60,7 @@ $$(gen5_resources_$(1)): | temp/gen5/$(1)/resources.stamp
 	"$$(PYTHON)" scripts/gen5_build.py resources $(1)
 
 ifndef GEN5_PREBUILT_FONTS
-out/$(1)/data/a/0/2/3: $(call gen5_original,$(1),$(2),data/a/0/2/3) $$(gen5_original_dirs_$(1)) $$(gen5_font_inputs) files/CharTable.txt files/fonts/Zfull-GB.ttf scripts/gen5_font.py scripts/helper.py $$(gen5_common)
+out/$(1)/data/a/0/2/3: $(call gen5_original,$(1),$(2),data/a/0/2/3) $$(gen5_original_dirs_$(1)) $$(gen5_font_inputs) files/CharTable.txt files/fonts/Zfull-GB.ttf scripts/gen5_font.py scripts/font_common.py scripts/helper.py $$(gen5_common)
 	"$$(PYTHON)" scripts/gen5_build.py archive $(1) a/0/2/3
 endif
 

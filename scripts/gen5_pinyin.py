@@ -1,9 +1,9 @@
 import os
 import struct
 
+from build_common import original_path, read_bytes, write_bytes
 from create_pinyin_table import create_binary_pinyin_table, read_pinyin_table
 from elftools.elf.elffile import ELFFile
-from gen5_common import original_path, read_bytes, write_bytes
 from gen5_sort import item_ranks
 from gen5_text import TextGen5
 from ndspy import code, codeCompression

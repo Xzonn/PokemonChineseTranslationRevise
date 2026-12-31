@@ -3,7 +3,8 @@ import unicodedata
 from bisect import bisect_left
 from string import ascii_uppercase
 
-from gen5_common import original_path, read_bytes, read_json, read_text_list, write_bytes
+from build_common import original_path, read_bytes, read_json, write_bytes
+from gen5_common import read_text_list
 from gen5_text import TextGen5
 from icu import AlphabeticIndex, Locale
 from ndspy import code
