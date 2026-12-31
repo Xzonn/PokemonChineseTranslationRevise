@@ -75,6 +75,13 @@ $$(error Failed to read $(2) resource inputs)
 endif
 gen4_data_$(1) := out/$(1)/data/$(gen4_font_$(2)) out/$(1)/data/$(gen4_message_$(2))
 
+ifneq ($(filter DP Pt,$(2)),)
+gen4_data_$(1) += out/$(1)/data/data/eoo.dat
+
+out/$(1)/data/data/eoo.dat: original_files/$(2)/data/data/eoo.dat out/$(1)/data/$(gen4_font_$(2)) texts/$(2)/zh_Hans/eoo.json scripts/gen4_eoo.py $$(gen4_text) $$(gen4_common)
+	"$$(PYTHON)" scripts/gen4_build.py eoo $(1)
+endif
+
 ifndef GEN4_PREBUILT_FONTS
 out/$(1)/data/$(gen4_font_$(2)): original_files/$(2)/data/$(gen4_font_$(2)) $$(gen4_font_inputs) files/CharTable.txt scripts/gen4_font.py scripts/font_common.py scripts/create_pinyin_table.py scripts/helper.py $$(gen4_common)
 	"$$(PYTHON)" scripts/gen4_build.py archive $(1) $(gen4_font_$(2))

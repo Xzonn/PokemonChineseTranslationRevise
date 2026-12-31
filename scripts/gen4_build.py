@@ -14,6 +14,7 @@ from build_common import (
 )
 from font_common import system_font_inputs
 from gen4_binaries import build_binaries
+from gen4_eoo import build_eoo
 from gen4_font import create_font
 from gen4_text import import_messages, read_messages
 from image_common import image_inputs, import_images, read_image_config
@@ -99,6 +100,8 @@ def build_resources(group: str, game: str):
   else:
     for resource in [*textures, "data/utility.bin", "dwc/utility.bin", FONTS[group], MESSAGES[group]]:
       write_bytes(f"{output}/data/{resource}", read_bytes(f"out/{primary}/data/{resource}"))
+    if group == "DP":
+      write_bytes(f"{output}/data/data/eoo.dat", read_bytes(f"out/{primary}/data/data/eoo.dat"))
 
 
 def package_japanese_names():
@@ -115,7 +118,17 @@ if __name__ == "__main__":
   parser = argparse.ArgumentParser()
   parser.add_argument(
     "action",
-    choices=["archive", "resources", "inputs", "outputs", "font-inputs", "binaries", "package", "japanese-names"],
+    choices=[
+      "archive",
+      "resources",
+      "inputs",
+      "outputs",
+      "font-inputs",
+      "binaries",
+      "eoo",
+      "package",
+      "japanese-names",
+    ],
   )
   games = {game: group for group, variants in GROUPS.items() for game in (*variants, f"{group}_J")}
   parser.add_argument("game", nargs="?", choices=games)
@@ -142,5 +155,7 @@ if __name__ == "__main__":
       print(" ".join(sorted(texture_files(group, game))))
     elif arguments.action == "binaries":
       build_binaries(group, game)
+    elif arguments.action == "eoo":
+      build_eoo(group, game, FONTS[group])
     else:
       package_game(game)
