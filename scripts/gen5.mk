@@ -75,7 +75,7 @@ endif
 out/$(1)/banner.bin: $(call gen5_original,$(1),$(2),banner.bin) $$(gen5_original_dirs_$(1)) out/$(1)/metadata.json $$(gen5_common)
 	"$$(PYTHON)" scripts/gen5_build.py banner $(1)
 
-temp/gen5/$(1)/pinyin-data.stamp: out/$(1)/data/a/0/2/3 $(call gen5_original,$(1),$(2),data/$(gen5_kana_$(2))) $$(gen5_original_dirs_$(1)) files/pinyin.txt $(if $(filter BW,$(2)),files/BW/sort.json) scripts/gen5_pinyin.py scripts/create_pinyin_table.py scripts/helper.py $$(gen5_common)
+temp/gen5/$(1)/pinyin-data.stamp: out/$(1)/data/a/0/2/3 $(call gen5_original,$(1),$(2),data/$(gen5_kana_$(2))) $$(gen5_original_dirs_$(1)) files/pinyin.txt $(if $(filter BW,$(2)),out/$(1)/data/a/0/0/2 scripts/gen5_sort.py scripts/gen5_text.py) scripts/gen5_pinyin.py scripts/create_pinyin_table.py scripts/helper.py $$(gen5_common)
 	"$$(PYTHON)" scripts/gen5_build.py pinyin-data $(1)
 
 $$(gen5_data_$(1)): | temp/gen5/$(1)/pinyin-data.stamp

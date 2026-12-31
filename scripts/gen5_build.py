@@ -25,7 +25,7 @@ from gen5_image import import_images, read_image_config
 from gen5_memory_link import LINK_FILES, build_memory_link
 from gen5_pinyin import build_pinyin, create_pinyin_data, overlay_indices
 from gen5_pokewood import import_text as import_pokewood_text
-from gen5_sort import SORT_OVERLAYS, build_pms_messages, build_sort
+from gen5_sort import DEX_ARCHIVES, SORT_OVERLAYS, build_pms_messages, build_sort, pokemon_order, pokemon_path
 from gen5_text import TextGen5
 from ndspy._common import crc16
 from ndspy.narc import NARC
@@ -138,6 +138,8 @@ def archive_inputs(group: str, game: str, resource: str):
     if resource == "a/0/0/2":
       inputs.append("scripts/gen5_sort.py")
     texts = read_text_list(group, folder)
+  elif resource == DEX_ARCHIVES[group]:
+    inputs.extend(["scripts/gen5_sort.py", f"texts/{group}/messages_common_list.txt", pokemon_path(group)])
   elif group == "B2W2" and resource in EMBEDDED_TEXTS:
     index = EMBEDDED_TEXTS[resource]
     texts[index] = (group, f"{resource}/{index:04}")
@@ -179,6 +181,10 @@ def build_archive(group: str, game: str, resource: str, changed_inputs: bool = F
     archive.files[index] = read_bytes(cache)
   if resource == "a/0/0/2":
     build_pms_messages(group, archive)
+  elif resource == DEX_ARCHIVES[group]:
+    order, initials = pokemon_order(group)
+    archive.files[1] = archive.files[1][:1] + bytes(initials[1:])
+    archive.files[5] = Array(len(order), Int16ul).build(order)
   elif group == "B2W2" and resource == "a/2/6/9":
     archive.files[41] = import_pokewood_text(original[41])
   elif group == "B2W2" and resource == "a/0/5/6":

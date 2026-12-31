@@ -1,22 +1,60 @@
 import struct
 import unicodedata
+from bisect import bisect_left
+from string import ascii_uppercase
 
-from gen5_common import original_path, read_bytes, read_json, write_bytes
+from gen5_common import original_path, read_bytes, read_json, read_text_list, write_bytes
 from gen5_text import TextGen5
+from icu import AlphabeticIndex, Locale
 from ndspy import code
 from ndspy.narc import NARC
-from pypinyin import Style, lazy_pinyin
 
 SORT_OVERLAYS = {"BW": {110, 119, 135, 186, 210}, "B2W2": {142, 185, 194, 214, 255, 271, 300}}
+DEX_ARCHIVES = {"BW": "a/0/9/8", "B2W2": "a/0/9/7"}
 QWERTY = ("QWERTYUIOP", "ASDFGHJKL", "ZXCVBNM")
 PMS_KEYS = "".join(QWERTY) + "#"
 PMS_FIRST = {"BW": 93, "B2W2": 113}
+PMS_BANKS = {"BW": (70, 204, 199, 182), "B2W2": (90, 403, 398, 374)}
+PINYIN = AlphabeticIndex(Locale("zh_CN@collation=pinyin"))
+LETTERS = ascii_uppercase + "#"
+
+
+def initial(name: str) -> int:
+  bucket = PINYIN.getBucketIndex(name)
+  return bucket - 1 if 1 <= bucket <= 26 else 26
+
+
+def name_order(names, indices):
+  collator = PINYIN.collator
+  return sorted(indices, key=lambda i: (initial(names[i]), collator.getSortKey(names[i]), i))
+
+
+def group_bounds(initials: list[int]):
+  return [bisect_left(initials, i) for i in range(28)]
+
+
+def pokemon_path(group: str):
+  source, name = read_text_list(group, "messages_common")[PMS_BANKS[group][0]]
+  return f"texts/{source}/zh_Hans/{name}.json"
+
+
+def pokemon_order(group: str):
+  names = {entry["index"]: entry["translation"] for entry in read_json(pokemon_path(group))}
+  species = range(1, 650)
+  return name_order(names, species), [255, *(initial(names[i]) for i in species)]
+
+
+def item_ranks(names: list[str], indices):
+  ranks = [0] * len(names)
+  for rank, index in enumerate(name_order(names, indices), 1):
+    ranks[index] = rank
+  return ranks
 
 
 def pms_words(group: str, archive: NARC):
   # PMS IDs follow the species, move, type, ability and conversation banks.
   first = PMS_FIRST[group]
-  banks = [70, 204, 199, 182] if group == "BW" else [90, 403, 398, 374]
+  banks = PMS_BANKS[group]
   names = TextGen5(archive.files[banks[0]]).texts[0][:652]
   for bank in [*banks[1:], *range(first + 49, first + 56), first + 48, first + 56]:
     names.extend(TextGen5(archive.files[bank]).texts[0])
@@ -31,8 +69,7 @@ def pms_words(group: str, archive: NARC):
   words = {letter: [] for letter in PMS_KEYS}
   for name, ids in by_name.items():
     name = "".join(unicodedata.normalize("NFKC", c) if c.isalnum() else "#" for c in name)
-    letters = lazy_pinyin(name.translate(digits), style=Style.FIRST_LETTER, errors=list)
-    initials = "".join(c.upper() if c.isascii() and c.isalpha() else "#" for c in letters)
+    initials = "".join(LETTERS[initial(c)] for c in name.translate(digits))
     words[initials[0]].append((initials, ids))
   return [sorted(entries) for entries in words.values()]
 
@@ -48,7 +85,7 @@ def build_pms_messages(group: str, archive: NARC):
     archive.files[bank] = text.save()
 
 
-def build_pms_keyboard(group: str, game: str, overlay: code.Overlay):
+def build_pms_keyboard(group: str, archive: NARC, overlay: code.Overlay):
   rows = [range(10), range(10, 19), range(19, 27)]
   x = [6 + 12 * row + 24 * col for row, keys in enumerate(rows) for col in range(len(keys))]
   x[-1] = 222
@@ -77,7 +114,7 @@ def build_pms_keyboard(group: str, game: str, overlay: code.Overlay):
     (0xA1F8 + 10 * len(PMS_KEYS), 0xA3D8),
   ]
   lists = []
-  for entries in pms_words(group, NARC(read_bytes(f"out/{game}/data/a/0/0/2"))):
+  for entries in pms_words(group, archive):
     words = []
     for _, ids in entries:
       if len(ids) > 1:
@@ -111,12 +148,13 @@ def build_sort(game: str):
     data = struct.pack(f"<{len(values)}{kind}", *values)
     overlays[index].data[offset : offset + len(data)] = data
 
-  build_pms_keyboard(group, game, overlays[110 if group == "BW" else 185])
+  messages = NARC.fromFile(f"{output}/data/a/0/0/2")
+  build_pms_keyboard(group, messages, overlays[110 if group == "BW" else 185])
   keys = {}
   for row, letters in enumerate(QWERTY):
     for column, letter in enumerate(letters):
       keys[letter] = (8 + column * 24, 44 + row * 24)
-  positions = [keys[letter] for letter in "ABCDEFGHIJKLMNOPQRSTUVWXYZ"]
+  positions = [keys[letter] for letter in ascii_uppercase]
   search = 119 if group == "BW" else 194
   write_table(
     search,
@@ -130,48 +168,48 @@ def build_sort(game: str):
     "I",
     [value for left, top in positions for value in (left // 8, (top + 4) // 8)],
   )
-  pokemon = tables["pokemon"]
-  countries = tables["countries"]
-  pages = [pokemon["bounds"][index] for index in [0, 3, 6, 9, 12, 15, 18, 21, 24, 26, 27]]
+  pokemon, initials = pokemon_order(group)
+  bounds = group_bounds([initials[i] for i in pokemon])
+  pages = [bounds[index] for index in [0, 3, 6, 9, 12, 15, 18, 21, 24, 26, 27]]
+  country, offset, bank = (135, 0xEB58, 231) if group == "BW" else (214, 0xEBE0, 438)
+  names = TextGen5(messages.files[bank]).texts[0]
+  countries = name_order(names, struct.unpack_from("<130H", overlays[country].data, offset))
+  country_bounds = group_bounds([initial(names[i]) for i in countries])
+  groups = [(start, i) for i, (start, end) in enumerate(zip(country_bounds, country_bounds[1:])) if start < end]
+  write_table(country, 0x4446 if group == "BW" else 0x43B6, "B", [len(groups)])
+  groups.append((len(countries), 255))
+  write_table(
+    country,
+    0xE9A4 if group == "BW" else 0xEA2C,
+    "B",
+    [value for pair in groups for value in pair] + [0] * (72 - len(groups) * 2),
+  )
+  write_table(country, offset, "H", countries)
+  write_table(country, 0xEAA4 if group == "BW" else 0xEB2C, "I", bounds + [649] * (45 - len(bounds)))
+  write_table(country, 0xF7F8 if group == "BW" else 0xF884, "H", pages)
+  write_table(110 if group == "BW" else 185, 0x9B1C, "H", [*pokemon, 0xFFFF])
+  write_table(search, 0xF9DC if group == "BW" else 0xFABC, "B", initials)
   if group == "BW":
-    write_table(110, 0x9B1C, "H", [*pokemon["order"], 0xFFFF])
-    write_table(119, 0xF9DC, "B", pokemon["initials"])
-    write_table(135, 0x4446, "B", [len(countries["groups"]) - 1])
-    write_table(
-      135,
-      0xE9A4,
-      "B",
-      [value for pair in countries["groups"] for value in pair] + [0] * (72 - len(countries["groups"]) * 2),
-    )
-    write_table(135, 0xEAA4, "I", pokemon["bounds"] + [649] * (45 - len(pokemon["bounds"])))
-    write_table(135, 0xEB58, "H", countries["order"])
-    write_table(135, 0xF7F8, "H", pages)
     write_table(186, 0x7CF8, "H", pages)
   else:
-    abilities = tables["abilities"]
+    items = TextGen5(messages.files[64]).texts[0]
+    original = struct.unpack_from(f"<{len(items)}H", overlays[142].data, 0x718C)
+    ranks = item_ranks(items, [i for i, rank in enumerate(original) if rank])
     for offset in [0x718C, 0x77FC]:
-      write_table(142, offset, "H", tables["items"])
-    write_table(185, 0x9B1C, "H", [*pokemon["order"], 0xFFFF])
-    write_table(194, 0xFABC, "B", pokemon["initials"])
-    write_table(214, 0x43B6, "B", [len(countries["groups"]) - 1])
-    write_table(
-      214,
-      0xEA2C,
-      "B",
-      [value for pair in countries["groups"] for value in pair] + [0] * (72 - len(countries["groups"]) * 2),
-    )
-    write_table(214, 0xEB2C, "I", pokemon["bounds"] + [649] * (45 - len(pokemon["bounds"])))
-    write_table(214, 0xEBE0, "H", countries["order"])
-    write_table(214, 0xF884, "H", pages)
-    write_table(255, 0x1DCB4, "H", pokemon["bounds"][:-1] + [649] * (45 - len(pokemon["bounds"])))
-    write_table(255, 0x1DD0C, "H", pokemon["bounds"][1:] + [649] * (45 - len(pokemon["bounds"])))
+      write_table(142, offset, "H", ranks)
+    write_table(255, 0x1DCB4, "H", bounds[:-1] + [649] * (45 - len(bounds)))
+    write_table(255, 0x1DD0C, "H", bounds[1:] + [649] * (45 - len(bounds)))
+    names = TextGen5(messages.files[PMS_BANKS[group][3]]).texts[0]
+    abilities = name_order(names, range(1, len(names)))
+    ability_bounds = group_bounds([initial(names[i]) for i in abilities])
+    ranges = [(a + 1, b + 1) if a < b else (0, 0) for a, b in zip(ability_bounds, ability_bounds[1:])]
     write_table(
       255,
       0x1DD64,
       "B",
-      [value for pair in abilities["bounds"] for value in pair] + [0] * (88 - len(abilities["bounds"]) * 2),
+      [value for pair in ranges for value in pair] + [0] * (88 - len(ranges) * 2),
     )
-    write_table(255, 0x1DE38, "B", abilities["order"])
+    write_table(255, 0x1DE38, "B", abilities)
     write_table(271, 0x7C70, "H", pages)
   overlay_table = bytearray(read_bytes(f"{output}/overarm9.bin"))
   for index, overlay in overlays.items():

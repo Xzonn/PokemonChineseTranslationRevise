@@ -3,7 +3,9 @@ import struct
 
 from create_pinyin_table import create_binary_pinyin_table, read_pinyin_table
 from elftools.elf.elffile import ELFFile
-from gen5_common import original_path, read_bytes, read_json, write_bytes
+from gen5_common import original_path, read_bytes, write_bytes
+from gen5_sort import item_ranks
+from gen5_text import TextGen5
 from ndspy import code, codeCompression
 from ndspy.narc import NARC
 from ndspy.nftr import NFTR
@@ -25,7 +27,8 @@ def create_pinyin_data(game: str):
   write_bytes(f"{build}/hiragana.data", kana.files[0], if_changed=True)
   write_bytes(f"{build}/katakana.data", kana.files[1], if_changed=True)
   if group == "BW":
-    ranks = read_json("files/BW/sort.json")["items"]
+    items = TextGen5(NARC.fromFile(f"out/{game}/data/a/0/0/2").files[54]).texts[0]
+    ranks = item_ranks(items, range(1, len(items)))
     write_bytes(f"{build}/items.data", struct.pack(f"<{len(ranks)}H", *ranks), if_changed=True)
 
 
