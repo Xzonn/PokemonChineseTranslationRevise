@@ -2,8 +2,8 @@ import csv
 import os
 import struct
 
+from build_common import PATH_CHAR_TABLE
 from font_common import PUNCTUATION, draw_character
-from helper import PATH_CHAR_TABLE
 from ndspy.narc import NARC
 from ndspy.nftr import NFTR, CharacterWidth, Glyph
 from PIL import Image, ImageFont

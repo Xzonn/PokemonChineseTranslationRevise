@@ -3,8 +3,8 @@ import unicodedata
 from bisect import bisect_left
 from string import ascii_uppercase
 
-from build_common import original_path, read_bytes, read_json, write_bytes
-from gen5_common import read_text_list
+from build_common import original_path, read_bytes, read_json, read_text_list, write_bytes
+from gen5_common import GAME_GROUPS
 from gen5_text import TextGen5
 from icu import AlphabeticIndex, Locale
 from ndspy import code
@@ -132,7 +132,7 @@ def build_pms_keyboard(group: str, archive: NARC, overlay: code.Overlay):
 
 
 def build_sort(game: str):
-  group = "BW" if game in {"B", "W"} else "B2W2"
+  group = GAME_GROUPS[game]
   tables = read_json(f"files/{group}/sort.json")
   output = f"out/{game}"
   overlays = code.loadOverlayTable(

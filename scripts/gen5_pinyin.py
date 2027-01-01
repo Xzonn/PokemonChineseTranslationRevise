@@ -1,9 +1,10 @@
 import os
 import struct
 
-from build_common import original_path, read_bytes, write_bytes
+from build_common import PATH_PINYIN_TABLE, original_path, read_bytes, write_bytes
 from create_pinyin_table import create_binary_pinyin_table, read_pinyin_table
 from elftools.elf.elffile import ELFFile
+from gen5_common import GAME_GROUPS
 from gen5_sort import item_ranks
 from gen5_text import TextGen5
 from ndspy import code, codeCompression
@@ -12,14 +13,14 @@ from ndspy.nftr import NFTR
 
 
 def create_pinyin_data(game: str):
-  group = "BW" if game in {"B", "W"} else "B2W2"
+  group = GAME_GROUPS[game]
   build = f"asm/{group}/pinyin/build/{game}"
   os.makedirs(build, exist_ok=True)
   font = NFTR(NARC(read_bytes(f"out/{game}/data/a/0/2/3")).files[0])
   mapping = {chr(value): value for value in font.characterMap}
   table = {
     key: "".join(character for character in characters if character in mapping)
-    for key, characters in read_pinyin_table("files/pinyin.txt").items()
+    for key, characters in read_pinyin_table(PATH_PINYIN_TABLE).items()
   }
   create_binary_pinyin_table(table, f"{build}/pinyin_table.data", mapping, if_changed=True)
   kana_path = "a/1/1/9" if group == "BW" else "a/1/2/0"
@@ -77,7 +78,7 @@ def overlay_indices(group: str):
 
 
 def build_pinyin(game: str):
-  group = "BW" if game in {"B", "W"} else "B2W2"
+  group = GAME_GROUPS[game]
   build = f"asm/{group}/pinyin/build/{game}"
   with open(f"{build}/module.sym", "r", -1, "utf8") as reader:
     symbols = {name: int(value, 16) for value, kind, name in (line.split() for line in reader.read().splitlines())}

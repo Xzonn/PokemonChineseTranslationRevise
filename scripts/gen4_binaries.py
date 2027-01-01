@@ -1,8 +1,7 @@
 import struct
 
-from build_common import read_bytes, write_bytes
+from build_common import read_bytes, read_text_list, read_translations, write_bytes
 from elftools.elf.elffile import ELFFile
-from gen4_text import read_messages
 from icu import RuleBasedCollator
 from keystone import KS_ARCH_ARM, KS_MODE_THUMB, Ks
 from ndspy import code
@@ -58,8 +57,8 @@ ARENA_LO = {"D": 0xCE978, "P": 0xCE97C, "Pt": 0xC27AC, "HG": 0xD24D4, "SS": 0xD2
 
 
 def sort_words(group: str, game: str, arm9: bytearray):
-  messages = read_messages(group)
-  words = [word for bank in WORD_BANKS[group] for word in messages[bank].values()]
+  messages = read_text_list(group, "messages")
+  words = [word for bank in WORD_BANKS[group] for word in read_translations(*messages[bank]).values()]
   rules = "[import zh-u-co-pinyin]"
   if group == "DP":
     rules += " &鞔<蹒跚"  # Keep the word positions used by Diamond and Pearl passwords.

@@ -1,10 +1,10 @@
 import struct
 import subprocess
 
-from build_common import original_path, read_bytes, write_bytes
+from build_common import PATH_CHAR_TABLE, original_path, read_bytes, write_bytes
 from create_pinyin_table import read_encoding_table_reverse
 from elftools.elf.elffile import ELFFile
-from helper import PATH_CHAR_TABLE
+from gen5_common import GAME_GROUPS
 from ndspy._common import crc16
 from ndspy.code import MainCodeFile, loadOverlayTable, saveOverlayTable
 from ndspy.narc import NARC
@@ -27,7 +27,7 @@ DOWNLOAD_FILES = ("child_r.srl", "child2_r.srl", "station.srl", "demomenu")
 
 
 def localize_client(game: str, index: int) -> NintendoDSRom:
-  group = "BW" if game in {"B", "W"} else "B2W2"
+  group = GAME_GROUPS[game]
   name, table, messages, arena_offsets, conversion = CLIENTS[group][index]
   rom = NintendoDSRom(read_bytes(original_path(group, game, f"data/dl_rom/{name}")))
   code = rom.loadArm9(sectionTableEntrySize=16 if group == "BW" else 12)
@@ -103,7 +103,7 @@ def localize_client(game: str, index: int) -> NintendoDSRom:
 
 
 def create_dlp_child(game: str, index: int) -> bytes:
-  group = "BW" if game in {"B", "W"} else "B2W2"
+  group = GAME_GROUPS[game]
   name = CLIENTS[group][index][0]
   rom = localize_client(game, index)
   arm7_offset = (0x400 + len(rom.arm9) + 0x1FF) & ~0x1FF
@@ -156,7 +156,7 @@ def create_menu(banner: bytes) -> bytes:
 
 
 def build_download(game: str):
-  group = "BW" if game in {"B", "W"} else "B2W2"
+  group = GAME_GROUPS[game]
   index = DOWNLOAD_OVERLAYS[group]
   build = f"asm/download_play/build/{game}"
   with open(f"{build}/module.sym", "r", -1, "utf8") as reader:

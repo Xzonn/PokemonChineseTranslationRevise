@@ -1,8 +1,8 @@
 import struct
 
+from build_common import PATH_CHAR_TABLE
 from create_pinyin_table import read_encoding_table_reverse
 from font_common import PUNCTUATION, draw_character
-from helper import PATH_CHAR_TABLE
 from ndspy.narc import NARC
 from PIL import ImageFont
 

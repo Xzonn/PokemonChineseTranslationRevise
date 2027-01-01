@@ -1,6 +1,18 @@
 import re
 import struct
 
+from build_common import read_translations
+
+
+def import_text(group: str, path: str, data: bytes) -> bytes:
+  text = TextGen5(data)
+  translations = read_translations(group, path)
+  for section, lines in enumerate(text.texts):
+    entries = read_translations(group, path, traditional=True) if section == 1 else translations
+    for index, translated in entries.items():
+      lines[index] = translated
+  return text.save()
+
 
 class TextGen5:
   def __init__(self, data: bytes):

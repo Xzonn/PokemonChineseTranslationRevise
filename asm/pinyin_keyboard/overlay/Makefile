@@ -31,7 +31,7 @@ $(OBJ_DIR)/src/overlay_entry.o : COMPILE_MODE := -marm
 
 $(OBJ_DIR)/src/embedded_resources.o: $(PINYIN_TABLE)
 
-$(PINYIN_TABLE): ../../../files/pinyin.txt ../../../scripts/create_pinyin_table.py ../../../scripts/helper.py ../../../files/CharTable.txt
+$(PINYIN_TABLE): ../../../files/pinyin.txt ../../../scripts/create_pinyin_table.py ../../../scripts/build_common.py ../../../files/CharTable.txt
 	cd ../../.. && $(PYTHON) scripts/create_pinyin_table.py
 
 $(shell mkdir -p $(sort $(dir $(ALL_OBJS))))

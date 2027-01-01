@@ -1,66 +1,25 @@
-import argparse
-import csv
-import json
 import os
-import re
-import subprocess
 
 from build_common import (
-  create_banner,
-  make_path,
+  Build,
   original_archives,
   original_path,
-  package_game,
-  prepare_message,
   read_bytes,
-  read_json,
+  read_text_list,
   source_files,
   write_bytes,
 )
 from construct import Array, Int16ul, Int32sl
-from font_common import system_font_inputs
-from gen5_common import EMBEDDED_TEXTS, GROUPS, TEXT_ARCHIVES, read_text_list
+from gen5_common import EMBEDDED_TEXTS, GROUPS, TEXT_ARCHIVES
 from gen5_download import DOWNLOAD_FILES, DOWNLOAD_OVERLAYS, build_download
 from gen5_font import create_font, create_font_index, read_characters
 from gen5_memory_link import LINK_FILES, build_memory_link
 from gen5_pinyin import build_pinyin, create_pinyin_data, overlay_indices
 from gen5_pokewood import import_text as import_pokewood_text
 from gen5_sort import DEX_ARCHIVES, SORT_OVERLAYS, build_pms_messages, build_sort, pokemon_order, pokemon_path
-from gen5_text import TextGen5
-from image_common import image_inputs, import_images, read_image_config
+from gen5_text import import_text
+from image_common import read_image_config
 from ndspy import nftr
-from ndspy.narc import NARC
-
-BUILD_SCRIPTS = ("scripts/build_common.py", "scripts/gen5_build.py", "scripts/gen5_common.py")
-PATCH_VERSION = os.environ.get("XZ_PATCH_VERSION")
-if PATCH_VERSION is None:
-  PATCH_VERSION = subprocess.check_output(["git", "rev-parse", "HEAD"], encoding="utf8").strip()
-
-
-def import_text(group: str, path: str, data: bytes) -> bytes:
-  version = PATCH_VERSION[:7]
-  text = TextGen5(data)
-  entries = read_json(f"texts/{group}/zh_Hans/{path}.json")
-  hant_path = f"texts/{group}/zh_Hant/{path}.json"
-  hant_entries = (
-    {entry["key"]: entry["translation"] for entry in read_json(hant_path)} if os.path.isfile(hant_path) else {}
-  )
-  for section in range(text.section_count):
-    for entry in entries:
-      translated = entry["translation"]
-      if section == 1:
-        translated = hant_entries.get(entry["key"]) or translated
-      text.texts[section][entry["index"]] = prepare_message(translated, version)
-  return text.save()
-
-
-def create_metadata(group: str, game: str, output: str):
-  metadata = read_json(original_path(group, game, "metadata.json"))
-  metadata["version"] = PATCH_VERSION[:7]
-  metadata["isBeta"] = re.fullmatch(r"\d+\.\d+\.\d+", PATCH_VERSION) is None
-  write_bytes(
-    f"{output}/metadata.json", json.dumps(metadata, ensure_ascii=False, indent=2).encode("utf8"), if_changed=True
-  )
 
 
 def fix_aspertia_mother(data: bytes) -> bytes:
@@ -74,243 +33,101 @@ def fix_aspertia_mother(data: bytes) -> bytes:
   return bytes(script)
 
 
-def font_inputs():
-  return [*system_font_inputs(), nftr.__file__.replace("\\", "/")]
+class Gen5Build(Build):
+  generation = "gen5"
+  groups = GROUPS
+  fonts = dict.fromkeys(GROUPS, "a/0/2/3")
+  traditional = True
+  font_files = ("files/fonts/Zfull-GB.ttf", nftr.__file__.replace("\\", "/"))
+  extra_action = "pinyin-data"
+  import_text = staticmethod(import_text)
 
-
-def archive_inputs(group: str, game: str, resource: str):
-  inputs = [original_archives(group, game)[resource], *BUILD_SCRIPTS, "requirements.txt"]
-  replacements = {}
-  for base in [f"textures/{group}/{resource}", f"textures/{group}/{game}/{resource}"]:
-    replacements.update(
-      {int(name[:-4]): path for name, path in source_files(base).items() if name.endswith(".bin") and "/" not in name}
-    )
-  inputs.extend(replacements.values())
-  jobs = read_image_config(group, game).get(resource, [])
-  inputs.extend(image_inputs(jobs))
-  texts = {}
-  if resource in TEXT_ARCHIVES:
-    folder = TEXT_ARCHIVES[resource]
-    inputs.extend([f"texts/{group}/{folder}_list.txt", "scripts/gen5_text.py"])
-    if resource == "a/0/0/2":
-      inputs.append("scripts/gen5_sort.py")
-    texts = read_text_list(group, folder)
-  elif resource == DEX_ARCHIVES[group]:
-    inputs.extend(["scripts/gen5_sort.py", f"texts/{group}/messages_common_list.txt", pokemon_path(group)])
-  elif group == "B2W2" and resource in EMBEDDED_TEXTS:
-    index = EMBEDDED_TEXTS[resource]
-    texts[index] = (group, f"{resource}/{index:04}")
-    inputs.append("scripts/gen5_text.py")
-  elif group == "B2W2" and resource == "a/2/6/9":
-    inputs.extend(["scripts/gen5_pokewood.py", "texts/B2W2/zh_Hans/a/2/6/9/0041.json"])
-  elif resource == "a/0/2/3":
-    inputs.extend(["scripts/font_common.py", "scripts/gen5_font.py", "scripts/helper.py"])
-    inputs.extend(["files/CharTable.txt", "files/fonts/Zfull-GB.ttf"])
-    inputs.extend(font_inputs())
-  return inputs, replacements, jobs, texts
-
-
-def text_inputs(group: str, name: str, game: str):
-  inputs = [f"texts/{group}/zh_Hans/{name}.json"]
-  hant = f"texts/{group}/zh_Hant/{name}.json"
-  if os.path.isfile(hant):
-    inputs.append(hant)
-  if any("${VERSION}" in entry["translation"] for path in inputs for entry in read_json(path)):
-    inputs.append(f"out/{game}/metadata.json")
-  return inputs
-
-
-def build_archive(group: str, game: str, resource: str, changed_inputs: bool = False):
-  inputs, replacements, jobs, texts = archive_inputs(group, game, resource)
-  archive = NARC(read_bytes(inputs[0]))
-  original = [bytes(member) for member in archive.files]
-  for index, path in replacements.items():
-    archive.files[index] = read_bytes(path)
-  import_images(archive, original, jobs)
-  for index, (source, name) in texts.items():
-    dependencies = [*inputs, *text_inputs(source, name, game)]
-    cache = f"temp/gen5/{game}/members/{resource}/{index:04}.bin"
-    if (
-      changed_inputs
-      or not os.path.isfile(cache)
-      or os.stat(cache).st_mtime_ns < max(os.stat(path).st_mtime_ns for path in dependencies)
-    ):
-      write_bytes(cache, import_text(source, name, bytes(archive.files[index])))
-    archive.files[index] = read_bytes(cache)
-  if resource == "a/0/0/2":
-    build_pms_messages(group, archive)
-  elif resource == DEX_ARCHIVES[group]:
-    order, initials = pokemon_order(group)
-    archive.files[1] = archive.files[1][:1] + bytes(initials[1:])
-    archive.files[5] = Array(len(order), Int16ul).build(order)
-  elif group == "B2W2" and resource == "a/2/6/9":
-    archive.files[41] = import_pokewood_text(original[41])
-  elif group == "B2W2" and resource == "a/0/5/6":
-    archive.files[854] = fix_aspertia_mother(original[854])
-  elif resource == "a/0/2/3":
+  @staticmethod
+  def create_font(archive):
     characters = read_characters()
     for index in range(3):
       archive.files[index] = create_font(bytes(archive.files[index]), characters, index)
     archive.files.append(create_font_index(archive.files[0]))
-  write_bytes(f"out/{game}/data/{resource}", archive.save())
 
+  def resources(self):
+    group, game = self.group, self.game
+    self.scripts += ("scripts/gen5_common.py",)
+    for name in os.listdir(f"files/{group}"):
+      if name not in {"fonts", "sort.json", *GROUPS[group]}:
+        source = f"files/{group}/{name}"
+        if os.path.isdir(source):
+          self.copies.update({f"{name}/{path}": value for path, value in source_files(source).items()})
+        else:
+          self.copies[name] = source
+    self.copies.update(source_files(f"files/{group}/{game}"))
+    self.copies["data/dwc/utility.bin"] = "files/utility-gen-5.bin"
+    indices = set(overlay_indices(group).values()) | SORT_OVERLAYS[group] | {DOWNLOAD_OVERLAYS[group]}
+    if group == "BW":
+      indices.update((88, 237, 238, 239))
+      self.generated.update(f"data/dl_rom/{name}" for name in LINK_FILES)
+    self.generated.update(f"overlay/overlay_{index:04}.bin" for index in indices)
+    self.generated.update(f"data/dl_rom/{name}" for name in DOWNLOAD_FILES)
+    for relative in self.generated:
+      self.copies.pop(relative, None)
 
-def resource_files(group: str, game: str):
-  output = f"out/{game}"
-  copies = {}
-  for name in os.listdir(f"files/{group}"):
-    if name not in {"fonts", "sort.json", *GROUPS[group]}:
-      source = f"files/{group}/{name}"
-      if os.path.isdir(source):
-        copies.update({f"{name}/{path}": value for path, value in source_files(source).items()})
-      else:
-        copies[name] = source
-  copies.update(source_files(f"files/{group}/{game}"))
-  copies["data/dwc/utility.bin"] = "files/utility-gen-5.bin"
-  copies["md5.txt"] = original_path(group, game, "md5.txt")
-  copies["README.md"] = original_path(group, game, "README.md")
-  archives = {resource: path for resource, path in original_archives(group, game).items() if resource != "a/0/2/3"}
-  for resource in archives:
-    copies.pop(f"data/{resource}", None)
-
-  indices = set(overlay_indices(group).values()) | SORT_OVERLAYS[group] | {DOWNLOAD_OVERLAYS[group]}
-  for relative in [
-    "arm9.bin",
-    "overarm9.bin",
-    "metadata.json",
-    "banner.bin",
-    *(f"data/dl_rom/{name}" for name in DOWNLOAD_FILES),
-    *(f"overlay/overlay_{index:04}.bin" for index in indices),
-  ]:
-    copies.pop(relative, None)
-  copies.pop("data/a/0/2/3", None)
-  return archives, {f"{output}/{relative}": source for relative, source in copies.items()}
-
-
-def resource_inputs(group: str, game: str):
-  archives, copies = resource_files(group, game)
-  dependencies = {}
-  for resource in archives:
-    inputs, _, _, texts = archive_inputs(group, game, resource)
-    for source, name in texts.values():
-      inputs.extend(text_inputs(source, name, game))
-    dependencies[resource] = inputs
-  return archives, copies, dependencies
-
-
-def import_resources(group: str, game: str):
-  output = f"out/{game}"
-  stamp = f"temp/gen5/{game}/resources.stamp"
-  previous = set()
-  if os.path.isfile(stamp):
-    with open(stamp, "r", -1, "utf8") as reader:
-      previous = {tuple(row) for row in csv.reader(reader, delimiter="\t")}
-  archives, copies, dependencies = resource_inputs(group, game)
-  inputs = set()
-  outputs = set(copies)
-  for resource in sorted(archives):
-    records = {("input", resource, path) for path in dependencies[resource]}
-    inputs.update(records)
-    changed_inputs = records != {row for row in previous if row[:2] == ("input", resource)}
-    target = f"{output}/data/{resource}"
-    if (
-      changed_inputs
-      or not os.path.isfile(target)
-      or os.stat(target).st_mtime_ns < max(os.stat(path).st_mtime_ns for path in dependencies[resource])
-    ):
-      build_archive(group, game, resource, changed_inputs)
-    outputs.add(target)
-  for target, source in copies.items():
-    record = ("copy", target, source)
-    inputs.add(record)
-    if (
-      record not in previous
-      or not os.path.isfile(target)
-      or os.stat(target).st_mtime_ns < max(os.stat(path).st_mtime_ns for path in (source, *BUILD_SCRIPTS))
-    ):
-      write_bytes(target, read_bytes(source))
-  indices = set(overlay_indices(group).values()) | SORT_OVERLAYS[group] | {DOWNLOAD_OVERLAYS[group]}
-  if group == "BW":
-    indices.update((88, 237, 238, 239))
-    outputs.update(f"{output}/data/dl_rom/{name}" for name in LINK_FILES)
-  expected = outputs | {
-    f"{output}/arm9.bin",
-    f"{output}/overarm9.bin",
-    f"{output}/metadata.json",
-    f"{output}/banner.bin",
-    f"{output}/data/a/0/2/3",
-    *(f"{output}/data/dl_rom/{name}" for name in DOWNLOAD_FILES),
-    *(f"{output}/overlay/overlay_{index:04}.bin" for index in sorted(indices)),
-  }
-  for relative, path in source_files(output).items():
-    if path not in expected:
-      os.remove(path)
-  os.makedirs(os.path.dirname(stamp), exist_ok=True)
-  with open(stamp, "w", -1, "utf8", None, "\n") as writer:
-    csv.writer(writer, delimiter="\t", lineterminator="\n").writerows(
-      sorted(inputs | {("output", "", path) for path in outputs})
-    )
-
-
-if __name__ == "__main__":
-  parser = argparse.ArgumentParser()
-  parser.add_argument(
-    "action",
-    choices=[
-      "archive",
-      "resources",
-      "inputs",
-      "outputs",
-      "font-inputs",
-      "metadata",
-      "banner",
-      "pinyin-data",
-      "binaries",
-      "package",
-    ],
-  )
-  parser.add_argument("game", choices=[game for games in GROUPS.values() for game in games])
-  parser.add_argument("arguments", nargs="*")
-  arguments = parser.parse_args()
-  game = arguments.game
-  group = "BW" if game in GROUPS["BW"] else "B2W2"
-  if arguments.action == "archive":
-    build_archive(group, game, arguments.arguments[0])
-  elif arguments.action == "resources":
-    import_resources(group, game)
-  elif arguments.action == "inputs":
-    _, copies, dependencies = resource_inputs(group, game)
-    inputs = set(copies.values()) | {path for paths in dependencies.values() for path in paths}
-    for base in (f"files/{group}", f"textures/{group}", f"original_files/{group}"):
-      inputs.update(folder.replace("\\", "/") for folder, _, _ in os.walk(base))
-    for path in list(inputs):
-      if path.startswith("out/"):
+    images = read_image_config(group, game)
+    for resource in original_archives(group, game):
+      if resource == self.font:
         continue
-      folder = os.path.dirname(path)
-      while folder:
-        inputs.add(folder)
-        folder = os.path.dirname(folder)
-    print(" ".join(make_path(path) for path in sorted(inputs)))
-  elif arguments.action == "outputs":
-    archives, copies = resource_files(group, game)
-    print(
-      " ".join(make_path(path) for path in sorted([*copies, *(f"out/{game}/data/{resource}" for resource in archives)]))
-    )
-  elif arguments.action == "font-inputs":
-    print(" ".join(make_path(path) for path in font_inputs()))
-  elif arguments.action == "metadata":
-    create_metadata(group, game, f"out/{game}")
-  elif arguments.action == "banner":
-    create_banner(group, game, f"out/{game}")
-  elif arguments.action == "pinyin-data":
-    create_pinyin_data(game)
-    write_bytes(f"temp/gen5/{game}/pinyin-data.stamp", b"")
-  elif arguments.action == "binaries":
-    write_bytes(f"out/{game}/overarm9.bin", read_bytes(original_path(group, game, "overarm9.bin")))
+      self.copies.pop(f"data/{resource}", None)
+      replacements = {}
+      for base in [f"textures/{group}/{resource}", f"textures/{group}/{game}/{resource}"]:
+        replacements.update(
+          {
+            int(name[:-4]): path
+            for name, path in source_files(base).items()
+            if name.endswith(".bin") and "/" not in name
+          }
+        )
+      inputs = []
+      texts = {}
+      if resource in TEXT_ARCHIVES:
+        folder = TEXT_ARCHIVES[resource]
+        inputs.extend([f"texts/{group}/{folder}_list.txt", "scripts/gen5_text.py"])
+        if resource == "a/0/0/2":
+          inputs.append("scripts/gen5_sort.py")
+        texts = read_text_list(group, folder)
+      elif resource == DEX_ARCHIVES[group]:
+        inputs.extend(["scripts/gen5_sort.py", f"texts/{group}/messages_common_list.txt", pokemon_path(group)])
+      elif group == "B2W2" and resource in EMBEDDED_TEXTS:
+        index = EMBEDDED_TEXTS[resource]
+        texts[index] = (group, f"{resource}/{index:04}")
+        inputs.append("scripts/gen5_text.py")
+      elif group == "B2W2" and resource == "a/2/6/9":
+        inputs.extend(["scripts/gen5_pokewood.py", "texts/B2W2/zh_Hans/a/2/6/9/0041.json"])
+      self.add_archive(resource, replacements, images.get(resource), texts, inputs)
+
+  def finish_archive(self, resource, archive, original):
+    group = self.group
+    if resource == "a/0/0/2":
+      build_pms_messages(group, archive)
+    elif resource == DEX_ARCHIVES[group]:
+      order, initials = pokemon_order(group)
+      archive.files[1] = archive.files[1][:1] + bytes(initials[1:])
+      archive.files[5] = Array(len(order), Int16ul).build(order)
+    elif group == "B2W2" and resource == "a/2/6/9":
+      archive.files[41] = import_pokewood_text(original[41])
+    elif group == "B2W2" and resource == "a/0/5/6":
+      archive.files[854] = fix_aspertia_mother(original[854])
+
+  def binaries(self):
+    game = self.game
+    write_bytes(f"{self.output}/overarm9.bin", read_bytes(original_path(self.group, game, "overarm9.bin")))
     build_sort(game)
     build_pinyin(game)
     build_download(game)
-    if group == "BW":
+    if self.group == "BW":
       build_memory_link(game, import_text)
-  else:
-    package_game(game)
+
+  def extra(self):
+    create_pinyin_data(self.game)
+    write_bytes(f"{self.temp}/pinyin-data.stamp", b"")
+
+
+if __name__ == "__main__":
+  Gen5Build.main()

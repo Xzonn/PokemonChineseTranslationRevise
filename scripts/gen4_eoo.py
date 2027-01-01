@@ -1,10 +1,9 @@
 import struct
 
-from build_common import read_bytes, read_json, write_bytes
+from build_common import PATH_CHAR_TABLE, read_bytes, read_json, write_bytes
 from construct import Array, Int16ul, Int32ul, Pointer, Struct
 from create_pinyin_table import read_encoding_table_reverse
 from gen4_text import encode
-from helper import PATH_CHAR_TABLE
 from ndspy.narc import NARC
 from ndspy.rom import NintendoDSRom
 

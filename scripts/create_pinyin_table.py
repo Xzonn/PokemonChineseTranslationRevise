@@ -2,7 +2,7 @@ import csv
 import os
 import struct
 
-from helper import PATH_CHAR_TABLE, PATH_PINYIN_TABLE, PATH_PINYIN_TABLE_DATA
+from build_common import PATH_CHAR_TABLE, PATH_PINYIN_TABLE
 
 
 def read_pinyin_table(filename):
@@ -58,7 +58,7 @@ def create_binary_pinyin_table(pinyin_table, output_filename, encoding_table, *,
 def main():
   pinyin_table = read_pinyin_table(PATH_PINYIN_TABLE)
   encoding_table = read_encoding_table_reverse(PATH_CHAR_TABLE)
-  create_binary_pinyin_table(pinyin_table, PATH_PINYIN_TABLE_DATA, encoding_table)
+  create_binary_pinyin_table(pinyin_table, "asm/pinyin_keyboard/build/pinyin_table.data", encoding_table)
 
 
 if __name__ == "__main__":

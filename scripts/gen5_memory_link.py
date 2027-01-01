@@ -2,9 +2,8 @@ import struct
 import subprocess
 import sys
 
-from build_common import original_path, read_bytes, read_json, write_bytes
+from build_common import original_path, read_bytes, read_json, read_text_list, write_bytes
 from elftools.elf.elffile import ELFFile
-from gen5_common import read_text_list
 from gen5_download import CLIENTS
 from gen5_text import TextGen5
 from keystone import KS_ARCH_ARM, KS_MODE_ARM, KS_MODE_THUMB, Ks
