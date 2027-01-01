@@ -9,7 +9,6 @@ extern int NativeHeap_Create(unsigned parent, unsigned child, unsigned size);
 extern void NativeHeap_Free(void *memory);
 extern void NativeHeap_InitAllocator(void *allocator, unsigned heap, int alignment);
 extern void NativeHeap_Resize(void *memory, unsigned size);
-extern void NativeGetCurrentDateTime(void *date, void *time);
 extern void NativeOS_Terminate(void) __attribute__((noreturn));
 extern void NativeFS_InitFile(void *file);
 extern int NativeFS_OpenFile(void *file, const char *path);
@@ -20,6 +19,10 @@ extern int NativeFS_OpenFileDirect(void *file, void *archive, unsigned start, un
 extern u8 *NativeSound_GetSystem(void);
 extern void *NativeSound_GetParam(unsigned parameter);
 extern void NativeSound_Stop(void);
+extern void OfficialSound_StopBGM(void);
+extern unsigned NativeSND_GetCurrentTag(void);
+extern int NativeSND_FlushCommand(int flags);
+extern void NativeSND_WaitForProc(unsigned tag);
 extern int NativeSound_LoadGroup(unsigned group);
 extern void *NativeSoundHeap_Alloc(void *heap, unsigned size, void *callback, unsigned first, unsigned second);
 extern int NativeSoundHeap_SaveState(void *heap);
@@ -112,6 +115,10 @@ void TransferClient_OpenSound(void *code)
 
 void TransferClient_CloseSound(void)
 {
+    OfficialSound_StopBGM();
+    unsigned tag = NativeSND_GetCurrentTag();
+    NativeSND_FlushCommand(1);
+    NativeSND_WaitForProc(tag);
     NativeSoundHeap_LoadState(soundHeap, emptySoundState);
     if (!NativeSound_LoadGroup(0)) {
         NativeOS_Terminate();
@@ -125,11 +132,7 @@ void TransferClient_CloseSound(void)
 void *TransferClient_AllocResources(unsigned size)
 {
     TransferClient_ReleaseResources();
-    void *memory = NativeSoundHeap_Alloc(soundHeap, size, NULL, 0, 0);
-    if (!memory) {
-        NativeOS_Terminate();
-    }
-    return memory;
+    return NativeSoundHeap_Alloc(soundHeap, size, NULL, 0, 0);
 }
 
 void TransferClient_ReleaseResources(void)
@@ -224,12 +227,5 @@ int TransferClient_OpenMemory(void *file, const void *data, unsigned size)
 int TransferClient_GetLCDPower(int *power)
 {
     if (power) *power = *(volatile u16 *)0x04000304 & 1;
-    return 0;
-}
-
-int TransferClient_GetDateTime(void *date, void *time, void (*callback)(int, void *), void *argument)
-{
-    NativeGetCurrentDateTime(date, time);
-    callback(0, argument);
     return 0;
 }

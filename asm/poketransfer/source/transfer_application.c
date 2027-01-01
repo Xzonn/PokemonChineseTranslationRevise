@@ -5,6 +5,8 @@
 #include "transfer_client.h"
 #include "transfer_receiver.h"
 
+extern u8 NativeSystem[];
+
 static TransferSave save;
 static int clientActive;
 
@@ -24,7 +26,8 @@ static int Main(void *manager, int *state)
 {
     (void)manager;
     (void)state;
-    TransferWireless_Update();
+    *(volatile u32 *)(NativeSystem + 0x30) = 1;
+    TransferWireless_Update(clientActive);
     if (clientActive) {
         return TransferClient_Update() && TransferWireless_GetState() == TRANSFER_WIRELESS_STOPPED;
     }

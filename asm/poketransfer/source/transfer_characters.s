@@ -5,3 +5,7 @@
 TransferClient_Characters:
 .incbin "build/characters.bin"
 TransferClient_CharactersEnd:
+.balign 4
+.global TransferReceiver_Messages
+TransferReceiver_Messages:
+.incbin "build/receiver_messages.bin"

@@ -14,17 +14,18 @@ static u16 crcTable[256];
 static u8 outgoing[2048];
 static unsigned outgoingLength;
 static unsigned outgoingRemaining;
+static unsigned outgoingCommand;
 static u8 incoming[2048];
-static unsigned incomingLength;
-static u8 messages[4096];
-static unsigned messageLength;
+static int incomingStarted;
+static u8 receivedBytes[8192];
+static volatile unsigned receiveRead, receiveWrite;
 static u8 sequence;
 static unsigned localAid;
-static int applicationReady;
-static unsigned applicationStatus;
-static u8 applicationParameters[8];
+static volatile int identityConfirmed;
 static int cancelRequested;
-static volatile int cancelComplete;
+static u16 syncToken;
+static int syncPending;
+static unsigned receivedSyncToken;
 static u8 *resources;
 static unsigned resourceSize;
 static unsigned resourceLength;
@@ -44,6 +45,7 @@ static u16 Checksum(const void *data, unsigned length)
 
 static void Queue(unsigned command, const void *body, unsigned length)
 {
+    unsigned interrupts = NativeOS_DisableInterrupts();
     if (outgoingLength + 5 + length > sizeof(outgoing)) {
         NativeOS_Terminate();
     }
@@ -55,64 +57,55 @@ static void Queue(unsigned command, const void *body, unsigned length)
     message[4] = 0xFF;
     memcpy(message + 5, body, length);
     outgoingLength += 5 + length;
+    NativeOS_RestoreInterrupts(interrupts);
 }
 
-static void Message(unsigned command, const u8 *body, unsigned length)
+static unsigned Message(unsigned command, const u8 *body, unsigned length, void (*receive)(unsigned, const void *, unsigned))
 {
-    if (command >= 0x400 && command <= 0x403 && applicationReady) {
-        if (messageLength + 4 + length > sizeof(messages)) NativeOS_Terminate();
-        messages[messageLength] = command >> 8;
-        messages[messageLength + 1] = command;
-        messages[messageLength + 2] = length >> 8;
-        messages[messageLength + 3] = length;
-        memcpy(messages + messageLength + 4, body, length);
-        messageLength += 4 + length;
+    if (command == 1 && !length) {
+        if (outgoingLength + 5 > sizeof(outgoing)) return 0x3F4;
+        Queue(2, body, 0);
+        return 0;
+    }
+    if (command >= 0x400 && command <= 0x403 && receive) {
+        if ((command == 0x400 || command == 0x401) && length != 8) return 1;
+        if (command == 0x402 && (length < 4 || body[0] > 6 || length != 4U + body[0] * 136U)) return 1;
+        if (command == 0x403 && length > 0x500) return 1;
+        receive(command, body, length);
     }
     if (command == 15 && length == 4) {
         u32 control;
         memcpy(&control, body, sizeof(control));
         if ((control & 3) == 0) {
             resourceSize = control >> 2;
-            if (resourceSize > 454656) {
-                NativeOS_Terminate();
-            }
-            resources = TransferClient_AllocResources(resourceSize);
+            if (resourceSize > 0x6F000) return 1;
+            resources = TransferClient_AllocResources(resourceSize ? resourceSize : 1);
+            if (!resources) return 1;
             resourceLength = 0;
             resourcesReady = 0;
         }
-        if ((control & 3) == 1 && resourceLength == resourceSize) {
-            resourcesReady = 1;
+        if ((control & 3) == 1) {
+            if (resources && resourceLength == resourceSize) resourcesReady = 1;
         }
     }
     if (command == 14) {
-        if (resourceLength + length > resourceSize) {
-            NativeOS_Terminate();
-        }
+        if (!resources) return 0;
+        if (length > resourceSize - resourceLength) return 1;
         memcpy(resources + resourceLength, body, length);
         resourceLength += length;
     }
-    if (command == 3 && length == 9) {
-        u8 peer[16] = {0};
-        memcpy(peer, (const void *)0x027FFCF4, 6);
-        memcpy(peer + 6, body, 6);
-        peer[12] = body[6];
-        peer[13] = 1;
-        peer[14] = 4;
-        peer[15] = 4;
-        Queue(4, peer, sizeof(peer));
+    if (command == 4 && length == 16 && body[12] == localAid && body[14] == 4 && body[15] == 4) {
+        identityConfirmed = 1;
     }
-    if (command == 0x401 && length == sizeof(applicationParameters)) {
-        memcpy(applicationParameters, body, length);
-        applicationReady = 1;
-    }
-    if (command == 8 && length == 2 && cancelRequested && body[0] == 0x40 && body[1] == 4) {
-        cancelComplete = 1;
-    }
+    if (command == 8 && length == 2) receivedSyncToken = body[0] | body[1] << 8;
+    return 0;
 }
 
 void TransferProtocol_Open(void)
 {
     resources = NULL;
+    localAid = 0xFF;
+    identityConfirmed = 0;
 }
 
 void TransferProtocol_Close(void)
@@ -134,14 +127,14 @@ void TransferProtocol_Init(unsigned aid)
     NativeMATH_CRC16InitTable(crcTable, 0x1021);
     outgoingLength = 0;
     outgoingRemaining = 0;
-    incomingLength = 0;
-    messageLength = 0;
+    incomingStarted = 0;
+    receiveRead = receiveWrite = 0;
     sequence = 0;
     localAid = aid;
-    applicationReady = 0;
-    applicationStatus = 0;
+    identityConfirmed = 0;
     cancelRequested = 0;
-    cancelComplete = 0;
+    receivedSyncToken = 0xFF;
+    syncPending = 0;
     resourceSize = 0;
     resourceLength = 0;
     resourcesReady = 0;
@@ -155,14 +148,18 @@ void TransferProtocol_Init(unsigned aid)
 
 void TransferProtocol_BuildFrame(u8 *frame)
 {
-    unsigned interrupts = NativeOS_DisableInterrupts();
     memset(frame, 0, 48);
-    frame[3] = 3;
+    frame[3] = 1;
     frame[4] = 0xFF;
     unsigned length = 0;
     int continuation = outgoingRemaining != 0;
     while (length < outgoingLength) {
-        if (!outgoingRemaining) outgoingRemaining = 5 + ReadWord(outgoing + length + 2);
+        if (!outgoingRemaining) {
+            unsigned next = 5 + ReadWord(outgoing + length + 2);
+            if (length && next > 41 - length) break;
+            outgoingCommand = ReadWord(outgoing + length);
+            outgoingRemaining = next;
+        }
         unsigned count = outgoingRemaining;
         if (count > 41 - length) count = 41 - length;
         length += count;
@@ -171,7 +168,7 @@ void TransferProtocol_BuildFrame(u8 *frame)
     }
     if (length) {
         frame[2] = length;
-        frame[4] = continuation ? 3 : 1;
+        frame[4] = continuation ? 2 : 1;
         frame[5] = sequence++;
         memcpy(frame + 7, outgoing, length);
         outgoingLength -= length;
@@ -180,45 +177,65 @@ void TransferProtocol_BuildFrame(u8 *frame)
         frame[0] = crc;
         frame[1] = crc >> 8;
     }
-    NativeOS_RestoreInterrupts(interrupts);
 }
 
-void TransferProtocol_ReceiveFrame(const u8 *frame, unsigned size)
+unsigned TransferProtocol_ReceiveFrame(const u8 *frame, unsigned size)
 {
-    if (frame[4] == 0xFF || Checksum(frame + 2, size - 2) != (frame[0] | frame[1] << 8)) {
-        return;
+    if (!size) return 0;
+    if (!frame || size < 7) return 1;
+    if (frame[4] == 0xFF) return 0;
+    if (!incomingStarted && (frame[4] & 2)) {
+        return 0;
     }
-    if (!(frame[4] & 2)) {
-        incomingLength = 0;
+    if (Checksum(frame + 2, size - 2) != (frame[0] | frame[1] << 8)) {
+        return 0x3F2;
     }
+    incomingStarted = 1;
     unsigned length = frame[2] + ((frame[4] & 8) ? 255 : 0);
-    if (length > size - 7 || incomingLength + length > sizeof(incoming)) {
-        NativeOS_Terminate();
-    }
-    memcpy(incoming + incomingLength, frame + 7, length);
-    incomingLength += length;
-    while (incomingLength >= 5) {
-        unsigned bodyLength = ReadWord(incoming + 2);
-        unsigned messageLength = 5 + bodyLength;
-        if (incomingLength < messageLength) {
-            break;
+    if (length > size - 7 || length > sizeof(receivedBytes) - (receiveWrite - receiveRead)) return 1;
+    unsigned offset = receiveWrite % sizeof(receivedBytes);
+    unsigned first = sizeof(receivedBytes) - offset;
+    if (first > length) first = length;
+    memcpy(receivedBytes + offset, frame + 7, first);
+    memcpy(receivedBytes, frame + 7 + first, length - first);
+    __asm__ volatile ("" ::: "memory");
+    receiveWrite += length;
+    return 0;
+}
+
+unsigned TransferProtocol_ProcessFrames(void (*receive)(unsigned, const void *, unsigned), int closing)
+{
+    unsigned end = receiveWrite;
+    __asm__ volatile ("" ::: "memory");
+    while (end - receiveRead >= 5) {
+        u8 header[5];
+        for (unsigned i = 0; i < sizeof(header); i++)
+            header[i] = receivedBytes[(receiveRead + i) % sizeof(receivedBytes)];
+        unsigned length = ReadWord(header + 2);
+        if (end - receiveRead < sizeof(header) + length) break;
+        unsigned command = ReadWord(header);
+        if (header[4] & (1 << localAid)) {
+            if (length > sizeof(incoming)) return 1;
+            if (command >= 0x400 && command <= 0x403 && !receive && !closing) break;
+            unsigned offset = (receiveRead + sizeof(header)) % sizeof(receivedBytes);
+            unsigned first = sizeof(receivedBytes) - offset;
+            if (first > length) first = length;
+            memcpy(incoming, receivedBytes + offset, first);
+            memcpy(incoming + first, receivedBytes, length - first);
         }
-        if (incoming[4] & (1 << localAid)) {
-            Message(ReadWord(incoming), incoming + 5, bodyLength);
+        __asm__ volatile ("" ::: "memory");
+        receiveRead += sizeof(header) + length;
+        if (header[4] & (1 << localAid)) {
+            unsigned error = Message(command, incoming, length, receive);
+            if (error) return error;
         }
-        incomingLength -= messageLength;
-        memmove(incoming, incoming + messageLength, incomingLength);
     }
+    return 0;
 }
 
 int TransferProtocol_IsReady(void)
 {
-    return applicationReady;
-}
-
-const void *TransferProtocol_GetParameters(void)
-{
-    return applicationParameters;
+    return identityConfirmed;
 }
 
 unsigned TransferProtocol_GetAid(void)
@@ -226,47 +243,44 @@ unsigned TransferProtocol_GetAid(void)
     return localAid;
 }
 
-int TransferProtocol_Send(unsigned aid, unsigned command, unsigned length, const void *body)
+int TransferProtocol_Send(unsigned aid, unsigned command, unsigned length, const void *body, int pending)
 {
     unsigned interrupts = NativeOS_DisableInterrupts();
-    int available = outgoingLength + 5 + length <= sizeof(outgoing);
+    int available = (identityConfirmed || command < 0x11) && outgoingLength + 5 + length <= sizeof(outgoing);
+    if (pending && outgoingRemaining && outgoingCommand == command) available = 0;
+    if (pending && available) {
+        for (unsigned offset = outgoingRemaining; offset < outgoingLength; offset += 5 + ReadWord(outgoing + offset + 2)) {
+            if (ReadWord(outgoing + offset) == command) {
+                available = 0;
+                break;
+            }
+        }
+    }
     if (available) {
         unsigned offset = outgoingLength;
         Queue(command, body, length);
         outgoing[offset + 4] = aid == 255 ? 255 : 1 << aid;
-        if (command == 0x400 && length == 8 && ((const u8 *)body)[4] == 10) {
-            memcpy(&applicationStatus, body, sizeof(applicationStatus));
-        }
     }
     NativeOS_RestoreInterrupts(interrupts);
     return available;
 }
 
-void TransferProtocol_Poll(void (*handler)(unsigned, const void *, unsigned))
-{
-    u8 body[1280];
-    while (messageLength) {
-        unsigned interrupts = NativeOS_DisableInterrupts();
-        unsigned command = ReadWord(messages);
-        unsigned length = ReadWord(messages + 2);
-        if (length > sizeof(body)) NativeOS_Terminate();
-        memcpy(body, messages + 4, length);
-        messageLength -= 4 + length;
-        memmove(messages, messages + 4 + length, messageLength);
-        NativeOS_RestoreInterrupts(interrupts);
-        handler(command, body, length);
-    }
-}
-
-void TransferProtocol_BeginSync(void)
+void TransferProtocol_BeginSync(unsigned first, unsigned second)
 {
     unsigned interrupts = NativeOS_DisableInterrupts();
-    if (!cancelRequested) {
-        const u8 synchronization[] = {0x40, 4, 0xFF, 1};
-        cancelRequested = 1;
-        Queue(7, synchronization, sizeof(synchronization));
-    }
+    syncToken = first + (second << 8);
+    cancelRequested = 1;
+    syncPending = 1;
     NativeOS_RestoreInterrupts(interrupts);
+}
+
+void TransferProtocol_UpdateSync(void)
+{
+    if (syncPending && identityConfirmed && outgoingLength + 9 <= sizeof(outgoing)) {
+        const u8 synchronization[] = {syncToken, syncToken >> 8, 0xFF, 1};
+        Queue(7, synchronization, sizeof(synchronization));
+        syncPending = 0;
+    }
 }
 
 int TransferProtocol_HasResources(void)
@@ -280,23 +294,18 @@ const void *TransferProtocol_GetResources(unsigned *length)
     return resources;
 }
 
-void TransferProtocol_Cancel(void)
+int TransferProtocol_IsSyncPending(void)
 {
-    unsigned interrupts = NativeOS_DisableInterrupts();
-    if (!cancelRequested) {
-        u8 status[] = {9, 0, 0, 0, 0x0A, 0, 0, 0};
-        const u8 synchronization[] = {0x40, 4, 0xFF, 1};
-        if (applicationStatus == 2 || applicationStatus == 3) {
-            status[0] = 13;
-        }
-        cancelRequested = 1;
-        Queue(0x400, status, sizeof(status));
-        Queue(7, synchronization, sizeof(synchronization));
-    }
-    NativeOS_RestoreInterrupts(interrupts);
+    return cancelRequested && (syncPending || receivedSyncToken != syncToken);
 }
 
 int TransferProtocol_IsCancelled(void)
 {
-    return cancelComplete;
+    return cancelRequested && !syncPending && receivedSyncToken == syncToken;
+}
+
+int TransferProtocol_IsSyncComplete(void *context, unsigned first, unsigned second)
+{
+    (void)context;
+    return receivedSyncToken == first + (second << 8);
 }
