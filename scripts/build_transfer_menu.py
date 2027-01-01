@@ -1,7 +1,6 @@
 import argparse
 import json
 import os
-import shutil
 import struct
 import subprocess
 import zipfile
@@ -17,10 +16,7 @@ from transfer_menu_profiles import PROFILES
 parser = argparse.ArgumentParser()
 parser.add_argument("game", choices=("D", "P", "Pt", "HG", "SS"))
 parser.add_argument("output")
-build_arguments = parser.add_mutually_exclusive_group(required=True)
-build_arguments.add_argument("--toolchain")
-build_arguments.add_argument("--compiled")
-parser.add_argument("--compile-only", action="store_true")
+parser.add_argument("--toolchain", required=True)
 parser.add_argument("--inputs", default="original_files/poketransfer")
 args = parser.parse_args()
 game = args.game
@@ -36,31 +32,23 @@ original = bytes(menu.data)
 base = menu.ramAddress
 extension_base = base + menu.ramSize + menu.bssSize
 application_id = max(overlays) + 1
-if args.toolchain:
-  subprocess.run(
-    [
-      "make",
-      "-B",
-      "-C",
-      "asm/poketransfer",
-      "menu",
-      f"GAME={game}",
-      f"DEVKITARM={args.toolchain}",
-      f"PYTHON={os.sys.executable}",
-      f"APP_OVERLAY_ID={application_id}",
-      f"MENU_EXTENSION_BASE={extension_base}",
-      f"MENU_TEMPLATE={profile['template']}",
-    ],
-    check=True,
-  )
-  build = f"asm/poketransfer/build/{game}"
-else:
-  build = args.compiled
-if args.compile_only:
-  os.makedirs(args.output, exist_ok=True)
-  for filename in ("menu.elf", "menu.bin", "application.elf", "application.bin"):
-    shutil.copyfile(f"{build}/{filename}", f"{args.output}/{filename}")
-  os.sys.exit(0)
+subprocess.run(
+  [
+    "make",
+    "-B",
+    "-C",
+    "asm/poketransfer",
+    "menu",
+    f"GAME={game}",
+    f"DEVKITARM={args.toolchain}",
+    f"PYTHON={os.sys.executable}",
+    f"APP_OVERLAY_ID={application_id}",
+    f"MENU_EXTENSION_BASE={extension_base}",
+    f"MENU_TEMPLATE={profile['template']}",
+  ],
+  check=True,
+)
+build = f"asm/poketransfer/build/{game}"
 with open(f"{build}/menu.elf", "rb") as reader:
   elf = ELFFile(reader)
   symbols = {symbol.name: symbol["st_value"] for symbol in elf.get_section_by_name(".symtab").iter_symbols()}

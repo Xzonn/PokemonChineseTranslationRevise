@@ -10,7 +10,6 @@ endif
 
 PREFIX := $(DEVKITARM)/bin/arm-none-eabi-
 CC := $(PREFIX)gcc
-AR := $(PREFIX)ar
 LD := $(PREFIX)ld
 OBJCOPY := $(PREFIX)objcopy
 PYTHON ?= python
@@ -36,14 +35,8 @@ else
 WIRELESS_SYMBOLS := symbols_wireless_$(GAME).ld
 endif
 
-ifneq ($(filter $(GAME),D P),)
-CFLAGS += -DMON_DATA_SPECIES_EXISTS=171
-else
-CFLAGS += -DMON_DATA_SPECIES_EXISTS=172
-endif
-
 .PHONY: all
-all: $(BUILD_DIR)/poketransfer.a
+all: menu
 
 .PHONY: menu
 menu: $(BUILD_DIR)/menu.bin $(BUILD_DIR)/application.bin
@@ -53,9 +46,6 @@ $(BUILD_DIR):
 
 $(BUILD_DIR)/transfer_save.o: source/transfer_save.c include/transfer_save.h | $(BUILD_DIR)
 	$(CC) $(CFLAGS) -MMD -MP -c $< -o $@
-
-$(BUILD_DIR)/poketransfer.a: $(OBJECTS)
-	$(AR) rcs $@ $^
 
 $(BUILD_DIR)/%.o: source/%.c include/transfer_menu.h | $(BUILD_DIR)
 	$(CC) $(CFLAGS) -MMD -MP -c $< -o $@

@@ -10,7 +10,6 @@ NativeBag_Size = 0x02073B44|1;
 OfficialClientBase = 0x021D9000;
 NativePCBoxes_GetBoxMon = 0x0206F7B0|1;
 NativePCBoxes_BufferBoxName = 0x0206F938|1;
-NativeBoxMon_GetValue = 0x0206E6BC|1;
 NativeFont_New = 0x02022B28|1;
 NativeFont_Delete = 0x02022B10|1;
 NativeFont_LoadGlyph = 0x0202296C|1;

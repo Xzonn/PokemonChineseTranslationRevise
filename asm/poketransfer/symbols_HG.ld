@@ -15,7 +15,6 @@ NativeFont_GetWidth = 0x02025F54|1;
 NativeText_SetColors = 0x0202000C|1;
 NativePCBoxes_GetBoxMon = 0x02073AF0|1;
 NativePCBoxes_BufferBoxName = 0x02073998|1;
-NativeBoxMon_GetValue = 0x0206E080|1;
 NativeHeap_AllocAtEnd = 0x0201A780|1;
 NativeHeap_Alloc = 0x0201A740|1;
 NativeHeap_Create = 0x0201A5C4|1;

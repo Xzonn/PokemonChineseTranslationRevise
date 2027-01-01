@@ -17,7 +17,6 @@ NativePCBoxes_GetBoxMon = 0x02079574|1;
 NativePCBoxes_BufferBoxName = 0x020793CC|1;
 NativeSave_GetBag = 0x0207D260|1;
 NativeBag_GetItemQuantity = 0x0207D000|1;
-NativeBoxMon_GetValue = 0x02073DF8|1;
 NativeHeap_AllocAtEnd = 0x02017E2C|1;
 NativeHeap_Alloc = 0x02017DEC|1;
 NativeHeap_Create = 0x02017C70|1;
