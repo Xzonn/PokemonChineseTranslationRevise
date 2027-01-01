@@ -2,7 +2,7 @@ gen4_games := $(call requested_games,gen4,D P Pt HG SS) $(if $(filter DP,$(MAKEC
 gen4_games := $(sort $(gen4_games) $(if $(filter P,$(gen4_games)),D) $(if $(filter SS,$(gen4_games)),HG) $(if $(filter out/Aikotoba-DP.txt,$(MAKECMDGOALS)),D) $(if $(filter out/Aikotoba-Pt.txt,$(MAKECMDGOALS)),Pt))
 
 gen4_common := $(build_common) scripts/gen4_build.py scripts/gen4.mk
-gen4_transfer := asm/poketransfer/Makefile $(wildcard asm/poketransfer/*.ld asm/poketransfer/*.json asm/poketransfer/include/* asm/poketransfer/source/* scripts/build_transfer_*.py scripts/create_transfer_*.py) scripts/transfer_menu_profiles.py scripts/gen5_text.py texts/poketransfer/zh_Hans/client.txt texts/poketransfer/zh_Hans/receiver.txt texts/DP/zh_Hans/monsname.json $(wildcard original_files/poketransfer/client/* original_files/poketransfer/receiver/*)
+gen4_transfer := asm/poketransfer/Makefile $(wildcard asm/poketransfer/*.ld asm/poketransfer/*.json asm/poketransfer/include/* asm/poketransfer/source/* scripts/build_transfer_*.py scripts/create_transfer_*.py texts/poketransfer/zh_Hans/*.json) scripts/transfer_menu_profiles.py scripts/gen5_text.py texts/DP/zh_Hans/monsname.json $(wildcard original_files/poketransfer/client/* original_files/poketransfer/receiver/*)
 gen4_font_DP := graphic/font.narc
 gen4_font_Pt := graphic/pl_font.narc
 gen4_font_HGSS := a/0/1/6

@@ -68,8 +68,8 @@ build/characters.bin: ../../scripts/create_transfer_characters.py ../../files/Ch
 $(BUILD_DIR)/transfer_characters.o: source/transfer_characters.s build/characters.bin | $(BUILD_DIR)
 	$(CC) -c -march=armv5te $< -o $@
 
-build/receiver_messages.bin: ../../scripts/create_transfer_receiver_texts.py ../../texts/poketransfer/zh_Hans/receiver.txt | $(BUILD_DIR)
-	$(PYTHON) ../../scripts/create_transfer_receiver_texts.py ../../texts/poketransfer/zh_Hans/receiver.txt $@
+build/receiver_messages.bin: ../../scripts/create_transfer_receiver_texts.py ../../scripts/build_common.py ../../texts/poketransfer/zh_Hans/receiver.json | $(BUILD_DIR)
+	$(PYTHON) ../../scripts/create_transfer_receiver_texts.py ../../texts/poketransfer/zh_Hans/receiver.json $@
 
 $(BUILD_DIR)/transfer_characters.o: build/receiver_messages.bin
 

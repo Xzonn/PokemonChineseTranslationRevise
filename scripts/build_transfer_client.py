@@ -1,14 +1,14 @@
 import argparse
-import csv
 import json
 import os
 import struct
 
 import ndspy.code
 import ndspy.narc
+from build_common import read_translations
 from capstone import CS_ARCH_ARM, CS_MODE_ARM, CS_MODE_THUMB, Cs
 from elftools.elf.elffile import ELFFile
-from gen5_text import TextGen5
+from gen5_text import TextGen5, import_text
 from keystone import KS_ARCH_ARM, KS_MODE_ARM, KS_MODE_THUMB, Ks
 
 parser = argparse.ArgumentParser()
@@ -257,30 +257,22 @@ if args.interfaces:
 
 os.makedirs(f"{args.output}/resources", exist_ok=True)
 archives = []
-texts = []
 for index in range(15):
   start, end = struct.unpack_from("<II", main, 0x57740 + 8 * index)
   data = bytes(main[start - 0x02000000 : end - 0x02000000])
   archive = ndspy.narc.NARC(data)
   if index == 0 and args.services:
-    texts = [TextGen5(member) for member in archive.files]
-    with open("texts/poketransfer/zh_Hans/client.txt", "r", -1, "utf8") as reader:
-      for row in csv.reader(reader, delimiter="\t", quoting=csv.QUOTE_NONE):
-        if len(row) == 1:
-          member, section = map(int, row[0].split("-"))
-        else:
-          texts[member].texts[section][int(row[0])] = row[1]
-    with open("texts/DP/zh_Hans/monsname.json", "r", -1, "utf8") as reader:
-      species = json.load(reader)
-    for entry in species:
-      if entry["index"] <= 493:
-        texts[2].texts[0][entry["index"]] = entry["translation"]
-    texts[2].texts[0][0] = "———"
-    texts[2].texts[0][685] = "蛋"
-    texts[2].texts[0][686] = "蛋"
-    for text in texts:
-      text.texts[1] = list(text.texts[0])
-    archive.files = [text.save() for text in texts]
+    for member in (0, 1, 3):
+      archive.files[member] = import_text("poketransfer", f"client_{member:04}", archive.files[member])
+    species = TextGen5(archive.files[2])
+    for species_index, translation in read_translations("DP", "monsname").items():
+      if species_index <= 493:
+        species.texts[0][species_index] = translation
+    species.texts[0][0] = "———"
+    species.texts[0][685] = "蛋"
+    species.texts[0][686] = "蛋"
+    species.texts[1] = list(species.texts[0])
+    archive.files[2] = species.save()
     data = archive.save()
   with open(f"{args.output}/resources/{index:02d}.narc", "wb") as writer:
     writer.write(data)

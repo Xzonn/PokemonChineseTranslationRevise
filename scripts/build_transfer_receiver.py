@@ -1,11 +1,11 @@
 import argparse
-import csv
 import json
 import os
 import struct
 
 import ndspy.bmg
 import ndspy.code
+from build_common import read_json
 from elftools.elf.elffile import ELFFile
 from keystone import KS_ARCH_ARM, KS_MODE_ARM, KS_MODE_THUMB, Ks
 
@@ -135,13 +135,9 @@ assemble(0x02373508, "mov r8, r8; mov r8, r8", 4)
 assemble(0x0237364A, f"b #{translate(0x0237364C)}", 2)
 assemble(0x0237392C, f"b #{translate(0x0237393A)}", 2)
 assemble(0x0237490E, f"mov r0, r4; bl #{symbols['TransferReceiver_Return'] & ~1}; b #{translate(0x02374934)}", 8)
-descriptions = {}
-with open("texts/poketransfer/zh_Hans/receiver.txt", "r", -1, "utf8") as reader:
-  for row in csv.reader(reader, delimiter="\t"):
-    if len(row) == 2 and row[0] in ("170", "171"):
-      descriptions[row[0]] = row[1].replace("\\n", "\n")
+descriptions = {entry["index"]: entry["translation"] for entry in read_json("texts/poketransfer/zh_Hans/receiver.json")}
 parent_offset = len(module)
-for color, description in (("b", "170"), ("w", "171")):
+for color, description in (("b", 170), ("w", 171)):
   record = bytearray(1416)
   with open(f"{args.inputs}/client/icon_{color}.plt", "rb") as reader:
     record[:32] = reader.read()
