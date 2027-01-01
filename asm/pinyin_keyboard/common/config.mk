@@ -8,7 +8,7 @@ INJECT_OVERLAY_ID := 60
 IS_NITROSDK_THUMB := 0
 NITROSDK_VER := 0x0402
 SYMBOLS_FILE := symbols_Pt.ld
-else ifeq ($(GAME),HGSS)
+else ifneq ($(filter $(GAME),HG SS HGSS),)
 OVERLAY_ID := 11
 OVERLAY_ADDR := 0x0226E140
 OVERLAY_NAME := hgss_overlay_0011

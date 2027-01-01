@@ -1,6 +1,4 @@
 import argparse
-import io
-import zipfile
 from functools import cache
 
 from build_common import (
@@ -23,6 +21,7 @@ from ndspy.narc import NARC
 GROUPS = {"DP": ("D", "P"), "Pt": ("Pt",), "HGSS": ("HG", "SS")}
 FONTS = {"DP": "graphic/font.narc", "Pt": "graphic/pl_font.narc", "HGSS": "a/0/1/6"}
 MESSAGES = {"DP": "msgdata/msg.narc", "Pt": "msgdata/pl_msg.narc", "HGSS": "a/0/2/7"}
+NAME_BANKS = {"DP": (356, 324), "Pt": (408, 369), "HGSS": (232, 198)}
 ZUKAN_DATA = "application/zukanlist/zkn_data/zukan_data.narc"
 SHARED_TEXTURES = {
   "Pt": {
@@ -72,7 +71,9 @@ def build_archive(group: str, game: str, resource: str):
   if resource == FONTS[group]:
     create_font(archive)
   elif resource == MESSAGES[group]:
-    import_messages(archive, read_messages(group, game.endswith("_J")))
+    japanese = [archive.files[index] for index in NAME_BANKS[group]]
+    import_messages(archive, read_messages(group))
+    archive.files.extend(japanese)
   else:
     files, jobs = texture_files(group, game)[resource]
     import_images(archive, archive.files.copy(), jobs)
@@ -104,16 +105,6 @@ def build_resources(group: str, game: str):
       write_bytes(f"{output}/data/data/eoo.dat", read_bytes(f"out/{primary}/data/data/eoo.dat"))
 
 
-def package_japanese_names():
-  with zipfile.ZipFile("out/Patches-J.zip", "w", zipfile.ZIP_DEFLATED) as patches:
-    for group, resource in MESSAGES.items():
-      game = f"{group}_J"
-      buffer = io.BytesIO()
-      with zipfile.ZipFile(buffer, "w", zipfile.ZIP_DEFLATED) as patch:
-        patch.write(f"out/{game}/data/{resource}", f"data/{resource}")
-      patches.writestr(f"Patch-{game}.xzp", buffer.getvalue())
-
-
 if __name__ == "__main__":
   parser = argparse.ArgumentParser()
   parser.add_argument(
@@ -127,17 +118,14 @@ if __name__ == "__main__":
       "binaries",
       "eoo",
       "package",
-      "japanese-names",
     ],
   )
-  games = {game: group for group, variants in GROUPS.items() for game in (*variants, f"{group}_J")}
+  games = {game: group for group, variants in GROUPS.items() for game in variants}
   parser.add_argument("game", nargs="?", choices=games)
   parser.add_argument("resource", nargs="?")
   arguments = parser.parse_args()
   if arguments.action == "font-inputs":
     print(" ".join(make_path(path) for path in system_font_inputs()))
-  elif arguments.action == "japanese-names":
-    package_japanese_names()
   else:
     game = arguments.game
     group = games[game]

@@ -86,6 +86,7 @@ SECTIONS
     . = ALIGN(4);
     __bss_size__ = . - ADDR(.bss);
     __size__ = . - ADDR(.text);
+    __names_start__ = ALIGN(16);
 
     /* DWARF debug sections.
        Symbols in the DWARF debugging sections are relative to the beginning

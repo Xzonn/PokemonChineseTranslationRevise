@@ -25,28 +25,14 @@ endif
 endif
 endif
 
-.PHONY: gen4 DP Pt HGSS D P HG SS japanese-names gen4-check-version gen4-check-compile
-gen4: DP Pt HGSS japanese-names
+.PHONY: gen4 DP Pt HGSS D P HG SS gen4-check-version gen4-check-compile
+gen4: DP Pt HGSS
 DP: D P
 HGSS: HG SS
 D P Pt HG SS: %: out/Patch-%.xzp
-japanese-names: out/Patches-J.zip
 
 temp/DP/messages.txt temp/Pt/messages.txt temp/HGSS/messages.txt &: gen4-check-version
-	XZ_PATCH_JAPANESE=0 "$(PYTHON)" scripts/merge_messages.py
-
-temp/DP/messages_J.txt temp/Pt/messages_J.txt temp/HGSS/messages_J.txt &: gen4-check-version
-	XZ_PATCH_JAPANESE=1 "$(PYTHON)" scripts/merge_messages.py
-
-define GEN4_JAPANESE
-out/$(1)_J/data/$(gen4_message_$(1)): original_files/$(1)/data/$(gen4_message_$(1)) temp/$(1)/messages_J.txt $$(gen4_text) $$(gen4_common)
-	"$$(PYTHON)" scripts/gen4_build.py archive $(1)_J $(gen4_message_$(1))
-endef
-
-$(foreach group,DP Pt HGSS,$(eval $(call GEN4_JAPANESE,$(group))))
-
-out/Patches-J.zip: $(foreach group,DP Pt HGSS,out/$(group)_J/data/$(gen4_message_$(group))) $(gen4_common)
-	"$(PYTHON)" scripts/gen4_build.py japanese-names
+	"$(PYTHON)" scripts/merge_messages.py
 
 define GEN4_KEYBOARD
 gen4_keyboard_$(1) := $$(addprefix asm/pinyin_keyboard/build/$(2)_overlay_,$(3).elf $(3).bin ldr.elf ldr.bin)
@@ -98,7 +84,7 @@ $$(gen4_resources_$(1)) &: $$(gen4_inputs_$(1)) $$(addprefix $$(gen4_original_$(
 	"$$(PYTHON)" scripts/gen4_build.py resources $(1)
 
 gen4_patches_$(1) := asm/$(2)/build/$(1)/patches.elf
-$$(gen4_patches_$(1)): gen4-check-compile
+$$(gen4_patches_$(1)): gen4-check-compile $$(gen4_keyboard_$(if $(filter HGSS,$(2)),HGSS,$(1)))
 	$$(MAKE) --no-print-directory -C asm/$(2) GAME=$(1)
 
 gen4_overlays_$(1) := $$(notdir $$(wildcard $$(gen4_original_$(1))/overlay/overlay_*.bin))

@@ -9,9 +9,44 @@ from ndspy import code
 
 ARM9_BASE = 0x02000000
 OVERLAY_INDICES = {
-  "DP": {"status": 11, "menu": 71, "gts": 80, "pal_park": 83},
-  "Pt": {"status": 16, "search": 62, "menu": 88, "gts": 94, "pal_park": 97},
-  "HGSS": {"field": 1, "status": 12, "menu": 65, "pal_park": 74, "pokewalker": 112, "ap": 122},
+  "DP": {
+    "field": 5,
+    "trade": 6,
+    "status": 11,
+    "box": 14,
+    "intro": 59,
+    "config": 60,
+    "hall": 69,
+    "menu": 71,
+    "gts": 80,
+    "pal_park": 83,
+  },
+  "Pt": {
+    "field": 5,
+    "trade": 6,
+    "status": 16,
+    "box": 19,
+    "search": 62,
+    "intro": 73,
+    "config": 74,
+    "hall": 86,
+    "menu": 88,
+    "gts": 94,
+    "pal_park": 97,
+  },
+  "HGSS": {
+    "field": 1,
+    "status": 12,
+    "trade": 23,
+    "intro": 53,
+    "config": 54,
+    "hall": 59,
+    "menu": 65,
+    "gts": 70,
+    "pal_park": 74,
+    "pokewalker": 112,
+    "ap": 122,
+  },
 }
 WORD_BANKS = {
   "DP": (356, 575, 555, 544, *range(380, 387)),
@@ -54,6 +89,8 @@ def apply_patches(group: str, game: str, main: code.MainCodeFile, overlays: dict
   indices = OVERLAY_INDICES[group]
   with open(f"asm/{group}/build/{game}/patches.elf", "rb") as reader:
     elf = ELFFile(reader)
+    names = elf.get_section_by_name(".names")
+    main.sections.append(code.MainCodeFile.Section(names.data(), names["sh_addr"], 0))
     for section in elf.iter_sections():
       if "_patch_" not in section.name:
         continue
@@ -66,9 +103,9 @@ def apply_patches(group: str, game: str, main: code.MainCodeFile, overlays: dict
     symbols = [
       (symbol["st_value"], symbol.name)
       for symbol in elf.get_section_by_name(".symtab").iter_symbols()
-      if symbol["st_info"]["bind"] == "STB_GLOBAL"
+      if symbol["st_info"]["bind"] == "STB_GLOBAL" and symbol["st_value"] >= ARM9_BASE
     ]
-    return [f"{name} = 0x{address:08x};" for address, name in sorted(symbols)]
+    return [f"{name} = 0x{address:08x};" for address, name in sorted(symbols)], names["sh_addr"] + names.data_size
 
 
 def keyboard_module(name: str):
@@ -79,7 +116,7 @@ def keyboard_module(name: str):
     return elf.get_section_by_name(".text")["sh_addr"], symbols, read_bytes(f"{base}.bin")
 
 
-def install_keyboard(group: str, game: str, main: code.MainCodeFile, table: bytearray):
+def install_keyboard(group: str, game: str, main: code.MainCodeFile, table: bytearray, arena_lo: int):
   arm9 = main.sections[0].data
   prefix = game if group == "DP" else group.lower()
   index = 11 if group == "HGSS" else 0
@@ -131,7 +168,7 @@ def install_keyboard(group: str, game: str, main: code.MainCodeFile, table: byte
 
   if struct.unpack_from("<I", arm9, ARENA_LO[game])[0] != (loader_address if group == "DP" else address):
     raise ValueError("Unexpected main arena low address")
-  struct.pack_into("<I", arm9, ARENA_LO[game], (address + symbols["__size__"] + 15) & ~15)
+  struct.pack_into("<I", arm9, ARENA_LO[game], (arena_lo + 15) & ~15)
   struct.pack_into(
     "<5I",
     table,
@@ -157,14 +194,14 @@ def build_binaries(group: str, game: str):
     lambda index, file_id: read_bytes(f"{original}/overlay/overlay_{index:04}.bin"),
     set(OVERLAY_INDICES[group].values()),
   )
-  symbols = apply_patches(group, game, main, overlays)
+  symbols, arena_lo = apply_patches(group, game, main, overlays)
   sort_words(group, game, main.sections[0].data)
   for index, overlay in overlays.items():
     name = f"overlay_{index:04}"
     overlay.bssSize = max(0, overlay.ramSize + overlay.bssSize - len(overlay.data))
     write_bytes(f"{output}/overlay/{name}.bin", overlay.save(compress=overlay.compressed))
     table[index * 32 : (index + 1) * 32] = code.saveOverlayTable({index: overlay})
-  install_keyboard(group, game, main, table)
+  install_keyboard(group, game, main, table, arena_lo)
   write_bytes(f"{output}/arm9.bin", main.save(compress=group == "HGSS") + data[-12:])
   write_bytes(f"{output}/overarm9.bin", table)
   write_bytes(f"{output}/symbols.txt", "\n".join(symbols).encode("utf8"))

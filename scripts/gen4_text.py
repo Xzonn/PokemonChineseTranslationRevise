@@ -8,10 +8,9 @@ from ndspy.narc import NARC
 ESCAPES = {"n": 0xE000, "f": 0x25BC, "r": 0x25BD}
 
 
-def read_messages(group: str, japanese: bool = False) -> dict[int, dict[int, str]]:
-  name = "messages_J" if japanese else "messages"
+def read_messages(group: str) -> dict[int, dict[int, str]]:
   messages = {}
-  with open(f"{DIR_TEMP}/{group}/{name}.txt", "r", -1, "utf8") as reader:
+  with open(f"{DIR_TEMP}/{group}/messages.txt", "r", -1, "utf8") as reader:
     for row in csv.reader(reader, delimiter="\t", quoting=csv.QUOTE_NONE):
       if row[0].startswith("#"):
         continue
@@ -57,7 +56,9 @@ def import_messages(archive: NARC, messages: dict[int, dict[int, str]]):
   for index, entries in messages.items():
     data = archive.files[index]
     count, key = struct.unpack_from("<HH", data)
-    output = bytearray(data[: 4 + 8 * count])
+    count = max(count, max(entries) + 1)
+    output = bytearray(4 + 8 * count)
+    struct.pack_into("<HH", output, 0, count, key)
     for line in range(count):
       offset = 4 + 8 * line
       mask = ((key * 0x2FD * (line + 1)) & 0xFFFF) * 0x10001
