@@ -1,3 +1,7 @@
+import os
+import subprocess
+import sys
+
 from build_common import PATH_CHAR_TABLE, Build, original_archives, read_text_list, source_files
 from gen4_binaries import OVERLAY_INDICES, build_binaries
 from gen4_eoo import build_eoo
@@ -33,6 +37,20 @@ class Gen4Build(Build):
   extra_action = "eoo"
   create_font = staticmethod(create_font)
   import_text = staticmethod(import_text)
+
+  @staticmethod
+  def package(game):
+    subprocess.run(
+      [
+        sys.executable,
+        "scripts/build_transfer_menu.py",
+        game,
+        f"out/Patch-{game}.xzp",
+        "--toolchain",
+        os.environ["DEVKITARM"],
+      ],
+      check=True,
+    )
 
   def resources(self):
     group, game = self.group, self.game

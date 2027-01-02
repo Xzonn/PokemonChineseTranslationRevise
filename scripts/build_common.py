@@ -129,6 +129,7 @@ class Build:
   fonts: dict
   traditional = False
   font_files = ()
+  package = staticmethod(package_game)
 
   def __init__(self, group: str, game: str):
     self.group = group
@@ -248,7 +249,7 @@ class Build:
     elif action == "banner":
       create_banner(group, game, build.output)
     elif action == "package":
-      package_game(game)
+      build.package(game)
     elif action == "binaries":
       build.binaries()
     elif action == cls.extra_action:

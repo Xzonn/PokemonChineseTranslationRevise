@@ -2,6 +2,7 @@ gen4_games := $(call requested_games,gen4,D P Pt HG SS) $(if $(filter DP,$(MAKEC
 gen4_games := $(sort $(gen4_games) $(if $(filter P,$(gen4_games)),D) $(if $(filter SS,$(gen4_games)),HG) $(if $(filter out/Aikotoba-DP.txt,$(MAKECMDGOALS)),D) $(if $(filter out/Aikotoba-Pt.txt,$(MAKECMDGOALS)),Pt))
 
 gen4_common := $(build_common) scripts/gen4_build.py scripts/gen4.mk
+gen4_transfer := asm/poketransfer/Makefile $(wildcard asm/poketransfer/*.ld asm/poketransfer/*.json asm/poketransfer/include/* asm/poketransfer/source/* scripts/build_transfer_*.py scripts/create_transfer_*.py texts/poketransfer/zh_Hans/*.json) scripts/transfer_menu_profiles.py scripts/gen5_text.py texts/DP/zh_Hans/monsname.json $(wildcard original_files/poketransfer/client/* original_files/poketransfer/receiver/*)
 gen4_font_DP := graphic/font.narc
 gen4_font_Pt := graphic/pl_font.narc
 gen4_font_HGSS := a/0/1/6
@@ -32,6 +33,8 @@ gen4_overlays_$(1) := $$(notdir $$(wildcard $$(gen4_original_$(1))/overlay/overl
 gen4_binaries_$(1) := out/$(1)/arm9.bin out/$(1)/overarm9.bin out/$(1)/symbols.txt $$(addprefix out/$(1)/overlay/,$$(gen4_overlays_$(1)) overlay_$(if $(filter HGSS,$(2)),0011,0000).bin) $(if $(filter D Pt,$(1)),out/Aikotoba-$(2).txt)
 
 $(call GAME_RULES,gen4,$(1),$(2),$(gen4_font_$(2)),$(GEN4_PREBUILT_FONTS))
+
+out/Patch-$(1).xzp: $$(gen4_transfer) original_files/poketransfer/$(1)/arm7.bin
 
 ifneq ($(filter D Pt,$(1)),)
 out/Patch-$(1).xzp: out/$(1)/data/data/eoo.dat
