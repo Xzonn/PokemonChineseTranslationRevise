@@ -230,7 +230,12 @@ static void DrawList(Window *menu, int offset)
 void Name_OptionsVBlank(Options *work)
 {
     int top = sTop;
-#if !defined(HG) && !defined(SS)
+#if defined(HG) || defined(SS)
+    enum { MATRIX = 30 };
+    volatile u16 *arrow = OAM + MATRIX * 16;
+#else
+    // The wireless icon uses OAM slot 0.
+    volatile u16 *arrow = OAM + 4;
     int offset = sScroll >> 12;
     int y = ScrollPosition(top);
     if (work->menu.pixels && (sRefresh || offset != y))
@@ -241,15 +246,21 @@ void Name_OptionsVBlank(Options *work)
 #endif
     Config_Transfer(work->background);
 
+    // The last VBlank runs after the settings window has been removed.
+    if (!work->menu.pixels)
+    {
+        arrow[0] = ATTR0_DISABLED;
+        return;
+    }
+
 #if defined(HG) || defined(SS)
     int cursorMap = !top && work->line == NAME_ROW ? TITLE_MAP : CURSOR_MAP;
     REG_BG0CNT = (REG_BG0CNT & ~BG_MAP_BASE(31)) | BG_MAP_BASE(cursorMap);
     SetLayer(0, sCursorVisible);
 
     // Sample all four edges of the 30 x 28 button inside the 16-pixel cursor opening.
-    enum { MATRIX = 30, SCALE = 28 * 256 / 15 };
+    enum { SCALE = 28 * 256 / 15 };
     int edge = top ? ARROW_UP_Y : ARROW_DOWN_Y - sOffset;
-    volatile u16 *arrow = OAM + MATRIX * 16;
     arrow[0] = ATTR0_ROTSCALE | ((edge - 16) & 255);
     arrow[1] = ATTR1_SIZE_32 | ATTR1_ROTDATA(MATRIX) | (ARROW_X - 16);
     arrow[2] = ATTR2_PALETTE(ARROW_SLOT) | ATTR2_PRIORITY(!top) | (ARROW_OFFSET >> (5 + ((REG_DISPCNT >> 20) & 3)));
@@ -261,8 +272,6 @@ void Name_OptionsVBlank(Options *work)
     int step = (sArrowFrame++ >> 2) & 7;
     int bounce = step > 4 ? 8 - step : step;
     int edge = top ? MENU_Y - 4 - bounce : MENU_Y + VISIBLE_ROWS * ROW_HEIGHT + 4 + bounce;
-    // The wireless icon uses OAM slot 0.
-    volatile u16 *arrow = OAM + 4;
     arrow[0] = ATTR0_WIDE | (edge - 8);
     arrow[1] = ATTR1_SIZE_32 | (128 - 16);
     arrow[2] = top ? 0 : 8 >> ((REG_DISPCNT >> 20) & 3);
